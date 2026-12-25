@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-39a-c2",
+ "daf": "39a",
+ "pageReading": "L1-2: end of Abaye's answer begun on 38b (so that a sinner not be rewarded); Gemara: give it to the poor; Rav Mari: money with no claimants. L3-11 Mishnah: competent's ox gored that of a deaf-mute, imbecile or minor, liable; reverse, exempt; if theirs gored, court appoints a steward and warns before him; if they become competent, R. Meir: reverts to tam, R. Yosei: keeps status; anonymous: stadium ox not liable to death, 'if it gores' not when made to gore. L12-22 Gemara: internal difficulty (first clause implies no steward for a tam, later clause implies one); Rava: if known as gorers, appoint and warn, so that next goring is paid from best property. L22-36: whose best property: R. Yochanan orphans, R. Yosei b. Chanina steward; objection from Rav Yehuda in Rav Asi's name (orphans' property only if interest eats it) and R. Yochanan (document with interest or ketubah due to sustenance); suggestion to reverse; Rava: do not make R. Yosei b. Chanina (a judge) err; do not reverse, a damager is different; R. Yochanan says orphans' property, for if you say steward's ... (cut off, catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Asi bar Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "רבי יוסי בר חנינא אמר"
+   },
+   "problem": "The sage who disputes Rabbi Yochanan, and whom Rava calls a judge, is Rabbi Yosei bar Chanina, not Rav Asi bar Chanina.",
+   "fix": "Rabbi Yosei bar Chanina"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "יהודה אמר רב אסי"
+   },
+   "problem": "The rule about orphans' property is said by Rav Yehuda in the name of Rav Asi. display.whats likewise says 'Rabbi Yosei says that the court does not deal'.",
+   "fix": "Rav Yehuda said in the name of Rav Asi (display.whats: Rav Asi says)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "כי יגח ולא שיגיחוהו"
+   },
+   "problem": "The page derives only that an ox made to gore is not liable to death. It says nothing about a rule that doubts are treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "שור האצטדין אינו חייב"
+   },
+   "problem": "The stadium ox clause is an anonymous ruling of the Mishnah, after Rabbi Yosei's statement; it is not attributed to Rabbi Meir.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / liable)",
+   "quote": "not exempt to death",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אינו חייב מיתה"
+   },
+   "problem": "The Mishnah says the stadium ox is not liable to death; the question says it is not exempt, which reverses the ruling.",
+   "fix": "Why is a stadium ox not liable to death?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the difficulty is in suing for it in court",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ממון שאין לו תובעים"
+   },
+   "problem": "The Gemara says only that it is money with no claimants. The explanation about suing in court and naming another poor person is Rashi's.",
+   "fix": "Rashi explains that the difficulty is in suing for it in court"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "the three parts do not contradict each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "אימא סיפא"
+   },
+   "problem": "The difficulty is between two parts of the Mishnah, the earlier clause and the later clause (seifa), not three.",
+   "fix": "According to Rava the two parts do not contradict each other.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר רבא הכי קתני"
+   },
+   "problem": "The page states Rava's reading of the Mishnah and never says that the halacha follows it.",
+   "fix": "According to Rava, the steward in the Mishnah is appointed for oxen known as gorers, to make them mu'ad."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than its line",
+   "quote": "that their father borrowed from a non-Jew",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ויגבה חצי נזקו"
+   },
+   "problem": "Line 35 reads 'and collect half his damage from its body: This is what it says'. The English shown is that of another line about interest and borrowing from a non-Jew.",
+   "fix": "and collect half his damage from its body. \"This is what it says\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than its line",
+   "quote": "may collect half his damage from its body",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "רבית אוכלת בהן"
+   },
+   "problem": "Line 47 reads 'interest. Unless interest is eating it up: that their father borrowed from a non-Jew'. The English shown is that of line 35.",
+   "fix": "interest. \"Unless interest is eating it up\" - that their father borrowed from a non-Jew"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (obligated / exempt)",
+   "quote": "orphans are not exempt to perform a mitzvah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "לאו בני מעבד מצוה"
+   },
+   "problem": "Rashi says orphans are not subject to the obligation of performing a mitzvah; 'not exempt' says they are obligated.",
+   "fix": "Arakhin: that orphans are not obligated to perform a mitzvah;"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "for as long as they do give her the ketubah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שלא יתנו לה כתובה"
+   },
+   "problem": "Rashi says as long as they do not give her the ketubah she is fed from their property.",
+   "fix": "that debt. \"Because of food\" - for as long as they do not give her the ketubah,"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-039a-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss beyond the Hebrew",
+   "quote": "the owner of a stadium ox, which is trained to gore, is exempt from liability if it does",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-039a-l10",
+    "quote": "אֵינוֹ חַיָּיב\nמִיתָה"
+   },
+   "problem": "The Hebrew says only that the stadium ox is not liable to death; the gloss widens this to the owner being exempt from liability generally.",
+   "fix": "Therefore, a stadium ox is not put to death if it gores.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi's citations of 14b and Arakhin were not checked against those texts",
+  "Halakhic ruling on a stadium ox owner's liability, beyond the page"
+ ]
+}

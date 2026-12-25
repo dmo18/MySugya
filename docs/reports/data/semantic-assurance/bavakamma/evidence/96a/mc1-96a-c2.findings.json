@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-96a-c2",
+ "daf": "96a",
+ "pageReading": "Lines 1-2: Rav Ashi (continued from 95b) distinguishes a debt as large as land plus gain from a debt only as large as the land. Lines 2-8: Ravina objects: fine if a purchaser with money cannot remove the creditor, but if he can, let him claim a griva of land worth his gain. Lines 8-11: Rav Ashi: the land was made an apoteikei. Lines 11-13: Rava: a robber who improved and sold or bequeathed passed on the gain. Lines 13-14: Rava asks about a purchaser's gain and resolves it: the seller sold every right. Lines 14-21: Rava asks about a gentile's gain; Rav Acha of Difti to Ravina objects; Ravina: he sold to a Jew; one who comes through a gentile is like him; reframed as Jew, gentile improves, Jew; teiku. Lines 21-25: Rav Pappa: cutting a palm or making logs does not acquire; logs to beams acquires; large to small beams does not; boards does. Lines 25-28: Rava: frond to leaves and leaves to broom acquire; broom to rope does not since it can be undone. Lines 28-30: Rav Pappa asks about a split twin-leaf; Rabbi Matun in the name of Rabbi Yehoshua ben Levi: a removed twin-leaf is unfit; continues on 96b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב פפא"
+   },
+   "problem": "The palm tree, logs and beams rulings and the split twin-leaf question are Rav Pappa's (אמר רב פפא on line 21, בעי רב פפא on line 28), not Rabbi Yehoshua's. The same screen's summary and finalRuling name Rav Pappa.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rav Pappa ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "רבי יהושע בן לוי"
+   },
+   "problem": "Rabbi Matun speaks in the name of Rabbi Yehoshua ben Levi, not Rav Pappa ben Levi.",
+   "fix": "Rabbi Matun in the name of Rabbi Yehoshua ben Levi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing Rabbi Matun in the name of Rabbi Yehoshua ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר רבא האי"
+   },
+   "problem": "The ruling that a frond made into leaves is acquired is Rava's own statement. Rabbi Matun's report appears only on line 29, about a removed twin-leaf.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "splits each leaf in three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "וחולק כל הוצא לשנים"
+   },
+   "problem": "Rashi says each leaf is split in two.",
+   "fix": "splits each leaf in two"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[2].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page / wrong number",
+   "quote": "split in three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "נחלקה התיומת"
+   },
+   "problem": "The page's question is about a twin-leaf that was split; nothing in the Gemara or Rashi says into three. Rashi's splitting of leaves (into two) is about broom leaves, not the twin-leaf.",
+   "fix": "The middle, topmost palm leaf, split"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "קצוצייתא קני אמר רבא"
+   },
+   "problem": "No line of this topic states a halachic decision in favor of these rulings; the bottom line is derived by the write-up.",
+   "fix": "Leave empty, or state the rulings only as Rav Pappa's and Rava's, without saying the halacha follows them."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "כל זכות שתבא לידו"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as in the baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אי נמי כוליה שבחא כמתניתין"
+   },
+   "problem": "Rashi cites our Mishnah (כמתניתין), not a baraita.",
+   "fix": "as in the Mishnah"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for penitents, as we said above in the first discussion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לא יהא לך פרעון אלא מזה"
+   },
+   "problem": "The English of line 1 is the English of another line (it matches line 4, the two are exchanged).",
+   "fix": "\"You shall have no repayment except from this\" - and even if the purchaser had money, he could not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"You shall have no repayment except from this\" - and even if the purchaser had money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "השבים כדאמרן לעיל"
+   },
+   "problem": "The English of line 4 belongs to line 1; this line says 'for penitents, as we said above'.",
+   "fix": "for penitents, as we said above in the first discussion. \"Every right that would come into his hand\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and he splits each leaf in two, so that it no longer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "וכי היכי דגזלן אי אשבח"
+   },
+   "problem": "The English of line 5 belongs to line 15 (exchanged).",
+   "fix": "and just as the robber, if he had improved it, would have taken"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and just as the robber, if he had improved it, would have taken",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "וחולק כל הוצא לשנים"
+   },
+   "problem": "The English of line 15 belongs to line 5 (exchanged).",
+   "fix": "and he splits each leaf in two, so that it no longer"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "He did acquire it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לא קני. לשלומי דמי"
+   },
+   "problem": "Rashi's lemma is 'He did not acquire it' (לא קני).",
+   "fix": "\"He did not acquire it\""
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "P5 entailed inference attributed to the Gemara (may be S2)",
+   "quote": "The Gemara states that when the debtor said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואי נמי הוו ליה זוזי ללוקח לא"
+   },
+   "problem": "The Gemara states only the designation formula; that the purchaser cannot remove the creditor even with money is Rashi's explanation, as the other fields of this topic say.",
+   "fix": "Rashi explains that when the debtor said this, the purchaser cannot remove the creditor even if he has money.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 248,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Printed Hebrew letters against a Vilna scan",
+  "Verse or outside sources; none are cited on this page",
+  "Previous amud content beyond the context lines in the packet"
+ ]
+}

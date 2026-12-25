@@ -1,0 +1,200 @@
+{
+ "reviewId": "mc1-104a-c2",
+ "daf": "104a",
+ "pageReading": "Line 1: end of the baraita cited on 103b (Rabbi Tarfon concedes about one who robbed one of two: since he admitted on his own). Lines 1-8, Rava: our mishnah differs, he knows whom he robbed and admitted, so it is as if the owner said let it be yours to hold for me; if he swore he needs atonement and must get it to the owner's hand, if not it is a deposit until the owner takes it. Lines 8-14: mishnah quote not to son or agent; agent appointed before witnesses, Rav Chisda yes, Rabbah no, with each reason. Lines 14-21: objection to Rav Chisda from the borrowed cow mishnah (exempt); answered as hired worker or lekito. Lines 21-25: same objection from our mishnah, Rav Chisda answers the same way. Lines 25-32: if an agent before witnesses counts, why cite agent of the court; because that case is clear-cut whoever appointed, the witnessed agent depends on who appointed. Lines 32-36: excludes Rabbi Shimon ben Elazar's baraita. Lines 36-39: Rabbi Yochanan and Rabbi Elazar: witnessed agent is an agent; mishnah is a case of one who makes an agent available, or else Rav Chisda's hired worker or lekito. Lines 39-40: Rav Yehuda said Shmuel said, cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 103b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אלא אמר רבא שאני"
+   },
+   "problem": "The step 'Rather, our mishnah is different' is Rava's answer, not the baraita, which ends with 'since he has already admitted on his own'. The step's own source note says 'Rather, Rava said'.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and yet it teaches that he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "בעדים וקתני דפטור"
+   },
+   "problem": "The Gemara says the mishnah teaches that the borrower is exempt, not obligated.",
+   "fix": "and yet it teaches that he is exempt"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations of lekito",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ולשבת לישנא אחרינא"
+   },
+   "problem": "Rashi gives two explanations of lekito (one taken into his house for company, and 'another explanation', one who gathers his produce), and the text itself lists only two.",
+   "fix": "Rashi gives two explanations of lekito"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "רבה אמר לא הוי שליח ה\"ק"
+   },
+   "problem": "Nothing in the Gemara or Rashi states any rule about treating doubts stringently or says this dispute is its source.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב חסדא אמר הוי שליח רבה אמר לא הוי שליח"
+   },
+   "problem": "The topic states no ruling; its own resolution says these lines do not decide between Rav Chisda and Rabbah.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Yehuda and Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "רבי יוחנן ורבי אלעזר דאמרי תרוייהו"
+   },
+   "problem": "The two who say an agent appointed before witnesses is an agent are Rabbi Yochanan and Rabbi Elazar, and the statement begun at the foot of the amud (line 39) is Rav Yehuda's in the name of Shmuel. The two names are exchanged throughout the topic.",
+   "fix": "Rabbi Yochanan and Rabbi Elazar; at the end, 'Rav Yehuda said that Shmuel said'."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "[he obliges him] even though he did swear",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "אע\"ג דלא אשתבע לאו פירכא היא"
+   },
+   "problem": "The Hebrew says 'even though he did not swear'; the English drops the negative.",
+   "fix": "[he obliges him] even though he did not swear\", is not a refutation,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "to him, from the time of the admission, as he is ready to give it back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דיחזיר לכל אחד שהרי אין יודע למי"
+   },
+   "problem": "The English of Rashi lines 11 and 14 is exchanged: line 11 says he must return it to each one since he does not know whom, and line 14 says 'to him, from the time of the admission, as he is ready to return it'.",
+   "fix": "Swap the two: line 11 'he must return it to each one, since he does not know whom'; line 14 'to him, from the time of the admission, as he is ready to give it back,'."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "once he gave it to him the robber is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "דמשנתן לו נפטר גזלן"
+   },
+   "problem": "Rashi says that once he gave it to the agent the robber is exempt (nifter), not obligated.",
+   "fix": "our mishnah, that once he gave it to him the robber is exempt, he says about a case where"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Tosefta reference (10:11) in the shown English of line 32 cannot be checked from the packet.",
+  "The Bava Metzia 98b citation in the shown English of line 14 cannot be checked from the packet."
+ ]
+}

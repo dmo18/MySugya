@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-32a-c2",
+ "daf": "32a",
+ "pageReading": "Lines 1-6: end of the Mishnah: beam owner who stopped is liable, if he said stop exempt; barrel owner first and broken by beam: beam owner liable; barrel owner stopped: exempt; said stop: liable; lamp and flax. 6-9: Rabbah bar Natan asks Rav Huna about injury to a wife in relations; Rav Huna: both had permission to walk. 10-13: Rava's a fortiori from the forest for liability. 13-18: Gemara raises the permission teaching, answers both alike there, here he acts; verse the souls that do; both have pleasure, he does the act. 18-20: Reish Lakish: two cows, walking kicks lying exempt, lying kicks walking liable. 20-25: proof from first clause, turned into a difficulty, resolved (road blocked vs one side). 25-29: proof from latter clause, rejected (usual walking vs no permission to kick). 29-30: new Mishnah, running and walking, both exempt. 30-32: Isi ben Yehuda in a baraita. 32-34: Rabbi Yochanan rules like Isi; challenge from unattributed mishnah. 34-38: Mishnah is at twilight on Friday; weekday one running liable, both running exempt. 38-39: what permission; Rabbi Chanina, cut off. 40: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מרב הונא המזיק את אשתו"
+   },
+   "problem": "Rav Huna and Rava are exchanged through the topic. Rabbah bar Natan asks Rav Huna (lines 6-7), Rav Huna answers from the teaching about permission to walk (line 9), and Rava makes the a fortiori argument (line 10, אמר רבא ק\"ו). The summary has it correctly, so the screen also contradicts itself.",
+   "fix": "The question is put to Rav Huna; Rav Huna answers from the permission to walk; the a fortiori argument and the liability view are Rava's."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P5 / P15: speaker of an unnamed step",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "התם תרוייהו כהדדי נינהו"
+   },
+   "problem": "No sage is named on the answer 'There both are alike' (lines 15-16); it is the Gemara's reply, as the takeaway and resolution of the same topic say.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cows",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "שתי פרות ברה\"ר"
+   },
+   "problem": "Reish Lakish speaks of two cows, not three, with two cases (walking kicks lying, lying kicks walking); the Mishnah likewise has two people.",
+   "fix": "two cows; two people; Reish Lakish's two cases"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "the owner of the beam is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "היה בעל חבית ראשון ובעל קורה אחרון נשברה חבית בקורה חייב ואם"
+   },
+   "problem": "The clause brought in support is that if the owner of the barrel stopped, the owner of the beam is exempt (עמד בעל חבית פטור, line 27), not liable. The same step then says 'it teaches that he is exempt'.",
+   "fix": "if the owner of the barrel stopped, the owner of the beam is exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an analytical topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מתני' דכי אורחיה קא מסגי"
+   },
+   "problem": "The topic only tests whether the Mishnah supports Reish Lakish; the Gemara states no halachic ruling, and rejecting a proof does not make a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מתני' בע\"ש בין השמשות"
+   },
+   "problem": "Nothing on the page speaks of accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "What in the baraita's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "מדקתני או שהיו שניהם רצין פטורין"
+   },
+   "problem": "The words 'or both were running' that drive the inference are the Mishnah's (lines 29-30, quoted again here), not the baraita's about Isi ben Yehuda.",
+   "fix": "What in the Mishnah's words leads the Gemara to say that it speaks of twilight on the eve of Shabbat?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "since it is usual to rest in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שאין דרך לפוש"
+   },
+   "problem": "Rashi says it is not usual to rest in the public domain; the English says the opposite and contradicts its own first half.",
+   "fix": "since it is not usual to rest in the public domain."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "where the one who runs did something unusual",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "רובצת חייבת: הא הוזקה ממילא"
+   },
+   "problem": "The line says '[the one] lying down is liable. But if it was hurt by itself'. The English shown belongs to the later comment on one running and one walking (it is exchanged with entry 21).",
+   "fix": "lying down is liable. \"But if it was hurt by itself\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the cow lying down is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "מהלך. דרץ שינה ומהלך לא"
+   },
+   "problem": "The line says 'walking. The one who runs did something unusual and the one who walks did not'. The English shown is that of entry 6, about the cows.",
+   "fix": "walking\" - where the one who runs did something unusual and the one who walks did not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 exempt / obligated reversed",
+   "quote": "therefore he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ואין כאן שינוי הלכך פטור"
+   },
+   "problem": "Rashi says he is exempt (פטור); the English says he is obligated.",
+   "fix": "therefore he is exempt."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 23,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The continuation of Rabbi Chanina's saying, which is on 32b.",
+  "Verse references were checked from memory, not against a Bible text."
+ ]
+}

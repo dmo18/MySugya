@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-81b-c1",
+ "daf": "81b",
+ "pageReading": "Lines 1-2 end the elder's statement from 81a: not from a place that sees the sun. Lines 2-4: the city uses a new spring; Rabbah bar Rav Huna requires payment; the halakha is not like him. Lines 5-10: fishing in the Sea of Tiberias without a barrier that stops boats, and a baraita that the tribes stipulated so. Lines 10-12: the sea was Naphtali's, with a net rope's length on the south. Lines 12-17: Rabbi Shimon ben Elazar on detached and attached things; every tribe had each kind of land. Lines 17-20: behind the fence, Rav Acha bar Yaakov, Rav Chisda, Mar Zutra. Lines 20-21: permitted paths, Rav Pappa on dew. Lines 21-28: sides of the roads, Shmuel and Rav Yehuda, then Rabbi, Rabbi Chiya and Rabbi Yehuda ben Kanosa. Lines 28-35: lost among vineyards, 'and likewise', Torah law by the boundaries, Joshua instituted cutting. Lines 35-39: met mitzvah acquires its place, contradiction from a baraita that moves him, Rav Beivai answers it is one lying on the path. Lines 40-45: ten are eleven; Solomon said the paths. Lines 45-47: Rabbi Yehuda's manure condition. Lines 47-51: Rabbi Yishmael son of Rabbi Yochanan ben Berokah on swarm, honey, flax. Line 51: individual opinions are not spoken of. Line 52: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "the Gemara accepts the view that the people of the city pay",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "ולית הלכתא כוותיה"
+   },
+   "problem": "The Gemara says the halakha does not follow Rabbah bar Rav Huna, so it rejects the view that they pay. This also contradicts the topic's own resolution and finalRuling.",
+   "fix": "the Gemara rejects the view that the people of the city pay"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that this means excommunication.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "בגיזרא דפרזלא כלומר נדוי"
+   },
+   "problem": "The Gemara only says iron shears. The explanation that it means excommunication is Rashi's, as the topic's resolution and learningBlocker say.",
+   "fix": "Rashi explains that this means excommunication."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (speaker)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ומסלקין לצידי הדרכים מפני יתידות הדרכים"
+   },
+   "problem": "This is a quoted condition from the baraita's list, like the fence and the permitted paths, whose steps are labelled Baraita. It is not the Gemara's own statement.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three ways out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דאורייתא הוא דקאי בי מיצרי אתא הוא תקין דמפסיג ועולה"
+   },
+   "problem": "The Gemara separates two ways: by the boundaries (Torah law) and cutting through (the condition). The sentence itself lists only two.",
+   "fix": "The Gemara separates two ways out"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, a ruling the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר רב ביבי במוטל על המיצר"
+   },
+   "problem": "The page gives Rav Beivai's answer to a contradiction and never says that the halakha follows it.",
+   "fix": "Remove the opening words: Rav Beivai says that when a dead person is lying on the path, the permission to move him from there lets the finder move him to any place he wants."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[4].label",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael says that a person may pile his manure ... Gemara, quoting Rabbi Yishmael in a baraita ... There is Rabbi Yishmael's: at the time of taking out manure ... Rabbi Yishmael's condition",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "והא איכא דרבי יהודה דתניא רבי יהודה אומר בשעת הוצאת זבלים"
+   },
+   "problem": "The manure condition is Rabbi Yehuda's, not Rabbi Yishmael's. The two names are exchanged through the topic.",
+   "fix": "Rabbi Yehuda in all these places"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[5].speaker",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].argumentFlow[6].speaker",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda, son of Rabbi Yochanan ben Berokah ... Gemara, quoting Rabbi Yehuda in a baraita ... In Rabbi Yehuda's conditions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ישמעאל בנו של ר' יוחנן בן ברוקה אומר תנאי ב\"ד הוא"
+   },
+   "problem": "The conditions about the swarm, the honey and the flax are those of Rabbi Yishmael, son of Rabbi Yochanan ben Berokah, not Rabbi Yehuda.",
+   "fix": "Rabbi Yishmael, son of Rabbi Yochanan ben Berokah, in all these places"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אל תמנע טוב מבעליו בהיות לאל ידך לעשות"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a rule of stringency. The verse is brought about not withholding good from people.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the borders of the vineyards, and does not pass",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "שירצה יטול דהא כמטלטלי ושאר"
+   },
+   "problem": "The Hebrew says that whoever wants may take, since they are like movable goods and the rest of the spoil. The English belongs to Rashi line 31.",
+   "fix": "wants may take, for they were like movable goods and the rest"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "wants may take, for they were like movable goods and the rest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "סביבות מצרי הכרמים ולא יעבור"
+   },
+   "problem": "The Hebrew speaks of going around the borders of the vineyards without passing through. The English belongs to Rashi line 5.",
+   "fix": "the borders of the vineyards, and does not pass"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation dropped",
+   "quote": "he did acquire his place, for if he had acquired his place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לא קנה מקומו דאי קנה מקומו מצי"
+   },
+   "problem": "Rashi says he did NOT acquire his place. The English says the opposite and makes the proof that follows senseless.",
+   "fix": "he did not acquire his place, for if he had acquired his place, [then]"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "are communal opinions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "יהודה ודרבי ישמעאל יחידאי נינהו"
+   },
+   "problem": "The word yechida'ei means individual opinions, the opposite of communal. That is why the anonymous baraita leaves them out.",
+   "fix": "Yehuda and that of Rabbi Yishmael are individual opinions,"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3, layer label of the last clause",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אבל צד הוא ברשתות ובמכמרות"
+   },
+   "problem": "The list on 81a (lines 5 to 7) goes from the boat straight to the next condition, without the clause about nets and traps. The step gives that clause to the baraita, while the English beside it says 'The Gemara comments'. The following baraita does state the same clause.",
+   "fix": "Baraita, with the Gemara's comment",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-081b-l38].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that gives another reason than Rashi",
+   "quote": "it would prohibit passage by priests",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-081b-l38",
+    "quote": "בְּמוּטָּל עַל הַמֵּיצַר"
+   },
+   "problem": "The added reason (priests could not pass) is not in the Hebrew. Rashi lines 38 to 40 give a different one: those who prepare ritually pure things pass over him and the things become impure.",
+   "fix": "Give Rashi's reason: people carrying ritually pure items would pass over the corpse and the items would become impure.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 781,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Hebrew letters against a printed page; verse references were checked from memory only",
+  "Whether the name is Kanosa or Nekosa: the pointed text prints both and the write-up follows the print",
+  "Who said the iron shears line: the Hebrew does not name the speaker; the shown English supplies Rabbi Yehuda HaNasi outside the bold"
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-26a-c3",
+ "daf": "26a",
+ "pageReading": "Lines 1-14: continuing from 25b, the suggestion about shen and regel in the public domain is only for half damage; answered by \"its money\", of this one (keren, Rashi) and not of another. Lines 3-9: let shen and regel pay half on the injured party's property, by kal vachomer from keren; answered by \"he shall pay\", proper payment. Lines 9-14: let keren be exempt in the public domain, by kal vachomer from shen and regel; Rabbi Yochanan answers from \"they shall divide\" that half damage is the same in both places. Lines 14-18: let a person be liable for kofer; \"upon him\" and not upon a person. Lines 18-22: let an ox be liable for the four things; \"a man to his fellow\" and not an ox. Lines 22-27: does regel that trampled a child in the injured party's courtyard pay kofer, like keren, or is keren different because of intent? Lines 27-34: baraita of Rabbi Tarfon, full kofer for tam or mu'ad in the homeowner's courtyard; presumably he holds like Rabbi Yosei HaGelili and learns from regel, so there is kofer for regel. Lines 34-41: Rav Shimi of Nehardea says the tanna learned from damages of regel; refuted through fire, hidden things, pit, vessels, fire, hidden vessels, person; so he learned from the kofer of regel. Lines 41-46: Rav Acha of Difti to Ravina gives a further argument for the same conclusion. Lines 47-50: Mishnah, a person is always mu'ad, unintentional or intentional, awake or asleep; for an eye or vessels he pays full damage. Lines 50-52: Gemara, the eye is like the vessels, damage yes and the four things no (unintentional, Rashi). Line 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah \"in the field of another\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וקרא דבשדה"
+   },
+   "problem": "Rashi calls \"in the field of another\" a verse (קרא), not a Mishnah.",
+   "fix": "and the verse \"in the field of another\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "עליו ולא על אדם"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later practice. The page gives only the two verse derivations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Why is an ox not exempt for the four things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ולא שור בעמיתו"
+   },
+   "problem": "The conclusion is that an ox is exempt from the four things. The question states the opposite and contradicts its own answer.",
+   "fix": "Why is an ox not liable for the four things, although it is liable for kofer?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Shimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דברי ר' טרפון"
+   },
+   "problem": "The baraita that a tam pays full kofer in the injured party's courtyard is Rabbi Tarfon's, not Rav Shimi's. The two sages are exchanged through the whole topic, which also contradicts the page summary and the topic's bottom line.",
+   "fix": "Rabbi Tarfon in every one of these places"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Tarfon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אמר רב שימי מנהרדעא"
+   },
+   "problem": "The one who says that the tanna learned from the damages of regel is Rav Shimi of Nehardea, not Rabbi Tarfon. Rabbi Tarfon is the tanna being explained.",
+   "fix": "Rav Shimi (of Nehardea)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אלמא איכא כופר ברגל"
+   },
+   "problem": "The lines give an analytical conclusion about the source of Rabbi Tarfon's view. They never say that the halacha follows it, so this is a ruling the write-up adds.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "סימא את עין חבירו ושיבר את הכלים"
+   },
+   "problem": "These words stand in the Mishnah, before the Gemara opens on line 50.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three examples",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "דומיא דשיבר את הכלים"
+   },
+   "problem": "The Gemara compares two examples, blinding an eye and breaking vessels. There is no third.",
+   "fix": "the two examples"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "apply to a pit\" - for if there was a young goat hidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "נמי חייב: ויהא אדם חייב בכופר"
+   },
+   "problem": "This English belongs to Rashi line 47. Line 7 ends the comment on \"they shall divide\" and opens the one on a person and kofer.",
+   "fix": "too he is liable. \"And let a person be liable for kofer\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "too he is liable. \"And let a person be liable for kofer\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "שאם היה גדי טמון"
+   },
+   "problem": "This English belongs to Rashi line 7. Line 47 explains that hidden things apply to a pit, with the case of a hidden young goat.",
+   "fix": "apply to a pit\" - for if there was a young goat hidden"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "damages by a person kofer is paid, but rather",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "אין משלמין כופר אלא"
+   },
+   "problem": "The Hebrew says that for damages by a person kofer is not paid. The English says the opposite.",
+   "fix": "damages by a person kofer is not paid, but rather"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "completely obligated in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שפטורין ברשות הרבים לגמרי"
+   },
+   "problem": "The Hebrew says that shen and regel are completely exempt in the public domain. The English reverses it.",
+   "fix": "which are completely exempt in the public domain, on the property"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 449,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The outside references Rashi and the shown English give (Bava Kamma 10a and 42a), which are not in the packet."
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-73b-c2",
+ "daf": "73b",
+ "pageReading": "Lines 1-3: end of the dispute continued from 73a: (Rabbis) not like speech, Rabbi Yosei holds within the time of speech is like speech. Lines 2-9: objection from the Mishnah of temurah: Rabbi Meir takes the first term; Rabbi Yosei: if intended from the start the words stand, and if he changed his mind it is temurat olah. Lines 9-11: we asked it is obvious, Rav Pappa: changed mind within the time of speech. Lines 11-16: two such times, student greeting rabbi (longer, Rabbi Yosei rejects) and rabbi greeting student (he accepts). Lines 16-18: Rava: contradicted then found conspiring are put to death, contradiction begins hazamah. Lines 18-34: Rava's proof from the baraita of eye and tooth: difficulties if only one group; rather first pair tooth then eye, middle pair eye then tooth, middle pair found conspiring pays; so contradiction begins hazamah. Line 35: Abaye: no, they reversed and made them conspiring; from where? Line 36 מדסיפא is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].argumentFlow[10].speaker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye says that witnesses who were contradicted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אמר רבא עדים"
+   },
+   "problem": "Rava and Abaye are exchanged through the whole second topic. Rava states the rule and brings the baraita (אמר רבא, lines 16 and 18), and Abaye rejects the proof (אמר אביי לא, line 35). This also contradicts the page summary.",
+   "fix": "Swap the two names: Rava states the rule and brings the baraita; Abaye rejects the proof."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three such lengths of time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "תרי תוך כדי דיבור"
+   },
+   "problem": "The Gemara says there are two such lengths (תרי), there are two names (שני שמות, line 6), and Rashi says two testimonies (שני עדיות). The topic says three throughout.",
+   "fix": "Read two in each place: two lengths of time, two names, two testimonies, two statements, two rulings."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara (continued from 73a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואם אמר תמורת"
+   },
+   "problem": "This ruling is part of the Mishnah quoted on this amud (the Gemara then discusses it). It is not the Gemara's own statement and is not continued from 73a.",
+   "fix": "Rabbi Yosei, in the Mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר אביי לא"
+   },
+   "problem": "The amud states no halachic ruling; Rava's rule is disputed by Abaye's rejection of the proof and the topic itself says the matter is not settled. A bottom line has been filled in.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "הכחשה תחילת הזמה היא"
+   },
+   "problem": "Nothing on the amud states or derives a rule that a doubt is treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that a second group told them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ואזמינהו שאמרו להם"
+   },
+   "problem": "The second group's words about being with them on that day are Rashi's explanation; the Gemara says only דאפכינהו ואזמינהו.",
+   "fix": "Rashi explains that a second group told them ..."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he is exempt to give him the value of his tooth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "וחייב ליתן לו"
+   },
+   "problem": "וחייב means he is liable, not exempt.",
+   "fix": "his tooth, and he is liable to give him the value of his tooth:"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "for if it is the start",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "דאי לאו תחילת"
+   },
+   "problem": "Rashi says 'for if it is not the start'; the 'not' is missing, which reverses the argument.",
+   "fix": "is the start of being found conspiring\" - for if it is not the start"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of being found conspiring, once their testimony was void",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "והוו ליה שני עדיות"
+   },
+   "problem": "The English of entry 1 belongs to entry 28; it does not translate this line (Are not like speech, two testimonies).",
+   "fix": "\"Are not like speech\" - and they are two testimonies, and because of one, the other was not contradicted,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and they are two testimonies, and because of one, the other was not contradicted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מאחר שבטלה עדותן"
+   },
+   "problem": "The English of entry 28 belongs to entry 1; this line says it is the start of being found conspiring, since their testimony was void.",
+   "fix": "of being found conspiring, once their testimony was void,"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ואזמינהו ממאי"
+   },
+   "problem": "ממאי continues Abaye's own statement (he asks how he knows and begins the answer), so labelling it the Gemara is loose.",
+   "fix": "Abaye",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Tosefta Makkot 1:3 citation and Temura 25b reference in the shown English (cannot be verified from the packet)"
+ ]
+}

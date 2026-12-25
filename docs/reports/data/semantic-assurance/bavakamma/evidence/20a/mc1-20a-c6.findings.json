@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-20a-c6",
+ "daf": "20a",
+ "pageReading": "Lines 1-5: a goat climbs to eat a turnip on a barrel and breaks it; Rava obligates full damage for both, since climbing is its way. 5-8: Ilfa, an animal in the public domain eating from another animal's back is liable, the back being like the victim's courtyard. 8-11: proposed support from a basket slung behind a man; rejected as a jumping animal, per Rava. 11-15: Rava's words were on Rabbi Oshaya (walking exempt, standing liable). 15-18: Rabbi Zeira asks about rolling food; case of a sheaf rolling from private to public. 18-24: Rabbi Chiyya's load partly inside; answered by the part inside and outside, or by a stalk of fodder. 24-33: 'ate a garment': Rav and Reish Lakish (two cows) apply to all; Shmuel and Rabbi Yochanan limit to fruit and vegetables. 33-35: Rabbi Yochanan can accept the two cows rule. 35-40: benefit: Rabbah stalks, Rava barley at a cheap price; baraita for each (Rabbi Shimon ben Yochai for Rabbah); wheat exempt. 41-47: Rav Chisda to Rami bar Chama: living in another's courtyard unknown to him; case narrowed to not for rent and a man who rents; cut off at 'or perhaps he can say'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רבא אמר דמי שעורים בזול"
+   },
+   "problem": "The measure 'the value of barley at a cheap price' and the baraita taught in its support belong to Rava, not Rabbi Shimon. The error runs through the whole topic and contradicts the summary and the shown English.",
+   "fix": "Replace 'Rabbi Shimon' with 'Rava' for this opinion and its baraita."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "רבי שמעון בן יוחי אמר"
+   },
+   "problem": "The sage in the first baraita is Rabbi Shimon ben Yochai, not 'Rava ben Yochai'.",
+   "fix": "Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "תניא כוותיה דרבה תניא כוותיה דרבא"
+   },
+   "problem": "The page brings a baraita for each side and states no ruling; the bottom line invents a halachic decision for Rava, and contradicts the topic's own resolution.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "added later practice (S2, beyond the page)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כי קאמר רבי חייא בפתילה"
+   },
+   "problem": "Nothing on the page says any of this became accepted practice; the topic ends with an explanation of Rabbi Chiyya's teaching and Rabbi Zeira's question undecided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "היכי דמי כגון דקיימא"
+   },
+   "problem": "The question 'what is the case' and its answer are the anonymous Gemara, not Rabbi Zeira, whose words are only the question about rolling.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the question is about the Mishnah's exemption in the public domain.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "הא דקתני מתניתין ברה\"ר פטורה אכולהו קאי"
+   },
+   "problem": "The Gemara only asks 'to which'; it is Rashi who says this refers to the Mishnah's exemption in the public domain.",
+   "fix": "Rashi explains that the question is about the Mishnah's exemption in the public domain."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "acts in an unusual way, such as this one that lay down in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "בתר אכילה אזלינן ופטורה"
+   },
+   "problem": "The English belongs to a different line; this line asks: to the public domain, what is the law, do we follow the eating and it is exempt, or follow the taking.",
+   "fix": "to the public domain. \"What is the law?\" - do we follow the eating, and it is exempt, or do we follow"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "do we follow the eating, and it is exempt, or do we follow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "כגון זו שרבצה"
+   },
+   "problem": "The English belongs to a different line; this line says: acts in an unusual way, such as this one that lay down in the public domain, and another came.",
+   "fix": "acts in an unusual way, such as this one that lay down in the public domain, and"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed negation",
+   "quote": "\"For an animal, it is its way\" - to lie down.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "בהמה לאו אורחה"
+   },
+   "problem": "The Hebrew says it is not an animal's way (to lie down); the English says the opposite.",
+   "fix": "\"For an animal, it is not its way\" - to lie down."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed polarity",
+   "quote": "it is obvious that he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     63
+    ],
+    "quote": "ופשיטא דפטור"
+   },
+   "problem": "Rashi says it is obvious that he is exempt.",
+   "fix": "it is obvious that he is exempt."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail",
+   "quote": "Rashi names the case that is left",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "זה לא נהנה וזה לא חסר"
+   },
+   "problem": "Calling it 'the case that is left' passes over the fourth combination (a courtyard for rent and a man who does not usually rent), which these lines do not discuss.",
+   "fix": "Rashi names this case: one benefits and the other does not lose.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Tosefta citations given in the shown English",
+  "Bava Batra 146b reference in Rashi"
+ ]
+}

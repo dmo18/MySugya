@@ -1,0 +1,141 @@
+{
+ "module": "bavakamma",
+ "daf": "10b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-10b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The Gemara finishes with the bundle. If the fire would not have gone without him, it is obvious. If it would have gone without him, what did he do? Rav Pappa then brings a baraita: five people sat on \"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (speaker-swap) at sugyot[0].argumentFlow[4].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (polarity-flip) at sugyot[1].learning.coreTension. The clean text there reads: \"Here too many did part and only the last one is liable, at least for Rabbi Yehudah ben Beteira.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (beyond-page) at sugyot[1].learning.takeaway.text. The clean text there reads: \"The case may follow the Rabbis against Rabbi. But it is not explained by the view of Rabbi Yehudah ben Beteira against the Rabbis.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah does not say \"I must pay its damage\" but \"payments of its damage\". This teaches what the Rabbis taught: the owners deal with the carcass. From where do we know this? Rabbi Ami learns it fr\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah does not say \"I must pay its damage\" but \"payments of its damage\". This teaches what the Rabbis taught: the owners deal with the carcass. From where do we know this? Rabbi Ami learns it fr\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (layer-swap) at sugyot[3].argumentFlow[3].text. The clean text there reads: \"Shall we say that the lost value of the carcass is a dispute of Tannaim? A baraita speaks of the verse \"If it is torn, he shall bring it as witness\", and it is cut off at the foot of the amud.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-polarity) at rashi[4].en. The clean text there reads: \"helped in causing its death, and it had to teach that the last one is liable: \"What\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-negation) at rashi[41].en. The clean text there reads: \"a case where without him it would not have broken at all,\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[58].en. The clean text there reads: \"for him what death took from its value: \"Payments of damage teaches\" etc. - from the word for completing, he completes it for the one harmed: \"The owners deal with the carcass\" - that is to say, they \"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[69].en. The clean text there reads: \"of death until the time of standing in court, it is the loss of the one harmed, and the one who did damage pays him what the damage is, more than the money that the carcass was worth at the time of de\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Sefaria adds a reason to כגון פפא בר אבא that the Hebrew does not state. It names a possible ground for his liability and is clearly outside the translated words; minor."
+   }
+  },
+  "mc1-10b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Mishnah does not say \"I must pay its damage\" but \"payments of its damage\". This teaches what the Rabbis taught: the owners deal with the carcass. From where do we know this? Rabbi Ami learns it fr\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (speaker-swap) at sugyot[2].argumentFlow[0].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The Gemara finishes with the bundle. If the fire would not have gone without him, it is obvious. If it would have gone without him, what did he do? Rav Pappa then brings a baraita: five people sat on \"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[1].learning.coreTension. The clean text there reads: \"Here too many did part and only the last one is liable, at least for Rabbi Yehudah ben Beteira.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (beyond-page) at sugyot[3].learning.ahaMoment. The clean text there reads: \"The question assumes that a person may pay with bran, so he could surely pay with a carcass.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-polarity) at rashi[4].en. The clean text there reads: \"helped in causing its death, and it had to teach that the last one is liable: \"What\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-negation) at rashi[5].en. The clean text there reads: \"did he do\" - and he is not liable at all: \"One who adds\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[63].en. The clean text there reads: \"is not common\" - that a person damages the animal of his fellow. Therefore the verse was not strict with him, to make him work at selling the carcass: \"A torn animal, which is by itself\" - that the wo\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[69].en. The clean text there reads: \"of death until the time of standing in court, it is the loss of the one harmed, and the one who did damage pays him what the damage is, more than the money that the carcass was worth at the time of de\"."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The two answers are alternatives, ואיבעית אימא בפלוגתא לא קמיירי, and the field joins them with 'And'. Both are given correctly and the steps show them as two answers; minor."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The memory line shortens ולא כרבנן לא מוקמינן. It points to the right side, the Rabbis as the majority; loose wording, minor."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "אלא is given as 'and' where 'only' is closer. The two facts, that he does most of it and that it was before, stay right; minor."
+   }
+  }
+ }
+}

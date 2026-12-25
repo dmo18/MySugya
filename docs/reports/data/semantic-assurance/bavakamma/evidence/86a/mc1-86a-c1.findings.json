@@ -1,0 +1,314 @@
+{
+ "reviewId": "mc1-86a-c1",
+ "daf": "86a",
+ "pageReading": "Lines 1-14: continuing the teaching from 85b, liable for all. What is the case without a bruise? Is it not a blow on the hand that will return (1-3)? Reply: he deafened him (3-4); but Rabbah said deafening is impossible without a bruise (4-7). He shaved him; but hair returns, so that is our question (7-8). He smeared him with nasha, which does not return (8-10), with pain, healing, loss of work and humiliation shown (10-14).\nLines 14-26: Rabbah's question was clear to Abaye and Rava in opposite ways. Hand that will return: Abaye, large and small loss of work; Rava, only day by day (16-19). Hand of a Hebrew slave: Abaye, large to the slave and small to the master; Rava, all to the slave, land is bought, the master has the produce (19-23). Lowered for himself only: all to him; lowered for the master: the dispute (23-26).\nLines 26-44: the Mishna on humiliation is Rabbi Shimon, not Rabbi Meir or Rabbi Yehuda. Rabbi Meir: all as free people who lost property. Rabbi Yehuda: great and small. Rabbi Shimon: rich as free people who lost property, poor as the least among them. Attempt to fit Rabbi Yehuda (taking from the blind, not giving to him) is rejected from the later clause; it is clear that it is Rabbi Shimon.\nLines 44-57: baraita: meant the small or the slave and humiliated the great or the free, pays by the one meant. Not Rabbi Meir, Rabbi Yehuda or Rabbi Shimon, whose exemption is derived like killing (47-53). Answers: Rabbi Yehuda, not paid to slaves but assessed by them (53-54); or Rabbi Meir, with actual adult and minor (54-55). Is a minor subject to humiliation? Yes, as Rav Pappa said; here too, cut off (56-57).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[9].label",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rather, it is clear that the Mishna is Rabbi Meir.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אלא מחוורתא מתניתין רבי שמעון היא"
+   },
+   "problem": "Rabbi Meir and Rabbi Shimon are exchanged through the whole topic. The Gemara identifies the Mishna as Rabbi Shimon (lines 28, 40, 44). Rabbi Meir views all as free people who lost their property (lines 29 to 31), and Rabbi Shimon separates rich from poor (lines 32 to 34). The topic also contradicts the page summary and its own source notes.",
+   "fix": "Exchange the two names back in every listed field: the Mishna is Rabbi Shimon; Rabbi Meir treats all alike; Rabbi Shimon views the rich as free people who lost their property and the poor as the least among them."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "שהן בני אברהם יצחק ויעקב דברי ר' מאיר"
+   },
+   "problem": "The view that all are viewed as free people who lost their property is Rabbi Meir's, in so many words.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "רבי שמעון אומר עשירים רואין אותן כאילו הם בני חורין"
+   },
+   "problem": "The view that separates rich from poor is Rabbi Shimon's.",
+   "fix": "Rabbi Shimon"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this means both poor and rich.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "וכולן. עניים ועשירים"
+   },
+   "problem": "The explanation that 'all of them' means poor and rich, and the reason that follows, are Rashi's (entries 30 to 35), not the Gemara's.",
+   "fix": "Rashi explains that this means both poor and rich."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, claim beyond the page",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אלא מחוורתא מתניתין רבי שמעון היא"
+   },
+   "problem": "The Gemara only identifies whose view the Mishna is. Nothing on the page says that the halacha follows it.",
+   "fix": "Delete 'The halacha follows this conclusion:' and keep only the Mishna's rule named as the Mishna's, with the Gemara's identification."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of the six payments of a person who injures another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "חייב בכולן. חמשה דברים"
+   },
+   "problem": "There are five payments, as Rashi says here and as topics 1 and 3 state.",
+   "fix": "Loss of work (shevet) is one of the five payments of a person who injures another."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "מאן תנא להא דתנו רבנן"
+   },
+   "problem": "The question who taught this baraita is asked by the Gemara about the baraita. The baraita's own words begin only afterwards.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "For killing he is not exempt unless he means that person",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "מה קטלא עד דמתכוון ליה"
+   },
+   "problem": "Reversed. The point is that a killer is not liable unless he means that person. The next sentence, 'For humiliation too he is not liable', requires the same.",
+   "fix": "For killing he is not liable unless he means that person"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "לעולם ר' יהודה וכי קאמר ר' יהודה אין לעבדים בושת למיתבא להו אבל למישם שיימינן בהו"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling. The Gemara leaves two answers side by side.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, translation belongs to another line",
+   "quote": "because of the strength of the substance.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "לאו כגון שהכהו כו'. דבאין סופו לחזור ליכא למימר דכל בלא"
+   },
+   "problem": "The English is that of entry 10. This line quotes 'Is it not that he struck him' and begins Rashi's proof about an injury that will not return.",
+   "fix": "\"Is it not that he struck him\", etc. - for if it will not return, this cannot be said, since every case without"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, translation belongs to another line",
+   "quote": "for if it will not return, this cannot be said, since every case without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "מחמת חוזק הסם: דבעי לאסויי"
+   },
+   "problem": "The English is that of entry 2. This line says that the pain is because of the strength of the substance, and opens the comment on needing to be healed.",
+   "fix": "because of the strength of the substance. \"That he needs to be healed\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English says the opposite",
+   "quote": "where it will return you make him exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הא בסופו לחזור מחייבת ליה"
+   },
+   "problem": "The Hebrew says 'you make him liable'. Rashi's point is that this case would show liability even where it will return.",
+   "fix": "where it will return you make him liable. \"Nasha\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negative dropped",
+   "quote": "for he too does treat as alike",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "דאיהו נמי לאו כי הדדי משוי להו"
+   },
+   "problem": "The Hebrew has a negative: Rabbi Shimon too does not treat them as alike. That is why the Mishna can be his.",
+   "fix": "it is\" - for he too does not treat as alike"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-086a-l29].en"
+   ],
+   "severity": "S2",
+   "rule": "P19, S2 wrong layer",
+   "quote": "These opinions are as we learned in a baraita",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-086a-l29",
+    "quote": "דִּתְנַן: וְכוּלָּן"
+   },
+   "problem": "The Hebrew opens the quotation with the formula for a Mishnah, and the added gloss calls it a baraita. The page alone cannot show which is right, so under P19 the line needs the outside check. The l34 gloss 'holds in the baraita' depends on the same answer.",
+   "fix": "Settle by the outside check. If the passage is in no Mishnah, the gloss stands; otherwise 'as we learned in a mishna'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 673,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Whether the passage quoted at line 29 stands in a Mishnah or only in a baraita: the page alone cannot show it (P19).",
+  "Rashi's cross references (87a, Sanhedrin 79, side b) were checked only against the printed reference, not at their source.",
+  "Hebrew letters against a scan of the printed page."
+ ]
+}

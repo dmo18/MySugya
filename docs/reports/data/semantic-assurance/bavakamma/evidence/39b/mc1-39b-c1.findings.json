@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-39b-c1",
+ "daf": "39b",
+ "pageReading": "Lines 1-3: the end of Rabbi Yochanan's reason from 39a (stewards would refrain), then Rabbi Yosei bar Chanina: payment is from the steward's best property and the orphans repay when grown. Lines 3-4: appointing a steward for a tam to collect from its body is a dispute of tannaim. Lines 4-13: baraita; owner became a deaf-mute, mentally incompetent or went overseas. Sumakhos (via Yehuda ben Nekosa): the ox stays betammuto until testimony before the owner; the Sages: stewards are appointed and testimony is before them. On recovery or return Sumakhos says it goes back to tam status, Rabbi Yosei says it keeps its status. Lines 14-22: betammuto cannot mean never mu'ad, because the latter clause says 'returned'; it means wholeness, nothing is taken, so Sumakhos appoints no steward for a tam and the Sages do. Lines 22-24: the latter clause turns on whether a change of custody changes the status. Lines 24-31: baraita, Rabbi Yaakov says half damage is paid; for a tam obvious, for a mu'ad all or nothing. Lines 31-38: Rava: a mu'ad with reduced guarding; Rabbi Yaakov holds like Rabbi Yehuda twice (tam side remains, reduced guarding is enough for a mu'ad) and like the Sages on a steward for a tam. Lines 38-42: Abaye objects from a baraita where Rabbi Yehuda holds liable and Rabbi Yaakov says half; Rabbah bar Ulla: Rabbi Yaakov explains Rabbi Yehuda. Lines 42-49: for Abaye, a mu'ad not guarded at all; they agree the tam side remains and differ on a steward for a tam, so Rabbi Yaakov requires only the mu'ad half. Lines 50-52: Rav Acha bar Abaye asks Ravina why Rava did not set the case as a tam. Line 53 is the catchword; the question is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "since he did guard it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שלא שמרהו"
+   },
+   "problem": "The negative is dropped. Rashi says the steward pays because he did NOT guard the ox properly (the comment ends \"properly\" on the next line).",
+   "fix": "since he did not guard it"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "like Rabbi Yehuda, who says at the end of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "פטר ליה מנזק שלם כלל כלל לא בעי"
+   },
+   "problem": "This English is not the translation of this line. The line says he is exempted from the full damage and quotes \"he does not need to pay at all\". Rabbi Yehuda is not mentioned here. The English belongs to Rashi line 31.",
+   "fix": "he exempts him from the full damage, [then] \"he does not need to pay"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "he exempts him from the full damage, [then]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לה כרבי יהודה דאמר בשילהי"
+   },
+   "problem": "This English is not the translation of this line. The line says Rabbi Yaakov holds like Rabbi Yehuda, who says at the end of the chapter. The English belongs to Rashi line 19.",
+   "fix": "like Rabbi Yehuda, who says at the end of"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "for on this he agrees with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "דבהך פליג עליה"
+   },
+   "problem": "Rashi says that on this point Rabbi Yaakov DISAGREES with Rabbi Yehuda, since he holds that a steward is not appointed for a tam.",
+   "fix": "for on this he disagrees with him"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אלמא אין מעמידין אפוטרופוס לתם לגבות מגופו"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a general rule of stringency. The Gemara only infers the views about a steward for a tam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[12].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that the ox left the steward and entered the custody of the owner.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שיצא מידי אפוטרופוס ונכנס לרשות בעלים"
+   },
+   "problem": "The Gemara says only that a change of custody is the issue between them. The description of the ox leaving the steward and entering the custody of the owner is Rashi.",
+   "fix": "Rashi explains that the ox left the steward and entered the custody of the owner."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "תנאי היא"
+   },
+   "problem": "The page rules on nothing here. It explains a dispute of tannaim, and the topic's own resolution says the Gemara does not decide the disputes, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "וסבר לה כרבנן דאמרי מעמידין אפוטרופוס לתם לגבות מגופו"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling. The lines only give Rava's explanation of Rabbi Yaakov.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רבא לעולם במועד"
+   },
+   "problem": "The answer that the case is a mu'ad with reduced guarding is introduced by \"Rava said\". The speaker is Rava, as the topic title and the other fields also say.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "where the three differ about appointing a steward for a tam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "ר' יעקב סבר לה כר' יהודה בחדא ופליג עליה בחדא"
+   },
+   "problem": "Only two Sages differ here, Rabbi Yaakov and Rabbi Yehuda.",
+   "fix": "where the two differ about appointing a steward for a tam"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "divided into three halves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "החצי מן העלייה והחצי מן גופו"
+   },
+   "problem": "The payment has two halves, the mu'ad half and the tam half. \"Three halves\" is false, and the same sentence goes on to say \"both halves\".",
+   "fix": "divided into two halves"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "Rabbi Yehuda holds him exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ר' יהודה מחייב"
+   },
+   "problem": "The baraita says that Rabbi Yehuda holds him LIABLE. \"Exempt\" reverses it and contradicts the rest of the topic.",
+   "fix": "Rabbi Yehuda holds him liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 514,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Rashi's reference to page 55b, which is not in the packet."
+ ]
+}

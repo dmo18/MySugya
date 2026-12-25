@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-24b-c2",
+ "daf": "24b",
+ "pageReading": "Lines 1-3: continuing from 24a, the Gemara objects that if testimony is to warn the man, the first witnesses can say they did not know others would come after three days. 3-8: Rav Ashi reports Rav Kahana's counter-difficulty against warning the ox (last witnesses came only for half damage). 8-12: answers: hinting; Rav Ashi: came in succession; Ravina: know owner not ox, and they tell him to guard the whole herd. 12-23: dilemma about inciting a fellow's dog; inciter exempt, owner? R. Zeira's proof from tam and children, answered by Abaye; proof from inciting dog or snake, answered that even the inciter is exempt. 24-34: Rava: inciting against himself exempt, since one who acts abnormally first; Rav Pappa cites Reish Lakish's two cows; Rava would rule liable in the walking-kicks-lying case. 34-45: Mishnah, R. Tarfon and Sages on damage in the injured party's property; dayo; R. Tarfon's reply 'I too' cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+   "quote": "Reish Lakish says that even if you conclude",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר רבא אם תמצי לומר"
+   },
+   "problem": "Rava and Reish Lakish are exchanged through the whole topic. Rava rules about inciting against himself and would rule liable for the walking cow; Rav Pappa cites Reish Lakish's two cows ruling to Rava. It also contradicts the page summary.",
+   "fix": "Swap the names: Rava states the first ruling and its reason, Rav Pappa tells Rava that Reish Lakish's two cows ruling agrees with him, and Rava answers that he would rule liable there while Reish Lakish exempts."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: bottom line derived from an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אנא בההיא חיובי מחייבנא"
+   },
+   "problem": "The page states no halakhic conclusion; it ends the exchange with a disagreement over the walking cow. The field also says one sage exempts and then says the opposite reasoning about the same case.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi's explanation credited to the Gemara",
+   "quote": "The Gemara states that the dog bit the inciter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "שיסהו הוא בעצמו פטור"
+   },
+   "problem": "The Gemara says only that if he incited it against himself there is exemption. That the dog bit the inciter is Rashi's explanation (entries 41 and 42).",
+   "fix": "Rashi explains that the dog bit the inciter, and the dog's owner is exempt."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "רב אשי אמר כשבאו רצופים"
+   },
+   "problem": "Nothing on the page or in its Rashi says anything about accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three difficulties come from opposite ends",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ולייעודי תורא מי ניחא"
+   },
+   "problem": "There are two difficulties (one against warning the man, one against making the ox mu'ad), as the same field goes on to show. Three is the number of answers.",
+   "fix": "The two difficulties come from opposite ends."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew",
+   "quote": "as you said: keren, with which the law was strict in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "לא נתכוונו אלא לעשותו מועד"
+   },
+   "problem": "The line says that therefore they intended only to make it mu'ad. The English shown belongs to a comment about keren (entry 51).",
+   "fix": "therefore they intended only to make it mu'ad,"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew",
+   "quote": "therefore they intended only to make it mu'ad",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "דקאמרת קרן שהחמיר עליה"
+   },
+   "problem": "The line is about keren, with which the law was strict in the public domain; the English shown belongs to entry 22.",
+   "fix": "that you said: keren, with which the law was strict in the public domain,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed: a 'not' dropped",
+   "quote": "\"and it does gore\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "דקתני ואינו נוגח לשוייה"
+   },
+   "problem": "The quoted words are ואינו נוגח, 'and it does not gore'.",
+   "fix": "it teaches, \"and it does not gore\", it teaches in order to make it a tam:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed: obligated for exempt",
+   "quote": "\"Where he is obligated\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "שהוא פטור. כדכתיב"
+   },
+   "problem": "The lemma is שהוא פטור, 'where he is exempt'.",
+   "fix": "\"Where he is exempt\" - as it is written, \"and it consumes in the field"
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-024b-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer in an added gloss",
+   "quote": "and nevertheless the mishna holds the owner liable",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-024b-l17",
+    "quote": "ותם שיהו התינוקות"
+   },
+   "problem": "The teaching discussed here is the baraita the same English names just before and after (quoted on 24a after תנו רבנן), not a mishna.",
+   "fix": "the baraita implies that the owner is liable",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "argues from the more stringent case to the stricter one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ומה במקום שהקל על"
+   },
+   "problem": "The phrase does not describe the a fortiori argument: it starts from the case where the law was lenient (shen and regel in the public domain).",
+   "fix": "Rabbi Tarfon argues a fortiori from how shen and regel are treated to keren."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The baraita and mishna sources beyond the lines in the packet (24a beyond the context lines, Sanhedrin 76b)."
+ ]
+}

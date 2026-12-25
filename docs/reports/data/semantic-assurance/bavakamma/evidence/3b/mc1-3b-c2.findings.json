@@ -1,0 +1,199 @@
+{
+ "reviewId": "mc1-3b-c2",
+ "daf": "3b",
+ "pageReading": "Lines 1-7: if the objects were not made ownerless, for Shmuel (all from his pit) they are pit, for Rav (all from his ox) they are ox; they share the pit's features, so a subcategory of pit is like pit and Rav Pappa meant mav'eh. Lines 7-16: for Shmuel mav'eh is tooth, already settled; for Rav it is a person; awake/asleep fails (Mishnah: a person is always mu'ad); spit and mucus are his own force in flight and pit at rest; so mav'eh's subcategory is like it and Rav Pappa meant fire. Lines 16-23: stone, knife, load blown off a roof that damage in flight are fire, sharing its features; so he meant the foot. Lines 23-31: foot was settled, but he meant half damage for pebbles (tradition), named foot because paid from aliyah; Rava asked about that, but it was clear to Rav Pappa; for Rava, to exempt in the public domain. Lines 31-47: what is mav'eh: Rav a person (Isaiah), Shmuel the tooth (Obadiah, Rav Yosef); the word forms niv'eh/bo'eh; the verses fit neither; Rav: 'ox' covers all of the ox; Shmuel per Rav Yehuda: ox for horn, mav'eh for tooth; horn has no pleasure unlike tooth; line 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "for Rav Pappa, who learns all of these from the pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אי לשמואל דאמר כולם"
+   },
+   "problem": "Rav Pappa and Shmuel are exchanged through the topic: it is Shmuel who learns all of these from the pit, and the sage whose statement is moved on to a subcategory of mav'eh is Rav Pappa (lines 6-7, וכי קאמר רב פפא אתולדה דמבעה).",
+   "fix": "Say Shmuel for the pit opinion (beside Rav for the ox), and Rav Pappa for 'spoke about a subcategory of mav'eh'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אלא תולדה דבור כבור"
+   },
+   "problem": "The topic's lines state no halachic ruling; the write-up derives one and says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "תולדה דאש כאש וכי קאמר"
+   },
+   "problem": "Neither the page nor its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that in the second, if the damage is more than the animal is worth, he pays it from his house.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "שאם הזיקה יותר ממה שהיא שוה"
+   },
+   "problem": "This is Rashi's explanation; the Gemara says only לשלם מן העלייה (lines 25-26) and nothing about damage above the animal's value or paying from his house.",
+   "fix": "Rashi states that in the second, if the damage is more than the animal is worth, he pays it from his house."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different meanings of similar words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "מי קתני בועה"
+   },
+   "problem": "Only two meanings are in play, asking (תבעיון) and being uncovered (נבעו), and the sentence itself lists only two.",
+   "fix": "Rav and Shmuel use two different meanings of similar words: asking for something, and being uncovered."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity (P7)",
+   "quote": "even though he did make it ownerless",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ואע\"ג דלא הפקיר היינו בור"
+   },
+   "problem": "Rashi says even though he did not make it ownerless; the English drops the 'not'.",
+   "fix": "28b), that every hazard is a pit, and even though he did not make it ownerless, this is the pit: \"And according to Rav,"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "like the horn, where the one who did damage pays only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "היינו כיחו וניעו"
+   },
+   "problem": "The English of Rashi lines 18 and 48 is exchanged: line 18 is about kicho and ni'o, and line 48 is about the horn paying only from its body.",
+   "fix": "rashi[18]: is his spit and his mucus. \"Kicho\" is the spit of the mouth, ; rashi[48]: like the horn, where the one who did damage pays only"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity (P7)",
+   "quote": "To liable it in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "לפוטרו ברה\"ר"
+   },
+   "problem": "לפוטרו means to exempt it; the English says the opposite.",
+   "fix": "\"To exempt it in the public domain\" - like the foot, for the foot is not"
+  },
+  {
+   "id": "F9",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-003b-l29].en"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "S3 gloss that does not fit the Hebrew",
+   "quote": "both in terms of the extent of one’s liability and in terms of the manner of payment",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-003b-l29",
+    "quote": "לְרָבָא דְּמִבַּעְיָא"
+   },
+   "problem": "For Rava the manner of payment is exactly what is in doubt, so the added gloss cannot say that it differs from Trampling.",
+   "fix": "when its legal status is different in terms of the extent of one's liability"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Mishnah location (26a) and verse references were checked from memory only, not from outside sources.",
+  "Hebrew letters against a printed Vilna scan."
+ ]
+}

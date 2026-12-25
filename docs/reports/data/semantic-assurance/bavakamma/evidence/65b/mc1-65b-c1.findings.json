@@ -1,0 +1,332 @@
+{
+ "reviewId": "mc1-65b-c1",
+ "daf": "65b",
+ "pageReading": "Lines 1-5: end of the baraita begun on 65a. The Sages: only money paid as the principal adds a fifth. Rabbi Shimon ben Yochai: no fifth and no guilt offering where there is kefel. Lines 5-12: the Gemara takes up Rabbi Yaakov's words, his fifth counts in his kefel. Four and four does not work (kefel four, fifth a zuz), so it was four and then a zuz, which shows that the principal goes by the theft and kefel and fourfold or fivefold by the trial, like Rav. Lines 13-18: Rava rejects the proof: four and four, with four oaths and an admission, since the Torah included many fifths for one principal. Lines 18-29: for the Sages he still brings a guilt offering. The Sages: \"et\" divides. Rabbi Shimon ben Yochai: the vav joins, and \"et\" was needed to separate the money of the Most High (Rashi: guilt offering) from ordinary money (Rashi: the fifth). No decision. Lines 30-32: Rabbi Il'a: a stolen lamb that became a ram is acquired by change, so he slaughters his own (Rashi: exempt from fourfold or fivefold, pays principal and kefel). Lines 32-38: Rabbi Chanina objects from a teaching that he pays like when he stole. Rabbi Il'a: then let him pay like now. Rabbi Chanina: the thief says, did I steal an ox from you. Each prays to be saved from the other's view. Lines 38-41: Rabbi Zeira: acquire by change of name. Rava: a day-old ox and ram already carry the name, from two verses. Lines 42-43: still difficult; Rav Sheshet: the teaching is Beit Shammai's, a change does not acquire. Lines 43-46: baraita on an etnan of wheat, olives, grapes that were changed; one teaching prohibits, one permits; Rav Yosef cites Guryon of Asporak: Beit Shammai prohibit, Beit Hillel permit. \"Also\" includes the changes; \"them\" and not their changes. The reply of Beit Shammai is cut off. Line 47 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ר\"ש בן יוחאי אומר"
+   },
+   "problem": "The one who says that neither a fifth nor a guilt offering is paid is Rabbi Shimon ben Yochai, not a \"Rava ben Yochai\".",
+   "fix": "Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "אמר רבא לעולם דמעיקרא שויא ארבעה"
+   },
+   "problem": "The answer of four oaths and many fifths is given by Rava. The topic credits it to Rabbi Shimon everywhere, and so also contradicts the page summary, which names Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Sages, in a baraita (continued from 65a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "קתני מיהת חומשו עולה לו בכפילו דברי רבי יעקב"
+   },
+   "problem": "This step is the Gemara quoting Rabbi Yaakov's opinion in the baraita. The Sages are the ones who disagree with him.",
+   "fix": "Gemara, quoting Rabbi Yaakov in the baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "הא מני ב\"ש היא דאמרי שינוי במקומו עומדת"
+   },
+   "problem": "Nothing on the page speaks of later practice or says that this view was accepted. Rav Sheshet only assigns the teaching to Beit Shammai.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "הא מני ב\"ש היא דאמרי שינוי במקומו עומדת ולא קני"
+   },
+   "problem": "The page states no halacha here. The field presents two opposed views as one decided ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is liable from the fourfold or fivefold payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ופטור מד' וה'"
+   },
+   "problem": "Rashi says that he is exempt from the fourfold or fivefold payment. The text says liable, the opposite.",
+   "fix": "he is exempt from the fourfold or fivefold payment"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "brings the Mishnah \"and the rams of your flock I did not eat\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "דכתיב ואילי צאנך לא אכלתי"
+   },
+   "problem": "Rava brings a verse, introduced by \"as it is written\" (Genesis 31:38), not a Mishnah.",
+   "fix": "brings the verse \"and the rams of your flock I did not eat\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "ב\"ש אוסרין ובית הלל מתירין"
+   },
+   "problem": "Guryon of Asporak names two sides, Beit Shammai and Beit Hillel, not three.",
+   "fix": "two sides"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "תני חדא אסור ותני חדא מותר"
+   },
+   "problem": "The Gemara cites two teachings here, one that prohibits and one that permits.",
+   "fix": "Gemara, citing two teachings"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three words side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "גם לרבות שינוייהם ובית הלל הם ולא שינוייהם"
+   },
+   "problem": "There are two words, \"also\" and \"them\", and the item itself lists only two.",
+   "fix": "The two words side by side"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "פטור ור\"ש אשם קאתי לאסופי"
+   },
+   "problem": "The Hebrew says exempt: where there is kefel no fifth is owed, even if the two are not equal. The English says the opposite.",
+   "fix": "he is exempt. And Rabbi Shimon comes to add the guilt offering"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "and it does count for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ולא סליק ליה"
+   },
+   "problem": "The negative is dropped. Rashi says that it does not count for him, since the two are not equal.",
+   "fix": "and it does not count for him"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "the fifth, for it is not proper to join them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "זוזא. דחומש בתר קרנא שיימינן"
+   },
+   "problem": "This is the English of Rashi line 19. Line 9 says that the fifth is assessed according to the principal.",
+   "fix": "is a zuz\" - for we assess the fifth according to the principal,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "for we assess the fifth according to the principal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "חומש דלאו אורח ארעא לערובינהו"
+   },
+   "problem": "This is the English of Rashi line 9. Line 19 says that the money of an ordinary person is the fifth, for it is not proper to join them.",
+   "fix": "the fifth, for it is not proper to join them"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-065b-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker the Hebrew does not name",
+   "quote": "Rabbi Ḥanina explains: <b>In any event,</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-065b-l05",
+    "quote": "קָתָנֵי מִיהַת"
+   },
+   "problem": "The Hebrew of the segment names no speaker. The gloss gives the argument to Rabbi Chanina, while the write-up gives it to the Gemara. He did teach the baraita as support for Rav on 65a, so this is not contradicted.",
+   "fix": "The Gemara explains: In any event,",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-065b-l43].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, actor",
+   "quote": "<b>and</b> she <b>made</b> the wheat into <b>flour;</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-065b-l43",
+    "quote": "חִיטִּין וַעֲשָׂאָן סוֹלֶת"
+   },
+   "problem": "The verb is masculine singular in form, and the Hebrew does not say that the woman made the change. The added \"she\" names an actor the text does not. The point of the baraita is not affected.",
+   "fix": "and the wheat was made into fine flour",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 532,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page",
+  "Verse citations were checked from memory, since no Bible text is in the packet",
+  "The content of 65a beyond the context lines"
+ ]
+}

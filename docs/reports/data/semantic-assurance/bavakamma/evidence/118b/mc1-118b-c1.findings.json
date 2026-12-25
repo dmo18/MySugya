@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-118b-c1",
+ "daf": "118b",
+ "pageReading": "Lines 1-8: continuing Rava's question from 118a, Rav Chisda's reason is that the thief taught the lamb to step outside. Two difficulties: Rava elsewhere holds the lifter liable when the owner shouted, he threw the lamb down and the owner does not know if it came back (2-5); answered, where the owner did not count (5-6). Rav elsewhere says that return to a flock in the wilderness is enough (6-7); Rav Chanan bar Abba: Rav concedes about a spotted lamb (7-8).\nLines 8-17: is this a dispute of tannaim? Rabbi Yishmael: return to the place he stole from; Rabbi Akiva: the owner's knowledge is needed (9-11). First thought: a sela with knowledge, like Rav and Shmuel (11-14). No: a lamb without knowledge, like Rav Chisda and Rabbi Yochanan (14). Rav Zevid in Rava's name: from the owner's domain all agree with Rav Chisda; they dispute a guardian who stole from his own domain, whether his guarding has ended (14-17). Not decided.\nLines 17-26: is 'counting exempts' a dispute of tannaim? Two baraitot on one who slipped robbed money into a reckoning: fulfilled, not fulfilled (17-19). First thought: they dispute counting (19-21). Answer: they dispute Rabbi Yitzchak's statement (21-23); or purse against hand (23-24); or other zuz in the purse against none (24-26).\nLines 26-29: Mishnah. Not wool, milk and kids from shepherds, nor wood and fruit from fruit guards; permitted: wool goods from women in Judea, linen in the Galilee, calves in the Sharon; if they said to hide it, forbidden; eggs and chickens from any place.\nLines 29-34: baraita on shepherds: goats, kids, fleeces, torn wool no, sewn items yes; milk and cheese in the wilderness only; four or five sheep or fleeces yes, two no. Rabbi Yehuda: home animals yes, wilderness animals no; the rule is whether the owner notices.\nLines 34-37: the Gemara asks why five after four; Rav Chisda: four out of five, or four from a small flock and five from a large one. Lines 37-39: three is contradictory; healthy against lean sheep. Lines 39-45: does Rabbi Yehuda refer to the first part, stricter, or the last, more lenient? Lines 45-46: a baraita of Rabbi Yehuda is brought, with four or five in every place. Line 47 is the catchword; the question is open at the foot of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הואיל ואנקטה נגרי ברייתא"
+   },
+   "problem": "The lines give only the reason for Rav Chisda's view. No line rules that the halacha follows him, and Rav, Shmuel and Rabbi Yochanan disagree with him. The field also holds a conceptual takeaway and a Rashi, not a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Rava holds a person exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "חייב באחריותו"
+   },
+   "problem": "Rava says the person who lifted the lamb is liable for it. The question says exempt, which also contradicts step 2 and the resolution.",
+   "fix": "Rava holds a person liable for a lamb that the owner saw him lift and throw down."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three difficulties are answered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     6
+    ],
+    "quote": "ומי אמר רב"
+   },
+   "problem": "The topic raises two difficulties, one from Rava (ומי אמר רבא הכי, line 2) and one from Rav (ומי אמר רב הכי, line 6). The page summary says two and this field itself lists only two answers.",
+   "fix": "The two difficulties are answered."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ור' ישמעאל סבר לא כלתה לו שמירתו"
+   },
+   "problem": "Nothing on the page speaks of later practice or decides between the two tannaim. The statement ends with the two opinions.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "one Mishnah says that he has fulfilled his obligation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "דתניא הגוזל את חבירו והבליע לו בחשבון תני חדא יצא"
+   },
+   "problem": "The source is introduced with דתניא and is a baraita, not a Mishnah. The same field later says \"the two baraitot\", as do step 2 and the summary.",
+   "fix": "one baraita says that he has fulfilled his obligation and another says that he has not"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[10].label",
+    "sugyot[4].argumentFlow[10].text",
+    "sugyot[4].argumentFlow[13].text",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ר\"י אומר בייתות לוקחין מהן"
+   },
+   "problem": "The distinction between home animals and wilderness animals, the question which part it refers to, and the closing baraita are all Rabbi Yehuda's (pointed text: רבי יהודה אומר). The write-up credits them to Rav Chisda. It also contradicts the page summary, which names Rabbi Yehuda.",
+   "fix": "Rabbi Yehuda in every one of these places."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[6].speaker",
+    "sugyot[4].argumentFlow[7].speaker",
+    "sugyot[4].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "א\"ר חסדא ארבעה מתוך חמשה ואיכא דאמרי א\"ר חסדא"
+   },
+   "problem": "The answer why five is mentioned, in both versions (four out of five; four from a small flock and five from a large one), is Rav Chisda's, not Rabbi Yehuda's.",
+   "fix": "Rav Chisda (step 7); Rav Chisda, in another version (step 8); \"Some say that Rav Chisda said\"; \"Rav Chisda's answer is given in two versions\"."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אמר מר לוקחין מהן"
+   },
+   "problem": "The question \"now that we may buy four, is five necessary?\" is the Gemara's Aramaic question about the quoted baraita (אמר מר ... השתא יש לומר), not words of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling (P7)",
+   "quote": "it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     65
+    ],
+    "quote": "ומוכר מהן ארבע מותר"
+   },
+   "problem": "Rashi says מותר ליקח, it is permitted to buy the four, because he would not steal so much from a small number. The English says the opposite, and contradicts step 7.",
+   "fix": "if he had only five sheep in the flock and he sells four of them, it is permitted"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "by little. \"Sewn items\" - sewn garments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "זוזי אחריני בכיסיה. ולא ידע כמה"
+   },
+   "problem": "The English belongs to Rashi line 62 (torn wool, sewn garments, milk and cheese). This line says \"other zuz in his purse\" - and he does not know how many.",
+   "fix": "other zuz in his purse\" - and he does not know how many."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "other zuz in his purse\" - and he does not know how many.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "בגדים תפורים דאי נמי גנבו קננהו בשינוי"
+   },
+   "problem": "The English belongs to Rashi line 52. This line explains wool torn off little by little, sewn garments acquired by the change, and milk and cheese in the wilderness.",
+   "fix": "by little. \"Sewn items\" - sewn garments; for even if they stole them, they acquired them by the change. \"Milk and cheese in the wilderness\" - for owners do not usually go there to take them, and the shepherd takes them. \"But"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 122,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The Tosefta reference (11:9) in the English of segment l29, because no outside source may be opened.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

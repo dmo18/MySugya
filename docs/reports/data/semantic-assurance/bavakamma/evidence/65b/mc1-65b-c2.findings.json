@@ -1,0 +1,215 @@
+{
+ "reviewId": "mc1-65b-c2",
+ "daf": "65b",
+ "pageReading": "Lines 1-5: end of the baraita from 65a: the Sages read berosho vachamishitav (a fifth only on money paid as principal); Rabbi Shimon ben Yochai: no fifth or guilt offering where there is kefel. 5-12: the Gemara examines Rabbi Yaakov's 'his fifth counts in his kefel': 4 then 4 gives kefel 4 and fifth 1, so it must be 4 then 1, hence principal as when stolen and kefel as at trial. 13-18: Rava: 4 and 4, he swore four times and admitted; many fifths on one principal. 18-29: the Sages require a guilt offering; et divides (Sages) or ve'et joins (R. Shimon); why write either; et separates Heaven's money from a person's, so the vav joins. 30-32: R. Ila: lamb to ram or calf to ox is a change that acquires. 32-38: R. Chanina objects from a baraita; exchange about paying as when stolen or as now. 38-41: R. Zeira: change of name; Rava: a day-old ox or ram already has that name. 42-43: still difficult; Rav Sheshet: it is Beit Shammai, change does not acquire. 43-47: baraita on an etnan that was changed; Rav Yosef citing Guryon: Beit Shammai forbid, Beit Hillel permit; their derivations from gam and hem; cut off at 'And Beit Shammai: that'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[10].speaker",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet suggests that the thief acquire them by a change of name",
+   "problem": "Rabbi Zeira and Rav Sheshet are exchanged through this topic. Line 38 has Rabbi Zeira raising the change of name, and line 42 (א\"ר ששת הא מני ב\"ש) has Rav Sheshet assigning the teaching to Beit Shammai.",
+   "fix": "Rabbi Zeira raises the change of name (step 7); Rav Sheshet says the teaching is Beit Shammai's (step 11, whats, resolution, takeaway).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "מתקיף לה רבי זירא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page speaks of doubt or stringency; Rava only proves that a day-old ram is called a ram.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "בן יומו קרוי איל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / obligated)",
+   "quote": "Rashi explains that the thief is obligated from the fourfold or fivefold payment",
+   "problem": "Rashi says he is exempt from the fourfold or fivefold payment.",
+   "fix": "Rashi explains that the thief is exempt from the fourfold or fivefold payment but pays the principal and kefel.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ופטור מד' וה'"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "he is liable.",
+   "problem": "The Hebrew word is פטור, exempt, not liable.",
+   "fix": "he is exempt. And Rabbi Shimon comes to add the guilt offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "פטור ור\"ש"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: helper English exchanged between two lines",
+   "quote": "would say to you\" - if it wanted to join them, let it",
+   "problem": "The English of Rashi lines 6 and 16 is exchanged: line 6 says 'to the exemption. The kefel is four and the fifth is a zuz', line 16 says 'would say to you. If it wanted to join them, let it'.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "כפילא ד' וחומשא זוזא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity (dropped negative)",
+   "quote": "although it changed, it has left the possession",
+   "problem": "Rashi says it has NOT left the owner's possession.",
+   "fix": "although it changed, it has not left the possession",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "לא נפיק מרשות"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara asks what makes the three different",
+   "problem": "The question compares two things, the fifth and the guilt offering; likewise ve'et has two parts, the vav and et, not three.",
+   "fix": "what makes the two different; the word ve'et with its two parts marked",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מאי שנא חומש דלא משלם"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Rava reads",
+   "problem": "These lines give Rava's explanation of the baraita and state no halachic ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "התורה ריבתה חמישיות הרבה בקרן אחת"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara then finds a word in the Mishnah for each.",
+   "problem": "The words 'also' and 'them' are from the verse (Deuteronomy 23:19), introduced by דכתיב, not from a Mishnah.",
+   "fix": "The Gemara then finds a word in the verse for each.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "דכתיב גם לרבות שינוייהם"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-065b-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn: speaker the Hebrew does not name",
+   "quote": "Rabbi Ḥanina explains:",
+   "problem": "The Hebrew names no speaker here; the analysis is the Gemara's (Rabbi Chanina only taught the baraita, on 65a).",
+   "fix": "The Gemara explains:",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-065b-l05",
+    "quote": "קָתָנֵי מִיהַת"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The printed Hebrew letters against a Vilna scan",
+  "Verse wording beyond what is quoted on the page"
+ ]
+}

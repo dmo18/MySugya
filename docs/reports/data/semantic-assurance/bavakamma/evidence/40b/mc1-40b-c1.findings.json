@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-40b-c1",
+ "daf": "40b",
+ "pageReading": "Lines 1-3: continuing from 40a, the Gemara says for the borrower: were it a tam I would have admitted and been exempt; even if half damages are monetary, I would have smuggled it to the marsh. Lines 3-4: the court seized it first. Lines 4-8: why then does the owner pay half? He can say you let it be seized by one I cannot litigate with; the borrower replies they would have taken it from you. Lines 9-11: the owner would have hidden it; reply: in the end they would be paid from the best property. Lines 11-14: if he has no property, the borrower says I am obligated to the other as to you, from Rabbi Natan. Lines 14-17: Rabbi Natan's baraita (maneh; ve-natan la-asher asham lo). Lines 18-19: last clause of the baraita: became mu'ad with the borrower and returned, owner pays half, borrower exempt. Lines 19-20: last clause custody changes, first clause it does not. Lines 20-21: Rabbi Yochanan: two teachers. Lines 21-24: Rabbah: it does not change in either; owner says you have no power to make my ox mu'ad. Lines 25-27: Rav Pappa: it changes in both; wherever it goes its owner's name is on it. Lines 27-31: stadium ox not liable to death; for the altar Rav says fit (forced), Shmuel says unfit (transgression done with it). Lines 31-33: objection from a baraita with four exclusions. Lines 33-37: Rabbi Shimon: why rove'a and noge'ach are both stated; force like will for rove'a and not for noge'ach; kofer paid for noge'ach and not for rove'a. Lines 37-38: is it not for an offering? No, for death. Lines 38-40: this is reasonable, since for an offering neither force nor will is written. The Rav and Shmuel dispute is not decided. Lines 40-43: the kofer statement: if it killed her, horn or act is the same; if not, there is no kofer because it did not kill. Line 43: Abaye: it did not kill her, she was brought to court and put to death; mahu detema, cut off. Line 44: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Natan, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ואפילו למ\"ד"
+   },
+   "problem": "Lines 1 to 3 are the Gemara's own continued objection. Rabbi Natan is first quoted on line 15, on a different matter.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: general rule added",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "דכל מקום שהולך שם בעליו עליו"
+   },
+   "problem": "Nothing in lines 18 to 27 speaks of a doubt or of a stringency rule, or makes this the source of one.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, reversed term",
+   "quote": "the borrower is liable from everything",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ושואל פטור מכלום"
+   },
+   "problem": "The baraita says the borrower is exempt from everything. The step says liable, and also contradicts its own source note and the topic overview.",
+   "fix": "the borrower is exempt from everything"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ושמואל אמר פסול"
+   },
+   "problem": "The one who disagrees with Rav and says the stadium ox is unfit, because a transgression was committed with it, is Shmuel. This topic names Rabbi Shimon throughout. The page summary and the shown English have Shmuel.",
+   "fix": "Shmuel in place of Rabbi Shimon as Rav's opponent"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רבי שמעון אם נאמר רובע למה נאמר"
+   },
+   "problem": "The teaching in the baraita on why both animals are stated, and on force and will and kofer, is said by Rabbi Shimon. This topic gives it to Shmuel, the amora of the dispute. Topic 4 and the summary have Rabbi Shimon.",
+   "fix": "Rabbi Shimon in place of Shmuel for the baraita's teaching"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah excludes a goring animal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "מיתיבי מן הבהמה"
+   },
+   "problem": "The exclusion of the goring animal from the altar is in the baraita raised with מיתיבי, not in the Mishnah. The Mishnah quoted here only says that a stadium ox is not liable to death. The same topic elsewhere says \"The baraita excludes a goring animal\".",
+   "fix": "The baraita excludes a goring animal"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The five phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "ומן הצאן להוציא את הנוגח"
+   },
+   "problem": "The baraita expounds four phrases: from the animals, from the herd, from the flock, and from the flock. The item itself lists four.",
+   "fix": "The four phrases"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מהו דתימא"
+   },
+   "problem": "The page states no halachic ruling, and Abaye's sentence is cut off, as the topic's own resolution says. The bottom line must be empty.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "I would have admitted and been liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "הוה מודינא ומפטרינא"
+   },
+   "problem": "ומפטרינא means \"and been exempt\". The line's own ending says that one who admits to a fine is exempt.",
+   "fix": "I would have admitted and been exempt"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "to be offered to an idol. \"The one that gores\" - that killed the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "כלומר חד תנא הוא ולתנא דרישא"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 19; the two lines are exchanged.",
+   "fix": "that is to say, it is one Tanna, and the Tanna of the first clause"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "that is to say, it is one Tanna, and the Tanna of the first clause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "להקריב לע\"ז: הנוגח. שהמית את"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 7; the two lines are exchanged.",
+   "fix": "to be offered to an idol. \"The one that gores\" - that killed the"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, dropped negative (P7)",
+   "quote": "so that it was stoned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "שלא נסקל דפסול"
+   },
+   "problem": "Rashi says the animal was not stoned, because there was only one witness or the owner's admission. The English drops the \"not\".",
+   "fix": "so that it was not stoned"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-040b-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss that fits loosely",
+   "quote": "the ox reverts to its status of innocuousness",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-040b-l21",
+    "quote": "רְשׁוּת אֵינָהּ מְשַׁנָּה"
+   },
+   "problem": "The added gloss says the ox goes back to its earlier status in the last clause, while Rabbah has just said that custody does not change the status. His reason is that the borrower had no power to make the ox a mu'ad for the owner at all.",
+   "fix": "the owner pays only half the cost of the damage",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 491,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The wording of the Mishnah and of the first clause of the baraita beyond what this page and the 40a context lines show."
+ ]
+}

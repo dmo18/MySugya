@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-105a-c1",
+ "daf": "105a",
+ "pageReading": "Lines 1-4: the answer from 104b ends, he stood trial; objection, then even the fifth should be paid; Rav Huna son of Rav Yehoshua: no fifth for denying a lien on land. Rashi rejects the standing trial answer and reads \"if so, the fifth too\". Lines 4-8: Rava: the father's sack was deposited with others; principal paid since it exists, no fifth since he swore truthfully. Lines 8-14: mishnah lemma, Rav Pappa in two versions on whether one must go after the owner in case the price rises. Lines 15-23: Rava, three bundles fallen in price, the third must be returned; support from chametz after Pesach. Lines 23-29: Rava asks about two bundles worth one peruta and resolves: no stolen item, and no mitzvah of returning. Lines 30-41: Rava quotes the nazir who left two hairs, asks about one shaved and one fallen; Rav Acha of Difti questions this to Ravina, who answers that one fell first; Rava resolves: no hair, and no mitzvah of shaving. Lines 41-51: Rava quotes the barrel sealed by sediment and asks about closing half; Rav Yeimar to Rav Ashi brings the mishnah of the vine branch; the Gemara rejects the comparison, and the question stays open. Lines 51-53: Rava quotes chametz after Pesach and begins a question; the catchword ends the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רבא אמר הכא במאי עסקינן"
+   },
+   "problem": "The lines give two competing explanations and state no halachic conclusion. The topic resolution itself says the Gemara does not choose between them, so no bottom line may be given.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three answers describe different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "רבא אמר"
+   },
+   "problem": "Two explanations stand here, Rav Huna son of Rav Yehoshua and Rava. The sentence goes on to describe only two, and the resolution on the same screen says two.",
+   "fix": "The two answers describe different cases."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one is not exempt for an oath sworn in error alone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ואין חייבין על שגגתה גרידתא"
+   },
+   "problem": "Rashi quotes that they are NOT LIABLE for an oath sworn in error alone. \"Not exempt\" says the opposite and undoes the reason for not paying the fifth.",
+   "fix": "Rashi adds that one is not liable for an oath sworn in error alone."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: and reach the value of a peruta",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ותעמוד על הפרוטה"
+   },
+   "problem": "The Gemara says only that it may go up in price. The words about standing at a peruta are Rashi, not the Gemara.",
+   "fix": "Rashi adds: and reach the value of a peruta."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava of Difti",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "בעי רבא גילח אחת ונשרה אחת מהו אמר ליה רב אחא מדיפתי לרבינא"
+   },
+   "problem": "Rava and Rav Acha are exchanged through the whole topic. Rava quotes the rule, raises the question and resolves it; Rav Acha of Difti is the one who is surprised and speaks to Ravina.",
+   "fix": "Put Rava wherever the topic has \"Rav Acha\", and \"Rav Acha of Difti\" wherever it has \"Rava of Difti\"."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "בעי רבא אגף חציה מהו"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling, and the question is left without an answer here, so there is no view to rule by.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yeimar, to Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "אמרי הכי השתא התם אי לא מרח לא קאי"
+   },
+   "problem": "The rejection is introduced by \"they say\" and answers Rav Yeimar. Naming him makes him reject his own proposal.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "now it is not worth a peruta, since at the time of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "והא נשבע הוא ואביו קתני מכלל דבב\"ד הוה"
+   },
+   "problem": "The English belongs to another line (33). This Hebrew line says that the text teaches \"he and his father swore\", so it was in court, and gives the reading Rashi has.",
+   "fix": "and yet it teaches \"he and his father swore\", from which it follows that it was in court. Therefore we do not read it, and this is what we read:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and yet it teaches \"he and his father swore\", from which it follows that it was in court",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "דהשתא לא שויא פרוטה כיון דבשעת"
+   },
+   "problem": "The English belongs to another line (4). This Hebrew line speaks of the bundle, which is not worth a peruta now.",
+   "fix": "now it is not worth a peruta, since at the time of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "let the son be exempt for the fifth on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ולחייב הבן חומש על שבועת עצמו"
+   },
+   "problem": "The Hebrew asks why the son should not be made LIABLE for the fifth on his own oath. \"Exempt\" reverses the difficulty.",
+   "fix": "and as for your difficulty, \"let the son be liable for the fifth on"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "and do say that he swore falsely",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ולא תימא בשיקרא אשתבע"
+   },
+   "problem": "Rashi says NOT to say that he swore falsely. The English drops the negative and contradicts the line before it, that he swore truthfully.",
+   "fix": "(and do not say that he swore falsely, as you thought"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 557,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Outside citations (Shevuot 42b and 36b, Kelim 10:6, Bava Kamma 96b) were not looked up, since only the packet may be opened."
+ ]
+}

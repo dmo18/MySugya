@@ -1,0 +1,148 @@
+{
+ "module": "bavakamma",
+ "daf": "12b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-12b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[0].finalRuling; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].prerequisiteKnowledge[0]; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].display.whats; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[1].learning.takeaway.text; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].argumentFlow[1].text; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].display.whats; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[4].text; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[2].speaker; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[28].en; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[40].en; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[43].en; the clean text there does not carry it."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[48].en; the clean text there does not carry it."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (הַמְקַדֵּשׁ בְּחֶלְקוֹ): The Hebrew names no priest. Rashi entries 28 to 30 explain the answer about these portions as covering both priests (breast and thigh) and owners (the rest of the meat), so limiting the case to a priest is narrower than Rashi. Logged as a minor point; it does not change what a learner takes from the page.",
+    "ownerLayer": true
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (לְרַבּוֹת קֳדָשִׁים קַלִּים): Rashi entries 16 to 20 explain the case as an oath over a deposit that the keeper denies, not a theft. The later words of the segment ('denies having in his possession') fit Rashi. Logged as a minor point; it does not change what a learner takes from the page.",
+    "ownerLayer": true
+   }
+  },
+  "mc1-12b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].display.whats; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[1].argumentFlow[0].label; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].argumentFlow[1].speaker; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].prerequisiteKnowledge[0]; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[2].learning.takeaway.text; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[2].finalRuling; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[3].text; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[7].en; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[8].en; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[13].en; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[29].en; the clean text there does not carry it."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (בזמן המקדש עסקינן דלא קאי): 'which' reads as if the Temple does not stand; דלא קאי refers to the firstborn, which does not stand to be sacrificed. Logged as a minor point; it does not change what a learner takes from the page."
+   },
+   "F13": {
+    "verdict": "REJECTED",
+    "severity": "S3",
+    "reason": "Read against the Hebrew: The takeaway is right: the amud opens this unit with ומחיים מי אמר, and the cut-off ואם איתא דכי אמר ר' יוסי הגלילי ממונו הוא מחיים still turns on that premise, so the question is open at the foot. The resolution field already states that a further challenge is cut off."
+   }
+  }
+ }
+}

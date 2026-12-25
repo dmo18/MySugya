@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-62a-c2",
+ "daf": "62a",
+ "pageReading": "Lines 1-4: end of the baraita from 61b: the dispute applies to one who lit on his own property and it spread; on another's property all agree he pays all inside. Lines 4-10: Rabbi Yehuda concedes for borrowed space that only the stack is paid for; wheat/barley variations pay barley only. Lines 10-15: Rava: gold dinar given as silver; damaged pays gold, negligent pays silver. Lines 15-21: Rav Mordekhai to Rav Ashi: clear from the baraita. Lines 21-24: Rav heard something about R. Yehuda; Shmuel: takkanat nigzal applied to his fire. Lines 24-27: Ameimar asks about an informer; teiku. Lines 27-33: kicked chest into river; Ravina/Rav Acha compare the Mishnah; coins yes, pearl teiku. Lines 33-36: Rav Yeimar to Rav Ashi: silver goblet; wealthy or trustworthy swears and takes. Lines 36-39: Rav Adda son of Rav Avya to Rav Ashi: gazlan vs chamsan; objection from Rav Huna; answer by 'I want to'. Line 40: Mishnah heading.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "everyone disagrees that he pays",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "בתוך של חבירו (דברי הכל) משלם כל מה"
+   },
+   "problem": "The Hebrew says all agree that he pays; the step says everyone disagrees.",
+   "fix": "everyone agrees that he pays for all that was inside"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "שאינו משלם אלא דמי שעורין"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary condition left out",
+   "quote": "If a stack on borrowed space is burned, the one who lent the space pays",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "במשאיל מקום לחבירו להגדיש גדיש"
+   },
+   "problem": "The takeaway does not say that the owner of the space is the one who burned it (Rashi 2), so it reads as if the lender pays whoever set the fire.",
+   "fix": "If the one who lent the space burns the stack, he pays for the stack alone.",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מרדכי לרב אשי אתון בדרבא מתניתו לה"
+   },
+   "problem": "The inference from the baraita (lines 19 to 21) is the continuation of Rav Mordekhai's words to Rav Ashi, not Rava's.",
+   "fix": "Rav Mordekhai, to Rav Ashi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "בלבד אמר רבא הנותן דינר זהב לאשה"
+   },
+   "problem": "The page gives Rava's ruling and Rav Mordekhai's support; it never states that the halacha follows it.",
+   "fix": "Rava's ruling: the woman pays gold if she damaged it, and silver if she was negligent with it."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Yehuda in the baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אליבא דר' יהודה דמתני'"
+   },
+   "problem": "Rashi says it is the view of Rabbi Yehuda of the Mishnah, not of the baraita.",
+   "fix": "it was about the view of Rabbi Yehuda in the Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Avya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "בריה דרב אויא לרב אשי מה בין גזלן לחמסן"
+   },
+   "problem": "The names are exchanged: Rav Adda son of Rav Avya asks and objects, and Rav Ashi answers that a chamsan gives money.",
+   "fix": "Rav Adda son of Rav Avya asks Rav Ashi; Rav Ashi answers."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "הא דאמר רוצה אני הא דלא אמר רוצה אני"
+   },
+   "problem": "The answer separates two cases, one where he said 'I want to' and one where he did not.",
+   "fix": "The Gemara separates two cases by whether the seller said \"I want to\"."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in which money is put",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "להטמין בגדיש: אלא דמי גדיש"
+   },
+   "problem": "The English belongs to another line; this line says to hide in a stack, only the value of the stack, if the owner of the field set it on fire.",
+   "fix": "to hide in a stack. \"Only the value of the stack\" - if the owner of the field set it on fire, for he"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "hide in a stack",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "שמניחין בו כספים: אמיד. עשיר"
+   },
+   "problem": "The English belongs to another line; this line says in which money is put, and explains wealthy as rich.",
+   "fix": "in which money is put. \"Wealthy\" - a rich person"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation",
+   "quote": "therefore I was careful",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ראיתי אלא שעורין לפיכך לא נזהרתי"
+   },
+   "problem": "The Hebrew says therefore I was not careful; the English drops the not.",
+   "fix": "only barley, and therefore I was not careful"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of the Mishnah. \"They applied the ordinance",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "כדרך השומרים ואבד"
+   },
+   "problem": "The English belongs to another line; this line says in the way of guardians, and it was lost.",
+   "fix": "in the way of guardians, and it was lost. \"From Rava"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in the way of guardians, and it was lost",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "דמתני': עשו תקנת נגזל באשו"
+   },
+   "problem": "The English belongs to another line; this line says of the Mishnah, they applied the ordinance of the robbery victim to his fire.",
+   "fix": "of the Mishnah. \"They applied the ordinance of the robbery victim to his fire\" - just"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 597,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Line 61b background beyond the context lines given",
+  "Rashi's Shevuot page reference against that tractate"
+ ]
+}

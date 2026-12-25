@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-9a-c2",
+ "daf": "9a",
+ "pageReading": "Lines 1-4: continuing Abaye from 8b (sale without guarantee): claimants come; before the buyer takes possession he may retract, after it he may not, because he accepted a tied sack; possession is from walking the boundaries. Lines 4-7: only without a guarantee; some say even with one, since the seller can say show me your seizure deed and I will pay. Lines 7-12: Rav Huna: money or best land; Rav Nachman objects from the verse teaching (even bran); answer: he has nothing else; obvious? no, one might have required him to sell; teaches otherwise. Lines 12-35: Rav Asi: money is like land; for what? best land is Rav Huna; two brothers (land / money, creditor takes land) is obvious, or on another version wrong; creditor takes one share was already said by Rav Asi in a dispute with Rav (division void, heirs) and Shmuel (waived, buyers without guarantee), Rav Asi in doubt (quarter land, quarter money); so it is about best land: and so said Rav Asi. Lines 35-37: Rabbi Zeira said in Rav Huna's name: for a mitzvah up to a third; what third? open; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Huna said in the name of Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ר זירא אמר רב הונא"
+   },
+   "problem": "The Hebrew says Rabbi Zeira said in the name of Rav Huna. The topic reverses the chain and credits the teaching to Rabbi Zeira throughout; it also contradicts the summary and the shown English.",
+   "fix": "Rabbi Zeira said in the name of Rav Huna; the limit, teaching and words are Rav Huna's, as reported by Rabbi Zeira."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Some say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ודוקא שלא באחריות אבל באחריות לא"
+   },
+   "problem": "The limitation to a sale without a guarantee is the Gemara's first, anonymous version. 'Some say' starts only afterwards and holds the opposite (even with a guarantee).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as The Gemara states, that he has neither money nor fields",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "לא כסף ולא שדות"
+   },
+   "problem": "The Gemara says only that he does not have (בדלית ליה). That this means neither money nor fields is Rashi's explanation.",
+   "fix": "\"He does not have\" means, as Rashi explains, that he has neither money nor fields."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "מספקא ליה אי כיורשין דמו אי כלקוחות דמו"
+   },
+   "problem": "Nothing on the page states such a general rule or its source. Rav Asi's doubt leads to a quarter in land and a quarter in money, not to a stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "in the end rejects that Rav Asi said the same thing as Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אימא וכן אמר רב אסי"
+   },
+   "problem": "The Gemara ends by accepting that Rav Asi said the same as Rav Huna.",
+   "fix": "The Gemara tests each case, and in the end accepts that Rav Asi said the same thing as Rav Huna."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line derived by the write-up",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "מספקא ליה אי כיורשין דמו אי כלקוחות דמו"
+   },
+   "problem": "The page reports a three-way dispute and states no halachic ruling among Rav, Shmuel and Rav Asi.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"Or they are like buyers\" - and he has nothing to claim from him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "אינו יכול לחזור בו"
+   },
+   "problem": "The English belongs to another Rashi line (entry 46). This line says that even so he cannot back out, for the seller says to him to show the deed of seizure that they wrote.",
+   "fix": "even so he cannot back out: \"For he says to him\" - the seller: \"Show me your deed of seizure\" - that the court wrote"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "even so he cannot back out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "אי כלקוחות דמו"
+   },
+   "problem": "The English belongs to another Rashi line (entry 4). This line says: or they are like buyers, and he has nothing against him.",
+   "fix": "\"Or they are like buyers\" - and he has nothing to claim from him."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "And that it did speak of Rav",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "והא דלא איירי"
+   },
+   "problem": "Rashi explains why the Gemara did not deal with Rav Huna until now; the English drops the 'not'.",
+   "fix": "or the best of his fields. And that it did not speak of Rav"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "should not be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "לא ליחייב דאמר ליה"
+   },
+   "problem": "The Hebrew says he should not be liable; the English says the opposite.",
+   "fix": "should not be liable, for he says to the one who has the land,"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose illustration",
+   "quote": "A pile of coins divided into four parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "עד שליש"
+   },
+   "problem": "The topic is about a third, but the picture shows quarters.",
+   "fix": "A pile of coins divided into three parts"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Rashi's Yevamot 50b citation (entry 43) was not looked up.",
+  "Page layout against a scan of the print was not checked."
+ ]
+}

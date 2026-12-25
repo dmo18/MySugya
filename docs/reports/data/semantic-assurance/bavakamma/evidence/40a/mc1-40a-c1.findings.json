@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-40a-c1",
+ "daf": "40a",
+ "pageReading": "I read the Hebrew before the English. Lines 1-7: the previous amud's question continues. A tam could be the case, by Rabbi Yehuda with reduced but not superior guarding, or by Rabbi Eliezer ben Yaakov (baraita: tam and mu'ad with reduced guarding are exempt) with no guarding, and Rabbi Yaakov would teach that stewards are appointed for a tam. Reply: one statement with two reasons. Lines 7-11: Ravina: they differ on whether a change of domain changes status; Rabbi Yehuda says it stays, Rabbi Yaakov says it changes. Lines 11-28: baraita, stewards pay from the best property and not kofer. Who holds kofer is atonement? Rav Chisda: Rabbi Yishmael son of Rabbi Yochanan ben Beroka (value of the one who harmed; first opinion, value of the one harmed). Suggested: money against atonement. Rav Pappa: no, all say atonement, they differ on whose value. Sources: 'imposing' twice; 'redemption of his life'; the Rabbis' reply. Lines 29-43: Rava praises Rav Acha bar Yaakov to Rav Nachman, who asks to have him brought and invites a question. Two partners: two kofers or two halves, neither fits. Second question: is a pledge taken for kofer, two sides and a further reason. Rav Nachman: leave me, I am shut in by the first. Lines 43-50: baraita on a borrowed ox, tam found to be mu'ad (half and half), and became mu'ad with the borrower and returned (owner half, borrower exempt). Lion claim; Rav: he recognized that it gores. Claims of tam and of payment from its body are answered. A further 'let him say to him' is cut off, with a catchword on line 50.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "And imposing is stated below",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "בשמירה פחותה כגון דעבד ליה שמירה פחותה"
+   },
+   "problem": "This helper line belongs to another Rashi line (line 30, on the word 'imposing'). The Hebrew here speaks of reduced guarding and opens Rabbi Eliezer ben Yaakov.",
+   "fix": "to have reduced guarding, as when he gave it reduced guarding. \"If according to Rabbi Eliezer ben"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to have reduced guarding, as when he gave it reduced guarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ונאמרה שיתה למטה. במועד שהמית"
+   },
+   "problem": "This helper line belongs to Rashi line 2. The Hebrew here says that 'imposing' is stated below, about a mu'ad that killed.",
+   "fix": "\"And imposing is stated below\" - about a mu'ad that killed:"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "holds exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "יעקב מחייב סתמא"
+   },
+   "problem": "The Hebrew says that Rabbi Yaakov holds liable (מחייב), not exempt.",
+   "fix": "Yaakov holds liable\" without specifying, so that you should not say"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "but he did know that it had gored three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "אבל לא ידע שנגח"
+   },
+   "problem": "The Hebrew says he did NOT know that it had gored three times. The English says the opposite.",
+   "fix": "that it gores\" - but he did not know that it had gored three"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "son of Rav Chisda ben Beroka",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ר' ישמעאל בנו של ר' יוחנן בן ברוקה"
+   },
+   "problem": "Rabbi Yishmael is the son of Rabbi Yochanan ben Beroka. Rav Chisda is the amora who identifies him, not his father.",
+   "fix": "son of Rabbi Yochanan ben Beroka"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "א\"ר חסדא ר' ישמעאל"
+   },
+   "problem": "Rav Chisda gives the answer and cites the baraita, not Rabbi Yochanan. The step's own source note says 'Rav Chisda's answer'.",
+   "fix": "Rav Chisda answers; speakers: Rav Chisda, and Baraita, cited by Rav Chisda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "לא דכ\"ע כופרא כפרה הוא"
+   },
+   "problem": "The lines give an analysis and an undecided dispute. No ruling is stated, and the topic's resolution says it is left undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "שור של שני שותפין"
+   },
+   "problem": "The ox belongs to two partners, and the Torah says one kofer and not two (ולא שני כופרין). 'Three' is wrong throughout the topic, also for the questions and the groups in the Mishnah.",
+   "fix": "two partners; one kofer and not two; two halves; two questions; two groups"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "א\"ל לכשיבא לידך הביאהו לידי"
+   },
+   "problem": "Rav Nachman says 'bring him to me' and 'ask me something'. Rav Acha bar Yaakov is the one being brought.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that a person delays paying a valuation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "הקדש דכיון דלאו לכפרה אתי משהי ליה"
+   },
+   "problem": "This reason is Rashi's. The Gemara lines quote only the Mishnah and ask about kofer.",
+   "fix": "Rashi explains that a person delays paying a valuation"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "אי תם הוה פלגא נזקא בעית שלומי"
+   },
+   "problem": "Nothing on the amud mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "ושואל פטור מכלום"
+   },
+   "problem": "The baraita says that in this case the borrower is exempt from everything.",
+   "fix": "he is exempt"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 563,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "Citations outside the page (Arakhin 21a, wording of Exodus 21) were judged from memory only, not looked up.",
+  "The Hebrew letters were not compared with a printed Vilna page. Segment bavakamma-040a-l39 shows a stray dagesh after the comma in its first line."
+ ]
+}

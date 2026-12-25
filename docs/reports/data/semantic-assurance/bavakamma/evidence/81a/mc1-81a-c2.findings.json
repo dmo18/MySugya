@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-81a-c2",
+ "daf": "81a",
+ "pageReading": "Lines 1-12: baraita (begun on 80b) lists conditions: grazing in forests, wood, grasses except fenugreek, shoots except olive stumps, new spring, hook fishing in Tiberias without spreading a barrier, relieving behind a fence, permitted paths until second rain, road sides, lost in vineyards, met mitzvah. Lines 12-19: Rav Pappa limits grazing to small animals in large forest; wood only thorns and shrubs, attached, moist, not uprooted. Lines 20-30: fenugreek and grasses; contradiction from the fenugreek rule; Rav Yirmeya: seed vs stalks; alternative: people vs animals; how to know: Rav Pappa: beds. Lines 30-36: shoots; R. Tanchum and R. Berayes in the name of an elder: olive as an egg, reeds and vines from the knot up, other trees from one part and not the point, new not old, from a place not facing the sun; cut off (line 37 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רב ירמיה לא"
+   },
+   "problem": "The seed or stalks answer, with its reason that grasses weaken or support the plant, is Rav Yirmeya's, but it is given to Rav Pappa.",
+   "fix": "Rav Yirmeya"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "פפא שאריה משארי לאדם"
+   },
+   "problem": "The beds test (made into beds: for people) is said by Rav Pappa (name begins on line 28), not Rav Yirmeya.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "איבעית אימא כאן לאדם"
+   },
+   "problem": "The Gemara gives only two answers: seed or stalks, and then 'if you wish, say' people or animals. The next sentence itself says 'In both'.",
+   "fix": "The Gemara gives two answers and does not choose between them."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three teachings speak of three different kinds of planting",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "כאן לזרע כאן לזירין"
+   },
+   "problem": "There are two teachings (the baraita and the fenugreek rule), and each answer assigns them to two kinds of planting, not three.",
+   "fix": "The Gemara says that the two teachings speak of two different kinds of planting: seed or stalks, or, in a second answer, people or animals."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "kilayim (permitted mixtures of plants)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "משום כלאים לפי דבעל"
+   },
+   "problem": "Kilayim are forbidden mixtures of species, not permitted ones.",
+   "fix": "kilayim (forbidden mixtures of plants)"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "kilayim [permitted mixtures of plants]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "משום כלאים לפי דבעל"
+   },
+   "problem": "Kilayim are forbidden mixtures of species; the English says the opposite.",
+   "fix": "kilayim [forbidden mixtures of plants]"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not say what the Hebrew says",
+   "quote": "where he fell when he died: he acquires it for burial",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "צרור לקנח ואע\"פ שפורץ"
+   },
+   "problem": "This Hebrew is about taking a pebble from the fence to wipe with, even though it breaches the fence; the English belongs to entry 47.",
+   "fix": "a pebble to wipe with, even though he breaches the fence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not say what the Hebrew says",
+   "quote": "a pebble to wipe with, even though he breaches the fence",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "שנפל שם בעת מותו"
+   },
+   "problem": "This Hebrew is about the met mitzvah acquiring the place where he died; the English belongs to entry 24.",
+   "fix": "where he fell when he died: he acquires it for burial, and the owner of the field cannot prevent it."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "משום זקן אחד בזית כביצה"
+   },
+   "problem": "'With an olive tree, the size of an egg' is the explanation of Rabbi Tanchum and Rabbi Berayes in the name of an elder, not the baraita.",
+   "fix": "Rabbi Tanchum and Rabbi Berayes, in the name of a certain elder"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "which The Gemara states as the height that must be left next to the trunk",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "צריך להניח מן הזית"
+   },
+   "problem": "The Gemara says only 'the size of an egg'; that it is the height to be left next to the trunk is Rashi's explanation.",
+   "fix": "which Rashi explains as the height that must be left next to the trunk"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ר' תנחום ור' ברייס"
+   },
+   "problem": "The page states no halachic ruling on this explanation, and it is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לא אמרן אלא במחוברין"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-081a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "gather wood from</b> each other’s <b>fields,</b> to be used as animal fodder",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-081a-l15",
+    "quote": "וּמְלַקְּטִין עֵצִים מִשְּׂדוֹתֵיהֶם"
+   },
+   "problem": "The Hebrew gives no purpose for the wood; Rashi on the Mishnah line (entry 2) attaches animal fodder to the grasses, and entry 50 speaks of dry thorns for fire.",
+   "fix": "Drop 'to be used as animal fodder'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The wording of Kilayim 2:5 and the Bava Batra 80a and Taanit 16a references were not looked up (outside the packet)."
+ ]
+}

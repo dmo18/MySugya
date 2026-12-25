@@ -1,0 +1,334 @@
+{
+ "reviewId": "mc1-19a-c2",
+ "daf": "19a",
+ "pageReading": "Lines 1-4: continuing 18b, suggestion that two sides differ over forewarning for pebbles; rejected (done once, they differ as Sumakhos and Rabbis); objection that it is unusual, answered: seeds in the vessel. Lines 4-10: Rav Ashi asks whether an unusual act lowers pebbles to a quarter; try from Rava's question on forewarning; rejected (Rava said 'if you say'); teiku. Lines 10-13: Rav Ashi, force of force for Sumakhos; did he learn the tradition; teiku. Lines 13-32: Mishnah quoted on kicking and pebbles; follows Rabbis or Sumakhos; latter clause tested; suggestion about first and second to the flying; Rav Ashi's question would be resolved; answer: he reads it as Rabbis and asks quarter or half; teiku. Lines 32-35: Rabbi Abba bar Memel asks Rabbi Ami (some say Rabbi Chiyya bar Abba) about a kick where pebbles fly anyway; teiku. Lines 36-47: Rabbi Yirmeya asks Rabbi Zeira, pebbles in public domain, keren or regel: regel; public to private: no lifting, is there placing; two objections, twice retracts; then 'Is that so? but said' cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Sages disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מר סבר יש העדאה ומר סבר"
+   },
+   "problem": "The Hebrew gives two sides (one master and one master), not three Sages.",
+   "fix": "the suggestion that two Sages disagree"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three different questions here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "יש העדאה לצרורות או אין העדאה"
+   },
+   "problem": "The field then names only two questions, forewarning (Rava) and an unusual act (Rav Ashi).",
+   "fix": "There are two different questions here."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "והא משונה הוא"
+   },
+   "problem": "The objection that the act is unusual is the anonymous Gemara's; Rav Ashi first speaks on line 4.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ואין שנוי תיקו"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ואין שנוי תיקו"
+   },
+   "problem": "The topic ends unresolved (teiku), so the bottom line must be empty; no line states a halacha.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (sages exchanged)",
+   "quote": "some say he asked Rabbi Ami bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "מרבי אמי ואמרי לה מרבי חייא בר אבא"
+   },
+   "problem": "The question was put to Rabbi Ami, and some say to Rabbi Chiyya bar Abba; the write-up exchanges them and makes a 'Rabbi Ami bar Abba'. The step text has the same words ('some say of Rabbi Ami bar Abba').",
+   "fix": "He asked Rabbi Ami, and some say Rabbi Chiyya bar Abba."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (sages exchanged)",
+   "quote": "some say of Rabbi Ami bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "מרבי אמי ואמרי לה מרבי חייא בר אבא"
+   },
+   "problem": "Same exchange as in the topic overview: Ami and Chiyya are swapped.",
+   "fix": "He asked this of Rabbi Ami, and some say of Rabbi Chiyya bar Abba."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is obligated, since the lifting was in a place of exemption",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "בתמיה כלומר פטור הואיל"
+   },
+   "problem": "Rashi says the wondering question means he is exempt, not obligated.",
+   "fix": "it is exempt, since the lifting was in a place of exemption"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "citing the baraita and what was taught about it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "דרסה על"
+   },
+   "problem": "The vessel and shard ruling is the Mishnah (quoted as the latter clause on lines 20 to 23); only the qualification introduced by ותני עלה is a baraita.",
+   "fix": "Rabbi Yirmeya, citing the Mishnah and what was taught about it"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "whose way is to crow into a vessel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "התרנגול שאין דרכו לתקוע בכלי"
+   },
+   "problem": "Rashi says it is NOT the rooster's way to crow into a vessel; the 'not' is dropped.",
+   "fix": "the rooster, whose way is not to crow into a vessel"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the latter clause of the Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שיש זרעים בכלי דאורחיה להכניס ראשו"
+   },
+   "problem": "This line says there are seeds in the vessel, so it is its way to put its head in and eat; the English belongs to line 28.",
+   "fix": "that there are seeds in the vessel, so that it is its way to put its head inside it and eat; and since"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "that there are seeds in the vessel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "סיפא דמתני': דרסה על הכלים"
+   },
+   "problem": "This line says 'the latter clause of the Mishnah: it stepped on the vessels'; the English belongs to line 2.",
+   "fix": "the latter clause of the Mishnah: \"It stepped on the vessels\","
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "to make him exempt in the public domain like keren",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "לחייב ברה\"ר כי קרן"
+   },
+   "problem": "לחייב means to make him liable, not exempt.",
+   "fix": "to make him liable in the public domain like keren"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-019a-l04].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "resulting in its owner being liable <b>to</b> pay only <b>one-quarter of the damage,</b> and therefore, even",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-019a-l04",
+    "quote": "אוֹ אֵין שִׁנּוּי לִצְרוֹרוֹת"
+   },
+   "problem": "If there is no change for pebbles, the owner pays half, not a quarter (Rashi: לעולם חצי נזק). The sentence also contradicts itself.",
+   "fix": "resulting in the owner paying half the damage even when the act was atypical"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-019a-l05].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "resulting in its owner being liable to pay only one-quarter of the damage, as, were that the case",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-019a-l05",
+    "quote": "מִכְּלָל דְּאֵין שִׁנּוּי"
+   },
+   "problem": "The inference that there is no change means the owner pays half, not a quarter; only if there were a change would it be a quarter.",
+   "fix": "resulting in the owner paying half the damage, as, were there a change, forewarning would only bring it to half"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-019a-l08].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "resulting in its owner being liable to pay only one-quarter of the damage, and the owner pays half",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-019a-l08",
+    "quote": "אֵין שִׁנּוּי, יֵשׁ הַעֲדָאָה"
+   },
+   "problem": "No change means half the damage, not a quarter; the gloss states both at once.",
+   "fix": "resulting in its owner paying half the damage"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-019a-l46].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker the Hebrew does not name",
+   "quote": "Rabbi Yirmeya raises an additional objection to Rabbi Zeira",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-019a-l46",
+    "quote": "אִינִי"
+   },
+   "problem": "The Hebrew names no speaker for 'Is that so?'; it follows Rabbi Yirmeya's exchange and reads as the Gemara's own challenge. The write-up beside it says the speaker is not named.",
+   "fix": "The Gemara asks: Is that so?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Printed page layout and letters against a scan",
+  "Previous amud content beyond the context lines in the packet"
+ ]
+}

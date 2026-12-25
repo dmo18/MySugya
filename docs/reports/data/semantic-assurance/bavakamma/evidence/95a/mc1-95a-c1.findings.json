@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-95a-c1",
+ "daf": "95a",
+ "pageReading": "Lines 1-3: the answer continued from 94b: here the stolen thing exists, there it does not. Objection: the belt existed. Answer: 'belt' means its value. Lines 3-7: did the Sages make no ordinance wherever the thing exists? The stolen beam exists, and a mishnah gives its value because of the ordinance. Answer: because of the loss of the building it was treated as absent (Rashi: money is still owed). Lines 7-8: lemma of the Mishnah, robbed a pregnant cow. Lines 8-12: baraita, ewe sheared or cow gave birth: Rabbi Meir, pays it with shearings and offspring; Rabbi Yehuda, returns as it is; Rabbi Shimon, viewed as appraised in money. Lines 12-16: the Gemara asks Rabbi Meir's reason, change stays in place or change acquires and this is a penalty; the difference is where it lost value. Lines 16-23: proof from animal and slaves that aged. Lines 23-27: turned aside, he spoke within the Rabbis' view; they answer that a slave is like movables. Lines 28-34: proof from wool dyed the wrong color, only the value and not the gain; accepted. Lines 34-39: another version, this was never asked, since Rav reversed the opinions. Lines 39-41: the question was intentional only or also unintentional. Lines 41-45: five are collected from free property, and the list. Lines 46-48: it is Rabbi Meir, who holds a missing guarantee is not a scribe's error. Lines 48-51: the case of the gain, a robbed field sold and improved and taken from the buyer; when he collects, cut off with the catchword. The question is open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains that when it exists, he is exempt to return it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "חייב להחזירה"
+   },
+   "problem": "Rashi says the opposite: when the stolen thing exists the robber is obligated to return it.",
+   "fix": "Rashi explains that when it exists, he is obligated to return it."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed term",
+   "quote": "he is exempt to return it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "חייב להחזירה"
+   },
+   "problem": "The Hebrew says obligated (chayav), not exempt.",
+   "fix": "he is obligated to return it"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "שאני התם דכיון דאיכא פסידא דבירה"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page mentions the Rambam or a later ruling. The lines hold only the two answers.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara quotes the baraita about a stolen pregnant cow that gave birth",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "גזל פרה מעוברת וילדה וכו"
+   },
+   "problem": "This is the heading quotation of the Mishnah; the baraita starts only at \"tanu rabbanan\". Step s02-step-01 itself says Mishnah, so the screen also contradicts itself.",
+   "fix": "The Gemara quotes the Mishnah about a stolen pregnant cow that gave birth"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "איבעיא להו מאי טעמיה דרבי מאיר"
+   },
+   "problem": "The question about Rabbi Meir's reason is asked by the Gemara (ibaya lehu), not by Rabbi Yehuda in the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אלא לאו ש\"מ קסבר ר\"מ שינוי קונה"
+   },
+   "problem": "The conclusion from the dyed wool is the Gemara's own, not a statement of Rabbi Yehuda in the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "six",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "חמשה גובין מן המחוררין"
+   },
+   "problem": "The teaching says five are collected from free property. The summary, the step label and the listed items (five) also contradict \"six\".",
+   "fix": "five, in every one of these fields (for example \"five are collected from free property\", \"The list of five\")"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In this version Rabbi Meir certainly imposes a penalty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "כי קא איבעי לן הכי איבעי לן כי קא קניס במזיד אבל בשוגג לא קניס או דילמא"
+   },
+   "problem": "The lines state no halachic ruling. They ask an open question, and the topic's own resolution says it is not settled on this amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "lost value. If you say that the reason is that a changed thing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "מפרש במאי פליגי ר' יהודה ור\"ש"
+   },
+   "problem": "This English belongs to Rashi line 21. Line 17 says that the Gemara explains later what Rabbi Yehuda and Rabbi Shimon disagree about.",
+   "fix": "explains what Rabbi Yehuda and Rabbi Shimon disagree about."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "explains what Rabbi Yehuda and Rabbi Shimon disagree about.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "כחשה אי אמרת טעמא משום דשינוי"
+   },
+   "problem": "This English belongs to Rashi line 17. Line 21 speaks of an animal that lost value and of the reason that a changed thing stays in its place.",
+   "fix": "lost value. If you say that the reason is that a changed thing"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 dropped negative",
+   "quote": "so that a sinner should be rewarded",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "שלא יהא חוטא נשכר"
+   },
+   "problem": "The Hebrew has a negative: so that a sinner should NOT be rewarded. The English says the opposite, and contradicts the glossary entry for kenasa.",
+   "fix": "so that a sinner should not be rewarded"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 366,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Passages cited from other pages (Gittin 48b and 55a, Bava Metzia 12b and 14b, Bava Kamma 96b and 100b): only what this page and its context lines show was used"
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "reviewId": "mc1-6b-c1",
+ "daf": "6b",
+ "pageReading": "Lines 1-2: the end of the last case from 6a: ox proves it, ox goes and damages, pit proves it, the argument goes around. Lines 2-6: Ravina includes the Mishnah of the wall and tree: exempt; given time, exempt within it and liable after it. Lines 6-11: if ownerless it is the pit for Rav and Shmuel; if not, for Shmuel it is the pit. Lines 11-15: they are ownerless, but unlike the pit were not made from the start for damage; ox and pit together teach it. Lines 15-18: why \"chav\" and not \"chayav\": Rav Yehuda in the name of Rav, a Jerusalem Tanna with a light wording. Lines 18-22: a baraita: Rabbi Yishmael, the best of the one harmed; Rabbi Akiva, those harmed collect from the best land, and all the more so the Temple. Lines 23-31: does one who ate a poor bed pay for a rich one? Rav Idi bar Avin: a case of doubt. Rava rejects: the claimant must bring proof. Lines 31-35: Rav Acha bar Yaakov: the best land of the one harmed equals the poorest of the one who did damage; Rabbi Yishmael values by the one harmed, Rabbi Akiva by the one who did damage. Lines 35-45: Rabbi Yishmael learns from \"field\" twice; Rabbi Akiva reads the verse of the payer; Rabbi Yishmael keeps both, the verse for a case where the payer's poor land is worth less than the best land of the one harmed. Lines 46-53: what is \"all the more so for the Temple\"? Not our ox that gored a Temple ox, since the verse says the ox of his fellow; rather a vow of a maneh, collected from the best land. Objection: it should be no more than a creditor. Cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he is obligated from paying",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "והזיקו פטור מלשלם"
+   },
+   "problem": "The Mishnah says he is exempt from paying. The text says the opposite.",
+   "fix": "he is exempt from paying"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara (continued from 6a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "רבינא אמר לאתויי"
+   },
+   "problem": "This step is the statement of Ravina, who is named on line 2. It is a new statement, not a continuation from 6a.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah then explains the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ת\"ר מיטב שדהו ומיטב כרמו ישלם"
+   },
+   "problem": "The passage opens with the formula tanu rabbanan, so it is a baraita, not a Mishnah. The summary also calls it a baraita.",
+   "fix": "A baraita then explains the verse"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three Tannaim read it differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דברי רבי ישמעאל ר' עקיבא אומר"
+   },
+   "problem": "Only two Tannaim, Rabbi Yishmael and Rabbi Akiva, dispute the verse.",
+   "fix": "The two Tannaim read it differently"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ובהא פליגי רבי ישמעאל סבר בדניזק שיימינן"
+   },
+   "problem": "The view that we value by the land of the one who was harmed, with its reason from \"field\" twice and its reply about the verse, belongs to Rabbi Yishmael. The topic gives it to Rav Acha bar Yaakov, an amora who only explains the dispute.",
+   "fix": "Rabbi Yishmael in each of these places"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אלא אמר רב אחא בר יעקב הכא במאי עסקינן"
+   },
+   "problem": "The explanation that sets the case (best land of the one harmed is like the poorest land of the one who did damage) is said by Rav Acha bar Yaakov, not by Rabbi Yishmael.",
+   "fix": "Rav Acha bar Yaakov in each of these places"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "לא יהא אלא בעל חוב"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any ruling, and the discussion is cut off at an objection.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "לא יהא אלא בעל חוב"
+   },
+   "problem": "The topic is unresolved and cut off, so there is no ruling to state. The sentence claims a conclusion the page does not reach.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "the comparison does come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ולא אתי גזרה שוה ועקר ליה לקרא"
+   },
+   "problem": "Rashi says that the comparison does not come and uproot the verse. The English drops the negative.",
+   "fix": "this is the field of the one who did damage, and the comparison does not come"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "he does damage to Temple property he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "מזיק את ההקדש פטור"
+   },
+   "problem": "Rashi says that one who damages Temple property is exempt.",
+   "fix": "he does damage to Temple property he is exempt. Another version:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "that it belongs to the priests. And if it was before",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "לכהנים הוי וכשדה הדיוט דמי וליכא"
+   },
+   "problem": "This English translates entry 66, not entry 60. The two translations are exchanged.",
+   "fix": "it belongs to the priests and is like the field of an ordinary person, and one cannot"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "is like the field of an ordinary person, and one cannot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "ביובל וגו' דלכהנים הוי ואי קודם"
+   },
+   "problem": "This English translates entry 60, not entry 66. The two translations are exchanged.",
+   "fix": "in the yovel\" etc., that it belongs to the priests. And if it was before"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S3",
+   "rule": "P1, P7",
+   "quote": "and a creditor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "ובעל"
+   },
+   "problem": "The catchword is only the first word of the phrase. The English adds the rest without brackets.",
+   "fix": "and one who has [a debt owed to him]",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "after the owner was given time to remove them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ונפלו בתוך הזמן והזיקו פטור לאחר הזמן חייב"
+   },
+   "problem": "What makes him liable is that they fell after the time was over. The summary can be read as if being given time is enough, though within the time he is exempt.",
+   "fix": "after the time that the owner was given to remove them was over",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 425,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 28
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Citations and quotations of works outside the packet (Bava Metzia 117b, Leviticus 27, Exodus 21 and 22) were checked from memory only, since no outside source may be opened."
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-101b-c2",
+ "daf": "101b",
+ "pageReading": "Lines 1-2: Rava sets a contradiction. A mishna says a garment dyed with orla peels is burned, so appearance counts. Lines 2-8: against it, a teaching: a quarter-log of blood absorbed in a house makes the house impure; some say pure; no dispute, vessels there before versus vessels that came after. Absorbed in a garment, it is examined: if washing brings out a quarter-log it is impure, if not pure. Lines 8-9: Rav Kahana: one of the leniencies of quarter-logs, about tevusah blood, rabbinic. Lines 9-13: Rava sets another contradiction: a mishna gives dye plants (setis, kotzah, self-grown) and their money Sabbatical sanctity and removal, so wood has sanctity. Lines 13-16: against it, reed and vine leaves stored on the field have sanctity if gathered for food, not if for wood. Lines 16-18: answer from the verse 'for eating': benefit and using up together, wood excluded. Lines 18-19: objection from torch wood. Line 19: Rava said, cut off. Line 20: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מקולי רביעיות שנו כאן בדם תבוסה דרבנן"
+   },
+   "problem": "The page states no rule that a doubt is always treated stringently. Rav Kahana calls this a leniency about rabbinic tevusah blood, and Rashi (lines 23-25) says tevusah blood is a case of doubt, so the sentence says the opposite.",
+   "fix": "Delete the sentence in both fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure/impure)",
+   "quote": "in the case of \"if not, it is impure\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואם לאו טהורה"
+   },
+   "problem": "The words are 'if not, it is pure', not 'impure'. The difficulty exists only because the ruling is pure.",
+   "fix": "in the case of \"if not, it is pure\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava sets three more teachings against each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     13
+    ],
+    "quote": "ורמינהי עלי קנים ועלי"
+   },
+   "problem": "Only two teachings are set against each other: the mishna about dye plants and the teaching about reed and vine leaves.",
+   "fix": "Rava sets two more teachings against each other."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, contradicts its own list",
+   "quote": "used in three ways here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "במי שהנאתו וביעורו שוין"
+   },
+   "problem": "The word is used in two ways here (the duty of removal, and being used up), and the field itself names only two.",
+   "fix": "The Hebrew word bi'ur is used in two ways here."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, contradicts its own list",
+   "quote": "Rashi explains three rules about the dye plants here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "שאין עושין מהן סחורה"
+   },
+   "problem": "The sentence announces three rules and gives only two (no business, and removal).",
+   "fix": "Rashi explains two rules about the dye plants here."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "that the Mishnah speaks of a thing whose benefit and using up come together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר קרא לאכלה"
+   },
+   "problem": "Rava reads the words of the verse ('for eating'), not the Mishnah: it is the Torah's sanctity that is limited to such things.",
+   "fix": "Rava learns from \"for eating\" that the verse speaks of a thing whose benefit and using up come together, which excludes wood."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "והא איכא עצים דמשחן"
+   },
+   "problem": "The page states no halachic ruling. The answer is challenged from torch wood and the reply is cut off, so the discussion is open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "for the days of winter. \"They do not have the sanctity of the Sabbatical year\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "שאם יתנו מים במדה ימצאו"
+   },
+   "problem": "This English belongs to Rashi line 35. Line 11 says: blood, that if they put water in a measure they will find.",
+   "fix": "of blood\" - that if they put in water by measure, they will find"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "of blood\" - that if they put in water by measure, they will find",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "לימות החורף: אין בהן משום קדושת שביעית"
+   },
+   "problem": "This English belongs to Rashi line 11. Line 35 speaks of the days of winter and of not having the sanctity of the Sabbatical year.",
+   "fix": "for the days of winter. \"They do not have the sanctity of the Sabbatical year\" - and one may benefit from them even"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "because it did form a roof over a quarter-log",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "הבית שלא האהיל על רביעית"
+   },
+   "problem": "The Hebrew says the house did not form a roof over a quarter-log.",
+   "fix": "the house, because it did not form a roof over a quarter-log, for it had already"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker: the inference is part of Rava's contradiction",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלמא חזותא מילתא היא"
+   },
+   "problem": "The inference is part of the contradiction Rava raises; the parallel step in the second topic names Rava.",
+   "fix": "Rava",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "The identification of the foreign-language glosses in Rashi lines 26-27",
+  "Whether the second teaching at lines 13-16 is a mishna or a baraita in an outside source; only the page was used"
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-63b-c1",
+ "daf": "63b",
+ "pageReading": "Lines 1-2: end of the statement of Rabbi Chiyya bar Abba in the name of Rabbi Yochanan from 63a: for a lost item he pays kefel, from 'for every lost item of which he says'. Lines 2-8: a mishna (Rashi: in HaGozel Etzim). Deposit claimed lost, oath, witnesses that he ate it: principal; admits: principal, fifth, guilt offering. Claimed stolen, oath, witnesses that he stole it: kefel; admits: principal, fifth, guilt offering. Lines 8-11: the Gemara infers kefel for the claim of theft and not of loss, and only with an oath. Lines 11-14: source, first baraita: 'if the thief is found' is about one who claims theft, shown from 'if the thief is not found'. Lines 14-17: second baraita: it is about the thief himself, since the claimant is already stated in 'if not found'. Lines 17-19: all agree on 'if not found'; Rava: not found as he said, but he himself stole it, he pays double. Lines 19-21: source for the oath: a baraita on 'and the householder shall approach the judges', laying a hand below and above (two verses). Lines 22-24: why two verses for the view that both are about the claimant: one excludes the claim of loss. Lines 24-25: the other view excludes it from 'thief', 'the thief'. Lines 25-29: the first view uses those words for Rabbi Chiyya bar Abba in the name of Rabbi Yochanan: claimant of theft on a deposit pays kefel, and fourfold or fivefold if he slaughtered or sold. Lines 29-31: the dividing view learns that from a hekesh, which is not refuted. Lines 31-32: the Gemara asks from where the view that both are about the claimant knows the thief himself. Lines 33-34: a kal vachomer is rejected by dayyo, since it would need an oath. Lines 34-37: he learns it from the school of Chizkiyah: let it say ox and theft; if so I would say only what is offered on the altar, to include a sheep. Cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Everyone disagrees that \"if the thief is not found\" speaks of one who claims that a thief took it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "דכולי עלמא מיהת אם לא ימצא הגנב בטוען טענת גנב כתיב"
+   },
+   "problem": "The Gemara says that according to everyone this verse is about one who claims that a thief took it. The field says the opposite, and contradicts step 7, the misconception and the page summary.",
+   "fix": "Everyone agrees that \"if the thief is not found\" speaks of one who claims that a thief took it."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The answer is a comparison of three verses that speak of laying a hand on the property.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "נאמר שליחות יד למטה ונאמר שליחות יד למעלה"
+   },
+   "problem": "The baraita compares two verses, one below and one above, not three. The glossary and the visual element of the same topic say two.",
+   "fix": "The answer is a comparison of two verses that speak of laying a hand on the property."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita compares the same expression, laying a hand, in three places.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "נאמר שליחות יד למטה ונאמר שליחות יד למעלה"
+   },
+   "problem": "The expression is compared in two places, below and above, not three.",
+   "fix": "The baraita compares the same expression, laying a hand, in two places."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the verse below is about a paid guardian",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "שליחות יד למטה בשומר שכר שבועת ה תהיה בין שניהם"
+   },
+   "problem": "The identification of the verse below as the paid guardian verse is Rashi's. The Gemara lines (20 to 21) only say 'below'. The topic's ahaMoment and learningBlocker credit Rashi correctly.",
+   "fix": "Rashi explains that the verse below is about a paid guardian: \"the oath of God shall be between them both\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].finalRuling",
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דאמר רבי חייא בר אבא אמר רבי יוחנן"
+   },
+   "problem": "The two sages are exchanged. The Hebrew has Rabbi Chiyya bar Abba speaking in the name of Rabbi Yochanan, as the summary says; there is no Rabbi Yochanan bar Abba on the page.",
+   "fix": "Rabbi Chiyya bar Abba said in the name of Rabbi Yochanan (and in step 7, the law of Rabbi Chiyya bar Abba)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מה יש לך להביא שה כשהוא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The amud simply ends in the middle of the teaching.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אלא למאן דאמר תרוייהו בטוען טענת גנב גנב עצמו מנא ליה"
+   },
+   "problem": "This question is asked by the Gemara. The school of Chizkiyah is quoted only from lines 34 to 35, as the answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: It is enough for what is learned from the argument to be like its source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "דיו לבא מן הדין להיות כנדון מה להלן בשבועה אף כאן בשבועה"
+   },
+   "problem": "The page states no halachic ruling here. Dayyo is used to reject a suggested derivation, and the topic is analytical and cut off at the end of the amud. The field also leaves the learner thinking that the thief himself pays only with an oath, which is the consequence the Gemara rejects.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation, P7",
+   "quote": "where he himself is found to be the thief. You must therefore say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "גזל הגר בפרשת נשא והתודו את"
+   },
+   "problem": "The English belongs to Rashi line 23. This Hebrew line speaks of robbing a convert, in the passage of Naso, and quotes 'and they shall confess'.",
+   "fix": "for robbing a convert, in the passage of Naso, \"and they shall confess"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation, P7",
+   "quote": "for robbing a convert, in the passage of Naso, \"and they shall confess",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "שנמצא הוא בעצמו גנב הוי אומר"
+   },
+   "problem": "The English belongs to Rashi line 10. This Hebrew line says that he himself is found to be the thief, and 'you must therefore say'.",
+   "fix": "where he himself is found to be the thief. You must therefore say"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "says, 'if the thief is found'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "אומר אם לא ימצא הגנב"
+   },
+   "problem": "The Hebrew quotes the verse with a negative, 'if the thief is not found'. Without it Rashi is made to speak of the other verse, and the baraita's proof is lost.",
+   "fix": "says, 'if the thief is not found'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "that it was stolen and is liable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ישבע שנגנבה ויפטר"
+   },
+   "problem": "ויפטר means that he is exempt once he swears. The English says the opposite, and contradicts step 2 of the topic on the oath.",
+   "fix": "that it was stolen and is exempt."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-063b-l35].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the verse had been written",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-063b-l35",
+    "quote": "אילו כך הייתי אומר"
+   },
+   "problem": "Grammar slip in the shown English: 'Had the verse had been written this way' has 'had' twice. The meaning is not affected.",
+   "fix": "Had the verse been written this way"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 659,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Whether the mishna and Bava Metzia page numbers given in the shown English and in Rashi are right: they cannot be seen on this page.",
+  "The Hebrew letters against a printed or scanned Vilna page."
+ ]
+}

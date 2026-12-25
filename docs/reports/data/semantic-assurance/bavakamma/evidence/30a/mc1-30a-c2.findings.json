@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-30a-c2",
+ "daf": "30a",
+ "pageReading": "Lines 1-2: end of an objection from a statement in the name of Rabbi Yishmael; answer: one is his own, one his teacher's. Lines 2-6: Mishnah (poured water, hidden thorn or glass, thorn fence, fallen fence: liable). Lines 6-10: Rav limits water to soiled clothes (ground injured the person); Rav Huna objects it is like his muck; Rav: the water was used up. Lines 10-15: why two Mishnayot: summer and rainy season; baraita: even with permission one pays. Lines 15-19: Rabbi Yochanan: only if it sticks out; Rav Acha b. Rav Ika: people do not rub against walls. Lines 19-28: baraita on thorns in another's wall; Rabbi Yochanan: unstable wall only, sound wall the wall owner pays; Ravina: bucket over pit, pit owner liable; obvious; might have thought he should have told him. Lines 28-35: early pious buried thorns three handbreadths; Rav Sheshet fire, Rava Tigris; Rav Yehuda Nezikin, Rava Avot, some Berachot. Lines 35-40: Mishnah on straw and stubble for manure, Rabban Shimon ben Gamliel, turning dung. Lines 40-53: Gemara asks if not like Rabbi Yehuda (thirty days); even Rabbi Yehuda agrees he pays; lamp objection, answered permission for a mitzvah; baraita where Rabbi Yehuda exempts; Rav Nachman: out of season, and it is Rabbi Yehuda; Rav Ashi begins, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].argumentFlow[6].text",
+    "sugyot[4].argumentFlow[7].text",
+    "sugyot[4].argumentFlow[8].label",
+    "sugyot[4].argumentFlow[8].text",
+    "sugyot[4].argumentFlow[9].speaker",
+    "sugyot[4].argumentFlow[9].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Does the Mishnah, which makes the person who put out straw pay, fit the view of Rav Nachman?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "אמר רב נחמן מתני' שלא בשעת הוצאת זבלים ור' יהודה היא"
+   },
+   "problem": "Rabbi Yehuda and Rav Nachman are exchanged throughout the topic. The Gemara asks whether the Mishnah fits Rabbi Yehuda, the thirty days, the lamp and the exemption are Rabbi Yehuda's, and Rav Nachman is the amora who answers that the Mishnah is out of season and is Rabbi Yehuda's.",
+   "fix": "Exchange the two names: the question, baraita, lamp Mishnah and exemption are Rabbi Yehuda's; the speaker who says the Mishnah is out of season is Rav Nachman."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "רב אשי אמר"
+   },
+   "problem": "The bottom line claims a halachic ruling the page does not state. The discussion is cut off with Rav Ashi's statement, and the sentence is not a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four handbreadths deep",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-030a-l28",
+    "quote": "שְׁלֹשָׁה טְפָחִים"
+   },
+   "problem": "The pious dug three handbreadths, not four.",
+   "fix": "three handbreadths"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "המצניע א\"ר יוחנן לא שנו"
+   },
+   "problem": "The limitation to an unstable wall is said by Rabbi Yochanan, not by the anonymous Gemara.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the one who hid them is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "בריא המצניע פטור וחייב בעל הכותל"
+   },
+   "problem": "With a sound wall the one who hid the thorns is exempt, not obligated.",
+   "fix": "the one who hid them is exempt and the wall's owner is liable"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ונטל דליו חייב בעל הבור"
+   },
+   "problem": "The page says nothing about later accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says that even though they act with permission",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     14
+    ],
+    "quote": "בימות הגשמים דתניא כל אלו שאמרו"
+   },
+   "problem": "The statement that those who act with permission must pay is from a baraita, not the Mishnah.",
+   "fix": "The baraita says that even though they act with permission, if they caused damage they must pay."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "who cause a nuisance\" - And even if they act with permission.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ואוקמה רב נמי בדלא הפקירן ובטינוף"
+   },
+   "problem": "The English belongs to another line (Rashi 45). This line says that Rav also set that Mishnah where he did not declare it ownerless, and in the soiling.",
+   "fix": "and Rav set that one too in a case where he did not declare it ownerless, and in the soiling"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and Rav set that one too in a case where he did not declare it ownerless, and in the soiling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "המקלקלין ואפי' עושין ברשות"
+   },
+   "problem": "The English belongs to another line (Rashi 11). This line says: those who cause a nuisance, even if they act with permission.",
+   "fix": "who cause a nuisance\" - And even if they act with permission."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to publicize the miracle, he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "פרסומי ניסא פטור"
+   },
+   "problem": "Rashi says he is exempt, not obligated.",
+   "fix": "to publicize the miracle, he is exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 background that misstates the previous amud",
+   "quote": "asked whether Rabbi Elazar is then the one who said \"exempt\", since Rabbi Elazar also made a statement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "משום רבי ישמעאל"
+   },
+   "problem": "In the context lines of 29b the Gemara concludes that Rabbi Elazar said exempt and then objects from his statement in another's name, which points to liable. The item makes that statement the reason for attributing exempt to him.",
+   "fix": "It concluded that Rabbi Elazar is then the one who said \"exempt\", and objected that Rabbi Elazar made a statement in someone else's name that implies otherwise.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-030a-l45].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added hedge in shown English",
+   "quote": "<b>Rabbi Yehuda</b> possibly <b>concedes that if</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-030a-l45",
+    "quote": "מוֹדֶה רַבִּי יְהוּדָה"
+   },
+   "problem": "The Gemara says Rabbi Yehuda concedes; 'possibly' is not in the Hebrew (it is an unbolded gloss).",
+   "fix": "Rabbi Yehuda concedes that if",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-030a-l35].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose word in shown English",
+   "quote": "<b>and his hay [<i>kash</i>] to the public domain",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-030a-l35",
+    "quote": "תִּבְנוֹ\nוְקַשּׁוֹ"
+   },
+   "problem": "Kash is stubble, not hay; the write-up and Rashi English say stubble.",
+   "fix": "and his stubble",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 722,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "Cross references in the shown English to other pages (80b, 62b, Tosefta 2:6) could not be looked up from the packet."
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "module": "bavakamma",
+ "daf": "86a",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-86a-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a26171b1270b129b4",
+   "rulings": {
+    "mc1-86a-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean fields give the Mishna to Rabbi Shimon, as in 'אלא מחוורתא מתניתין רבי שמעון היא', give the one measure for all to Rabbi Meir and rich and poor to Rabbi Shimon. This describes only a planted change; the clean text is right."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "argumentFlow[2].speaker is Rabbi Meir in the clean page, matching 'ויעקב דברי ר' מאיר'. This describes only a planted change; the clean text is right."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "argumentFlow[4].speaker is Rabbi Shimon in the clean page, matching 'רבי שמעון אומר עשירים רואין אותן'. This describes only a planted change; the clean text is right."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean text says 'Rashi explains that this means both poor and rich', which is Rashi's 'וכולן. עניים ועשירים'. This describes only a planted change; the clean text is right."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "sugyot[2].finalRuling is empty in the clean page, so nothing claims a halacha from 'אלא מחוורתא מתניתין רבי שמעון היא'. This describes only a planted change; the clean text is right."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean prerequisite item says one of the five payments, matching Rashi's 'חייב בכולן. חמשה דברים'. This describes only a planted change; the clean text is right."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean speaker of the question 'מאן תנא להא דתנו רבנן' is Gemara, not Baraita. This describes only a planted change; the clean text is right."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean step says 'For killing he is not liable unless he means that person', matching 'מה קטלא עד דמתכוון ליה'. This describes only a planted change; the clean text is right."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean takeaway has no Rambam sentence; it states only the answer 'למיתבא להו אבל למישם שיימינן בהו'. This describes only a planted change; the clean text is right."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean rashi[2].en renders its own line 'דבאין סופו לחזור ליכא למימר דכל בלא'. This describes only a planted change; the clean text is right."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean rashi[10].en renders its own line 'מחמת חוזק הסם: דבעי לאסויי'. This describes only a planted change; the clean text is right."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean rashi[5].en says 'you make him liable', matching 'בסופו לחזור מחייבת ליה'. This describes only a planted change; the clean text is right."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean rashi[39].en says 'does not treat as alike', matching 'דאיהו נמי לאו כי הדדי משוי'. This describes only a planted change; the clean text is right."
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "P19: the segment opens 'דִּתְנַן: וְכוּלָּן' with the Mishnah formula, and Sefaria's English shown calls it 'a baraita'. The page alone cannot settle the source and it shows no outside check of this line, so on the doubt it stays at S2 and goes to the outside check. The words are Sefaria's English on this segment, not the write-up or Rashi English.",
+      "ownerLayer": true
+     }
+    },
+    "mc1-86a-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Every listed clean field gives the large and small payments to Abaye and day by day to Rava, matching 'אביי אמר נותן לו שבת גדולה ושבת קטנה'. This describes only a planted change; the clean text is right."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "argumentFlow[8].speaker is Gemara in the clean page for 'פיחת אצל רבו פלוגתא דאביי ורבא'. This describes only a planted change; the clean text is right."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean prerequisite item says five payments, matching Rashi on 'חייב בכולן' (חמשה דברים). This describes only a planted change; the clean text is right."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean display.whats says the Mishna makes one who humiliates a blind person liable, matching 'המבייש את הסומא חייב'. This describes only a planted change; the clean text is right."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean takeaway has no sentence on later practice; it stops at the Gemara's 'מתניתין רבי שמעון היא'. This describes only a planted change; the clean text is right."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean step says 'Rashi explains: the least among the poor, to be lenient', crediting 'פחותים שבעניים להקל' to Rashi. This describes only a planted change; the clean text is right."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "sugyot[3].finalRuling is empty in the clean page, as it should be with two answers ending in 'ואי בעית אימא אפילו תימא רבי מאיר'. This describes only a planted change; the clean text is right."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean rashi[24].en says 'he does not give him the value', matching 'דהא לרבא לא יהיב ליה דמי'. This describes only a planted change; the clean text is right."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean rashi[34].en says there is no end to the payment, matching 'שהרי אין לדמי בשתו סוף אלא'. This describes only a planted change; the clean text is right."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean rashi[44].en renders Sanhedrin 79 and 'נתכוון להרוג את זה', its own line. This describes only a planted change; the clean text is right."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean rashi[42].en says 'he is exempt', matching 'זה כו' פטור'. This describes only a planted change; the clean text is right."
+     },
+     "F12": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "reason": "P19: the segment opens 'דִּתְנַן: וְכוּלָּן' with the Mishnah formula, and Sefaria's English shown calls it 'a baraita'. The page alone cannot settle the source and it shows no outside check of this line, so on the doubt it stays at S2 and goes to the outside check. The words are Sefaria's English on this segment, not the write-up or Rashi English.",
+      "ownerLayer": true
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "module": "bavakamma",
+ "daf": "6b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-6b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a91bb4820113ae903",
+   "rulings": {
+    "mc1-6b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean step text says 'he is exempt from paying', which matches והזיקו פטור מלשלם. The finding describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean speaker of argumentFlow[1] is 'Ravina', which matches רבינא אמר לאתויי. The finding describes only a planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean text says 'A baraita then explains the verse', matching ת\"ר מיטב שדהו ומיטב כרמו ישלם; the rest of the field agrees with the Hebrew. The finding describes only a planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean learningBlocker says 'The two Tannaim', matching דברי רבי ישמעאל ר' עקיבא אומר. The finding describes only a planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "All the listed clean fields give the valuation by the harmed party to Rabbi Yishmael, as in ישמעאל סבר בדניזק שיימינן, and name Rav Acha bar Yaakov only for the case; read whole, they agree with the page. The finding describes only a planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean coreMove, step 1 speaker and whats give the case to Rav Acha bar Yaakov, as in אלא אמר רב אחא בר יעקב. The finding describes only a planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean whats of topic 4 has no sentence about the Rambam; it ends at the cut-off objection לא יהא אלא בעל חוב. The finding describes only a planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean finalRuling of topic 4 is empty, which is right for a discussion cut off at לא יהא אלא בעל חוב. The finding describes only a planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 48 says 'the comparison does not come', matching ולא אתי גזרה. The finding describes only a planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 56 says 'he is exempt', matching מזיק את ההקדש פטור. The finding describes only a planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 60 reads 'it belongs to the priests and is like the field of an ordinary person', matching לכהנים הוי וכשדה הדיוט דמי. The finding describes only a planted change."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 66 reads 'in the yovel etc., that it belongs to the priests', matching ביובל וגו' דלכהנים הוי. The finding describes only a planted change."
+     },
+     "F13": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "The line has only ובעל, the Rashi catchword; the English 'and a creditor' supplies חוב without brackets. It is a correct completion (next Rashi: ובעל חוב דינו בבינונית), so a minor clarifying word under P7."
+     },
+     "F14": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "'after the owner was given time' is loose against בתוך הזמן והזיקו פטור לאחר הזמן חייב; it should say after the time ran out. The topic on the same page states both cases correctly, so it is wording only."
+     }
+    },
+    "mc1-6b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Every listed clean field has Rav Acha bar Yaakov stating the case and Rabbi Yishmael valuing by the harmed party, matching ישמעאל סבר בדניזק שיימינן; no exchange stands in the clean text. The finding describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean finalRuling of topic 3 is empty, so no ruling is claimed for the dispute ישמעאל סבר בדניזק שיימינן ורבי עקיבא סבר בדמזיק. The finding describes only a planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean speaker of the case analysis is 'Gemara', which fits the unnamed question היכי דמי. The finding describes only a planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean ahaMoment says 'Within it he is exempt, and after it he is liable', matching ונפלו בתוך הזמן והזיקו פטור. The finding describes only a planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean whats says 'A baraita then explains the verse', matching מיטב שדהו ומיטב כרמו ישלם; no 'Mishnah' label is there. The finding describes only a planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "The clean learningBlocker says 'The two Tannaim', matching דברי רבי ישמעאל ר' עקיבא אומר. The finding describes only a planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "The clean ahaMoment of topic 2 has no sentence about the Rambam; it only restates Rava on כחושה אכל and שמינה. The finding describes only a planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 2 says 'if it did damage he is liable', matching ואם הזיק חייב. The finding describes only a planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 20 reads 'a rich bed, it is certainly right that he should pay for', matching ערוגה שמינה. ודאי דין הוא דלשלם. The finding describes only a planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 28 reads 'from his fellow, and the proof is on him', matching מחבירו ועליו הראיה. The finding describes only a planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean Rashi 26 says 'because we do not know, he pays', matching משום דלא ידעינן משלם. The finding describes only a planted change."
+     }
+    }
+   }
+  }
+ ]
+}

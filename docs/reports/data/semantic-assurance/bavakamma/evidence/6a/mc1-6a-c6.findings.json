@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-6a-c6",
+ "daf": "6a",
+ "pageReading": "Lines 1-2: end of the answer about fire (scorched plowed field, singed stones). Line 2: Gemara asks what 'what they share' adds; lines 2-4 Abaye: stone, knife, load placed on a roof that fell in an ordinary wind. Lines 4-7: if damaging as they go, it is fire. Lines 8-13: after rest, ownerless is the pit for Rav and Shmuel, not ownerless is the pit for Shmuel. Lines 14-17: ownerless, unlike the pit (other force); fire proves, fire goes and damages, pit proves. Lines 17-19 Rava: rolling pit; lines 19-24 same objection; lines 24-28 his act did not cause it, ox and pit. Lines 28-32 Rav Adda bar Ahava: baraita on gutters and caves, liable despite permission. Lines 32-40 objection (his force; pit). Lines 40-41 pit is without permission, this is with; line 42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אש תוכיח מה לאש"
+   },
+   "problem": "The derivation from fire and the pit continues the anonymous answer (le'olam de'afkerinhu); Abaye speaks only on lines 2 to 4.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of the three answers the objection to the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "בור תוכיח וחזר הדין"
+   },
+   "problem": "Only two sources are played against each other here, fire and the pit, not three.",
+   "fix": "each of the two, fire and the pit, answers the objection to the other"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "וחזר הדין"
+   },
+   "problem": "Nothing on the page mentions doubts or any rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "רב אדא בר אהבה אמר"
+   },
+   "problem": "The topic exchanges Rav Adda bar Ahava and Shmuel: Rav Adda bar Ahava brings the baraita, and the two opinions in the objection are Rav and Shmuel, with Shmuel the one who learns all of them from the pit.",
+   "fix": "Title and speaker: Rav Adda bar Ahava. In the objection: for both Rav and Shmuel; if he did not make it ownerless, then for Shmuel."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "The baraita holds them exempt even though they had permission.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אם הזיקו חייבים לשלם"
+   },
+   "problem": "The baraita says they are liable to pay, not exempt.",
+   "fix": "The baraita holds them liable even though they had permission."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אם הזיקו חייבים לשלם"
+   },
+   "problem": "The page states no halakhic conclusion; it cites a baraita's rule inside a discussion that is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty, or give only the baraita's rule named as the baraita's."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "which the baraita already taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ותנא ליה במתניתין"
+   },
+   "problem": "Rashi says the Mishnah already taught damage by a person, not the baraita.",
+   "fix": "which the Mishnah already taught"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "\"Fire will prove it\" - and this is why the Mishnah took \"what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "היינו אש. דתולדה"
+   },
+   "problem": "The helper English of Rashi 12 and Rashi 28 is exchanged: line 12 reads 'can you include? This is fire', line 28 reads 'Fire will prove it, and this is why the Mishnah took what'.",
+   "fix": "rashi[12]: can you include? \"This is fire\" - for it is a subcategory. rashi[28]: \"Fire will prove it\" - and this is why the Mishnah took \"what"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong addition; S1 reversed polarity",
+   "quote": "so too he is exempt for any hazard of his",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "אף כל תקלתו"
+   },
+   "problem": "Rashi says that any such hazard of his that he made ownerless is liable (line 25: שהפקיר חייב); 'exempt' is the opposite.",
+   "fix": "and opening, so too any hazard of his"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation lost",
+   "quote": "of the owner did cause the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "שאין מעשה"
+   },
+   "problem": "Rashi says that no act of the owner caused the damage (שאין מעשה בעלים גרמו); read together the two lines say the owner's act did cause it.",
+   "fix": "rashi[43]: for no act; rashi[44]: of the owner caused the damage, but his property did damage,"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 case widened into a general rule",
+   "quote": "permission to put something in the public domain does not free a person from paying",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "פותקין ביבותיהן וגורפין"
+   },
+   "problem": "The baraita speaks of opening gutters and clearing caves in the rainy season, not of anything put in the public domain.",
+   "fix": "permission to clear waste out into the public domain in the rainy season does not free a person from paying if it does damage",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 missing condition",
+   "quote": "after it rests it is something that needs both the pit and fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "היינו בור"
+   },
+   "problem": "That holds only where the owner declared it ownerless; if not, the Gemara says that for Shmuel it is simply the pit.",
+   "fix": "after it rests, if he made it ownerless, it needs both the pit and fire",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Vilna line breaks against a printed page",
+  "Chullin 17b, Bava Kamma 28b and 49b cited by Rashi"
+ ]
+}

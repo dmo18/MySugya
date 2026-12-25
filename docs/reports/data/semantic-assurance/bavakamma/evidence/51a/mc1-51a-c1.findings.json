@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-51a-c1",
+ "daf": "51a",
+ "pageReading": "Lines 1-3: Rav Nachman (continued from 50b) answers that the Mishnah exempts because there is no hevel; hevel is lacking for death but present for injury. Lines 3-10: Rava objects from the stoning house, three heights in all; reply: by your view ten would do, so the height is for a good death (Rav Nachman in the name of Rabbah bar Avuh), and not higher because of disfigurement. Lines 10-20: Rava objects from the parapet teaching (public domain ten higher, exempt; ten lower, liable); Rav Nachman: less than ten is not a house; Rava: the inside is less than ten; Rav Nachman: hollowed out inside; Rava: then even less than ten outside. Lines 20-24: rather, Rav Nachman's reason is four from belly to ground plus six of the channel; the Mishnah's ten is where the animal rolled in. Lines 25-26: Mishnah, pit of two partners, the second is liable. Lines 26-34: the Gemara asks how to find it; Rabbi Akiva's view, an agent, five and five, Rabbi and the Rabbis; Rabbi Yochanan: both pulled out a clump together. Lines 34-46: baraita of nine and ten, Rabbis and Rabbi; derivations from opens/digs, then one and not two; Rabbi: not an ox's pit; the last is liable from 'and the dead animal shall be his', also used by Rava for a disqualified consecrated ox. Lines 46-48: ten, twenty, thirty, all liable, against plastered and decorated, the last liable. Line 49: catchword; left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "איתיביה"
+   },
+   "problem": "The objector in this topic is Rava, who raises objections against Rav Nachman (50b foot: איתיביה רבא לרב נחמן). These four objection steps name Rav Nachman, the one who answers. The two sages are exchanged throughout the topic.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "א\"ל שאני בית"
+   },
+   "problem": "The one who answers 'a house is different' and 'he hollowed it out inside' is Rav Nachman, replying to Rava. The steps name Rava.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rava's reason",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "היינו טעמא דר\"נ"
+   },
+   "problem": "The Hebrew says this is the reason of Rav Nachman, and Rashi says it is no difficulty for Rav Nachman. The write-up attributes the reason to Rava in every one of these fields.",
+   "fix": "Rav Nachman's reason (and Rav Nachman for Rava in all these fields)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "someone fell from the house into it, he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "ונפל מתוכו לתוכה חייב"
+   },
+   "problem": "When the public domain is ten lower and someone falls from the house into it, the teaching says he is liable, not exempt. It also contradicts the source note and the topic's overview.",
+   "fix": "someone fell from the house into it, he is liable"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "הניחא לרבי ולנזקין משכחת לה אלא לרבי ולמיתה"
+   },
+   "problem": "This question is the anonymous Gemara's. Rabbi Yochanan speaks only afterwards (אמר רבי יוחנן, lines 33 to 34), with the answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "looks for the Mishnah behind the Rabbis' view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "טעמא דרבנן דאמר קרא"
+   },
+   "problem": "The Gemara looks for a verse behind the Rabbis' view, not a Mishnah.",
+   "fix": "looks for the verse behind the Rabbis' view"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ולא שנים ורבי ההוא מיבעי ליה"
+   },
+   "problem": "No halacha is ruled in these lines; the dispute between Rabbi and the Rabbis stays undecided, as the topic's own resolution says. The field also gives both sides' readings as a ruling.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "כולן חייבין ורמינהו"
+   },
+   "problem": "The Rambam and later rulings are not on this page, and with two opposed teachings left open 'this view' has no referent.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "כולן חייבין ורמינהו אחד החופר בור עשרה"
+   },
+   "problem": "Only two teachings are set against each other: the three diggers, and the one who plastered and decorated. The summary and the takeaway also say two.",
+   "fix": "two teachings"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "away. Gemara: \"There is no agent for a matter of transgression\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מתוך רה\"ר לתוכו על גגו: פטור"
+   },
+   "problem": "The English belongs to Rashi line 30. This line says: from inside the public domain into it, onto its roof; exempt.",
+   "fix": "from inside the public domain into it, onto its roof. \"Exempt\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from inside the public domain into it, onto its roof. \"Exempt\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "אין שליח לדבר עבירה"
+   },
+   "problem": "The English belongs to Rashi line 8. This line finishes 'when he went away' and opens the comment on there being no agent for transgression.",
+   "fix": "away. Gemara: \"There is no agent for a matter of transgression\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "its inside is ten",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "לא הוי גואי י'"
+   },
+   "problem": "Rashi says that once the ceiling and plaster are taken off, the inside is not ten. The English drops the negative.",
+   "fix": "and its inside is not ten"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "to make his sender exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "להתחייב שולחו אלא שליח מיחייב"
+   },
+   "problem": "The Hebrew says to make his sender liable: there is no agency that would make the sender liable; rather the agent is liable. 'Exempt' reverses it.",
+   "fix": "to make his sender liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 756,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 31
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Cross references outside the packet (Sanhedrin 45a, Bechorot 15a, Bava Kamma 50a)"
+ ]
+}

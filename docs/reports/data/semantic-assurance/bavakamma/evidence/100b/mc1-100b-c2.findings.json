@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-100b-c2",
+ "daf": "100b",
+ "pageReading": "Lines 1-2: end of a baraita begun on 100a about a broken partition: he is told 'repair it' (line 1), it breaks again and he is told again, he gives up and does not repair it, so he has made (the grain) forbidden and is liable for it. Rashi: one part in two hundred grows while it is broken; forbidden matter is nullified only with two hundred permitted against one, and here there are 199. Lines 3-6: Mishnah: wool given to a dyer and burned by the cauldron: he pays the value of the wool; dyed ugly: the smaller of expense and gain (anonymous; Rashi: according to all). Lines 6-10: dyed black instead of red or the reverse: Rabbi Meir: value of the wool; Rabbi Yehuda: the smaller of expense and gain. Lines 11-12: Gemara: what is ka'ur? Rav Nachman in the name of Rabbah bar bar Chana: kalbos. What is kalbos? Rabbah bar Shmuel said: (continued on 101a). Line 13: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אחד ממאתים"
+   },
+   "problem": "Rashi counts in two hundred (one part in two hundred; nullified only in two hundred and one, with 199 permitted here). The write-up says three hundred.",
+   "fix": "two hundred (one part in two hundred; nullified only when there are two hundred permitted parts against one)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "נפרצה אומר לו גדור"
+   },
+   "problem": "The words that he is told again to repair the breach are the baraita's own, not Rashi's.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "he has made it permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "קידש וחייב באחריותו"
+   },
+   "problem": "The baraita says he has made the grain forbidden, not permitted.",
+   "fix": "he has made it forbidden and is liable for it"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר רבה בר שמואל כפרא"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice; the amud ends in the middle of the Gemara's explanation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "צבעו כאור אם השבח יתר"
+   },
+   "problem": "The ruling on wool dyed in an ugly way is the anonymous Mishnah; Rabbi Yehuda speaks only later, on the wrong color (and Rashi says this rule is according to everyone).",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Rabbi Yehuda penalizes the dyer for making a change.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דקניס ליה להאי דשינה"
+   },
+   "problem": "That Rabbi Yehuda penalizes the one who changed is Rashi's explanation; the Gemara on this amud says nothing about it.",
+   "fix": "Rashi explains that Rabbi Yehuda penalizes the dyer for making a change."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ר' יהודה אומר אם השבח יתר"
+   },
+   "problem": "The page states no halachic conclusion; it records an anonymous rule and an undecided dispute between Rabbi Meir and Rabbi Yehuda.",
+   "fix": "Leave finalRuling empty, or state only the Mishnah's rule for burned and ugly-dyed wool without saying the halacha follows it."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing the sense",
+   "quote": "and become permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ותאסר: נתייאש ולא גדרה"
+   },
+   "problem": "ותאסר means and it becomes forbidden.",
+   "fix": "and become forbidden."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "and there is no change by which he would acquire it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "נותן לו. לצבע את היציאה ולא"
+   },
+   "problem": "This English belongs to another printed line (entry 17); entry 13 says that he gives the dyer the expense and not (the full wage).",
+   "fix": "the dyer. \"He gives him\" - [he gives] the dyer the expense, and not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "[he gives] the dyer the expense",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "וליכא שנויא דנקנייה"
+   },
+   "problem": "This English belongs to entry 13; entry 17 says there is no change by which he would acquire it, then opens \"To dye for him\".",
+   "fix": "and there is no change by which he would acquire it. \"To dye for him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "he does benefit from the gain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ולא נתהני משבחא"
+   },
+   "problem": "Rashi says he does not benefit from the gain.",
+   "fix": "he does not benefit from the gain"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 25,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "The printed Hebrew against a scan of the Vilna page",
+  "The meaning of kalbos, which is explained only on the next amud"
+ ]
+}

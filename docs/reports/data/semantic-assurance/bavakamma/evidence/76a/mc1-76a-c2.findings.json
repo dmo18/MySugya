@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-76a-c2",
+ "daf": "76a",
+ "pageReading": "Line 1: end of Rabbi Elazar's answer in the name of Rav (from 75b): teach 'the payment of the double'. Lines 1-4: Mishnah lemma, stole, consecrated, then slaughtered or sold; the Gemara accepts no liability for slaughter (it is hekdesh's). Lines 4-5: but liable for consecrating, since selling to Heaven is like selling to a commoner. Lines 5-7: answer, Rabbi Shimon, offerings one is responsible for stay with the owner. Lines 7-8: rejected, the latter clause is Rabbi Shimon so the first is not. Lines 8-10: rather lesser sanctity, per Rabbi Yosei HaGelili. Lines 10-15: then most sacred offerings would be liable, and the Mishnah should have said so. Lines 15-20: rather no difference; sale moves the ox from Reuven to Shimon, consecration leaves it Reuven's. Lines 21-25: Rabbi Shimon should have said the opposite. Lines 26-28: he speaks of another matter, one who steals after a thief or hekdesh from the owner's house (exempt), from the verse (lines 28-29). Lines 29-33: Rabbi Shimon: liable if responsibility is borne, else exempt. Lines 33-36: unfit slaughter is not slaughter. Lines 36-39: Rav Dimi/R. Yochanan: unblemished, inside, for owner's sake; but principal returned; R. Yitzchak bar Avin: blood spilled. Lines 39-40: Ravin/R. Yochanan: inside, not for owner's sake. Line 41 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הא מני ר\"ש היא דאמר"
+   },
+   "problem": "The first answer says the Mishnah follows Rabbi Shimon, not Rabbi Yosei; the rejection (lines 7-8) is that the first clause is not Rabbi Shimon.",
+   "fix": "Rabbi Shimon"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ואליבא דר' יוסי הגלילי"
+   },
+   "problem": "The sage is Rabbi Yosei HaGelili, not Rabbi Shimon HaGelili.",
+   "fix": "Rabbi Yosei HaGelili"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar, in the name of Rav (continued from 75b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמרי בשלמא אטביחה לא מחייב"
+   },
+   "problem": "The question 'let him be liable for consecrating' is the anonymous Gemara's (opened by the word at line 2), not Rabbi Elazar's, whose answer ends at the first words of line 1.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: rejected proposal presented as accepted",
+   "quote": "This accepts the second suggestion.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "לעולם לא שנא קדשי קדשים"
+   },
+   "problem": "This sentence is part of the objection that sinks the second suggestion (lesser sanctity only); the Gemara does not accept it, and concludes there is no difference.",
+   "fix": "Delete the sentence, or say: this is how the Mishnah would have been worded if the second suggestion were right.",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "acquire it. But this does not seem right to me, for about a slaughter like this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לשלמים: דר' יוסי הגלילי"
+   },
+   "problem": "The English is that of another Rashi line (entry 22); this line says 'as a peace offering. Of Rabbi Yosei HaGelili, in the first chapter'.",
+   "fix": "\"as a peace offering. \\\"Of Rabbi Yosei HaGelili\\\" - in the first chapter\""
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "as a peace offering. \"Of Rabbi Yosei HaGelili\" - in the first chapter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "זכו ולא נהירא לי"
+   },
+   "problem": "The English is that of entry 13; this line says 'they acquire it. But this does not seem right to me, for about a slaughter like this'.",
+   "fix": "acquire it. But this does not seem right to me, for about a slaughter like this"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "Therefore it is a sale.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "הלכך לאו מכירה היא"
+   },
+   "problem": "Rashi says it is NOT a sale; the English says the opposite.",
+   "fix": "Therefore it is not a sale."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "\"That he does not bear responsibility for, he is exempt\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שאין חייב באחריותן חייב"
+   },
+   "problem": "The lemma ends in liable, not exempt.",
+   "fix": "\"That he does not bear responsibility for, he is liable\""
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "שמעון אומר קדשים שחייב באחריותן"
+   },
+   "problem": "Nothing on the page says Rabbi Shimon's view was accepted in practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states, it is the owner who consecrated the animal and bears the responsibility.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "בעלים קאי דכיון דחייב בעלים באחריות"
+   },
+   "problem": "That the owner consecrated it and therefore bears the responsibility is Rashi's explanation; the Gemara only speaks of one who steals hekdesh from the owner's house.",
+   "fix": "Rashi states that it is the owner who consecrated the animal and bears the responsibility."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "כי אתא רבין אמר רבי יוחנן"
+   },
+   "problem": "There are two reports (Rav Dimi and Ravin), and the ahaMoment lists only two conditions (a fit slaughter, principal not returned), so 'three reports' and 'three tests' are wrong.",
+   "fix": "two reports; two tests"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "בשוחט תמימים בפנים שלא לשם בעלים"
+   },
+   "problem": "No ruling is stated on these lines; two versions of an explanation are given and not decided.",
+   "fix": "Empty finalRuling."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "The Sefaria English cross-references '(70a)' in segment l10 and '(see 74b)' in l05: the cited Mishnah and passage are not in the packet, so the page numbers were not verified.",
+  "Verse citation Exodus 22:6 checked from memory only, not looked up outside the packet."
+ ]
+}

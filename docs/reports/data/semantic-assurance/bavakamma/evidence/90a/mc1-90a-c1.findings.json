@@ -1,0 +1,408 @@
+{
+ "reviewId": "mc1-90a-c1",
+ "daf": "90a",
+ "pageReading": "Lines 1-2: Rava's rule, begun at the foot of 89b: consecration, chametz and freeing remove a lien. 2-4: the Gemara asks if this is a dispute of tannaim. No: all accept Rava, but the Sages strengthened the husband's lien. 4-6: or, none of these tannaim accept the ordinance of Usha, and they dispute whether ownership of produce is like ownership of the body. 7-9: that is the dispute in a baraita: one sells his slave on condition that he serve the seller thirty days. 9-11 Rabbi Meir: the first owner is in the law of a day or two (under him; produce is like the body). 11-13 Rabbi Yehuda: the second (his money; produce is not like the body). 13-17 Rabbi Yosei: both, since he is in doubt and a doubt about life is judged leniently. 17-20 Rabbi Eliezer: neither. 20-21 Rava: Rabbi Eliezer's reason is \"for he is his money\", money that is his alone. 21-24: Ameimar, that a man and a woman who sold usufruct property did nothing, follows Rabbi Eliezer. 24-30: the baraita that a half slave and a slave of two partners do not go free through extremities is also Rabbi Eliezer, as Rav Mordekhai told Rav Ashi in the name of Rava: \"his slave\" means his alone. 30-36 Mishnah: a blow, a sela, or a maneh according to Rabbi Yehuda in the name of Rabbi Yosei HaGelili; a slap, two hundred zuz; back of the hand, four hundred; ear, hair, spit, cloak, a woman's head, four hundred. 37: catchword. The Mishnah is unfinished.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Eliezer says both, and Rabbi Yosei says neither",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רבי יוסי אומר שניהם ישנן"
+   },
+   "problem": "The two sages are exchanged. In the Hebrew Rabbi Yosei says both are in the law and Rabbi Eliezer says neither is. The next sentences then give Rabbi Yosei's doubt to Rabbi Eliezer and Rava's verse to Rabbi Yosei.",
+   "fix": "Rabbi Yosei says both, and Rabbi Eliezer says neither ... says that Rabbi Yosei is uncertain. Rava finds Rabbi Eliezer's reason in the verse"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Eliezer, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רבי יוסי אומר שניהם ישנן"
+   },
+   "problem": "The one who says both are in the law is Rabbi Yosei, not Rabbi Eliezer.",
+   "fix": "Rabbi Yosei, in the baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Eliezer is uncertain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מספקא ליה קנין פירות"
+   },
+   "problem": "The uncertainty explains Rabbi Yosei, whose words come just before it, not Rabbi Eliezer.",
+   "fix": "Rabbi Yosei is uncertain"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yosei, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רבי אליעזר אומר שניהם אינן"
+   },
+   "problem": "The one who says neither is in the law is Rabbi Eliezer, not Rabbi Yosei.",
+   "fix": "Rabbi Eliezer, in the baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "What is Rabbi Yosei's reason?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מ\"ט דרבי אליעזר"
+   },
+   "problem": "Rava asks for Rabbi Eliezer's reason. The step's own source note also says Rabbi Eliezer.",
+   "fix": "What is Rabbi Eliezer's reason?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rava explains Rabbi Yosei from a verse instead",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מ\"ט דרבי אליעזר"
+   },
+   "problem": "Rava explains Rabbi Eliezer from the verse. The first three opinions are those of Rabbi Meir, Rabbi Yehuda and Rabbi Yosei.",
+   "fix": "Rava explains Rabbi Eliezer from a verse instead"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong names (P8)",
+   "quote": "Rabbi Eliezer and Rabbi Yosei look at the same two people and reach opposite results. One includes both of them, out of doubt, and the other includes neither. Rava explains that for him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רבי אליעזר אומר שניהם אינן"
+   },
+   "problem": "The order of the names makes Rabbi Eliezer the one who includes both out of doubt and Rabbi Yosei the one Rava explains. It is the other way round.",
+   "fix": "Rabbi Yosei and Rabbi Eliezer look at the same two people and reach opposite results."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rabbi Eliezer includes both people in the law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רבי יוסי אומר שניהם ישנן"
+   },
+   "problem": "The one who includes both is Rabbi Yosei, and the correction (\"he is uncertain\") is about him.",
+   "fix": "Rabbi Yosei includes both people in the law"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rabbi Yosei's view that neither of them is in this law",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רבי אליעזר אומר שניהם אינן"
+   },
+   "problem": "The view that neither is in the law is Rabbi Eliezer's.",
+   "fix": "Rabbi Eliezer's view that neither of them is in this law"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts the suggestion that Rava's statement is disputed by the tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לא דכולי עלמא אית להו דרבא"
+   },
+   "problem": "The Gemara rejects the suggestion: No, everyone accepts Rava's rule.",
+   "fix": "The Gemara rejects the suggestion that Rava's statement is disputed by the tannaim."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (continued from 89b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לימא דרבא תנאי היא"
+   },
+   "problem": "The question is about Rava's statement and is asked by the Gemara, not by Rava.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "עבדו המיוחד לו"
+   },
+   "problem": "Nothing on the page speaks of later practice. The unit ends with the explanation of the baraita by Rabbi Eliezer's view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "נותן לו סלע רבי יהודה אומר"
+   },
+   "problem": "The page never says that the halacha follows this. The Mishnah has an open dispute, is not finished on this amud, and the topic's own resolution says so. P3 requires the field to be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The Gemara states \"pulled\", and adds that in Bekhorot he heard it explained as making a nick",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "צרם. משך ובבכורות"
+   },
+   "problem": "This is Rashi's comment, not the Gemara's. There is no Gemara on this Mishnah on this amud.",
+   "fix": "Rashi explains \"pulled\", and adds that in Bekhorot he heard it explained as making a nick."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "For a slap the baraita says two hundred zuz.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "סטרו נותן לו מאתים זוז"
+   },
+   "problem": "The two hundred zuz for a slap is stated in the Mishnah, not in a baraita.",
+   "fix": "For a slap the Mishnah says two hundred zuz."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "but sanctity of value is strong enough",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "קדושת דמים לא אלימי לאפקועי"
+   },
+   "problem": "The Hebrew says sanctity of value is NOT strong enough to remove the lender's lien. The English drops the negative and also contradicts the write-up.",
+   "fix": "but sanctity of value is not strong enough"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "benefit from it is forbidden after Pesach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "מותר בהנאה לאחר הפסח"
+   },
+   "problem": "The Hebrew says benefit is permitted after Pesach.",
+   "fix": "benefit from it is permitted after Pesach"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "die under his hand but stayed alive for a day or",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "גוביינא ולאו שיעבוד אלא קנייה"
+   },
+   "problem": "This English belongs to Rashi line 32. The Hebrew here says that it need not be collected and is an actual acquisition, not a lien.",
+   "fix": "to be collected, and this is not a lien but an actual"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "to be collected, and this is not a lien but an actual",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "מת תחת ידו אלא עמד"
+   },
+   "problem": "This English belongs to Rashi line 21. The Hebrew here says that he did not die under his hand but stayed alive for a day or two.",
+   "fix": "die under his hand but stayed alive for a day or"
+  },
+  {
+   "id": "F20",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-090a-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "<b>a man or a woman,</b> i.e., a husband or a wife, <b>who sold</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-090a-l21",
+    "quote": "אִישׁ וְאִשָּׁה"
+   },
+   "problem": "The Hebrew says \"a man and a woman who sold\", and Rashi reads it as including a sale by both together. The bold \"or\" suggests only a sale by one of them.",
+   "fix": "a man and a woman, i.e., a husband and his wife, who sold",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 432,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Background item of topic 1: what Rashi on 89b says (the tooth and eye explanation, and the husband's lien under the ordinance of Usha), because the packet has no 89b Rashi.",
+  "Rashi's citations of Arakhin 23b, Pesachim 30b, Kiddushin 25a, Sanhedrin 58b and Bekhorot 34a were checked only for faithful translation, not against those pages."
+ ]
+}

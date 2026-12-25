@@ -1,0 +1,312 @@
+{
+ "reviewId": "mc1-94b-c1",
+ "daf": "94b",
+ "pageReading": "Lines 1-2: end of the report, begun on 94a, of Shmuel in Abaye's wording: they said the halakha is like Rabbi Shimon ben Elazar, and he himself does not hold so (Rashi: Shmuel). Lines 2-6: Rabbi Chiya bar Abba in the name of Rabbi Yochanan: by Torah law a changed stolen item goes back as it is, from the verse; our Mishnah is due to the ordinance for those who repent. Lines 6-8: objection from his rule that the halakha is like an unattributed Mishnah, and the Mishnah that one who dyed the wool is exempt. Lines 8-11: Rabbi Yaakov heard from him: planed wood made into vessels, a change that goes back. Lines 11-14: baraita: robbers and lenders at interest who returned, we do not accept from them. Lines 14-20: Rabbi Yochanan: taught in the days of Rabbi; the baraita of the man, his wife and the belt. Lines 20-23: objection from the baraita of interest money left to children: they are exempt, so the father is obligated. Lines 24-28: the father too is exempt; the children are named because of the latter clause on a specific item, returned for the father's honor. Lines 28-32: why honor such a father? He repented (as Rav Pinchas said) and died before he managed to return it. Lines 32-35: baraita that robbers, meaning lenders at interest, return even though they collected; they return and we do not accept, to fulfill the duty toward Heaven. Lines 35-37: baraita on shepherds, collectors and tax collectors; same answer. Lines 37-39: two difficulties: why is their repentance difficult, and the latter clause on public needs, which Rav Chisda explains as pits, ditches and caves. Line 39: one is before the ordinance and one after. Lines 39-41: now that Rav Nachman said it is when the stolen item does not exist, both can be after the ordinance; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, reversed term",
+   "quote": "before he dyed it, he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "עד שצבעו פטור"
+   },
+   "problem": "The Mishnah says that he is exempt (פטור), not obligated. The objection rests on the exemption, and step 5 of the same topic says exempt.",
+   "fix": "before he dyed it, he is exempt"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "כגון שגזל עצים משופין ועשאן כלים"
+   },
+   "problem": "Nothing on the page speaks of doubts or of a stringent rule for them. Rabbi Yaakov only narrows the case to planed wood made into vessels.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer: verse called a Mishnah",
+   "quote": "The source is the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "שנאמר והשיב את הגזלה אשר גזל"
+   },
+   "problem": "The words are introduced by שנאמר and are a verse in the Torah, not a Mishnah. The point of the step is that this is Torah law, as against the Mishnah that follows.",
+   "fix": "The source is the verse"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rabbi Yaakov reports that Rabbi Yochanan's words were about a change that goes back to how it was",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "לדידי מפרשא לי מיניה דרבי יוחנן"
+   },
+   "problem": "The lines state no halakhic conclusion. Rabbi Yaakov only explains which case Rabbi Yochanan spoke about, so the bottom line presents an explanation as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "מיתיבי הניח להם אביהם מעות של רבית"
+   },
+   "problem": "This step is the Gemara's objection (מיתיבי) from a baraita, raised against the teaching. Rabbi Yochanan does not speak here.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "והשתא דאמר רב נחמן בשאין גזילה קיימת"
+   },
+   "problem": "The statement about a stolen item that no longer exists is Rav Nachman's, not Rav Chisda's. The page summary and the step's own source note name Rav Nachman.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ואמר רב חסדא בורות שיחין ומערות"
+   },
+   "problem": "The statement that public needs means pits, ditches and caves is Rav Chisda's, not Rav Nachman's. The step's own source note says Rav Chisda.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "raises three difficulties",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אי הכי אמאי תשובתן קשה ועוד אימא סיפא"
+   },
+   "problem": "The Gemara raises two difficulties: why their repentance is difficult, and (ועוד) the latter clause about public needs. The correction itself lists only two.",
+   "fix": "raises two difficulties"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"The specific\" - a thing that is recognizable to the public: this is what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "כלים אלא דמי עצים אלמא קני"
+   },
+   "problem": "The English belongs to Rashi line 18 (המסויים). This line says that he pays the value of wood and not vessels, so we see that he acquires.",
+   "fix": "vessels but the value of wood; so we see that he acquires"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "vessels but the value of wood; so we see that he acquires",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "המסויים. דבר הניכר לרבים זו היא"
+   },
+   "problem": "The English belongs to Rashi line 5. This line explains the specific item as a thing the public recognizes.",
+   "fix": "\"The specific\" - a thing that is recognizable to the public: this is what"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "before he dyed it, he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "עד שצבעו פטור. לגמרי"
+   },
+   "problem": "Rashi quotes פטור, exempt, and adds that he is entirely exempt. The English says the opposite.",
+   "fix": "before he dyed it, he is exempt"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed negation",
+   "quote": "and they do have to honor him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ואינן חייבין בכבודו"
+   },
+   "problem": "Rashi says that the children are not obligated to honor him, because this father did not do the deeds of his people. The English says the opposite.",
+   "fix": "and they do not have to honor him"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "P10, wording against Rashi",
+   "quote": "they return to those who are recognized",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "למי שמכיר שלו שגזלוהו"
+   },
+   "problem": "Rashi explains למכירין as one who recognizes what is his, an active sense, and the Rashi English on screen says so. The step gives a passive sense (people who are recognized) without saying that Rashi reads it otherwise. The same wording runs through the topic. The practical outcome is the same.",
+   "fix": "they return to those who recognize what is theirs",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-094b-l35b].en"
+   ],
+   "severity": "S3",
+   "rule": "Shown English against Rashi's reading",
+   "quote": "<b>to whomever they recognize</b> as victims of their theft",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-094b-l35b",
+    "quote": "וּמַחְזִירִין לְמַכִּירִין"
+   },
+   "problem": "Rashi line 30 (למי שמכיר שלו) takes the one who recognizes to be the owner who identifies his property, while the shown English makes the robbers the ones who recognize their victims.",
+   "fix": "to those who recognize what is theirs",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-094b-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss against the Hebrew",
+   "quote": "they are obligated to return</b> the item or money?",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-094b-l28",
+    "quote": "חַיָּיבִין לְהַחְזִיר"
+   },
+   "problem": "The baraita obligates the children only for a specific item. For interest money it says that they do not have to return it (lines 21 to 22), so the added words \"or money\" do not fit.",
+   "fix": "they are obligated to return the item?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Tosefta reference and other citations added in the shown English were judged from memory only, since no outside source may be opened.",
+  "The Hebrew letters were not compared with a scan of the printed page.",
+  "writeupFieldsChecked is an approximate count."
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-44b-c2",
+ "daf": "44b",
+ "pageReading": "Lines 1-2: end of the wall case: still pebbles? Rav Mari son of Rav Kahana: it goes bit by bit. 2-9: baraita supporting Shmuel against Rav: four combinations of death and kofer; mu'ad/tam, with/without intent. 10-19: unintended damage, Rabbi Yehuda liable, Rabbi Shimon exempt; Yehuda from kofer, Shimon from the ox's death; why not the reverse: payment from payment; ox's liability from ox's liability. 20-34: Mishnah (44a) inference that intending one and killing another is liable, not like Rabbi Shimon, who learns from the owner; owner from וארב לו; Rabbis use it (school of Rabbi Yannai) to exclude throwing a stone into a group; nine Jews and one non-Jew, kavua. 34-37: Mishnah of six oxen; Rabbi Yehuda exempts three without owners. 37-48: baraita from 'ox' seven times; Rav Huna: even gored then consecrated or made ownerless; proof from two cases; baraita; verdict added. 48-51: Mishnah on ox going to be stoned vs before verdict; watchmen, borrower, renter. 51-52: baraita, sold before verdict, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Mari, son of Rabbi Shimon",
+   "problem": "The Hebrew says Rav Mari is the son of Rav Kahana, not of Rabbi Shimon.",
+   "fix": "Rav Mari, son of Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רב מרי בריה דרב כהנא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Kahana",
+   "problem": "The disputant who exempts unintended damage and derives it from the killing of the ox is Rabbi Shimon, not Rav Kahana (who only appears as the father of Rav Mari). The exchange runs through the whole topic.",
+   "fix": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "שמעון פוטר מאי טעמא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page records the dispute of Rabbi Yehuda and Rabbi Shimon with each side's source and rules for neither. The bottom line invents a halachic ruling and even states both opposing derivations as that ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "ואין דנין תשלומין ממיתה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "liable to kofer and obligated from death",
+   "problem": "A mu'ad that killed without intent is exempt from death, not obligated.",
+   "fix": "The mu'ad without intent: liable to kofer and exempt from death.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ופטור ממיתה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement / P7",
+   "quote": "it does intend to kill",
+   "problem": "Rashi says the ox does not intend to kill; the English says it does.",
+   "fix": "and nevertheless it does not intend to kill.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אינו מתכוין להרוג"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "who do not expound",
+   "problem": "This line reads 'a stone into the midst: into a group of people, where there are'; the English shown belongs to a different Rashi line (entry 53).",
+   "fix": "a stone into the midst: into a group of people, where there are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "אבן לגו לתוך חבורת אנשים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "a stone into the midst: into a group of people",
+   "problem": "This line reads 'who do not expound \"its owner\" [to teach] that the killing'; the English shown belongs to entry 18.",
+   "fix": "who do not expound \"its owner\" [to teach] that the killing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "דלא דרשי בבעליו דנהוי מיתה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "it became ownerless, it is liable",
+   "problem": "Rashi says it is exempt (פטור); the English says liable.",
+   "fix": "and he died and it became ownerless, it is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "והוי ליה הפקר פטור"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara quotes the baraita",
+   "problem": "The quoted case (intended an animal, killed a person) is the Mishnah, which the Gemara quotes with וכו' and calls מתניתין, not a baraita.",
+   "fix": "The Gemara quotes the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "נתכוין להרוג את הבהמה והרג את האדם"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of Rabbi Yannai",
+   "problem": "The question about the owner himself and its verse are the anonymous Gemara; the school of Rabbi Yannai speaks only later, on what the Rabbis do with the verse.",
+   "fix": "Gemara, explaining Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ובעלים גופייהו מנלן דאמר קרא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "The proof rests on Rabbi Yehuda teaching two cases (the desert ox and the convert's ox), not three.",
+   "fix": "two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "ממאי מדקתני תרתי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "וגמר דין שוין כאחד"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Rashi entry 8 reads הבור in the packet; the English flags it as so printed; not checkable against another edition.",
+  "Exodus verse count of seven occurrences of שור was not independently verified against the verse text beyond Rashi."
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-79b-c1",
+ "daf": "79b",
+ "pageReading": "Lines 1-2: continuing from 79a, could the rental be of movables? Are movables subject to a deed (in surprise)? Rav Chisda: rental of land. Lines 3-7: Rabbi Elazar: one seen hiding in the woods who slaughtered or sold pays four and five; he did not pull it; Rav Chisda: he hit it with a stick; since seen he is a robber; since hiding he is a thief. Lines 7-16: who is a robber: Rabbi Abbahu, Benayahu; Rabbi Yochanan, the men of Shechem; Rabbi Abbahu holds that hiders are not robbers, Rabbi Yochanan that they hid so that people would not flee. Lines 16-26: Rabban Yochanan ben Zakkai answers his students: the robber equated servant and Master, the thief did not; three verses. Lines 26-32: Rabbi Meir, parable in the name of Rabban Gamliel. Lines 33-38: Rabbi Meir on work, Rabban Yochanan ben Zakkai on human dignity. Lines 38-46: Mishnah on small animals, chickens, pigs, dogs, snares. Lines 46-53: two baraitot on places, large animals, and thirty days before a festival or a son's feast; the Gemara explains the last one: once the festival passed he should not keep it. Line 54: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts the reading about movable property",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מטלטלי בני שטרא נינהו"
+   },
+   "problem": "The Gemara rejects this reading with a question of surprise (Rashi: בתמיה). The field reverses it and contradicts step 2 and the resolution.",
+   "fix": "The Gemara rejects the reading about movable property, and Rav Chisda explains that the rental of land is meant."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אמר ר' אלעזר ראוהו שהטמין בחורשין"
+   },
+   "problem": "The ruling about the man who hid in the woods is said by Rabbi Elazar, not Rabbi Abbahu. The names are exchanged through the topic, against the summary and the shown English.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר ר' אבהו כגון בניהו בן יהוידע"
+   },
+   "problem": "The example of Benayahu is given by Rabbi Abbahu, and line 13 asks why Rabbi Abbahu did not use the men of Shechem. The write-up names Rabbi Elazar for both, against the glossary.",
+   "fix": "Rabbi Abbahu"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the woods are a grazing place for everyone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אבל חורשין מרעה לכל היא"
+   },
+   "problem": "The Gemara says only that since they saw him he is a robber. The explanation about the woods as a common grazing place is Rashi's.",
+   "fix": "Rashi explains that the woods are a grazing place for everyone"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The students of Rabban Yochanan ben Zakkai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר ר' מאיר משלו משל משום רבן גמליאל"
+   },
+   "problem": "The parable is said by Rabbi Meir in the name of Rabban Gamliel, not by the students, who only asked the question on lines 16 to 18.",
+   "fix": "Rabbi Meir, in the name of Rabban Gamliel"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "זה השוה כבוד עבד לכבוד קונו"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling. This is an aggadic explanation of why the Torah was stricter.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מפני מה החמירה תורה בגנב יותר מגזלן"
+   },
+   "problem": "The topic gives reasons for the Torah's laws and states no ruling, so the bottom line must be empty. The page does not say that the halacha follows anything here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "and he does know",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ולא ידע"
+   },
+   "problem": "The negative is dropped. Rashi says that he does not know whose animal it is.",
+   "fix": "But the woods are a grazing place for everyone, and he does not know"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "in the forests, as we translate [the word]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לארץ מותר לגדל דלא חיישינן לישוב"
+   },
+   "problem": "This is the English of Rashi line 47. Line 31 says that outside the Land raising them is permitted, for we are not concerned about settling it.",
+   "fix": "the Land it is permitted to raise [them], for we are not concerned about settling [it],"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the Land it is permitted to raise [them]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ביערות כדמתרגמינן ביער חורשא"
+   },
+   "problem": "This is the English of Rashi line 31. Line 47 explains the word חורשין as forests, from the Aramaic translation.",
+   "fix": "in the forests, as we translate [the word] \"forest\" [in Aramaic as] \"chursha\"."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "the impure foods",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "הטהרות. שהכהנים אוכלין תרומה"
+   },
+   "problem": "הטהרות are the ritually pure foods, which priests must guard. The English says the opposite.",
+   "fix": "the pure foods\" - for the priests eat terumah,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 632,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi's references to Kiddushin 26a and Bava Metzia 49a, and the Hebrew letters against a printed Vilna page: not possible from the packet."
+ ]
+}

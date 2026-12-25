@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-109a-c1",
+ "daf": "109a",
+ "pageReading": "Lines 1-3: end of the Mishnah: 'in his life and in his death', he does not inherit, returns it to his sons or brothers; if he has nothing, he borrows and creditors collect. Lines 3-5: Rav Yosef: even to a charity purse; Rav Pappa: he must say this is what was robbed from my father. Lines 5-7: Gemara asks, let him forgive himself, as a Mishnah shows that the principal can be forgiven. Lines 7-9: Rabbi Yochanan: one source is Rabbi Yosei HaGelili, one Rabbi Akiva. Lines 9-17: baraita: the verse is about robbing a convert; the convert met the robber, made it a loan and died: Rabbi Yosei HaGelili, he acquires it; Rabbi Akiva, no remedy until he gives it up. Lines 17-24: for Rabbi Yosei both himself and others can be forgiven, even without a loan; for Rabbi Akiva neither; the loan shows the force of Rabbi Akiva. Lines 24-28: Rav Sheshet objects: teach the more surprising case for each. Lines 28-32: Rav Sheshet: both are Rabbi Yosei HaGelili, others yes, himself no; the convert's robber acquires because of the loan. Lines 32-34: Rava: both are Rabbi Akiva, himself no, others yes. Line 35: catchword; nothing is decided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר רב יוסף אפילו לארנקי של צדקה אמר רב פפא וצריך"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Yosef says 'even to a charity purse'; Rav Pappa adds that he must say what it is. The page summary and the source link notes have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names everywhere in the topic: Rav Yosef for the charity purse, Rav Pappa for 'he must say, This is what was robbed from my father'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "מתקיף לה רב ששת"
+   },
+   "problem": "The objection on this step is Rav Sheshet's, not Rava's.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "forgives himself and is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דמחיל לנפשיה וליתני פטור"
+   },
+   "problem": "Rashi says the Mishnah could have taught that the heir forgives himself and is exempt.",
+   "fix": "forgives himself and is exempt"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between three Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "הא רבי יוסי הגלילי הא רבי עקיבא"
+   },
+   "problem": "Rabbi Yochanan divides the sources between two Sages, not three.",
+   "fix": "between two Sages"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הא והא רבי יוסי הגלילי"
+   },
+   "problem": "Nothing on the page speaks of the Rambam or of a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבא אמר הא והא רבי עקיבא"
+   },
+   "problem": "The amud states no halacha here. Two rival explanations are left undecided, as the topic's own resolution says, and the discussion continues.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the Mishnah about forgiving the principal is Rabbi Yosei HaGelili",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ומתני' דקתני מחל לו על הקרן רבי יוסי הגלילי היא"
+   },
+   "problem": "The Gemara says only 'this is Rabbi Yosei HaGelili, that is Rabbi Akiva'. Which Mishnah is which is spelled out by Rashi, as step 3 of the same topic says.",
+   "fix": "Rashi explains that the Mishnah about forgiving the principal is Rabbi Yosei HaGelili, and our Mishnah is Rabbi Akiva."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line (P7)",
+   "quote": "for according to Rabbi Yosei he can forgive for himself too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "מידי גזילה להשיב האשם זה קרן"
+   },
+   "problem": "The English of entries 12 and 61 is exchanged. Entry 12 is about the hold of robbery and 'to return the guilt'; entry 61 is Rava's 'both this and that are Rabbi Akiva'.",
+   "fix": "Entry 12: of the hold of robbery. \"To return the guilt\" - this is the principal. Entry 61: Both this and that are Rabbi Akiva\" - for according to Rabbi Yosei he can forgive for himself too, since \"he turned it into a loan\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line (P7)",
+   "quote": "and set it up as Rabbi Yosei, and all the more so the one who was robbed can himself forgive the robber",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "מצי מחיל ומתני' דקתני מחל לו"
+   },
+   "problem": "The English of entries 30 and 49 is exchanged. Entry 30 says only 'can forgive, and our Mishnah that teaches, He forgave him'; the words 'exempt, and set it up as Rabbi Yosei' belong to entry 49.",
+   "fix": "Entry 30: can forgive. And our Mishnah that teaches, \"He forgave him. Entry 49: \"exempt\", and set it up as Rabbi Yosei, and all the more so the one who was robbed can himself forgive the robber. And regarding \"he forgave"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "since the one who was robbed did take it out of the status of robbery",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "כיון דלא אפקיה נגזל מתורת גזילה"
+   },
+   "problem": "The Hebrew has a negative: the one robbed did NOT take it out of the status of robbery, and that is why he cannot forgive himself.",
+   "fix": "since the one who was robbed did not take it out of the status of robbery"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-109a-l24].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss contradicts Rashi",
+   "quote": "the robbery victim can forgive the obligation",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-109a-l24",
+    "quote": "לַשְׁמְעִינַן לְנַפְשֵׁיהּ"
+   },
+   "problem": "The gloss makes the robbery victim the one who forgives 'to himself'. Forgiving himself is the act of the robber who became the owner, such as the heir; the victim forgiving is the case of 'others' (Rashi entries 26 to 29 and 48).",
+   "fix": "teach us instead that the robber, such as one who inherits from the father he robbed, can forgive the obligation to himself"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-109a-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "interpretation of the <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-109a-l24",
+    "quote": "מַתְקֵיף לַהּ רַב שֵׁשֶׁת"
+   },
+   "problem": "The gloss says he objects to the interpretation of the baraita; the objection is about what the Mishnah sources should have taught (Rashi entries 46 to 52), as the rest of this same English says.",
+   "fix": "objects to this explanation",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 439,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Mishnah and Tosefta reference numbers in the shown English (103a, Tosefta 10:16) and Rashi's cross reference to 110a: not on this page."
+ ]
+}

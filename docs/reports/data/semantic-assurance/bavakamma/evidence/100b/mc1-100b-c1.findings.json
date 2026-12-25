@@ -1,0 +1,301 @@
+{
+ "reviewId": "mc1-100b-c1",
+ "daf": "100b",
+ "pageReading": "Lines 1-2: end of the baraita begun on 100a (partition of a vineyard that broke open). He is told to repair it; it broke open, he is told again; he gave up on it and did not repair it: he has made it forbidden and is liable. Rashi: one part of the two hundred grew in a forbidden way, nullification needs one against two hundred permitted, and only 199 are there. Lines 3-10: Mishnah. Wool burned in the cauldron: the dyer gives the owner the value of the wool (lines 3-4). Dyed ka'ur: the owner gives the dyer the smaller of expense and gain (lines 4-6); Rashi: he used leftover dye, does damage on purpose, and this is according to everyone. Red dyed black or black dyed red (lines 6-7): Rabbi Meir, the dyer gives the value of the wool (lines 7-8), Rashi: he acquires by the change, or the owner pays the full wage and takes the wool; Rabbi Yehuda, the smaller of expense and gain (lines 8-10), Rashi: he penalizes the one who made a change, who does not benefit from the gain. No decision is given. Lines 11-13: Gemara asks what ka'ur is; Rav Nachman in the name of Rabbah bar bar Chana: kalbos. The Gemara asks what kalbos is; Rabbah bar Shmuel begins to answer, and line 13 is the catchword kafra.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואין בטל אלא באחד ומאתים"
+   },
+   "problem": "Rashi's numbers are one part in two hundred and nullification against two hundred permitted parts. The write-up says three hundred throughout the topic, which also does not fit its own 199.",
+   "fix": "Read \"two hundred\" in all these places."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who is liable for what became permitted?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ולא גדרה ה\"ז קידש וחייב באחריותו"
+   },
+   "problem": "The baraita makes him liable for what became forbidden, not permitted.",
+   "fix": "who is liable for what became forbidden?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ולא גדרה ה\"ז קידש וחייב באחריותו"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this amud mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 reversed negation",
+   "quote": "He gave up on it and did repair it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "נתייאש ולא גדרה"
+   },
+   "problem": "The Hebrew says that he did not repair it. The English says that he did.",
+   "fix": "\"He gave up on it and did not repair it\""
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "it did not say that he [the dyer] should give, so that he would acquire the gain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שבחא כלל דהא נשרף לגמרי וליכא"
+   },
+   "problem": "This is the translation of Rashi line 15. Line 7 says that there is no gain at all, since the wool was completely burned.",
+   "fix": "gain at all, since it was completely burned, and one cannot"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "gain at all, since it was completely burned, and one cannot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "לא אמר דניתיב דלקני איהו שבחא"
+   },
+   "problem": "This is the translation of Rashi line 7. Line 15, on wool dyed in an ugly way, says that the Mishnah did not say that he should give the value of the wool and so acquire its gain.",
+   "fix": "it did not say that he [the dyer] should give, so that he would acquire the gain"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 reversed negation",
+   "quote": "he does benefit from the gain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ולא נתהני משבחא"
+   },
+   "problem": "Rashi says that the dyer who made a change does not benefit from the gain. The English says that he does.",
+   "fix": "he does not benefit from the gain"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ר' יהודה אומר"
+   },
+   "problem": "The second opinion about the wrong color is Rabbi Yehuda's. Shmuel does not speak in this Mishnah; the name stands on the amud only in the patronymic Rabbah bar Shmuel. The summary, the bottom line and the source notes on the same screen say Rabbi Yehuda.",
+   "fix": "Rabbi Yehuda in all these places"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbah bar Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מאי כלבוס אמר רבה בר שמואל"
+   },
+   "problem": "The one who begins to explain kalbos is Rabbah bar Shmuel.",
+   "fix": "Rabbah bar Shmuel"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "מאי כלבוס אמר רבה בר שמואל"
+   },
+   "problem": "\"What is kalbos?\" is asked by the unnamed voice of the Gemara, about the word that Rav Nachman brought. Rabbi Yehuda is a sage of the Mishnah and does not ask it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita brings their dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "וצבעו שחור שחור וצבעו אדום רבי מאיר אומר"
+   },
+   "problem": "The dispute stands in the Mishnah that opens at line 3 and runs until the Gemara heading on line 11, not in a baraita.",
+   "fix": "The Mishnah brings their dispute"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רבי מאיר אומר נותן לו דמי צמרו ר' יהודה אומר"
+   },
+   "problem": "The page gives no halachic decision. The topic's own resolution says that the Mishnah does not decide the dispute and that the Gemara is cut off, so P3 requires an empty bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "was introduced before them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אומר לו גדור נפרצה"
+   },
+   "problem": "A field other than background mentions the previous amud. It only places the text and states no content that this amud lacks.",
+   "fix": "Keep this in the background item only, or word it from this amud alone.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "he is given the expense or the gain in the wool's value, whichever is smaller",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אם השבח יתר על היציאה נותן לו את היציאה"
+   },
+   "problem": "\"He\" is not identified, and the owner is not mentioned in the summary, so a reader may not see at once that the dyer is the one paid.",
+   "fix": "the dyer is given the expense or the gain in the wool's value, whichever is smaller",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 136,
+  "rashiLinesChecked": 25,
+  "segmentsChecked": 5
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page or any outside edition",
+  "The background item about 100a beyond the previous amud lines given in the packet"
+ ]
+}

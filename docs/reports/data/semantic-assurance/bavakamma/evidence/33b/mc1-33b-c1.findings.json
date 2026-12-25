@@ -1,0 +1,309 @@
+{
+ "reviewId": "mc1-33b-c1",
+ "daf": "33b",
+ "pageReading": "Lines 1-10: Continuing Rava's question to Rav Nachman from 33a (the damager sold the ox, according to Rabbi Yishmael): since it is liened to the injured party, is it not in his power? Rav Nachman: not sold. Objection from a baraita, sold; he goes back and collects it. Sold for what? For plowing. The Gemara: does a court then collect from movables that a borrower sold? This is like an apotiki. But Rava said that an ox made an apotiki and sold is not collected, only a slave. The slave is publicly known, and so is a goring ox.\nLines 10-22: Rav Tachalifa bar Ma'arava before Rabbi Abbahu: sale not valid, consecration valid. Damager: Rabbi Akiva then Rabbi Yishmael. Injured party: Rabbi Yishmael then Rabbi Akiva. Conclusion: the damager, according to all; the lien blocks the sale even for Rabbi Yishmael, and consecration counts even for Rabbi Akiva by Rabbi Abbahu's decree.\nLines 22-35: Baraita. Tam before judgment: sale, consecration, slaughter and gift stand; after judgment none do; creditors who came first did nothing in either order, since payment is from its body. Mu'ad: all stand, since payment is from the best property.\nLines 35-42: Sold for plowing; consecrated by Rabbi Abbahu; gift for plowing; but slaughter, let him be paid from the meat, as a baraita derives. Rav Sheizvi: only for the loss from slaughter.\nLines 42-48: Rav Huna son of Rav Yehoshua: damaging a fellow's lien is exempt. Obvious? One might limit it to mere breath. Rabbah already said it of burned documents? One might limit it to mere paper; the slaughter is like digging pits, ditches and caves.\nLines 48-51: Back to the creditors of a tam. Damage before debt makes sense; debt before damage, the creditor came first. Left open at the foot; line 51 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "קלא אית ליה דתורא נגחנא"
+   },
+   "problem": "The topic ends with the answer that the goring ox is publicly known. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava (continued from 33a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ש\"מ לוה ומוכר מטלטלין"
+   },
+   "problem": "This inference about movable property is unattributed Gemara that follows the anonymous exchange 'for what is it sold? For plowing'. No speaker formula names Rava, the neighbouring steps are labelled Gemara, and the shown English says 'The Gemara asks'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "And it answers: \"A slave, what is the reason\" - that he collects him from the buyer?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "עלייהו ואמאי טרפינן להו מלוקח"
+   },
+   "problem": "The Hebrew finishes Rashi's surprise: a lender does not rely on them, so why do we take them from a buyer? The English belongs to Rashi 9.",
+   "fix": "on it, so why do we take it from a buyer?"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "on it, so why do we take it from a buyer?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ומשני עבד טעמא מאי"
+   },
+   "problem": "The Hebrew says that the Gemara answers, 'a slave, what is the reason', that he is collected from the buyer. The English belongs to Rashi 5.",
+   "fix": "And it answers: \"A slave, what is the reason\" - that he collects him from the buyer?"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "\"If he sold it, it is sold\" - it enters our mind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "מכרו אינו מכור"
+   },
+   "problem": "The Hebrew quotes 'if he sold it, it is not sold'. The English drops the 'not' and reverses the teaching.",
+   "fix": "he was. \"If he sold it, it is not sold\" - it enters our mind [that this means] even"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "its owner borrowed the money from the creditors.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "עד שלא עמד בדין: כדרבי אבהו"
+   },
+   "problem": "The Hebrew says 'before he stood in judgment' and opens the comment on Rabbi Abbahu. The English is that of Rashi 49.",
+   "fix": "before he stood in judgment. \"As Rabbi Abbahu said\" -"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "before he stood in judgment. \"As Rabbi Abbahu said\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "לוה בעליו המעות מבעלי חובין"
+   },
+   "problem": "The Hebrew says that its owner borrowed the money from the creditors. Nothing on this line speaks of judgment or Rabbi Abbahu; the English is that of Rashi 32.",
+   "fix": "its owner borrowed the money from the creditors."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "everyone disagrees with it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לעולם מזיק ודברי הכל"
+   },
+   "problem": "The Gemara concludes that the teaching is according to everyone, both Rabbi Yishmael and Rabbi Akiva. The sentence says the opposite.",
+   "fix": "everyone agrees with it"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The two halves of this teaching have different reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לעולם מזיק ודברי הכל מכרו אינו מכור"
+   },
+   "problem": "The lines explain whose view the teaching follows. They nowhere say that the halacha follows this, and the text is only a copy of the takeaway.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehoshua son of Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אמר רב הונא בריה דרב יהושע"
+   },
+   "problem": "The speaker is Rav Huna, the son of Rav Yehoshua. Father and son are exchanged throughout the topic, against the page summary and the source note on the same step.",
+   "fix": "Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "as if it were written in a baraita or a baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "כאילו כתיב במשנה או בברייתא"
+   },
+   "problem": "Rashi says as if it were written in a Mishnah or in a baraita. The Mishnah has been replaced.",
+   "fix": "as if it were written in a Mishnah or a baraita"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separates the three cases that the baraita joins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "בין חב עד שלא הזיק בין הזיק עד שלא חב"
+   },
+   "problem": "The baraita joins two cases, debt before damage and damage before debt. The same sentence goes on to 'one of them' and 'the other'.",
+   "fix": "separates the two cases that the baraita joins"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The word \"first\" is used of three things.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "קדמו בעלי חובות"
+   },
+   "problem": "Being first is said of two things: who collected the ox first, and whose claim came first. The field itself then lists only two.",
+   "fix": "The word \"first\" is used of two things."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-033b-l50].en"
+   ],
+   "severity": "S3",
+   "rule": "S2 or S3, gloss against the Hebrew",
+   "quote": "<b>the creditor</b> collected it <b>first,</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-033b-l50",
+    "quote": "בַּעַל חוֹב קְדֵים"
+   },
+   "problem": "The Hebrew says that the creditor's claim came first, parallel to 'the injured parties came first'. The added words 'collected it' turn this into who collected first, but the creditors collected first in both cases, so the contrast is lost.",
+   "fix": "the creditor came first, so why does he not have the preemptive right to the ox?",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-033b-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "gave it is a gift, he has done nothing",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-033b-l22",
+    "quote": "וּנְתָנוֹ בְּמַתָּנָה"
+   },
+   "problem": "Typing error in the shown English: 'is' for 'as'.",
+   "fix": "gave it as a gift, he has done nothing"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 578,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The print's והגביהו against the bracketed correction וגבוהו in the pointed text: the page alone does not settle the reading.",
+  "Rashi's reference to Arakhin 23b and its contents: no outside text was opened."
+ ]
+}

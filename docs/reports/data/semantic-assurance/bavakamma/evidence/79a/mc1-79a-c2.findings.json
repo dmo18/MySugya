@@ -1,0 +1,209 @@
+{
+ "reviewId": "mc1-79a-c2",
+ "daf": "79a",
+ "pageReading": "Lines 1-4: end of a baraita (begun on 78b): consecrated, sold on credit, exchanged, gave as a gift, paid a debt, paid a credit purchase, sent presents to father-in-law: pays fourfold/fivefold. Lines 4-12: Gemara asks what it teaches; first clause: here there is agency for transgression (derived from slaughter and sale: sale needs another, so slaughter through another); later clause (consecrated): sale to Heaven is like sale to a layman. Lines 12-23: Mishnah: theft or slaughter/sale outside the owner's domain, liable; all inside, exempt; died while pulling inside, exempt; lifted or taken out and died, liable; same where given for firstborn redemption, to a creditor, guardians, borrower, renter. Lines 23-30: Ameimar asks whether pulling was instituted for guardians; Rav Yeimar proves from the Mishnah; Ameimar: it was a thief; objection that the first clause taught it; answer: from the owner's house and from a guardian's house; Rav Ashi: no difference, so it is the guardian; conclude from it. Lines 30-34: Rabbi Elazar and a baraita agree; baraita adds rental acquired like land; 'rental of what? if we say' cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "And the other version is the main one: this \"liable\", about the thief",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ונעשה גנב עליו"
+   },
+   "problem": "The English does not translate this line (it is the English of the line that opens 'ולשון אחרינא עיקר').",
+   "fix": "at once and became a thief over it. But \"he stole and slaughtered"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "at once and became a thief over it. But \"he stole and slaughtered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ולשון אחרינא עיקר"
+   },
+   "problem": "The English does not translate this line (it is the English of Rashi line 5).",
+   "fix": "And the other version is the main one: this \"liable\", about the thief"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "since he did become over it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דלא נעשה עליו"
+   },
+   "problem": "The Hebrew says he did not become a thief over it; the English drops the 'not'.",
+   "fix": "since he did not become over it"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "are they exempt when it died in its usual way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "מי חייבי במתה"
+   },
+   "problem": "Rashi asks whether the other guardians are liable (חייבי) when it died naturally, not exempt.",
+   "fix": "are they liable when it died in its usual way"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added sentence beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואשמעינן סיפא"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice (in either topic).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara explains three clauses of the baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ואשמעינן סיפא"
+   },
+   "problem": "The Gemara explains two clauses, the first (רישא) and the later (סיפא), as the next sentence of the same field shows.",
+   "fix": "The Gemara explains two clauses of the baraita."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is so even in the owner's domain.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "אפי' ברשות בעלים"
+   },
+   "problem": "That lifting works even in the owner's domain is said by Rashi; no Gemara line on this page says it.",
+   "fix": "Rashi states that this is so even in the owner's domain."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "is a guardian not yet exempt to guard until he pulls the animal?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "יתחייב שומר בשמירה"
+   },
+   "problem": "Rashi's point is that the guardian is not yet liable to guard until he pulls; 'not yet exempt' says the opposite.",
+   "fix": "is a guardian not yet liable to guard until he pulls the animal?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "תנא גנב שגנב"
+   },
+   "problem": "This answer is the Gemara's (in Ameimar's defense) explaining what the Mishnah taught; no baraita is quoted here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "תיקנו משיכה בשומרין"
+   },
+   "problem": "The page concludes that pulling was instituted for guardians and quotes Rabbi Elazar and a baraita; it issues no statement that the halacha follows this.",
+   "fix": "The Gemara concludes, and Rabbi Elazar says: Just as the Sages instituted pulling for buyers, so they instituted pulling for guardians.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi on Rav Yehuda reading in line 4 and any printed-page letter accuracy were not checked beyond the packet.",
+  "Verse citation Exodus 21:37 checked from memory only."
+ ]
+}

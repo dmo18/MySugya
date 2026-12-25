@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-77b-c2",
+ "daf": "77b",
+ "pageReading": "Lines 1-3: Reish Lakish reports Rabbi Shimon that the heifer is redeemed on its pyre; so what stands to be redeemed is as redeemed. Lines 3-10: why R. Yochanan did not say as Reish Lakish (he wants the Mishnah even for unblemished); Reish Lakish: verse pairs slaughter and sale, sale of consecrated animals is no sale, so no slaughter. Lines 10-15: they follow their reasoning on selling a tereifa according to R. Shimon (R. Yochanan liable, Reish Lakish exempt). Lines 15-29: R. Yochanan objects from a baraita (hybrid slaughtered, tereifa sold); answer it is the Rabbis; counter questions; tanna taught one act and same for the other; R. Yochanan: under Rabbis it should join them; difficult. Lines 29-31: seh excludes hybrid (Rava); answer: 'or' includes. Lines 31-32: baraita where 'or' excludes. Lines 32-35: Rava: each by its verse (theft includes, consecrated excludes). Line 36 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "והני קדשים הואיל דכי מזבין קדשים לא"
+   },
+   "problem": "Nothing on the page speaks of doubt or of treating a doubt stringently; the passage is about sale and slaughter of consecrated animals.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish, reporting Rabbi Shimon (continued from 77a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אלא ריש לקיש מאי טעמא"
+   },
+   "problem": "This step is the Gemara's question about why Reish Lakish did not say as Rabbi Yochanan; Reish Lakish does not say it and no Rabbi Shimon is reported.",
+   "fix": "Gemara, about Reish Lakish"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Why did Rabbi Yochanan not explain the baraita as Reish Lakish did?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דקא בעי לאוקמה למתניתין"
+   },
+   "problem": "What Rabbi Yochanan is explaining here is the Mishnah, not a baraita.",
+   "fix": "Why did Rabbi Yochanan not explain the Mishnah as Reish Lakish did?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "נערבינהו וניתנינהו גנב כלאים וטריפה"
+   },
+   "problem": "The baraita has two animals, a hybrid and a tereifa, not three.",
+   "fix": "the two animals (the hybrid and the tereifa)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Reish Lakish says he is obligated, since it is not included in slaughter.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "וריש לקיש אמר פטור כיון דליתיה"
+   },
+   "problem": "Reish Lakish says the seller of a tereifa is exempt, not obligated.",
+   "fix": "Reish Lakish says he is exempt, since it is not included in slaughter."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "קדשים דכתיב כשב ועז"
+   },
+   "problem": "This is the second half of Rava's own answer, not a baraita quoted by the Gemara.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אמר רבא הכא מענייניה דקרא"
+   },
+   "problem": "The page gives Rava's reading of the verses and states no halachic ruling, and the discussion goes on to the next amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "since the verse opens with that first. \"Or\" - \"an ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "לה אוכלא הואיל וראויה לפדות"
+   },
+   "problem": "The English is that of another Rashi line (line 24); this line says it is food since it is fit to be redeemed, then 'even with unblemished ones, and all the more so with blemished ones'.",
+   "fix": "it food, since it is fit to be redeemed. \"Even with unblemished ones\" - and all the more so with blemished ones"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "it food, since it is fit to be redeemed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "דפתח ביה קרא ברישא"
+   },
+   "problem": "The English is that of another Rashi line (line 4); this line says 'since the verse opens with it first. Or - an ox'.",
+   "fix": "since the verse opens with that first. \"Or\" - \"an ox"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "\"seh\" a hybrid is meant",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "שה אין כלאים במשמע"
+   },
+   "problem": "Rashi says that a hybrid is not meant wherever it says seh; the English drops the 'not'.",
+   "fix": "\"seh\" a hybrid is not meant, here he makes him liable,"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15/P16 previous amud named",
+   "quote": "(continued from 77a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ואמר ריש לקיש אומר היה רבי שמעון"
+   },
+   "problem": "Reish Lakish's statement opens on this amud with its own speaker formula, so it is not a statement continued from 77a.",
+   "fix": "Reish Lakish, reporting Rabbi Shimon",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse texts were checked from memory only (no outside lookup allowed).",
+  "Lines of 77a and 78a beyond the context shown."
+ ]
+}

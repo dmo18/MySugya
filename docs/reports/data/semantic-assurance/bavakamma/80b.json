@@ -1,0 +1,118 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "80b",
+ "candidateFingerprint": "10d9556294d874a4f6b7993c0b08d0769649f0d41a0aeda570a71a3eb83ded1f",
+ "layerFingerprints": {
+  "writeup": "9af0c28a0dd6e2cb2668467e0fcc9b7d3e0ed8af4950093ff53148ce0ac6eb74",
+  "rashiEn": "d4c3da997efc8d6d6f1fbf8d4591bde4fb7e7ae179a497da171b05f38d0b9a9a",
+  "rashiLink": "f6f3a527499ded72ed8fac277c357b1dd156797070ce4a44eea170b51a3a98e0",
+  "segmentEn": "83810a12aff0a9875730207ba15c3395ba3b39dafce3d7c5ec133038a66cc69d",
+  "layout": "61d0b646f330c6c4d330ac57806a9deea6fd239e00ebab014a056e78e9f1b3a8",
+  "rashiHe": "e09ec6a8a3075ebf4f9e1de0f28c7727d3f53eb27db9145cc8244f090edb10e0"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-80b-c1",
+   "contextId": "a405b283aa47f02e5",
+   "role": "confirmation",
+   "candidateFingerprint": "10d9556294d874a4f6b7993c0b08d0769649f0d41a0aeda570a71a3eb83ded1f",
+   "reviewerModel": "opus",
+   "agentId": "a405b283aa47f02e5",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "4c8e2eed56cf9af87f4921b2f652bc493da76d0154ceb2daf197eb05ba864141",
+    "handback": "6346e1ce77be5823879fb92bf3b868754b3266702d31dfd9d3a26297f349aa04",
+    "key": "bbab552112f434a8c41eb3abc13d70a1eb098757d19c284f7e8ae3d587b33fd1"
+   }
+  },
+  {
+   "reviewId": "mc1-80b-c2",
+   "contextId": "abfeb6fac45334bd9",
+   "role": "confirmation",
+   "candidateFingerprint": "10d9556294d874a4f6b7993c0b08d0769649f0d41a0aeda570a71a3eb83ded1f",
+   "reviewerModel": "sonnet",
+   "agentId": "abfeb6fac45334bd9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "f558ec80c7c093faa2369c0b9efe1e6895b514b720c04123e43a2589aabaf359",
+    "handback": "ba15ddfa25cb325fcd58e8e5038e0e331c180555a92fca778e7b5c016d2a4cdf",
+    "key": "7be07cf5bedeb5e5c6f199d60bf010e9a951028470ef0172c194b4dbd955a1d4"
+   }
+  },
+  {
+   "reviewId": "mc1-80b-l2",
+   "contextId": "a7230fba5c5d0255c",
+   "role": "ledger",
+   "candidateFingerprint": "10d9556294d874a4f6b7993c0b08d0769649f0d41a0aeda570a71a3eb83ded1f",
+   "reviewerModel": "opus",
+   "agentId": "a7230fba5c5d0255c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "9af9bb30f5eac0358d676a5cccb652f6572e7ecb08cf39186c9276c7327976f8",
+    "handback": "cc4cf25979d36aaddd6c65c05d1b68cb9754d598de3af8d8915cf374ce2d009d"
+   },
+   "ledgerEntries": 325,
+   "ledgerClaims": 441,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "554c2383ee865971aebab8f300720e07415ce2e2920bbf8ab233255910cf7e33",
+ "independentRulingsSha256": "22f86c01e21ffe6bacbdbd9ef0ac7536fe3af1b8c700a665e5637ff289eeb243",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 0
+ },
+ "ownerFlaggedFindings": [
+  "mc1-80b-c1 F14",
+  "mc1-80b-c2 F14"
+ ],
+ "ownerLayerFlags": [
+  "mc1-80b-c1 F14: segments[bavakamma-080b-l21].en: The Hebrew calls each Sage 'bar Pappa', with no title. The added words make the father Rav Pappa, a named amora, which the page does not say. The page cannot settle whether that identification is right. (left as Sefaria has it: the two blind outside checkers split)",
+  "mc1-80b-c2 F14: segments[bavakamma-080b-l21].en: Neither the Hebrew nor Rashi on this page says these sages are sons of Rav Pappa; the English adds that identification. (left as Sefaria has it: the two blind outside checkers split)"
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with a scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+ ]
+}

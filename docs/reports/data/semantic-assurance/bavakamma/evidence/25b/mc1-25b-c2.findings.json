@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-25b-c2",
+ "daf": "25b",
+ "pageReading": "Lines 1-3 end of the quoted list (begun on 25a): ziva, spittle, semen, urine, niddah blood impart by touch and carrying. 3-5 Gemara: perhaps semen only because of ziva drops; then list it by ziva; rather derived from spittle. 5-13 Rav Acha of Difti to Ravina: a tanna does not apply dayo; baraita on mat with a corpse by kal vachomer from small flasks, used for evening and seven days; let dayo exclude seven. 13-22 Ravina: Rav Nachman bar Zecharya already raised it to Abaye; Abaye: kal vachomer is about creeping animal; corpse learned by garment and leather. 22-40 Gemara: the words must be free (lentil vs olive); free on the creeping animal side via semen; one side only; corpse side also free via semen. 40-44 dun minah view: fine if placed in its place; if from it and from it, what; Rava: verse on the seventh day. 44-48 propose shen and regel liable in public domain from keren; verse: another's field; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Abaye of Difti",
+   "problem": "Abaye and Rav Acha are exchanged through the whole topic. Rav Acha of Difti asks Ravina; Rav Nachman bar Zecharya raised it to Abaye, and Abaye gave the answer about a creeping animal.",
+   "fix": "Rav Acha of Difti is the questioner; Rav Nachman bar Zecharya raised it to Abaye, and Abaye answered (quoted by Ravina). Exchange the two names throughout this topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ניהליה ר\"נ בר זכריה לאביי וא\"ל אביי תנא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in those three passages the words are free",
+   "problem": "Only two passages have free words (creeping animal and corpse); the words are free on two sides. The semen words are the ones that free them and are not themselves free. The hint and coreMove also say three.",
+   "fix": "two passages: the creeping animal and the corpse (hint: one of the two passages; coreMove: in the other two passages).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לאפנויי והוי מופנה משני צדדין"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is analytical and states no halachic ruling; the bottom line is derived by the write-up.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "לאפנויי והוי מופנה משני צדדין"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "The answer from the verse is said by Rava, not the unnamed Gemara.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אמר רבא אמר קרא וכבסתם בגדיכם"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The verse is used only for the seven days of corpse impurity; nothing on the page speaks of doubts.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "טמאות שאתם מטמאין במת לא יהו פחותין משבעה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "because of the decree of the Mishnah",
+   "problem": "Rashi says it is a decree of the verse, not of a Mishnah.",
+   "fix": "because of the decree of the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "וגזירת הכתוב הוא דלא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The Gemara accepts this",
+   "problem": "The Gemara rejects the suggestion that the semen is listed because of drops of ziva.",
+   "fix": "The Gemara rejects this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "א\"כ לתנייה גבי זובו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "an earthenware vessel becomes pure only from its inner space",
+   "problem": "Rashi says an earthenware vessel becomes impure only from its inner space.",
+   "fix": "since an earthenware vessel becomes impure only from its inner space,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דכלי חרס אין מטמא אלא מאוירו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation; P7",
+   "quote": "is fit to become impure by his touching it does not",
+   "problem": "The word 'not' is missing; Rashi says whatever is not fit to become impure by his touch does not become impure by his moving it.",
+   "fix": "is not fit to become impure by his touching it does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "שאינו ראוי לטמא במגעו אינו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "learn from it and from it\" - that a matter",
+   "problem": "The English of Rashi lines 25 and 45 is exchanged: line 25 speaks of a mat impure for seven days from a corpse, and line 45 of the view 'learn from it and from it'.",
+   "fix": "rashi[25]: that a mat should be impure from a corpse for seven days, like other. rashi[45]: for the one who says, \"learn from it and from it\" - that a matter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מפץ שיהא טמא במת ז' ימים כשאר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-025b-l25].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "And one who comes into contact with anyone impure with impurity imparted by a corpse,",
+   "problem": "The bold quotation begins with words of the verse that this line does not quote; its Hebrew starts at 'or a man from whom'.",
+   "fix": "Do not bold the added opening words of the verse.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-025b-l25",
+    "quote": "דִּכְתִיב: ״אוֹ אִישׁ אֲשֶׁר תֵּצֵא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-025b-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss against Gemara and Rashi",
+   "quote": "is derived from the <i>halakha</i> that a mat becomes impure from semen",
+   "problem": "The comparison of 'garment' and 'leather' on the page (lines 19 to 22, Rashi 49 to 50) learns the mat with a corpse from the creeping animal, not from semen; Rashi 41 does mention semen, so this is doubtful.",
+   "fix": "is derived from the case of a creeping animal",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-025b-l40",
+    "quote": "דּוּן מִינַּהּ – וְאוֹקֵי"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 275,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi verse references and Talmud cross reference (Niddah 55b) were not checked against outside texts",
+  "Sefaria verse numbers were checked from memory only"
+ ]
+}

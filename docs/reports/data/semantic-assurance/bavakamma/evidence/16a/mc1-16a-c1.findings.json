@@ -1,0 +1,587 @@
+{
+ "reviewId": "mc1-16a-c1",
+ "daf": "16a",
+ "pageReading": "Lines 1-4 (continuing Rabbi Elazar in the name of Rav, 15b): the whole mishna is Rabbi Tarfon; the first clause is a courtyard set aside for one of two people for produce and for both for oxen, so for shen it is the damaged one's courtyard and for keren a public domain. Lines 4-10: Rav Kahana reports that Rav Zevid of Neharde'a objected: the mishna says the tooth is mu'ad for what is fit, so not for what is unfit, yet Rabbi Tarfon has unusual keren pay full damage in the damaged one's courtyard. Lines 10-13: unattributed answer, it is the Rabbis with words missing: five tam that become mu'ad if warned, shen and regel mu'ad from the start, in the damaged one's courtyard. Lines 13-23: Ravina objects from the later mishna's 'how so' and rewords: the five, shen and regel, this is the mu'ad ox, the ox that damages in the damaged one's property is a dispute of Rabbi Tarfon and the Rabbis, and other mu'ad animals. Lines 23-28: a baraita agrees. Lines 28-36: another version sets the count of five against the wolf and the rest, answered by Ravina's wording. Lines 37-39: Rabbi Elazar limits 'not to crouch' to large jars; support from a baraita is rejected, perhaps from the side. Lines 39-42: second version, even small jars are not its usual way; the baraita is an objection, and he answers from the side. Lines 43-45: third version, mishna against baraita, large against small jars. Lines 45-46: bardelas is nafreza (Rav Yehuda), nafreza is appa (Rav Yosef). Lines 46-48: objection: Rabbi Meir adds the hyena, Rabbi Elazar the snake, and Rav Yosef said the hyena is an appa; answer, male and female hyena. Lines 48-51: baraita on the seven year changes and the spine that becomes a snake, limited to one who did not bow at Modim. Lines 51-52: Rabbi Meir's words are quoted again; the amud ends with a catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "set aside for the produce of one of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לפירות לאחד מהן ולזה ולזה לשורים"
+   },
+   "problem": "The Gemara speaks of two people: produce for one of them, oxen for this one and that one. There is no third person.",
+   "fix": "set aside for the produce of one of the two"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A courtyard with three uses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לפירות לאחד מהן ולזה ולזה לשורים"
+   },
+   "problem": "The courtyard has two uses, produce and oxen, and two statuses, for shen and for keren.",
+   "fix": "A courtyard with two uses"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same courtyard can count in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "שן הויא לה חצר הניזק ולגבי קרן הויא רשות הרבים"
+   },
+   "problem": "Only two ways are given: for shen the damaged one's courtyard, for keren a public domain. The sentence itself lists only two.",
+   "fix": "The same courtyard can count in two ways"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the oxen of three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לפירות לאחד מהן ולזה ולזה לשורים"
+   },
+   "problem": "The oxen are those of this one and that one, two people.",
+   "fix": "the oxen of two people"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Gemara, no speaker named",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "זביד מנהרדעא ואמר לי מי מצית מוקמת לה"
+   },
+   "problem": "The inference 'fit for it, yes; not fit for it, no' is part of what Rav Zevid said to Rav Kahana. Steps 3 and 5 and the topic's coreMove credit him with it.",
+   "fix": "Rav Zevid of Neharde'a, as told by Rav Kahana"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אלא אמר רבינא חסורי מחסרא והכי קתני"
+   },
+   "problem": "Nothing on the page speaks of later practice. Ravina only gives a fuller wording for the mishna.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong layer",
+   "quote": "baraita, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "תנן ולא לרבוץ והתניא ולמעך"
+   },
+   "problem": "'And not to crouch' is the mishna's wording, quoted as a heading. The Gemara introduces it with 'we learned' and sets it against the baraita. The step's own text says 'the mishna's words'.",
+   "fix": "Mishnah, quoted by the Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "obligated in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ואם רבצה עליהן ברה\"ר פטור"
+   },
+   "problem": "Rashi says that he is exempt (patur) in the public domain, the opposite of what is written.",
+   "fix": "exempt in the public domain"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דלמא מן הצד איכא דאמרי א\"ר אלעזר לא תימא"
+   },
+   "problem": "The topic states no halacha. It leaves three versions of Rabbi Elazar's teaching side by side, as learning.resolution says, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "Rabbi Meir says that a nafreza is an appa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "נפרזא אמר רב יוסף אפא"
+   },
+   "problem": "Rav Yosef, not Rabbi Meir, identifies the nafreza and the hyena as an appa. The same exchange runs through the whole field ('Rav Yosef adds the hyena', 'Rabbi Meir said that this hyena is an appa', 'quotes Rav Yosef's words again').",
+   "fix": "Rav Yosef says that a nafreza is an appa; and: Rabbi Meir adds the hyena, Rav Yosef said that this hyena is an appa, the Gemara then quotes Rabbi Meir's words again"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "what does Rav Yosef add when he says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "רבי מאיר אומר אף הצבוע"
+   },
+   "problem": "Rabbi Meir, not Rav Yosef, adds the hyena to the list.",
+   "fix": "what does Rabbi Meir add when he says"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "the hyena that Rav Yosef adds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "רבי מאיר אומר אף הצבוע"
+   },
+   "problem": "Rabbi Meir, not Rav Yosef, adds the hyena to the list.",
+   "fix": "the hyena that Rabbi Meir adds"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "Rabbi Meir's words identify both the bardelas and Rav Yosef's hyena as an appa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "ואמר רב יוסף צבוע זו אפא"
+   },
+   "problem": "Rav Yosef, not Rabbi Meir, identifies the nafreza and the hyena as an appa. Rabbi Meir, not Rav Yosef, adds the hyena to the list.",
+   "fix": "Rav Yosef's words identify both the bardelas and Rabbi Meir's hyena as an appa. Yet Rabbi Meir says \"also\""
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "and Rav Yosef adds the male",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     66
+    ],
+    "quote": "ור\"מ מוסיף צבוע זכר"
+   },
+   "problem": "In Rashi's second explanation it is Rabbi Meir who adds the male hyena.",
+   "fix": "and Rabbi Meir adds the male"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "נפרזא אמר רב יוסף אפא"
+   },
+   "problem": "Rav Yosef, not Rabbi Meir, identifies the nafreza and the hyena as an appa. The step's own source note says 'Rav Yosef: an appa'.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "Rav Yosef says: Also the hyena.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "רבי מאיר אומר אף הצבוע"
+   },
+   "problem": "Rabbi Meir, not Rav Yosef, adds the hyena to the list. The step also gives 'this hyena is an appa' to Rabbi Meir, though Rav Yosef said it, and gives Rabbi Meir's addition to Rav Yosef in the Rashi sentence.",
+   "fix": "Rabbi Meir says: Also the hyena. Rabbi Elazar says: Also the snake. And Rav Yosef said that this hyena is an appa. Rashi explains that since Rabbi Meir adds an appa ..."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "the mishna means the female and Rav Yosef adds the male",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     66
+    ],
+    "quote": "ור\"מ מוסיף צבוע זכר"
+   },
+   "problem": "Rashi says that Rabbi Meir adds the male hyena.",
+   "fix": "the mishna means the female and Rabbi Meir adds the male"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "Back to Rav Yosef's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אמר מר ר\"מ אומר אף הצבוע"
+   },
+   "problem": "The words quoted again are Rabbi Meir's.",
+   "fix": "Back to Rabbi Meir's words"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "Rav Yosef says: Also the hyena.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אמר מר ר\"מ אומר אף הצבוע"
+   },
+   "problem": "The line names Rabbi Meir. The page summary also says that the Gemara returns to Rabbi Meir's words.",
+   "fix": "Rabbi Meir says: Also the hyena."
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "Why do Rabbi Meir's two statements seem not to fit together?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "ואמר רב יוסף צבוע זו אפא"
+   },
+   "problem": "The two statements about the appa are Rav Yosef's.",
+   "fix": "Why do Rav Yosef's two statements seem not to fit together?"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir and Rav Yosef exchanged)",
+   "quote": "the hyena Rav Yosef adds is an appa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "רבי מאיר אומר אף הצבוע"
+   },
+   "problem": "Rabbi Meir, not Rav Yosef, adds the hyena to the list.",
+   "fix": "the hyena Rabbi Meir adds is an appa. Rashi explains that if Rabbi Meir adds an appa, the mishna's bardelas is not one."
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "an animal is mu'ad to crush\", etc. - and our mishna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "בעיטה: ואם הועדו חמשתן מועדין"
+   },
+   "problem": "This English belongs to Rashi line 45. The Hebrew here finishes the list of five with kicking and quotes 'if they were warned, all five are mu'ad'.",
+   "fix": "kicking. \"And if they were warned, all five are mu'ad\" -"
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "kicking. \"And if they were warned, all five are mu'ad\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "הבהמה מועדת למעך כו'. ומתניתין"
+   },
+   "problem": "This English belongs to Rashi line 11. The Hebrew here quotes the baraita about crushing and begins 'and our mishna'.",
+   "fix": "an animal is mu'ad to crush\", etc. - and our mishna"
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ברה\"ר פטור"
+   },
+   "problem": "The Hebrew says patur, exempt. The English says the opposite.",
+   "fix": "he is exempt"
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is by crouching but from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "מועדת למעך לאו ברביצה אלא מן"
+   },
+   "problem": "The Hebrew says 'not by crouching but from the side'. The 'not' is missing, so the English says that the baraita means crouching.",
+   "fix": "\"mu'ad to crush\", is not by crouching but from"
+  },
+  {
+   "id": "F26",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-016a-l10].en"
+   ],
+   "severity": "S2",
+   "rule": "speaker the Hebrew does not name",
+   "quote": "Rav Kahana said: <b>Actually</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-016a-l10",
+    "quote": "אֶלָּא לְעוֹלָם רַבָּנַן הִיא"
+   },
+   "problem": "The Hebrew names no speaker for this answer; Rav Kahana had only reported the reading that is rejected, and the last named speaker is Rav Zevid. The next segments also disagree with each other: l12 credits Rav Kahana and l13 credits Rav Zevid.",
+   "fix": "Drop 'Rav Kahana said'.",
+   "doubt": true
+  },
+  {
+   "id": "F27",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-016a-l13].en"
+   ],
+   "severity": "S2",
+   "rule": "speaker the Hebrew does not name",
+   "quote": "as Rav Zevid suggests, that the mishna here",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-016a-l13",
+    "quote": "אֶלָּא אִי אָמְרַתְּ לָא אַיְירִי בַּהּ"
+   },
+   "problem": "The Hebrew does not name Rav Zevid here, and the English of the two segments before credits the same explanation to Rav Kahana, so the screen contradicts itself.",
+   "fix": "Drop 'as Rav Zevid suggests'.",
+   "doubt": true
+  },
+  {
+   "id": "F28",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-016a-l01].en"
+   ],
+   "severity": "S2",
+   "rule": "gloss contradicts Rashi",
+   "quote": "part of the latter <b>clause</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-016a-l01",
+    "quote": "בְּחָצֵר הַמְיוּחֶדֶת"
+   },
+   "problem": "The Hebrew says only 'the first clause'. Rashi (1 and 2) takes it as the mishna's first clause, 'it is not mu'ad', not as part of the latter clause.",
+   "fix": "the first clause is stated with regard to",
+   "doubt": true
+  },
+  {
+   "id": "F29",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-016a-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "order of the list",
+   "quote": "the leopard, the <i>bardelas</i>, and the snake",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-016a-l19",
+    "quote": "וְהַבַּרְדְּלָס, וְהַנָּמֵר"
+   },
+   "problem": "In this segment the Hebrew has the bardelas before the leopard; the English has them the other way round. The meaning is not affected.",
+   "fix": "the bardelas, the leopard, and the snake"
+  },
+  {
+   "id": "F30",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-016a-l46].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss does not fit Rashi",
+   "quote": "If Rav Yosef understands a hyena to be",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-016a-l46",
+    "quote": "וְאָמַר רַב יוֹסֵף: צָבוֹעַ זוֹ אַפָּא"
+   },
+   "problem": "Rav Yosef did not say above that the hyena is a bardelas; he said that a nafreza is an appa. Rashi (57 and 58) gives the difficulty as: Rabbi Meir adds the appa, so the bardelas is not an appa.",
+   "fix": "Since Rabbi Meir adds the appa to the list, the bardelas cannot be an appa.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 621,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Identification of the animals and plants in the shown English against outside sources",
+  "The wording of the mishna on 24b, which is not in the packet",
+  "Hebrew letters against a printed Vilna page"
+ ]
+}

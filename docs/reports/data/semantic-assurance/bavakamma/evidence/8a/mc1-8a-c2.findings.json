@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-8a-c2",
+ "daf": "8a",
+ "pageReading": "Lines 1-2: end of the baraita cited from 7b (best and poor land). Lines 2-6: objection from its middle clause to appraising by the debtor's own land. 6-8: answer, he had superior land and sold it; Rav Chisda says the same. 8-12: support from another baraita that contradicts, resolved by whether he had superior land and sold it. 12-16: alternative, his middle land equals the world's best or not. 16-19: alternative, a dispute whether to appraise by his own or the world's. 19-26: Ravina, they dispute Ulla's ordinance (Torah law poorest, Sages middle so as not to lock the door on borrowers). 26-30: baraita, sold to one or three at once they take the owner's place; one after another, collect from the last, then earlier. 30-37: what is the case of one buyer; not all at once, so in sequence, but then why can he not say I left you a place. 37-39: he bought the best last; Rav Sheshet agrees. 40: let all collect from the best. 40-43: he can threaten to return the poor land. 43-44: a new objection begins (catchword to 8b), left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].finalRuling",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "מכר לאחד או לשלשה בני אדם כאחד"
+   },
+   "problem": "The baraita speaks of one buyer or three, not four; the Gemara contrasts the one with three.",
+   "fix": "three"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rav Chisda disagrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "וכן א\"ר חסדא כגון שהיתה"
+   },
+   "problem": "Rav Chisda says the same as the answer (וכן), so he agrees; the label also contradicts the step type support.",
+   "fix": "Rav Chisda says the same"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the creditor's claim on the middle land began while there was still better land.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "לב\"ח מעיקרא בעוד שהיתה עידית"
+   },
+   "problem": "The Gemara only says he had the best land and sold it; that the creditor's lien began while he still had it is Rashi's explanation.",
+   "fix": "Rashi explains that the creditor's claim on the middle land began while there was still better land."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ואי בעית אימא אידי ואידי"
+   },
+   "problem": "This answer is the anonymous Gemara's; Ravina first speaks on line 19 with a different answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts of the same screen contradict each other (P15 by analogy)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "רבינא אמר בדעולא פליגי"
+   },
+   "problem": "This step's words and text are Ravina's (with Ulla quoted), but the speaker field says Gemara.",
+   "fix": "Ravina, quoting Ulla",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence about later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ומה טעם אמרו ב\"ח בבינונית"
+   },
+   "problem": "Nothing on the page says anything about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "למריה ושקליתו כולכו מזיבורית אי הכי"
+   },
+   "problem": "The page states no halachic ruling; this is a step in the Gemara's discussion, which is cut off with a new objection at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "one who owed damages and a woman's ketubah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "הלואה דאישתעבדא ליה בינונית"
+   },
+   "problem": "The Hebrew says the loan, so that the middle land was pledged to him; the English belongs to another line.",
+   "fix": "the loan, so that the middle land was pledged to him"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "the loan, so that the middle land was pledged",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "מי שהיה עליו נזקין וכתובת אשה"
+   },
+   "problem": "The Hebrew says one who owed damages and a woman's ketubah; the English belongs to another line.",
+   "fix": "one who owed damages and a woman's ketubah"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "Now for three, where one can say that one of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מיניה משלם ותנא דברייתא סבר"
+   },
+   "problem": "The Hebrew says he pays from it, and the Tanna of the (other) baraita holds; the English belongs to another line.",
+   "fix": "he pays from it. And the Tanna of the other baraita holds"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "he pays from it. And the Tanna of the other baraita holds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "השתא לג' דאיכא למימר חד מינייהו"
+   },
+   "problem": "The Hebrew says: now for three, where one can say that one of them; the English belongs to another line.",
+   "fix": "\"Now for three, where one can say that one of them"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi helper English",
+   "quote": "for one does collect from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "דאין נפרעין מנכסים"
+   },
+   "problem": "דאין נפרעין means one does NOT collect; the negation is dropped, reversing the rule.",
+   "fix": "for one does not collect from"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-008a-l31].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording (typo)",
+   "quote": "possibility that one might have proceeded the other",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-008a-l31",
+    "quote": "חַד מִינַּיְיהוּ קָדֵים,"
+   },
+   "problem": "'proceeded' should be 'preceded'; the Hebrew קדים means came first.",
+   "fix": "possibility that one might have preceded the other"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 479,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Tosefta Ketubot 12:3 citation in the English of line 26 and the Gittin 48b reference in the English of line 28 cannot be checked from the packet."
+ ]
+}

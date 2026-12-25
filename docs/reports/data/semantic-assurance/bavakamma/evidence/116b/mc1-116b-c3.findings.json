@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-116b-c3",
+ "daf": "116b",
+ "pageReading": "116b. L1-4: end of Rav's objection from the baraita of the worker sent for cabbage and plums (speaker named on 116a): he is paid in full; Rabbi: not alike, there the agent did his errand, here not. L4-15: baraita, caravan and robbers: by money, not persons; with a guide also by persons; keep donkey drivers' custom; agreement to replace a lost donkey, not if negligent; 'give me and I will guard' not heeded; Gemara: obvious; needed where he has another donkey; guarding one differs from two. L15-26: baraita, ship in storm: by weight not money; sailors' custom; replacing a ship, negligence; went where ships do not go; needed for Nisan to Tishrei place. L26-41: baraita, rescuer from robbers: for the common unless he says for myself; what case?; Rami bar Chama: partners; Rava: laborers (Rav: may retract mid day; servants of God); Rav Ashi: rescue with difficulty, depends on whether he made intent known. L41-44: Mishnah, stolen field seized: regional disaster vs because of robber. L44-51: Rav Nachman bar Yitzchak on massikin/matzikin with verses; what case is 'because of the robber': he pointed it out; another version: gentiles forced him. L52-55: man who showed the Exilarch's wheat; Rav Nachman liable; Rav Huna bar Chiyya: law or fine; answer: our Mishnah; Rav Yosef then asks Rav Huna bar Chiyya what difference; L56 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "התם עביד שליח שליחותיה"
+   },
+   "problem": "The lines give a distinction answering an objection; they state no ruling and say nothing about what the halacha follows.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah gives a different count for each expense",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ת\"ר שיירא שהיתה"
+   },
+   "problem": "This is a baraita (ת\"ר), not a Mishnah.",
+   "fix": "The baraita gives a different count for each expense."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "דוושיה נקיט ואזיל קמ\"ל"
+   },
+   "problem": "Nothing on the page speaks of doubts or derives a general rule about treating them stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi says that the case is laborers, following Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רבא אמר הכא בפועלין"
+   },
+   "problem": "Rava and Rav Ashi are exchanged throughout the topic: Rava gives the laborers answer (with Rav's rule) and Rav Ashi gives the rescue-with-difficulty answer (lines 39-41).",
+   "fix": "Laborers, Rav's rule, and the explanation that follows: Rava. Rescue with difficulty and made-known intention: Rav Ashi."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava's answer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ת\"ר שיירא שהיתה"
+   },
+   "problem": "The first step is the opening of the baraita, not anything Rava says.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rav Nachman made him exempt to pay",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-116b-l52",
+    "quote": "חַיְּיבֵיהּ רַב נַחְמָן לְשַׁלּוֹמֵי"
+   },
+   "problem": "Rav Nachman made him liable to pay, the opposite of exempt.",
+   "fix": "Rav Nachman made him liable to pay."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other words than its line",
+   "quote": "a hundred litra of iron. \"In Nisan\" - when the river",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הנאכל בשלקות קדירה"
+   },
+   "problem": "This English belongs to another line (entry 16); entry 2 speaks of a plant eaten in boiled dishes and explains 'to pillage it'.",
+   "fix": "that is eaten in dishes boiled in a pot. \"To pillage it\" - to plunder it, and they settled with them for money:"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says other words than its line",
+   "quote": "that is eaten in dishes boiled in a pot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "מאה ליטרין ברזל"
+   },
+   "problem": "This English belongs to entry 2; entry 16 says a hundred litra of iron and begins 'In Nisan'.",
+   "fix": "a hundred litra of iron. \"In Nisan\" - when the river"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "And they should depart from the custom of the donkey drivers",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ולא ישנו ממנהג החמרים"
+   },
+   "problem": "The 'not' is missing: the line says they should not depart from the custom.",
+   "fix": "\"And they should not depart from the custom of the donkey drivers\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "and even if the other does want it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ואפי' לא ירצה חבירו"
+   },
+   "problem": "The Hebrew says even if the other partner does not want it.",
+   "fix": "and even if the other does not want it."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "no, all the more so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דאמרי ליה לא"
+   },
+   "problem": "לא כ\"ש is the rhetorical 'is it not all the more so', not the word 'no' followed by 'all the more so'.",
+   "fix": "that they say to him: is it not all the more so, for now you will risk"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording / inaccurate count",
+   "quote": "Two questions are asked by three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "בר חייא לרב נחמן דינא או קנסא"
+   },
+   "problem": "The two questions are asked by two people, Rav Huna bar Chiyya and Rav Yosef; Rav Nachman only answers.",
+   "fix": "Three people take part in two questions."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-116b-l48].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "i.e., the robber’s land",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-116b-l48",
+    "quote": "דְּאַנְסוּהָ לְאַרְעָא דִידֵיהּ"
+   },
+   "problem": "The land at issue is the field stolen from its owner; calling it the robber's land is a loose added gloss.",
+   "fix": "i.e., only this stolen field",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 795,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Rashi entry 1 'perushim' may be a garbled foreign word; it cannot be decided from the packet.",
+  "Verse references were checked from memory, not against a Tanakh text.",
+  "Printed-page letter accuracy of the Hebrew was not checked."
+ ]
+}

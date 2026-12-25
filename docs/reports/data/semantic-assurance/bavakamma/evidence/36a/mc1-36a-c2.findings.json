@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-36a-c2",
+ "daf": "36a",
+ "pageReading": "Lines 1-2: end of the previous chapter's last sugya, continued from 35b: he is fit to take but has nothing; baraita says he is paid for the small one from the mu'ad and the large from the tam; answer, he seized. Lines 2-19: Mishnah quoted, both oxen one owner, both liable; Rava of Parzika infers to Rav Ashi that with tam oxen he collects from either; answer mu'ad; Rava objects from the latter clause (lines 6-11); Rav Ashi: latter clause tam, first clause mu'ad; Rav Acha the Elder objects from 'liable' and 'both' (12-14); rather tam, Rabbi Akiva's partners: with both present the owner cannot put him off, otherwise bring proof (14-18); hadran (19). Lines 20-31: Mishnah, ox gored four or five: Rabbi Meir pays last and surplus goes back; Rabbi Shimon, ox 200 gored ox 200: 100/100, then 100, 50, 50, then 100, 50, first two a gold dinar each. Lines 31-36: whose is the Mishnah; not Yishmael (creditors, then the first should gain) nor Akiva (partners, then 'surplus he returns'...), cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara places the Mishnah in a case where the injured party seized.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "והתניא הרי זה משתלם"
+   },
+   "problem": "The answer that the case is one of seizure is given to the baraita's 'he is paid', not to the Mishnah; the other fields of this topic say baraita.",
+   "fix": "The Gemara places the baraita in a case where the injured party seized."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "תורא אזקך ואשלם לך"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אלא לעולם בתמין ורבי עקיבא"
+   },
+   "problem": "The page states no halachic ruling; it only explains the Mishnah according to Rabbi Akiva.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "\"both are exempt\" seems to let the injured party collect",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "שניהם חייבים"
+   },
+   "problem": "The Mishnah says both are liable, not both are exempt.",
+   "fix": "If the oxen are tam, \"both are liable\" seems to let the injured party collect from whichever he wishes."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava of Parzika, in reply",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "רב אחא סבא לרב אשי"
+   },
+   "problem": "'Rather, really tam oxen' follows Rav Acha the Elder's objection to Rav Ashi with no new speaker; Rava of Parzika does not speak it.",
+   "fix": "Gemara (following Rav Acha the Elder's objection)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "שור שוה מאתים שנגח"
+   },
+   "problem": "Rabbi Shimon's oxen are each worth two hundred, not three hundred (100 and 100 add to 200).",
+   "fix": "two hundred"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "first three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ושנים הראשונים דינר"
+   },
+   "problem": "The Mishnah says the first two (the first injured party and the owner) take a gold dinar each, not the first three.",
+   "fix": "first two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 two sages exchanged",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     35
+    ],
+    "quote": "כר' ישמעאל דאמר בעלי חובות נינהו"
+   },
+   "problem": "The topic exchanges the two Tannaim: Rabbi Yishmael says creditors (the 'earlier one gains' objection) and Rabbi Akiva says the ox belongs to partners (the 'surplus' objection, cut off).",
+   "fix": "Exchange Rabbi Akiva and Rabbi Yishmael throughout these fields: Rabbi Yishmael, creditors; Rabbi Akiva, partners."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; English exchanged between two lines",
+   "quote": "there is a surplus in it, he returns it to the one before him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ליה מינה סוף סוף דמי תורא"
+   },
+   "problem": "The English of Rashi 17 and Rashi 44 is exchanged: 17 is about what difference it makes to him, 44 is about returning a surplus.",
+   "fix": "17: difference does it make to him? In the end, the value of a full. 44: there is a surplus in it, he returns it to the one before him - all of the half"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "For an ox does become a mu'ad unless",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דשור אין נעשה מועד"
+   },
+   "problem": "The Hebrew says an ox does not become a mu'ad unless; the 'not' is missing.",
+   "fix": "it is not. For an ox does not become a mu'ad unless"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to make him exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "שתהא שמירתו עליו להתחייב"
+   },
+   "problem": "להתחייב means to become liable, not exempt.",
+   "fix": "to make him liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Rashi's cross reference to Bava Metzia 45b and the passage at 33b were not looked up.",
+  "Verbatim Sefaria English was compared only with this page's Hebrew."
+ ]
+}

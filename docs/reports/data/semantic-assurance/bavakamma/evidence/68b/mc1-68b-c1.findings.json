@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-68b-c1",
+ "daf": "68b",
+ "pageReading": "Lines 1-5: Rabbi Elazar (from 68a) proves that in an ordinary theft the owner gives up hope: the Torah obligates one who slaughtered or sold in four and five, and the worry 'perhaps he did not give up hope' (3) is met by saying that ordinary theft means giving up hope. Lines 5-8: first challenge, perhaps he is liable even without giving up hope; answer, selling is like slaughter, where his act took effect. Lines 8-11: second challenge, perhaps only where we heard him give up hope; answer, like slaughter, immediate. Lines 11-13: Rabbi Yochanan objects from kidnapping, no giving up hope and yet liable; the Gemara infers he holds liable before giving up hope. Lines 13-18: after giving up hope, Rabbi Yochanan liable (before and after), Reish Lakish exempt, since the thief acquired it. Lines 18-29: Rabbi Yochanan objects to Reish Lakish from 'stole and consecrated, then slaughtered': it must be after giving up hope, and only the consecration exempts. Lines 29-30: Reish Lakish answers that the owner consecrated it in the thief's hands (Rashi: before giving up hope). Lines 30-34: but Rabbi Yochanan said neither can consecrate; answer, he (Rashi: Reish Lakish) spoke like the tzenuin. Lines 34-36: the mishna of the tzenuin and their coins. Lines 36-37: the principal returned to the owner (Rashi: why double payment); answer, he stood in judgment (Rashi: witnesses came first). Lines 37-41: what is the case; if told 'go, give it to him' he should not be liable even without consecration, as Rava said, because he is then a robber. Line 42: catchword. The question of the case is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "סתם גניבה יאוש בעלים היא"
+   },
+   "problem": "Nothing on the amud speaks of later practice. The lines only bring and defend a proof.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "comparing selling to slaughter in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     11
+    ],
+    "quote": "דומיא דטביחה"
+   },
+   "problem": "The Gemara compares selling to slaughter in two ways (דאהנו מעשיו and לאלתר), and the sentence itself lists only two.",
+   "fix": "comparing selling to slaughter in two ways: the act must take effect, and it can be immediate."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three questions that follow",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     9
+    ],
+    "quote": "ודלמא אף על גב דלא אייאש"
+   },
+   "problem": "Only two challenges beginning ודלמא follow the proof: line 5 (even though he did not give up hope) and line 8 (where we heard him give up hope). The topic's own resolution says 'both of its questions'.",
+   "fix": "The two questions that follow, also beginning \"but perhaps\", are challenges to the proof."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "since there are three things: giving up hope and a change of domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דאיכא תרתי יאוש ושינוי רשות"
+   },
+   "problem": "Rashi says two things (תרתי): giving up hope and a change of domain.",
+   "fix": "since there are two things: giving up hope and a change of domain"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states: this is one who kidnaps a person and sells him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "הגונב נפש ומכרו אין כאן יאוש"
+   },
+   "problem": "This explanation, and the next sentence on a person not giving up hope about himself, are Rashi's (entries 14 to 16). The Gemara on lines 11 and 12 says only that there is no giving up hope and he is liable.",
+   "fix": "Rashi explains: this is one who kidnaps a person and sells him."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8: two sages exchanged through the whole topic",
+   "quote": "Reish Lakish said: he is liable. Rabbi Yochanan said: he is exempt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     18
+    ],
+    "quote": "ר' יוחנן אמר חייב וריש לקיש אמר פטור"
+   },
+   "problem": "The two sages are exchanged through the topic. Rabbi Yochanan says liable, before and after; Reish Lakish says exempt after, since the thief acquired it. Rabbi Yochanan raises the objection to Reish Lakish (line 18), and Reish Lakish answers that the owner consecrated it (line 29). The summary, topic 3 and both relatedSugyot reasons have it right, so the screen also contradicts itself. The speaker of argumentFlow[7] (Rabbi Yochanan, to Reish Lakish) is already right and must stay when this is repaired.",
+   "fix": "Exchange the two names at every listed path: Rabbi Yochanan said: he is liable. Reish Lakish said: he is exempt."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "does Reish Lakish hold that giving up hope alone acquires, like Rav",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "מי סל יאוש גרידא קני כרב"
+   },
+   "problem": "Rashi asks about the one just said to hold a thief liable before giving up hope, which is Rabbi Yochanan (lines 12 and 13). The helper English of Rashi 17 also says Rabbi Yochanan. Reish Lakish has not appeared yet.",
+   "fix": "does Rabbi Yochanan hold that giving up hope alone acquires, like Rav"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Even if the animal was not consecrated, he should also not be exempt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "הקדיש נמי לא ליחייביה"
+   },
+   "problem": "The Hebrew says he should not be liable. The point of the question is that he would be exempt even without the consecration, as Rava says.",
+   "fix": "Even if the animal was not consecrated, he should also not be liable."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line; beyond the page",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     41
+    ],
+    "quote": "דאמר רבא צא תן לו טבח ומכר פטור"
+   },
+   "problem": "No words on the page rule that the halacha follows this. Rava's statement is quoted only to support a difficulty, and the topic's own resolution says the case is still being asked at the foot of the amud, so P3 requires an empty bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "found in his hand\". \"Where he stood in judgment\" - that there came",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ליה למרה בהדיא דלא אייאש פטור"
+   },
+   "problem": "This is the English of Rashi 48. Line 7 says that if we heard the owner say explicitly that he did not give up hope, the seller is exempt.",
+   "fix": "the owner say explicitly that he did not give up hope, exempt is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "the owner say explicitly that he did not give up hope, exempt is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "תמצא בידו כשעמד בדין שבאו"
+   },
+   "problem": "This is the English of Rashi 7. Line 48 ends the verse 'found in his hand' and opens the comment on כשעמד בדין.",
+   "fix": "found in his hand\". \"Where he stood in judgment\" - that there came"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "all the more so after giving up hope he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "וכש דלאחר יאוש מחייב"
+   },
+   "problem": "Rashi says מחייב: he is liable, all the more so after giving up hope, since his act took effect. The English says the opposite.",
+   "fix": "giving up hope does not acquire, and all the more so after giving up hope he is liable,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 negative dropped",
+   "quote": "But he does pay four and five",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "ואינו משלם ד וה"
+   },
+   "problem": "The Hebrew is ואינו משלם, he does not pay four and five. The English drops the 'not'.",
+   "fix": "\"But he does not pay four and five\" -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 499,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Whether the baraita label in the shown English for lines 18-21 and the Ma'aser Sheni 5:1 and 75a references are right: they cannot be shown from the packet."
+ ]
+}

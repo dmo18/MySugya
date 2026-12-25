@@ -1,0 +1,298 @@
+{
+ "reviewId": "mc1-72a-c2",
+ "daf": "72a",
+ "pageReading": "Lines 1-4: continuing from 71b, Rav Nachman says he had not eaten ox meat; Rava asks why the first and latter clauses differ; answer: 'and slaughters it', all of it in prohibition, applies to the first and not the latter. Lines 4-13: Mishnah 'slaughtered and found tereifa'; Rav Chavivi of Mechoza to Rav Ashi: it shows slaughter is only at the end, else after the first bit the rest is not the owner's; Rav Huna b. Rava: liable for that first bit; Rav Ashi: all of 'and slaughters it' is needed, so it is difficult; reply: Rav Gamda in Rava's name: part of the simanim cut outside, finished inside. Lines 14-17: others teach it on the dispute of R. Shimon in the name of R. Levi the Elder (only at end) and R. Yochanan (from start to end); Rav Chavivi asks Rav Ashi whether R. Yochanan holds chullin slaughtered in the courtyard is not Torah law; line 18 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Gamda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "א\"ל רב אשי לא תידחי"
+   },
+   "problem": "Rav Chavivi speaks to Rav Ashi (lines 5-6) and it is Rav Ashi who rejects Rav Huna's suggestion (line 10), not Rav Gamda.",
+   "fix": "Replace Rav Gamda with Rav Ashi in these places."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "הכי אמר רב גמדא משמיה דרבא"
+   },
+   "problem": "The answer is quoted from Rav Gamda in the name of Rava, not from Rav Ashi.",
+   "fix": "Rav Gamda, in the name of Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "וטבחו כולו בעינן וליכא"
+   },
+   "problem": "The page states no halakhic ruling; this is one step inside a discussion that goes on to an answer in Rava's name.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "השוחט ונמצאת טריפה"
+   },
+   "problem": "The quoted words are from the Mishnah, not a baraita; the speaker field of the same step says Mishnah.",
+   "fix": "The Mishnah's case"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The suggestion that he is exempt for the first small cut is rejected",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "כי קא מחייב אההוא פורתא"
+   },
+   "problem": "Rav Huna's suggestion is that he is liable for the first small cut, not exempt.",
+   "fix": "The suggestion that he is liable for the first small cut is rejected."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three clauses are told apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רישא ומאי שנא סיפא"
+   },
+   "problem": "The Gemara compares two clauses, the first and the latter.",
+   "fix": "The two clauses are told apart by the act of slaughter, and not by the words \"five cattle\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "איכא דמתני לה אהא"
+   },
+   "problem": "The line reporting that some teach it about this is the Gemara's voice, not Rabbi Yochanan's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "לימא קסבר רבי יוחנן"
+   },
+   "problem": "Nothing on the page says anything about later practice; the amud ends in an open question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "58a), whether it is by Torah law or by rabbinic law.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שנא סיפא. כיון דרישא"
+   },
+   "problem": "The English belongs to another Rashi line; this line says why the latter clause differs, since in the first clause even without standing trial five applies.",
+   "fix": "is different in the latter clause\" - since in the first clause, even if he did not stand trial, [the Merciful One said] that five"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "is different in the latter clause\" - since in the first clause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "אי דאורייתא היא אי דרבנן"
+   },
+   "problem": "The English belongs to another Rashi line; this line gives the Kiddushin page and the two sides.",
+   "fix": "58a), whether it is by Torah law or by rabbinic law."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it becomes permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "בגמר שחיטה הוא דמיתסר"
+   },
+   "problem": "The Hebrew says it becomes forbidden (for benefit), not permitted.",
+   "fix": "slaughtering, and it is at the completion of the slaughter that it becomes forbidden"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (not)",
+   "quote": "is not only [at the end]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אין שחיטה נקראת אלא"
+   },
+   "problem": "The comment says slaughter is only at the end; the English lemma says it is not only at the end.",
+   "fix": "is only [at the end]\" - it is called slaughter only"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong speaker",
+   "quote": "The other side of the exchange (not named)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "וליכא אלא קשיא"
+   },
+   "problem": "The words 'but it is difficult' close Rav Ashi's reply; no change of speaker stands before them, and the next speaker formula comes after them.",
+   "fix": "Rav Ashi",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-072a-l11].en"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna said to Rav Ashi:",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-072a-l11",
+    "quote": "אֶלָּא קַשְׁיָא! אֲמַר לֵיהּ"
+   },
+   "problem": "The Hebrew names no new speaker before 'but it is difficult'; it continues Rav Ashi's words, and only the following 'he said to him' changes speaker.",
+   "fix": "Rav Ashi continues: But then it is difficult.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 22,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan",
+  "The Kiddushin 58a reference was not looked up outside the page"
+ ]
+}

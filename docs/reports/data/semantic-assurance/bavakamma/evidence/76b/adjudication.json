@@ -1,0 +1,121 @@
+{
+ "module": "bavakamma",
+ "daf": "76b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-76b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (polarity-flip) at sugyot[0].learning.coreTension. The clean text there reads: \"Rabbi Elazar points out that the sprinkling permits in one case and the redemption permits in the other. Rashi explains, about the first case, that at the time it was killed the slaughter was not a fi\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (coherent-number) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rabbi Elazar asks two separate questions, and the one statement of Rabbi Shimon has a half for each of them.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (layer-swap) at sugyot[0].argumentFlow[1].text. The clean text there reads: \"He wondered about it: for Rabbi Yochanan, does the slaughter permit? Surely the sprinkling permits. Rashi explains that he asks this about Ravin's version of Rabbi Yochanan's view, and that when the a\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (beyond-page) at sugyot[1].display.whats. The clean text there reads: \"The Gemara brings a baraita for the first half of Rabbi Shimon's statement. He says that some leftover meat can receive food impurity and some cannot: if it stayed overnight before sprinkling it canno\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[1].argumentFlow[2].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (speaker-swap) at sugyot[1].argumentFlow[3].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[14].en. The clean text there reads: \"and valuing it, and once it has been slaughtered it cannot\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[23].en. The clean text there reads: \"once it was slaughtered, the law of receiving impurity came upon it,\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[17].en. The clean text there reads: \"Shimon, things from which benefit is forbidden cannot receive\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-negation) at rashi[28].en. The clean text there reads: \"their blood was not sprinkled and [the meat] was not permitted for eating, it cannot\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Sefaria writes 'explanations' where Rashi 2 and 3 apply the question to Ravin's version alone, לרבין אליבא דרבי יוחנן. The write-up follows Rashi. Two blind outside checkers looked at this line before the page was reviewed. Minor."
+   }
+  },
+  "mc1-76b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (polarity-flip) at sugyot[0].argumentFlow[0].text. The clean text there reads: \"The case is one who slaughters blemished animals outside. Rashi explains that their slaughter outside is permitted.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (speaker-swap) at sugyot[0].argumentFlow[2].speaker. The clean text there reads: \"Rabbi Elazar\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[1].argumentFlow[5].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (beyond-page) at sugyot[0].learning.takeaway.text. The clean text there reads: \"Rabbi Shimon considers whatever stands to be sprinkled as sprinkled, and whatever stands to be redeemed as redeemed.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (coherent-number) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rabbi Elazar asks two separate questions, and the one statement of Rabbi Shimon has a half for each of them.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[14].en. The clean text there reads: \"and valuing it, and once it has been slaughtered it cannot\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[28].en. The clean text there reads: \"their blood was not sprinkled and [the meat] was not permitted for eating, it cannot\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-negation) at rashi[31].en. The clean text there reads: \"that it had no time in the day, so that it was not standing to be sprinkled that day,\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[0].argumentFlow[4].text. The clean text there reads: \"Rashi explains that blemished animals are as if redeemed, since that is where they are headed. He says that the case is animals that were blemished from the start. If they were consecrated before they\"."
+   }
+  }
+ }
+}

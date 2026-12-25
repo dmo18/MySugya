@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-26a-c2",
+ "daf": "26a",
+ "pageReading": "Lines 1-3: continuing 25b, the Gemara says only half damage was suggested, and answers from 'and they shall divide its money': this one's money (keren), not another's. Lines 3-9: let shen and regel pay only half on the injured party's property, a fortiori from keren; answer 'he shall pay', full payment. Lines 9-14: let keren be exempt in the public domain, a fortiori from shen and regel; Rabbi Yochanan: 'they shall divide', half damage does not differ between public and private domain. Lines 14-18: let a person pay kofer, a fortiori from an ox; 'laid upon him', not on a person. Lines 18-22: let an ox pay the four things, a fortiori from a person; 'a man to his fellow', not an ox. Lines 22-27: dilemma whether regel that trampled a child in the injured party's courtyard pays kofer (like keren, or different since keren intends harm). Lines 27-31: a baraita of Rabbi Tarfon, ox that gored the owner in his courtyard, full kofer for tam and mu'ad. Lines 31-34: he must hold like Rabbi Yosei HaGelili and learn from regel, so there is kofer for regel. Lines 34-41: Rav Shimi of Nehardea: from damages of regel; refuted through fire, hidden things, pit, vessels, fire, hidden vessels, person; so from kofer of regel. Lines 41-46: Rav Acha of Difti to Ravina: also reasonable, else refute that damages of regel apply to regel; conclude there is kofer for regel. Lines 47-49: Mishnah, a person is always mu'ad; eye or vessels, full damage. Lines 50-52: Gemara compares eye to vessels: damage yes, four things no. Line 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ולא תהא שן ורגל חייבת ברשות הניזק"
+   },
+   "problem": "This challenge is unnamed Gemara. Rabbi Yochanan is first named on line 12, answering the second challenge.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ולא על אדם"
+   },
+   "problem": "The page states no halachic ruling here; the topic is an analytical derivation and the write-up adds that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[11].speaker",
+    "sugyot[2].argumentFlow[12].speaker",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 names; S1 wrong speaker",
+   "quote": "Rav Acha of Nehardea says that he learned it from the damages of regel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "רב שימי מנהרדעא תנא מניזקין"
+   },
+   "problem": "The two sages are exchanged through the topic. Rav Shimi of Nehardea says the tanna learns from the damages of regel; Rav Acha of Difti (line 41) gives Ravina the further argument.",
+   "fix": "Use Rav Shimi of Nehardea for the damages-of-regel answer and Rav Acha of Difti, to Ravina, for the later argument (steps 12, 13 and the whats sentence); fix learningBlocker and the quiz question."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that regel is forewarned from the start to walk and trample",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "ומשלם כופר ה\"נ לא שנא"
+   },
+   "problem": "The Gemara only says here too there is no difference. That regel is forewarned from the start to walk and trample is Rashi's explanation.",
+   "fix": "Rashi explains that regel is forewarned from the start to walk and trample."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "regel is obligated from damages in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מה רגל שברשות הרבים פטור מנזקין"
+   },
+   "problem": "Regel is exempt from damages in the public domain, not obligated.",
+   "fix": "regel is exempt from damages in the public domain and pays full damage on the injured party's property."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "אלמא איכא כופר ברגל"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and he brings it from the vessels of regel, and as I explained",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "דנכתוב וחצו את כספו וגם את המת"
+   },
+   "problem": "This English belongs to another Rashi line (50). The line says: let it write 'and they shall divide its money and also the dead one'.",
+   "fix": "since it could have written \"and they shall divide its money and also the dead one\";"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "since it could have written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "ומכלים דרגל מייתי לה וכדפרישית"
+   },
+   "problem": "This English belongs to Rashi line 5. The line says he brings it from the vessels of regel, as I explained.",
+   "fix": "and he brings it from the vessels of regel, and as I explained."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "which is not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "שאינו חייב"
+   },
+   "problem": "The Hebrew says which is not liable; the English says the opposite.",
+   "fix": "\"which is not liable\" - for wounding. \"The four things\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "damages by a person kofer is paid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "נזקי אדם אין משלמין כופר"
+   },
+   "problem": "The Hebrew says for damages by a person kofer is not paid.",
+   "fix": "damages by a person kofer is not paid, but rather"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 qualification left out",
+   "quote": "case of the eye he does not pay the four things",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "בשוגג: נזק אין ארבעה דברים לא"
+   },
+   "problem": "The Mishnah's case includes intentional damage, while Rashi says the Gemara's exemption from the four things is for unintentional blinding; these two fields drop that limit.",
+   "fix": "Add: when he did it unintentionally (Rashi).",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-026a-l38].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "does not pay ransom if he inadvertently kills another person",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-026a-l38",
+    "quote": "לְכֵלִים טְמוּנִים – שֶׁיֶּשְׁנָן בְּאָדָם"
+   },
+   "problem": "The Hebrew has no 'inadvertently'. A person pays no kofer even for an intentional killing (line 17-18, and Rashi on line 14), so the added word suggests otherwise.",
+   "fix": "does not pay ransom if he kills another person",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Cited Bavli references outside the page (10a, 42a) were not checked against those pages.",
+  "Verse numbers in the shown English were checked from memory only, not against a text."
+ ]
+}

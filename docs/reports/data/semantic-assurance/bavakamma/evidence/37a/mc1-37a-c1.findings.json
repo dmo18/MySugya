@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-37a-c1",
+ "daf": "37a",
+ "pageReading": "Line 1: end of Shmuel's ruling from 36b, orphans do not need a prosbol. 1-3: Rami bar Chama teaches the same, Rabban Gamliel and his court were the fathers of orphans. 3-8: Chanan the wicked slapped a man; Rav Huna said to give half a zuz; his worn zuz was not accepted; he slapped again and gave it. 8-12: Mishnah, an ox mu'ad for one target and not another, full and half damage. 12-15: said before Rabbi Yehuda, mu'ad for Shabbat days and not weekdays; he answers full on Shabbat, half on weekdays. 15-16: becomes tam after three Shabbat days. 17-20: Rav Zevid reads 'and is not mu'ad' (default mu'ad), Rav Pappa 'is not mu'ad' (default not mu'ad). 21-29: Rav Zevid infers from small and large; 29-32 Rav Pappa answers. 33-40: Rav Pappa infers from people and animals; 40-45 Rav Zevid answers that it speaks of an ox that went back toward animals. 45-47: objection from Sumakhos; 47-49 Rav Zevid: Sumakhos too speaks of going back. 49-53: Rav Ashi's proof from the exchange with Rabbi Yehuda (asking or teaching). 53-56: Rav Yannai's proof from the clause about full and half damage. 57: even for Rav Pappa, ox, donkey and camel make it mu'ad for all. 57-58: baraita, every other ox. 58-59: baraita, every other animal of all kinds. 59-60: a question opens, 'gored', and is cut off at the catchword 'ox'. The dispute is left undecided on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that a prosbol is the handing of one's debt documents to the judges",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "וזהו גופו של פרוזבול מוסרני לכם"
+   },
+   "problem": "The Gemara on this amud never defines a prosbol. The definition is Rashi's (entries 3 to 5), and the glossary and learning fields of the same page credit Rashi.",
+   "fix": "Rashi explains that a prosbol is the handing of one's debt documents to the judges, so that the Sabbatical year does not cancel the debts."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "אמר רב ינאי מרישא נמי דיקא"
+   },
+   "problem": "The second proof, from the earlier clause about full and half damage, is said by Rav Yannai. Rabbi Yehuda is the Tanna of the Mishnah who was asked about the Shabbat ox. The two names are exchanged through the topic; the source note on step 4 still has Rav Yannai.",
+   "fix": "Rav Yannai in all of these places"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "before Rav Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "אמרו לפני רבי יהודה"
+   },
+   "problem": "The words about Shabbat days and weekdays were said before Rabbi Yehuda, and he answered them. Rav Yannai is the later sage who brings the second proof. This is the other half of the exchanged names.",
+   "fix": "Rabbi Yehuda in all of these places (They said before Rabbi Yehuda; Rabbi Yehuda's answer)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that they too had said that it is not mu'ad.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "הא אינהו נמי אינו מועד קאמרי"
+   },
+   "problem": "The Gemara only asks what he was answering them. That they too had said it is not mu'ad is Rashi's explanation (entries 46 and 47).",
+   "fix": "Rashi explains that they too had said that it is not mu'ad."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion: Rav Zevid and Rav Pappa differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רב פפא אמר אינו מועד תנן"
+   },
+   "problem": "These lines set out the dispute and give no halacha. The topic's own resolution field says the dispute is not decided here, so this field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     59
+    ],
+    "quote": "נעשה מועד לסירוגין לכל"
+   },
+   "problem": "Nothing on the page, in the Gemara or in Rashi, mentions the Rambam or a later ruling, and the sentence comes after an open question, so 'this view' has no referent.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What is the difference between the three baraitot?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "ת\"ר ראה שור נגח"
+   },
+   "problem": "Only two baraitot are quoted, each opened by ת\"ר (lines 57 and 58). The answer and the summary also speak of two.",
+   "fix": "What is the difference between the two baraitot?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "from small ones to large ones, need it be said?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "פחותה צורתו ולא הוה משתקיל"
+   },
+   "problem": "The Hebrew explains the worn zuz (its imprint was worn down) and opens the lemma 'it was not accepted'. The English is that of entry 27; the two are exchanged.",
+   "fix": "its imprint was worn down. \"But it was not accepted"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "its imprint was worn down.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "מקטנים לגדולים מבעיא דאפילו"
+   },
+   "problem": "The Hebrew says 'from small ones to large ones, need it be said? That even'. The English is that of entry 7, about the coin.",
+   "fix": "from small ones to large ones, need it be said? \"That even"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "as we infer: but by default it is mu'ad, you are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "מינו אשמעינן רישא אינו מועד"
+   },
+   "problem": "The Hebrew says the first clause taught that it is not mu'ad for what is not its kind. The English is that of entry 49 and says the opposite default.",
+   "fix": "its kind, the first clause taught us that it is not mu'ad;"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "its kind, the first clause taught us that it is not mu'ad;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "דדייקינן הא סתמא הוי מועד"
+   },
+   "problem": "The Hebrew says 'as we infer: but by default it is mu'ad, you are [forced]'. The English is that of entry 26 and says the opposite.",
+   "fix": "as we infer: but by default it is mu'ad, you are"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negative dropped",
+   "quote": "\"And is mu'ad\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "גמ' ואינו מועד"
+   },
+   "problem": "The Hebrew quotes Rav Zevid's wording ואינו מועד, 'and is not mu'ad'. The English drops the 'not', which reverses the wording the whole dispute is about.",
+   "fix": "only half the damage. Gemara: \"And is not mu'ad\","
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S3",
+   "rule": "P10 wording differs from the shown English",
+   "quote": "that there he pays half the damage",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-037a-l55",
+    "quote": "דְּהָתָם מְשַׁלֵּם חֲצִי נֶזֶק"
+   },
+   "problem": "דהתם stands opposite ומועד, so it reads most naturally as 'that the tam ox pays half', as the shown English has it ('for an innocuous ox'), and not as 'there'. The law stated is the same.",
+   "fix": "that for a tam ox he pays half the damage, and that for a mu'ad ox he pays the full damage?",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמרו לפני רבי יהודה"
+   },
+   "problem": "The words of this step are said by those who spoke before Rabbi Yehuda (Rashi: his students), not by the Mishnah's own voice. The step text also leaves out that they were said before Rabbi Yehuda.",
+   "fix": "Those who spoke before Rabbi Yehuda (Rashi: his students)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 640,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 28
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Which sage or work stands behind a cited baraita or parallel, since only the packet was used",
+  "writeupFieldsChecked counts every text value in the write-up, ids and source notes included"
+ ]
+}

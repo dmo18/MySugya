@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-9a-c3",
+ "daf": "9a",
+ "pageReading": "Lines 1-7: continuation of Abaye's case from 8b: claimants come on a field sold without a guarantee; the buyer can retract until he takes possession, because the seller says he accepted a tied sack; possession is from walking the borders; with a guarantee he can retract, and some say not even then, since the seller can ask for the deed of seizure. Lines 7-12: Rav Huna: money or the best. Rav Nachman objects from 'he shall give back', even bran; answer: he has neither; obvious; the point is that he need not sell first. Lines 12-35: Rav Asi: money is like land. For the best? That is Rav Huna. Two brothers, one with land and one with money? Obvious, or the reverse is right. A creditor took one share? Rav Asi already said it, in the dispute of Rav (cancelled, heirs), Shmuel (gave up, buyers without a guarantee) and Rav Asi (a quarter and a quarter, in doubt). Conclusion: it is for the best, and read 'And so said Rav Asi'. Lines 35-37: Rabbi Zeira in the name of Rav Huna: for a mitzvah up to a third; what is the third? Cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three views about whether he can still back out afterwards",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואיכא דאמרי אפי' באחריות נמי"
+   },
+   "problem": "The Gemara gives two views about a sale with a guarantee: he can still back out, or he cannot. There is no third.",
+   "fix": "With a guarantee, there are two views about whether he can still back out afterwards."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the picture: a sack tied up and full of wind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שק קשורה מלא רוח"
+   },
+   "problem": "The Gemara says only 'a tied sack'. That it is full of wind is Rashi's explanation, not the Gemara's words.",
+   "fix": "Rashi explains the picture: a sack tied up and full of wind."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רב הונא אמר או כסף או מיטב איתיביה רב נחמן לרב הונא"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Huna states 'either money or the best', and Rav Nachman objects to him.",
+   "fix": "Exchange the names in every field: Rav Huna holds the position (and is the one answered for), Rav Nachman raises the objection."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "אלא מאי הרי הן כקרקע לענין מיטב אי הכי היינו דרב הונא אימא וכן אמר רב אסי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling. The unit ends with 'And so said Rav Asi'.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "in the end rejects that Rav Asi said the same thing as Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אימא וכן אמר רב אסי"
+   },
+   "problem": "The Gemara ends by accepting that Rav Asi said the same as Rav Huna: 'Say: And so said Rav Asi'. The field says the reverse and contradicts the resolution.",
+   "fix": "The Gemara tests each case, and in the end accepts that Rav Asi said the same thing as Rav Huna."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "רב אמר בטלה מחלוקת ושמואל אמר ויתר ורב אסי אמר נוטל רביע בקרקע"
+   },
+   "problem": "The page leaves the three way dispute undecided and states no halacha. A list of three views is not a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira, in the name of Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "מאי שליש"
+   },
+   "problem": "The question 'What is the third?' is asked by the Gemara about the statement, not by Rabbi Zeira in the name of Rav Huna.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the one who has the land is a son?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "עליו דיש לומר הואיל וסופו לחזור עליו עכשיו נמי יחזור ויטלנה"
+   },
+   "problem": "This English belongs to Rashi line 29. Line 3 says that the seller took a guarantee upon himself, so one could argue that the buyer may back out now.",
+   "fix": "upon himself, so that one could say, since in the end it will come back to him, let him back out now too and take it,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "since in the end it will come back to him, let him back out now too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בעל קרקע הוי ברא איכא דאמרי"
+   },
+   "problem": "This English belongs to Rashi line 3. Line 29 ends the question about the brother with the land and opens the next comment, 'Some say'.",
+   "fix": "the one who has the land is a son? \"Some say\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "He does have them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "בדלית ליה לא כסף ולא שדות"
+   },
+   "problem": "דלית ליה means he does not have them. The English says the opposite and contradicts the rest of the line.",
+   "fix": "\"He does not have them\" - neither money nor fields:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "should not be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לא ליחייב דאמר ליה לבעל קרקע"
+   },
+   "problem": "לא ליחייב means he should not be liable. The English says the opposite.",
+   "fix": "should not be liable, for he says to the one who has the land,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 438,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Whether the source quoted on line 9 is a baraita: the Hebrew has no opening formula, and the shown English and write-up agree on it.",
+  "The Hebrew letters against a printed Vilna page.",
+  "Yevamot 50b, cited by Rashi, was checked from memory only."
+ ]
+}

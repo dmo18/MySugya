@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-11a-c3",
+ "daf": "11a",
+ "pageReading": "Lines 1-2 continue the baraita from 10b on 'if it is torn': he brings witnesses that it was torn by accident and is exempt; Abba Shaul says he brings the torn carcass to court. Lines 2-4: the Gemara suggests they dispute whether the loss in value of the carcass falls on the injured party (Abba Shaul, per Rashi) or on the one who did damage. Lines 4-5: rejected, all agree it falls on the injured party, and they dispute the work of bringing the carcass. Lines 5-7: a supporting baraita, Others derive from 'money he shall return to its owner, and the dead one' that the pit owner must raise the ox. Lines 8-13: Abaye asks Rava for the case: if it is worth one zuz in the pit and four at the edge, he works for himself. Rava: it is worth a zuz in both places, and a popular saying about a beam shows that this happens. Lines 14-16: Shmuel, one does not value for a thief or robber but for damages, 'and I say for a borrower too, and Abba (Rav) agrees with me'. Lines 16-18: does that mean one values or does not value for a borrower? Lines 19-21: Rav told a borrower who broke an axe to pay a good axe, so one does not value. Lines 21-23: on the contrary, Rav Kahana and Rav Asi objected and Rav was silent, so one values. Lines 23-27: Ulla in the name of Rabbi Elazar values for a thief and robber, Rav Pappi does not; the law: not for thief or robber, but for a borrower yes, like Rav Kahana and Rav Asi. Lines 27-29: Ulla in the name of Rabbi Elazar, afterbirth partly out on day one and partly on day two, she counts from the first. Lines 29-32: Rava objects that this strictness leads to a leniency, since she becomes pure by a count from the first; rather she is concerned from the first but counts from the second. Lines 32-35: what is new, that there is no part of an afterbirth without a child? That is already in a Mishnah about an animal's afterbirth. Lines 35-36: 'from the Mishnah I would have said' and the catchword; the answer is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Others, in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "והתניא אחרים אומרים"
+   },
+   "problem": "The formula והתניא introduces a baraita, not a Mishnah.",
+   "fix": "Others, in a baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "אומרים מניין שעל בעל הבור להעלות"
+   },
+   "problem": "Nothing on the amud or in Rashi mentions the Rambam or a ruling on this point.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "worth a zuz in the pit and five at its edge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ואגודא שויא ארבע"
+   },
+   "problem": "The Hebrew says that at the edge it is worth four, not five.",
+   "fix": "worth a zuz in the pit and four at its edge"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "at its edge it is worth five",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ואגודא שויא ארבע"
+   },
+   "problem": "The Hebrew says that at the edge it is worth four, not five.",
+   "fix": "at its edge it is worth four"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר ליה אביי לרבא"
+   },
+   "problem": "The question about the work of the carcass is asked by Abaye, by name, and the topic's own whats field says so.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The rule about the work of the carcass is needed for a case where bringing it up does not raise its price.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "צריכא דבבירא שויא זוזא ואגודא נמי שויא"
+   },
+   "problem": "The lines give Rava's case for which the verse is needed. No halacha is stated here.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar and Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "מדאמרי ליה רב כהנא ורב אסי לרב"
+   },
+   "problem": "Those who objected to Rav, and whom the law follows (lines 26 to 27), are Rav Kahana and Rav Asi, not Rabbi Elazar and Rav Asi.",
+   "fix": "Rav Kahana and Rav Asi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר עולא א\"ר אלעזר שמין לגנב ולגזלן"
+   },
+   "problem": "Ulla reports this in the name of Rabbi Elazar, not Rav Kahana.",
+   "fix": "in the name of Rabbi Elazar"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since you make her impure from the first day!",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דקא מטהרת לה מראשון"
+   },
+   "problem": "The leniency is that she becomes pure by a count from the first day. The text says the reverse, and contradicts step 2 of the same topic.",
+   "fix": "since you make her pure from the first day!"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "an animal: \"Part of it came out\" - before the slaughter of the animal: \"It may not\" - all of it, even though",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דלא מפיק ליה להך דרשה סבר פחת"
+   },
+   "problem": "This is the English of Rashi line 60. Line 17 speaks of the first Tanna, who does not learn this lesson from the verse.",
+   "fix": "who does not learn this lesson from it, holds that the lost value"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "who does not learn this lesson from it, holds that the lost value",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "שיצאת מקצתה. קודם שחיטת הבהמה: אסורה. כולה"
+   },
+   "problem": "This is the English of Rashi line 17. Line 60 speaks of an animal's afterbirth that partly came out before the slaughter.",
+   "fix": "an animal: \"Part of it came out\" - before the slaughter of the animal: \"It may not\" - all of it, even though"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "impure from the first\" - that she counts fourteen days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "דקא מטהרת לה מראשון"
+   },
+   "problem": "The words quoted (begun on line 49) mean that you make her pure. The English says impure, against the Hebrew and against the leniency Rashi explains.",
+   "fix": "pure from the first\" - that she counts fourteen days"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "and it is permitted by the slaughter of the mother",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "ואינו ניתר בשחיטת האם"
+   },
+   "problem": "The Hebrew says that it is not permitted by the slaughter of the mother.",
+   "fix": "and it is not permitted by the slaughter of the mother"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-011a-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words the Hebrew does not have",
+   "quote": "agrees that the loss due to <b>the diminishing</b> value <b>of the carcass is</b> sustained",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-011a-l04",
+    "quote": "דְּכוּלֵּי עָלְמָא דְּנִיזָּק"
+   },
+   "problem": "The segment says only that everyone holds it is the injured party's. The words for diminishing and carcass are supplied from the previous segment but are shown in bold as if translated. The meaning is right.",
+   "fix": "Unbold the supplied words."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 448,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The tractate citations inside the shown Sefaria English (Nidda 24b and 29a, Hullin 77a) and Rashi's folio references: those pages are not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

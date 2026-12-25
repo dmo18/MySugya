@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-80b-c2",
+ "daf": "80b",
+ "pageReading": "Lines 1-6: Shmuel, Rav Asi and Rav hold back at the door; Shmuel is to stay behind; Rav's deference to Shmuel was a mere gesture due to the curse. Lines 6-9: a cat severs a baby's hand; Rav teaches it may be killed, may not be kept, no theft, no return of lost item. Lines 9-14: why each extra clause; Ravina: for its hide. Lines 14-21: objection from R. Shimon ben Elazar who permits raising cats; black versus white; black offspring of white; Ravina's question is about white's offspring with a black grandparent. Lines 21-27: mnemonic, three chains of bar Pappa, three statements (alarm on Shabbat over sores; locked door; bill of sale on Shabbat). Lines 27-31: objection from a baraita, moist versus dry, R. Yehoshua b. Levi. Lines 31-34: locked door: Mar Zutra ordination; Rav Ashi not quickly; Rav Acha of Difti never, rejected as his own case. Lines 34-37: bill of sale by telling a non-Jew, settling the land. Lines 37-39: R. Yonatan, road on four sides. Lines 39-40: baraita of Joshua's ten conditions begins, continues on 81a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "is harsher than moist. \"Blisters breaking out\" - where it breaks out,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שהיה גדול ממנו"
+   },
+   "problem": "The English does not translate this line; it belongs to entry 23.",
+   "fix": "\"Shmuel would not go in before Rav Asi\" - who was greater than he; and Rav Asi was a student"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "\"Shmuel would not go in before Rav Asi\" - who was greater than he; and Rav Asi was a student",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "אבעבועות פורח"
+   },
+   "problem": "The English does not translate this line; it belongs to entry 1.",
+   "fix": "is harsher than moist. \"Blisters breaking out\" - where it breaks out,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "\"He took him upon himself\" - he loaded it upon himself to treat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "טיבותא ויקרא"
+   },
+   "problem": "The English does not translate this line; it belongs to entry 8.",
+   "fix": "go in before him, was a favor and an honor that"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "go in before him, was a favor and an honor that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "הטעינו עליה לנהוג"
+   },
+   "problem": "The English does not translate this line; it belongs to entry 5.",
+   "fix": "\"He took him upon himself\" - he loaded it upon himself to treat"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "from a non-Jew. \"Ono\" - a bill of sale. \"They did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "בצבור ובתחנה ובשופרות"
+   },
+   "problem": "The English does not translate this line; it belongs to entry 21.",
+   "fix": "\"The alarm is sounded\" - in public, and with pleading, and with shofars"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "\"The alarm is sounded\" - in public, and with pleading, and with shofars",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "שטר מכירה"
+   },
+   "problem": "The English does not translate this line; it belongs to entry 12.",
+   "fix": "from a non-Jew. \"Ono\" - a bill of sale. \"They did not"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מילתא בעלמא הוא דעבד ליה"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam; the sentence adds later halachic material.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 narrative topic must have no ruling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "משום ההוא מעשה דלטייה אדבריה"
+   },
+   "problem": "The topic is a narrative about who enters first; its lines state no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "who forbids raising cats since they clean the house",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אלעזר אומר מגדלין כלבים"
+   },
+   "problem": "Rabbi Shimon ben Elazar permits raising cats; the text says he forbids it.",
+   "fix": "who permits raising cats since they clean the house"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sources speak of different cats",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "הא באוכמא הא בחיורא"
+   },
+   "problem": "There are two sources to reconcile, Rav's ruling and Rabbi Shimon ben Elazar's baraita, not three.",
+   "fix": "the two sources speak of different cats"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Ashi of Difti",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רב אשי אמר כל המריעין לו"
+   },
+   "problem": "The two names are exchanged: Rav Ashi says one treated badly is not quickly treated well, and Rav Acha of Difti says never, which the Gemara rejects as his own case.",
+   "fix": "Exchange them: Rav Ashi (not quickly) and Rav Acha of Difti (never; rejected)."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he buys it from a non-Jew.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "והלוקח בית בארץ ישראל כותבין עליו"
+   },
+   "problem": "The Gemara does not say from whom the house is bought; only Rashi says from a non-Jew.",
+   "fix": "Rashi explains that he buys it from a non-Jew."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Rabbi Shmuel bar Nachmani, in the name of Rabbi Yonatan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "עשרה תנאין התנה יהושע"
+   },
+   "problem": "The ten conditions are introduced by Tanu Rabbanan, a baraita, not by Rabbi Yonatan's statement.",
+   "fix": "Baraita (the Sages taught)"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-080b-l21].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss beyond the page",
+   "quote": "the various names of the sons of Rav Pappa",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-080b-l21",
+    "quote": "אמר רבי אחא בר פפא"
+   },
+   "problem": "Neither the Hebrew nor Rashi on this page says these sages are sons of Rav Pappa; the English adds that identification.",
+   "fix": "the various names of the sages called bar Pappa",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 26,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The verse quotation in Exodus 9:10 was checked from memory of the verse, not from an outside text.",
+  "Cross references to Shabbat 108a and Bava Batra 12b were not opened."
+ ]
+}

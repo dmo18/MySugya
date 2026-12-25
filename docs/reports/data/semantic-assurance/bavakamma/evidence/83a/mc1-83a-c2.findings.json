@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-83a-c2",
+ "daf": "83a",
+ "pageReading": "Lines 1-4: continuation of Rabbi's baraita statement (Sursi: rather holy tongue or Greek) and Rabbi Yosei on Babylonia (Aramaic: rather holy tongue or Persian); answer: Greek language and Greek wisdom differ. Lines 4-10: challenge from Rav Yehuda, Shmuel, Rabban Shimon ben Gamliel (1000 children, 500 Torah, 500 Greek wisdom). Lines 10-16: house of Rabban Gamliel is different, close to government; baraita on komi haircut, Avtolmos, and the house of Rabban Gamliel. Lines 16-25: Mishnah on dogs, baraita (chain; border city, tied by day, loosed at night), Rabbi Eliezer the Great (dogs like pigs, to apply 'cursed'), Rav Yosef bar Minyumi in Rav Nachman's name (Babylonia like a border city), interpreted as Neharde'a. Lines 25-34: Rabbi Dostai (22,000 and the Shekhinah; bark causes miscarriage); story of woman baking, owner says fangs removed, she replies the child has moved. Lines 34-40: pigeon traps; dovecote fifty cubits; Abaye; thirty ris against baraita of hundred mil; Rav Yosef vineyards, Rabbah dovecotes; why not the dovecotes themselves: gentile's, ownerless, or his own. Line 41: chapter end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "we do have the reading",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לא גרסינן מאי דכתיב"
+   },
+   "problem": "Rashi says that the words 'what is the meaning of what is written' are NOT part of the text; the English says the opposite.",
+   "fix": "my soul\" - we do not read \"what is the meaning of what is written\". That is to say,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "it is forbidden to raise dogs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "מותר לגדל כלבים"
+   },
+   "problem": "Rashi says it is permitted to raise dogs there; the English says forbidden.",
+   "fix": "it is permitted to raise dogs in the city that is near"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "and thrown on the thorns (for you did not tie up the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "לספר כאילו היא מארץ ישראל"
+   },
+   "problem": "The helper English of lines 22 and 27 is exchanged: line 22 shows the thorns text and line 27 shows the border and fangs text.",
+   "fix": "rashi[22]: the border, as if it were part of the Land of Israel. \"Its fangs\" -; rashi[27]: and thrown on the thorns (for you did not tie up the"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number test, lowered for doubt",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לשון יוני לחוד חכמת יונית לחוד"
+   },
+   "problem": "Both fields speak of three statements or objections but the page has two answers to two difficulties about Greek (the Greek-language answer and the house of Rabban Gamliel answer), and each field itself lists only two; coreTension says 'Both'.",
+   "fix": "The Gemara answers the two statements differently. / The two difficulties sound alike, but they are not answered alike.",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "תרגמה נהרדעא"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Neharde'a is a city in Babylonia near the border.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "ואותה העיר סמוכה לספר"
+   },
+   "problem": "The Gemara says only 'interpreted as Neharde'a'. That Neharde'a is a city near the border, and the reason about a settled community and many Jews, are Rashi's, but they are credited to the Gemara and to Rav Nachman without naming Rashi.",
+   "fix": "This is interpreted as Neharde'a. Rashi explains that Neharde'a is a city in Babylonia near the border, and that since Babylonia has a settled community and many Jews, one may raise dogs there as in the Land of Israel."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The dog's owner",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "אמרה ליה שקילי טיבותיך"
+   },
+   "problem": "The reply about the favor and the baby is said by the woman to the owner, not by the owner.",
+   "fix": "The woman"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a baraita permits spreading a trap in a settled area even at a hundred mil",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אפילו מאה מיל לא יפרוס"
+   },
+   "problem": "The baraita forbids spreading a trap even at a hundred mil; the text says it permits.",
+   "fix": "a baraita forbids spreading a trap in a settled area even at a hundred mil"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah speaks of a settled area of vineyards.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "רב יוסף אמר בישוב כרמים"
+   },
+   "problem": "Rav Yosef is explaining the baraita about a hundred mil, not the Mishnah.",
+   "fix": "The baraita speaks of a settled area of vineyards."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the topic's lines",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כרסייהו בחמשים אמה מליא"
+   },
+   "problem": "The page states no halachic decision; Abaye's explanation is a factual answer in the discussion, not a ruling the page says the halacha follows.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording",
+   "quote": "the statements that recommend speaking Greek or Persian",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לשון יוני לחוד חכמת יונית לחוד"
+   },
+   "problem": "The answer about Greek language and Greek wisdom concerns only the Greek statement; the Persian one raises no difficulty from the ban on Greek wisdom.",
+   "fix": "How does the Gemara answer the statement that recommends speaking Greek, when Greek wisdom is forbidden?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Outside sources for the Sefaria English glosses (for example that the thousand children were killed by the Romans, and the Bava Batra page reference) were not verified.",
+  "The Old French gloss in Rashi 23 and the Chullin citation in Rashi 25 were not looked up."
+ ]
+}

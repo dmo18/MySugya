@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-102a-c2",
+ "daf": "102a",
+ "pageReading": "Lines 1-10: Rava's answer (begun 101b): ordinary wood is for fuel. Rav Kahana: wood for fuel is a dispute of tannaim; baraita: Rabbis forbid Sabbatical produce for soaking and laundering, Rabbi Yosei permits. Rabbis: 'for food'; Rabbi Yosei: 'for you, for all your needs'. Rabbis: 'for you' like 'for food', benefit and consumption together.\nLines 10-23: Rabbi Yosei uses 'for food' to exclude a poultice (baraita: why not laundering; laundering is in 'for you'; laundering is equal for all, a poultice is not). The baraita excluding poultice, sprinkling, emetic is Rabbi Yosei's.\nLines 23-50: quote 'Rabbi Yehuda says, if the enhancement'; mnemonic. Rav Huna rules like R. Yehoshua ben Korcha and like R. Yehuda. Rav Yosef: first needed (individual against many); second not (dispute then unattributed). Gemara for Rav Huna: no order in the Mishnah across tractates; Rav Yosef: all Nezikin is one tractate, or it is taught among decided laws.\nLines 50-51: new baraita on one who gives money to an agent, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].finalRuling",
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong ruling (P8)",
+   "quote": "the halacha follows Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "והלכה כרבי יהודה"
+   },
+   "problem": "Rabbi Meir and Rabbi Yehuda are exchanged through the topic. Rav Huna rules like Rabbi Yehuda, the quoted words are Rabbi Yehuda's, Rabbi Meir says to give the value of the wool, and Rabbi Yehuda speaks of the enhancement and the expense.",
+   "fix": "Exchange the two names back everywhere: Rav Huna rules like Rabbi Yehuda; Rabbi Meir gives the value of the wool; Rabbi Yehuda speaks of the enhancement and the expense."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir; Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "ורב יוסף אי הכי כל מחלוקת"
+   },
+   "problem": "The step 'If so, every dispute...' is the Gemara's argument on behalf of Rav Yosef. Neither Rabbi Meir nor Rabbi Yehuda says it.",
+   "fix": "Gemara, for Rav Yosef"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ור' יוסי אומר נותנין פירות שביעית"
+   },
+   "problem": "Nothing on the page states any later practice; the dispute is left undecided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ור' יוסי אומר נותנין פירות שביעית"
+   },
+   "problem": "The page records a dispute between the Rabbis and Rabbi Yosei and rules for neither; the topic's own resolution says it is not decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that one holds that ordinary wood is given for fuel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "איכא למאן דאמר סתם"
+   },
+   "problem": "The Gemara says only that the matter is a dispute of tannaim and brings the baraita. The account of who holds what about oily wood is Rashi's.",
+   "fix": "Rashi explains that one holds that ordinary wood is given for fuel, so the Sabbatical Year does not take effect even on oily wood, and the other does not hold this."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rabbi Yosei forbids \"all your needs\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ורבי יוסי אומר אמר קרא לכם לכל"
+   },
+   "problem": "Rabbi Yosei permits use for all your needs; he does not forbid it.",
+   "fix": "Rabbi Yosei permits \"all your needs\", so it may seem that he permits every use."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The four uses excluded in the last baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "לאכלה ולא לזילוף לאכלה ולא לעשות ממנה"
+   },
+   "problem": "The baraita excludes three uses (a poultice, sprinkling, an emetic), and the item itself lists three.",
+   "fix": "The three uses excluded in the last baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "its sanctity takes effect, and after that intention does not help",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "יש שאוכלין אותן ויש שמסיקין אותן"
+   },
+   "problem": "The line says some eat them and some burn them, so one follows the intention at picking. The English shown belongs to another line (entry 28).",
+   "fix": "there are those who eat them and there are those who burn them as fuel. Therefore we follow the intention at the picking:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "there are those who eat them and there are those who burn them as fuel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "קדושתן ותו לא מהני מחשבה"
+   },
+   "problem": "The line says their sanctity, and intention no longer helps. The English shown belongs to entry 4.",
+   "fix": "their sanctity takes effect, and after that intention does not help"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "and its benefit does come until three days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "והנאתו אינו אלא עד שלשה ימים"
+   },
+   "problem": "The Hebrew says the benefit does not come until three or four days; the English drops the negative.",
+   "fix": "and its benefit does not come until three days"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is permitted for soaking and laundering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "ואסורין למשרה וכביסה"
+   },
+   "problem": "The Hebrew says they are forbidden for soaking and laundering; the English says permitted.",
+   "fix": "to remove it, and they are forbidden for soaking and laundering,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 472,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Tosefta references in the shown English (Shevi'it 6:25, Bava Metzia 4:20) and the mishnah page references (100b, Bava Metzia 76a) beyond what Rashi shows.",
+  "The Old French glosses in Rashi entries 40 and 45."
+ ]
+}

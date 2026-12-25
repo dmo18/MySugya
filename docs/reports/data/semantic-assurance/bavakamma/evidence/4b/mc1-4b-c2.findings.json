@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-4b-c2",
+ "daf": "4b",
+ "pageReading": "Lines 1-11: the Gemara ends its answer from 4a (teach: a person's guarding of his body is on him). Lines 1-4: Rav Mari objects that mav'eh may be water (Isaiah verse); rejected since the verse says tiv'eh of fire, not nivu of water. Lines 4-11: Rav Zevid objects it may be fire; rejected from 'the mav'eh and the fire' (only three), and if ox counts as two, from 'which have a spirit of life' and 'like the fire'. Lines 11-14: Rabbi Oshaya's thirteen. Lines 14-17: why our tanna omits nine (Shmuel: property damage only; Rav: 'person' covers all). Lines 17-28: Rabbi Oshaya teaches two kinds of person, not two of ox since payment does not differ; guardians are listed as damage by itself versus by hand. Lines 28-32: Rabbi Chiya's twenty-four. Lines 32-35: Rabbi Oshaya omits fines; thief and robber are in his guardians. Lines 36-38: Rabbi Chiya too has the guardians, but lists money that came permitted and money that came forbidden. Line 39: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: Rabbi Chiya and Rabbi Oshaya exchanged through the topic",
+   "quote": "Rabbi Oshaya taught twenty-four primary categories",
+   "problem": "Rabbi Chiya taught the twenty-four (adding eleven to Rabbi Oshaya's thirteen); the question is why Rabbi Oshaya left them out, and the last question and answer are about Rabbi Chiya. The topic has the two sages exchanged in its title, text, speakers, learning fields, misconception and quiz.",
+   "fix": "Exchange the names back: Rabbi Chiya taught twenty-four, adding to Rabbi Oshaya's thirteen; Rabbi Oshaya did not teach the eleven because he does not speak of fines; Rabbi Chiya too taught the unpaid guardian and the borrower, and he lists both permitted and forbidden receipt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "תני ר' חייא עשרים וארבעה אבות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling (obligated for exempt)",
+   "quote": "one who admits to a fine is obligated from it",
+   "problem": "Rashi says one who admits to a fine is exempt (modeh bikenas patur).",
+   "fix": "Rashi explains that he admitted it himself, and one who admits to a fine is exempt from it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "ואינו משלם כפל אלא קרן בלבד"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "The suggestion that mav'eh is fire is Rav Zevid's objection, not an unnamed Gemara voice.",
+   "fix": "Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מתקיף לה רב זביד"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Mishnah called baraita)",
+   "quote": "the baraita's words do not fit if mav'eh is fire",
+   "problem": "The words tested ('the mav'eh and the fire', four, spirit of life) are the Mishnah's, not a baraita's; no baraita is in play.",
+   "fix": "the Mishnah's words do not fit if mav'eh is fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מאי המבעה וההבער"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an analytical topic",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is a purely analytical discussion of a word; the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "ארבעה שלשה הוו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds",
+   "problem": "The Gemara says two kinds of person (and asks for two kinds of ox), and the text itself then names only two.",
+   "fix": "two kinds of person; two kinds of ox; in the two cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "תרי גווני אדם"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing in the Gemara or Rashi on this amud says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "תני הזיקא דבידים וקתני הזיקא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: the English of two Rashi lines is exchanged",
+   "quote": "He taught 'a person'",
+   "problem": "Rashi 4 (burns a thing that melts, such as pitch and wax; 'water tiv'eh fire') shows the English of Rashi 44 ('He taught a person', the mav'eh of the Mishnah), and Rashi 44 shows the English of Rashi 4.",
+   "fix": "Exchange the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "שורף דבר הנימס"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "why we do apply to him the rule of the greater penalty",
+   "problem": "Rashi says Gittin explains why the rule of the greater penalty is not applied; the English drops the 'not'.",
+   "fix": "why we do not apply to him the rule of the greater penalty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "מפרש אמאי לא קם ליה בדרבה מיניה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "And one who makes pure",
+   "problem": "The lemma is umtame, one who makes impure.",
+   "fix": "'And one who makes impure'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "ומטמא. שמגיע שרץ בתרומת כהן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-004b-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "Sefaria English: gloss that does not fit the Hebrew",
+   "quote": "with regard to the common denominator of",
+   "problem": "The clause 'neither this nor that, which have a living spirit' is not the Mishnah's common denominator; it is the contrast with Fire.",
+   "fix": "with regard to Maveh and Ox",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-004b-l08",
+    "quote": "לָא זֶה וְזֶה שֶׁיֵּשׁ בָּהֶן רוּחַ"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 353,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Tosefta 9:1 reference in the shown English of 4b.5 (not on the page).",
+  "The text of chapters and folios Rashi cites (Bava Metzia 94b, Gittin 52b, 63b, 64b, 85a, 53b) was not looked up beyond the packet."
+ ]
+}

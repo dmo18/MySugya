@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-91a-c2",
+ "daf": "91a",
+ "pageReading": "Lines 1-3: end of Rava's report of the Rabbis of the study hall (from 90b): the court's assessment is needed, and an ox sentenced to death is not held back for it. Lines 3-5: Rava answered them that it can be Rabbi Akiva, where the owner fled. Lines 5-8: how judge money without the owner; witnesses were heard and then he fled; from where is he paid; from plowing. Lines 8-12: then judge a tam for money first; Rav Mari son of Rav Kahana: plowing income is the owner's aliyah. Lines 12-15: is there assessment for damage as for killing. Lines 15-23: pit of ten handbreadths offered against, rejected by counting from the top down. Lines 23-28: slave struck opposite eye or ear offered for, rejected because he frightened himself (baraita on frightening). Lines 28-33: five things assessed, rejected: the question is about the object, not the person. Lines 33-35: Shimon HaTimni's fist proves there is assessment. Lines 35-38: the early recovery supports Rava. Lines 38-41: Rav Pappa: spit only on him, not his garment; why not like words; in the West in the name of Rabbi Yosei bar Avin, words alone are exempt. Lines 41-46: is the first tanna lenient or stringent; from Rabbi Akiva, lenient. Lines 46-48: is time given, Rabbi Chanina says not for injuries; answered: given for humiliation. Lines 48-50: baraita that Rabbi Akiva said a person may injure himself; Rava: injury versus humiliation; objection that the Mishnah is about humiliation, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואמינא להו אנא אפילו"
+   },
+   "problem": "The step 'I said to them' is Rava answering the Rabbis of the study hall (report continued from 90b), not the Gemara; the topic's own summary says Rava answered.",
+   "fix": "Rava (continued from 90b)"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "and he does die",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ולא ימות"
+   },
+   "problem": "Rashi quotes the verse 'and he does not die'; the English drops the 'not'.",
+   "fix": "and he does not die; and here too we need"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "learn from this that the first tanna says it as a leniency,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "לאומדו אם ראוי לנגיחות זו"
+   },
+   "problem": "The helper English of Rashi 3 and Rashi 42 is exchanged: Rashi 3 is about assessing the ox and the owner who fled; Rashi 42 says the first tanna speaks as a leniency.",
+   "fix": "Rashi 3: 'to assess whether it was fit for this goring. \"Where he fled\" - its owner, and a person may not be made liable'; Rashi 42: 'learn from this that the first tanna says it as a leniency,'"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "why does he not make exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "אמאי לא מחייב ליה"
+   },
+   "problem": "Rashi asks why Rabbi Akiva does not make him liable to give more; the English says 'exempt'.",
+   "fix": "than four hundred zuz, why does he not make liable"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "אמר רב פפא לא שנו"
+   },
+   "problem": "The two sages are exchanged throughout the topic: Rav Pappa says the spit rule applies only when it reached the person (line 39), and Rabbi Chanina says no time is given for injuries (lines 46-47).",
+   "fix": "Rav Pappa for the spit qualification; Rabbi Chanina for 'no time is given for injuries'."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "זאת אומרת רידייא עלייה דמרה"
+   },
+   "problem": "Nothing on the page speaks of a doubt or a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it does not count as part of the body of the ox.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "בגופו של שור אלא כשאר נכסי בעליו"
+   },
+   "problem": "That the income is not part of the body of the ox is Rashi's explanation; the Gemara says only that it is the aliyah of its owner.",
+   "fix": "Rashi explains that it does not count as part of the body of the ox."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "כאן בחבלה כאן בבושת"
+   },
+   "problem": "Rava reconciles two sources, the Mishnah and the baraita, not three.",
+   "fix": "so that the two sources do not speak of the same thing"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he toiled to obligated himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "יגעת לפטור עצמך"
+   },
+   "problem": "Rashi says the man toiled to exempt himself, not to obligate himself.",
+   "fix": "he toiled to exempt himself and brought up nothing"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "והא מתניתין בבושת הוא"
+   },
+   "problem": "The discussion is cut off with an open objection and states no halacha; the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose attribution",
+   "quote": "Rava, brought by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "מסייע ליה לרבא"
+   },
+   "problem": "The step's statement that the teaching supports Rava is the Gemara's; Rava is only the sage whose statement it quotes.",
+   "fix": "Gemara, citing Rava",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 654,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Tosefta chapter and halacha numbers cited in the shown English (no source in the packet).",
+  "The verse reference Numbers 35 was checked from memory only."
+ ]
+}

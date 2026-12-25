@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-89b-c2",
+ "daf": "89b",
+ "pageReading": "Lines 1-4 finish a question from 89a (sell the ketubah to the injured party, who loses nothing if she forgives it) and answer that she will certainly forgive it to her husband and the court is not troubled for nothing. Lines 4-8: baraita, a wife who injured her husband has not lost her ketubah; why not sell it to him. Lines 8-11: it is Rabbi Meir, who forbids living without a ketubah, so divorce is not easy. Lines 12-20: even now he could divorce; large ketubah; then keep the Torah sum and sell the rest; no larger than Torah sum and injury four zuz against twenty-five. Lines 20-24: baraita 'as she does not sell so she does not lose', objection from a large ketubah. Lines 24-29: Rava, this is the ketubah of the male children, not lost whether sold to others or to the husband, since money forced her. Lines 29-32: is the ordinance of Usha disputed by tannaim; two baraitot on melog slaves. Lines 32-36: suggestion that they disagree on the ordinance. Lines 36-38: all accept it, before and after. Lines 38-41: or both after, and the reason is Rava's statement, cut off. Line 42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of a ruling",
+   "quote": "who permits a man to keep his wife even one hour without a ketubah",
+   "problem": "Rabbi Meir forbids this; the write-up says he permits it.",
+   "fix": "who forbids a man to keep his wife even one hour without a ketubah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "דאמר אסור לאדם שישהא את אשתו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the amud speaks of doubt or of any rule about stringency; the sentence is invented.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ארבעה זוזי לא מפסיד"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "This step is the Gemara citing a baraita; Rava speaks only from line 24.",
+   "fix": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "הא דתניא כשם שלא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that at first this was thought to mean",
+   "problem": "The Gemara on the amud states no first understanding; it is Rashi who says what was at first thought.",
+   "fix": "Rashi explains that at first this was thought to mean ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "קס\"ד הכי קאמר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "problem": "There are only two baraitot (תני חדא and תניא אידך).",
+   "fix": "Two baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "ותניא אידך לא לאיש ולא לאשה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three ways in which all accept the ordinance",
+   "problem": "On this amud the Gemara gives only two ways in which all accept the ordinance: before and after it, or both after it.",
+   "fix": "The Gemara gives two ways in which all accept the ordinance.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     40
+    ],
+    "quote": "ואי בעית אימא אידי ואידי לאחר תקנה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The amud states no halachic ruling; this is one possible explanation of two baraitot, and the discussion is cut off.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "אלא כאן קודם תקנה כאן לאחר תקנה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Another baraita",
+   "problem": "The assumption and the proposed dispute are the Gemara's own analysis, not a baraita.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "סברוה דכולי עלמא קנין פירות"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "\"Just as she does sell\"",
+   "problem": "The Hebrew says she does not sell; the English drops the negative.",
+   "fix": "\"Just as she does not sell\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "כשם שלא תמכור"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "because of the husband they do not go free, since he does not own",
+   "problem": "The English belongs to another line (entry 47); this line says the husband inherits her and the buyer loses, even so not.",
+   "fix": "and he inherits her, the buyer loses. Even so,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "וירשה מפסיד הלוקח"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "and he inherits her, the buyer loses. Even so,",
+   "problem": "The English belongs to entry 31; this line says they do not go free because of the husband, since he does not own.",
+   "fix": "because of the husband they do not go free, since he does not own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "משום איש לא נפקי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he rejects the ordinance of Usha",
+   "problem": "אית ליה means he accepts the ordinance.",
+   "fix": "he accepts the ordinance of Usha",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "דאית ליה תקנת אושא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "Here he would divorce her and collect for his injury from her.",
+   "problem": "The condition that 'here' means if she sold the ketubah to her husband is not said, so the sentence can be read as contradicting the reason just given.",
+   "fix": "Here, if she sold it to him, he would divorce her and collect for his injury from her.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "הכא מגרש לה וגבי ליה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Tosefta reference 9:22 in the shown English and the Ketubot 52b reference could not be verified from the packet."
+ ]
+}

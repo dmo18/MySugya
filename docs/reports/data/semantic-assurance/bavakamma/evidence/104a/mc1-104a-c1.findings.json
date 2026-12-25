@@ -1,0 +1,298 @@
+{
+ "reviewId": "mc1-104a-c1",
+ "daf": "104a",
+ "pageReading": "Line 1: end of the baraita begun on 103b: since he already admitted on his own. Lines 1 to 8: Rava: our mishnah is different, because he knows whom he robbed and admitted to him, so it is as if the owner said 'let it be mine in your hand'. If he swore he needs atonement and the money must reach the owner's hand; if not, it is a deposit until the owner comes and takes it. Lines 8 to 14: on 'not to his son and not to his agent': an agent appointed before witnesses is an agent for Rav Chisda (he took the trouble so that it stand in his domain) and is not for Rabbah (he only says that the man is trustworthy). Lines 14 to 21: the mishnah of the borrowed cow sent with an agent, which died, exempt: a difficulty for Rav Chisda, answered by his hired worker or lekito. Lines 21 to 24: the same question from our mishnah, and Rav Chisda gives the same answer. Lines 24 to 32: why not teach the agent before witnesses instead of the agent of the court? The agent of the court is clear-cut whoever appointed him; the agent before witnesses is an agent only if the one robbed appointed him. Lines 32 to 36: this excludes Rabbi Shimon ben Elazar, who exempts in two cases: the one robbed appointed the court's agent, or the robber appointed him and the other sent and took his own. Lines 36 to 39: Rabbi Yochanan and Rabbi Elazar both say an agent before witnesses is an agent; the mishnah is one who makes an agent available ('show yourself to him'), or as Rav Chisda, a hired worker or lekito. Line 39: Rav Yehuda in the name of Shmuel begins a statement. Line 40: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan and Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "רבי יוחנן ורבי אלעזר דאמרי תרוייהו"
+   },
+   "problem": "The two who say that an agent appointed before witnesses is an agent are Rabbi Yochanan and Rabbi Elazar, not Shmuel. The topic also contradicts the page summary, its own source note and the shown English.",
+   "fix": "Rabbi Yochanan and Rabbi Elazar (in every listed field)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "א\"ר יהודה אמר שמואל"
+   },
+   "problem": "The statement that begins at the foot of the amud is by Rav Yehuda in the name of Shmuel, not in the name of Rabbi Elazar.",
+   "fix": "Rav Yehuda, in the name of Shmuel (in every listed field)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "בממציא לו שליח דאמר ליה"
+   },
+   "problem": "Nothing in the Gemara or Rashi here mentions the Rambam or a later ruling, and the Gemara itself does not choose between the two explanations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא אמר רבא שאני מתני'"
+   },
+   "problem": "These lines are Rava's explanation of the mishnah. They do not state that the halacha follows it, so the bottom line is made up by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that from the time of the admission",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "משעת הודאה דמזומן הוא להשיב הוי גביה כפקדון"
+   },
+   "problem": "The words about the time of the admission and the robber being ready to give the money back are Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that from the time of the admission"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "covers three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "שעשאו נגזל ולא עשאו גזלן או עשאו גזלן ושלח הלה"
+   },
+   "problem": "Rabbi Shimon ben Elazar lists two cases: the one who was robbed appointed the agent, or the robber appointed him and the other sent and took what is his.",
+   "fix": "covers two cases"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Elazar, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "תרגמא רב חסדא בשכירו ולקיטו"
+   },
+   "problem": "The answer that the mishnah speaks of a hired worker or a lekito is Rav Chisda's, as the step's own text says.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ושלח הלה ונטל את שלו מידו פטור"
+   },
+   "problem": "The baraita says that he is exempt in these cases. The step says the reverse, and contradicts its own next sentence.",
+   "fix": "he is exempt"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he does meet his duty to Heaven at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ולא נפיק ידי שמים כלל"
+   },
+   "problem": "The Hebrew has a negative: he does not meet his duty to Heaven at all.",
+   "fix": "he robbed, and he does not meet his duty to Heaven at all; but"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that once he gave it to him the robber is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מתני' שלוחו: לקיטו. שלקטו"
+   },
+   "problem": "This is the English of Rashi line 34, not of this line. This line ends the comment on why the mishnah calls him his agent and opens the comment on lekito.",
+   "fix": "the mishnah calls him \"his agent\": \"His lekito\" - whom he gathered"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"His lekito\" - whom he gathered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "מתני' דמשנתן לו נפטר גזלן כשעשאו"
+   },
+   "problem": "This is the English of Rashi line 25, not of this line. This line says that according to the mishnah the robber is exempt once he gave it to the agent, and that this Tanna says so where the one who was robbed appointed him.",
+   "fix": "our mishnah, that once he gave it to him the robber is exempt, he says about a case where"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "נאנסו מן השליח הראשון חייב"
+   },
+   "problem": "Rashi says that if it was lost by an accident while with the first agent, he is liable. The English says exempt.",
+   "fix": "if it was lost by an accident while with the first agent, he is liable:"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-104a-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "who do not require witnesses to validate their appointment as his agent",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-104a-l21",
+    "quote": "בִּשְׂכִירוֹ וּלְקִיטוֹ"
+   },
+   "problem": "The gloss can be read as saying that a hired worker is a valid agent without witnesses. In this answer the mishnah says that one may not give the money to him; the answer only explains how he is known as \"his agent\".",
+   "fix": "who is known to act for him although he was not appointed as an agent before witnesses.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-104a-l39a].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words not in the Hebrew",
+   "quote": "with regard to the victim’s hired",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-104a-l39a",
+    "quote": "בִּשְׂכִירוֹ וּלְקִיטוֹ"
+   },
+   "problem": "The Hebrew says only \"his hired worker\"; \"the victim's\" is an explanation but is shown in bold as translation.",
+   "fix": "with regard to his, i.e., the victim's, hired hand, with only the translated words in bold.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 444,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Tosefta (10:11) and Bava Metzia 98b references in the shown English: not verifiable from the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-2a-c2",
+ "daf": "2a",
+ "pageReading": "Lines 1-9 Mishnah: four primary damages (ox, pit, mav'eh, fire); ox and mav'eh unlike; the two living ones unlike fire; the three that go unlike the pit; common feature: apt to damage, you must guard them, the damager pays with best land. Lines 10-11 Gemara: avot implies toladot; are they alike or not? Lines 12-16 Shabbat: 39 avot; toladot alike for chatat and stoning. Lines 16-20 the difference: two avot or two toladot together are liable twice, an av with its own toladah once. Lines 20-23 per Rabbi Eliezer, who obligates for a toladah with its av: the names mark what was important in the Mishkan. Lines 23-24 impurity Mishnah quoted (sheretz, semen), cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "לשלם תשלומי נזק במיטב הארץ"
+   },
+   "problem": "Nothing on the page says anything about later practice; the Mishnah ends with the payment rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that \"primary\" is used for those written explicitly in the Torah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אבות קרי להנך דכתיבן בקרא בהדיא"
+   },
+   "problem": "This is Rashi's explanation, not a statement of the Gemara.",
+   "fix": "Rashi states that \"primary\" is used for those written explicitly in the Torah."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "it matters when a person does three labors together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שתי אבות בהדי הדדי אי נמי שתי תולדות"
+   },
+   "problem": "The Gemara speaks of two primary labors or two subcategories, and the distinction is between two names, not three (also \"between the three\", \"three names\", \"three sin offerings\").",
+   "fix": "two labors together; two primary labors or two subcategories; between the two; the two names; two sin offerings."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "הך דהוה במשכן חשיבא קרי ליה אב"
+   },
+   "problem": "The page says nothing about doubts or any rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Since the baraita teaches \"primary categories\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מדקתני אבות מכלל דאיכא תולדות"
+   },
+   "problem": "The text that teaches \"avot\" is the Mishnah on this page, not a baraita.",
+   "fix": "Since the Mishnah teaches \"primary categories\", there must be subcategories."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for liable)",
+   "quote": "how many times is he exempt?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "לא מחייב אלא חדא"
+   },
+   "problem": "The Gemara counts how many times he is liable, not exempt; answering \"Once\" to this question is false.",
+   "fix": "In the Gemara's first answer, how many times is he liable?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "גבי טומאות תנן אבות הטומאות"
+   },
+   "problem": "The topic is unresolved and cut off on this amud, and no line states a halachic ruling; the write-up derives one itself.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 meaning reversed (not dropped)",
+   "quote": "\"The ox is like the mav'eh\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לא הרי שור כהרי המבעה"
+   },
+   "problem": "The Hebrew says the ox is not like the mav'eh.",
+   "fix": "\"The ox is not like the mav'eh\" - that is to say,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "sin offerings, in tractate Keritot, in the chapter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "חיים לא נפיק חד מחבריה"
+   },
+   "problem": "This English belongs to Rashi line 30; line 15 says that one is not derived from the other.",
+   "fix": "of life, one is not derived from the other. And in the Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "of life, one is not derived from the other. And in the Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "חטאות במס' כריתות בפ' אמרו לו"
+   },
+   "problem": "This English belongs to Rashi line 15; line 30 gives the reference in Keritot.",
+   "fix": "sin offerings, in tractate Keritot, in the chapter \"They said to him\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 meaning reversed (exempt for liable)",
+   "quote": "He is exempt only for one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "לא מיחייב אלא חדא"
+   },
+   "problem": "The Hebrew says he is liable for only one.",
+   "fix": "\"He is liable for only one\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 80,
+  "rashiLinesChecked": 33,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Outside sources cited by Rashi (Keritot, Shabbat 49b, 16a) and Mishnah Shabbat 73a / Kelim 1:1 references in the shown English: not on the page."
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-87b-c2",
+ "daf": "87b",
+ "pageReading": "Line 1-2: Rav (answer begun 87a, to Rabbi Elazar) says the Torah gave the father only the gain of youth. 2-3: objection from the Mishnah on a Hebrew slave (loss of work when his own is exempt). 4-5: Abaye: Rav concedes about loss of work, which is the father's until maturity. 5-9: objection from a baraita (adult son paid at once, minor segulla; minor daughter exempt, others pay her father); answer: that too is loss of work. 9-13: contradiction with a second baraita (own children: exempt). 13-14: dependent on his table vs not. 14-18: but then the daughter should be paid, she needs food. 19-22: even a Canaanite slave view does not extend to a Hebrew slave, all the more a daughter. 23-24: only the surplus (Rava son of Rav Ulla). 24-25: second baraita, dependent: why not pay the father? 25-26: he insists on his own loss. 26-27: found object? 27-29: pain vs no pain. 29-30: daughter in first baraita. 31-33: there he is insistent (children not at table), here not. 33-34: segulla: Rav Chisda a Torah scroll, Rabbah bar Rav Huna a date palm. 34-36: Reish Lakish only gain of youth; Rabbi Yochanan even a wound. 36-37: Gemara: could you think a wound? even Rabbi Elazar asked only about injury; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 polarity reversed (P7)",
+   "quote": "a person is not forbidden to injure his daughter",
+   "problem": "Rashi says a person is NOT permitted to injure his daughter; the English says it is not forbidden, the opposite.",
+   "fix": "for a person is not permitted to injure his daughter, since she is a Jew, and he transgresses \"he shall not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דאין אדם רשאי לחבול בבתו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 polarity reversed (P7)",
+   "quote": "the Merciful One did grant him",
+   "problem": "The line says the Merciful One did NOT grant him; the 'not' is dropped, and it contradicts the next line.",
+   "fix": "it to the father. \"His son\" - the Merciful One did not grant him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לא זכי ליה רחמנא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "one who is grown but depends on his table",
+   "problem": "The English belongs to line 26; this line says 'go around, circle to the doors of the city. For the surplus'.",
+   "fix": "\"go around\" - circle about to the doors of the city. \"For the surplus\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "סחר סבב לפתחי העיר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "circle about to the doors of the city",
+   "problem": "The English belongs to line 14; this line says a grown child who depends on his table is a 'minor'.",
+   "fix": "one who is grown but depends on his table, this is a \"minor\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "גדול וסמוך על שולחנו זהו קטן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav (continued from 87a)",
+   "problem": "This step is an objection raised against Rav (איתיביה), not a statement by Rav; the topic's own summary credits Rabbi Elazar.",
+   "fix": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "איתיביה החובל בבנו גדול"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 addition beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר אביי מודה רב בשבת"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 polarity reversed",
+   "quote": "For his own sons and daughters, he is liable.",
+   "problem": "The baraita says he is exempt for his own sons and daughters, not liable.",
+   "fix": "For his own sons and daughters, he is exempt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "בבניו ובבנותיו שלו פטור"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "problem": "The Gemara sets two baraitot against each other (also 'three cases'); there is no third one, and the topic title says two.",
+   "fix": "two baraitot (and, in the correction, two cases)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     13
+    ],
+    "quote": "ורמינהו החובל בבניו ובבנותיו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / name (P8)",
+   "quote": "Rav Ulla son of Rava",
+   "problem": "The Hebrew names Rava son of Rav Ulla; the father and son are swapped.",
+   "fix": "Rava son of Rav Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "רבא בריה דרב עולא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The first Mishnah's last clause",
+   "problem": "The clause is from the first baraita quoted in the Gemara, not from a Mishnah.",
+   "fix": "The first baraita's last clause",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     9
+    ],
+    "quote": "איתיביה החובל בבנו גדול"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled on an analytical discussion",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling; this is an analytical reconciliation of two baraitot.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמרי התם דגברא קפדנא הוא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording",
+   "quote": "Asked about an injury, answered about a wound?",
+   "problem": "Rabbi Yochanan is not presented as answering Rabbi Elazar's question; Reish Lakish and Rabbi Yochanan state their own views.",
+   "fix": "Elazar asked about an injury; can Yochanan mean a wound?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 467,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's cross-reference to Gittin chapter two and other outside citations were not looked up."
+ ]
+}

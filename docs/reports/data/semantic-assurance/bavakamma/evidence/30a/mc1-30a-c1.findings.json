@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-30a-c1",
+ "daf": "30a",
+ "pageReading": "Lines 1-2: end of the objection from 29b, a statement in the name of Rabbi Yishmael; answer: this is his own, that is his teacher's. Lines 2-6 Mishnah: one who pours water in the public domain, hides a thorn or glass, fences with thorns, or whose fence fell is liable. Lines 6-15 Gemara: Rav limits the water to soiled clothes; for the person himself he is exempt, the ground hurt him. Rav Huna: let it be like his muck. Rav: the water was used up. Why two Mishnahs: summer and rainy season; baraita: even with permission they pay. Lines 15-19: Rabbi Yochanan, only thorns that stick out; Rav Acha son of Rav Ika gives the reason. Lines 19-23: baraita on thorns in another's wall, the hider is liable; Rabbi Yochanan: only an unstable wall, with a sound wall its owner is liable. Lines 23-28: Ravina on a pit covered with another's bucket, the pit's owner is liable; obvious; one might have thought the bucket's owner had to tell him. Lines 28-35: the early pious people buried thorns three handbreadths deep; Rav Sheshet used fire, Rava the Tigris; to be pious: Rav Yehuda Nezikin, Rava Avot, some say Berachot. Lines 35-40 Mishnah: straw and stubble for manure, liable, first taker acquires; Rabban Shimon ben Gamliel on all who cause a nuisance; turning over dung. Lines 40-52 Gemara: is it not like Rabbi Yehuda, who allows manure for thirty days; he agrees that damage is paid; objection from the Chanukah lamp; answer, permission for a mitzvah; objection from a baraita where Rabbi Yehuda exempts; Rav Nachman: not in the season, and it is Rabbi Yehuda. Line 52: Rav Ashi said, cut off. Line 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא קשיא הא דידיה הא דרביה"
+   },
+   "problem": "The lines only assign two statements to two people. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא קשיא הא דידיה הא דרביה"
+   },
+   "problem": "The lines state no halacha. They only remove a contradiction by separating a Sage's view from his teacher's, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "an injury to the person himself, for which he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אבל הוא עצמו פטור"
+   },
+   "problem": "Rav says the pourer is exempt when the person himself is hurt. The field says liable, the reverse, and contradicts the rest of the topic.",
+   "fix": "an injury to the person himself, for which he is exempt"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three cases are the same",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "היא היא ומאי אשמעינן רבינא"
+   },
+   "problem": "Rashi says this is the same as that: two cases, the thorns in the unstable wall and the pit covered by the bucket. There is no third case.",
+   "fix": "the two cases are the same"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "רבא שדי להו בדגלת אמר רב יהודה"
+   },
+   "problem": "The report that Rava threw them into the Tigris is the Gemara's narration. Rav Yehuda's statement starts only after it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].argumentFlow[6].text",
+    "sugyot[4].argumentFlow[7].text",
+    "sugyot[4].argumentFlow[8].label",
+    "sugyot[4].argumentFlow[8].text",
+    "sugyot[4].argumentFlow[9].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "דלא כר' יהודה דתניא ר' יהודה אומר"
+   },
+   "problem": "Throughout the topic the view the Mishnah is compared with is given to Rav Ashi. The Hebrew names Rabbi Yehuda each time (lines 41, 46, 47, 49, 51, 52), as do the source notes and the page summary.",
+   "fix": "Replace Rav Ashi with Rabbi Yehuda in all these fields."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].argumentFlow[10].label",
+    "sugyot[4].argumentFlow[10].speaker",
+    "sugyot[4].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "רב אשי אמר"
+   },
+   "problem": "The statement cut off at the foot of the amud is Rav Ashi's, not Rabbi Yehuda's.",
+   "fix": "Rav Ashi begins to speak, and his statement is cut off at the foot of the amud; speaker Rav Ashi; label Rav Ashi begins. Correct the same words in whats and resolution."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he understood the first Tanna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "רבן שמעון בן גמליאל שמעיה לת\"ק דלא קניס אלא שבחא"
+   },
+   "problem": "This explanation is Rashi's. The Gemara on this amud does not say it.",
+   "fix": "Rashi explains that he understood the first Tanna"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed ruling",
+   "quote": "is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "חייב בעל הבור"
+   },
+   "problem": "Rashi quotes Ravina's words that the owner of the pit is liable. The English says exempt.",
+   "fix": "is liable\" - As we said about one who hides his thorns,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in the baraita in the Gemara; and Rabban Shimon",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "והקש ונעשים זבל לזבל שדות וכרמים"
+   },
+   "problem": "This is the English of Rashi line 42. Line 38 speaks of the stubble becoming manure for fields and vineyards.",
+   "fix": "and the stubble, and become manure to fertilize fields and vineyards."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and the stubble, and become manure to fertilize fields and vineyards.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "בברייתא בגמרא ואתא רבן שמעון"
+   },
+   "problem": "This is the English of Rashi line 38. Line 42 says that so it is taught in the baraita in the Gemara, and that Rabban Shimon came.",
+   "fix": "in the baraita in the Gemara; and Rabban Shimon"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "he is exempt, but with permission of the court that is for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "אבל ברשות ב\"ד דלאו מצוה חייב"
+   },
+   "problem": "Rashi says that with permission of the court that is not for a mitzvah he is liable. The English lost the negative, so it says he is both exempt and liable for the same permission.",
+   "fix": "he is exempt, but with permission of the court that is not for"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear wording",
+   "quote": "and that the wall's owner is liable because he should have hidden them away",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "וחייב בעל הכותל דה\"ל לאצנעינהו"
+   },
+   "problem": "This Rashi explains the sound wall, but the sentence opens with 'with an unstable wall', so the last part can be read as speaking of that wall too.",
+   "fix": "and that with a sound wall its owner is liable because he should have hidden them away",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-030a-l35].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "his hay [<i>kash</i>] to the public domain",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-030a-l35",
+    "quote": "תִּבְנוֹ\nוְקַשּׁוֹ לִרְשׁוּת הָרַבִּים"
+   },
+   "problem": "Kash is stubble, the stalks of grain, not hay. The write-up and the Rashi English rightly say stubble.",
+   "fix": "his stubble [kash]"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-030a-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss does not match the Hebrew",
+   "quote": "prevent someone from taking out his straw to the public domain",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-030a-l41",
+    "quote": "אָדָם מוֹצִיא זִבְלוֹ"
+   },
+   "problem": "Rabbi Yehuda speaks here of manure (זבלו), not of straw. The gloss changes the item in his permission.",
+   "fix": "prevent someone from taking out his manure to the public domain",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 348,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "The Tosefta reference 2:6 and the cross references to 62b and 80b in the shown English: no outside source was opened.",
+  "The printed Hebrew letters against a scan of the page."
+ ]
+}

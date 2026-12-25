@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-92a-c1",
+ "daf": "92a",
+ "pageReading": "Lines 1-7: end of a baraita from 91b. One might think the barren tree goes first even if the fruit tree is worth more; \"only\" excludes this (Rashi: worth more for beams). Shmuel's sharecropper brings dates tasting of wine because the palms stand among vines; Shmuel says to bring him from their mekor (Rashi: root, or heart of palm, meaning destroy them). Rav Chisda has young palms uprooted: vines buy palms, not the reverse.\nLines 8-17: Mishnah. Payment does not bring forgiveness until he asks; one who does not forgive is cruel (Avraham prayed). Blind my eye, cut off my hand, break my leg: liable even on condition to be exempt. Tear my garment, break my jug: liable, but exempt with the condition. Do so to so-and-so: liable for body and property.\nLines 17-33: baraita: the sums are for shame, his pain needs asking. The Gemara asks whether only a prophet's wife is returned. Rabbi Shmuel bar Nachmani in the name of Rabbi Yonatan: in any case; \"he is a prophet\" answers Avimelech, since a guest is asked about food, not his wife. From here a descendant of Noach is killed, as he should have learned. Closings: Rabbi Elazar 1 and 2, baraita 2 and 3, Ravina 3 and 4; school of Rabbi Yannai: even a hen.\nLines 33-42: Rava asks Rabbah bar Mari for sources. One who prays for another is answered first: Iyov; Rava: Avraham and Sarah. The cabbage is struck with the thorn: \"all of you have rebelled\"; Rava: \"how long do you refuse\".\nLines 42-52: the five brothers are those with doubled names (Rabbi Yochanan). Yehuda's was doubled for its own matter: Rabbi Shmuel bar Nachmani in the name of Rabbi Yonatan on the bones in the coffin, Moshe's prayer, and the four phrases of the blessing.\nLines 52-55: poverty follows the poor: mishna of the first fruit baskets. Rava's own source is cut off; line 55 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "תמרי אכיל טעים בהו"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling. The story only tells that Shmuel tasted wine in the dates.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "injure me and be liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ע\"מ לפטור"
+   },
+   "problem": "The condition the speaker states in the Mishnah is \"on condition to be exempt\". Nobody says \"be liable\"; the title reverses the quoted condition.",
+   "fix": "Mishnah: payment does not bring forgiveness, and \"injure me and be exempt\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "קרע את כסותי שבר את כדי חייב ע\"מ לפטור פטור"
+   },
+   "problem": "The sentence compares two cases, with and without the condition, and then itself lists only a first and a second.",
+   "fix": "are two different cases"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is an unnamed statement and not the words of Rabbi Akiva.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "סתמא היא ולא ר' עקיבא"
+   },
+   "problem": "This is Rashi's comment on the Mishnah. The Gemara on this page never says it.",
+   "fix": "Rashi states that this is an unnamed statement and not the words of Rabbi Akiva."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "דאשת נביא בעי אהדורי אשת אחר"
+   },
+   "problem": "The question about a prophet's wife is asked by the unnamed Gemara. Ravina speaks only later, on line 31, about the closings.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yonatan bar Nachmani, in the name of Rabbi Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רבי שמואל בר נחמני אמר ר' יונתן"
+   },
+   "problem": "The two sages are exchanged. Rabbi Shmuel bar Nachmani speaks in the name of Rabbi Yonatan.",
+   "fix": "Rabbi Shmuel bar Nachmani, in the name of Rabbi Yonatan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רבי שמואל בר נחמני אמר ר' יונתן"
+   },
+   "problem": "The same exchange of names runs through the topic. The teaching is Rabbi Yonatan's, reported by Rabbi Shmuel bar Nachmani; these fields credit it to Rabbi Shmuel as its author.",
+   "fix": "Rabbi Yonatan (in each of these fields)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "מנא הא מילתא דאמרי אינשי בתר עניא אזלא עניותא"
+   },
+   "problem": "The topic looks for the source of a folk saying. No ruling is stated, and the topic is cut off at the foot of the amud, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "give their baskets to the priest. \"Wicker\" - twigs.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מיעט הקדמה: מקורייהו. מקור שלהן ועיקרן"
+   },
+   "problem": "The English belongs to Rashi line 60. This line explains \"only\" and \"mekorayhu\".",
+   "fix": "\"The verse says 'only'\" - it excluded putting [the barren tree] first. \"From their mekor\" - their source and their root. Another version: \"Bring"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "it excluded putting [the barren tree] first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "נותנין קלתותיהן לכהן: נצרים. שבטים"
+   },
+   "problem": "The English belongs to Rashi line 2. This line ends the comment that the rich did not give their baskets to the priest, and explains \"netzarim\" as twigs.",
+   "fix": "give their baskets to the priest. \"Wicker\" - twigs."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "On condition to be obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "קאמר לה: על מנת לפטור"
+   },
+   "problem": "The Hebrew quotes \"on condition to be exempt\" (liftor), the opposite of obligated.",
+   "fix": "who says it. \"On condition to be exempt\" - in the Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "so that he would choose them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "כדי שלא יברור אותם"
+   },
+   "problem": "The Hebrew says \"so that he would NOT choose them\". The English drops the negative and reverses Yosef's purpose.",
+   "fix": "before Pharaoh, so that he would not choose them"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-092a-l23].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, form of a verb",
+   "quote": "and he already learned</b> how to conduct himself",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-092a-l23",
+    "quote": "נָבִיא הוּא, וּכְבָר\nלִימֵּד"
+   },
+   "problem": "The pointed word is limed, \"taught\", not lamad, \"learned\". Our step text says \"he has already taught this\", so the two differ on the same screen. The answer to Avimelech is the same either way.",
+   "fix": "and he already taught",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 679,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Rashi 45 and 53: the cited pages of Makkot and Chullin, and the Tanchuma midrash, cannot be checked from the packet.",
+  "Rashi 52: the Old French gloss cannot be checked from the page.",
+  "Verse references were checked from knowledge, not against a text."
+ ]
+}

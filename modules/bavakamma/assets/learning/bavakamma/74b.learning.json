@@ -1,0 +1,1679 @@
+{
+ "daf": "74b",
+ "canonicalRef": "Bava Kamma 74b",
+ "summary": "The amud opens inside Rabbi Zeira's suggestion that a slave who lost an eye and a tooth go free for both, and Abaye rejects it from the words \"for his eye\" and \"for his tooth\". Rav Idi bar Avin then tries to prove from the Mishnah that contradiction is the start of being found to be conspiring witnesses, and the Gemara turns the proof aside. Rabbi Yochanan and Rabbi Elazar disagree about witnesses who were contradicted and in the end found conspiring, and the Gemara concludes that Rabbi Elazar is the one who said they are not put to death. A new Mishnah lists cases in which a thief pays the double payment but not the fourfold or fivefold payment, and Rabbi Shimon draws a distinction about consecrated animals. The Gemara explains why the Mishnah mentions one witness, and this goes against Rav Huna's statement in the name of Rav that one who admits to a fine is exempt even when witnesses come afterward. Rav Chisda objects to Rav Huna from the incident of Rabban Gamliel and his slave Tavi, and the discussion is still going on at the foot of the amud.",
+ "review": {
+  "learning": "ai_generated",
+  "argumentFlow": "ai_generated",
+  "sourceRefs": "ai_generated"
+ },
+ "glossary": [
+  {
+   "he": "הכחשה",
+   "translit": "hachchashah",
+   "en": "Contradiction of witnesses' testimony."
+  },
+  {
+   "he": "הזמה",
+   "translit": "hazamah",
+   "en": "Finding witnesses to be conspiring witnesses."
+  },
+  {
+   "he": "תשלומי כפל",
+   "translit": "tashlumei chefel",
+   "en": "The double payment, which a thief pays."
+  },
+  {
+   "he": "מודה בקנס",
+   "translit": "modeh biknas",
+   "en": "One who admits to a fine."
+  },
+  {
+   "he": "אב בית דין",
+   "translit": "av beit din",
+   "en": "Head of the court. The Gemara says that Rabbi Yehoshua was this."
+  }
+ ],
+ "sugyot": [
+  {
+   "sugyaNumber": 1,
+   "id": "bavakamma-074b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 5
+   },
+   "lines": [
+    {
+     "vilnaLine": 1,
+     "sefariaRef": "Bava_Kamma.74b.1"
+    },
+    {
+     "vilnaLine": 3,
+     "sefariaRef": "Bava_Kamma.74b.2"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.74b.1",
+    "Bava_Kamma.74b.2"
+   ],
+   "display": {
+    "title": "\"For his eye\", and not for his eye and his tooth",
+    "whats": "The amud opens in the middle of Rabbi Zeira's words. If the master blinded the slave's eye, let him go out for his eye, and if he knocked out his tooth, let him go out for his tooth. If the master did both, let him go out for his eye and his tooth. Rashi explains the point: the master would still not give him money. Abaye answers that a verse speaks to this: \"for his eye\", and not for his eye and his tooth; \"for his tooth\", and not for his tooth and his eye.",
+    "hint": "If a master blinds his slave's eye and also knocks out his tooth, can the slave's freedom be for both injuries together?"
+   },
+   "learning": {
+    "learnerQuestion": "When a slave has lost both an eye and a tooth, what does he go free for?",
+    "coreTension": "Each injury alone takes the slave out. When there are two, Rabbi Zeira suggests that he goes out for both together, and Rashi explains that no money would then be given.",
+    "coreMove": "Abaye reads the words of the verses exactly: each names one injury, and not the two together.",
+    "resolution": "Abaye rejects Rabbi Zeira's suggestion from the verses: the slave goes out for his eye or for his tooth, and not for his eye and his tooth together.",
+    "takeaway": {
+     "type": "derivation_principle",
+     "text": "Abaye learns from \"for his eye\" that it is not for his eye and his tooth, and from \"for his tooth\" that it is not for his tooth and his eye."
+    },
+    "ahaMoment": "The answer comes from what the verse leaves out: it says \"his eye\", without adding \"and his tooth\".",
+    "learningBlocker": "Rabbi Zeira speaks about what the slave goes out for. Rashi explains what depends on it: whether the master gives him money.",
+    "memoryAnchor": "\"For his eye\", and not for his eye and his tooth."
+   },
+   "argumentFlow": [
+    {
+     "id": "s01-step-01",
+     "type": "objection",
+     "label": "One injury at a time",
+     "speaker": "Rabbi Zeira (continued from 74a)",
+     "text": "If the master blinded his eye, let him go out for his eye. If he knocked out his tooth, let him go out for his tooth.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l01",
+       "vilnaLine": 1,
+       "note": "For his eye; for his tooth"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-02",
+     "type": "proposal",
+     "label": "Both injuries",
+     "speaker": "Rabbi Zeira",
+     "text": "If he blinded his eye and knocked out his tooth, let him go out for his eye and his tooth. Rashi explains that the master would still not give him money.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l01",
+       "vilnaLine": 2,
+       "note": "Blinded his eye and knocked out his tooth"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l01",
+       "vilnaLine": 3,
+       "note": "And his tooth"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-03",
+     "type": "rejection",
+     "label": "The verse says one, not both",
+     "speaker": "Abaye",
+     "text": "About you the verse says: \"for his eye\", and not for his eye and his tooth; \"for his tooth\", and not for his tooth and his eye.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l03",
+       "vilnaLine": 3,
+       "note": "\"For his eye\""
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l03",
+       "vilnaLine": 4,
+       "note": "Not for his eye and his tooth"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l03",
+       "vilnaLine": 5,
+       "note": "His tooth and his eye"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [
+    "Background from the previous amud (74a): the Gemara discussed witnesses about a slave's eye and tooth, and an inference that contradiction is the beginning of finding witnesses to be conspiring. After Abaye's reply to that inference, Rabbi Zeira began his objection with the words \"Say: if he blinded his eye, let him go out\"."
+   ],
+   "misconceptions": [
+    {
+     "misconception": "Abaye agrees that a slave who lost an eye and a tooth goes out for both together.",
+     "correction": "That is Rabbi Zeira's suggestion. Abaye rejects it from the words \"for his eye\" and \"for his tooth\"."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "contrast",
+     "item": "A slave with an injured eye, a slave with a missing tooth, and a slave with both injuries"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "What does Rabbi Zeira suggest when the master both blinded the slave's eye and knocked out his tooth?",
+     "answer": "That the slave go out for his eye and his tooth together. Rashi explains that the master would still not give him money.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l01",
+       "vilnaLine": 2,
+       "note": "Both injuries"
+      }
+     ]
+    },
+    {
+     "question": "How does Abaye answer Rabbi Zeira?",
+     "answer": "From the verses: \"for his eye\", and not for his eye and his tooth; \"for his tooth\", and not for his tooth and his eye.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l03",
+       "vilnaLine": 4,
+       "note": "Not for both"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "injury-to-a-slave",
+    "eye-and-tooth",
+    "freeing-a-slave",
+    "rabbi-zeira",
+    "abaye"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 2,
+   "id": "bavakamma-074b-s02",
+   "lineRange": {
+    "startVilnaLine": 5,
+    "endVilnaLine": 16
+   },
+   "lines": [
+    {
+     "vilnaLine": 5,
+     "sefariaRef": "Bava_Kamma.74b.3"
+    },
+    {
+     "vilnaLine": 8,
+     "sefariaRef": "Bava_Kamma.74b.4"
+    },
+    {
+     "vilnaLine": 10,
+     "sefariaRef": "Bava_Kamma.74b.5"
+    },
+    {
+     "vilnaLine": 15,
+     "sefariaRef": "Bava_Kamma.74b.6"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.74b.3",
+    "Bava_Kamma.74b.4",
+    "Bava_Kamma.74b.5",
+    "Bava_Kamma.74b.6"
+   ],
+   "display": {
+    "title": "Rav Idi bar Avin's attempted proof: is contradiction the start of being found conspiring?",
+    "whats": "Rav Idi bar Avin brings support from the Mishnah. A man stole by the word of two witnesses and slaughtered or sold by their word, and they were found to be conspiring witnesses: they pay everything. He suggests that they testified first about the theft and then about the slaughter, and were found conspiring first about the theft and then about the slaughter. Once they were found conspiring about the theft, their testimony about the slaughter was already contradicted, and still they pay for it. So contradiction must be the start of being found conspiring. The Gemara answers that the case may be one where they were found conspiring about the slaughter first.",
+    "hint": "If testimony was already contradicted, can the witnesses still be made to pay when they are later found to be conspiring?"
+   },
+   "learning": {
+    "learnerQuestion": "Can witnesses who were already contradicted still pay as conspiring witnesses?",
+    "coreTension": "Once the theft testimony has fallen, the slaughter testimony is already contradicted. Yet the Mishnah says that the witnesses pay everything.",
+    "coreMove": "Rav Idi bar Avin assumes an order: first the theft testimony was found conspiring, then the slaughter testimony. The Gemara changes the order, and the proof no longer follows.",
+    "resolution": "The attempted proof is turned aside. The Mishnah can speak of witnesses who were found conspiring about the slaughter first, so it does not show whether contradiction is the start of being found conspiring.",
+    "takeaway": {
+     "type": "conceptual",
+     "text": "The proof depends on the order. If the theft testimony was found conspiring first, the slaughter testimony was already contradicted; the Gemara answers that the slaughter testimony was found conspiring first."
+    },
+    "ahaMoment": "Rashi explains why the fall of the theft testimony reaches the slaughter testimony: since he did not steal, he did not slaughter.",
+    "learningBlocker": "There are two testimonies here, on the theft and on the slaughter. Being found conspiring about the first makes the second only contradicted, until they are found conspiring about it as well.",
+    "memoryAnchor": "Theft first or slaughter first?"
+   },
+   "argumentFlow": [
+    {
+     "id": "s02-step-01",
+     "type": "quotation",
+     "label": "\"We too have learned it\"",
+     "speaker": "Rav Idi bar Avin",
+     "text": "We too have learned it: if one stole by the word of two witnesses, and slaughtered or sold by their word, and they were found to be conspiring witnesses, they pay him everything.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l05",
+       "vilnaLine": 5,
+       "note": "We too"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l05",
+       "vilnaLine": 6,
+       "note": "Stole by the word of two"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l05",
+       "vilnaLine": 7,
+       "note": "They pay him everything"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-02",
+     "type": "proposal",
+     "label": "The suggested order",
+     "speaker": "Rav Idi bar Avin",
+     "text": "Is this not a case where they testified about the theft and then testified about the slaughter, and were found conspiring about the theft and then found conspiring about the slaughter? Rashi sets it out by days: theft on the first day of the week, slaughter on the second, found conspiring about the first on the third day and about the second on the fourth.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l08",
+       "vilnaLine": 8,
+       "note": "They testified about the theft"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l08",
+       "vilnaLine": 9,
+       "note": "Found conspiring about the theft"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l08",
+       "vilnaLine": 10,
+       "note": "Then about the slaughter"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-03",
+     "type": "inference",
+     "label": "The slaughter testimony was already contradicted",
+     "speaker": "Rav Idi bar Avin",
+     "text": "Once they were found conspiring about the theft, they were contradicted about the slaughter, and yet it teaches that they pay him everything. Rashi explains: since he did not steal, he did not slaughter.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l10",
+       "vilnaLine": 11,
+       "note": "Contradicted about the slaughter"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l10",
+       "vilnaLine": 12,
+       "note": "They pay him everything"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-04",
+     "type": "proof",
+     "label": "The suggested conclusion",
+     "speaker": "Rav Idi bar Avin",
+     "text": "If contradiction is not the start of being found conspiring, why do they pay for the slaughter? Learn from this that contradiction is the start of being found conspiring.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l10",
+       "vilnaLine": 13,
+       "note": "Why for the slaughter?"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l10",
+       "vilnaLine": 14,
+       "note": "Contradiction is the start"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-05",
+     "type": "rejection",
+     "label": "Conspiring about the slaughter first",
+     "speaker": "Gemara",
+     "text": "The proof is turned aside: here we are dealing with a case where they were found conspiring about the slaughter first. Rashi explains that they then became liable for a payment of three while the theft testimony still stood, and when they were found conspiring about it too they became liable for the double payment, which makes five.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l15",
+       "vilnaLine": 15,
+       "note": "What we are dealing with here"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l15",
+       "vilnaLine": 16,
+       "note": "About the slaughter first"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "The Gemara accepts Rav Idi bar Avin's proof that contradiction is the start of being found conspiring.",
+     "correction": "The Gemara turns the proof aside by saying that the witnesses were found conspiring about the slaughter first."
+    }
+   ],
+   "relatedSugyot": [
+    {
+     "daf": "74b",
+     "sugyaId": "bavakamma-074b-s03",
+     "reason": "It says that Rabbi Yochanan and Rabbi Elazar disagree about witnesses who were contradicted and then found conspiring."
+    }
+   ],
+   "visualizableElements": [
+    {
+     "type": "timeline",
+     "item": "Rashi's days of the week: theft on the first, slaughter on the second, found conspiring about the theft on the third and about the slaughter on the fourth"
+    },
+    {
+     "type": "contrast",
+     "item": "Two orders: theft testimony falling first, and slaughter testimony falling first"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "In the order Rav Idi bar Avin suggests, why was the testimony about the slaughter already contradicted?",
+     "answer": "The witnesses had been found conspiring about the theft. Rashi explains: since he did not steal, he did not slaughter.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l10",
+       "vilnaLine": 11,
+       "note": "Contradicted about the slaughter"
+      }
+     ]
+    },
+    {
+     "question": "How does the Gemara turn aside the proof from the Mishnah?",
+     "answer": "It says that the witnesses were found conspiring about the slaughter first.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l15",
+       "vilnaLine": 16,
+       "note": "About the slaughter first"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "advanced",
+   "alternateAngles": [],
+   "topicTags": [
+    "conspiring-witnesses",
+    "contradicted-witnesses",
+    "theft-and-slaughter",
+    "rav-idi-bar-avin",
+    "order-of-testimony"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 3,
+   "id": "bavakamma-074b-s03",
+   "lineRange": {
+    "startVilnaLine": 16,
+    "endVilnaLine": 27
+   },
+   "lines": [
+    {
+     "vilnaLine": 16,
+     "sefariaRef": "Bava_Kamma.74b.7"
+    },
+    {
+     "vilnaLine": 18,
+     "sefariaRef": "Bava_Kamma.74b.8"
+    },
+    {
+     "vilnaLine": 20,
+     "sefariaRef": "Bava_Kamma.74b.9"
+    },
+    {
+     "vilnaLine": 24,
+     "sefariaRef": "Bava_Kamma.74b.10"
+    },
+    {
+     "vilnaLine": 25,
+     "sefariaRef": "Bava_Kamma.74b.11"
+    },
+    {
+     "vilnaLine": 26,
+     "sefariaRef": "Bava_Kamma.74b.12"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.74b.7",
+    "Bava_Kamma.74b.8",
+    "Bava_Kamma.74b.9",
+    "Bava_Kamma.74b.10",
+    "Bava_Kamma.74b.11",
+    "Bava_Kamma.74b.12"
+   ],
+   "display": {
+    "title": "Contradicted and in the end found conspiring: are the witnesses put to death?",
+    "whats": "The Gemara says that this is in a dispute between Rabbi Yochanan and Rabbi Elazar. About witnesses who were contradicted and in the end found to be conspiring, one said that they are put to death and one said that they are not. The Gemara concludes that Rabbi Elazar is the one who said they are not put to death. He says that witnesses who were contradicted in a capital case are flogged, and one is not flogged for a prohibition that was given as a warning of death by the court. The Gemara then asks why they are flogged at all, when it is two witnesses against two. Abaye answers that the case is one where the man said to have been killed came on his own feet.",
+    "hint": "How can the court know that contradicted witnesses lied, when it is two against two?"
+   },
+   "learning": {
+    "learnerQuestion": "Which Sage said that contradicted witnesses who are later found conspiring are not put to death, and why are contradicted witnesses flogged?",
+    "coreTension": "Rabbi Elazar says that witnesses contradicted in a capital case are flogged. But one is not flogged for a prohibition given as a warning of death by the court.",
+    "coreMove": "The Gemara works back from the lashes: if Rabbi Elazar held that such witnesses are put to death when they are later found conspiring, he could not have said that they are flogged when they were contradicted.",
+    "resolution": "The Gemara concludes that Rabbi Elazar is the one who said they are not put to death. Abaye explains that his ruling about lashes is for a case where the man said to have been killed came on his own feet.",
+    "takeaway": {
+     "type": "conceptual",
+     "text": "Rabbi Elazar's statement that contradicted witnesses in a capital case are flogged shows the Gemara that he is the one who said that, if later found conspiring, they are not put to death."
+    },
+    "ahaMoment": "A statement about lashes settles who said what about the death penalty.",
+    "learningBlocker": "Two cases are close to each other. In the dispute, the witnesses were contradicted and in the end found conspiring. In Rabbi Elazar's statement about lashes, Rashi explains, they were contradicted and not found conspiring.",
+    "memoryAnchor": "The \"killed\" man comes in on his own feet."
+   },
+   "argumentFlow": [
+    {
+     "id": "s03-step-01",
+     "type": "dispute",
+     "label": "Put to death or not",
+     "speaker": "Rabbi Yochanan and Rabbi Elazar",
+     "text": "It is in a dispute: about witnesses who were contradicted and in the end found to be conspiring, one said that they are put to death and one said that they are not. Rashi explains that they too disagree in the dispute of Abaye and Rava.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l16",
+       "vilnaLine": 16,
+       "note": "In a dispute"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l16",
+       "vilnaLine": 17,
+       "note": "Contradicted, then found conspiring"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l16",
+       "vilnaLine": 18,
+       "note": "One said; and one said"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-02",
+     "type": "proposal",
+     "label": "Which one is Rabbi Elazar?",
+     "speaker": "Gemara",
+     "text": "Conclude that Rabbi Elazar is the one who said they are not put to death, for Rabbi Elazar said that witnesses who were contradicted in a capital case are flogged. Rashi explains that these were not found to be conspiring.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l18",
+       "vilnaLine": 18,
+       "note": "Conclude"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l18",
+       "vilnaLine": 19,
+       "note": "Not put to death"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l18",
+       "vilnaLine": 20,
+       "note": "Contradicted in a capital case: flogged"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-03",
+     "type": "reason",
+     "label": "No lashes for such a prohibition",
+     "speaker": "Gemara",
+     "text": "If Rabbi Elazar were the one who said they are put to death, why are they flogged? It would be a prohibition given as a warning of death by the court, and one is not flogged for any such prohibition.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l20",
+       "vilnaLine": 21,
+       "note": "Why are they flogged?"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l20",
+       "vilnaLine": 22,
+       "note": "A warning of death by the court"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l20",
+       "vilnaLine": 23,
+       "note": "One is not flogged for it"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-04",
+     "type": "resolution",
+     "label": "It is concluded",
+     "speaker": "Gemara",
+     "text": "So learn from this that Rabbi Elazar is the one who said they are not put to death. It is concluded.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l24",
+       "vilnaLine": 24,
+       "note": "Rabbi Elazar is the one"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l24",
+       "vilnaLine": 25,
+       "note": "It is concluded"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-05",
+     "type": "challenge",
+     "label": "Two against two",
+     "speaker": "Gemara",
+     "text": "They are flogged? They are two against two. What did you see that made you rely on these? Rely on those! Rashi explains that finding witnesses to be conspiring is a novelty, a decree of the verse, but contradiction is not a novelty.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l25",
+       "vilnaLine": 25,
+       "note": "Two and two"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l25",
+       "vilnaLine": 26,
+       "note": "Rely on those"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-06",
+     "type": "answer",
+     "label": "The \"killed\" man comes",
+     "speaker": "Abaye",
+     "text": "It is a case where the killed man came on his feet. Rashi explains: the one they said was killed came before us alive, on his feet.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l26",
+       "vilnaLine": 26,
+       "note": "Abaye: when he came"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l26",
+       "vilnaLine": 27,
+       "note": "The killed man, on his feet"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [
+    "bavakamma-074b-s02"
+   ],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "Rabbi Elazar says that contradicted witnesses are flogged even when all we have is two witnesses against two.",
+     "correction": "The Gemara objects to exactly that, and Abaye explains that the man said to have been killed came on his own feet."
+    }
+   ],
+   "relatedSugyot": [
+    {
+     "daf": "74b",
+     "sugyaId": "bavakamma-074b-s02",
+     "reason": "It discusses whether contradiction is the start of being found conspiring."
+    }
+   ],
+   "visualizableElements": [
+    {
+     "type": "scene",
+     "item": "A man who was said to have been killed comes alive, on his own feet"
+    },
+    {
+     "type": "contrast",
+     "item": "Two witnesses facing two other witnesses, with nothing to show which pair to rely on"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "From which statement does the Gemara conclude that Rabbi Elazar said such witnesses are not put to death?",
+     "answer": "From his statement that witnesses who were contradicted in a capital case are flogged. One is not flogged for a prohibition given as a warning of death by the court.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l18",
+       "vilnaLine": 20,
+       "note": "They are flogged"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l20",
+       "vilnaLine": 23,
+       "note": "One is not flogged for it"
+      }
+     ]
+    },
+    {
+     "question": "In what case does Abaye say that contradicted witnesses are flogged?",
+     "answer": "When the man said to have been killed came on his own feet.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l26",
+       "vilnaLine": 27,
+       "note": "The killed man, on his feet"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "advanced",
+   "alternateAngles": [],
+   "topicTags": [
+    "conspiring-witnesses",
+    "contradicted-witnesses",
+    "capital-case",
+    "lashes",
+    "rabbi-elazar",
+    "abaye"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 4,
+   "id": "bavakamma-074b-s04",
+   "lineRange": {
+    "startVilnaLine": 27,
+    "endVilnaLine": 36
+   },
+   "lines": [
+    {
+     "vilnaLine": 27,
+     "sefariaRef": "Bava_Kamma.74b.13"
+    },
+    {
+     "vilnaLine": 30,
+     "sefariaRef": "Bava_Kamma.74b.14"
+    },
+    {
+     "vilnaLine": 34,
+     "sefariaRef": "Bava_Kamma.74b.15"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.74b.13",
+    "Bava_Kamma.74b.14",
+    "Bava_Kamma.74b.15"
+   ],
+   "display": {
+    "title": "Mishnah: when a thief pays double but not four or five",
+    "whats": "The Mishnah opens with a theft known from two witnesses, and a slaughter or sale known from one witness or from the thief's own admission. He pays the double payment and does not pay the fourfold or fivefold payment. The same is said of one who stole and slaughtered on Shabbat, one who stole and slaughtered for idol worship, one who stole from his father and slaughtered or sold after his father died, and one who stole and consecrated the animal and afterward slaughtered or sold it. Rabbi Shimon draws a line among consecrated animals: for those for which one bears responsibility he pays the fourfold or fivefold payment, and for those for which one does not bear responsibility he is exempt.",
+    "hint": "In which cases does a thief who slaughtered or sold the animal still pay only double?"
+   },
+   "learning": {
+    "learnerQuestion": "Why would a thief who slaughtered or sold the animal pay double and not four or five?",
+    "coreTension": "The animal was stolen and then slaughtered or sold, and yet the fourfold or fivefold payment does not apply.",
+    "coreMove": "The Mishnah separates the two payments: in every case on its list the double payment remains and the fourfold or fivefold payment does not. Rashi gives reasons for several of the cases.",
+    "resolution": "In the cases it lists, the Mishnah has the thief pay the double payment and not the fourfold or fivefold payment. Rabbi Shimon says that for consecrated animals it depends on whether one bears responsibility for them.",
+    "takeaway": {
+     "type": "legal_principle",
+     "text": "In the Mishnah's cases, such as a slaughter known from one witness or from his own admission, the thief pays the double payment and does not pay the fourfold or fivefold payment."
+    },
+    "ahaMoment": "Rashi explains the first case in two halves: there are witnesses to the theft, so he pays double; his own admission does not add the four or five, since one who admits to a fine is exempt.",
+    "learningBlocker": "Two witnesses establish the theft in the first case. One witness or his own admission is about the slaughter or sale, not the theft.",
+    "memoryAnchor": "Double, but not four or five."
+   },
+   "argumentFlow": [
+    {
+     "id": "s04-step-01",
+     "type": "ruling",
+     "label": "One witness, or his own admission",
+     "speaker": "Mishnah",
+     "text": "If he stole by the word of two witnesses, and slaughtered or sold by the word of one witness or by his own word, he pays the double payment and does not pay the fourfold or fivefold payment. Rashi explains that there are witnesses to the theft, and that one who admits to a fine is exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l27",
+       "vilnaLine": 27,
+       "note": "Stole by the word of two"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l27",
+       "vilnaLine": 28,
+       "note": "One witness or his own word"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l27",
+       "vilnaLine": 29,
+       "note": "Double, not four or five"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-02",
+     "type": "case",
+     "label": "On Shabbat, or for idol worship",
+     "speaker": "Mishnah",
+     "text": "The same is said of one who stole and slaughtered on Shabbat, and of one who stole and slaughtered for idol worship. On the case of Shabbat, Rashi explains that he is exempt for the slaughter since he becomes liable with his life.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l30",
+       "vilnaLine": 30,
+       "note": "On Shabbat; for idol worship"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-03",
+     "type": "case",
+     "label": "His father's animal",
+     "speaker": "Mishnah",
+     "text": "It is also said of one who stole from his father, and his father died, and afterward he slaughtered or sold. Rashi explains that he is his father's heir, and so the slaughter is not entirely forbidden.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l30",
+       "vilnaLine": 31,
+       "note": "His father died"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-04",
+     "type": "case",
+     "label": "He consecrated it",
+     "speaker": "Mishnah",
+     "text": "It is also said of one who stole and consecrated the animal, and afterward slaughtered or sold it. In these cases he pays the double payment and not the fourfold or fivefold payment. Rashi explains that he slaughters what belongs to the Temple, not to the owner.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l30",
+       "vilnaLine": 32,
+       "note": "Stole and consecrated"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l30",
+       "vilnaLine": 33,
+       "note": "Double, not four or five"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-05",
+     "type": "distinction",
+     "label": "Responsibility for consecrated animals",
+     "speaker": "Rabbi Shimon",
+     "text": "For consecrated animals for which one bears responsibility, he pays the fourfold or fivefold payment. For those for which one does not bear responsibility, he is exempt. Rashi says that the Gemara explains what this refers to.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l34",
+       "vilnaLine": 34,
+       "note": "One bears responsibility"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l34",
+       "vilnaLine": 35,
+       "note": "Pays four or five"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l34",
+       "vilnaLine": 36,
+       "note": "Exempt"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "A thief who admits that he slaughtered the animal pays nothing at all.",
+     "correction": "When two witnesses established the theft he still pays the double payment. He does not pay the fourfold or fivefold payment."
+    }
+   ],
+   "relatedSugyot": [
+    {
+     "daf": "74b",
+     "sugyaId": "bavakamma-074b-s05",
+     "reason": "The Gemara there explains why the Mishnah mentions one witness beside his own admission."
+    }
+   ],
+   "visualizableElements": [
+    {
+     "type": "contrast",
+     "item": "Two witnesses to the theft beside one witness to the slaughter"
+    },
+    {
+     "type": "list",
+     "item": "The Mishnah's cases: one witness or his own admission, Shabbat, idol worship, the father's animal, a consecrated animal"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "Two witnesses saw the theft, but only one witness saw the slaughter. What does the thief pay?",
+     "answer": "The double payment, and not the fourfold or fivefold payment.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l27",
+       "vilnaLine": 28,
+       "note": "One witness"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l27",
+       "vilnaLine": 29,
+       "note": "Double, not four or five"
+      }
+     ]
+    },
+    {
+     "question": "On what does Rabbi Shimon make the payment for consecrated animals depend?",
+     "answer": "On whether one bears responsibility for them. If so, he pays the fourfold or fivefold payment; if not, he is exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l34",
+       "vilnaLine": 34,
+       "note": "One bears responsibility"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l34",
+       "vilnaLine": 36,
+       "note": "Exempt"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "The Mishnah's ruling: if the theft is known from two witnesses, and the slaughter or sale from one witness or from the thief's own admission, he pays the double payment and not the fourfold or fivefold payment. The same is so if he stole and slaughtered on Shabbat or for idol worship, or if he stole his father's animal and slaughtered or sold it after his father died.",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "double-payment",
+    "fourfold-and-fivefold-payment",
+    "one-witness",
+    "admission",
+    "consecrated-animals",
+    "rabbi-shimon"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 5,
+   "id": "bavakamma-074b-s05",
+   "lineRange": {
+    "startVilnaLine": 36,
+    "endVilnaLine": 49
+   },
+   "lines": [
+    {
+     "vilnaLine": 36,
+     "sefariaRef": "Bava_Kamma.74b.16"
+    },
+    {
+     "vilnaLine": 36,
+     "sefariaRef": "Bava_Kamma.74b.17"
+    },
+    {
+     "vilnaLine": 40,
+     "sefariaRef": "Bava_Kamma.74b.18"
+    },
+    {
+     "vilnaLine": 42,
+     "sefariaRef": "Bava_Kamma.74b.19"
+    },
+    {
+     "vilnaLine": 45,
+     "sefariaRef": "Bava_Kamma.74b.20"
+    },
+    {
+     "vilnaLine": 47,
+     "sefariaRef": "Bava_Kamma.74b.21"
+    },
+    {
+     "vilnaLine": 48,
+     "sefariaRef": "Bava_Kamma.74b.22"
+    },
+    {
+     "vilnaLine": 49,
+     "sefariaRef": "Bava_Kamma.74b.23"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.74b.16",
+    "Bava_Kamma.74b.17",
+    "Bava_Kamma.74b.18",
+    "Bava_Kamma.74b.19",
+    "Bava_Kamma.74b.20",
+    "Bava_Kamma.74b.21",
+    "Bava_Kamma.74b.22",
+    "Bava_Kamma.74b.23"
+   ],
+   "display": {
+    "title": "He admitted to a fine, and afterward witnesses came",
+    "whats": "The Gemara asks why the Mishnah needs to mention one witness, which seems obvious. It answers that the case teaches about his own admission, which is like one witness. When a second witness joins the first, the thief becomes liable, and so too when witnesses come after his admission. This excludes the statement of Rav Huna in the name of Rav, that one who admits to a fine is exempt even though witnesses came afterward. The Gemara then takes up that statement itself, and Rav Chisda objects from an incident. Rabban Gamliel blinded the eye of his slave Tavi and was very happy, but Rabbi Yehoshua told him that his words were nothing, since Tavi had no witnesses. This implies that with witnesses he would be liable. Rav Huna answers that Rabban Gamliel did not admit before a court, the Gemara objects that Rabbi Yehoshua was the head of the court, and the amud ends there.",
+    "hint": "If a person has already admitted to a fine, can witnesses who come later still make him liable?"
+   },
+   "learning": {
+    "learnerQuestion": "Does admitting to a fine exempt a person even when witnesses come afterward?",
+    "coreTension": "Rav Huna in the name of Rav says that he is exempt. The Gemara's reading of the Mishnah, and the incident of Rabban Gamliel as Rav Chisda reads it, say that he is liable.",
+    "coreMove": "The Gemara reads the Mishnah's two cases as alike: just as one witness can be joined by another, so witnesses can come after his own admission. Rav Chisda then brings the words \"he has no witnesses\" against Rav Huna.",
+    "resolution": "The matter is still open at the foot of the amud. Rav Huna's answer, that Rabban Gamliel did not admit before a court, is met by the objection that Rabbi Yehoshua was the head of the court.",
+    "takeaway": {
+     "type": "open_question",
+     "text": "Is one who admits to a fine exempt when witnesses come afterward? Rav says that he is exempt, the Gemara's reading of the Mishnah says that he is liable, and the discussion continues past this amud."
+    },
+    "ahaMoment": "The case of one witness, which looks too obvious to mention, is there to teach about the case beside it.",
+    "learningBlocker": "Rabbi Yehoshua says that there are no witnesses. The objection comes from what this implies: if there were witnesses, he would be liable, even after he admitted.",
+    "memoryAnchor": "Tavi's eye, and \"he has no witnesses\"."
+   },
+   "argumentFlow": [
+    {
+     "id": "s05-step-01",
+     "type": "question",
+     "label": "Is one witness not obvious?",
+     "speaker": "Gemara",
+     "text": "By the word of one witness: that is obvious! Rashi explains that his own admission needed to be taught, to tell us that one who admits to a fine is exempt, but why mention one witness?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l36a",
+       "vilnaLine": 36,
+       "note": "One witness is obvious"
+      }
+     ]
+    },
+    {
+     "id": "s05-step-02",
+     "type": "answer",
+     "label": "His own admission is like one witness",
+     "speaker": "Gemara",
+     "text": "It teaches us that his own admission is like one witness. With one witness, when another comes and joins him, he is liable. With his own admission too, when witnesses come, he is liable.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l36b",
+       "vilnaLine": 37,
+       "note": "His own word is like one witness"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l36b",
+       "vilnaLine": 38,
+       "note": "Another witness joins"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l36b",
+       "vilnaLine": 39,
+       "note": "When witnesses come"
+      }
+     ]
+    },
+    {
+     "id": "s05-step-03",
+     "type": "clarification",
+     "label": "This excludes Rav Huna's statement",
+     "speaker": "Gemara",
+     "text": "This is to exclude what Rav Huna said in the name of Rav: one who admits to a fine, and afterward witnesses came, is exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l40",
+       "vilnaLine": 40,
+       "note": "To exclude"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l40",
+       "vilnaLine": 41,
+       "note": "One who admits to a fine"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l40",
+       "vilnaLine": 42,
+       "note": "Exempt"
+      }
+     ]
+    },
+    {
+     "id": "s05-step-04",
+     "type": "quotation",
+     "label": "The statement itself",
+     "speaker": "Rav Huna, in the name of Rav",
+     "text": "The Gemara returns to the matter itself: one who admits to a fine, and afterward witnesses came, is exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l42",
+       "vilnaLine": 42,
+       "note": "The matter itself"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l42",
+       "vilnaLine": 43,
+       "note": "Admits to a fine: exempt"
+      }
+     ]
+    },
+    {
+     "id": "s05-step-05",
+     "type": "objection",
+     "label": "Rabban Gamliel and Tavi",
+     "speaker": "Rav Chisda to Rav Huna",
+     "text": "There was an incident with Rabban Gamliel, who blinded the eye of his slave Tavi and was very happy. Rashi explains that Tavi was a worthy slave and Rabban Gamliel longed to free him, but one who frees his slave transgresses a positive commandment.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l42",
+       "vilnaLine": 44,
+       "note": "He blinded Tavi's eye"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l42",
+       "vilnaLine": 45,
+       "note": "Great happiness"
+      }
+     ]
+    },
+    {
+     "id": "s05-step-06",
+     "type": "narrative",
+     "label": "\"Your words are nothing\"",
+     "speaker": "Rabban Gamliel and Rabbi Yehoshua",
+     "text": "Rabban Gamliel found Rabbi Yehoshua and said, \"Do you not know that my slave Tavi has gone free?\" He asked, \"Why?\" He answered, \"Because I blinded his eye.\" Rabbi Yehoshua said, \"Your words are nothing, for he has no witnesses.\" Rashi explains that one does not pay a fine by his own word.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l45",
+       "vilnaLine": 45,
+       "note": "\"Tavi has gone free\""
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l45",
+       "vilnaLine": 46,
+       "note": "\"Your words are nothing\""
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l45",
+       "vilnaLine": 47,
+       "note": "\"He has no witnesses\""
+      }
+     ]
+    },
+    {
+     "id": "s05-step-07",
+     "type": "inference",
+     "label": "If he had witnesses",
+     "speaker": "Rav Chisda's objection",
+     "text": "This implies that if he has witnesses, he is liable. Learn from it that one who admits to a fine, and afterward witnesses came, is liable. Rashi explains that the witnesses came after the admission.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l47",
+       "vilnaLine": 47,
+       "note": "If he has witnesses: liable"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l47",
+       "vilnaLine": 48,
+       "note": "Liable"
+      }
+     ]
+    },
+    {
+     "id": "s05-step-08",
+     "type": "answer",
+     "label": "Not before a court",
+     "speaker": "Rav Huna",
+     "text": "Rabban Gamliel is different, since he did not admit before a court.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l48",
+       "vilnaLine": 48,
+       "note": "Not before a court"
+      }
+     ]
+    },
+    {
+     "id": "s05-step-09",
+     "type": "objection",
+     "label": "Rabbi Yehoshua was head of the court",
+     "speaker": "Gemara",
+     "text": "But Rabbi Yehoshua was the head of the court! The amud ends here and the discussion continues on the next one.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l48",
+       "vilnaLine": 48,
+       "note": "Head of the court"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [
+    "bavakamma-074b-s04"
+   ],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "Rav Huna and Rav say that witnesses who come after the admission make the person liable.",
+     "correction": "Rav Huna in the name of Rav says that he is exempt. That he is liable is the Gemara's reading of the Mishnah and the point of Rav Chisda's objection."
+    },
+    {
+     "misconception": "Rabbi Yehoshua agreed that Tavi went free by Rabban Gamliel's word.",
+     "correction": "He told him, \"Your words are nothing, for he has no witnesses.\""
+    }
+   ],
+   "relatedSugyot": [
+    {
+     "daf": "74b",
+     "sugyaId": "bavakamma-074b-s04",
+     "reason": "It is the Mishnah that the Gemara explains here."
+    }
+   ],
+   "visualizableElements": [
+    {
+     "type": "scene",
+     "item": "Rabban Gamliel, very happy, tells Rabbi Yehoshua that his slave Tavi has gone free"
+    },
+    {
+     "type": "contrast",
+     "item": "One witness joined by a second witness, beside a person who admitted and is then faced with witnesses"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "What does the Mishnah teach by mentioning one witness, according to the Gemara's answer?",
+     "answer": "That his own admission is like one witness: just as he is liable when another witness joins the first, he is liable when witnesses come after his admission.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l36b",
+       "vilnaLine": 37,
+       "note": "His own word is like one witness"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l36b",
+       "vilnaLine": 39,
+       "note": "When witnesses come"
+      }
+     ]
+    },
+    {
+     "question": "What does Rav Chisda's objection learn from the words \"he has no witnesses\"?",
+     "answer": "That if there were witnesses he would be liable, even though he had already admitted.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l47",
+       "vilnaLine": 47,
+       "note": "If he has witnesses: liable"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-074b-l47",
+       "vilnaLine": 48,
+       "note": "Liable"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "admission-to-a-fine",
+    "one-witness",
+    "rav-huna",
+    "rav-chisda",
+    "rabban-gamliel-and-tavi",
+    "freeing-a-slave"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  }
+ ],
+ "rashiTranslations": [
+  {
+   "vilnaLine": 1,
+   "en": "\"Let him go out for his eye and his tooth\" - and still, he should not give him money. \"Is it not that they testified",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l01",
+    "bavakamma-074b-l08"
+   ]
+  },
+  {
+   "vilnaLine": 2,
+   "en": "about the theft\" - that he stole on the first day of the week. \"And then testified\" - that he slaughtered on the second day",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l08"
+   ]
+  },
+  {
+   "vilnaLine": 3,
+   "en": "of the week, and they were found conspiring about the first day on the third day of the week. \"And then were found conspiring\" - on the fourth day",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l08"
+   ]
+  },
+  {
+   "vilnaLine": 4,
+   "en": "of the week, about the second day. \"And it teaches: they pay the fourfold or fivefold payment\" - and even though from the third day of the week",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l08",
+    "bavakamma-074b-l10"
+   ]
+  },
+  {
+   "vilnaLine": 5,
+   "en": "they were contradicted about the slaughter, for since he did not",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l10"
+   ]
+  },
+  {
+   "vilnaLine": 6,
+   "en": "steal, he did not slaughter. \"About the slaughter first\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l10",
+    "bavakamma-074b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 7,
+   "en": "and they became liable for a payment of three, and the testimony of",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 8,
+   "en": "the theft still stands; and when they were found conspiring [about it] and became liable for the double payment,",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 9,
+   "en": "that makes five. \"And in a dispute\" - [that] of Abaye and Rava,",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l15",
+    "bavakamma-074b-l16"
+   ]
+  },
+  {
+   "vilnaLine": 10,
+   "en": "Rabbi Yochanan and Rabbi Elazar also disagree. \"For",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l16",
+    "bavakamma-074b-l18"
+   ]
+  },
+  {
+   "vilnaLine": 11,
+   "en": "Rabbi Elazar said: witnesses who were contradicted in a capital case\" - and were not",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l18"
+   ]
+  },
+  {
+   "vilnaLine": 12,
+   "en": "found conspiring. \"Are flogged\" - on account of \"you shall not testify [falsely]\". And even though",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l18"
+   ]
+  },
+  {
+   "vilnaLine": 13,
+   "en": "it is a prohibition that has no action in it, it is brought",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l18"
+   ]
+  },
+  {
+   "vilnaLine": 14,
+   "en": "explicitly in tractate Makkot (2b) that lashes",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l18"
+   ]
+  },
+  {
+   "vilnaLine": 15,
+   "en": "for conspiring witnesses are written, from \"and they shall justify",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l18"
+   ]
+  },
+  {
+   "vilnaLine": 16,
+   "en": "the righteous one [etc.]\". \"And if it enters your mind\" - that according to Rabbi Elazar, if",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l18",
+    "bavakamma-074b-l20"
+   ]
+  },
+  {
+   "vilnaLine": 17,
+   "en": "they were found conspiring afterward they are put to death, then when they were not found conspiring,",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l20"
+   ]
+  },
+  {
+   "vilnaLine": 18,
+   "en": "why are they flogged? \"It would be a prohibition given",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l20"
+   ]
+  },
+  {
+   "vilnaLine": 19,
+   "en": "as a warning [etc.]\" - that he should not do so, lest",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l20"
+   ]
+  },
+  {
+   "vilnaLine": 20,
+   "en": "the court put him to death. \"And one is not flogged for it\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l20"
+   ]
+  },
+  {
+   "vilnaLine": 21,
+   "en": "for death by the court is the punishment of the prohibition. \"What",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l20",
+    "bavakamma-074b-l25"
+   ]
+  },
+  {
+   "vilnaLine": 22,
+   "en": "did you see that you rely, etc.\" - granted, finding witnesses to be conspiring",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l25"
+   ]
+  },
+  {
+   "vilnaLine": 23,
+   "en": "is a novelty, a decree of the verse; but contradiction",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l25"
+   ]
+  },
+  {
+   "vilnaLine": 24,
+   "en": "is not a novelty: it is [when] the body of the testimony itself [is undone]",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l25"
+   ]
+  },
+  {
+   "vilnaLine": 25,
+   "en": "that the Torah wrote it. \"When the killed man came",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l25",
+    "bavakamma-074b-l26"
+   ]
+  },
+  {
+   "vilnaLine": 26,
+   "en": "on his feet\" - the one about whom he said that he",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l26"
+   ]
+  },
+  {
+   "vilnaLine": 27,
+   "en": "was killed comes alive, on his feet, before us.",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l26"
+   ]
+  },
+  {
+   "vilnaLine": 28,
+   "en": "Mishnah: \"He pays the double payment\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l27"
+   ]
+  },
+  {
+   "vilnaLine": 29,
+   "en": "for there are witnesses to the theft. \"And he does not pay",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l27"
+   ]
+  },
+  {
+   "vilnaLine": 30,
+   "en": "the fourfold or fivefold payment\" - on his own admission, for one who admits",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l27"
+   ]
+  },
+  {
+   "vilnaLine": 31,
+   "en": "to a fine is exempt. \"And if he stole and slaughtered on Shabbat\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l27",
+    "bavakamma-074b-l30"
+   ]
+  },
+  {
+   "vilnaLine": 32,
+   "en": "he is exempt for the slaughter, since he becomes liable with his life.",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l30"
+   ]
+  },
+  {
+   "vilnaLine": 33,
+   "en": "\"And his father died\" - and he is his heir, and the slaughter",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l30"
+   ]
+  },
+  {
+   "vilnaLine": 34,
+   "en": "is not entirely in prohibition. \"If he stole and consecrated\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l30"
+   ]
+  },
+  {
+   "vilnaLine": 35,
+   "en": "when he slaughters, he slaughters what belongs to the Temple, and not to the owner.",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l30"
+   ]
+  },
+  {
+   "vilnaLine": 36,
+   "en": "\"Rabbi Shimon says, etc.\" - in the Gemara it explains what this refers to.",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l34"
+   ]
+  },
+  {
+   "vilnaLine": 37,
+   "en": "Gemara: \"By the word of one witness, that is obvious\" - granted,",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l36a"
+   ]
+  },
+  {
+   "vilnaLine": 38,
+   "en": "[the case] by his own word needed to be taught to us, that one who admits",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l36a"
+   ]
+  },
+  {
+   "vilnaLine": 39,
+   "en": "to a fine is exempt; but by the word of one witness,",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l36a"
+   ]
+  },
+  {
+   "vilnaLine": 40,
+   "en": "why do I need it? \"When one witness comes, he joins\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l36a",
+    "bavakamma-074b-l36b"
+   ]
+  },
+  {
+   "vilnaLine": 41,
+   "en": "for the halakha follows Rabbi Yehoshua ben Korchah, who said",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l36b"
+   ]
+  },
+  {
+   "vilnaLine": 42,
+   "en": "(Sanhedrin 30a): we hear the words of",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l36b"
+   ]
+  },
+  {
+   "vilnaLine": 43,
+   "en": "this one today, and when his fellow comes tomorrow",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l36b"
+   ]
+  },
+  {
+   "vilnaLine": 44,
+   "en": "we hear his words. \"When witnesses come,",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l36b"
+   ]
+  },
+  {
+   "vilnaLine": 45,
+   "en": "he is liable\" - and when we say that one who admits to a fine",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l36b"
+   ]
+  },
+  {
+   "vilnaLine": 46,
+   "en": "is exempt, that is where witnesses did not come afterward.",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l36b"
+   ]
+  },
+  {
+   "vilnaLine": 47,
+   "en": "\"Tavi\" - the name of the slave. \"And he was happy\" - because",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l42"
+   ]
+  },
+  {
+   "vilnaLine": 48,
+   "en": "he was a worthy slave, and he longed to free him,",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l42"
+   ]
+  },
+  {
+   "vilnaLine": 49,
+   "en": "but one who frees his slave transgresses a positive commandment.",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l42"
+   ]
+  },
+  {
+   "vilnaLine": 50,
+   "en": "\"For you have no witnesses\" - and by",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l45"
+   ]
+  },
+  {
+   "vilnaLine": 51,
+   "en": "your own word you do not pay a fine. \"But if he has",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l45",
+    "bavakamma-074b-l47"
+   ]
+  },
+  {
+   "vilnaLine": 52,
+   "en": "witnesses\" - and they came after the admission, he is liable.",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l47"
+   ]
+  },
+  {
+   "vilnaLine": 53,
+   "en": "not",
+   "linkedGemaraLineIds": [
+    "bavakamma-074b-l49"
+   ]
+  }
+ ]
+}

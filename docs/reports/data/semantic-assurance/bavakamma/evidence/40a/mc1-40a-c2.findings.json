@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-40a-c2",
+ "daf": "40a",
+ "pageReading": "Lines 1-7: end of Rav Acha bar Abaye's question to Ravina (from 39b): for R. Yehuda the case is reduced but not superior guarding; for R. Eliezer b. Yaakov (baraita: tam and mu'ad with reduced guarding are exempt) no guarding at all; R. Yaakov would teach that stewards are appointed for a tam to collect from its body. Reply: one statement with two reasons. Lines 7-11: Ravina: they differ on whether a change of domain changes status (mu'ad, then deaf-mute, shoteh or minor became competent): R. Yehuda keeps status, R. Yaakov says it changes. Lines 11-28: baraita, stewards pay from best property but not kofer; which tanna holds kofer is atonement; R. Chisda: R. Yishmael b. R. Yochanan b. Beroka (victim's value vs damager's value); suggestion that they differ on money vs atonement; R. Pappa: all say atonement, differ on whose value; Rabbis' gezera shava of shita (two verses), R. Yishmael from pidyon nafsho; Rabbis: yes, but we assess by the victim. Lines 29-43: Rava praises R. Acha b. Yaakov to R. Nachman; R. Acha asks how partners pay kofer and whether a pledge is taken for kofer (Mishnah on valuations and sin and guilt offerings); R. Nachman: still stuck on the first. Lines 43-50: baraita on borrowing as tam found mu'ad (both pay half) and becoming mu'ad at borrower (owner half, borrower exempt); 'I did not borrow a lion'; Rav: borrower knew it gores; 'I borrowed a tam'; answered; 'from its body'; answered; a further claim cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Acha bar Yaakov praises Rava to Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "משבח ליה רבא לר\"נ בדרב אחא בר יעקב"
+   },
+   "problem": "Rava and Rav Acha bar Yaakov are exchanged through the topic: Rava praises Rav Acha bar Yaakov, Rav Nachman asks Rava to bring him, and Rav Acha bar Yaakov asks the two questions.",
+   "fix": "Rava praises Rav Acha bar Yaakov; Rav Nachman tells Rava to bring him; Rav Acha bar Yaakov is the one who asks in steps 3 to 9 and in the other fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "we learned in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "תנן חייבי ערכין"
+   },
+   "problem": "The quotation opens with תנן, which cites a Mishnah (Arakhin), not a baraita; the screen also calls it a Mishnah elsewhere and in the shown English.",
+   "fix": "we learned in a Mishnah"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "שבקן אסתגר בקמייתא"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any ruling; the question is left unanswered.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].display.whats",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "נאמרה שיתה למטה ונאמרה שיתה"
+   },
+   "problem": "The derivation compares two verses (imposing stated below and above), and the dispute has two sides and two questions; the topic says three throughout ('the three disagree', 'the three questions', 'three verses').",
+   "fix": "two verses; the two disagree; the two questions"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for Rabbi Yishmael, son of Rabbi Yochanan ben Beroka",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "א\"ר חסדא ר' ישמעאל"
+   },
+   "problem": "This answer is stated by Rav Chisda by name, not by the unnamed Gemara.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / liable)",
+   "quote": "the borrower is liable from everything",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "ושואל פטור מכלום"
+   },
+   "problem": "The baraita says the borrower is exempt from everything.",
+   "fix": "the borrower is exempt from everything"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "סוף סוף את לאו תורא"
+   },
+   "problem": "The page states no ruling; this is one step in a give and take that is still running and cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement; P7",
+   "quote": "Yaakov holds exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "יעקב מחייב סתמא"
+   },
+   "problem": "Rashi says מחייב, holds liable, not exempt.",
+   "fix": "Yaakov holds liable\" without specifying, so that you should not say"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (negation dropped); P7",
+   "quote": "Rabbi Yaakov and Rabbi Yehuda do disagree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "לרבא דלא"
+   },
+   "problem": "Rashi says Rava holds that they do not disagree (דלא פליגי); the English across the two lines says they do disagree.",
+   "fix": "Rabbi Yaakov and Rabbi Yehuda do not disagree, in all of these he [Rabbi Yaakov] holds"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "of the one harmed that the Torah is concerned, and he does receive",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "וחצי מעלייה ככל תמים שהועדו"
+   },
+   "problem": "This is the English of another line (exchanged with line 34); the Hebrew says half is from the best property, like all tams that became mu'ad.",
+   "fix": "and half from the best property, like all tams that became mu'ad."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "and half from the best property, like all tams that became mu'ad.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "דניזק קפיד רחמנא"
+   },
+   "problem": "This is the English of line 23; the Hebrew says the Torah is concerned with the loss of the one harmed, and he receives it.",
+   "fix": "of the one harmed that the Torah is concerned, and he does receive"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 579,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "Vilna printed layout against a page scan (no scan in the packet)"
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-77b-c1",
+ "daf": "77b",
+ "pageReading": "Lines 1-3: Reish Lakish reports Rabbi Shimon that a heifer is redeemed on its pyre; hence whatever stands to be redeemed is as redeemed. Lines 3-6: Rabbi Yochanan did not answer like Reish Lakish because he wants the Mishnah to cover even unblemished animals; why did Reish Lakish not answer like him? Lines 6-10: Reish Lakish pairs sale and slaughter; selling these consecrated animals is no sale, so they are not in slaughter. Lines 10-15: they follow their reasoning about selling a tereifa according to Rabbi Shimon: Rabbi Yochanan liable, Reish Lakish exempt. Lines 15-19: Rabbi Yochanan objects from a baraita (hybrid slaughtered, tereifa sold); Reish Lakish: it is the Rabbis. Lines 19-24: the Gemara questions this and shows both readings are uneven, so one act stands for both. Lines 24-29: for Rabbi Yochanan, only on Rabbi Shimon is the wording explained; the Rabbis would have joined them; difficult. Lines 29-31: seh excludes a hybrid according to Rava; here \"or\" includes. Lines 31-32: a baraita where \"or\" excludes a hybrid and a look-alike. Lines 32-35: Rava: ox and seh cannot produce a hybrid so \"or\" includes; sheep and goat can so \"or\" excludes. Line 36: catchword; the discussion goes on.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "these animals have no invalid sale",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "הואיל דכי מזבין קדשים לא הויא מכירה"
+   },
+   "problem": "The Hebrew says that selling them is not a sale, so they have no valid sale. \"No invalid sale\" says the opposite and does not lead to the conclusion.",
+   "fix": "these animals have no valid sale"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "וכל היכא דליתיה במכירה ליתיה בטביחה"
+   },
+   "problem": "Nothing on these lines, in the Gemara or Rashi, speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "משלם תשלומי ארבעה וחמשה קשיא"
+   },
+   "problem": "The unit ends with \"It is difficult\". No rule about doubts is stated or derived.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אי רבנן טריפה במכירה איתא בזביחה ליתא"
+   },
+   "problem": "This question attacks the answer Reish Lakish has just given (that the baraita is the Rabbis). It is the Gemara asking against him, not Reish Lakish.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the tereifa had to be taught with sale and not with slaughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ואצטריך למיתני טריפה בחדא במכירה ולא בטביחה"
+   },
+   "problem": "This explanation is Rashi's (entries 18 to 21). The Gemara says only that since it taught the tereifa with one act it taught the hybrid with one.",
+   "fix": "Rashi explains that the tereifa had to be taught with sale and not with slaughter"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "קשיא"
+   },
+   "problem": "No ruling is stated on these lines. The unit reports a dispute, ends in a difficulty, and the topic's own resolution says no ruling is stated.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "דכתיב שור או שה שאי אתה יכול להוציא כלאים מביניהם"
+   },
+   "problem": "Each verse phrase names two kinds, an ox and a seh, or a sheep and a goat, on the two sides of \"or\". The text says three sides and three animals.",
+   "fix": "the two sides of \"or\"; the two animals named; from those two"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "they do conceive from each other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אין מתעברין זה מזה"
+   },
+   "problem": "The Hebrew says they do not conceive from each other. The English says the opposite.",
+   "fix": "they do not conceive from each other, since their pregnancies are not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "or a seh\". As was said in the previous chapter (67b),",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "מכירה. דאין קדשים תמימים יוצאים"
+   },
+   "problem": "The English belongs to Rashi entry 25. This line says \"a sale\" and explains that unblemished consecrated animals do not go out.",
+   "fix": "a sale\" - for unblemished consecrated animals do not go out"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "a sale\" - for unblemished consecrated animals do not go out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "או שה דאמר בפ' דלעיל"
+   },
+   "problem": "The English belongs to Rashi entry 6. This line continues \"an ox or a seh\" and refers to the previous chapter (67b).",
+   "fix": "or a seh\". As was said in the previous chapter (67b),"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15, P16",
+   "quote": "(continued from 77a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ואמר ריש לקיש אומר היה רבי שמעון"
+   },
+   "problem": "The speaker formula stands on this amud, and the last word shown on 77a is only the catchword. The statement does not begin on 77a, so the mark is loose; it changes nothing about who speaks.",
+   "fix": "Reish Lakish, reporting Rabbi Shimon",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "here he makes him exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "הכא מחייב"
+   },
+   "problem": "The Hebrew says that here he makes him liable, because the hybrid was included explicitly. The English says exempt, the opposite.",
+   "fix": "here he makes him liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 218,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Content of 67b and the rest of 77a, which the packet does not show"
+ ]
+}

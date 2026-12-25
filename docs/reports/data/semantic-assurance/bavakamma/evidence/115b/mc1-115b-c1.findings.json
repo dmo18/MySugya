@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-115b-c1",
+ "daf": "115b",
+ "pageReading": "Lines 1-7: end of the Mishnah begun on 115a. The rescuer has only his wage, unless he stipulated the value of his own; the same with two donkeys, worth 100 and 200, swept off by a river. Lines 7-13: Gemara asks why he cannot claim to have acquired from ownerless property, with support from the baraita of the breaking jugs of wine and oil (he said nothing). Answer from Rabbi Yirmeya: the press basket was wrapped around it. Lines 13-19: contradiction from the baraita of the traveler facing a man of force (his words stand); answer: he can save the money, with difficulty. Lines 19-25: is it so that wherever there is a loss one should not say it at first? Baraita of ten barrels of impure tevel: a broken or uncovered one is made terumat maaser for the other nine, but not with oil because of the priest's loss. Lines 25-27: Rabbi Yirmeya again, the basket; but what is the uncovered one fit for? Lines 27-31: sprinkling is rejected from the baraita on uncovered water. Lines 31-37: strained, as Rabbi Nechemya, who exempts when the lower vessel is covered since venom floats like a sponge. Lines 37-40: Rabbi Simon for Rabbi Yehoshua ben Levi limits that to unstirred wine; answer: he puts something on the barrel's mouth and pours gently. Lines 40-46: but Rabbi Nechemya permits separating impure for impure only with demai; answer: here too demai. Lines 46-51: why is oil different, wine is fit for sprinkling, and Shmuel in the name of Rabbi Chiyya values sprinkling at two sela against one for drinking. Lines 51-55: new wine; it could age; mishap; oil too; foul vessel; not for wine wanted for sprinkling. Lines 55-56: mishap is a dispute of Tannaim, a baraita on an impure terumah wine barrel; Beit Shammai's words are cut off, with the catchword at line 56.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ושל חבירו מאתים"
+   },
+   "problem": "The other person's donkey was worth two hundred (matayim), not three hundred.",
+   "fix": "two hundred"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "swept away three donkeys",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שטף נחל חמורו וחמור חבירו"
+   },
+   "problem": "The Mishnah has two donkeys, his own and the other person's, not three.",
+   "fix": "swept away two donkeys"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three baraitot look alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "והתניא מי שבא בדרך"
+   },
+   "problem": "The topic's lines hold only two baraitot, the breaking jugs (lines 8 to 11) and the traveler (lines 14 to 17), and the field itself lists two.",
+   "fix": "The two baraitot look alike"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דעבר לה במסננת כר' נחמיה"
+   },
+   "problem": "Nothing on the page states or derives a general rule about doubt. The lines only explain why the strained wine is fit.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they forbidden it only with demai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "לא התירו לתרום אלא בשל דמאי"
+   },
+   "problem": "Rabbi Nechemya says they permitted it only with demai. The text says forbidden, which reverses him and leaves the answer in the next step without sense.",
+   "fix": "they permitted it only with demai"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel, in the name of Rabbi Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אמר מר ובשמן לא יעשה כן מפני הפסד כהן"
+   },
+   "problem": "This is the Gemara quoting again the baraita of lines 21 to 25. Shmuel speaks only on lines 49 and 50.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "והאמר שמואל משום רבי חייא"
+   },
+   "problem": "Shmuel says it in the name of Rabbi Chiyya. The topic exchanges the two everywhere, against the shown English and the step's own source note. The aha moment and the misconception credit the statement to Rabbi Chiyya alone as the speaker.",
+   "fix": "Shmuel, in the name of Rabbi Chiyya (and Shmuel's statement in the aha moment and the misconception)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah teaches about a barrel of terumah wine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "דתניא חבית של יין של תרומה"
+   },
+   "problem": "The quotation opens with detanya, so it is a baraita, as the step's speaker and the topic's resolution say.",
+   "fix": "A baraita teaches about a barrel of terumah wine"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "השתא לזילוף קא בעי ליה בכלי מאוס קא מנח"
+   },
+   "problem": "The lines give an explanation inside a discussion and no ruling. The topic ends with an open dispute of Tannaim that is cut off on this amud, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "a snake enter his foot through a wound made by a pebble, and he die.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "הפקר: הרי פירות. של מעשר שני"
+   },
+   "problem": "This is the English of Rashi line 35. Line 11 ends the comment on the basket and opens the one on the second tithe produce.",
+   "fix": "ownerless property. \"The produce\" - of the second tithe"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "ownerless property. \"The produce\" - of the second tithe",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "נחש ברגלו ע\"י מכת צרור וימות"
+   },
+   "problem": "This is the English of Rashi line 11. Line 35 speaks of the snake's venom entering a foot wound and causing death.",
+   "fix": "a snake enter his foot through a wound made by a pebble, and he die."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, missing negative",
+   "quote": "He should pour it out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "לא ישפכם. שלא יעבור"
+   },
+   "problem": "The Hebrew says he should not pour it out. The English drops the negative and says the opposite, against the reason that follows.",
+   "fix": "\"He should not pour it out\" - so that"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "from pure produce for impure produce?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "מן הטמא על הטמא"
+   },
+   "problem": "Rashi explains the question as separating from impure for impure. Pure for impure is allowed by the baraita (line 42) and is not the question.",
+   "fix": "from impure produce for impure produce?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 493,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page or manuscripts.",
+  "The Old French gloss in Rashi 56 and the Bava Metzia 60 citation in Rashi 55, beyond what the page shows."
+ ]
+}

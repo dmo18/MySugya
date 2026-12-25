@@ -1,0 +1,397 @@
+{
+ "module": "bavakamma",
+ "daf": "20a",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-20a-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].display.whats; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[2].learning.ahaMoment; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].quizSeeds[1].question; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[2].finalRuling; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].learning.learningBlocker; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].argumentFlow[6].text; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].misconceptions[0].correction; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[3].argumentFlow[0].speaker; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[3].argumentFlow[7].speaker; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[7].en; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[12].en; the clean text there does not carry it."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[48].en; the clean text there does not carry it."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[63].en; the clean text there does not carry it."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (שקפצה ואכלה על צוארה): The English reads as if the animal ate something lying on its own neck. The jump is onto the other animal (or up to the basket), where it ate; \"its\" needs a clarification. Corrected in a later version of the page."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right, read in the Hebrew (מתגלגל מהו): The added subject says the animal was rolling. The Gemara and Rashi speak of the sheaf that rolled. The rest of the same segment makes this clear, so the effect is small. Corrected in a later version of the page.",
+    "ownerLayer": true
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (אכלה כסות): The one that eats is the animal; \"he\" reads as a person. Corrected in a later version of the page.",
+    "ownerLayer": true
+   }
+  },
+  "mc1-20a-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].display.whats; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[1].finalRuling; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[0].learning.ahaMoment; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].display.whats; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[5].label; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "REJECTED",
+    "severity": "S2",
+    "reason": "It names a planted error at sugyot[3].argumentFlow[3].text; the clean text there was read against the Hebrew (רבא אמר דמי שעורים בזול) and does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[4].argumentFlow[2].speaker; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[8].en; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[11].en; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[62].en; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right, read in the Hebrew (מִתְגַּלְגֵּל מַהוּ): The Hebrew asks about food that is rolling (a sheaf rolled into the public domain), not about an animal that is rolling; the same segment goes on to say the sheaf was rolled. Corrected in a later version of the page.",
+    "ownerLayer": true
+   }
+  },
+  "mc1-20a-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].argumentFlow[0].speaker; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].argumentFlow[2].speaker; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].argumentFlow[4].speaker; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].misconceptions[0].correction; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[0].argumentFlow[5].speaker; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[0].learning.ahaMoment; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[2].learning.takeaway.text; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[3].finalRuling; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[24].en; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[59].en; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[60].en; the clean text there does not carry it."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[62].en; the clean text there does not carry it."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (מאכיל לה שעורין אלא בזול יתן): The words \"at a cheap price\" go more naturally with \"he gives\", in contrast to \"he does not give him the market price\" (Rashi 51 to 52). The full stop leaves \"He gives\" with no object before \"as we say\" (Rashi 54). Corrected in a later version of the page."
+   }
+  },
+  "mc1-20a-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].argumentFlow[1].speaker; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].argumentFlow[8].speaker; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].display.whats; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[1].learning.takeaway.text; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[3].learning.ahaMoment; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].argumentFlow[5].speaker; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[16].en; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[48].en; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[40].en; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[44].en; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S1",
+    "reason": "Right, read in the Hebrew (ואכלה על צוארה): Rashi's 'one that jumped' is on the basket slung behind a man (or Rava's case), where no other animal is involved; the bracket adds that the neck is another animal's. Corrected in a later version of the page."
+   }
+  },
+  "mc1-20a-c5": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[1].en; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[18].en; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[4].en; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[48].en; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (מאכיל לה שעורין אלא בזול): The clause runs: perhaps he would feed it barley only at a cheap price; he gives as we say in Bava Batra. The English splits it so that Rashi seems to say that he would not feed it barley at all. The amount paid is unaffected. Logged as a minor point; it does not change what a learner takes from the page."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].display.whats; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[4].speaker; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[0].speaker; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[2].speaker; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[2].finalRuling; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[0].learning.ahaMoment; the clean text there does not carry it."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[3].display.whats; the clean text there does not carry it."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[4].argumentFlow[3].text; the clean text there does not carry it."
+   }
+  },
+  "mc1-20a-c6": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].argumentFlow[3].speaker; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].display.whats; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[3].finalRuling; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[1].display.whats; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].argumentFlow[1].speaker; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "REJECTED",
+    "severity": "S2",
+    "reason": "It names a planted error at sugyot[2].argumentFlow[1].text; the clean text there was read against the Hebrew (הא דקתני מתניתין ברה\"ר פטורה אכולהו קאי) and does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[4].en; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[42].en; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[44].en; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[63].en; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (זה לא נהנה וזה לא חסר): Calling it 'the case that is left' passes over the fourth combination (a courtyard for rent and a man who does not usually rent), which these lines do not discuss. Logged as a minor point; it does not change what a learner takes from the page."
+   }
+  }
+ }
+}

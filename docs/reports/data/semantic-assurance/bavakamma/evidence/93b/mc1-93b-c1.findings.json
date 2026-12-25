@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-93b-c1",
+ "daf": "93b",
+ "pageReading": "Lines 1-8 Mishnah: one who robs wood and makes vessels, or wool and makes garments, pays as at the time of the robbery; pregnant cow that calved or laden ewe he sheared: value of a cow about to calve, ewe about to be shorn; if it became pregnant or laden with him, as at the time of the robbery; rule for all robbers. Lines 8-12: the Gemara infers vessels yes, planing no; garments yes, washing no; a baraita counts planing, trimming, washing and cleaning. Lines 12-20 Abaye: the Mishnah teaches a rabbinic, reversible change (planed boards, spun wool) and all the more so a Torah-law one; the baraita teaches only the Torah-law change. Lines 21-24 Rav Ashi: the Mishnah too teaches a Torah-law change, pestles and felt. Lines 24-26: is washing a change? In the priest's wool, dyed is exempt, washed is obligated. Lines 26-29 Abaye: Rabbi Shimon against the Rabbis, with a baraita (washed: Rabbi Shimon says it does not combine, the Sages say it does). Lines 29-31 Rava: both Rabbi Shimon, pulled apart against combed. Lines 31-32 Rabbi Chiyya bar Avin: whitened against bleached. Lines 33-37: if dye is no change for Rabbi Shimon, is washing? Baraita: sheared one at a time and dyed, spun or wove does not combine; Rabbi Shimon ben Yehuda in the name of Rabbi Shimon: dyed combines. Lines 38-39 Abaye: two accounts of Rabbi Shimon. Lines 39-44 Rava: no dispute, dye comes out with soap; the mishna that exempts is kala ilan. Lines 44-47 Abaye: five Tannaim hold a change remains in its place. Lines 47-48: Rabbi Shimon ben Yehuda as said. Lines 48-51: Beit Shammai, payment of wheat, olives or grapes made into flour, oil or wine; one baraita forbids, one permits; Rav Yosef: Guryon taught, cut off. Line 52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ואפי' הכי קני"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page speaks of later practice. The page only explains the two answers of Abaye and Rav Ashi.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term: liable for exempt",
+   "quote": "if he dyed the wool before giving it, he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "עד שצבעו פטור"
+   },
+   "problem": "The mishna says that if he dyed it before giving it he is exempt (patur). The sentence reverses the ruling and destroys the contrast with washing. Step 2 of the same topic says exempt.",
+   "fix": "if he dyed the wool before giving it, he is exempt"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided discussion",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "הא והא רבי שמעון"
+   },
+   "problem": "The page gives three answers and decides nothing, and the topic's own resolution says the Gemara does not choose between them. No line states a halacha here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three accounts of Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "הא רבנן אליבא דר\"ש"
+   },
+   "problem": "Abaye names two accounts of Rabbi Shimon's view: that of the Rabbis and that of Rabbi Shimon ben Yehuda. The text says three (and 'the three statements' in the resolution), against step 4, which says two.",
+   "fix": "two accounts of Rabbi Shimon (and 'the two statements' in the resolution)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava uses three kinds of dye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     44
+    ],
+    "quote": "בקלא אילן דלא עבר"
+   },
+   "problem": "Rava speaks of two kinds of dye: dye that can be removed with soap, and kala ilan, which does not come out. The field itself goes on to list only two.",
+   "fix": "Rava uses two kinds of dye."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אמר אביי ר' שמעון"
+   },
+   "problem": "The list of five Tannaim is stated by Abaye, not by Rabbi Shimon. The speaker is wrong in the step and in every field that names who made the list.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[1].label",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Abaye ben Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "רבי שמעון בן יהודה הא דאמרן"
+   },
+   "problem": "The Tanna is Rabbi Shimon ben Yehuda. There is no Abaye ben Yehuda on the page. The background item also says 'in the name of Abaye', where the Gemara has in the name of Rabbi Shimon (line 37).",
+   "fix": "Rabbi Shimon ben Yehuda (and 'in the name of Rabbi Shimon' in the background item)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Abaye ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "ור\"ש בן אלעזר"
+   },
+   "problem": "The Tanna in the list is Rabbi Shimon ben Elazar, not Abaye ben Elazar.",
+   "fix": "Rabbi Shimon ben Elazar"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it does not leave the possession of its first owners",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "אין זז מרשות בעלים הראשונים"
+   },
+   "problem": "The Gemara says only that a change remains in its place. The words about the possession of the first owners are Rashi's explanation.",
+   "fix": "Rashi explains that it does not leave the possession of its first owners"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "and he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואין חייב"
+   },
+   "problem": "Rashi says that the robber is not obligated to return the vessels, because he acquired them by the change. Read across lines 1 and 2, the English says he is obligated to return them.",
+   "fix": "and he is not obligated"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "in the vernacular, for that wool is not washed; but",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "כעין שגזל יחזיר ואם לאו דמי בעלמא"
+   },
+   "problem": "The English belongs to Rashi line 38 (felt). This line says that if the thing is as he robbed it he returns it, and if not he owes only money.",
+   "fix": "like what he robbed, he returns it, and if not, it is merely money"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "like what he robbed, he returns it, and if not, it is merely money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דאין מלבנים אותו הצמר אבל"
+   },
+   "problem": "The English belongs to Rashi line 25 (the verse about returning the robbed thing). This line ends the comment on felt: that wool is not washed.",
+   "fix": "in the vernacular, for that wool is not washed; but"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "are exempt in the first of the fleece",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "חייבות בראשית הגז"
+   },
+   "problem": "Rashi quotes the mishna that five ewes giving a maneh and a half each are obligated in the first of the fleece. The English says exempt, against the background items of topics 3 and 4.",
+   "fix": "are obligated in the first of the fleece"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 629,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Whether the priest's wool source (lines 24-26) is a mishna, and its Chullin 135a reference: the page alone does not show it.",
+  "The shown English on lines 29-31 says the pulling apart or combing was done before washing; neither the Gemara nor Rashi says so outright, and nothing on the page contradicts it.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-93a-c2",
+ "daf": "93a",
+ "pageReading": "Lines 1-2: end of Rabbah bar Mari's verse answer from 92b (Behold, I send an angel). 2-5: Rava asks him the source of 'after owners of property drag wood'; answer, Lot who went with Abram. 5-9: Rav Chanan, one who hands another's judgment to Heaven is punished first (Sarai said; Abraham came to mourn Sarah); this is where he has judgment on earth. 9-13: Rabbi Yitzchak, woe to the crier more than the cried against; baraita. 13-20: Rabbi Yitzchak, do not take an ordinary person's curse lightly (Abimelech, Isaac's eyes). 20-23: Rabbi Abbahu, be among the pursued. 24-33: Rav Asi bar Chama asks Rava why the first clause differs; Rava: one does not forgo limbs; objection from pain; Rava silent, asks; Rav Sheshet: family blemish; stated: Rabbi Oshaya family, Rava limbs. 33-38: Rabbi Yochanan, a yes like no and a no like yes; baraita. 38-42: mishna break my jug, liable; contradiction from 'to guard'; Rav Huna; Rabba objects and answers guarding vs tearing. 43-45: Pumbedita charity purse; Rav Yosef holds liable; Abaye objects; fixed amount. 46: hadran.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Asi bar Chama asks Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "בר חמא לרבא"
+   },
+   "problem": "Rava and Rabbi Oshaya are exchanged through the topic. Rav Asi bar Chama asks Rava, Rava answers, is silent and asks back; in the stated dispute Rabbi Oshaya says family blemish and Rava says a person does not forgo his limbs (lines 31-33). The baraita being no difficulty is Rashi on Rava. The glossary (rashei evarim) then contradicts the topic.",
+   "fix": "Rava is the one asked, who answers, is silent and asks back. Dispute: Rabbi Oshaya, family blemish; Rava, a person does not forgive his limbs."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "אמר ליה הכי אמר רב ששת"
+   },
+   "problem": "The one who reports Rav Sheshet's reason is Rav Asi bar Chama, answering Rava; Rabbi Yochanan does not speak here.",
+   "fix": "Rav Asi bar Chama"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "brings three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ותאמר שרי אל אברם"
+   },
+   "problem": "Rav Chanan brings two verses (Sarai said; Abraham came to eulogize), not three. The step label on the same screen says two.",
+   "fix": "brings two verses / reads two verses"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with which of the three do they hurry more",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אחד הצועק ואחד הנצעק"
+   },
+   "problem": "There are only two parties, the one who cries out and the one cried out against.",
+   "fix": "with which of the two do they hurry more"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מילתא דאמרי אינשי"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency; the verse is the source only of the popular saying.",
+   "fix": "Delete the sentence, or say the verse is the source of the saying."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "המוסר דין על חבירו"
+   },
+   "problem": "The topic is aggadic; the page states no halachic conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "when the Mishnah teaches \"to guard, and not to tear\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "והתניא לשמור ולא"
+   },
+   "problem": "\"To guard, and not to tear\" is a baraita, set against the Mishnah; the Mishnah is the source that rules him liable.",
+   "fix": "when a baraita teaches \"to guard, and not to tear\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "On condition to be obligated?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "על מנת לפטור ואמר לו לאו"
+   },
+   "problem": "The question in the baraita is on condition to be exempt, not obligated.",
+   "fix": "On condition to be exempt?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "on condition to be obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "לפטור פטור בדאמר"
+   },
+   "problem": "Rashi says על מנת לפטור, on condition to be exempt.",
+   "fix": "and wound me on condition to be exempt\", he is exempt, is where"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning (P7)",
+   "quote": "and our mishna is a case where the injured person said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ומתניתין לאו"
+   },
+   "problem": "The word לאו (not) is dropped. Rashi says our mishna is not a case where the injured person said cut off my hand on condition to be exempt, but one with no condition.",
+   "fix": "everything; and our mishna is not a case where the injured person said"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to destroy it. \"To guard\" means that it came into his hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "ועניים לא מצו תבעי"
+   },
+   "problem": "This English belongs to another line. The line says: would claim it? And the poor cannot claim it, for to each.",
+   "fix": "would claim it? And the poor cannot claim it, for to each"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "would claim it? And the poor cannot claim it, for to each",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לשמור דאתא לידיה משמע"
+   },
+   "problem": "This English belongs to line 31. The line says: to destroy it. \"To guard\" means that it came into his hand.",
+   "fix": "to destroy it. \"To guard\" means that it came into his hand"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 mistranslation",
+   "quote": "\"How so, yes?!\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "היאך הן"
+   },
+   "problem": "היאך here is 'that one' (the other party): and that one said to him, Yes. It is not 'How so'.",
+   "fix": "and that one said to him, \"Yes\"",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Verse numbers in the shown English were checked from memory of the verses, with no outside source.",
+  "Wording against a printed Vilna image."
+ ]
+}

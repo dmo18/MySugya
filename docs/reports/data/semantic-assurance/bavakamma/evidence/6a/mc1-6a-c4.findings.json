@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-6a-c4",
+ "daf": "6a",
+ "pageReading": "Line 1: end of the answer on what fire adds (scorched plowed field, singed stones). Lines 1-2: what does 'the common factor' add? Lines 2-4: Abaye: stone, knife, load placed on a roof that fell in an ordinary wind and damaged. 4-7: if while moving it is fire (another force, your property, guarding on you). 8-11: after resting and made ownerless, per Rav and Shmuel it is pit. 12-13: not ownerless, per Shmuel (all learned from his pit) it is pit. 13-17: ownerless after all, unlike pit because another force; fire proves; fire's way is to go; pit proves; argument returns. 17-19: Rava: a pit rolled by feet of people and animals. 19-23: same two checks (ownerless, per Rav and Shmuel; not, per Shmuel). 24-28: ownerless, unlike pit since his acts caused; ox proves; ox goes; pit proves; returns, not like this. 28-32: Rav Adda bar Ahava: baraita on gutters and caves, no permission in summer, permission in rainy season, liable even with permission. 32-33: if moving, his own force. 33-39: after resting: ownerless is pit; not ownerless is pit per Shmuel. 40-41: ownerless, but pit is without permission and these with permission. Line 42: catchword; argument unfinished.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8): Abaye and Shmuel exchanged through the topic",
+   "quote": "Shmuel on objects blown off a roof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר אביי לאתויי"
+   },
+   "problem": "The roof case is Abaye's, not Shmuel's, and the one who holds that all hazards are learned from his pit (line 12-13) is Shmuel, not Abaye. The topic exchanges the two, and also contradicts the summary and its own topic tag.",
+   "fix": "Abaye gives the roof case (title, whats, resolution, step speaker, misconception); in whats, step 5 and step 6 the sage who disputes with Rav and learns all from his pit is Shmuel."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of the three answers the objection to the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בור תוכיח וחזר הדין"
+   },
+   "problem": "Only two sources take part here, fire and the pit; there are not three.",
+   "fix": "each of the two answers the objection to the other"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The ox shows that this is no reason to obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "שור יוכיח מה לשור"
+   },
+   "problem": "The ox proves that the lack of one's own act is no reason to exempt; the text says the opposite and is ungrammatical.",
+   "fix": "The ox shows that this is no reason to exempt."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אפקרינהו לשמואל דאמר"
+   },
+   "problem": "The challenge 'if he did not make it ownerless' is the anonymous Gemara's analysis of Rava's case; Rava only states the case on lines 17-19.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לאתויי בור המתגלגל"
+   },
+   "problem": "The page states no halachic ruling; this turns Rava's answer and the derivation into a declared halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "בימות הגשמים יש להם רשות"
+   },
+   "problem": "Neither the Gemara nor Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "which the baraita already taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ותנא ליה במתניתין"
+   },
+   "problem": "Rashi says damage by a person is taught in the Mishnah, not in the baraita.",
+   "fix": "which the Mishnah already taught"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "since they were burned completely",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שלא נשרפו לגמרי"
+   },
+   "problem": "Rashi says the stones were not burned completely; the English drops the negative.",
+   "fix": "since they were not burned completely, but"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "so too he is exempt for any hazard of his",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "שהפקיר חייב"
+   },
+   "problem": "Rashi says he is liable for any hazard he made ownerless; the English says exempt, and line 25 then reads 'exempt'.",
+   "fix": "and opening, so too for any hazard of his (that he made ownerless he is liable)"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of the wrong line",
+   "quote": "said that they have permission to throw their harmful waste",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "לא הזיקה וגלגלה"
+   },
+   "problem": "The English of Rashi lines 36 and 49 is exchanged: line 36 says it did no damage and feet rolled it; line 49 says the Sages gave permission to throw their harmful waste.",
+   "fix": "rashi[36]: it did no damage, and the feet of people and animals rolled it. rashi[49]: said that they have permission to throw their harmful waste."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword",
+   "quote": "The amud ends with the word \"the ox\"",
+   "problem": "The last word is the catchword of the next amud, not a step of this amud's argument; presenting it as where the argument stands adds little and may confuse.",
+   "fix": "The argument is cut off at the foot of the amud.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The shown English of segment l32 says that for Shmuel damage by a person appears 'in the next mishna'; which mishna that is cannot be checked from this page.",
+  "Verse wording behind Rashi's 'or the field' (cited from the previous discussion) was not looked up."
+ ]
+}

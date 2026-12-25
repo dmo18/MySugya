@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-37a-c2",
+ "daf": "37a",
+ "pageReading": "Lines 1-3 finish the rule begun on 36b that orphans need no prosbol; Rami bar Chama teaches the same, Rabban Gamliel and his court being the fathers of orphans. Lines 3-8: Chanan the wicked slaps a man, Rav Huna orders half a zuz, his worn zuz is not accepted, he slaps again and hands it over. Lines 8-16: Mishnah on an ox mu'ad for one target and not another; full or half damage; the question before Rabbi Yehuda on Shabbat and weekdays; tam after three Shabbat days. Lines 17-21: Rav Zevid ('and is not mu'ad') and Rav Pappa ('is not mu'ad'). Lines 21-32: Rav Zevid from small and large; Rav Pappa answers. Lines 33-45: Rav Pappa from people and animals; Rav Zevid answers with going back. Lines 45-49: objection from Sumakhos, Rav Zevid answers. Lines 49-53: Rav Ashi's proof from the exchange with Rabbi Yehuda. Lines 53-56: Rav Yannai's proof from full and half damage. Line 57: even by Rav Pappa, ox, donkey and camel make it mu'ad for all. Lines 57-59: two baraitot on alternating goring. Lines 59-60: a question begins ('gored'), catchword 'shor'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Yehuda brings a proof from the exchange with Rav Ashi",
+   "problem": "Rav Ashi and Rabbi Yehuda are exchanged through the whole topic. Rav Ashi says 'come and hear', and the question was put before Rabbi Yehuda, who answered it. It also contradicts the page summary.",
+   "fix": "Rav Ashi brings a proof from the exchange with Rabbi Yehuda; speakers of the proof steps are Rav Ashi; the words were said before Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "אשי ת\"ש אמרו לפני רבי יהודה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Zevid; Rav Pappa",
+   "problem": "The objection from Sumakhos is raised anonymously by the Gemara (מיתיבי); neither Rav Zevid nor Rav Pappa says it, and Rav Zevid only answers it.",
+   "fix": "Gemara, citing Sumakhos",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "מיתיבי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the wording of the baraita is",
+   "problem": "The dispute is over the wording of the Mishnah (תנן), not of a baraita.",
+   "fix": "Rav Zevid says that the wording of the Mishnah is \"and is not mu'ad\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ואינו מועד תנן"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that handing documents to the court is what a prosbol is",
+   "problem": "The Gemara here says nothing about handing documents to the court; that explanation is Rashi's.",
+   "fix": "Rashi explains that handing documents to the court is what a prosbol is.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "היתומים אינן צריכין פרוזבול"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "לשבתות משלם נזק שלם"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What is the difference between the three baraitot?",
+   "problem": "There are only two baraitot here (ת\"ר on line 57 and ת\"ר on line 58), as the answer and the page summary say.",
+   "fix": "What is the difference between the two baraitot?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "ת\"ר ראה שור נגח"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page does not say that the halacha follows either statement; the first is prefaced with 'even if you say Rav Pappa is right' and the second is a baraita.",
+   "fix": "A baraita teaches that an ox that gores every other ox it sees becomes mu'ad for every other ox (or leave empty of any halachic claim).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     57
+    ],
+    "quote": "נעשה מועד לכל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not match its line",
+   "quote": "only half the damage. Gemara: \"And is not mu'ad\",",
+   "problem": "This is the English of line 17; line 9 says 'For small ones - for calves. This one is mu'ad'.",
+   "fix": "\"For small ones\" - for calves. \"This one is mu'ad",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לקטנים. לעגלים: הרי הוא מועד"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not match its line",
+   "quote": "\"For small ones\" - for calves. \"This one is mu'ad",
+   "problem": "This is the English of line 9; line 17 says 'only half the damage. Gemara: And is not mu'ad'.",
+   "fix": "only half the damage. Gemara: \"And is not mu'ad\",",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "אלא חצי נזק: גמ' ואינו מועד"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not match its line",
+   "quote": "from small ones to small ones\" - such as from its own kind to what is not",
+   "problem": "This is the English of line 25; line 11 says 'and its spirits are high. And not mu'ad for days of'.",
+   "fix": "and its spirits are high. \"And not mu'ad for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "וזחה דעתו עליו: ואינו מועד לימות"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not match its line",
+   "quote": "and its spirits are high. \"And not mu'ad for",
+   "problem": "This is the English of line 11; line 25 says 'from small ones to small ones - such as from its own kind to what is not'.",
+   "fix": "from small ones to small ones\" - such as from its own kind to what is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מקטנים לקטנים. כגון ממינו לשאינו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "and we do need three gorings",
+   "problem": "The Hebrew says ולא בעינן, we do not need three gorings; the English says the opposite.",
+   "fix": "mu'ad for all\" - and we do not need three gorings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "מועד לכל. ולא בעינן ג' נגיחות"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "those words already state the law",
+   "problem": "'those words' has nothing before it to refer to, so the reader cannot tell which words are meant.",
+   "fix": "With \"is not mu'ad\", the Mishnah's first words already state the law."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 640,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 28
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse or outside-source checks beyond what the packet shows (none of the lines quotes a verse)"
+ ]
+}

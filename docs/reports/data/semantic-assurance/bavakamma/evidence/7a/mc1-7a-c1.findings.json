@@ -1,0 +1,316 @@
+{
+ "reviewId": "mc1-7a-c1",
+ "daf": "7a",
+ "pageReading": "Lines 1-4: end of the objection begun on 6b. A creditor collects from middle land; and even if Rabbi Akiva holds a creditor collects from the best, a creditor is strong in damages and the Temple is weak in them. Lines 4-10: actually our ox gored a Temple ox, and Rabbi Akiva follows Rabbi Shimon ben Menasya: a Temple ox that gores an ordinary ox is exempt, an ordinary ox that gores a Temple ox pays in full, tam or mu'ad. Lines 11-15: then perhaps Rabbi Yishmael and Rabbi Akiva both value by the one harmed and disagree only as Rabbi Shimon ben Menasya and the Rabbis do. Lines 15-20: rejected from \"the verse comes only\", from \"all the more so for the Temple\", and from Rav Ashi's explicit baraita (Rabbi Yishmael: of the one harmed; Rabbi Akiva: of the one who did damage). Lines 21-24: Abaye to Rava: the verse says only the best, a baraita allows even bran; answer: willingly or against his will. Lines 25-27: Ulla son of Rav Ilai supports it from \"he shall pay\"; Abaye rejects, \"he shall pay\" means willingly. Lines 27-30: Abaye instead answers as the Master did (Rabbah, per Rashi) on the baraita of the landowner without a buyer, fed from the tithe for the poor up to half. Lines 30-35: the Master asked the case: if all land fell, feed him even a lot; rather all land rose and his fell because he goes in and out for money. \"Even\" is the catchword; the matter is open at the foot of the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A Temple ox that gored an ordinary person's ox is obligated.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "שור של הקדש שנגח שור של הדיוט פטור"
+   },
+   "problem": "The baraita says a Temple ox that gored an ordinary person's ox is exempt. The step says the opposite, and contradicts its own source note and the topic's other fields.",
+   "fix": "A Temple ox that gored an ordinary person's ox is exempt."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שור של הדיוט שנגח שור של הקדש בין תם בין מועד משלם נזק שלם"
+   },
+   "problem": "Nothing on the page speaks of later practice. The lines only cite Rabbi Shimon ben Menasya's view, and lines 14 and 15 show the Rabbis dispute it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For Rabbi Shimon ben Menasya, an ordinary person's ox that gores a Temple ox pays the full damage even when it is a tam.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "בפלוגתא דר\"ש בן מנסיא ורבנן קמפלגי"
+   },
+   "problem": "The page never rules like Rabbi Shimon ben Menasya. His view is one side of an undecided dispute with the Rabbis, used to explain Rabbi Akiva.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi holds like the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ור' ישמעאל סבר כרבנן"
+   },
+   "problem": "Rav Ashi and Rabbi Yishmael are exchanged through the whole topic. The one who disagrees with Rabbi Akiva is Rabbi Yishmael (lines 11, 14, 15, 19). The one who says the baraita teaches it openly is Rav Ashi (lines 16 and 17).",
+   "fix": "Put Rabbi Yishmael wherever the topic has Rav Ashi as the disputant, and Rav Ashi as the one who quotes the baraita (step 5 speaker: Rav Ashi, citing a baraita)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Could three Sages who seem to argue about land",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ר' ישמעאל ור\"ע ממאי דבעידית דניזק"
+   },
+   "problem": "The question is about two Sages, Rabbi Yishmael and Rabbi Akiva, not three.",
+   "fix": "Could two Sages who seem to argue about land really be arguing only about the Temple?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer in a quotation",
+   "quote": "\"the Mishnah comes only\" shows that they disagree about the verse itself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מאי לא בא הכתוב"
+   },
+   "problem": "The quoted words are \"the verse comes only\". Rabbi Akiva speaks of the verse, not of a Mishnah, and Rashi's proof is that they disagree about the verse.",
+   "fix": "Rashi explains the first proof: \"the verse comes only\" shows that they disagree about the verse itself, and so about an ordinary person too."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "והוי בה מר היכי דמי"
+   },
+   "problem": "The \"rather\" on line 33 continues the Master's own discussion of the baraita, opened on line 30. Abaye only reports it. The topic's own overview and second quiz question give it to the Master.",
+   "fix": "The Master"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "for Rabbi Akiva disagrees with Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "דמודה ר\"ע לר'"
+   },
+   "problem": "The Hebrew says Rabbi Akiva agrees with Rabbi Yishmael that it is the best field of the one who was harmed. The English says he disagrees.",
+   "fix": "it is like the best land of the one who was harmed, for Rabbi Akiva agrees with Rabbi"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"he shall pay\", which implies that he shall pay against his will",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "אניזק קאי ולאקולי אתא דיהיב ליה"
+   },
+   "problem": "This English belongs to Rashi line 46. Line 29 says that Rabbi Akiva's words refer to the one who was harmed and come to be lenient.",
+   "fix": "refers to the one who was harmed, and it comes to be lenient, that the one who did damage"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "refers to the one who was harmed, and it comes to be lenient",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "ישלם דמשמע ישלם בעל כרחו"
+   },
+   "problem": "This English belongs to Rashi line 29. Line 46 explains \"he shall pay\" as against his will and \"it shall be paid\" as by others, that is the court.",
+   "fix": "\"he shall pay\", which implies that he shall pay against his will: \"It shall be paid\" - implies by others, that the court"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "for he is a poor person, and so he robs the poor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "דלאו עני הוא ונמצא גוזל עניים"
+   },
+   "problem": "The Hebrew says he is not a poor person, which is why taking the gifts robs the poor. The English drops the negative.",
+   "fix": "for he is not a poor person, and so he robs the poor"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "רמי ליה אביי לרבא"
+   },
+   "problem": "Abaye puts the contradiction to Rava, so the unnamed reply on line 24 reads as Rava's, and the English shown on the same screen says \"Rava resolves\". The Hebrew does not name the speaker, so \"Gemara\" is loose and not contradicted.",
+   "fix": "Rava, answering Abaye (not named in the Hebrew)",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "So the Gemara goes back to its first suggestion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "לעולם דנגח תורא דידן לתורא דהקדש"
+   },
+   "problem": "That this was the first suggestion is seen only on 6b. The word \"actually\" on line 4 shows a return to an earlier suggestion, so this mostly places the text.",
+   "fix": "So the Gemara says that the case is, after all, our ox goring an ox of the Temple.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-007a-l14].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss contradicts Rashi",
+   "quote": "compensation is collected from superior-quality land belonging to the one liable for the damage",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-007a-l14",
+    "quote": "רבי עקיבא סבר כרבי שמעון בן מנסיא"
+   },
+   "problem": "The gloss credits Rabbi Shimon ben Menasya with a rule about superior-quality land of the one liable. His baraita (lines 7 to 10) speaks only of full payment. In this suggestion, Rashi lines 14 to 19 say everyone values by the land of the one who was harmed, and the damager pays from his poor land.",
+   "fix": "that the owner of an ordinary ox that gored a consecrated ox is liable to pay the full damage",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-007a-l16a].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss contradicts Rashi",
+   "quote": "If damage to consecrated property is dealt with more stringently, there is no basis to derive",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-007a-l16a",
+    "quote": "מאי קל וחומר להקדש"
+   },
+   "problem": "Rashi lines 28 to 34 give another reason: in this suggestion \"the best land\" refers to the one harmed and is a leniency, since the damager pays from poor land, so applying it to the Temple would be a weakness, while for Rabbi Akiva the Temple is strong. The gloss leaves out the leniency and makes the Temple's strength itself the reason no inference is possible.",
+   "fix": "In this suggestion Rabbi Akiva's words are a leniency for the one who did damage, who may pay from inferior land; that cannot be extended all the more so to the Temple, whose power in damages he holds to be stronger.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 421,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Rashi line 45 prints that one who is forced pays only money (the printed word is kesef), which sits oddly with the Gemara's \"the best\". The helper English follows the printed word. Whether the print is right needs an outside witness.",
+  "Quotations of Gittin, Peah and the opening of the chapter on an ox that gored were not compared with those texts."
+ ]
+}

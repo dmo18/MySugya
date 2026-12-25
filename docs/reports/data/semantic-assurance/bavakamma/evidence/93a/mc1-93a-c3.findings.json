@@ -1,0 +1,221 @@
+{
+ "reviewId": "mc1-93a-c3",
+ "daf": "93a",
+ "pageReading": "Lines 1-2: the verse \"Behold, I send an angel\" ends the exchange begun on 92b. Lines 2-5: Rava asks Rabbah bar Mari the source of \"after owners of property, drag wood\"; answer: Lot, who went with Abram, had flocks. Lines 5-9: Rav Chanan: one who hands over judgment of another is punished first (Sarai, then Abraham mourning Sarah); this is where he has judgment on earth. Lines 9-13: Rabbi Yitzchak: woe to the one who cries out more than the other; a baraita: both are included but they hurry with the one who cries out. Lines 13-20: Rabbi Yitzchak: do not take an ordinary person's curse lightly; Abimelech's curse of Sarah was fulfilled in Isaac. Lines 20-23: Rabbi Abbahu: be of the pursued; doves and pigeons are fit for the altar. Lines 24-31: Rav Asi bar Chama asks Rava about first and latter clause; Rava: a person does not forgive the loss of limbs; objection from pain and a baraita; Rava is silent, asks what he has heard; Rav Asi reports Rav Sheshet: family blemish. Lines 31-38: Rabbi Oshaya family blemish, Rava limbs, Rabbi Yochanan a yes like a no and a no like a yes, with a supporting baraita; undecided. Rashi: astonished yes, liable; astonished no, exempt. Lines 38-42: mishna \"break my jug, tear my garment\" liable, against the baraita \"to guard\" and not to destroy, tear or distribute; Rav Huna: came into his hand or not; Rabbah objects that \"to guard\" implies it came into his hand, and answers: came for guarding or for tearing. Lines 43-45: charity purse in Pumbedita, Rav Yosef holds the negligent guardian liable; Abaye objects from the baraita; Rav Yosef: the poor there have a fixed amount. Line 46: end of the chapter.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: an added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "בתר מרי ניכסי ציבי משך"
+   },
+   "problem": "Nothing on these lines or anywhere on the page speaks of doubt or stringency. The verse about Lot is the source of a popular saying about owners of property.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yitzchak says that one who hands over the judgment of another person is punished first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר רב חנן המוסר דין על חבירו הוא נענש תחילה"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Chanan says that one who hands over judgment is punished first (lines 5 to 8). Rabbi Yitzchak says \"woe to the one who cries out\" (line 10) and the teaching about the curse of an ordinary person (line 13, ואמר רבי יצחק). The page summary has them right, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every listed field: Rav Chanan for the handing over of judgment and its two verses, Rabbi Yitzchak for \"woe to the one who cries out\" and for the curse of Abimelech."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Oshaya and Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר מידי שמיע לך בהא אמר ליה הכי אמר רב ששת"
+   },
+   "problem": "Rava asks \"have you heard anything\" and the one who answers him with the report of Rav Sheshet is Rav Asi bar Chama. Rabbi Oshaya is not in this exchange, and Rava is the one asking.",
+   "fix": "Rav Asi bar Chama, citing Rav Sheshet"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "No, he is liable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "יש לאו שהוא כהן אי אתמה פטור"
+   },
+   "problem": "Rashi says that if the \"no\" was said in astonishment the one who tore the garment is exempt. The answer says liable, which also contradicts its own next sentence and step 9.",
+   "fix": "No, he is exempt. It is a \"no\" that is like a \"yes\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבא אמר משום שאין אדם מוחל על ראשי אברים שלו רבי יוחנן אמר"
+   },
+   "problem": "The Gemara reports three explanations and decides none of them, as the topic's own resolution says. No line states that the halacha follows Rabbi Yochanan.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: as it is written \"when he gives\", and even so the verse excludes him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דכתיב וכי יתן ואפי' הכי קממעט"
+   },
+   "problem": "This explanation is Rashi's (Rashi 36 to 38). The Gemara on lines 40 and 41 says only that \"to guard\" means that it came into his hand.",
+   "fix": "Rashi explains: as it is written \"when he gives\", and even so the verse excludes him."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "because a person does forgive the loss of his limbs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אמר לפי שאין אדם מוחל על ראשי אבריו"
+   },
+   "problem": "The Hebrew says that a person does NOT forgive the loss of his limbs. The English drops the negative.",
+   "fix": "said, because a person does not forgive the loss of his limbs\" - and the baraita is no difficulty,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong text for the line, P7",
+   "quote": "to be exempt\", for then he surely said it to him in earnest.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "היאך הן וקמ\"ל מתני' דיש הן שהוא"
+   },
+   "problem": "The English belongs to Rashi 20. This line says that the injured person answered \"Yes\" and that the mishna teaches that there is a \"yes\" that is like a \"no\". As shown, it says that the astonished answer was in earnest.",
+   "fix": "that one [the injured person], \"Yes.\" And our mishna teaches us that there is a \"yes\" that is"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong text for the line, P7",
+   "quote": "And our mishna teaches us that there is a \"yes\" that is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "לפטור דהא ודאי דוקא אמר ליה"
+   },
+   "problem": "The English belongs to Rashi 12. This line ends the explanation of the first baraita: there the injured person certainly meant his words.",
+   "fix": "to be exempt\", for then he surely said it to him in earnest."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "\"on condition to be obligated\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "חייב אי לא א\"ל על מנת לפטור"
+   },
+   "problem": "לפטור means to be exempt, not to be obligated. The reversed word makes the condition meaningless.",
+   "fix": "in his hand: he is liable if [the owner] did not say to him \"on condition to be exempt\","
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 610,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page",
+  "The mishna on 92a that this page quotes, which is not in the packet; glosses in the shown English about it were checked only for agreement with this page and its Rashi"
+ ]
+}

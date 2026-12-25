@@ -1,0 +1,225 @@
+{
+ "reviewId": "mc1-23b-c4",
+ "daf": "23b",
+ "pageReading": "Lines 1-3: continuing from 23a, the cow's mouth is like the injured party's courtyard, else the dog's owner could ask what your bread does in my dog's mouth; this had been raised as a question. Lines 4-10: if it is like the damager's courtyard, where is shen? Rav Mari son of Rav Kahana: rubbing a wall, soiling produce for its pleasure; Mar Zutra objects from 'until it is all gone'; Ravina: rubbed off images; Rav Ashi: trampled. Lines 10-15: inciting a dog or snake is exempt, the owner seemingly liable; answered: inciter too exempt, or the dog scratched with its tooth. Lines 15-23: making a snake bite, Rabbi Yehuda and the Sages, explained by Rav Acha bar Yaakov by where the venom is; challenge of hand in the snake's mouth, answered that this is not said regarding killing. Lines 24-29: baraita of one who entered without permission and was gored: ox stoned, owner exempt from kofer. Lines 30-35: Tarbu goats damaging Rav Yosef, he sends Abaye, who objects that they will say build a fence; shen with a fence: dug under, or wall fell at night. Lines 35-39: Rav Yosef, some say Rabbah, announces warnings for market goats then slaughter. Lines 40-44: Mishnah, tam and mu'ad, Rabbi Yehuda three days, Rabbi Meir three times. Lines 45-48: Abaye and Rava count the verse; Rabbi Meir's reason begins with a baraita, cut off; line 49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רבינא אמר דשף צלמי רב אשי אמר"
+   },
+   "problem": "Nothing on the page says anything about later practice. The lines only give Ravina's and Rav Ashi's cases.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רבינא אמר דשף צלמי רב אשי אמר"
+   },
+   "problem": "The topic is analytical and leaves the question of the cow's mouth open. No line states a halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the produce was soiled by the animal rolling on it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "גלגול כעין שעושין"
+   },
+   "problem": "Rolling is Rashi's explanation. The Gemara says only that it soiled produce for its pleasure.",
+   "fix": "Rashi explains that the produce was soiled by the animal rolling on it."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Who is obligated?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "מאן פטור"
+   },
+   "problem": "The Gemara asks who is exempt, not who is obligated.",
+   "fix": "Who is exempt? The one who incited is exempt, and the dog's owner is liable."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ואמר רב אחא בר יעקב"
+   },
+   "problem": "The explanation of where the venom is belongs to Rav Acha bar Yaakov, who is named on line 17. The label credits the Gemara, while other fields of the topic name Rav Acha.",
+   "fix": "Rav Acha bar Yaakov"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Goats of the house of Tarbu were causing damage to Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דהוו מפסדי ליה לרב יוסף"
+   },
+   "problem": "Abaye and Rav Yosef are exchanged through the topic. The goats damaged Rav Yosef, who told Abaye to go; Abaye asked why he should go and said they would tell him the Master (Rav Yosef) should build a fence. The announcement is by Rav Yosef, or some say Rabbah (lines 35 to 36, מכריז רב יוסף ואיתימא רבה).",
+   "fix": "Exchange the names back: the goats damaged Rav Yosef, Rav Yosef asked Abaye to go, Abaye objected, and Rav Yosef, or some say Rabbah, made the announcement. Title: Rav Yosef and the damaging goats."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "\"from yesterday\" is three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "חד מתמול תרי שלשום תלתא"
+   },
+   "problem": "The number two is replaced by three through the topic. Abaye counts from yesterday as two, and Rava counts the day before yesterday as two (שלשום תרי, line 48). There are two ways of counting and two disputes, not three.",
+   "fix": "Abaye: from yesterday is two. Rava: the day before yesterday is two, and he counts two days in the verse. Say two ways of counting and two disputes, and in the quiz answer that Abaye counts them as two separate days."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi English exchanged)",
+   "quote": "whether it is like the courtyard of the one responsible for the damage or not, until",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ובלעז וולט\"ר"
+   },
+   "problem": "The English of Rashi lines 7 and 37 is exchanged. Line 7 gives the vernacular word and the lemma 'until it is all gone'; line 37 says 'is like the courtyard of the one responsible for the damage or not, until'.",
+   "fix": "Line 7: and in the vernacular: voltrer [to roll about]. \"But we need 'until it is all gone'\" -. Line 37: whether it is like the courtyard of the one responsible for the damage or not, until."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "\"We do say\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לא אמרינן"
+   },
+   "problem": "The lemma is 'We do not say'; the English drops the 'not'.",
+   "fix": "putting the snake to death. \"We do not say\" - \"What is"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is not obligated, but is put to death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אינו פטור אלא נהרג"
+   },
+   "problem": "The Hebrew says it is not exempt, not that it is not obligated.",
+   "fix": "it is not exempt, but is put to death. But regarding"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 618,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Tosefta reference in the shown English of line 24 and the Sanhedrin page cited for line 10 cannot be verified from the packet."
+ ]
+}

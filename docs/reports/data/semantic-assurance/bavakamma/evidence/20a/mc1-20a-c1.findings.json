@@ -1,0 +1,332 @@
+{
+ "reviewId": "mc1-20a-c1",
+ "daf": "20a",
+ "pageReading": "Lines 1-5: a goat climbed, ate a turnip and broke the barrel; Rava: full damage for both, since climbing is also its way. 5-8: Ilfa: eating from another animal's back in the public domain is liable, since the back is like the courtyard of the damaged one. 8-11: a teaching about a basket is offered as support and deflected: it jumped, as Rava said. 11-15: Rava said it about Rabbi Oshaya (walked and ate exempt, stood and ate liable). 15-18: Rabbi Zeira asks about a sheaf rolling from private to public domain; Rashi: follow the eating or the taking. 18-24: Rabbi Chiyya's teaching of a load partly inside is offered as proof and rejected: the parts inside and outside, or a long stalk of fodder. Not decided. 24-28: on the Mishnah's public domain exemption Rav says all cases (one who acts unusually and another acts unusually with him is exempt), Shmuel says only fruits and vegetables. 28-32: Reish Lakish agrees with Rav, following his ruling on two cows. 32-35: Rabbi Yochanan agrees with Shmuel for garments, yet can accept the cows ruling. 35-40: payment for benefit: Rabbah, value of stalks; Rava, barley at a cheap price (Rashi: two thirds); a baraita for each, the second ending that wheat or harmful food is exempt. 41-47: Rav Chisda tells Rami bar Chama of the question of one living in another's courtyard without his knowledge; it is placed in a courtyard not for rent and a man who usually rents; the owner's side is cut off, line 47 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chiyya asks about food that is rolling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "בעי ר' זירא"
+   },
+   "problem": "The two names are exchanged through the whole topic. Rabbi Zeira asks the question about rolling (line 15), and the teaching about the load is taught by Rabbi Chiyya (lines 18 to 19, 23). The summary and the source notes have the names right, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every field: Rabbi Zeira asks; Rabbi Chiyya taught the load teaching and is the one explained as speaking of a stalk of fodder."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "כסות עבדי אינשי דמנחי גלימי ומתפחי"
+   },
+   "problem": "Nothing on this amud, in the Gemara or in Rashi, mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "How can Rabbi Yochanan hold the owner exempt for a garment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אבל כסות וכלים חייבת"
+   },
+   "problem": "Rabbi Yochanan holds the owner liable for a garment and vessels, not exempt.",
+   "fix": "How can Rabbi Yochanan hold the owner liable for a garment and still accept Reish Lakish's ruling about two cows?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לעולם אית ליה"
+   },
+   "problem": "The page gives no halachic decision between Rav and Reish Lakish and Shmuel and Rabbi Yochanan; the topic itself says the dispute stands. This field turns an explanation of Rabbi Yochanan into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three thirds of the price",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "שני שלישי הדמים"
+   },
+   "problem": "Rashi says a cheap price is two thirds of the price. Three thirds would be the full price, which is what he excludes.",
+   "fix": "two thirds of the price"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If it ate a kav or three kav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אכלה קב או קביים"
+   },
+   "problem": "קביים is two kav, not three.",
+   "fix": "If it ate a kav or two kav (a measure)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the value of the one or three kav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אכלה קב או קביים"
+   },
+   "problem": "The baraita speaks of one or two kav, not three.",
+   "fix": "the value of the one or two kav"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, quoting the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ואם נהנית משלמת"
+   },
+   "problem": "These opening words are the heading quoted from the Mishnah (19b), as the step's own label says. The baraita with similar words comes only later, on line 38.",
+   "fix": "Gemara, quoting the Mishnah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, quoting the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "לפיכך אכלה חטין או דבר הרע לה פטורה"
+   },
+   "problem": "This line is the end of the baraita brought in accordance with Rava, introduced by תניא on line 37. It is not a quotation from the Mishnah.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate its line",
+   "quote": "for example, that it ate all of it, and this is what it says: if it ate it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "הרבים וגילגלתו מרשות הרבים לרשות"
+   },
+   "problem": "The English belongs to Rashi line 12. This line says that the animal rolled the sheaf from the public domain to the private domain.",
+   "fix": "public domain, and it rolled it from the public domain to the"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate its line",
+   "quote": "public domain, and it rolled it from the public domain to the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "כגון שאכלתו כולו והכי קאמר אכלתו"
+   },
+   "problem": "The English belongs to Rashi line 7. This line says that the animal ate all of it, and begins Rashi's paraphrase of the teaching.",
+   "fix": "for example, that it ate all of it, and this is what it says: if it ate it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, says the opposite of the Hebrew",
+   "quote": "I do wish to feed it barley",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "אי אפשי להאכילה שעורין"
+   },
+   "problem": "אי אפשי means I do not wish. The negative was dropped, which reverses the owner's claim and contradicts the write-up.",
+   "fix": "to him: \"I do not wish to feed it barley, but rather"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "it is obvious that he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "ופשיטא דפטור"
+   },
+   "problem": "Rashi says it is obvious that he is exempt, since one does not benefit and the other does not lose.",
+   "fix": "and it is obvious that he is exempt"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, unclear wording",
+   "quote": "ate what was on its neck",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שקפצה ואכלה על צוארה"
+   },
+   "problem": "The English reads as if the animal ate something lying on its own neck. The jump is onto the other animal (or up to the basket), where it ate; \"its\" needs a clarification.",
+   "fix": "that it jumped and ate on its neck [the neck of the other animal]",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-020a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that does not fit the Hebrew",
+   "quote": "If an animal was",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-020a-l15",
+    "quote": "מתגלגל מהו"
+   },
+   "problem": "The added subject says the animal was rolling. The Gemara and Rashi speak of the sheaf that rolled. The rest of the same segment makes this clear, so the effect is small.",
+   "fix": "If the food was rolling, what is the halakha?",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-020a-l24a].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "but if he ate them in the public domain",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-020a-l24a",
+    "quote": "אכלה כסות"
+   },
+   "problem": "The one that eats is the animal; \"he\" reads as a person.",
+   "fix": "but if it ate them in the public domain"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 635,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Tosefta references and other outside citations in the shown English, since no outside source may be opened",
+  "The Hebrew letters against a printed Vilna page"
+ ]
+}

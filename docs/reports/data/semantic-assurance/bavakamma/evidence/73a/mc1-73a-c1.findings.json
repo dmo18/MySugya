@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-73a-c1",
+ "daf": "73a",
+ "pageReading": "Lines 1-8: the amud opens inside the second version of Rava's reason, the loss of purchasers. The difference between the versions: two against one witness and two against the other, or disqualification for robbery, where there is no novelty but there is a loss. Rabbi Yirmeya of Difti reports that Rav Pappa acted like Rava; Rav Ashi says the halakha is like Abaye; the Gemara states it is like Abaye in ya'al kegam (Rashi: conspiring witness is one of these). Lines 8-21: from the Mishnah (two witnesses to theft and to slaughter or sale, found conspiring, pay everything) the Gemara objects to retroactive disqualification: if exposed on the theft, they were unfit when they testified on the slaughter. Answer: exposed on the slaughter first; rejected, since later exposure on the theft shows the same. Conclusion: they testified at once and were exposed (Rashi: exposed on the slaughter first). Lines 21-27: is it a dispute of tannaim? Baraita: exposed on the theft, all is void; exposed on the slaughter, he pays double and they pay three. Rabbi Yosei: that is with two testimonies, but with one, partly void is wholly void. Lines 28-38: two testimonies cannot mean two groups, for then one group speaking at separate times would lose the theft testimony too, and from where would that come? So it means one group, one matter after the other, and one testimony means at once. Lines 38-45: they assumed all agree that within the time of speech is like speech, so the Rabbis hold from now on and Rabbi Yosei holds retroactively. Lines 45-48: the Gemara rejects this: then all would hold retroactively; they dispute whether within the time of speech is like speech. The Rabbis' view is cut off at the foot of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "והלכתא כוותיה דאביי"
+   },
+   "problem": "The page names no Rambam. It ends this unit with the Gemara's own statement that the halakha is like Abaye in ya'al kegam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (a general rule added)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "ליכא להך לישנא דאמרת משום פסידא דלקוחות איכא"
+   },
+   "problem": "Nothing in these lines speaks of doubt or of stringency. The lines only say where the two versions of Rava's reason differ.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three witnesses testified",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "גנב על פי שנים"
+   },
+   "problem": "The Mishnah speaks of two witnesses, not three, and of the same two for the slaughter or sale.",
+   "fix": "If two witnesses testified that he stole, and the same two that he slaughtered or sold"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three orders to keep apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "שהעידו על הגניבה וחזרו והעידו על הטביחה והוזמו על הגניבה וחזרו והוזמו על הטביחה"
+   },
+   "problem": "There are two orders on these lines, the order of testimony and the order of exposure, and the sentence itself goes on to list only two.",
+   "fix": "There are two orders to keep apart"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "How can the baraita make the witnesses pay for the slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "תנן גנב על פי שנים וטבח ומכר על פיהם ונמצאו זוממין משלמין את הכל"
+   },
+   "problem": "The source that makes them pay everything is the Mishnah, quoted with tenan and found on 72b, not a baraita. The rest of this topic calls it the Mishnah.",
+   "fix": "How can the Mishnah make the witnesses pay for the slaughter"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "everyone disagrees that words within the time of speech are like one speech",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "וסברוה דכולי עלמא תוך כדי דיבור כדיבור דמי"
+   },
+   "problem": "The Hebrew says they assumed that everyone agrees that it is like one speech.",
+   "fix": "They thought that everyone agrees that words within the time of speech are like one speech."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אמרי אי תוך כדי דיבור כדיבור דמי דכולי עלמא למפרע הוא נפסל"
+   },
+   "problem": "This rejection is introduced by amrei and is the Gemara's own. It speaks about what everyone, Rabbi Yosei included, would hold.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אלא הכא בתוך כדי דיבור כדיבור דמי קא מיפלגי"
+   },
+   "problem": "The lines state no halakha here. They explain what the Rabbis and Rabbi Yosei dispute, and the discussion is cut off at the foot of the amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Rabbi Yosei, that he is disqualified retroactively, and void is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "משלמי על הטביחה: כי הדרי מיתזמי"
+   },
+   "problem": "The English belongs to another line (Rashi 40). This line ends the question why they pay for the slaughter and opens the next comment.",
+   "fix": "do they pay for the slaughter? \"When they are then exposed"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "do they pay for the slaughter? \"When they are then exposed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ר' יוסי למפרע הוא נפסל ובטלה"
+   },
+   "problem": "The English belongs to another line (Rashi 8). This line gives Rabbi Yosei's view that the witness is disqualified retroactively.",
+   "fix": "Rabbi Yosei, that he is disqualified retroactively, and void is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negative dropped",
+   "quote": "their disqualification did begin from that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "הא לא אתחיל פסולייהו מההיא"
+   },
+   "problem": "The Hebrew has lo: their disqualification did not begin from that time. The English says the opposite and undoes the Rabbis' view.",
+   "fix": "their disqualification did not begin from that"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "because of valid testimony",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "להו אגניבה משום פסול עדות"
+   },
+   "problem": "The Hebrew says pesul edut, invalid testimony. The English says the opposite.",
+   "fix": "about the theft because of invalid testimony."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 517,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page. Line 44 of the print has ki where the pointed segment l43 has i before the word for exposed; the packet cannot decide between them and the sense is the same.",
+  "The six topics Sefaria's English lists for ya'al kegam, beyond the conspiring witness that Rashi names here: they are not on this page.",
+  "writeupFieldsChecked counts every stored value in the write-up, ids and line numbers included."
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "86b",
+ "candidateFingerprint": "38d759b0cb50280fbef1151c8151478f0664b9aafa7cb8c8592e76222c314f57",
+ "layerFingerprints": {
+  "writeup": "0dee3302d00d000ed3415e49f9c81d89902f02e4373df4bba1976511d3fb9054",
+  "rashiEn": "ee4584eb57c59a8cc568a7c1d51c43880e708f7904964af9cde48388a4498f7d",
+  "rashiLink": "90c8c8f70ccfa66bd18009409bc25f2ecdc405ea83940ab9da7bb5892d5958f2",
+  "segmentEn": "7225fd2c2f979063a6f3fde516bbfadaf43b547395fb2d9fad4b1a0a948fe7be",
+  "layout": "539c9e6e75d050094c394ab369164ecb820c6bb1b61035cff5a5e2fee80f4449",
+  "rashiHe": "827581b0992b63c746b452db4a4bf6b02ec50435afc6054498678e0278790dee"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-86b-c1",
+   "contextId": "a83f376a7fda9f6f9",
+   "role": "confirmation",
+   "candidateFingerprint": "38d759b0cb50280fbef1151c8151478f0664b9aafa7cb8c8592e76222c314f57",
+   "reviewerModel": "opus",
+   "agentId": "a83f376a7fda9f6f9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "78e4e0609ce79028cb7bbdfbf145654ff6637229ba4d9cffb6a94c6b5aba6dd4",
+    "handback": "e09ca98eeaf46846e9bb8cc548826ba241410ca1c7c01fe84b77fe06a444ef1e",
+    "key": "883f7c57a63ebc33fd7735245e88a77b07f70f8ee1aa7baeadd522f8b677878e"
+   }
+  },
+  {
+   "reviewId": "mc1-86b-c2",
+   "contextId": "a4a53c3c64eb94654",
+   "role": "confirmation",
+   "candidateFingerprint": "38d759b0cb50280fbef1151c8151478f0664b9aafa7cb8c8592e76222c314f57",
+   "reviewerModel": "sonnet",
+   "agentId": "a4a53c3c64eb94654",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "f04a0a51937d472a0b43c82b0cf2bc6cdca9a399ecfa33790c781e7add1f7a93",
+    "handback": "2b97543b3b0d6c227cca181bcf642bf054f59a2f815ae65ca297f9977b4a6758",
+    "key": "8ec5ea3eb68637c2792d3359acb42a4cd54b4e8cb12250fb7bf16b74a3432f36"
+   }
+  },
+  {
+   "reviewId": "mc1-86b-l1",
+   "contextId": "a2e73b19ed8457df5",
+   "role": "ledger",
+   "candidateFingerprint": "38d759b0cb50280fbef1151c8151478f0664b9aafa7cb8c8592e76222c314f57",
+   "reviewerModel": "opus",
+   "agentId": "a2e73b19ed8457df5",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "597db93e407966bf24436b3ef3f073de3b6c9e4c9068aa87aa950b44e717241e",
+    "handback": "7c14155d7cd5f606a9e19ec91c8227dd578703a53301a21ca10a2f6334f6ac88"
+   },
+   "ledgerEntries": 306,
+   "ledgerClaims": 459,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "3b9c3be440df934e4f6d09b0d0987997314844ac0d657117c881712882cf9107",
+ "independentRulingsSha256": "03ee8b1aafad88b782e6814b3e5046f4b1c5b5459254d65267dd61555104b6ed",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 0
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "The printed Hebrew was compared with scans of the Vilna page before measuring; no difference was found that needs a correction. One scan copy was used.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+ ]
+}

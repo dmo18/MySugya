@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-98a-c1",
+ "daf": "98a",
+ "pageReading": "Lines 1-4: the amud opens inside Rav Ashi's statement from 97b: if the fall in price is due to the market, nothing is deducted. Objection: the coin still gained as metal (Rashi: interest). Rather, follow the act of Rav Pappa and Rav Huna son of Rav Yehoshua with the coins of Agardemis: up to ten for eight (Rashi: eight of the second coin equal ten of the first, and he gave eight).\nLines 4-15: Rabbah: one who throws another's coin into the Great Sea is exempt, for it is resting before the owner. Only in clear water, and only when he knocked it; if he took it in his hand it is robbery and he must return it. Rava objects from the teaching that tithe is not redeemed onto money not in one's possession, including a purse that fell into the sea (Rashi: so it counts as lost). Rabbah: tithe is different, for the verse requires the money in your hand.\nLines 15-24: Rabbah: one who rubs out another's coin is exempt, for he did nothing; only with a hammer, but a file diminishes it. Rava objects from the slave freed for a blow on the eye or ear, but not opposite them. Answer: Rabbah follows his own view that one who deafens his father is put to death, since deafening involves a wound, a drop of blood.\nLines 24-34: Rabbah: one who slits the ear of another's cow is exempt; it stands as it stood, and not all oxen are for the altar. Rava objects from work with the water or heifer of purification, exempt in human law and liable in the law of Heaven: only damage that is not evident is exempt. Answer: slitting is exempt too, and the teaching stresses that even work is liable in the law of Heaven.\nLines 34-37: Rabbah: one who burns another's document is exempt, for he says \"I burned your paper\". Rami bar Chama challenges: what are the circumstances? Cut off, with the catchword on line 37.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "nine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "עד י' בתמניא"
+   },
+   "problem": "The Gemara counts up to ten for eight, and Rashi (entries 6 and 7) says eight of the second coin matched ten of the first and he gave him eight. The topic says nine throughout, against the summary, the source notes, the bottom line and the shown English.",
+   "fix": "Write \"eight\" for \"nine\" in every listed field: up to ten for eight; eight of the second coin equal ten of the first; he gave him eight."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אלא כי הא דרב פפא ורב"
+   },
+   "problem": "The lines only point to an act of Rav Pappa and Rav Huna son of Rav Yehoshua. No line states that the halacha follows it, so the write-up adds a ruling formula of its own.",
+   "fix": "Remove \"The halacha follows this conclusion:\"; name it only as the act of Rav Pappa and Rav Huna son of Rav Yehoshua, or leave the field empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר רבה שאני לענין מעשר"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, mentions the Rambam or a later ruling. The topic ends with the answer about tithe.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the objection: this shows that money in the Great Sea is considered lost.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אלמא אבוד חשיב ליה בים הגדול"
+   },
+   "problem": "The Gemara quotes only the teaching. The inference that the money is considered lost is spelled out by Rashi, not by the Gemara.",
+   "fix": "Rashi explains the objection: this shows that money in the Great Sea is considered lost."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "one who rubs out another person's coin is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "השף מטבע של חבירו פטור"
+   },
+   "problem": "Rabbah says he is exempt. The next sentence, that he did not do anything, only fits an exemption.",
+   "fix": "one who rubs out another person's coin is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava, citing a teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ואמר רבה השף מטבע של חבירו פטור"
+   },
+   "problem": "This is a statement of Rabbah himself. Rava is the one who objects to it in line 18, and no teaching is cited here.",
+   "fix": "Rabbah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "מתקיף לה רמי בר חמא היכי דמי"
+   },
+   "problem": "The challenge is spoken by Rami bar Chama against Rabbah, as the step text itself says.",
+   "fix": "Rami bar Chama"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and deafened him\" - this shows that even though he did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ידו וניתזה לים הואיל וצלולים הן"
+   },
+   "problem": "The English belongs to another comment (entry 33, about the ear). This line says the coin flew from under his hand into the sea, and that the water is clear.",
+   "fix": "his hand and it flew into the sea. Since [the waters] are clear"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "his hand and it flew into the sea. Since [the waters] are clear",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "וחרשו. אלמא אף על גב דלא"
+   },
+   "problem": "The English belongs to entry 13, about the coin. This line quotes \"and deafened him\" and begins the inference that although he did not remove anything it counts as actual damage.",
+   "fix": "and deafened him\" - this shows that even though he did not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling, P7",
+   "quote": "for indirect damage one is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "וגרמא בנזקין פטור"
+   },
+   "problem": "Rashi says one is exempt for indirect damage. The English says the opposite, and contradicts Rashi entry 32 and step 2 of this topic.",
+   "fix": "and for indirect damage one is exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "One may redeem",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "אין מחללין. אלמא"
+   },
+   "problem": "The Hebrew says one may not redeem. The negative is missing, so the proof that the money is considered lost no longer follows.",
+   "fix": "\"One may not redeem\" - this shows"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 480,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Old French words in Rashi (entries 26, 27, 29, 42) were not checked against an outside dictionary.",
+  "The Tosefta references in the shown English cannot be checked from the packet.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

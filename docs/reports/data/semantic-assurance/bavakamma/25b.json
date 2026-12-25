@@ -1,0 +1,106 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "25b",
+ "candidateFingerprint": "e12d8ca479f127fddff26d4e52e5ce9599c595824f8492e42a55bb7c5d9d9cde",
+ "layerFingerprints": {
+  "writeup": "52527821c42bca2054c2bdc041075dec68760975e87825a0224b34bdefede211",
+  "rashiEn": "b4ccccd7afb51d277919f218c1b33a9d92f348ffe105f35c8af181c9a22f593d",
+  "rashiLink": "540314060c3628c48ce2d8ee0883680a763178694e94766012526345318dd653",
+  "segmentEn": "99a94c9c1c765698a5b40038c56869674d49853a5a819b5a0a55788a45acce20",
+  "layout": "a1c4440a3a7920538a44c45e29b5a2d0f7179f267ef49247845c5f2dd2a2f566",
+  "rashiHe": "f1c1aa9e7be0db9a6f5ef1333035762564124676c123592cdd388aa526742015"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-25b-c1",
+   "contextId": "a36b05a0aa3995748",
+   "role": "confirmation",
+   "candidateFingerprint": "e12d8ca479f127fddff26d4e52e5ce9599c595824f8492e42a55bb7c5d9d9cde",
+   "reviewerModel": "opus",
+   "agentId": "a36b05a0aa3995748",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "854c8417e279338b53c8ddc18b77fd4f1a10a4229d57a219548ae7476462fec4",
+    "handback": "baba5b59bce643d399edc1d3eecb2f6d48ff42b1c1d01434c02fcfbd51379b94",
+    "key": "2b268093baf7a27c4269651d67ff791e0ea5fd4999e5404394553fc79b43830e"
+   }
+  },
+  {
+   "reviewId": "mc1-25b-c2",
+   "contextId": "a6b8e7b6afe80e1d7",
+   "role": "confirmation",
+   "candidateFingerprint": "e12d8ca479f127fddff26d4e52e5ce9599c595824f8492e42a55bb7c5d9d9cde",
+   "reviewerModel": "sonnet",
+   "agentId": "a6b8e7b6afe80e1d7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "7100716d36b1a111268f978233814acbf9e14cd2e640560b33500391cee7f9f7",
+    "handback": "83ee02656f9fd20799f75e00fa10986cea57511be3a8766aa982a0546431ca56",
+    "key": "8cdd62f5960175369aef0963b01daeef4772f6e47fae74818e99259013ae7ef7"
+   }
+  },
+  {
+   "reviewId": "mc1-25b-l1",
+   "contextId": "ab7bd28d0544a5912",
+   "role": "ledger",
+   "candidateFingerprint": "e12d8ca479f127fddff26d4e52e5ce9599c595824f8492e42a55bb7c5d9d9cde",
+   "reviewerModel": "opus",
+   "agentId": "ab7bd28d0544a5912",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "3f6009d4b04b24e151c013eb4912f97814aeaac76d39d184215d14be745b3abd",
+    "handback": "4d35288291d2723e390b70ed98631b235a7507fa9823ac50c1549ca57522a2fc"
+   },
+   "ledgerEntries": 290,
+   "ledgerClaims": 410,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "d0345a2a81f5a94ebfcebae0ae0d76144ad21139388f65910004820d6ee600a2",
+ "independentRulingsSha256": "bf45adc3ff88cc1fbeae568185f47ae1a71e79fcacc067ce7f8e00fd6d573311",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this page.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Printed Gemara line 47 reads 'eino din' in the scan and 'einan din' in our page view. The study text is right; logged as spelling and left."
+ ]
+}

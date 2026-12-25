@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-25a-c1",
+ "daf": "25a",
+ "pageReading": "Lines 1-5: Rabbi Tarfon (continued from 24b) derives goring from walking, not from goring: lenient on eating and walking in public yet strict on goring, so where eating and walking are strict, goring should be too. Lines 5-7: the Sages answer dayo, half damage in both places; Rashi: without goring in public there is no kal vachomer. Lines 7-12: Gemara asks how Rabbi Tarfon can reject dayo, which a baraita learns from Miriam (seven, fourteen, dayo). Lines 12-18: Gemara answers that he rejects it only where it undoes the kal vachomer; the seven days of the Divine Presence are not written, but half damage is. Lines 18-23: the Sages say the seven are written in tisager; Rabbi Tarfon uses that for dayo itself; the Sages cite vatisager Miriam; Rabbi Tarfon uses that to apply dayo generally, not only for the honor of Moses. Lines 23-30: Rav Pappa to Abaye: a Tanna ignores dayo even where the kal vachomer survives, learning touch and carrying for semen of a zav from spittle. Lines 30-34: he argues that touch does need the kal vachomer because of mikreh layla. Line 34: unnamed reply, the verse does not say 'and not something else'. Lines 34-42: which Tanna says semen of a zav makes impure by carrying? Not Rabbi Eliezer (touch only), not Rabbi Yehoshua (only because of drops of ziva). Line 42: rather the Tanna of a Mishnah, 'above them', cut off. Line 43: catchword. Rashi: 'them' are three main sources: crawling creature, semen, one impure from a corpse.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "ור\"ט ההוא דאפי' בעלמא"
+   },
+   "problem": "Nothing on the amud mentions the Rambam or a later ruling. The topic ends with Rabbi Tarfon's reading of the second verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For Rabbi Tarfon, \"it is enough\" may limit what a kal vachomer teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "כי לית ליה דיו היכא דמפריך ק\"ו"
+   },
+   "problem": "The Gemara only explains Rabbi Tarfon's view in an undecided dispute with the Sages. No line says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Tarfon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "התם שבעה דשכינה לא כתיבי"
+   },
+   "problem": "These lines are the Gemara's own Aramaic explanation of Rabbi Tarfon's view, the same voice as the step before and the step after, not a statement by Rabbi Tarfon.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states why \"it is enough\" applies even when he learns from walking",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דסוף סוף אי לאו קרן ברה\"ר לא משתכחת צד ק\"ו"
+   },
+   "problem": "This reason is Rashi's comment on the Mishnah. The Gemara does not say it, and step 3 and the learning blocker of the same topic credit Rashi.",
+   "fix": "Rashi explains why \"it is enough\" applies even when he learns from walking"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is learned from the extra verse.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ומייתורא דקרא גמרינן ליה"
+   },
+   "problem": "That it is learned from the extra words of the verse is Rashi's statement, not the Gemara's.",
+   "fix": "Rashi explains that this is learned from the extra words of the verse."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the semen of a zav makes pure by touch",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "שכבת זרע של זב מטמא במגע"
+   },
+   "problem": "The Hebrew says that it makes impure by touch.",
+   "fix": "the semen of a zav makes impure by touch"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four main sources of impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "משלשה אבות הטומאות"
+   },
+   "problem": "Rashi says three main sources, and the sentence itself lists three.",
+   "fix": "three main sources of impurity"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "the kal vachomer has taught us anything",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לא אגמרינן ק\"ו מידי"
+   },
+   "problem": "The negative is missing, so the line says the opposite of Rashi: the kal vachomer would have taught us nothing.",
+   "fix": "at half the damage, the kal vachomer has not taught us anything."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "makes pure by touch and by carrying",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "מטמא במגע ובמשא"
+   },
+   "problem": "The Hebrew says that the drop makes impure.",
+   "fix": "makes impure by touch and by carrying"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "a dead crawling creature, semen and a person made impure by a dead body,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "שיהא טמא בזב: וקמייתי לה בין"
+   },
+   "problem": "This is the English of line 48. Line 37 ends the comment on the kal vachomer and opens \"and he brings it both\".",
+   "fix": "that it be impure from a zav? \"And he brings it both"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that it be impure from a zav? \"And he brings it both",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "דשרץ ושכבת זרע וטמא מת"
+   },
+   "problem": "This is the English of line 37. Line 48 lists the three main sources of impurity.",
+   "fix": "a dead crawling creature, semen and a person made impure by a dead body,"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-025a-l34b].en"
+   ],
+   "severity": "S2",
+   "rule": "P19, layer of a quotation",
+   "quote": "As we learned</b> in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-025a-l34b",
+    "quote": "דִּתְנַן:\nשִׁכְבַת זֶרַע שֶׁל זָב"
+   },
+   "problem": "The Hebrew opens this quotation with ditnan, the formula for a Mishnah, and the added gloss calls it a baraita. The page alone cannot settle it, so P19 sends the line to the outside check.",
+   "fix": "As we learned in a mishna (if the outside check finds the passage in the Mishnah)",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-025a-l34a].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, added speaker in a gloss",
+   "quote": "Abaye responded: In the verse",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-025a-l34a",
+    "quote": "מִידֵּי ״וְלֹא דָּבָר אַחֵר״ כְּתִיב"
+   },
+   "problem": "The Hebrew names no speaker for this reply. The unbolded gloss names Abaye, while the write-up beside it says the speaker is not named. Since Rav Pappa was speaking to Abaye, the gloss is a possible inference.",
+   "fix": "The reply is: In the verse",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 489,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Whether the passage of Rabbi Eliezer and Rabbi Yehoshua (lines 36 to 40) stands in the Mishnah or only in a baraita: needs an outside check (P19).",
+  "Lines 32 to 34, what keryo gorem lo says is caused: the shown English takes it as an occurrence causing the emission, the write-up as the emission causing his state. Neither the Gemara nor Rashi on this page settles it.",
+  "The continuation of the cut-off Mishnah, except as seen in the context lines.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

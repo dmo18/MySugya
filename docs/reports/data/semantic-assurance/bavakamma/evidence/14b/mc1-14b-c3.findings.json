@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-14b-c3",
+ "daf": "14b",
+ "pageReading": "Line 1: Rav Nachman bar Yitzchak's answer, begun on 14a, ends: three principles in four places (Rashi: three rulings, but a fourth place, a shared courtyard set aside for one partner for produce and for both for oxen).\nLines 1-4: Mishnah: appraisal of money, worth money, before a court, by witnesses who are free and members of the covenant; women are included; both parties are in the payment.\nLines 4-9: Rav Yehuda: the appraisal is only in money. The Mishnah teaches what the baraita of cow and cloak teaches: no swap of one for the other, but an appraisal in money.\nLines 9-20: A baraita: worth money teaches that the court deals only with property that has achrayut, but if the damaged party seized movables first the court collects from them. How is it implied? Rabbah bar Ulla: worth any money, not subject to ona'ah; the Gemara objects from slaves and documents. Rabbah bar Ulla again: acquired with money; the Gemara objects from the same two. Rav Ashi: worth money and not money, and all these are money.\nLines 20-29: Rav Yehuda bar Chinnana raises a contradiction before Rav Huna son of Rav Yehoshua from the baraita on yashiv, even bran. Answer: orphans. Challenge from the latter clause. Answer: as Rava said in the name of Rav Nachman, he seized it in the lifetime (Rashi: of their father).\nLines 29-32: Before a court excludes one who sells his property and then goes to court. Objection in astonishment from a borrower who sold. Rather, it excludes a court of laymen.\nLines 33-38: By witnesses excludes one who admits to a fine before witnesses come, who is exempt. That fits one view; for the view that he is liable, the latter clause was needed. The answer is cut off; line 38 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three different counts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שלשה כללות בארבע מקומות"
+   },
+   "problem": "The sentence compares two counts, the principles and the places. Calling them three different counts is false and contradicts itself.",
+   "fix": "The number of principles and the number of places are two different counts: here there are three principles in four places."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אלא שמין אותה בדמים"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this amud mentions the Rambam or later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אין אומרים תצא פרה בטלית"
+   },
+   "problem": "The lines give a baraita's ruling. They do not say that the halacha follows it, so the ruling must be named as the baraita's.",
+   "fix": "The baraita rules that when a cow damages a cloak or a cloak damages a cow, one is not handed over for the other. The damage is appraised in money."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "what the baraita accepts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "אין אומרין תצא פרה בטלית"
+   },
+   "problem": "Taking the cow for the cloak without appraisal is what the baraita rejects (we do not say). The text says the baraita accepts it.",
+   "fix": "Rashi explains what the baraita rejects: that the owner of the cloak would take the cow with no appraisal, whether it is worth less or more."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah bar Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "עבדים ושטרות נמי נקנין בכסף"
+   },
+   "problem": "This is the Gemara's objection to Rabbah bar Ulla's second suggestion, not his own statement. The parallel objection in step 6 is rightly given to the Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[12].speaker",
+    "sugyot[2].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "כדאמר רבא אמר רב נחמן"
+   },
+   "problem": "The names are reversed. The Hebrew has Rava speaking in the name of Rav Nachman, and Rashi 51 quotes it the same way. The source note that names only Rav Nachman should be brought into line.",
+   "fix": "Speaker: Gemara, citing Rava in the name of Rav Nachman. Text: It is as Rava said in the name of Rav Nachman: that he seized it during the lifetime."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Gemara, quoting the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "בפני ב\"ד ועל פי עדים"
+   },
+   "problem": "The words \"before a court\" are quoted from the Mishnah on line 2, not from a baraita. The step's own text says they are the Mishnah's words.",
+   "fix": "Gemara, quoting the Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "obligated from everything",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ברשות המזיק פטור מכל"
+   },
+   "problem": "The Hebrew says exempt from everything in the domain of the one who did the damage. The English says the opposite.",
+   "fix": "liable for everything; in the domain of the one who did the damage, exempt from everything; in the courtyard of partners, liable for half the damage for keren [damage by goring]"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "that they are acquired with money was not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "דקאמרת דאין להן אונאה שאפילו"
+   },
+   "problem": "This English belongs to Rashi line 40. Line 29 says: that you said, that they are not subject to ona'ah, that even if.",
+   "fix": "that you said? That they are not subject to ona'ah: that even if"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "That they are not subject to ona'ah: that even if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "שטרות דנקנות בכסף לא"
+   },
+   "problem": "This English belongs to Rashi line 29. Line 40 says that where documents are acquired with money was not explained.",
+   "fix": "14). \"Documents\" - that they are acquired with money was not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation, P7",
+   "quote": "are subject to ona'ah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "והקרקעות אין להן אונאה"
+   },
+   "problem": "The Hebrew says slaves, documents and land are not subject to ona'ah. The English drops the negative and says the opposite.",
+   "fix": "and land are not subject to ona'ah, even if one bought them"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 598,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Verse and tractate references (Exodus 21:34, Ketubot 84a, Kiddushin 26 and 14, Bava Metzia 56, Bava Kamma 75) were compared only with Rashi's own references and general knowledge, not looked up.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

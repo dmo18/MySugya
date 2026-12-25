@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-107a-c1",
+ "daf": "107a",
+ "pageReading": "Lines 1-2: continuing Rabbi Chiya bar Yosef from the foot of 106b: passages are mixed here, and 'ki hu zeh' is written about a loan. Rashi: the verse stands in the deposit passage but belongs with 'im kesef talveh'. Line 2: the Gemara asks what is different about a loan. Lines 3-6: as Rabbah said: why did the Torah require an oath of one who admits part? A person is presumed not to be brazen toward his creditor; he would like to deny all, and did not because one is not so brazen. Rashi: the creditor does him a favor, so one who denies everything is exempt from an oath. Lines 7-10: still Rabbah: he would like to admit all, and denied part so as to put the creditor off until he has money; therefore the Torah placed an oath on him so that he will admit all. Lines 10-11: this can be said of a loan, but with a deposit he is brazen. Rashi: there is no favor there, so even one who denied everything has an oath. Lines 11-12: Rami bar Chama taught: four guardians... cut off, with the catchword 'tzerichin' at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "that the truth is with him, he would not have been able to deny",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "פסוק שהוא מפרשה אחרת נתערב בזו"
+   },
+   "problem": "The Hebrew is Rashi's opening comment on eiruv parashiyot. The English shown translates line 8, not this line.",
+   "fix": "\"A mixing of passages\" - a verse that is from another passage was mixed into this one, which is not"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "\"A mixing of passages\" - a verse that is from another passage was mixed into this one, which is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "קושטא בהדיה לא הוה מצי למכפר"
+   },
+   "problem": "The Hebrew says that were the truth not with him he could not have denied. The English shown translates line 1.",
+   "fix": "that the truth is with him, he would not have been able to deny"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term / P7",
+   "quote": "he is liable from an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "דכפר הכל פטור משבועה"
+   },
+   "problem": "Rashi says one who denies everything (about a loan) is exempt from an oath. The English says liable.",
+   "fix": "he denied everything, he is exempt from an oath, for if it were not"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning / P7",
+   "quote": "that a person does act brazenly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דאין אדם מעיז"
+   },
+   "problem": "The negative is dropped. Rashi gives as the reason that a person does not act brazenly.",
+   "fix": "that a person does not act brazenly. \"But with a deposit\" - for there is no"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אישתמיט לי מיהא השתא אדהוו לי זוזי ופרענא"
+   },
+   "problem": "The page reports only the borrower's private reasoning. Nothing on the page speaks of later generations or an accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbah says three things about the same person",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "ובכולי בעי דלודי ליה"
+   },
+   "problem": "Rabbah says two such things: he would like to deny all of it, and he would like to admit all of it. The field itself lists only a first and a second.",
+   "fix": "Rabbah says two things about the same person that sound opposite"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The borrower's three wishes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "ובכולי בעי דלודי ליה"
+   },
+   "problem": "There are two wishes, to deny all and to admit all, and the item itself lists only two.",
+   "fix": "The borrower's two wishes: to deny the whole debt, and to admit the whole debt"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "why do we uproot the Mishnah from its place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דעקרינן לקרא מדוכתיה"
+   },
+   "problem": "Rashi speaks of uprooting the verse (kra), not a Mishnah. No Mishnah is involved here.",
+   "fix": "why do we uproot the verse from its place and apply it to a loan?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "therefore one who denied everything is obligated from an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "דכפר הכל פטור משבועה"
+   },
+   "problem": "Rashi says that one who denied everything is exempt from an oath. The step says the opposite.",
+   "fix": "therefore one who denied everything is exempt from an oath"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Chiya bar Yosef (continued from 106b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "כדרבה דאמר רבה מפני מה אמרה תורה"
+   },
+   "problem": "Lines 7 to 9 continue Rabbah's explanation that began on line 3. No new speaker is introduced, and steps 4 and 6 on either side are Rabbah's.",
+   "fix": "Rabbah"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that with a deposit there is no favor.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אבל בפקדון. דאין כאן טובה"
+   },
+   "problem": "The Gemara says only that with a deposit one does act brazenly. That there is no favor is Rashi's explanation, as step 7 and the second quiz answer say.",
+   "fix": "Rashi explains that with a deposit there is no favor."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "וגבי מלוה הוא דאיכא למימר הכי"
+   },
+   "problem": "The page gives an explanation of a verse and of the Torah's reason for an oath, inside a dispute. It states no halachic decision, so this ruling is added by the write-up.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 81,
+  "rashiLinesChecked": 14,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Whether the Rami bar Chama teaching (tani) is a baraita, as the shown English glosses it: the page alone does not decide it.",
+  "The Hebrew letters against a scan of the printed page."
+ ]
+}

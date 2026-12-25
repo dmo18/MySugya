@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-28b-c1",
+ "daf": "28b",
+ "pageReading": "Lines 1 to 8: continuing from 28a, Rav: if the person himself was injured the owner is exempt, for the ground injured him. Rav Yehuda reports Shmuel's objection: stone, knife and load are learned from pit, so ox and not person, donkey and not vessels; that is for death, but for injury liable for a person and exempt for vessels. For Rav this holds only where he made them ownerless; otherwise they are his property. Lines 8 to 26: Rav Oshaya objects from a baraita: liable for the animal, exempt for the equipment; the comparison to a stone, knife and load is reworded; therefore one who struck his flask on the stone, liable. First clause hard for Rav, last for Shmuel. The baraita is itself difficult; Rav divides ownerless from not ownerless, Shmuel reads the last clause for Rabbi Yehuda, who makes liable for vessels in a pit. Lines 26 to 33: Rabbi Elazar, version one: liable only if he stumbled on the stone and it scraped the stone; stumbled on the ground, exempt; the Gemara: not like Rabbi Natan. Version two: liable even then; the Gemara: like Rabbi Natan. Lines 33 to 42: Rabbi Yehuda in the Mishnah: with intent, liable. What is intent? Rabba: he intends to lower it below his shoulder. Abaye: so Rabbi Meir makes liable even if it dissolved? Rabba: yes, even with its handle in his hand. The Gemara: he is beyond control and the Torah exempts; if you say only for death and not for damage, a baraita is quoted, Rabbi Meir liable for the damage of jug and camel, and the Sages say, cut off; line 42 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "if the person himself was injured, the owner is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אבל הוא עצמו פטור"
+   },
+   "problem": "The Hebrew says exempt. The field reverses Rav's ruling and contradicts step 1, the core tension and the summary.",
+   "fix": "if the person himself was injured, the owner is exempt, because the ground injured him"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ורב הני מילי היכא דאפקרינהו"
+   },
+   "problem": "Nothing on the amud speaks of later practice, and the Gemara does not decide between Rav and Shmuel here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ורב הני מילי היכא דאפקרינהו"
+   },
+   "problem": "No line of the topic rules like either side. The topic's own resolution says the Gemara does not decide, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רישא פטור וסיפא חייב"
+   },
+   "problem": "The baraita has two clauses, a first that exempts and a last that makes liable, and two explanations, Rav's and Shmuel's. For Rav the clauses speak of two cases, ownerless and not ownerless. The number three is wrong for the clauses, the ways of explaining (\"three ways\") and the cases (\"three different cases\").",
+   "fix": "the two clauses; explained in two ways; two different cases; the baraita's two clauses"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it is the flask that scraped against the stone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "דקרקע גרמה לו"
+   },
+   "problem": "Both explanations, that the vessel scraped against the stone and that the ground caused it, are Rashi's (entries 46 and 47). The Gemara gives neither.",
+   "fix": "Rashi explains that it is the flask that scraped against the stone, and that the exemption is because the ground caused it."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar, second version",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "כמאן כר' נתן"
+   },
+   "problem": "The question whose view this is, and its answer, are the Gemara's comment on Rabbi Elazar's words, as in the parallel step 2 (labelled Gemara) and in the topic's own whats and coreMove.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda explains that he intends to lower the jug below his shoulder",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ה\"ד מתכוין אמר רבה במתכוין להורידה"
+   },
+   "problem": "Rabba and Rabbi Yehuda are exchanged through the whole topic. The words \"if he intends, he is liable\" are Rabbi Yehuda's (line 33). The explanation, and the reply to Abaye about the handle, are Rabba's (lines 34 to 37). The source link notes and the summary have it right.",
+   "fix": "Exchange the names back in every listed field: Rabbi Yehuda says that one who intends is liable; Rabba explains the word and answers Abaye. Speaker of steps 2 and 4: Rabba."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for Shmuel\" - for now it implies that from his ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "בנזק אדם חייב בעל הבור דקרא"
+   },
+   "problem": "This English belongs to Rashi line 40. Line 7 says that for injury to a person the owner of the pit is liable, for as to the verse.",
+   "fix": "for injury to a person the owner of the pit is liable, for as to the verse,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for injury to a person the owner of the pit is liable, for as to the verse,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "לשמואל. דהשתא משמע דמשורו"
+   },
+   "problem": "This English belongs to Rashi line 7. Line 40 says why the last clause is difficult for Shmuel: it now implies that from his ox we learned it.",
+   "fix": "for Shmuel\" - for now it implies that from his ox"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "And vessels are obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "וכלים פטורין"
+   },
+   "problem": "The Hebrew says that vessels are exempt, that is, the owner need not pay for them. Rashi's next line says the owner of the pit is exempt for damage to vessels.",
+   "fix": "\"And vessels are exempt\" - for"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "that it did fall from his hand but dissolved",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "שלא נפלה מידו אלא נימוחה"
+   },
+   "problem": "Rashi says the jug did not fall from his hand but dissolved. The English drops the negative.",
+   "fix": "it dissolved by itself, that it did not fall from his hand but dissolved, and the handle remained in his hand."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 439,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "Rashi's references to 6a, 50b, 53a and 53b: those pages are not in the packet."
+ ]
+}

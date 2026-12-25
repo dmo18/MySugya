@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-75b-c1",
+ "daf": "75b",
+ "pageReading": "Lines 1-9: Rav Ashi's inference from the Mishnah, begun on 75a, ends: only when the theft was by two witnesses, so that he does not obligate himself for the principal, is his own word about the slaughter like one witness, and later witnesses make him liable. When the theft too rests on one witness or on his word, he obligated himself and it is not so. Lines 9-16: his inference from the baraita: the case 'I stole but did not slaughter' is chosen to show he is exempt because he said 'I stole'. If he denied the theft and then admitted the slaughter he is liable, so an admission of slaughter is not an admission. Lines 16-19: the Gemara rejects this: the baraita teaches its own case, exempt although he denied the slaughter, since the Torah spoke of four and five payments, not three and four. Lines 19-23: perhaps a Tannaitic dispute: theft witnesses conspiring, all void; slaughter witnesses conspiring, he pays double and they pay three; Sumakhos: they pay double and he pays three for an ox and two for a ram. Lines 23-26: Sumakhos fits neither clause. Lines 26-33: another case: the thief admits to two witnesses but says not in front of you, has them refuted, and the owner brings other witnesses. Rabbis: the admission of slaughter counts, exempt. Sumakhos: it does not. Lines 33-40: Rav Acha son of Rav Ika: all agree it is no admission; they dispute testimony that cannot be refuted, where the thief himself named two people who then testify. Lines 40-42: objection from the accepted rule, answered: that is when they do not know day or hour, here they support him. Lines 42-43: why do the witnesses pay the double payment, when he owes the principal by his own admission? Rabbi Elazar in the name of Rav begins a corrected wording, cut off at the catchword on line 44.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "where he does obligate himself for the principal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דלא חייב עצמו בקרן"
+   },
+   "problem": "The Hebrew has a negative: he does NOT obligate himself for the principal. The English drops it and reverses the case.",
+   "fix": "where he does not obligate himself for the principal"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "to make him exempt when witnesses come afterwards",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לחייביה כי הדר אתו סהדי"
+   },
+   "problem": "The Hebrew says the comparison to one witness is to make him liable when witnesses come afterwards, not exempt.",
+   "fix": "to make him liable when witnesses come afterwards"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "the slaughter, and it is an admission. And even though [he] brought,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "דגנב לאו הודאה היא דהא מחמת"
+   },
+   "problem": "The English belongs to another line (entry 31). This line says that the admission that he stole is NOT an admission, because of these witnesses.",
+   "fix": "that he stole is not an admission, for it is because of"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "that he stole is not an admission, for it is because of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "אטביחה והודאה היא ואע\"ג דאייתי"
+   },
+   "problem": "The English belongs to another line (entry 22). This line says that he admitted the slaughter, and it IS an admission, even though the owner brought witnesses.",
+   "fix": "the slaughter, and it is an admission. And even though [he] brought,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "witnesses came that he slaughtered and sold, he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ובאו עדים שטבח ומכר פטור"
+   },
+   "problem": "The Hebrew says he is exempt. The step says the opposite, and contradicts its own source note and the rest of the topic.",
+   "fix": "witnesses came that he slaughtered and sold, he is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi (continued from 75a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמרי לא היא גופה קמ\"ל"
+   },
+   "problem": "The reason is part of the Gemara's rejection of Rav Ashi's inference, which opens with 'they say: no'. It is not Rav Ashi's statement.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "either clause of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לימא כתנאי היו שנים מעידין שגנב"
+   },
+   "problem": "The two clauses are those of the Tannaitic source quoted here, which the topic itself and the shown English call a baraita. The Mishnah is not what is being analyzed, and the screen contradicts itself.",
+   "fix": "either clause of the baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הודאה דטביחה הודאה היא ופטור"
+   },
+   "problem": "The page only gives the Rabbis' position in a dispute. Nothing on it says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: In this case both sides treat the theft as admitted because of the witnesses.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ובהודאת טביחה קמיפלגי"
+   },
+   "problem": "The lines give an undecided dispute between the Rabbis and Sumakhos, and state no halacha. A ruling is invented, by relabelling the takeaway.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אלא בפני פלוני ופלוני"
+   },
+   "problem": "The thief names two people, so-and-so and so-and-so, not three. The first witnesses are also not given as three.",
+   "fix": "two (those two then come; the two people whom the thief named; the two witnesses; the first two witnesses but in front of two other people)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three kinds of testimony",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אבל הכא סיועי הוא דקא מסייעי ליה"
+   },
+   "problem": "The Gemara separates two cases: witnesses who do not know the day or hour, and the case here. The sentence itself lists only two.",
+   "fix": "The Gemara separates two kinds of testimony"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The Gemara separates two kinds of testimony",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "הני מילי היכא דלא ידעי באיזה יום באיזה שעה"
+   },
+   "problem": "The Gemara's answer defends Sumakhos within an explanation of a dispute. No halacha is stated as following it, and the last question is cut off on this amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-075b-l40].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss reverses who supports whom, P10",
+   "quote": "the thief is <b>supporting</b> their testimony",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-075b-l40",
+    "quote": "סַיּוֹעֵי הוּא דְּקָא מְסַיְּיעִי לֵיהּ"
+   },
+   "problem": "The verb is plural and its object is singular: they (the witnesses) are supporting him (the thief). The English makes the thief the one who supports the witnesses. The write-up's 'they are supporting him' follows the Hebrew.",
+   "fix": "But here they, the witnesses, are supporting him, as they confirm what the thief said",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-075b-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 imprecise gloss",
+   "quote": "as such an admission does not obligate the perpetrator to pay a fine",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-075b-l13",
+    "quote": "דְּלֹא חִיֵּיב עַצְמוֹ בְּקֶרֶן"
+   },
+   "problem": "The point in the Hebrew is that his words did not obligate him for the principal. An admission never obligates one to pay a fine, so naming the fine blurs the reason.",
+   "fix": "as such an admission does not obligate the perpetrator to pay the principal",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 486,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Whether the source quoted from line 19 is a Mishnah or a baraita in outside texts: the page has no opening formula, so it was judged by the page and the topic's own labels.",
+  "Later halachic practice, which is not on the page."
+ ]
+}

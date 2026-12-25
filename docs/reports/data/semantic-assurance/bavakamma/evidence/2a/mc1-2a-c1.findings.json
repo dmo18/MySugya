@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-2a-c1",
+ "daf": "2a",
+ "pageReading": "Lines 1-9, Mishnah: four primary categories of damage: ox, pit, mav'eh, fire (1-2). The ox is not like the mav'eh nor the mav'eh like the ox (3-4). These two, which have a spirit of life, are not like the fire, which has none (4-5). These (Rashi: all three) whose way is to go and do damage are not like the pit, whose way is not to go (5-7). Common feature: their way is to do damage, guarding them is on you, and the one responsible pays with the best of the land (7-9). Rashi: the primary ones are those written in the Torah; each had to be written because one could not be derived from the other; the ox is paired with the mav'eh first because with the pit the Mishnah could not have gone on to say 'which have a spirit of life'.\nLines 10-24, Gemara: 'primary' implies subcategories; are they like the primary ones or not (10-11)? Shabbat: forty less one primary labors, again implying subcategories (12-13), and there they are alike for sin offering and for stoning (14-16; Rashi: unintentional and intentional). What is the difference (16-17)? Two primary labors together, or two subcategories together, bring liability for each; a primary labor with its own subcategory brings only one (17-20). For Rabbi Eliezer, who makes him liable for the subcategory beside its primary labor, why the two names (20-22)? What was important in the Tabernacle is called primary, what was not is a subcategory (22-23). Impurity: the Mishnah's list opens with the creeping animal and semen (23) and is cut off at the catchword (24). The question about damages stays open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Those three have a spirit of life, and fire has none.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ולא זה וזה שיש בהן רוח חיים כהרי האש"
+   },
+   "problem": "The Mishnah says 'this one and that one', the two just named (ox and mav'eh), have a spirit of life. Calling them three counts the pit too, and Rashi (entry 12) says a pit has no spirit of life.",
+   "fix": "Those two have a spirit of life, and fire has none."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Neither of these three, which have a spirit of life",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ולא זה וזה שיש בהן רוח חיים כהרי האש"
+   },
+   "problem": "Only two, the ox and the mav'eh, are said to have a spirit of life. The pit has none (Rashi entry 12).",
+   "fix": "Neither of these two, which have a spirit of life, is like the fire, which has no spirit of life."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this refers to the three of them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אלו שלשתן דרכן לילך"
+   },
+   "problem": "The explanation that all three are meant is Rashi's comment on the Mishnah. The Gemara on this amud does not say it.",
+   "fix": "Rashi explains that this refers to the three of them."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "גבי טומאות תנן אבות הטומאות השרץ והשכבת זרע וטמא"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or any later ruling. The topic ends in the middle of a quotation, so there is also no view to rule by.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "תולדותיהן כיוצא בהן או לאו כיוצא בהן"
+   },
+   "problem": "The page says nothing about practice in later generations, and the question about damages is left open here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: On Shabbat a subcategory is like its primary labor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "תולדותיהן כיוצא בהן או לאו כיוצא בהן"
+   },
+   "problem": "The topic is an analysis whose question is still open on this amud, as its own resolution says. No line states a halachic ruling, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the sin offering is for an unintentional act and the stoning is for an intentional one.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "חטאת בשוגג סקילה במזיד"
+   },
+   "problem": "The split between unintentional and intentional is Rashi's. The Gemara only says sin offering for both and stoning for both.",
+   "fix": "Rashi explains that the sin offering is for an unintentional act and the stoning is for an intentional one."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "how many times is he exempt?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "ואילו עביד אב ותולדה דידיה לא מחייב אלא חדא"
+   },
+   "problem": "The Gemara says he is liable only once. The question asks how many times he is exempt, so the answer 'Once' becomes false.",
+   "fix": "In the Gemara's first answer, how many times is he liable?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for an unintentional act: \"Stoning\" - for an intentional act: \"If he did",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לא הרי שור כהרי המבעה כלומר"
+   },
+   "problem": "This line quotes the Mishnah's 'the ox is not like the mav'eh' and begins its explanation. The English belongs to entry 24.",
+   "fix": "\"The ox is not like the mav'eh\" - that is to say,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"The ox is not like the mav'eh\" - that is to say,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "בשוגג סקילה במזיד אי עביד"
+   },
+   "problem": "This line explains the sin offering and the stoning and opens the next comment. The English belongs to entry 5.",
+   "fix": "for an unintentional act: \"Stoning\" - for an intentional act: \"If he did"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "is that then it would have been able",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "משום דתו לא הוי מצי"
+   },
+   "problem": "Rashi says that in the other order the Mishnah would NOT have been able to teach 'neither this nor that, which have a spirit of life', since a pit has none. The English drops the 'not' and reverses the reason.",
+   "fix": "like the pit\", is that then it would not have been able"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "he holds him exempt for two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "עביד אב ותולדה דידיה מחייב תרתי"
+   },
+   "problem": "Rashi says Rabbi Eliezer holds him liable for two sin offerings, not exempt.",
+   "fix": "he did a primary labor and its subcategory, he holds him liable for two"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "If a fire goes out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כי תצא אש"
+   },
+   "problem": "In English a fire that 'goes out' is one that is extinguished, while the verse (Exodus 22:5) speaks of a fire that breaks out and spreads.",
+   "fix": "\"If a fire breaks out\":",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 270,
+  "rashiLinesChecked": 33,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The Hebrew letters against a scan of the printed page: no scan in the packet.",
+  "Tractate and folio references (Shabbat 73a and 49b, Kelim 1:1, Keritot 16a, Leviticus 11:29) were checked from memory only: no outside source was allowed.",
+  "The identity of the mav'eh in the shown English gloss: the Gemara discussion it relies on is not on this amud."
+ ]
+}

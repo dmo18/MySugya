@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-82a-c2",
+ "daf": "82a",
+ "pageReading": "Lines 1-3: the Gemara objects from Rabbi Avin's report of Rabbi Yochanan (a tree leaning into another field or near the boundary: bring and recite, on that condition Joshua gave the land). Lines 4-5: rather, the one who taught the ten conditions is Rabbi Yehoshua ben Levi. Lines 6-9: Rav Geviha of Bei Katil teaches it explicitly. Lines 9-15: ten ordinances of Ezra. Lines 16-17: Shabbat afternoon reading is for those who sit on corners. Lines 17-25: Gemara asks whether Ezra instituted Monday and Thursday reading; a baraita says prophets did, after three days without water, meaning Torah. Lines 25-27: Gemara answers: first one man or three men read three verses; Ezra set three men and ten verses. Lines 27-29: courts on Monday and Thursday, laundry on Thursday. Lines 29-33: garlic for marital relations, the verse, a baraita of five qualities and a yesh omrim. Lines 33-34: baking early for the poor, sinar for modesty. Lines 34-37: combing and immersion is Torah law (baraita on et besaro); the answer begins (by Torah law one inspects for knots or dirt) and continues past line 38 (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "when Israel went four days in the wilderness without Torah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "שלשת ימים במדבר"
+   },
+   "problem": "Throughout this topic the number three is given as four: three days without Torah, three verses, three men (lines 19, 21-22, 25-27). It also contradicts the summary, the final ruling and the source notes, which say three.",
+   "fix": "three days; three verses read by one man or by three men; Ezra instituted three men and ten verses"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "מעיקרא תקנו חד גברא"
+   },
+   "problem": "The baraita ends with the reason about three days without Torah. The statement about what was first instituted and what Ezra added is the Gemara's own answer to its question.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah speaks of being without Torah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "דתניא וילכו"
+   },
+   "problem": "The passage about going without Torah is a baraita introduced by דתניא, not a Mishnah.",
+   "fix": "the baraita speaks of being without Torah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The reading on Monday and Thursday was there from the beginning.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אתא הוא תיקן"
+   },
+   "problem": "The page states no halachic ruling here; it is a historical account of what was instituted. The write-up derives a ruling of its own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The list of ten conditions is the statement of Rabbi Yehoshua ben Levi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אלא מאן תנא עשרה תנאין"
+   },
+   "problem": "The topic only identifies who taught a list. It states no halachic ruling, so saying the halacha follows it goes beyond the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and Rabbi Yochanan agrees with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "פליג עליה"
+   },
+   "problem": "Rashi says Rabbi Yochanan disagrees with Rabbi Yehoshua ben Levi. The other fields of the topic say disagrees.",
+   "fix": "and Rabbi Yochanan disagrees with him"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "agrees with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "פליג עליה"
+   },
+   "problem": "פליג עליה means disagrees with him; the English says the opposite.",
+   "fix": "disagrees with him."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text on the line",
+   "quote": "of his flesh with the water. \"Dirty\" - soiled.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מפרש טעמא"
+   },
+   "problem": "The English belongs to a different Rashi line (entry 30). Entry 5 reads: it explains the reason. \"And that a woman rise early\".",
+   "fix": "it explains the reason. \"And that a woman rise early\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text on the line",
+   "quote": "it explains the reason. \"And that a woman rise early\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "בשרו למים"
+   },
+   "problem": "The English belongs to Rashi entry 5. Entry 30 reads: of his flesh with the water. \"Dirty\" - soiled.",
+   "fix": "of his flesh with the water. \"Dirty\" - soiled."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and they do read",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ואין קורין"
+   },
+   "problem": "Rashi says they do not read; the English says they do.",
+   "fix": "and they do not read"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "פת מצויה לעניים"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15 / P16",
+   "quote": "Gemara (continued from 81b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "והא כי אתא"
+   },
+   "problem": "The objection opens on this amud with והא (81b only prints it as the catchword), so it is not a statement continued from 81b.",
+   "fix": "Gemara, citing Rabbi Avin in the name of Rabbi Yochanan",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.type",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose type",
+   "quote": "What Ezra instituted is still open where the amud ends.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "משום חציצה"
+   },
+   "problem": "The Gemara does not leave this as an open question; its answer simply continues past the foot of the amud.",
+   "fix": "The answer about what Ezra instituted continues past the foot of the amud.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 471,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Printed letters against a scan of the Vilna page.",
+  "Vocalized text has Rabbi Yehuda at line 30 while Rashi has Rav Yehuda; which is right was not settled from outside sources."
+ ]
+}

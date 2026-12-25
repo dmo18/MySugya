@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-93a-c1",
+ "daf": "93a",
+ "pageReading": "Read from the Hebrew first. Lines 1 to 2: the verse of the angel, the end of Rabbah bar Mari's answer from 92b. Lines 2 to 5: Rava asks for the source of 'after owners of property, drag wood'; Rabbah bar Mari brings Lot (Genesis 13:5). Lines 5 to 9: Rav Chanan, one who hands over judgment on his fellow is punished first, from Sarai and Abraham mourning Sarah; only where there is judgment on earth. Lines 9 to 13: Rabbi Yitzchak, woe to the one who cries out more; a baraita agrees, both are included but they hurry with the one who cries out. Lines 13 to 20: Rabbi Yitzchak on the curse of an ordinary person: Abimelech, Sarah, Isaac's eyes. Lines 20 to 23: Rabbi Abbahu, be among the pursued. Lines 24 to 31: Rav Asi bar Chama asks Rava about first and latter clause; Rava: a person does not forgive limbs; objection from pain and a baraita; Rava is silent, asks, and hears Rav Sheshet's family blemish. Lines 31 to 34: three explanations: Rabbi Oshaya family blemish, Rava limbs, Rabbi Yochanan a yes like a no and a no like a yes. Lines 35 to 38: a baraita teaches as Rabbi Yochanan; no decision is stated. Lines 38 to 42: mishna liable for jug and garment, against the baraita 'to guard and not to tear'; Rav Huna: came into his hand or not; Rabbah objects and answers: came for guarding or for tearing. Lines 43 to 45: charity purse in Pumbedita, Rav Yosef holds the negligent man liable, Abaye objects, Rav Yosef: the poor have a fixed amount. Line 46: end of the chapter.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi bar Chama, to Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "א\"ל רב אסי בר חמא לרבא"
+   },
+   "problem": "Rav Asi bar Chama asks Rava, not Rabbi Yochanan. Rava and Rabbi Yochanan are exchanged through the whole topic.",
+   "fix": "Rav Asi bar Chama, to Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan answers that a person does not forgive the loss of his limbs.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבא אמר משום שאין אדם מוחל על ראשי אברים"
+   },
+   "problem": "The one asked, who gives the reason of limbs, is silent and asks back, is Rava; the \"yes\" that is like a \"no\" is Rabbi Yochanan's. The two names are exchanged throughout this field.",
+   "fix": "Exchange the names: Rava answers, is silent, asks, and gives the reason of limbs; Rabbi Yochanan says there is a \"yes\" that is like a \"no\", and the baraita teaches the same as Rabbi Yochanan."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבא אמר משום שאין אדם מוחל על ראשי אברים"
+   },
+   "problem": "The reason of limbs, the silence and the question back all belong to Rava, not Rabbi Yochanan (Rashi 3 to 4 also gives the reason to Rava).",
+   "fix": "Rava in every one of these places (in coreMove also Rabbi Yochanan for Rava)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רבי יוחנן אמר יש הן שהוא כלאו"
+   },
+   "problem": "The view that there is a \"yes\" that is like a \"no\" is Rabbi Yochanan's, not Rava's, and the baraita supports Rabbi Yochanan.",
+   "fix": "Rabbi Yochanan (in the misconception correction the list is Rabbi Oshaya, Rava and Rabbi Yochanan)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "have three speakers on this page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     19
+    ],
+    "quote": "נחבל כולה מילתא הכני ופצעני"
+   },
+   "problem": "Only two people say these words: the injured person in the first baraita, and the one who strikes in the second. The field itself goes on to list only two.",
+   "fix": "have two different speakers on this page"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     34
+    ],
+    "quote": "רבי יוחנן אמר יש הן שהוא כלאו"
+   },
+   "problem": "The page reports three explanations and decides none; no line says the halacha follows Rabbi Yochanan. It contradicts the topic's own resolution.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אלא אמר רבה הא והא דאתא לידיה"
+   },
+   "problem": "Nothing on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אלא אמר רבה הא והא"
+   },
+   "problem": "This answer is Rabbah's own, not the Gemara's and not a baraita.",
+   "fix": "Rabbah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "\"Tear my garment\" is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "קרע את כסותי חייב"
+   },
+   "problem": "The mishna quoted here says he is liable. The field reverses the ruling.",
+   "fix": "one who was told \"Break my jug\" or \"Tear my garment\" is liable."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that each of them had a set sum of money every week",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "ממון כך וכך לשבת לכל אחד"
+   },
+   "problem": "The weekly sum for each and the claimants are Rashi's explanation. The Gemara says only that a fixed amount is set for the poor.",
+   "fix": "Rashi explains that each of them had a set sum of money every week"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "because a person does forgive the loss of his limbs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לפי שאין אדם מוחל על ראשי אבריו"
+   },
+   "problem": "The Hebrew says a person does not forgive the loss of his limbs. The negative is missing.",
+   "fix": "because a person does not forgive the loss of his limbs"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "On condition to be obligated?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "חובל על מנת לפטור"
+   },
+   "problem": "The Hebrew is \"to be exempt\", as the next line also says.",
+   "fix": "On condition to be exempt?"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "and every one he can say, \"It is not to you that I am giving it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "לשמור דהפקידו אצלו לשמור"
+   },
+   "problem": "This is the English of Rashi line 32. Line 26 says: etc., to guard, when he deposited it with him to guard.",
+   "fix": "etc., to guard\": when he deposited it with him to guard,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "when he deposited it with him to guard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "חד וחד מצי אמר לאו לדידך יהיבנא"
+   },
+   "problem": "This is the English of Rashi line 26. Line 32 says: and every one he can say, \"It is not to you that I am giving it\".",
+   "fix": "and every one he can say, \"It is not to you that I am giving it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 610,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The wording of the mishna on 92a and the full text of verses, beyond what the packet shows, was judged from general knowledge only.",
+  "Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

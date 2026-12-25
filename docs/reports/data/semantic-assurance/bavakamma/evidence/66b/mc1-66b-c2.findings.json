@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-66b-c2",
+ "daf": "66b",
+ "pageReading": "Lines 1-4: (continuing Rav Yosef's objection from 66a) once the time of prohibition arrives the owner surely despairs; if yeush acquires, why may the robber say 'here is yours before you', he should pay full money. Lines 4-6: Rabbah answers he spoke where the owner despairs and the robber wants to acquire; here the robber does not want to. Lines 6-9: Abaye objects to Rabbah from 'his offering and not stolen': before yeush obvious, so after yeush, hence yeush does not acquire. Lines 9-14: Rava answers: then 'his bedding and not stolen' (baraita): wool made into bedding cannot be meant, since no one denies that change by action acquires; rather he stole his fellow's bedding, so too his fellow's offering. Lines 14-21: Abaye objects to Rav Yosef from a mishna on hides (homeowner, leatherworker, thief, robber; R. Shimon reverses the last two because owners did not despair), hence yeush acquires. Lines 21-22: Rav Yosef: where he trimmed them. Lines 22-26: Rabbah bar Rav Chanan objects: it is an itzba, which needs no trimming, as we learned (wherever no work is lacking thought renders impure, except the itzba). Lines 26-30: Rather Rava said: Rabbah pressed Rav Yosef on this for 22 years until Rav Yosef sat at the head and resolved it: change of name is like change by action. Lines 30-32: first wood now vessels; first hide now abrazin. Lines 32-36: but the beam changes name (beam to roof), yet the mishna gives value only because of the enactment for penitents. Lines 36-37: so the reason is the enactment; cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chanan raises an objection to Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "איתיביה אביי לרב יוסף"
+   },
+   "problem": "The two names are exchanged through the topic: Abaye raises the objection from the mishna and draws the conclusion (lines 14 to 21), and Rabbah bar Rav Chanan (line 22) objects to the trimming answer, not 'Rabbah bar Abaye'.",
+   "fix": "Abaye for the objection and the conclusion; Rabbah bar Rav Chanan for the objection to trimming."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations of that answer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "דגזל קרבן דחבריה"
+   },
+   "problem": "Rashi gives only two explanations of the answer (the first, and the other version at entry 15); the step's own text describes two.",
+   "fix": "Rashi gives two explanations of that answer. Label: Rashi's two explanations."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava reads the three teachings alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "משכבו ולא הגזול"
+   },
+   "problem": "Only two teachings are in play, the stolen offering and the stolen bedding.",
+   "fix": "Rava reads the two teachings alike."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye, to Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר ליה רבא וליטעמיך"
+   },
+   "problem": "The wool case on lines 10 to 12 is part of Rava's reply to Abaye, not Abaye speaking to Rabbah.",
+   "fix": "Rava, to Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rashi explains that the Mishnah is about a burnt offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אם עולה קרבנו"
+   },
+   "problem": "This is a teaching deriving from a verse; Rashi cites the verse (Leviticus 1) and names no Mishnah.",
+   "fix": "Rashi explains that the verse is about a burnt offering."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbah disagrees that this owner gives up hope",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "האי זה מתייאש"
+   },
+   "problem": "Rabbah agrees that this owner gives up hope; only the robber does not wish to acquire.",
+   "fix": "Rabbah agrees that this owner gives up hope."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ועיצבא אין צריכה קיצוע"
+   },
+   "problem": "The topic states no ruling; it ends on an objection, and the field turns an open question into halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שינוי השם כשינוי מעשה"
+   },
+   "problem": "Neither the page nor its Rashi says anything about the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "from them beds, tables and leather spreads",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "המשכב הגזול שאינו נעשה אב"
+   },
+   "problem": "The English of Rashi entries 7 and 20 is exchanged: entry 7 speaks of stolen bedding that does not become a primary source, entry 20 of beds, tables and leather spreads.",
+   "fix": "rashi[7]: stolen bedding, which does not become a primary source. rashi[20]: from them beds, tables and leather spreads."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "of impurity that makes a person pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "הטומאה לטמא אדם"
+   },
+   "problem": "לטמא means to make impure, not pure.",
+   "fix": "of impurity, to make a person impure."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "but ye'ush alone does acquire",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "יאוש גרידא לא קני"
+   },
+   "problem": "Rashi says ye'ush alone does not acquire.",
+   "fix": "but ye'ush alone does not acquire."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.takeaway.type"
+   ],
+   "severity": "S3",
+   "rule": "P4 types and tags",
+   "quote": "how can Rav Yosef explain why the intention of one who stole them counts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אלא אמר רבא"
+   },
+   "problem": "The takeaway leaves the question open, although Rava's statement right after it on this amud gives Rav Yosef's other answer (change of name); the topic does not say so in its takeaway.",
+   "fix": "Add that the next topic gives a different answer, a change of name.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Old French gloss dromir was not checked against an outside source.",
+  "Mishnah Kelim 26:7-8, Gittin 55a and Leviticus references were checked from memory only, not against outside texts."
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "reviewId": "mc1-74b-c1",
+ "daf": "74b",
+ "pageReading": "Lines 1-3: continuing from 74a, Rabbi Zeira: blinded his eye, let him go out for his eye; knocked out his tooth, for his tooth; both, for both (Rashi: and no money is given). Lines 3-5: Abaye rejects this from the verses, for his eye and not for his eye and tooth, and the reverse. Lines 5-15: Rav Idi bar Avin seeks support from the Mishnah about two witnesses to theft and slaughter who were found conspiring and pay everything; if they fell first on the theft they were already contradicted on the slaughter, so contradiction is the start of hazamah. Lines 15-16: turned aside, they were found conspiring on the slaughter first. Lines 16-18: Rabbi Yochanan and Rabbi Elazar dispute whether witnesses contradicted and finally found conspiring are put to death. Lines 18-25: the Gemara concludes that Rabbi Elazar says they are not, from his statement that witnesses contradicted in a capital case are flogged. Lines 25-27: why flogged, it is two against two; Abaye: the killed man came on his feet. Lines 27-36: Mishnah: theft by two witnesses, slaughter or sale by one witness or own admission, pays double and not four or five; likewise Shabbat, idol worship, the father's animal after his death, consecrated and then slaughtered; Rabbi Shimon distinguishes consecrated animals by responsibility. Lines 36-42: one witness is obvious; it teaches that own admission is like one witness, so later witnesses make him liable, against Rav Huna in the name of Rav. Lines 42-48: the statement itself; Rav Chisda objects from Rabban Gamliel and Tavi; Rav Huna: it was not before a court; but Rabbi Yehoshua was head of the court. Left open. Line 49: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line; beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "עליך אמר קרא תחת עינו"
+   },
+   "problem": "The page only has Abaye's reply to Rabbi Zeira from the verses. No line says that the halacha follows it.",
+   "fix": "Leave empty, or state it only as Abaye's derivation, without any claim about the halacha."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim, not on the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "שהוזמו על הטביחה תחילה"
+   },
+   "problem": "The lines only turn the proof aside with a different order of events. Nothing is said about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye and Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ר' יוחנן ור\"א"
+   },
+   "problem": "The dispute over witnesses who were contradicted and then found conspiring is between Rabbi Yochanan and Rabbi Elazar, not Abaye and Rabbi Elazar. It also contradicts the page summary.",
+   "fix": "Rabbi Yochanan and Rabbi Elazar"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "the dispute of Rabbi Yochanan and Rava",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "דאביי ורבא"
+   },
+   "problem": "Rashi says that Rabbi Yochanan and Rabbi Elazar also disagree in the dispute of Abaye and Rava. The text names Rabbi Yochanan in place of Abaye.",
+   "fix": "Rashi explains that they too disagree in the dispute of Abaye and Rava."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר אביי בבא"
+   },
+   "problem": "The answer that the killed man came on his own feet is Abaye's, not Rabbi Yochanan's. The step's own source note also says Abaye.",
+   "fix": "Abaye (in every listed field)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ואי ס\"ד ר\"א הוא דאמר נהרגין"
+   },
+   "problem": "This is the unnamed Gemara's own reasoning inside the תסתיים argument. Abaye speaks only on line 26.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "גנב ע\"פ שנים"
+   },
+   "problem": "The Mishnah says the theft is known from two witnesses, not three.",
+   "fix": "two witnesses"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Mishnah separates the three payments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "משלם תשלומי כפל ואינו משלם תשלומי ד' וה'"
+   },
+   "problem": "The Mishnah sets two payments apart: the double payment, and the fourfold or fivefold payment.",
+   "fix": "The Mishnah separates the two payments"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi explains the first case in three halves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     31
+    ],
+    "quote": "דהאיכא סהדי אגניבה"
+   },
+   "problem": "Rashi's explanation has two parts: witnesses to the theft, and exemption on his own admission. The sentence itself lists only two.",
+   "fix": "Rashi explains the first case in two halves"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     32
+    ],
+    "quote": "גנב והקדיש ואח\"כ טבח ומכר"
+   },
+   "problem": "The case of one who stole and consecrated is part of the Mishnah that opens on line 27, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "when another comes and joins him, he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "כי אתי עד אחד מצטרף בהדיה מיחייב"
+   },
+   "problem": "When a second witness joins the first the thief becomes liable, not exempt. The comparison with his own admission depends on this.",
+   "fix": "when another comes and joins him, he is liable"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi reversed, P7",
+   "quote": "and still, he should give him money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ולעולם דמי לא ניתב ליה"
+   },
+   "problem": "Rashi says that he should not give him money. The English drops the negative and says the opposite; the write-up of topic 1 has it right.",
+   "fix": "and in any case he should not give him money"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "\"Rabbi Shimon says, etc.\" - in the Gemara it explains what this refers to.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "גנב לא טבח: על הטביחה תחילה"
+   },
+   "problem": "The English belongs to Rashi line 36. This line ends the comment 'since he did not steal, he did not slaughter' and opens the comment on 'about the slaughter first'.",
+   "fix": "steal, he did not slaughter. \"About the slaughter first\" -"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "steal, he did not slaughter. \"About the slaughter first\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ר\"ש אומר כו'. בגמרא מפ' אהייא"
+   },
+   "problem": "The English belongs to Rashi line 6. This line says that the Gemara explains what Rabbi Shimon's words refer to.",
+   "fix": "\"Rabbi Shimon says, etc.\" - in the Gemara it explains what this refers to."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi reversed, P7",
+   "quote": "is obligated, that is where witnesses did not come afterward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "פטור היכא דלא באו עדים אחרי כן"
+   },
+   "problem": "Rashi says that one who admits to a fine is exempt where witnesses did not come afterward. The English says obligated.",
+   "fix": "is exempt, that is where witnesses did not come afterward."
+  },
+  {
+   "id": "F16",
+   "layer": "layout",
+   "paths": [
+    "segments[bavakamma-074b-l34].layout"
+   ],
+   "severity": "S3",
+   "rule": "S3 punctuation of the pointed text",
+   "quote": "fourfold or fivefold payment",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-074b-l34",
+    "quote": "מְשַׁלֵּם. תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה"
+   },
+   "problem": "The pointed text puts a full stop after the word for 'pays', which cuts it off from its object 'the fourfold or fivefold payment' and attaches that to the exempt case. The printed line and the English read them together.",
+   "fix": "Move the full stop: it belongs after the words for 'fourfold and fivefold', before the second case.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 643,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The Hebrew letters against a scan of the printed page",
+  "The wording of Mishnah 72b, Makkot 2b and Sanhedrin 30a, which are cited but not in the packet"
+ ]
+}

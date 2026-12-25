@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-94a-c1",
+ "daf": "94a",
+ "pageReading": "Lines 1-8: Beit Shammai forbid and Beit Hillel permit the changed harlot's payment (Guryon of Asporak's source, from 93b). Beit Shammai include changes from 'also both of them' and use 'they' to exclude offspring; Beit Hillel learn both exclusions from 'they' and are left with difficulty over 'also'. Lines 8-13: Rabbi Eliezer ben Yaakov's baraita on challah from stolen wheat: not blessing but scorning. Lines 13-20: Rabbi Shimon ben Elazar's rule; Rav Sheshet splits it into gain (he takes his gain) and loss (here is yours before you, since a change stands in its place); the gain is due to the enactment for those who repent. Lines 20-26: baraita on pe'ah, standing grain, sheaves, pile, after smoothing tithe and give; Rabbi Yishmael: even from the dough. Lines 26-28: Rav Pappa asks Abaye whether all these tannaim labored to teach like Beit Shammai; Abaye: the houses did not disagree in this. Lines 28-39: Rava: perhaps each spoke only in his own case (dye, the Most High, blessing, reversible worsening, pe'ah with the extra verse); gifts to the poor are different. Lines 39-49: Rabbi Yonatan's two-sided question on Rabbi Yishmael; why the extra 'you shall leave' if a change does not acquire, and for the Rabbis; needed for one who declared his vineyard ownerless and harvested it: obligated in peret, olelot, shikhchah and pe'ah, exempt from tithe. Lines 49-58: Shmuel rules like Rabbi Shimon ben Elazar, yet said one does not appraise for thief or robber; fine for Rava (reversible against irreversible), difficult for Abaye; Abaye has another version, cut off at the foot, with the catchword 'they said'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added claim about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ובית הלל נמי הכתיב גם גם לב\"ה קשיא"
+   },
+   "problem": "The topic ends with the word \"also\" left difficult for Beit Hillel. Nothing on the page speaks of accepted practice or of later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the difficulty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וקתני הרי שלך לפניך והאי לישנא לא שייך למימר"
+   },
+   "problem": "The Gemara says only \"What is he saying?\". The difficulty (he speaks of a gain, but the phrase fits only something that became worse) is Rashi's explanation, not a statement of the Gemara.",
+   "fix": "What is he saying? Rashi explains the difficulty: he is speaking about a gain, and \"here is what is yours before you\" fits only something that became worse than it was before."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "א\"ל רב פפא לאביי איכפל כל הני תנאי לאשמועינן כב\"ש"
+   },
+   "problem": "The question to Abaye, whether all these Sages went to such trouble to teach a view like Beit Shammai's, is asked by Rav Pappa, not Rava. The page summary and the shown English name Rav Pappa.",
+   "fix": "Rav Pappa, to Abaye (and Rav Pappa for Rava in the opening of whats and in the misconception)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר רבא ממאי דלמא עד כאן לא קאמר רבי שמעון בן יהודה"
+   },
+   "problem": "The whole series of \"perhaps he spoke only about\" is said by Rava, not Rav Pappa. Topic 5 (line 53, לרבא דאמר), the step note \"Rava: from where?\" and the related-topic notes all credit Rava, so the screen also contradicts itself.",
+   "fix": "Replace Rav Pappa with Rava in all these places."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong layer",
+   "quote": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דבעי ר' יונתן מאי טעמא דר' ישמעאל"
+   },
+   "problem": "The step is the question of Rabbi Yonatan, which the Gemara quotes. It is not a baraita; the next step, the second half of the same question, is labelled Rabbi Yonatan.",
+   "fix": "Rabbi Yonatan (cited by the Gemara)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "is treated in three ways at once",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "חייב בפרט ובעוללות ובשכחה ובפאה ופטור מן המעשר"
+   },
+   "problem": "The baraita treats him in two ways, obligated in the gifts and exempt from the tithe, and the sentence itself lists only these two.",
+   "fix": "is treated in two ways at once"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three possible reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "משום דקסבר שינוי אינו קונה או דלמא בעלמא קסבר שינוי קונה"
+   },
+   "problem": "Rabbi Yonatan's question has two sides, not three, and the quiz answer gives two.",
+   "fix": "What are the two possible reasons"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the tithe from which he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "ופטור מן המעשר"
+   },
+   "problem": "The baraita says he is exempt from the tithe. \"Obligated\" reverses it and removes the contrast.",
+   "fix": "the tithe from which he is exempt"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "מבעי ליה לכדתניא המפקיר כרמו"
+   },
+   "problem": "The Gemara only explains what the extra words are needed for. No ruling (halacha) is stated in these lines, and the topic's own resolution says Rabbi Yonatan's question is not decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed negation",
+   "quote": "threshing is a change",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "דישה לאו שינוי הוא"
+   },
+   "problem": "Rashi says that threshing is not a change, for the grain is food as it was. The English says the opposite and does not fit its own reason.",
+   "fix": "threshing is not a change, for it is food"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "ownerless to be obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "דלא הוי הפקר לפטור"
+   },
+   "problem": "Rashi says that the vineyard is not considered ownerless so as to be exempt (from the gifts). \"To be obligated\" reverses the word לפטור.",
+   "fix": "ownerless to be exempt, even though he is exempt from the"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for the orphan\", but only \"you shall not strip after yourself\", and I",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "שכחה כתיב במשנה תורה (שם) לא"
+   },
+   "problem": "The Hebrew says that forgotten produce is written in Deuteronomy. The English shown belongs to entry 55; the two are exchanged.",
+   "fix": "Forgotten produce is written in Deuteronomy (there): \"you shall not"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Forgotten produce is written in Deuteronomy (there): \"you shall not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ליתום אלא לא תפאר אחריך ואנא"
+   },
+   "problem": "The Hebrew says \"for the orphan, but only: you shall not strip after yourself, and I\". The English shown belongs to entry 50; the two are exchanged.",
+   "fix": "for the orphan\", but only \"you shall not strip after yourself\", and I"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 725,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The Tosefta reference (10:2) in the shown English of line 13 and Rashi's references to Berakhot 40b, Chullin 131a and Bava Kamma 11a were not looked up, since no other source was allowed.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

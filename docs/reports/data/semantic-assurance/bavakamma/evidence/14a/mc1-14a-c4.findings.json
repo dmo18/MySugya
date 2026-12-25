@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-14a-c4",
+ "daf": "14a",
+ "pageReading": "Lines 1-6: end of the 13b case (he accepted guarding the ox but not its damage). Gemara objects from the baraita's end (broken open at night or by robbers: exempt, so by day liable), answers: if he accepted guarding its damage he is liable. Lines 6-29: Rav Yosef's baraita (partners' courtyard and inn: liable for shen and regel) against Rabbi Elazar; answer: baraitot disagree, Rabbi Shimon ben Elazar's four rules exempt in a partners' courtyard and valley; resolved by courtyard for produce and oxen versus for produce only; inn and valley support; Rabbi Zeira objects from 'field of another', Abaye answers; Rav Acha of Difti asks Ravina whether the Amoraim then agree; yes, and if they disagree it is over Zeira and Abaye. Lines 30-43: the four rules re-examined; 'in everything' means full damage, so Rabbi Tarfon; the neither clause cannot be a stranger's place, so it is one partner's, where a tam pays half, which is the Rabbis; accepted as Shmuel told Rav Yehuda; Ravina in Rava's name: all Rabbi Tarfon, one's for produce, both for oxen, so shen is the damaged one's courtyard and keren a public domain; objection: then only three rules; Rav Nachman bar Yitzchak begins, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הכי קאמר אם קבל עליו שמירת נזקיו חייב"
+   },
+   "problem": "Nothing on the amud or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הכי קאמר אם קבל עליו שמירת נזקיו חייב"
+   },
+   "problem": "The lines only explain what the baraita means; they do not say that the halacha follows it.",
+   "fix": "As the Gemara explains the baraita: if he accepted guarding against its damage he is liable, and if it was broken open at night or by robbers and went out and did damage, he is exempt."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "does not belong to the three of them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "של שניהם חייב בו"
+   },
+   "problem": "The hint says three partners and step 5 says a courtyard that does not belong to the three of them; the Hebrew says of the two of them (שניהם).",
+   "fix": "Hint: 'If two partners may both keep produce...'. Step 5: 'a courtyard that does not belong to the two of them'."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three baraitot are difficult, one against the other.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "קשיא אהדדי כי תניא ההיא"
+   },
+   "problem": "Only two baraitot conflict here (Rav Yosef's and the four rules), explained as two kinds of shared courtyard, not three.",
+   "fix": "'The two baraitot' and 'two kinds of shared courtyard'."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts of the screen contradict (wrong number)",
+   "quote": "The first three rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "דמזיק ולא לניזק פטור מכל"
+   },
+   "problem": "The step gives only the first two rules (the damaged one's and the damager's); the third rule is the next step.",
+   "fix": "The first two rules"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "If it is for produce and for oxen, one is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "בחצר מיוחדת לזה ולזה בין לפירות בין לשוורים"
+   },
+   "problem": "A courtyard set aside for produce and for oxen is the case of the baraita that says exempt for shen and regel.",
+   "fix": "If it is for produce and for oxen, one is exempt for shen and regel."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rav Yehuda ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "רבי שמעון בן אלעזר"
+   },
+   "problem": "The author of the four rules is Rabbi Shimon ben Elazar, not Rav Yehuda ben Elazar.",
+   "fix": "Rabbi Shimon ben Elazar"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Shmuel said to Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "שמואל לרב יהודה"
+   },
+   "problem": "Shmuel spoke to Rav Yehuda, whom he calls Shinnana, not to Rabbi Shimon.",
+   "fix": "Shmuel said to Rav Yehuda"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "על הכל לא קתני אלא חייב בכל"
+   },
+   "problem": "The inference from 'liable in everything' is the unnamed Gemara's; Ravina in the name of Rava only speaks from line 39.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The four places in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "ארבעה כללות היה רבי שמעון"
+   },
+   "problem": "The four places are the four rules of a baraita of Rabbi Shimon ben Elazar, not a Mishnah.",
+   "fix": "The four places in the baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match its line",
+   "quote": "it is not set aside for oxen, \"the field of another\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "לפי ששם מונחת פרגמטיא"
+   },
+   "problem": "The line says 'for oxen, because merchandise is placed there'; the English says something else and adds 'the field of another'.",
+   "fix": "for oxen, because the merchandise"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match its line",
+   "quote": "for oxen, because the merchandise of merchants",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "דאינה מיוחדת לשוורים שדה אחר"
+   },
+   "problem": "The line says 'that it is not set aside for oxen, the field of another'; there is no merchandise here.",
+   "fix": "that it is not set aside for oxen, \"the field of another\""
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "why does he need to teach \"exempt for shen\"?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "למתני חייב על השן"
+   },
+   "problem": "The Hebrew says 'liable for shen', not exempt.",
+   "fix": "why does he need to teach \"liable for shen\"?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 443,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "The Tosefta reference (1:9) and the 15b cross reference in the shown English are not on the page",
+  "The Exodus 22:4 verse number was checked from memory only, no text on the page"
+ ]
+}

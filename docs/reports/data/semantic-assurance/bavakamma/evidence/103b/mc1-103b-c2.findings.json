@@ -1,0 +1,237 @@
+{
+ "reviewId": "mc1-103b-c2",
+ "daf": "103b",
+ "pageReading": "Lines 1-5: end of the Mishnah begun on 103a: a fifth on the fifth until the principal is under a peruta; the same for a deposit (verse), principal, fifth and asham. Lines 6-12: Gemara: swore yes, did not swear no; whose view? Baraita: one of five, R. Tarfon places it between them, R. Akiva pays each. Lines 12-19: fits neither; answer R. Akiva where he swore (verse). Lines 19-28: R. Tarfon: rabbinic ordinance (R. Elazar b. R. Tzadok); R. Akiva: ordinance only where he knows whom he robbed. Lines 28-35: R. Huna bar Yehuda objects from R. Shimon b. Elazar (buyer vs robber). Lines 35-42: Rava objects from a pious man who bought from one of two; pious men were so from the start. Lines 42-44: rather R. Tarfon, who concedes where he swore (verse); R. Akiva penalizes. Lines 44-47: why say and swore? baraita of one who says to two I robbed one of you; continues on 104a (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "in the verse are written about one who admitted, as it is written about robbing a convert,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "להוליך אחריו"
+   },
+   "problem": "The English of Rashi 7 and Rashi 39 is exchanged: line 7 says he need not take it after him until it reaches his hand, and line 39 says the verse is written about one who admitted, as written about robbing a convert.",
+   "fix": "Rashi 7: he does not need to bring it after him until it reaches. Rashi 39: in the verse are written about one who admitted, as it is written about robbing a convert."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "The tanna of \"a certain pious man\" agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "תנא דחסיד אחד פליג"
+   },
+   "problem": "Rashi says the tanna of the pious man story disagrees (פליג) with Rabbi Shimon ben Elazar; the English says he agrees.",
+   "fix": "The tanna of \"a certain pious man\" disagrees"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (negation dropped)",
+   "quote": "It cannot be that he did admit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "לא סגיא דלא הודה"
+   },
+   "problem": "Rashi's lemma says it cannot be that he did not admit; the English drops the second negative.",
+   "fix": "It cannot be that he did not admit"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "bought from one of three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "משני בני אדם"
+   },
+   "problem": "The pious man bought from one of two people, and only two Sages (Rabbi Tarfon and Rabbi Akiva) and two sources are involved; the topic says three throughout (three Sages, three people, three sources, three tannas, three answers).",
+   "fix": "one of two people; Rabbi Tarfon and Rabbi Akiva did not dispute; the two sources; the two tannas disagree; two different answers"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "both for robbery and for something that came into his hand in a forbidden way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "דבהיתר אתא לידיה"
+   },
+   "problem": "Rashi says the verse applies to robbery and to tesumet yad, which came into his hand in a permitted way; the write-up says forbidden.",
+   "fix": "both for robbery and for a loan, which came into his hand in a permitted way"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "because of the Mishnah \"to him to whom it belongs he shall give it\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "דאמר קרא לאשר"
+   },
+   "problem": "The words \"to him to whom it belongs\" are a verse (אמר קרא), not a Mishnah.",
+   "fix": "because of the verse \"to him to whom it belongs he shall give it\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah is a teaching of the tannas, the Sages of the time of the Mishnah, that is not in the Mishnah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "דתניא גזל"
+   },
+   "problem": "The definition is of a baraita (the text quoted here with דתניא); as written it says a Mishnah is not in the Mishnah.",
+   "fix": "A baraita is a teaching of the tannas, the Sages of the time of the Mishnah, that is not in the Mishnah."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "טעמא דאמר קרא"
+   },
+   "problem": "The question \"what is the reason\" and the verse answering it are the Gemara's own words, not a baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אע\"ג דלא מישתבע קניס"
+   },
+   "problem": "Nothing on the page states or derives a general rule about doubts; Rabbi Akiva's demand here is called a penalty.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "מאי איריא ונשבע"
+   },
+   "problem": "The page states no halachic ruling and the topic ends on an open question, yet the bottom line declares the halacha and gives a question as the ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker attribution, loose",
+   "quote": "Rava (his objection continues)",
+   "problem": "The page names Rava only for bringing the incident; the follow-up \"and if you say\" and the tradition about pious men can equally be the Gemara's own voice.",
+   "fix": "Gemara, continuing Rava's objection",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 562,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Verse wording and chapter numbers checked from memory, not looked up",
+  "Outside editions and Tosefta citation in the shown English not checked"
+ ]
+}

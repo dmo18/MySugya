@@ -1,0 +1,108 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "63b",
+ "candidateFingerprint": "bb07cc2be81c6748f13db45c25ee619cb67fa20d6ea5277df40b5722c1dbc412",
+ "layerFingerprints": {
+  "writeup": "6d977a111c058183f0835c398cdb9f3ba9a32513ac9d973ea38f300f6864c8f3",
+  "rashiEn": "954df14825cd6f7cc92305cc6721052db37bed53323507fe8e8bd6628cbce469",
+  "rashiLink": "545428e6dcd0b012f86d302884a9f2a4ed979974016bd8b21e97387f95de766c",
+  "segmentEn": "edf750ac47f00b51aa058f45840222dc3fd93d2ebad1ad1b6a531a61de00fa5e",
+  "layout": "876d4b35ad33b76d10720fec518f5d8f3cdacd553c5d637b671c48ed91395894",
+  "rashiHe": "02e6880d9ed270ed5ca3a491ad6ae3429b45ed46af8074a78589e0ed3741aa27"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-63b-c1",
+   "contextId": "aee9f55893601d72c",
+   "role": "confirmation",
+   "candidateFingerprint": "bb07cc2be81c6748f13db45c25ee619cb67fa20d6ea5277df40b5722c1dbc412",
+   "reviewerModel": "opus",
+   "agentId": "aee9f55893601d72c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "2bc6aaaa9ec8849a565cfaeb6912ef67b46a9822c090bb6a6d311391c5519f1c",
+    "handback": "2aea30c9d335ceaf57e93f4f70394c854121cede24501c2ac551fa1e0abbe600",
+    "key": "92ce445f8da4e7844b63be591bc2adb727efa083aebfdf01d3a148ea2f1f171a"
+   }
+  },
+  {
+   "reviewId": "mc1-63b-c2",
+   "contextId": "a0f5ab3f8bdb1c863",
+   "role": "confirmation",
+   "candidateFingerprint": "bb07cc2be81c6748f13db45c25ee619cb67fa20d6ea5277df40b5722c1dbc412",
+   "reviewerModel": "sonnet",
+   "agentId": "a0f5ab3f8bdb1c863",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "aa23f0db2d6fdbed985767bd5972368460e533ca6f7d77f321e3620fd2d70933",
+    "handback": "ddb50d84e0e410ca5d3a903774c4539d82ca429aa6eb079142e9e529af03d339",
+    "key": "3d5956a76e9f324e90886940f8cced6386a5519bc8d2ca56ef9618589f7f5a8b"
+   }
+  },
+  {
+   "reviewId": "mc1-63b-l1",
+   "contextId": "a4f3ccbe21ae89a09",
+   "role": "ledger",
+   "candidateFingerprint": "bb07cc2be81c6748f13db45c25ee619cb67fa20d6ea5277df40b5722c1dbc412",
+   "reviewerModel": "opus",
+   "agentId": "a4f3ccbe21ae89a09",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "509fceb1581376b7d6e4ff106901b926cae5dae677b74a47ee8fca1e296d5945",
+    "handback": "0e743e424c83da86b61015c4f2c3dfb56ce7a557cd4ac7e2db1dd4ad3fb5b079"
+   },
+   "ledgerEntries": 344,
+   "ledgerClaims": 513,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "c2d70fc13ae3e33fd3a3dafa1de82b266688cbbc354d652126dc41e09f597e82",
+ "independentRulingsSha256": "b65802bd2301c74ccda4603e177f18502cc93ecece7d39856f55af147cda6ea1",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerLayerFlags": [
+  "mc1-63b-c1 F13 Sefaria's shown English, minor: line l35, 'Had the verse had been written' has a doubled 'had'.",
+  "mc1-63b-c2 F13 Sefaria's shown English, minor: line l02, a gloss says 'stole the deposit' where the man had claimed that it was lost."
+ ],
+ "limitations": [
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this page.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-18a-c3",
+ "daf": "18a",
+ "pageReading": "1-2: end of the reply begun on 17b: the case is propelled pebbles, and the dispute is that of Sumakhos and the Rabbis. 2-4: baraita, chickens pecked at a bucket's rope, rope and bucket broke, full damage; suggests we follow the origin. 4-5: it is about the rope; a rope is unusual; it was soiled with dough. 6-7: but the bucket is what the baraita names; rather it is Sumakhos, full damage for pebbles. 7-11: its later clause gives half for the second vessel, which Sumakhos does not hold. 11-15: a distinction between its force and the force of its force would settle Rav Ashi's question. 15-16: so it is the Rabbis and we follow the origin. 16-17: Rav Beivai bar Abaye: it kept moving from it (Rashi: the chicken pushed the bucket throughout). 17-21: Rava asks whether half damage for pebbles is paid from the body or the best property, with a reason for each side. 21-25: proof from the hopping baraita. 25-26: rejected, the dispute is that of Sumakhos and the Rabbis. 26-30: the dog, loaf and stack; half for the stack because of pebbles, and taught as paid from its body. 31-32: for Rabbi Elazar full damage from its body is not found. 32-34: rather an unusual act with the coal, Rabbi Elazar like Rabbi Tarfon. 34-39: not so; Rabbi Elazar is like Sumakhos on pebbles and like Rabbi Yehuda that the side of tam stays, and \"from its body\" refers to that side. 39-41: Rav Samma son of Rav Ashi to Ravina: Rabbi Yehuda may have said this of a tam that became mu'ad; of one mu'ad from the start, cut off. 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "it [the animal] did touch the vessel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "והוא לא נגע בכלי"
+   },
+   "problem": "Rashi says the animal did NOT touch the vessel; only the pebbles did. The English drops the negative.",
+   "fix": "and it [the animal] did not touch the vessel"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "in their usual way he makes him exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "כי אורחייהו מחייב"
+   },
+   "problem": "The Hebrew says he makes him liable (mechayev), not exempt.",
+   "fix": "that because of pebbles in their usual way he makes him liable"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7), English of another line",
+   "quote": "to Rava that he pays from the best property, since for every matter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "מי אשכחן נזק שלם וכל אורחיה כגון"
+   },
+   "problem": "This English belongs to Rashi line 41. Line 34 asks where we find full damage [from its body] when it is all in the usual way. The English of lines 34 and 41 is exchanged.",
+   "fix": "do we find full damage, when it is all in its usual way, such as"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7), English of another line",
+   "quote": "do we find full damage, when it is all in its usual way, such as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "לרבא דמעלייה משלם דהא לכל מילי"
+   },
+   "problem": "This English belongs to Rashi line 34. Line 41 says it is obvious to Rava that he pays from the best property, since for every matter Sumakhos makes it like a mu'ad.",
+   "fix": "to Rava that he pays from the best property, since for every matter"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts this: they differ in the dispute of Sumakhos and the Rabbis.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לא בפלוגתא דסומכוס ורבנן"
+   },
+   "problem": "The Gemara says \"No\": it rejects the proposal that the two opinions differ on Rava's question. The same topic's resolution and step 7 also say it is rejected.",
+   "fix": "The Gemara rejects this: they differ in the dispute of Sumakhos and the Rabbis."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לא בפלוגתא דסומכוס ורבנן"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the question itself is left open here, so there is no answer that could have become practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that in the suggested proof it is about paying from the best property, for half the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "והאי מועד דקאמר לאו לנזק שלם אלא לענין עלייה לחצי נזק"
+   },
+   "problem": "That mu'ad here means payment from the best property for half the damage, and full damage in the rejection, is Rashi's explanation (Rashi 20 to 23), not a statement of the Gemara.",
+   "fix": "Rashi explains that in the suggested proof it is about paying from the best property, for half the damage, and in the rejection it is about full damage."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "חצי נזק צרורות מגופו משלם או מעלייה משלם"
+   },
+   "problem": "The topic states no ruling: Rava's question is open and the proof is rejected. The field must be empty. It also calls an open question a conclusion.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rav Ashi son of Rav Samma",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר ליה רב סמא בריה דרב אשי לרבינא"
+   },
+   "problem": "The speaker is Rav Samma, son of Rav Ashi. Father and son are exchanged throughout the topic; the page summary has it right.",
+   "fix": "Rav Samma son of Rav Ashi"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Samma son of Rav Ashi, to Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "רבי אלעזר סבר כסומכוס דאמר צרורות"
+   },
+   "problem": "Lines 36 to 39 are the Gemara's own explanation of Rabbi Elazar. Rav Samma speaks only from the end of line 39, and he questions this explanation.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, contradicts its own explanation",
+   "quote": "There are three steps of force here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "בין נזק כחו לכח כחו"
+   },
+   "problem": "The Gemara and Rashi (11 to 13) name two steps of force: its force (the bucket) and the force of its force (the other vessel). The next sentence of the field also lists only two.",
+   "fix": "There are two steps of force here.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 478,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Tosefta and baraita passages that Rashi and the shown English refer to, and the cited pages 21b, 24b and 45b: not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

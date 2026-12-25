@@ -1,0 +1,318 @@
+{
+ "reviewId": "mc1-15b-c2",
+ "daf": "15b",
+ "pageReading": "L1-3 the teaching 'my ox killed' (continued from 15a): is it about a tam? No, a mu'ad. L3-8 objection from the slave clause; all of it is about a mu'ad. L8-16 proof from the closing rule, rejected (as much as he damaged), counter-objection: refutation. L16-17 halacha: half damage is a fine. L17-21 explanation: pebbles. L21-32 dog and cat, not collected in Babylonia (large ones), seizure, date to go to Eretz Yisrael, excommunication until the harm is removed, Rabbi Natan. L32-40 Mishnah: five tam, five mu'ad, wild animals, Rabbi Elazar. L41-48 Gemara: first clause the Rabbis, latter clause Rabbi Tarfon, as Shmuel told Rav Yehuda. L48-49 Rabbi Elazar in the name of Rav, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "problem": "Shmuel, not Rabbi Elazar, said this to Rav Yehuda.",
+   "fix": "Shmuel said to Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "דהאמר ליה שמואל לרב יהודה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "problem": "The reading of the first clause as the Rabbis and the latter as Rabbi Tarfon is Shmuel's, not Rabbi Elazar's.",
+   "fix": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "דהאמר ליה שמואל לרב יהודה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "problem": "The statement cut off at the foot of the amud is Rabbi Elazar's in the name of Rav, not Shmuel's; the page summary says Rabbi Elazar.",
+   "fix": "Rabbi Elazar, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "רבי אלעזר משמיה דרב אמר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 derived ruling on an analytical topic",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines state how Shmuel reads the Mishnah, not any halacha; the topic is analytical and continues onto the next amud.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "רישא רבנן וסיפא רבי טרפון"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page or in Rashi speaks of practice in later generations.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דהלכתא גמירא לה דממונא הוא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "רישא רבנן וסיפא רבי טרפון"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a tam (an ox that has not gored four times)",
+   "problem": "A tam is an ox that has not yet gored three times (the glossary and Rashi's three times agree); four is wrong.",
+   "fix": "a tam (an ox that has not gored three times)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ושור המועד. ג'"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "problem": "This clause is the anonymous Mishnah; Rabbi Elazar speaks only at lines 39-40.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "הבהמה אינה מועדת"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is so even for biting and for all damages",
+   "problem": "This is Rashi's comment; the Gemara on this amud says nothing of the kind.",
+   "fix": "Rashi explains that this is so even for biting and for all damages",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אפילו בנשיכה ובכל נזקין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English wrong",
+   "quote": "to kill them. \"And if he seized\"",
+   "problem": "The line says 'to teach us. More than he damaged'; the English shown belongs to line 26.",
+   "fix": "to teach us. \"More than he damaged\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לאשמועינן: יותר על מה שהזיק"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English wrong",
+   "quote": "within the law of a mu'ad. \"More than he damaged\"",
+   "problem": "The line says 'to kill them. And if he seized, the one damaged, in Babylonia, we do not'; the English shown belongs to another line.",
+   "fix": "to kill them. \"And if he seized\" - the one who was damaged, in Babylonia, we do not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "להורגן: ואי תפיס. ניזק בבבל לא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English wrong",
+   "quote": "Gemara: \"And it teaches: An animal is not mu'ad\"",
+   "problem": "The line says 'a refutation, for it is not clear-cut to him to teach'; the English belongs to line 50.",
+   "fix": "a refutation, for it is not clear-cut to him to teach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "תיובתא היא דלא פסיקא ליה למיתני"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English wrong",
+   "quote": "a refutation, for it is not clear-cut to him to teach",
+   "problem": "The line says 'Gemara: And it teaches, An animal is not mu'ad'; the English belongs to line 14.",
+   "fix": "Gemara: \"And it teaches: An animal is not mu'ad\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "וקתני הבהמה אינה מועדת"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "that is why it does count",
+   "problem": "The Hebrew says that is why it does NOT count (pit and fire).",
+   "fix": "that is why it does not count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "להכי לא חשיב"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P5 Gemara's reading put as the Mishnah's words",
+   "quote": "There, the Mishnah says, the animal is not mu'ad to pay the whole",
+   "problem": "The Mishnah says only that the animal is not mu'ad; 'to pay the whole, but pays half' is the Gemara's reading.",
+   "fix": "There, the Gemara reads the Mishnah: the animal is not mu'ad to pay the whole"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "The closing rule of that teaching is called a refutation",
+   "problem": "The closing rule is not itself called a refutation; its wording yields a refutation of the view that half damage is a fine.",
+   "fix": "The wording of the closing rule yields a refutation of the view that half the damage is a fine",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "The content of the next amud beyond the context lines; the printed page scan."
+ ]
+}

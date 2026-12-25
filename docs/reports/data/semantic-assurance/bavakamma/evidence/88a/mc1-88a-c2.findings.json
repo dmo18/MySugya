@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-88a-c2",
+ "daf": "88a",
+ "pageReading": "Lines 1-3: end of an objection begun on 87b (only an injury that lowered her value was asked about, not a wound that did not); Rabbi Yosei bar Chanina: he wounded her face and lowered her value.\nLines 4-8: Mishnah quote on injuring another's Canaanite slave; anonymous Gemara gives Rabbi Yehuda's reason (brother excludes slave) and the Rabbis (brother in mitzvot).\nLines 8-11: objection to Rabbi Yehuda from conspiring witnesses; Rava citing Rav Sheshet answers from 'you shall put away the evil'.\nLines 11-14: objection to Rabbis from kingship; answered by convert difficulty and 'from among your brothers' meaning the choicest.\nLines 15-33: objection to Rabbis from testimony; Ulla's kal vachomer from a woman; minor, woman, common point rejected (not a man); robber rejected; robber plus one of them.\nLines 33-53: Mar son of Ravina derives from 'Fathers shall not be put to death for children'; convert objection answered (lineage below); if convert were disqualified the verse would be written otherwise; conclusion slave unfit, convert fit; 'for fathers' written to match.\nLines 53-55: Mishnah quote on deaf-mute, imbecile, minor; the mother of Rav Shmuel bar Abba, married to Rabbi Abba, wrote her property to her son; after she died (story cut off; catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, in the name of Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "מאי טעמא דרבי יהודה אמר קרא"
+   },
+   "problem": "Rabbi Yehuda's reason from 'a man and his brother' is given by the anonymous Gemara. Rava in the name of Rav Sheshet speaks only later, on line 10.",
+   "fix": "Gemara, explaining Rabbi Yehuda"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "from the words of the Mishnahs themselves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "קרא ובערת הרע מקרבך"
+   },
+   "problem": "The two difficulties are answered from words of Torah verses, not from any Mishnah.",
+   "fix": "The Gemara answers each difficulty from the words of the verses themselves: \"you shall put away the evil from your midst\" and \"from among your brothers\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "אלא תיתי מגזלן ומחד מהנך"
+   },
+   "problem": "Nothing on the page says anything about doubts or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "from which you learn three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "דשמעת מינה תרי"
+   },
+   "problem": "The Gemara says two things are learned (and the text then lists two). The visual item likewise speaks of 'three halves' of the verse, which has two.",
+   "fix": "from which you learn two things; \"The two halves of the verse\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "which the Gemara accepts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "אלא מדכתב רחמנא לא יומתו אבות על בנים"
+   },
+   "problem": "The Gemara rejects the possibility that a convert is disqualified and concludes that a convert is fit to testify.",
+   "fix": "which the Gemara rejects."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "איידי דכתב לא יומתו אבות על בנים"
+   },
+   "problem": "The lines state no halachic ruling in these words; the field turns a derivation about the wording of a verse into a declared halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[1].label",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[0].answer",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "The mother of Rabbi Abba from Hagronya was married to Rav Shmuel bar Abba.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "אימיה דרב שמואל בר אבא מהגרוניא הות נסיבא ליה לר' אבא"
+   },
+   "problem": "The two names are exchanged throughout the topic: she is the mother of Rav Shmuel bar Abba, she was married to Rabbi Abba, and she wrote her property to Rav Shmuel bar Abba her son.",
+   "fix": "The mother of Rav Shmuel bar Abba from Hagronya was married to Rabbi Abba. She wrote her property to her son, Rav Shmuel bar Abba."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (dropped not)",
+   "quote": "the disqualification is derived for us from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "לא נפקא לן פסולא מאחיך"
+   },
+   "problem": "The Hebrew says the disqualification is NOT derived from 'your brother'; the 'not' is missing.",
+   "fix": "the disqualification is not derived for us from \"your brother\", let it come"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "in both halves? Let it write in the first half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "דכתיב אנשים ולא קטנים ועוד"
+   },
+   "problem": "This English belongs to another line (Rashi 48); this line says that 'men' is written and not minors, and also.",
+   "fix": "since \"men\" is written, and not minors. And also,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "since \"men\" is written, and not minors",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "בתרוייהו לכתוב ברישיה על בניהם"
+   },
+   "problem": "This English belongs to Rashi 19; this line says 'in both of them; let it write in the first half for their children'.",
+   "fix": "in both halves? Let it write in the first half \"for their children\","
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "They are not exempt in all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אינן בכל המצות. אלא במקצת"
+   },
+   "problem": "The Hebrew says they are not in all the mitzvot (only in some). 'Not exempt in all' adds a word that says the opposite.",
+   "fix": "\"They are not in all"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 593,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Rashi's cited references (Makkot 8b, Yevamot 45b and 62a, Shevuot 30a, Sanhedrin 27b) were not looked up in their sources."
+ ]
+}

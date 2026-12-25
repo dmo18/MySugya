@@ -1,0 +1,317 @@
+{
+ "reviewId": "mc1-8b-c1",
+ "daf": "8b",
+ "pageReading": "Lines 1-4: the objection begun on 8a: let the buyer say the same with damages. The Gemara answers that the case is orphans, who need not pay, so the lien is on the buyer and the threat cannot be the reason (Rashi: the seller died and left no land). Lines 4-7: rather, he says that the rule against collecting from sold land while there is free land is for his benefit and he does not want it. Lines 7-11: this is like Rava, that one who refuses a rule of the Sages such as this is listened to; such as this is like Rav Huna, a woman may say I will not be supported and will not work (the reason of insufficient earnings is Rashi's). Lines 11-16: obvious: if the buyer sold middle and poor and kept the best, all collect from the best, as it is last and he does not have the others. Lines 16-18: if he sold the best and kept the others, what then? Abaye thought all collect from the best. Lines 18-27: Rava answers that the first sold the second every right he had, so the second buyer too can send them to the middle and poor land. Lines 27-31: Rava: Reuven sold all to Shimon, Shimon sold one field to Levi; Reuven's creditor collects from either. Lines 31-38: said only if Levi bought middle land, and only if he left no similar middle land with Shimon. Lines 38-43: Abaye: Reuven sold with a guarantee and his creditor took the field; Reuven may argue the case, as the loss returns to him. Lines 43-45: some say even without a guarantee, because of Shimon's complaint. Lines 45-47: Abaye begins a case of a sale without a guarantee; it is cut off, and line 47 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מאי סבר אביי למימר אתו כולהו גבו מעידית"
+   },
+   "problem": "The page says that Abaye thought to say they collect from the best land and that Rava answered him. The write-up exchanges the two sages. Here the first view (\"Rava thought\") is credited to Rava. The step's own source note says \"Abaye thought\".",
+   "fix": "Abaye. The view that all collect from the best land is Abaye's in every one of these places: \"Abaye thought that they all collect from the best land. Rava told him\"; step 3 speaker Abaye, \"Abaye thought to say\"; \"Rava agrees with Abaye\"; \"That was what Abaye thought to say. Rava says\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "א\"ל רבא מה"
+   },
+   "problem": "The page says that Abaye thought to say they collect from the best land and that Rava answered him. The write-up exchanges the two sages. Here Rava's reply (lines 18 to 27, that the second buyer gets every right of the first) is credited to Abaye. It also contradicts the page summary and this topic's finalRuling, which name Rava.",
+   "fix": "Rava, in every one of these places."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; S2 beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "א\"ל רבא מה"
+   },
+   "problem": "The page gives Rava's reply to Abaye and never says that the halacha follows it.",
+   "fix": "Rava says that a second buyer gets every right that the first buyer had in the field, so he can use the first buyer's argument."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "ובינונית וזיבורית ליתנהו גביה"
+   },
+   "problem": "The Rambam is not on this page. The lines give only the case and its reason.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the Sages gave a wife support in return for her work because her work might not be enough to feed her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "דמשום תקנתא דידי דדלמא לא ספקי לי מזונות במעשה ידי תקינו לי רבנן מזונות"
+   },
+   "problem": "Only Rashi (entries 25 to 28) gives this reason. The Gemara (lines 9 to 11) quotes only the woman's words.",
+   "fix": "Rashi explains that the Sages gave a wife support in return for her work because her work might not be enough to feed her, so she may give up this rule."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אבל שייר בינונית דכוותיה גבי שמעון לא גבי מיניה"
+   },
+   "problem": "The page says nothing about doubts or stringency. This is about which land a creditor may take.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradicts itself; speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ולא אמרן אלא דזבן בינונית"
+   },
+   "problem": "The limit opens with \"we said this only\", the Gemara's qualification of Rava's rule. The same topic says so: coreMove has \"the Gemara limits it twice\", finalRuling has \"The Gemara adds\", and the parallel step 3 is labelled Gemara.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Some say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "ואמר אביי ראובן שמכר שדה לשמעון שלא באחריות"
+   },
+   "problem": "The new case is opened with \"And Abaye said\". The \"some say\" ended on line 45. The topic's whats and the summary also name Abaye.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "of Reuven\": \"And we said this only\" - that he collects from Levi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "להכי לא גבי מעידית משום"
+   },
+   "problem": "This English belongs to Rashi 55. Rashi 15 explains why he does not collect from the best land.",
+   "fix": "\"Rather\" - this is why he does not collect from the best land, because"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "\"Rather\" - this is why he does not collect from the best land, because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "דראובן: ולא אמרן. דגובה מלוי"
+   },
+   "problem": "This English belongs to Rashi 15. Rashi 55 ends the words \"the property of Reuven\" and explains that the limit is about collecting from Levi.",
+   "fix": "of Reuven\": \"And we said this only\" - that he collects from Levi:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "collect, for he says, \"I want the Rabbis' rule,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "בההיא תקנתא לא ניחא לי: פשיטא. בניחותא"
+   },
+   "problem": "This English belongs to Rashi 38. Read with entry 28 it makes the woman say she wants the rule, when she says she does not.",
+   "fix": "rule\": \"It is obvious\" - said calmly [as a statement, not a question]: \"The buyer sold\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "\"It is obvious\" - said calmly [as a statement, not a question]: \"The buyer sold\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "גבו דאמר בעינא בתקנתא דרבנן"
+   },
+   "problem": "This English belongs to Rashi 29. Rashi 38 says that they do not collect from the first buyer, since he says that he wants the Rabbis' rule.",
+   "fix": "collect, for he says, \"I want the Rabbis' rule,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "he does have the middle land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "ובינונית הא לית ליה"
+   },
+   "problem": "Rashi says that he does not have the middle land now, which is why he cannot send them to it.",
+   "fix": "is placed on it, and he does not have the middle land"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "the best land that the one buyer bought last",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "להכי לא גבי מעידית"
+   },
+   "problem": "The question itself, and that this buyer bought the best land last, are stated on 8a (lines 38 to 40). On this amud Rashi 15 shows the question only by its answer, and the case appears only in the next topic (line 13, Rashi 30). The background item already covers it. coreTension (\"his last field is the best one\") rests on the same fact.",
+   "fix": "Why may the buyer keep the claimants from all collecting from the best land?",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-008b-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "if the intermediate-quality and inferior quality land were in his possession",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-008b-l13",
+    "quote": "דְּהָא אַחֲרוֹנָה הִיא"
+   },
+   "problem": "The Hebrew gives a reason first: \"for it is the last\", and says outright that the other land is not with him. The shown English leaves out the first reason and turns the second into a condition.",
+   "fix": "For it is the last, and the intermediate-quality and inferior-quality land are not in his possession, so that he could say to them"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 450,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's reference to Shevuot 41a, which is outside the packet"
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-34b-c2",
+ "daf": "34b",
+ "pageReading": "Lines 1-4: Abaye's objection continues from 34a: a tam would be stricter than a mu'ad; perhaps Rabbi Yehuda agrees (tam liable, mu'ad exempt), but that was said about guarding, not payment. 5-11: baraita of Rabbi Yehuda (maneh ox gores five-sela ox): equal split rejected from mu'ad, kal vachomer. 11-13: Rabbi Yochanan: they differ over the gain of the carcass, all to the injured party or half. 13-20: what troubled Rabbi Yehuda; baraita with five-sela ox goring maneh ox; no damager gains, and shalem yeshalem: owners pay, do not take. 20-26: why the verse: even where the injured party loses nothing. 26-34: Rav Acha bar Tachlifa asks Rava how a tam could pay more than half; Rabbi Yehuda also divides the loss from death; source: and also the dead one, two teachings. 34-44: Mishnah, liable for ox or for himself; shaming, slave's eye and tooth; parents, fire on Shabbat; liable with his life. 44-52: Rabbi Abbahu before Rabbi Yochanan, destructive acts exempt except wounding and kindling; rejected, or else needed for dog or ash; the Mishnah quoted and compared with his ox, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, direction of the exchange reversed",
+   "quote": "Rava asks Rav Acha bar Tachlifa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "א\"ל רב אחא"
+   },
+   "problem": "The Hebrew has Rav Acha bar Tachlifa asking Rava; the topic (What's, step speaker, quiz) says Rava asks or finds the difficulty, contradicting the page summary.",
+   "fix": "Rav Acha bar Tachlifa asks Rava; step 1 speaker: Rav Acha bar Tachlifa, to Rava; step 2 speaker: Rava; quiz: What does Rav Acha bar Tachlifa find difficult?"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / obligated)",
+   "quote": "and for a mu'ad he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ומועד פטור"
+   },
+   "problem": "Rashi says that for a mu'ad he is exempt; the English says obligated, the opposite.",
+   "fix": "and for a mu'ad he is exempt."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation reversed",
+   "quote": "for they do have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דלית להו"
+   },
+   "problem": "Rashi says that they have no partnership at all; the English says they do have one.",
+   "fix": "for they have no partnership at all."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye (continued)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אלא א\"ר\nיוחנן"
+   },
+   "problem": "The explanation about the gain in the carcass is Rabbi Yochanan's (Amar Rabbi Yochanan), not Abaye's.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate its line",
+   "quote": "Mishnah. \"If his ox shamed someone, he is exempt\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מזיק חצי החי"
+   },
+   "problem": "This line of Rashi counts the damager's share of the live ox (two and a half sela); the English shows a Mishnah quotation about shaming (exchanged with line 59).",
+   "fix": "the one who damaged takes half the live one, which is two and a half sela,"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate its line",
+   "quote": "the one who damaged takes half the live one, which is two and a half sela",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "שורו שבייש פטור"
+   },
+   "problem": "This line is the Mishnah heading about an ox that shamed; the English is that of line 20.",
+   "fix": "Mishnah. \"If his ox shamed someone, he is exempt\" -"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "seventy-five from the live ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ומפסיד\nע\"ה משור החי"
+   },
+   "problem": "The abbreviation is read as the number seventy-five. In this case the whole live ox is worth five sela (twenty zuz), so nobody can lose seventy-five from it; Rashi gives no such figure.",
+   "fix": "[and loses] from the live ox (expand the abbreviation by its sense, not as a numeral)."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     37
+    ],
+    "quote": "כיצד שורו"
+   },
+   "problem": "The shaming case is part of the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / liable)",
+   "quote": "The reason is that he is exempt with his life.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "שהוא מתחייב\nבנפשו"
+   },
+   "problem": "The Mishnah says the reason is that he is liable with his life; the text says exempt.",
+   "fix": "The reason is that he is liable with his life."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "חוץ מחובל"
+   },
+   "problem": "The teaching has two exceptions, one who wounds and one who kindles, not three; Rashi says only that they too are exempt.",
+   "fix": "two exceptions; these two are also exempt."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "הוא דומיא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any ruling; the discussion is cut off.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "הוא דומיא"
+   },
+   "problem": "The topic is unresolved and cut off, so finalRuling must be empty; it claims a halachic conclusion and then states a question.",
+   "fix": "(empty)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 476,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The exact expansion of the abbreviation in Rashi line 26 could not be settled from the packet.",
+  "Cross-references to other folios (10b, 26a, tractate Shabbat, 45b) were not looked up."
+ ]
+}

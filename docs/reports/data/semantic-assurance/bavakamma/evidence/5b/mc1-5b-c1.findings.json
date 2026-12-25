@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-5b-c1",
+ "daf": "5b",
+ "pageReading": "Lines 1-2: the explanation of the Mishnah begun on 5a goes on: let the Torah write two and the other will come from them; then he says one does not come from two. Lines 2-5: Rava: if you put the pit among them, all are learned by what they share, except the horn, because one can object that all the others are mu'ad from the start. Lines 5-7: for the one who says the horn is on the contrary stronger, since it intends to do damage, even the horn is learned. Lines 7-8: then for what law did the Torah write them? For their own laws. Lines 8-9 the horn: to distinguish tam from mu'ad. Lines 9-10 tooth and foot: to exempt them in the public domain. Lines 10-12 the pit: to exempt vessels; for Rabbi Yehuda, who holds one liable for vessels, to exempt a person. Line 12 a person: to make him liable for four things. Lines 13-14 fire: to exempt what is hidden; for Rabbi Yehuda, who holds one liable for it, what does it include? Line 15 is the catchword and the answer is not on this amud. Rashi works through each pair with the pit, explains why Rava chose the pit, and says the pit in fact had to be written.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita says that one is not learned from two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "הדר אמר חדא מתרתי לא אתי"
+   },
+   "problem": "The words being explained are the Mishnah's ('neither of these, which have a spirit of life'); no baraita is quoted here. The topic's own display.whats calls it an explanation of the Mishnah.",
+   "fix": "The Mishnah, as explained here, says that one is not learned from two"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "משום דאיכא למיפרך מה לכולהו שכן מועדין מתחילתן"
+   },
+   "problem": "This reason is the continuation of Rava's own sentence that begins on line 2, with no new speaker. The topic's first quiz question also calls it Rava's words, so the screen contradicts itself.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "לאתויי מאי"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or a later ruling, and the topic ends on an unanswered question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אלא למאי הלכתא כתבינהו רחמנא להלכותיהן"
+   },
+   "problem": "The Gemara explains why the Torah wrote each category; it states no halachic ruling. The items are partly disputed by Rabbi Yehuda, and the resolution says the discussion is cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so for him those three categories need another reason",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     14
+    ],
+    "quote": "ולרבי יהודה דמחייב על נזקי טמון באש"
+   },
+   "problem": "Rabbi Yehuda appears for two categories only, the pit and fire, as the same field says.",
+   "fix": "so for him those two categories need another reason"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "what does the pit come to liable?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לפטור בו את האדם"
+   },
+   "problem": "For Rabbi Yehuda the pit was written to exempt in the case of a person, not to make liable. The question reverses the law.",
+   "fix": "For Rabbi Yehuda, what does the pit come to exempt?"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "which is not so for the pit: \"And for the one who says\" etc. - it was not explained where:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "אף אני אביא כל אלו אבל קרן לא אתיא מינייהו דאיכא למיפרך"
+   },
+   "problem": "The English is that of another line (entry 60). This Hebrew says that all these are brought in but the horn is not learned from them, since one can object.",
+   "fix": "etc., so I too will bring in all these.\" But the horn is not learned from them, for one can object:"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "etc., so I too will bring in all these.\" But the horn is not learned from them, for one can object:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "מה שאין כן בבור: ולמאן דאמר כו'. לא איתפרש היכא"
+   },
+   "problem": "The English is that of another line (entry 32). This Hebrew ends the point about the pit and then says that the place of the other view was not explained.",
+   "fix": "which is not so for the pit: \"And for the one who says\" etc. - it was not explained where:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "To obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "נקט לה נמי: לפטור"
+   },
+   "problem": "The Hebrew word is 'to exempt'; the English says the opposite. The comment goes on 'an ox and not a person', an exemption.",
+   "fix": "\"To exempt"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "And this is so for the ox, the pit and the mav'eh.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "מה שאין כן בשור ובור ומבעה"
+   },
+   "problem": "The Hebrew says 'which is not so' for the ox, the pit and the mav'eh: the exemption for what is hidden belongs to fire alone. The English reverses it.",
+   "fix": "which is not so for the ox, the pit and the mav'eh."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "P18",
+   "quote": "the ox is not like the mav'eh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ותיתי אידך מינייהו"
+   },
+   "problem": "The term mav'eh has no gloss at its only use in the write-up, and the glossary does not have it.",
+   "fix": "Add a short gloss, for example that Rashi on this amud takes it as the tooth, and as a person according to Rav.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 209,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Whether the printed Hebrew matches a scan of the Vilna page.",
+  "Rashi's references to 26a, 60a and the chapters named, and the source of the view that the horn is stronger: not in the packet."
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-73a-c2",
+ "daf": "73a",
+ "pageReading": "Lines 1-5: end of the statement on Rava's reason (loss of purchasers); practical difference between the two versions: two against one and two against the other, or disqualification for robbery; no novelty there, but loss to purchasers. Lines 5-8: R. Yirmeya of Difti: Rav Pappa acted like Rava; Rav Ashi: halakha like Abaye, in ya'al kegam. Lines 8-10: cites Mishnah, two witnesses to theft and slaughter/sale found conspiring pay all. 10-16: objection to Abaye if testimonies and exposures were sequential. 16-20: answer exposed on slaughter first, rejected. 20-21: they testified at once and were exposed. 21-27: baraita: two witnesses; exposed on theft, all void; on slaughter, he pays double and they pay three; R. Yosei: only with two testimonies, with one testimony all void. 28-38: what are two and one testimony; two groups rejected; rather one group one after the other is like two testimonies, at once is not. 38-48: assumed all hold within time of speech is like speech; proposal that Rabbis hold from now on and R. Yosei retroactive; rejected; rather they dispute whether within time of speech is like speech; the Rabbis' view is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Ashi of Difti",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "רבי ירמיה מדפתי"
+   },
+   "problem": "The two sages are exchanged. Rabbi Yirmeya of Difti reports that Rav Pappa acted like Rava, and Rav Ashi says the halakha is like Abaye. The write-up says the reverse and contradicts the page summary.",
+   "fix": "Rabbi Yirmeya of Difti says Rav Pappa acted like Rava; Rav Ashi says the halakha is like Abaye."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "הלכתא כוותיה דאביי"
+   },
+   "problem": "The page and its Rashi say nothing about the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that since they testified at once, one cannot say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ליכא למימר בשעת עדות טביחה"
+   },
+   "problem": "The Gemara only says that they testified at once and were exposed; the reasoning that one cannot say they were unfit is Rashi's.",
+   "fix": "Rashi explains that since they testified at once, one cannot say ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "they must be exposed on the slaughter first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אי בבת אחת אי בזה"
+   },
+   "problem": "Rashi allows exposure on both at once; the slaughter-first condition applies to exposure one after the other. Said alone, this suggests simultaneous exposure does not do.",
+   "fix": "Rashi adds that if they are exposed one after the other, it must be on the slaughter first.",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three testimonies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "בשתי עדיות ממש"
+   },
+   "problem": "The baraita speaks of two witnesses and two testimonies (and one testimony like two). The topic says three throughout.",
+   "fix": "Two witnesses, two testimonies, one testimony that is like two."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "והוא פטור"
+   },
+   "problem": "Rashi says the witnesses pay the double payment and the accused is exempt, not liable.",
+   "fix": "they pay the double payment and he is exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they are liable [for the slaughter]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "והוזמו על הטביחה פטורין"
+   },
+   "problem": "The Hebrew says they are exempt (פטורין).",
+   "fix": "exposed on the slaughter, they are exempt."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "that when they testified they were unfit, for he holds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "אבל בעדות אחת בבת אחת"
+   },
+   "problem": "This English belongs to line 39; line 34 reads: but with one testimony, at once - that they testified.",
+   "fix": "\"But with one testimony, at once\" - that they testified"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"but with one testimony, at once\" - that they testified",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "דכי אסהוד פסולין הוו"
+   },
+   "problem": "This English belongs to line 34; line 39 reads: the matter that when they testified they were unfit, for he holds.",
+   "fix": "[clear] that when they testified they were unfit, for he holds,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "where they are exposed, they are not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "דלא מיתזמי לא"
+   },
+   "problem": "The Hebrew says where they are NOT exposed (דלא מיתזמי).",
+   "fix": "On the theft, where they are not exposed, they are not"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Baraita, first opinion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "מאי לאו בהא קמיפלגי"
+   },
+   "problem": "This step is the Gemara's proposed explanation of the dispute, not words of the baraita (compare step 10).",
+   "fix": "Gemara, explaining the Rabbis"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "רבנן סברי תוך כדי דיבור"
+   },
+   "problem": "The discussion is cut off at the foot of the amud and no halakhic ruling is stated; the field must be empty.",
+   "fix": "(empty)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Printed page against a scan; only the packet text was read."
+ ]
+}

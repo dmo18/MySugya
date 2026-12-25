@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-64b-c1",
+ "daf": "64b",
+ "pageReading": "Lines 1-7: the question of 64a is a good one; answer: including everything would come from the last general term, but 'alive' is written there, so animals only, hence 'if it is indeed found'. Lines 7-10: objection, two adjacent general terms; Ravina cites the West: place the specific term between them. Lines 11-15: 'ox' includes items not alive, movable with intrinsic value. Lines 15-18: 'donkey' includes a distinct item. Lines 18-22: 'sheep' has no use, so read as amplification, restriction, amplification, as the school of Rabbi Yishmael on 'in the water'. Lines 22-25: everything is included; the three details exclude land, slaves, documents; 'theft' and 'alive' serve Rav. Lines 25-33: the view of one verse for a thief and one for the false claimant uses 'if it is indeed found' for Rava bar Ahilai's reason for Rav: admission to a fine and then witnesses, exempt. Lines 33-36: the view that both are about the claimant learns self-incrimination from 'whom the judges convict'. Lines 36-40: the first view uses that verse for admission to a fine (Rashi: without later witnesses). Lines 40-41: the second view holds him liable if witnesses came. Lines 41-44: why the details for the first view; a repeated passage is repeated for something new in it. Lines 44-46: perhaps the thief himself only with an oath; Rabbi Yaakov's baraita rejects it. Lines 46-50: Abaye explains by kal vachomer from the claimant; the extra words teach even without an oath. Lines 50-51: but 'if it is indeed found' is needed for the baraita on 'his hand', cut off; line 51 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "גניבה וחיים לכדרב דאמר אחייה לקרן כעין שגנב"
+   },
+   "problem": "Nothing on the page speaks of a doubt or of ruling stringently. The unit ends with Rav's teaching about the principal.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     40
+    ],
+    "quote": "ומד תרוייהו בטוען טענת גנב"
+   },
+   "problem": "The Gemara sets out two views only: one verse for a thief and one for the guardian, or both for the guardian. The same topic goes on to speak of a first and a second view only.",
+   "fix": "There are two views about a pair of verses / The two views use the same words differently"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The first view has three sources about one who admits to a fine.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     61
+    ],
+    "quote": "ואייתר ליה אם המצא תמצא לפטור אפילו באו עדים דאי לא כתיב אלא חד קרא"
+   },
+   "problem": "The first view has two sources about one who admits: \"if it is indeed found\" and \"whom the judges convict\". Rashi contrasts one verse alone with the one extra verse, so there are two.",
+   "fix": "The first view has two sources about one who admits to a fine."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava bar Ahilai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "ולמד תרוייהו בטוען טענת גנב דהאי אם המצא תמצא מפיק ליה לגנב עצמו מרשיע עצמו מנלן"
+   },
+   "problem": "The question about the source of the other view is asked by the Gemara. Rava bar Ahilai's words end at \"which excludes one who incriminates himself\".",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "and afterwards witnesses came, is exempt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "קסבר מודה בקנס ואחכ באו עדים חייב"
+   },
+   "problem": "The Hebrew says that this view holds him liable. The step's own label and note, and the topic's resolution, also say liable.",
+   "fix": "and afterwards witnesses came, is liable."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that land, slaves and documents are already excluded by the specific terms written in \"for every matter of transgression\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63,
+     64
+    ],
+    "quote": "אי למעוטי קרקעות ועבדים ושטרות כדאמרן הא אימעיטו להו להנך מהנך פרטי דכתיבי בעל כל דבר פשע"
+   },
+   "problem": "The Gemara only asks why all these specific terms are needed. That these items are already excluded by the other verse is Rashi's explanation.",
+   "fix": "Rashi explains that land, slaves and documents are already excluded by the specific terms written in \"for every matter of transgression\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אמר אביי לא לכתוב רחמנא שנים ישלם בגנב וליתי בקו מטוען טענת גנב"
+   },
+   "problem": "The kal vachomer is said by Abaye, who is named on the line. The summary, coreMove and quiz of the topic also credit Abaye.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "והאי אם המצא להכי הוא דאתא הא מיבעי ליה לכדתניא ידו"
+   },
+   "problem": "The page states no halachic ruling here. Abaye explains a baraita, and the topic's resolution says a further question is still open when the page ends, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "And we expound this from the amplification, and not from the meaning [of the verse],",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אף כל כללא גופיה חיים כתיב ביה"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 26 (ומריבויא דרשינן לה).",
+   "fix": "[comes] \"so too everything\", and in that general term itself \"alive\" is written."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "[comes] \"so too everything\", and in that general term itself \"alive\" is written.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ומריבויא דרשינן לה ולא ממשמעותא"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 5 (אף כל כללא גופיה).",
+   "fix": "And we expound this from the amplification, and not from the meaning [of the verse],"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped, P7",
+   "quote": "this is expounded as a general term and a specific term, so as to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "לא אין זה נדרש בכלל ופרט דלא ליתרבי אלא כעין הפרט אלא בריבה ומיעט וריבה"
+   },
+   "problem": "Rashi says this is NOT expounded as a general term and a specific term, but as an amplification, a restriction and an amplification. The English drops the negative and says the opposite.",
+   "fix": "we do not, this is not expounded as a general term and a specific term, so as to"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling, P7",
+   "quote": "that he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "למודה בקנס דפטור"
+   },
+   "problem": "The Hebrew says he is exempt, not obligated.",
+   "fix": "that he is exempt\" - if witnesses did not come afterwards."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 420,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed or scanned page",
+  "Whether the passages cited from the previous amud (63b) in the shown English are placed there, since only 64a and 65a lines are in the packet",
+  "Verse references were checked from knowledge only, with no outside source opened"
+ ]
+}

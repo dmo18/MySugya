@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-6a-c2",
+ "daf": "6a",
+ "pageReading": "L1: end of the answer begun on 5b: fire includes scorching a plowed field and singeing stones. L1-4: what does 'what they share' add? Abaye: stone, knife, load put on a roof that fell in an ordinary wind and damaged. L4-7: while moving it is fire. L8-11: at rest and ownerless, for Rav and Shmuel it is pit. L12-13: not ownerless, for Shmuel it is pit. L13-17: ownerless but unlike pit (another force); fire answers; fire goes and damages; pit answers; the argument returns. L17-19: Rava: a pit rolled by feet of people and animals. L19-28: ownerless is pit; not ownerless is pit for Shmuel; ownerless but unlike pit since his act did not cause it; ox answers; ox goes and damages; pit answers. L28-32: Rav Adda bar Ahava: baraita on opening gutters and clearing caves, liable though permitted in the rainy season. L32-41: moving is his force; at rest, pit; unlike pit because permitted. L42 catchword 'ox': the argument continues on 6b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמר אביי לאתויי"
+   },
+   "problem": "The case of the stone, knife and load on the roof is stated by Abaye, not Shmuel.",
+   "fix": "Abaye."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "for Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "לשמואל דאמר"
+   },
+   "problem": "The one who disputes Rav about ownerless hazards and says all are learned from his pit is Shmuel, not Abaye.",
+   "fix": "for Shmuel / for both Rav and Shmuel."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer or speaker credited",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "דאפקרינהו ולא דמו לבור"
+   },
+   "problem": "The distinction from the pit is the anonymous Gemara's answer; no 'Abaye said' stands on this step.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "each of the three answers the objection to the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "בור תוכיח וחזר הדין"
+   },
+   "problem": "In this case the argument goes around between two sources, fire and the pit, not three.",
+   "fix": "each of the two answers the objection to the other"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "בור תוכיח וחזר הדין"
+   },
+   "problem": "The lines state no halachic ruling; this is an analytical derivation inside one amora's explanation.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "this is no reason to liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "שאין מעשיו גרמו לו שור יוכיח"
+   },
+   "problem": "The ox shows that the lack of his own act is no reason to exempt; the text says 'liable', which reverses it and is broken English.",
+   "fix": "this is no reason to exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he put a stone in the public domain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "לאתויי בור המתגלגל ברגלי אדם"
+   },
+   "problem": "The Gemara mentions no stone and no placing in the public domain; that description is Rashi's.",
+   "fix": "Rashi explains that he put a stone in the public domain"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אם הזיקו חייבים לשלם"
+   },
+   "problem": "Nothing on the amud or in Rashi says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, negation dropped",
+   "quote": "that it is notched all the way on both sides",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שלא נפגמה מב' צדדין"
+   },
+   "problem": "Rashi says it is NOT notched completely on both sides; the English says the opposite.",
+   "fix": "that it is not notched completely on both sides."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מבור דחייב"
+   },
+   "problem": "Rashi says he is liable (דחייב), not exempt.",
+   "fix": "we learn from the pit that he is liable, for just as"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "their caves\" - and throw their dung into the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ואלו הן פותקין ביבותיהן"
+   },
+   "problem": "This line reads 'into the public domain, and these are they: open their gutters'; its English is that of line 53.",
+   "fix": "into the public domain, and these are they: \"open their gutters\","
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "into the public domain, and these are they",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "ומשליכין זבליהן לרה\"ר"
+   },
+   "problem": "This line reads 'their caves: and throw their dung into the public domain'; its English is that of line 50.",
+   "fix": "their caves\" - and throw their dung into the public domain:"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The cross references in Rashi (Chullin 17b, 28b, 49b) against their own pages.",
+  "The content of 5b beyond the context lines given."
+ ]
+}

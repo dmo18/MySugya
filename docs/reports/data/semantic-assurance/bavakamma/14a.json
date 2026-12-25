@@ -1,0 +1,180 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "14a",
+ "candidateFingerprint": "092578dbcc5f2c082ecca72514ce33c1c36c42aa6c311f1ea81aad805ea7707a",
+ "layerFingerprints": {
+  "writeup": "02deb7b32fe67490ed39071c4fca9c3001dc71ead8889d5027c3cccdc47c2d3f",
+  "rashiEn": "7f4cf96e599edef86aad4c481b4688e592232dc34ac016dc66073926b9c4df11",
+  "rashiLink": "94553c093e7924f436cc43e17084de4dbed75045177adcc4c8803d93315bd590",
+  "segmentEn": "c67fd5cbc19a93ddba1638563fe5dd092790e6dd2cee3d3368b2cb6fa7e48328",
+  "layout": "e0813c03d55d14de1f7b0dde8465e9e3e845761b52d5d6e1078cd77af911c599",
+  "rashiHe": "0a31c9b04ea26cbb9d0484061d0b528b70189e6517c3ee7cb9cb498fe14d2281"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-14a-c1",
+   "contextId": "a1466b737b231a5f1",
+   "role": "discovery",
+   "candidateFingerprint": "f23eb045332c3e46bdeabd1744127e66a43dca845bea898d5523ea66ddc46a75",
+   "reviewerModel": "opus",
+   "agentId": "a1466b737b231a5f1",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "9fef5fc9ded8dbb1aae40aa95d2051024a0159b483f6b97179e215143345083e",
+    "handback": "14c50543ff0f739b0273913b82d0ca18e488d425c661c7354e8afcf8ecb9829e",
+    "key": "b11911a5c8c3a98bcf4a27f42be2921e388a499f0b3c6826465c11e319b9de19"
+   }
+  },
+  {
+   "reviewId": "mc1-14a-c2",
+   "contextId": "a6716545f2568f524",
+   "role": "discovery",
+   "candidateFingerprint": "f23eb045332c3e46bdeabd1744127e66a43dca845bea898d5523ea66ddc46a75",
+   "reviewerModel": "sonnet",
+   "agentId": "a6716545f2568f524",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "b0573a127ae8dbf4131f445ff9b4ed2da931f1a392fd5730c21b9fd93b4185ae",
+    "handback": "3b118f2a8f17d738e52d50b199cfaf9447b407225f22d69fca08dddf45691c42",
+    "key": "26f5b5ed5bf19f31d9e0ba78569c819d940813fa790845da68275c7e00030b3c"
+   }
+  },
+  {
+   "reviewId": "mc1-14a-l1",
+   "contextId": "a78a860be9bfcd9a5",
+   "role": "ledger",
+   "candidateFingerprint": "f23eb045332c3e46bdeabd1744127e66a43dca845bea898d5523ea66ddc46a75",
+   "reviewerModel": "sonnet",
+   "agentId": "a78a860be9bfcd9a5",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "ledger": "90c5ca352df2e640e3a8fc597b71c2ac31506e2aeebc0840da9339aa95206a26",
+    "handback": "7f9c8fb95e310be8772ea286a8af86e1bdc4f57b3060fc1cae1149676695d1b2"
+   },
+   "ledgerEntries": 269,
+   "ledgerClaims": 382
+  },
+  {
+   "reviewId": "mc1-14a-c3",
+   "contextId": "a226b7ce7c9c918ae",
+   "role": "confirmation",
+   "candidateFingerprint": "092578dbcc5f2c082ecca72514ce33c1c36c42aa6c311f1ea81aad805ea7707a",
+   "reviewerModel": "opus",
+   "agentId": "a226b7ce7c9c918ae",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "a3a54a0b87f7f865fc669eaa7ad292e0a04898b6389922767d9a097591be35f2",
+    "handback": "2c50ceda57811963a8a5df08115029c2493e65e0056e62d5f13444dde8ce2c3a",
+    "key": "d0ddf9fac26f61bb49ae080123b838a3ead78c6a6d255021bfa00f9824171c04"
+   }
+  },
+  {
+   "reviewId": "mc1-14a-c4",
+   "contextId": "a4997339f56b558c3",
+   "role": "confirmation",
+   "candidateFingerprint": "092578dbcc5f2c082ecca72514ce33c1c36c42aa6c311f1ea81aad805ea7707a",
+   "reviewerModel": "sonnet",
+   "agentId": "a4997339f56b558c3",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b6b812ba9c04eb1825fa24bbe961b696534feda0614ece63754d4acaded4a886",
+    "handback": "b570d75d37dbdffc4d5c710d0704732be6a77109bed92cc0a2493c8a0119fc42",
+    "key": "131b3707b38d90492a64984b403941212826b22e7ad2e67a41c750de350fa6bd"
+   }
+  },
+  {
+   "reviewId": "mc1-14a-l2",
+   "contextId": "a7ba26a3ced855813",
+   "role": "ledger",
+   "candidateFingerprint": "092578dbcc5f2c082ecca72514ce33c1c36c42aa6c311f1ea81aad805ea7707a",
+   "reviewerModel": "sonnet",
+   "agentId": "a7ba26a3ced855813",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "c9ffe926b8df4df1c5b4d49d44ea6ddd56b907c924c9769df498a324223a6707",
+    "handback": "c27c2895b685b36ebb03a8dcd09e50f3ad61790c711b924b4bfb672ad40cda09"
+   },
+   "ledgerEntries": 269,
+   "ledgerClaims": 356,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "c3e88daa081cb84ad8f867751cce7b1ca4d459f80330c05b7eef36eaf205ff64",
+ "independentRulingsSha256": "88470aeced9c1ed76380c0241053199753e2029fb524e55d2f596aa2d32426b9",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerFlaggedFindings": [
+  "mc1-14a-c2 F14"
+ ],
+ "ownerLayerFlags": [
+  "mc1-14a-c2 F14: segments[bavakamma-014a-l22b].en: In a partners' courtyard the baraita (lines 13 to 16) still makes the owner pay for goring and its offshoots; the exemption is only for shen and regel. Corrected in a later version of the page."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Second version: Sefaria's English on l22b was corrected and three minor points of wording were fixed."
+ ]
+}

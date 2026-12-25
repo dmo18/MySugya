@@ -1,0 +1,394 @@
+{
+ "reviewId": "mc1-105a-c2",
+ "daf": "105a",
+ "pageReading": "Lines 1-8: the answer that he had stood trial (continued from 104b) is objected to (then the fifth too); Rav Huna son of Rav Yehoshua: no fifth for denying a lien on land; Rava: the father's sack deposited with others, principal paid, no fifth since he swore truthfully. Lines 8-29: Gemara quotes the Mishnah's less-than-a-peruta clause; Rav Pappa, two versions; Rava: three bundles for three perutot fell to two, returned two, must return the third, supported by chametz; Rava asks about two bundles for one peruta, resolves no stolen item and no mitzvah of return. Lines 30-41: Rava on the nazir's two hairs; Rav Acha of Difti asks Ravina; Ravina explains; Rava resolves no hair and no mitzvah of shaving. Lines 41-51: Rava asks about a half-closed barrel hole; Rav Yeimar to Rav Ashi brings the Mishnah; rejected. Lines 51-53: Rava quotes the chametz ruling and begins a question, catchword at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three bundles worth one peruta",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "גזל שתי אגודות בפרוטה"
+   },
+   "problem": "Rava's dilemma is about TWO bundles worth one peruta, not three.",
+   "fix": "two bundles worth one peruta (in every listed field)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In Rava's case of three bundles, there can be no stolen item here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "גזל שתי אגודות בפרוטה"
+   },
+   "problem": "The no-stolen-item, no-mitzvah answer is given in the two-bundle case; in the three-bundle case the third bundle must be returned.",
+   "fix": "In Rava's case of two bundles worth one peruta, ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].finalRuling",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "went down to three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "ועמדו על שתים אם החזיר לו שתים"
+   },
+   "problem": "The bundles fell to a value of two perutot, not three.",
+   "fix": "went down in price and stood at two"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "returned three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אם החזיר לו שתים חייב להחזיר לו אחרת"
+   },
+   "problem": "He returned two bundles, and must return the other one. Returning three would leave nothing to return.",
+   "fix": "returned two"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "איכא דאמרי אמר רב פפא"
+   },
+   "problem": "Rav Pappa's statement is given in two versions; the quiz answer itself lists only two.",
+   "fix": "two versions"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "he separates three questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מי אמרינן השתא ליכא גזילה או דלמא"
+   },
+   "problem": "The dilemma and its answer turn on two things, the stolen item and the return; there are no three questions.",
+   "fix": "he separates two questions"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The three cases of bundles",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בעי רבא גזל שתי אגודות בפרוטה"
+   },
+   "problem": "Rava discusses two cases of bundles (three for three perutot, two for one peruta), not three.",
+   "fix": "The two cases of bundles"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rav Pappa, first version",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "חוץ מפחות שוה פרוטה בקרן"
+   },
+   "problem": "This step is the Gemara quoting the words of the Mishnah; Rav Pappa starts speaking only afterwards.",
+   "fix": "Gemara, quoting the Mishnah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi given as Gemara)",
+   "quote": "The Gemara states: and reach the value of a peruta",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "חיישינן שמא תייקר"
+   },
+   "problem": "The Gemara says only that it may go up in price; 'and stand at a peruta' is Rashi's explanation (Rashi 31).",
+   "fix": "Rashi adds: and stand at a peruta."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "רבא אמר הכא במאי"
+   },
+   "problem": "Nothing on the page or in Rashi says any of this became accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "אמר רב הונא בריה דרב יהושע"
+   },
+   "problem": "The page gives two amoraic explanations and states no halakhic decision.",
+   "fix": "Leave finalRuling empty, or name it as the two explanations without saying the halacha follows."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "one is not exempt for an oath sworn in error alone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "ואין חייבין על שגגתה גרידתא"
+   },
+   "problem": "Rashi says one is NOT LIABLE for an erroneous oath alone, so one is exempt; the text says the opposite.",
+   "fix": "Rashi adds that one is not liable for an oath sworn in error alone."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "בעי רבא אגף חציה מהו"
+   },
+   "problem": "The one who quotes the barrel ruling and asks about closing half is Rava, not Rav Ashi.",
+   "fix": "Rava (quoting and asking); Rava's question"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yeimar, to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "רב יימר לרב אשי"
+   },
+   "problem": "Rav Yeimar speaks to Rav Ashi, not to Rava (display.whats says 'Rav Yeimar suggests to Rava').",
+   "fix": "Rav Yeimar, to Rav Ashi"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "they are exempt for a deliberately false oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "וחייבים על זדון השבועה"
+   },
+   "problem": "The Hebrew says they are LIABLE.",
+   "fix": "And they are liable for a deliberately false oath, and for an oath sworn in error"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a word related to \"stopper\". \"He closed half of it\" - there was in it, underneath,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "שגגתה גרידתא כי הכא דליביה"
+   },
+   "problem": "The English belongs to Rashi 54; this line is about an erroneous oath alone. The two entries' English is swapped.",
+   "fix": "its error alone\", as here, where his heart"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "its error alone\", as here, where his heart",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "לשון מגופה אגף חציה היה בה תחתיה"
+   },
+   "problem": "The English belongs to Rashi 25; this line explains 'agaf' as a stopper and 'closed half of it'.",
+   "fix": "a word related to \"stopper\". \"He closed half of it\" - there was in it, underneath,"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "now it is worth a peruta",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "דהשתא לא שויא פרוטה"
+   },
+   "problem": "The Hebrew says it is NOT worth a peruta now.",
+   "fix": "and even though now it is not worth a peruta, since at the time of"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Kelim 10:6 citation in the shown English: cannot be verified from the page.",
+  "Printed page layout against a scan."
+ ]
+}

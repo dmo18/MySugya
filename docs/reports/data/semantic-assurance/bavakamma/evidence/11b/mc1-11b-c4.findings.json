@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-11b-c4",
+ "daf": "11b",
+ "pageReading": "Lines 1-2: end of the answer begun on 11a: one might think part of an afterbirth can come without part of the fetus and is forbidden only by decree because of a case where all of it came out; Ulla teaches otherwise. Lines 2-6: Ulla in the name of Rabbi Elazar: a firstborn killed (torn) within thirty days is not redeemed; so taught Rami bar Chama from 'ach' which limits 'you shall surely redeem'. Lines 6-9: Ulla in the name of Rabbi Elazar: a large animal is acquired by pulling; Gemara objects from the Mishnah (handing over); he follows the Sages of a baraita (both by pulling), Rabbi Shimon says both by lifting. Lines 9-14: brothers who divide: their own clothes are appraised, not those of their sons and daughters; Rav Pappa: sometimes not even theirs, for the eldest brother, so that his words are heeded. Lines 14-20: Ulla/R. Elazar: a guard who passed to a guard is exempt, even paid to unpaid, since he gave it to a person with understanding. Lines 20-25: Rava: liable, even unpaid to paid, since the owner can say I trust you with an oath, not him. Lines 25-32: Ulla/R. Elazar: the halacha is that one collects from slaves; Rav Nachman: even from orphans? No, from him. From him even the cloak on his shoulders! The case is where the slave was made an apotiki, as Rava: slave made apotiki and sold, creditor collects; ox, not; reason: a slave has publicity, an ox does not. Line 33: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that part of it is permitted only as a decree because of all of it",
+   "problem": "The decree forbids the part, it does not permit it.",
+   "fix": "and that part of it is forbidden only as a decree because of all of it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וגזירה מקצתה אטו כולה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].topicTags",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ulla says in the name of Rabbi Shimon",
+   "problem": "Rabbi Elazar and Rabbi Shimon are exchanged through the whole topic: Ulla cites Rabbi Elazar (acquired by pulling), and in the baraita it is Rabbi Shimon who says by lifting.",
+   "fix": "Exchange the names back: Rabbi Elazar states the law of pulling and follows the Sages; Rabbi Shimon says by lifting (tag rabbi-elazar).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "א\"ר אלעזר בהמה גסה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla, in the name of Rabbi Elazar",
+   "problem": "The objection from the Mishnah is raised by the Gemara against Ulla's report; it is not said by Ulla or Rabbi Elazar.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "והא אנן תנן במסירה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he hands him the animal by its reins.",
+   "problem": "The reins are Rashi's explanation; the Gemara on this page says only במסירה.",
+   "fix": "Rashi explains that he hands him the animal by its reins.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "דמסר לו באפסר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic decision here; it only says whose view the statement follows. The sentence also turns a general study rule into a ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הוא דאמר כי האי תנא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 S1 wrong translation",
+   "quote": "and small, by lifting. And for a large one we explain",
+   "problem": "This English belongs to another line (entry 21); entry 18 says 'By handing over, we learned, in the first chapter of Kiddushin, that since'.",
+   "fix": "\"By handing it over, we learned\" - in the first chapter of Kiddushin, that since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "במסירה תנן. בפ\"ק דקדושין"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 S1 wrong translation",
+   "quote": "in the first chapter of Kiddushin, that since",
+   "problem": "This English belongs to entry 18; entry 21 says 'and small, by lifting. And the large one we explain'.",
+   "fix": "and small, by lifting. And for a large one we explain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ודקה בהגבהה וגסה מתרצינן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "we make her pure",
+   "problem": "מטמינא means we declare her impure, the opposite of pure.",
+   "fix": "we make her impure. It teaches us otherwise: \"A firstborn who was torn\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מטמינא לה קמ\"ל"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 S1 reversed meaning",
+   "quote": "when it is his fault",
+   "problem": "באונסין means in cases of unavoidable accident, which is the opposite of his fault.",
+   "fix": "in cases of unavoidable accident, and the owner cannot say to him, ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "באונסין ולא מצי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views",
+   "problem": "There are only two views on the page, Rabbi Elazar (exempt) and Rava (liable).",
+   "fix": "The two views look at different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רבא אמר שומר שמסר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "הא אית ליה קלא והא לית ליה קלא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P1 catchword",
+   "quote": "The next words are cut off at the foot of the amud.",
+   "problem": "Line 33 is only the catchword of 12a; the discussion on line 32 is complete and no sentence of this amud is cut off.",
+   "fix": "Delete the sentence.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The related sugya on 9a (sugyot[2].relatedSugyot): its content is not in the packet."
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-76a-c1",
+ "daf": "76a",
+ "pageReading": "Line 1 finishes the reading begun on 75b (Rabbi Elazar in the name of Rav: teach 'the payment of the double'). Lines 1-4: the Mishnah's clause on one who stole, consecrated, then slaughtered or sold is quoted; exemption for slaughter is clear since he slaughters what is hekdesh's. Lines 4-5: but let him be liable for consecrating, which is like selling. Lines 5-7: it is Rabbi Shimon, who says offerings with responsibility are in the owner's possession; lines 7-8: rejected, since the latter clause is Rabbi Shimon the first is not. Lines 8-10: offerings of lesser sanctity, per Rabbi Yosei HaGelili; lines 10-15: rejected, the Mishnah should have distinguished within the case. Lines 15-20: no difference between offerings; a sale turns Reuven's ox into Shimon's, consecrating leaves it Reuven's. Lines 21-25: Rabbi Shimon should have said the opposite. Lines 26-33: he speaks of another matter, one who steals hekdesh from its owner's house; first opinion exempts from the verse, Rabbi Shimon holds liable with responsibility and exempts without. Lines 33-36: but Rabbi Shimon holds an unfit slaughter is no slaughter. Lines 36-37: Rav Dimi in the name of Rabbi Yochanan: unblemished, inside, for the owner's sake. Lines 37-39: but the principal returned; Rabbi Yitzchak bar Avin: the blood was spilled. Lines 39-40: Ravin in the name of Rabbi Yochanan: not for the owner's sake. Line 41 is the catchword; the two versions are left undecided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "it was taken out of the possession of the first owner by the name",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "משלמין את הכפל והוא משלם שלשה לבד הקרן"
+   },
+   "problem": "The English belongs to Rashi line 15, not to this line. The Hebrew says they pay the double and he pays three besides the principal.",
+   "fix": "\"The payment of the double\" - they pay the double, and he pays three besides the principal. \"When\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "they pay the double, and he pays three besides the principal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "מרשות מרה קמא אפקינהו שם"
+   },
+   "problem": "The English belongs to Rashi line 1, not to this line. The Hebrew says the name of hekdesh took it out of the first owner's possession.",
+   "fix": "it was taken out of the possession of the first owner by the name"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "Rabbi Yosei HaGelili did say that from the table",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "לא אמר ר' יוסי הגלילי דמשלחן גבוה קא זכו אלא במקדש בחלקו"
+   },
+   "problem": "The negative is dropped. Rashi says he did not say this about such a slaughter, only about one who betroths with his share.",
+   "fix": "Rabbi Yosei HaGelili did not say that from the table"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "That he does not bear responsibility for, he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "שאין חייב באחריותן חייב"
+   },
+   "problem": "The Hebrew says he is liable, for the moment of consecrating, since it is a sale. The English says exempt.",
+   "fix": "\"That he does not bear responsibility for, he is liable\" - for the moment of"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara then quotes the baraita about one who stole, consecrated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "גנב והקדיש ואחר כך טבח ומכר כו'"
+   },
+   "problem": "The line is the Mishnah's words quoted as a heading for discussion (its clauses are called reisha and seifa, with Rabbi Shimon in the latter), not a baraita. The summary and the other fields of this topic call it the Mishnah.",
+   "fix": "The Gemara then quotes the Mishnah about one who stole, consecrated, and afterward slaughtered or sold."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar, in the name of Rav (continued from 75b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "גנב והקדיש ואחר כך טבח ומכר כו'"
+   },
+   "problem": "Rabbi Elazar's statement ends with the words \"the payment of the double\". This step is a new quotation of the Mishnah, not his words.",
+   "fix": "Mishnah, quoted by the Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "ר\"ש אמילתא אחריתי קאי"
+   },
+   "problem": "Nothing on the page speaks of later practice. It also conflicts with the resolution, which says the Gemara does not decide here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Rabbi Shimon: obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ושאינו חייב באחריותן פטור"
+   },
+   "problem": "For offerings that responsibility is not borne for, Rabbi Shimon says exempt. The label says the opposite and contradicts its own step text.",
+   "fix": "Rabbi Shimon: exempt"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Dimi says a slaughter that is not fit is not called a slaughter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "שמעינן ליה לר\"ש דאמר שחיטה שאינה ראויה לא שמה שחיטה"
+   },
+   "problem": "The view that an unfit slaughter is not a slaughter, and the liability ruling being questioned, are Rabbi Shimon's, not Rav Dimi's. The two names are exchanged through the topic.",
+   "fix": "Rabbi Shimon in place of Rav Dimi in all these fields (\"Rabbi Shimon says a slaughter that is not fit is not called a slaughter\")."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon reports an answer from Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כי אתא רב דימי אמר ר' יוחנן בשוחט תמימים מבפנים לשם בעלים"
+   },
+   "problem": "The one who came and reported Rabbi Yochanan's answer (for the sake of the owner) is Rav Dimi, not Rabbi Shimon. The step's own source note says \"When Rav Dimi came\".",
+   "fix": "Rav Dimi in place of Rabbi Shimon in all these fields (\"Rav Dimi reports an answer from Rabbi Yochanan\"; speaker \"Rav Dimi, in the name of Rabbi Yochanan\")."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three reports differ on whether it was done for the sake of the owner",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "כי אתא רבין אמר רבי יוחנן בשוחט תמימים בפנים שלא לשם בעלים"
+   },
+   "problem": "There are two reports of Rabbi Yochanan's answer, Rav Dimi's and Ravin's, not three. The same field says \"in both reports\".",
+   "fix": "The two reports differ on whether it was done for the sake of the owner."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The case has to pass three tests at once",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "והרי חזרה קרן לבעלים"
+   },
+   "problem": "The sentence and the page give two conditions: a fit slaughter, and the principal not returned to the owner. There is no third.",
+   "fix": "The case has to pass two tests at once"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "כי אתא רבין אמר רבי יוחנן בשוחט תמימים בפנים שלא לשם בעלים"
+   },
+   "problem": "The page states no halachic ruling here. It gives two unresolved versions of Rabbi Yochanan's explanation, and the topic's resolution says the Gemara does not choose between them.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 386,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page",
+  "Cross references to other pages (12b, 70a, 74b, Zevachim 2a), which are not in the packet"
+ ]
+}

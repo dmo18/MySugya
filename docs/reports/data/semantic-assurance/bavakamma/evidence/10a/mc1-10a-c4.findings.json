@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-10a-c4",
+ "daf": "10a",
+ "pageReading": "Lines 1-12: end of the baraita begun on 9b: ox stricter than fire (kofer, thirty for a slave, no benefit after verdict, gave to deaf-mute, imbecile, minor) and fire than ox (mu'ad from start); pit than fire (made for damage, deaf-mute etc.) and fire than pit (goes about, consumes fit and unfit). 13-34: Gemara asks why vessels (ox vs pit) omitted; it is Rabbi Yehudah; but the end excludes him; rather the Rabbis, taught and omitted, also omitted tamun; or Rabbi Yehudah and unfit means scorched field and stones. Rav Ashi: also omitted disqualified offering; for Rabbi Yehudah what else? Trampled field; rejected, covered by 'goes about and damages'. 34-43: Mishnah 'I prepared part of its damage'; baraita of pit nine to ten, last is liable; not like Rabbi (last for death, both for damage); Rav Pappa: death, all agree; second version. 43-50: Rabbi Zeira: ox given to five, one negligent; rejected (either obvious or did nothing). Rav Sheshet: adding a bundle; what is the case, cut off at foot with catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet objects: is there nothing else?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "מתקיף לה רבי זירא ותו ליכא"
+   },
+   "problem": "The two sages are exchanged through the topic: Rabbi Zeira asks about the ox given to five people (lines 43-45), and Rav Sheshet asks about adding a bundle (lines 48-49).",
+   "fix": "Rabbi Zeira raises the five guards; Rav Sheshet raises the one who adds a bundle."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הא מני ר' יהודה היא"
+   },
+   "problem": "The answer that the baraita follows Rabbi Yehudah is the anonymous Gemara; Rav Ashi appears only at line 27.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara suggests an ox that trampled a plowed field, and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דש בנירו לאו שיורא הוא"
+   },
+   "problem": "The Gemara rejects the trampled field as an omission. The text also contradicts argumentFlow[6] and the learningBlocker.",
+   "fix": "The Gemara suggests an ox that trampled a plowed field, and rejects it, since the baraita already said that it usually goes about and does damage."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "איידי דשייר הך שייר נמי הך"
+   },
+   "problem": "The page states no halachic ruling; this is an analytical discussion of what a baraita omitted, and no line says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah leaves out a clear difference between ox and pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "וליתני חומר בשור מבבור"
+   },
+   "problem": "The list that omits the difference is the baraita, not the Mishnah.",
+   "fix": "The baraita leaves out a clear difference between ox and pit, and each view must explain why."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "למיתה ודברי הכל"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: number",
+   "quote": "The baraita compares three at a time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "חומר בשור מבאש"
+   },
+   "problem": "Each comparison in the baraita is between two (ox and fire, fire and pit), not three at a time.",
+   "fix": "The baraita compares two at a time, and each time it goes both ways.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "with fire one is not exempt for the burning of a person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אש לא חייב בה שריפת אדם"
+   },
+   "problem": "Rashi says one is not liable for the burning of a person by fire; the English says the opposite.",
+   "fix": "with fire one is not liable for the burning of a person, for he should have run away,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "our Mishnah, which teaches \"like one who prepared all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "מאו הקמה"
+   },
+   "problem": "The English belongs to another line; this line says it is derived, further on folio 60a, from 'or the standing grain'.",
+   "fix": "as we derive (further on, folio 60a) from \"or the standing grain\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "for we learn (further on, folio 60a) from \"or the standing grain\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "מתניתין דקתני כהכשר כל"
+   },
+   "problem": "The English belongs to another line; this line reads: said. Our Mishnah, which teaches 'like one who prepared all'.",
+   "fix": "said\" - our Mishnah, which teaches \"like one who prepared all"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "to land does apply to it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "דלא שייך ביה היזק קרקע"
+   },
+   "problem": "Rashi says damage to land does not apply to a pit; the English drops the negative.",
+   "fix": "to land does not apply to it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Cross-references cited by Rashi to folios 53b, 60a, 61b and Bechorot 15a were not looked up (outside the packet).",
+  "Printed letters against a scan of the Vilna page."
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "reviewId": "mc1-62b-c2",
+ "daf": "62b",
+ "pageReading": "Lines 1-6 Mishnah: spark from under a hammer, liable; camel with flax catches fire from storekeeper's lamp and burns a building, camel owner liable; lamp outside, storekeeper liable; Rabbi Yehuda exempts a Chanukah lamp. Lines 7-14 Ravina in the name of Rava infers the lamp belongs within ten handbreadths; the Gemara rejects: even above ten, the Sages did not burden one busy with a mitzvah. Lines 14-16 Rav Kahana: Rav Natan bar Minyumi expounded in the name of Rabbi Tanchum, above twenty amot invalid like sukkah and alleyway. Line 17 chapter end. Lines 18-23 Mishnah of Merubah: kefel covers more than four/five; living and non-living versus ox and sheep only; none after a thief. Lines 23-27 Gemara: mishnah does not say kefel applies to the claimant of theft too and four/five only to a thief; supports Rabbi Chiya bar Abba in the name of Rabbi Yochanan. Lines 27-30 second version proposes the support and rejects it: it says merubah, not ein bein, so it taught and omitted. Lines 30-35 baraita: klal, prat, klal on Exodus 22:8; movable and intrinsically valuable; excludes land, slaves, documents, hekdesh. Lines 35-39 objection: only things whose carcass is impure, excluding birds; but a garment is listed; answer: among living things. Cut off; line 40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "if he swore and was found to be lying. \"It does not teach\" -",
+   "problem": "The English of Rashi lines 1 and 9 is exchanged: line 1 (spark; above twenty amot) shows the English of line 9, and line 9 (if he swore and was found lying) shows the English of line 1.",
+   "fix": "rashi[1]: \"Mishnah. 'A spark' - estencele [Old French]. Gemara. 'Above twenty amot' - it is not seen by\". rashi[9]: \"if he swore and was found to be lying. 'It does not teach' -\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "למעלה מעשרים אמה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "and the miracle is publicized",
+   "problem": "Rashi says the miracle is not publicized; the English drops the negation.",
+   "fix": "people, and the miracle is not publicized, and we need to publicize the miracle.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ולא מפרסם ניסא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "the Torah made him exempt for double payment",
+   "problem": "Rashi says the Torah made him liable for double payment, not exempt.",
+   "fix": "later in our discussion that the Torah made him liable for double payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דחייבו רחמנא כפילא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yochanan bar Abba",
+   "problem": "The two sages are exchanged throughout the topic: the Hebrew has Rabbi Chiya bar Abba saying in the name of Rabbi Yochanan, not Rabbi Yochanan bar Abba in the name of Rabbi Chiya.",
+   "fix": "Rabbi Chiya bar Abba, who said that Rabbi Yochanan said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לרבי חייא בר אבא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "This step is the opening of the Mishnah of Merubah, not the Gemara, which begins on line 23.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "תשלומי ארבעה וחמשה שמדת"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a carcass makes one pure through touching and carrying",
+   "problem": "The carcass makes a person impure, not pure.",
+   "fix": "a carcass makes one impure through touching and carrying",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מטמא במגע ובמשא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page speaks of doubts or stringency; the derivation only defines which items bring double payment.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אי אתה דן אלא כעין הפרט"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that documents only bring about the collecting of money.",
+   "problem": "The Gemara says only that documents are not themselves money. That they bring about the collecting of money is Rashi's explanation.",
+   "fix": "Rashi explains that documents only bring about the collecting of money.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אין גופן ממון"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic decision, and the resolution field says the discussion is still open where the amud is cut off, so finalRuling must be empty.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "מטמא במגע ובמשא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "There are three different heights here.",
+   "problem": "The field announces three heights but names only two (ten handbreadths and twenty amot); the height above a camel and its rider is not named.",
+   "fix": "Name the third height (above a camel and its rider), or say two."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 439,
+  "rashiLinesChecked": 17,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The verses were checked from memory, not against a text on disk.",
+  "The Old French gloss in Rashi 1 was not checked against an outside source."
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-22a-c1",
+ "daf": "22a",
+ "pageReading": "Lines 1-5: against the teaching begun on 21b a baraita is raised: a dog and goat that jumped in either direction are exempt. Rav Pappa: they did the reverse, dog by leaping, goat by clinging (Rashi: nails in the wall, unusual). Then why exempt? Exempt from full damage, liable for half.\nLines 5-20: the dog that took a cake. Rabbi Yochanan: his fire is because of his arrows; Reish Lakish: because of his property. Reish Lakish: arrows go from his force, fire does not. Rabbi Yochanan: property has substance, fire does not. The dog's case suits arrows, but the fire is not the property of the dog's owner (Rashi: it is the cake owner's). For Reish Lakish the dog threw it: full for the cake, half for the place of the coal, exempt for the whole stack. For Rabbi Yochanan it put it down: full for the cake and place of the coal, half for the stack. Not decided.\nLines 20-35: camel loaded with flax lit by a shopkeeper's lamp: camel's owner liable; lamp outside, shopkeeper liable; Rabbi Yehuda exempts for a Chanukah lamp. Raised against Reish Lakish; answer: the camel set the whole building alight. Then why is the shopkeeper liable in the latter clause? It stood. All the more so the shopkeeper is exempt. Rav Huna bar Manoach in the name of Rav Ika: it stood to urinate. Cut off; line 35 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Gemara (continued from 21b), quoting a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "תרגמא רב פפא"
+   },
+   "problem": "The step's lines are Rav Pappa's explanation of the baraita, not the baraita or the Gemara quoting it.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that clinging means digging its nails into the wall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שנועץ צפרניו בכותל"
+   },
+   "problem": "This explanation, and the remark that the movements are unusual, are Rashi's. The Gemara only says the goat went by clinging.",
+   "fix": "Rashi explains that clinging means digging its nails into the wall, and that these ways of moving are unusual for them."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it belongs to the owner of the cake.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אלא דבעל חררה"
+   },
+   "problem": "The Gemara says only that the fire is not the property of the dog's owner. That it belongs to the owner of the cake is Rashi's addition.",
+   "fix": "Rashi explains that it belongs to the owner of the cake."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "for the whole stack he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ועל גדיש כולה פטור"
+   },
+   "problem": "The Gemara says that on Reish Lakish's reading he is exempt for the stack as a whole. The step says the opposite, and also contradicts its own source note and the topic overview.",
+   "fix": "and for the whole stack he is exempt."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אשו משום חציו וריש לקיש אמר אשו משום ממונו"
+   },
+   "problem": "No ruling is given on these lines. The dispute is left undecided, as the topic's own resolution says, so the field must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "הכא במאי עסקינן כגון שעמדה להטיל מימיה"
+   },
+   "problem": "Nothing on the page speaks of later practice. The discussion is still open at the foot of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The word \"stood\" comes in three answers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     34
+    ],
+    "quote": "בשעמדה עמדה וסכסכה"
+   },
+   "problem": "\"Stood\" comes in two answers: the first answer that the camel stood (line 31), and Rav Huna bar Manoach's answer that it stood to urinate (line 34). The field itself then lists only two.",
+   "fix": "The word \"stood\" comes in two answers."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views tested here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אשו משום חציו וריש לקיש אמר אשו משום ממונו"
+   },
+   "problem": "The amud sets out two views, Rabbi Yochanan's and Reish Lakish's, and the sentence itself names only two.",
+   "fix": "The two views tested here"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "the verse made him exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "משום חציו חייבו הכתוב"
+   },
+   "problem": "Rashi says the verse made him liable because of his arrows. The English says the opposite.",
+   "fix": "\"Because of his arrows\" - the verse made him liable"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7), English of two lines exchanged",
+   "quote": "building, for its load was large, matching the whole",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דאיהו קעביד דהוי כזורק חץ"
+   },
+   "problem": "The English of Rashi lines 3 and 43 is exchanged. Line 3 speaks of one who shoots an arrow and of his ox and his pit, and line 43 (הבירה שהיתה חבילתו גדולה כנגד כל) speaks of the camel's load. Each line shows the other's English.",
+   "fix": "Line 3: \"because he himself does it, for he is like one who shoots an arrow. 'Because of his property' - like his ox and his pit that did damage.\" Line 43: \"building, for its load was large, matching the whole\"."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7), negative dropped",
+   "quote": "and this is his property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "והאי לאו ממונו הוא"
+   },
+   "problem": "Rashi says this is not his property, which is the reason he is exempt for the stack. The English drops the negative.",
+   "fix": "and this is not his property. And pebbles cannot"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 379,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The Mishnah reference 62b in the shown English of segment bavakamma-022a-l20, because that page is not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-96b-c2",
+ "daf": "96b",
+ "pageReading": "Lines 1-4: the Gemara (continuing 96a) suggests a split twin-leaf is like a removed one, rejects it since removal leaves something missing; others bring Rabbi Matun in the name of Rabbi Yehoshua ben Levi that a split leaf is like a removed one and unfit. Lines 4-16: Rav Pappa: earth to brick not acquired, brick to earth acquired (new face); silver to coins not acquired, coins to silver acquired; black coins made new not acquired, new made black acquired. Lines 16-21: Gemara asks what 'this is the principle' adds: Rabbi Ela, lamb to ram, calf to ox, acquired. Lines 21-28: man robbed a pair of oxen, plowed and sowed; Rav Nachman: estimate the gain; Rava: the land too; half; Rava: returned as it was; Rav Nachman: long-time robber, penalty. Lines 28-33: Mishnah: aged animal or slaves pay as at robbery, Rabbi Meir: slaves returned; cracked coin, rotted produce, sour wine pay; invalidated coin, impure terumah, chametz, sinned or disqualified or stoning animal: returned. Lines 33-38: Rav Pappa: even weakened; Gemara: weakening without recovery; Mar Kashisha cites Rabbi Yochanan, Rav Ashi: it is Rabbi Ela. Lines 38-51: Rav Chanina bar Avdimi in Rav's name: halakha like Rabbi Meir; reversed in baraita and Rav's Mishnah; or one against two: baraita of cow and maidservant (Rabbi Meir: seller swears; Sages: no oath on slaves or land); why not say like the Sages: according to how you taught it. Line 51: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[10].text",
+    "sugyot[3].argumentFlow[11].text",
+    "sugyot[3].prerequisiteKnowledge[0]",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+   "quote": "Rav Chanina bar Avdimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "רבי מאיר אומר בעבדים אומר לו הרי שלך לפניך"
+   },
+   "problem": "Throughout topic 4 the holder of the view about slaves, the sage the halakha follows, and the first opinion in the baraita about the oath are called Rav Chanina bar Avdimi. The Hebrew names Rabbi Meir (lines 38, 40, 48, 50); Rav Chanina bar Avdimi only transmits Rav's ruling.",
+   "fix": "Replace Rav Chanina bar Avdimi with Rabbi Meir wherever the view about slaves, the ruling's object or the baraita opinion is meant."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר רב חנינא בר אבדימי אמר רב"
+   },
+   "problem": "The one who reports Rav's ruling is Rav Chanina bar Avdimi, not Rabbi Meir (also 'Rabbi Meir says in Rav's name' and 'as reported by Rabbi Meir').",
+   "fix": "Rav Chanina bar Avdimi, in the name of Rav."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שחימי ועבדינהו חדתי לא קני"
+   },
+   "problem": "The ruling about black and new coins is Gemara text continuing Rav Pappa's statement, not Rashi's words.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "מאי אמרת הדר עביד להו חדתי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the crack is a noticeable change",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "שינוי הניכר הוא"
+   },
+   "problem": "Neither statement is in the Gemara: that the crack is a noticeable change and that the blemish is not noticeable are Rashi's explanations (Rashi 23 and 27).",
+   "fix": "Rashi explains that the crack is a noticeable change, and that the unfitness for the altar comes from a blemish that is not noticeable."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "P15 by analogy: named speaker labelled Gemara while the quiz seed names that speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר ליה מר קשישא בריה דרב חסדא לרב אשי"
+   },
+   "problem": "The report in the name of Rabbi Yochanan is spoken by Mar Kashisha son of Rav Chisda to Rav Ashi, not by the anonymous Gemara; the topic's quiz says Mar Kashisha told it.",
+   "fix": "Mar Kashisha, son of Rav Chisda",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "in a case where he [the seller] cut off her hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "אלא שתהא חתיכה בעלמא"
+   },
+   "problem": "The line says 'and its shaping, only that it be a mere piece'; the English shown belongs to the maidservant comment.",
+   "fix": "and well shaped; it need only be a mere piece [of silver]."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "and well shaped; it need only be a mere piece",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "דקטע לידיה דאם קתבע ליה"
+   },
+   "problem": "The line speaks of a case where he cut off her hand and the other claims from him; the English is about the piece of silver.",
+   "fix": "in a case where he [the seller] cut off her hand. For if this"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "They [the robbers] are liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "כדוקין שבעין: פטורין"
+   },
+   "problem": "The Hebrew word means exempt, the English says liable.",
+   "fix": "\"They are exempt\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity (dropped not)",
+   "quote": "and did teach \"sells\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "ולא תנא מוכר"
+   },
+   "problem": "Rashi says it did not teach 'sells'.",
+   "fix": "and did not teach \"sells\""
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "in the three directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "פנים חדשות באו לכאן"
+   },
+   "problem": "'Three directions' is unclear and not what the page shows: there are three pairs of cases, and the contrast described is inside the silver pair.",
+   "fix": "The way back is weighed differently in the two directions.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Tosefta reference (Bava Metzia 8:23-24) in the English of segment l44 cannot be checked from the page.",
+  "The project correction on segment l30 has nothing to compare with beyond the Hebrew, which it matches."
+ ]
+}

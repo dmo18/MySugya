@@ -1,0 +1,311 @@
+{
+ "reviewId": "mc1-23b-c3",
+ "daf": "23b",
+ "pageReading": "Lines 1-2: end of the inference begun on 23a: the mouth of the cow is like the courtyard of the injured party, for otherwise the dog's owner could say, what is your bread doing in my dog's mouth. Lines 2-4: this had been raised as a question, with its two sides. Lines 4-5: if it is like the courtyard of the one responsible, where is there shen for which the Torah makes one liable? Lines 5-7: Rav Mari son of Rav Kahana: rubbing on a wall or soiling produce for its pleasure. Lines 7-9: Mar Zutra: we need \"until it is all gone\". Lines 9-10: Ravina: it rubbed off images; Rav Ashi: it trampled (Rashi: pressed into mud, or spilled a drink).\nLines 10-13: teaching: he incited a dog or snake, exempt; inciter exempt, dog's owner liable, against the second side. Lines 14-15: the inciter too is exempt, or it stuck out its tooth and scratched. Lines 15-21: he made a snake bite: Rabbi Yehuda liable, Sages exempt; Rav Acha bar Yaakov explains by the venom. Lines 21-23: the Gemara challenges and answers that regarding killing (the snake, Rashi) we do not say this. Lines 24-29: support from a baraita: the ox is stoned and the owner exempt from kofer.\nLines 30-33: goats of the house of Tarbu, Rav Yosef sends Abaye, who expects the reply \"build a fence\". Lines 33-35: with a fence, where is shen? Two cases: it dug, or the wall fell at night. Lines 35-39: Rav Yosef, some say Rabbah, announces: market goats, owners warned two or three times, then \"sit at the butchers' place and take your money\".\nLines 40-44: Mishnah: Rabbi Yehuda, mu'ad by three days, tam on going back three days; Rabbi Meir, mu'ad by three times, tam when children touch it and it does not gore. Lines 45-47: Abaye derives Rabbi Yehuda: one, two, three, then a fourth goring. Lines 47-48: Rava: one, two, and liable now (third goring, Rashi). Line 48: what is Rabbi Meir's reason? A baraita in his name is opened and cut off. Line 49: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is hard to find a case of shen for which the Torah makes one exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "שן דחייב רחמנא"
+   },
+   "problem": "The challenge is how to find shen for which the Torah makes one liable. The answer says exempt, the reverse.",
+   "fix": "it is hard to find a case of shen for which the Torah makes one liable."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אלא לענין קטלא לא אמרינן"
+   },
+   "problem": "The amud ends this topic with the Gemara's own statement. No later ruling and no Rambam appears in the Gemara or in Rashi here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "לענין קטלא לא אמרינן"
+   },
+   "problem": "Rav Acha bar Yaakov only explains the dispute about the venom (lines 17 to 21). The challenge \"if you say\" and this answer are the anonymous Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three or three times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "תרי ותלתא זמנין"
+   },
+   "problem": "The Hebrew says two or three times. The text also contradicts the memory anchor and the source notes on the same screen.",
+   "fix": "two or three times"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "finds three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כשחתרה אי נמי דנפיל גודא בליליא"
+   },
+   "problem": "The Gemara gives two cases: the animal dug its way in, or the wall fell at night.",
+   "fix": "finds two cases"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that these are butchers' goats, meant for slaughter but kept until market day.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "דקצבי דקיימי לשחיטה"
+   },
+   "problem": "The Gemara says only \"goats of the market\". That they belong to butchers and are kept until market day is Rashi, who is also the labelled speaker of this step.",
+   "fix": "Rashi explains that these are butchers' goats, meant for slaughter but kept until market day."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רבי מאיר אומר מועד שהעידו בו שלשה פעמים"
+   },
+   "problem": "The view of three times, the tam that children touch, and the reason asked about at the foot of the amud (line 48) are Rabbi Meir's. The text gives them to Rava, an amora who here only explains Rabbi Yehuda.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].visualizableElements[2].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "רבא אמר תמול מתמול חד שלשום תרי"
+   },
+   "problem": "The second count of the verse (one, two, and liable now) is Rava's explanation of Rabbi Yehuda. The text gives it to Rabbi Meir, who is the one disputing Rabbi Yehuda in the Mishnah.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Abaye counts three days in the verse and then comes to a fourth goring.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ולא ישמרנו בעליו אתאן לנגיחה רביעית"
+   },
+   "problem": "No halacha is stated. Abaye and Rava give two undecided explanations of Rabbi Yehuda, and the topic's own resolution says the disputes are not decided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Sit at the butchers' place\" - the place where the butchers stand.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "פטור משסה. דגרמא בנזקין פטור"
+   },
+   "problem": "The English belongs to Rashi line 46. This line says that the one who incited is exempt because one who indirectly causes damage is exempt.",
+   "fix": "\"The one who incited is exempt\" - for one who indirectly causes damage is exempt."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"The one who incited is exempt\" - for one who indirectly causes damage is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "תיב אמסחתא. מקום מעמד הקצבים"
+   },
+   "problem": "The English belongs to Rashi line 19. This line explains the words \"sit at the butchers' place\".",
+   "fix": "\"Sit at the butchers' place\" - the place where the butchers stand."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed statement",
+   "quote": "\"We do say\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לא אמרינן"
+   },
+   "problem": "The Hebrew is \"we do not say\". The English drops the negative and reverses the rule about putting the snake to death.",
+   "fix": "\"We do not say\" - \"What is"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "it is not obligated, but is put to death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אינו פטור אלא נהרג"
+   },
+   "problem": "The Hebrew is \"it is not exempt, but is put to death\". Obligated is the reverse of exempt.",
+   "fix": "it is not exempt, but is put to death. But regarding"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the question of Rabbi Meir's reason is cut off at the foot of the amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ור\"מ מ\"ט דתניא א\"ר מאיר"
+   },
+   "problem": "The question itself is complete on line 48. What is cut off is the baraita cited in reply.",
+   "fix": "the Gemara asks for Rabbi Meir's reason, and the baraita it begins to cite is cut off at the foot of the amud",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 431,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Sanhedrin 76b and Tosefta 5:13 references in the shown English, and the numbers of the chapter references in Rashi (2b, 9b): outside sources were not available."
+ ]
+}

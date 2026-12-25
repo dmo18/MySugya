@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-102a-c1",
+ "daf": "102a",
+ "pageReading": "Lines 1-10: Rava's answer from 101b ends: ordinary wood is for fuel. Rav Kahana (1-2): this is a dispute of tannaim. Baraita (2-5): Sabbatical Year produce is not given for soaking or laundering; Rabbi Yosei allows both. Rabbis (5-7): \"for food\". Rabbi Yosei (7-8): \"for you\", all your needs. The Rabbis (8-10) read \"for you\" as like \"for food\", benefit and consumption together.\nLines 10-23: Rabbi Yosei needs \"for food\" for a baraita excluding a poultice. The baraita (12-19) asks why not exclude laundering, answers that \"for you\" covers it, and separates laundering, the same for everyone, from a poultice, which is not. The baraita excluding poultice, sprinkling and emetic (19-23) follows Rabbi Yosei, since the Rabbis would also list soaking and laundering.\nLines 23-50: Mishnah heading of Rabbi Yehuda and the sign. Rav Huna (24-27) rules like Rabbi Yehoshua ben Korcha and like Rabbi Yehuda. Rav Yosef (27-30): the first was needed, an individual against the many. The Gemara (30-33) cites Rabbi Yehoshua ben Korcha on collecting a loan. Rav Yosef (33-43): the second was not needed, a dispute in Bava Kamma then an unattributed mishnah in Bava Metzia. For Rav Huna (43-45): one might say the Mishnah has no order. For Rav Yosef (45-47): then say so always. For Rav Huna (47-48): only in two tractates. For Rav Yosef (48): all Nezikin is one tractate; or (48-50) it is taught among decided laws.\nLines 50-51: a baraita on one who gives money to his agent opens and is cut off; line 51 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "soaking and laundering\" - for from the moment that one puts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "תנאי היא. איכא למאן דאמר סתם"
+   },
+   "problem": "The Hebrew says that this is a dispute of tannaim and that one opinion holds about ordinary wood. The English belongs to Rashi line 15.",
+   "fix": "\"It is a dispute of tannaim\" - there is one who says that ordinary"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"It is a dispute of tannaim\" - there is one who says that ordinary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "משרה וכבוסה. שמשעה שמטילין"
+   },
+   "problem": "The Hebrew quotes soaking and laundering and explains that from the moment one puts the flax or garment in the wine it is spoiled. The English belongs to Rashi line 5.",
+   "fix": "soaking and laundering\" - for from the moment that one puts"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "after that intention does help",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ותו לא מהני מחשבה"
+   },
+   "problem": "The Hebrew says that intention no longer helps to remove the sanctity. The English drops the negative and reverses the reasoning of the Rabbis.",
+   "fix": "its sanctity takes effect, and after that intention does not help"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "the Rabbis hold that it is permitted to repay them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ורבנן סברי אסור לפורען"
+   },
+   "problem": "The Hebrew says the Rabbis hold that it is forbidden to repay them or collect from them at all.",
+   "fix": "And the Rabbis hold that it is forbidden to repay them"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: an invented general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לכם דומיא דלאכלה"
+   },
+   "problem": "The lines only compare \"for you\" to \"for food\". Nothing on the page speaks of doubt or of a rule of stringency.",
+   "fix": "Delete this sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the Mishnah says \"for you\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר קרא לכם"
+   },
+   "problem": "The Hebrew says that the verse says \"for you\". It is Scripture, not the Mishnah.",
+   "fix": "Rabbi Yosei says that the verse says \"for you\": for all your needs."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ורבנן נמי הכתיב לכם לכם דומיא"
+   },
+   "problem": "No ruling is given on these lines. This is only the explanation of the Rabbis' side of a dispute, and the topic's own resolution says that the dispute is not decided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Yosei forbids \"all your needs\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ורבי יוסי אומר אמר קרא לכם לכל צרכיכם"
+   },
+   "problem": "Rabbi Yosei permits use for all your needs. \"Forbids\" reverses his view and makes the rest of the sentence senseless.",
+   "fix": "Rabbi Yosei permits \"all your needs\", so it may seem that he permits every use."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The four uses excluded in the last baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "לאכלה ולא למלוגמא לאכלה ולא לזילוף לאכלה ולא לעשות ממנה אפיקטויזין"
+   },
+   "problem": "The baraita excludes three uses, and the item itself names only three.",
+   "fix": "The three uses excluded in the last baraita: a poultice, sprinkling and an emetic"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Yehuda ben Korcha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "הלכה כרבי יהושע בן קרחה"
+   },
+   "problem": "The sage is Rabbi Yehoshua ben Korcha throughout the page. No Rabbi Yehuda ben Korcha is named, and the page summary and the source notes have the right name.",
+   "fix": "Rabbi Yehoshua ben Korcha, in every listed field"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].prerequisiteKnowledge[0]",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "והלכה כרבי יהודה"
+   },
+   "problem": "The sage of the dyeing dispute, whose view Rav Huna's second ruling follows, is Rabbi Yehuda (lines 23, 27, 34, 38), not Rabbi Yehoshua.",
+   "fix": "Rabbi Yehuda, in every listed field"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir; Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "וסתם בבבא מציעא דתנן כל המשנה"
+   },
+   "problem": "This step quotes the unattributed mishnah in Bava Metzia. It names no speaker, and the whole argument rests on its being unattributed.",
+   "fix": "Mishnah, unattributed (Bava Metzia)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 554,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Tosefta chapter and paragraph numbers in the shown English (l01b, l50), and the 76a and 100b page references: no outside source was allowed.",
+  "The Old French word at Rashi 45 beyond Rashi's own gloss \"to vomit\".",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

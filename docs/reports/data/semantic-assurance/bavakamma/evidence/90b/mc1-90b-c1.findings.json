@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-90b-c1",
+ "daf": "90b",
+ "pageReading": "1-4: end of the Mishnah: all is according to his honor; Rabbi Akiva: even the poor of Israel are seen as free people who lost their property. 4-12: a man uncovered a woman's head in the market, Rabbi Akiva obligated him for 400 zuz and gave him time; he broke a jug with an issar of oil before her, she uncovered her own head, and he brought witnesses. 12-15: Rabbi Akiva: you said nothing; one who injures himself or cuts his own saplings is exempt though not permitted, others are liable. 16-20: Tyrian maneh or provincial maneh; the ruling of Rabbi Yehuda Nesia proves Tyrian. 21-24: does 'here I am' mean that he saw it, so a witness becomes a judge? 24-31: baraita of a Sanhedrin that saw a killing: Rabbi Tarfon, some witnesses and some judges; Rabbi Akiva, all are witnesses; even Rabbi Tarfon did not say that a witness becomes a judge. 31-32: it speaks of seeing at night. 32-35: or, I hold like Rabbi Yosei HaGelili and there are witnesses. 35-39: does Rabbi Akiva hold this? Baraita: Shimon HaTimni on the fist, given over to assembly and witnesses. 39-44: Rabbi Akiva objects (blow before the court, building, fallen building) and learns: given over to witnesses, excluding a stone that left the striker's hand, exempt. 44-46: inference that a blow before the court lets a witness judge; answer: he spoke by Shimon HaTimni's words. 46-49: baraita: tam that killed and damaged is judged for life only; mu'ad for money and then life, but not life and then money. 49-50: why not go back? 50-52: Rava reports the Sages of the school of Rav: it is Rabbi Shimon HaTimni; cut off, with the catchword on 52.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "Though he is not forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שאינו רשאי"
+   },
+   "problem": "The Hebrew says he is NOT PERMITTED. The English says he is not forbidden, the opposite.",
+   "fix": "\"Though he is not permitted\" - as the reason"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "[said] in wonder: did Scripture trouble the court to go out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מנה מדינה. שמינית שבמנה צורי"
+   },
+   "problem": "This English belongs to Rashi line 32. Line 8 defines a maneh of the province as one eighth of a Tyrian maneh.",
+   "fix": "\"A maneh of the province\" - an eighth of a Tyrian maneh."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"A maneh of the province\" - an eighth of a Tyrian maneh.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "וכי הטריח הכתוב"
+   },
+   "problem": "This English belongs to Rashi line 8. Line 32 asks in wonder whether Scripture troubled the court to go out.",
+   "fix": "[said] in wonder: did Scripture trouble the court to go out"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "witnesses did see it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "ולא ראוה עדים"
+   },
+   "problem": "The Hebrew says the witnesses did NOT see the stone; that is why the case is excluded. The English says they did.",
+   "fix": "that it was lost at once and witnesses did not see it. \"And the other"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva Nesia",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "דר' יהודה נשיאה"
+   },
+   "problem": "The judge in the case is Rabbi Yehuda Nesia, not Rabbi Akiva. The page summary, the topic tag and the English beside the lines name him correctly.",
+   "fix": "Rabbi Yehuda Nesia"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ר' עקיבא אומר כולם עדים הם"
+   },
+   "problem": "The one who disagrees with Rabbi Tarfon in the baraita and says that they are all witnesses is Rabbi Akiva, not Rabbi Yehuda. The next topic rests on this being Rabbi Akiva's view.",
+   "fix": "Rabbi Akiva"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מתחת ידו של מכה פטור"
+   },
+   "problem": "The baraita says that in this case the one who struck is exempt.",
+   "fix": "he is exempt"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "לדבריו דרבי שמעון התימני קאמר"
+   },
+   "problem": "The lines only explain in whose terms Rabbi Akiva spoke. No halacha is stated, and the topic is analytical, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "מאי הוי ליהדר ולידייניה"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the topic is left open on this amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "treats the three directions differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אין חוזרין ודנין אותו דיני ממונות"
+   },
+   "problem": "There are two directions: money then life, and life then money. The sentence itself goes on to list only two.",
+   "fix": "treats the two directions differently"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that for a tam one pays only from its body",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "דתם אין משלם אלא מגופו"
+   },
+   "problem": "This explanation, and payment from the best of his property for a mu'ad, are Rashi's (lines 44 to 46). The Gemara lines do not say it.",
+   "fix": "Rashi explains that for a tam one pays only from its body"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "אמר רבא אשכחתינהו לרבנן"
+   },
+   "problem": "The step's words are Rava's report of the Sages of the school of Rav, as the step's own text says.",
+   "fix": "Rava, reporting the Sages of the school of Rav"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 509,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Sources cited from outside the page (Tosefta Sanhedrin 12:3, Bava Kamma 58b and 37a): only the page's own citation of them was read.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

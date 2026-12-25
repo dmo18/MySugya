@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-19b-c2",
+ "daf": "19b",
+ "pageReading": "Lines 1-5: continuation from 19a; Rabbi Yirmeya raises Rabbi Yochanan's statement that half damage does not differ between domains; Rabbi Zeira answers it is a case of pebbles sent in the public domain damaging in the private domain; Yirmeya cites Zeira's 'no lifting, is there placing'; Zeira retracts. Line 6: or Rabbi Yochanan spoke of keren. Lines 6-13: Rabbi Yehuda Nesia and Rabbi Oshaya in Rabbi Yehuda's hall ask about tail swinging; the other answers must he hold it; Gemara compares horn, distinguishes normal behaviour; the question was about excessive swinging. Lines 13-17: Rav Eina asks about the male organ; teiku. Lines 17-30: chickens Mishnah; Rav Huna: tied by itself vs by a person; who pays; not string owner, not chicken owner (man a pit, not ox); Mishnah is where chicken threw it; Rav Huna spoke of ownerless string: itself exempt, person liable; Rav Huna bar Manoach: a rolling pit. Lines 30-36: Mishnah on tooth; fit food; garments and vessels half; public domain exempt but pays benefit; square, sides, shop. Lines 36-41: baraita examples pay full. Lines 41-43: Rav Pappa, eating under pressure is eating; cat with dates, donkey with fish. Lines 43-45: donkey, bread and basket; Rav Yehuda full and half; ate then broke. Lines 45-47: contradiction from baraita of half damage for bread; wild animal, roasted meat, deer, or at a table. Line 48: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in the three domains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא לרשות היחיד ולא לרשות הרבים"
+   },
+   "problem": "The page names two domains, private and public, not three.",
+   "fix": "Rabbi Yochanan on half the damage in the two domains"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 contradiction on screen / wrong number",
+   "quote": "Rashi names three of them here, keren and pebbles",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "אבל חצי נזק דצרורות"
+   },
+   "problem": "Rashi names two kinds here, keren and pebbles, not three.",
+   "fix": "Rashi names two of them here, keren and pebbles, and says that Rabbi Yochanan's words are about keren."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya (continued from 19a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "א\"ל הדרי בי"
+   },
+   "problem": "I retract is said by the one who was challenged, Rabbi Zeira, who gave the answer No and the earlier statement about lifting; Rabbi Yirmeya is the objector.",
+   "fix": "Rabbi Zeira (continued from 19a)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "איבעית אימא כי אמר רבי יוחנן אקרן"
+   },
+   "problem": "The page gives two alternative readings and states no halacha; the bottom line is made up from the analysis.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Yehuda Nesia and Rav Eina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "רבי יהודה נשיאה ורבי אושעיא"
+   },
+   "problem": "Rabbi Oshaya and Rav Eina are exchanged throughout the topic: Rabbi Oshaya sat with Rabbi Yehuda Nesia, and it is Rav Eina (line 13) who asks about the male organ.",
+   "fix": "Rabbi Yehuda Nesia and Rabbi Oshaya sat at the entrance hall; the later question about the male organ is Rav Eina's."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "if it was tied by itself, he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "נקשר מאליו פטור"
+   },
+   "problem": "The Hebrew says exempt, not obligated.",
+   "fix": "if it was tied by itself, he is exempt; if a person tied it, he is liable."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "he is obligated, for who would be liable?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אדם פטור דמאן ליחייב"
+   },
+   "problem": "Rashi says he is exempt (פטור), not obligated.",
+   "fix": "he is exempt, for who would be liable? The string has no"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "מתוך החנות משלמת מה שהזיקה"
+   },
+   "problem": "Nothing in the Mishnah or Rashi states any rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rashi explains that the Mishnah requires",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "דבעינן ובער בשדה אחר"
+   },
+   "problem": "The words 'and it consumes in another's field' are from the Torah (Exodus 22:4), not a requirement stated by the Mishnah.",
+   "fix": "Rashi explains that the Torah requires \"and it consumes in another's field\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "payment, as is explained in the Gemara. \"From the sides",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "נקשר מאליו. דמתניתין"
+   },
+   "problem": "The English belongs to another line; this line says 'for its damage. \"Tied by itself\" - the case of the Mishnah'.",
+   "fix": "for his damage. \"Tied by itself\" - the case of the Mishnah:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "for his damage. \"Tied by itself\" - the case of the Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "כדמפרש בגמ': מצדי"
+   },
+   "problem": "The English belongs to another line; this line says 'payment, as is explained in the Gemara. \"From the sides'.",
+   "fix": "payment, as is explained in the Gemara. \"From the sides"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning (dropped not)",
+   "quote": "and even when it is pressed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "ואפילו שלא ע\"י הדחק"
+   },
+   "problem": "The Hebrew has שלא: even when it is not under pressure. The English drops the negative.",
+   "fix": "\"Is called eating\" - and even when it is not pressed."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-019b-l46].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The baraita is referring meat that is roasted",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-019b-l46",
+    "quote": "דְּמִטְּוֵי"
+   },
+   "problem": "A word is missing in the shown English ('referring to').",
+   "fix": "The baraita is referring to meat that is roasted"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Previous-amud claims checked only against the context lines in the packet.",
+  "Folio references in Rashi (26a, 6a) and the Exodus verse numbers were checked from memory only; the packet holds no verse text."
+ ]
+}

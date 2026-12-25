@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-10a-c6",
+ "daf": "10a",
+ "pageReading": "Lines 1-12: baraita (continued from 9b) ox vs fire (1-6), fire vs pit and pit vs fire (6-12). 13-15: why not add that the ox is liable for vessels and the pit not; it is Rabbi Yehudah. 16-22: the end clause (fire consumes unfit things, i.e. vessels, not so with a pit) refutes this. 23-24: rather the Rabbis, tanna omitted items, e.g. hidden things. 24-27: or Rabbi Yehudah, unfit means licked plowed field and singed stones. 27-31: Rav Ashi: disqualified consecrated ox also omitted; fine for Rabbis, not for Rabbi Yehudah. 32-34: trampled plowed field, rejected. 34-38: Mishnah lemma and baraita on pit of nine completed to ten. 38-41: not like Rabbi (death: last; damage: both); Rav Pappa: death, all agree. 42-43: other version. 43-45: Rabbi Zeira: five guards. 45-48: rejected. 48-49: Rav Sheshet: adding a bundle; 'what is the case'; 50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "compares three at a time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "חומר באש מבבור וחומר בבור מבאש"
+   },
+   "problem": "Each comparison in the baraita sets two categories against each other (ox and fire, fire and pit), not three.",
+   "fix": "The baraita compares two at a time, and each time it goes both ways."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "\"Is exempt for vessels\" - if it broke them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "חייב בו את הכלים"
+   },
+   "problem": "Rashi's lemma says the ox is liable for vessels, not exempt.",
+   "fix": "\"Is liable for vessels\" - if it broke them"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "oxen are trained to thresh, it is a subcategory of horn,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "באש רבי יהודה מחייב מאי שייר"
+   },
+   "problem": "This line's English is that of another line (rashi 40); the Hebrew says that for fire Rabbi Yehudah makes one liable, what did it leave out.",
+   "fix": "in a fire Rabbi Yehudah makes one pay, \"what did it leave out"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "in a fire Rabbi Yehudah makes one pay, \"what did it leave out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "השוורין מלומדין בדישה תולדה דקרן"
+   },
+   "problem": "This line's English is that of another line (rashi 37); the Hebrew says oxen are trained to thresh, a subcategory of horn.",
+   "fix": "oxen are trained to thresh, it is a subcategory of horn,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "for nine tefachim are enough to kill",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "אין בהם כדי להמית"
+   },
+   "problem": "Rashi says nine tefachim are not enough to kill.",
+   "fix": "for nine tefachim are not enough to kill:"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     27
+    ],
+    "quote": "איבעית אימא לעולם ר' יהודה"
+   },
+   "problem": "The \"if you wish, say\" answer is the anonymous Gemara; Rav Ashi enters only afterwards, on line 27.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the ox is exempt for an ox that is a disqualified offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "שהשור חייב בו שור"
+   },
+   "problem": "The Hebrew says the ox is liable for a disqualified offering, and that this is not so with a pit.",
+   "fix": "since the ox is liable for an ox that is a disqualified offering"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara returns to the baraita: \"I prepared part of its damage.\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "הכשרתי במקצת נזקו: תנו רבנן"
+   },
+   "problem": "\"I prepared part of its damage\" is the Mishnah's wording, which the Gemara now takes up; the baraita about ox, pit and fire has no such words.",
+   "fix": "The Gemara turns to the Mishnah: \"I prepared part of its damage.\""
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "רב פפא אמר למיתה ודברי הכל"
+   },
+   "problem": "Nothing on the page or in its Rashi says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מתקיף לה רבי זירא ותו ליכא"
+   },
+   "problem": "The two sages are exchanged: Rabbi Zeira brings the five guards (line 43-44) and Rav Sheshet brings the bundle (line 48).",
+   "fix": "Step 1: Rabbi Zeira; step 3: Rav Sheshet"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet objects: is there nothing else?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "מתקיף לה רב ששת והא איכא מרבה בחבילה"
+   },
+   "problem": "Rabbi Zeira, not Rav Sheshet, asks \"is there nothing else\" with the five guards; Rav Sheshet, not Rabbi Zeira, brings the bundle. The display, aha moment and quiz question all exchange them.",
+   "fix": "Rabbi Zeira objects (five guards) ... Then Rav Sheshet objects (bundle); ahaMoment: Rabbi Zeira; quiz: What case does Rav Sheshet bring?"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "פשיטא דאיהו קעביד"
+   },
+   "problem": "The page states no halachic ruling; this is an analytical step in an objection, cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[4].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 Rashi placement",
+   "quote": "it explains it further on. Every \"ox\" taught here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "כל שור דקתני הכא בקרן קמיירי"
+   },
+   "problem": "The second half of this line is about the word \"ox\", but it is shown only under segment l07, which has no ox in it.",
+   "fix": "Also show it under segment l13 (or l01b).",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "requiresUnderstanding and relatedSugyot ids on 9b beyond the context lines shown",
+  "Vilna page layout"
+ ]
+}

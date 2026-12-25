@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-108b-c1",
+ "daf": "108b",
+ "pageReading": "Lines 1-2: end of Abaye's inference from the first clause: if the guardian swore, then even if he paid, the thief pays the double payment to the owner. 2-5: Rava infers from the last clause (swore and did not want to pay) that if he did pay, even after swearing, the guardian receives it. 5-8: the last clause is difficult for Abaye, who reads it as unwilling to pay before the oath but willing after it. 8-11: the first clause is difficult for Rava, who reads it as a guardian who did not stand by his oath but paid. 11-15: anonymous question: guardian swore, thief admitted to him and denied to the owner, witnesses came; is the thief exempt? 15-17: Rava: if the oath was true, exempt; if false, not. 17-19: Rava asks: stood up to swear falsely and was stopped; teiku. 19-20: this is Rav Kahana's version; Rav Tavyumei taught that Rava asked about one who did swear falsely; teiku. 20-29: reverse case, guardian paid, thief admitted to the owner and denied to the guardian; two sides; teiku. 29-33: stolen beyond control and the thief recognized: Abaye: unpaid guardian may go to judgment or swear, paid guardian goes to judgment; Rava: both go to judgment and do not swear. 34-38: does Rava disagree with Rav Huna bar Avin, who sent the same as Abaye's words? 38-42: for Rava: he had already sworn, and the choice is to stand by the oath or go to judgment. 42-46: Rabbah Zuti: stolen beyond control, returned by the thief, died by negligence; did guarding end or return? teiku. 46-50: Mishnah: claimed lost and swore: witnesses, principal; admission, principal, fifth and guilt offering. Claimed stolen: witnesses that he stole it, double payment; admission, principal, fifth and guilt offering. 50-52: one who robbed his father, swore, and the father died pays the father's sons or brothers; if unwilling or unable he borrows and the creditors are paid. 52: one who bars his son by konam: if he died, the son inherits him. 53: catchword, the sentence continues on the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye (continued from 108a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לרבא קשיא רישא אמר לך רבא"
+   },
+   "problem": "This step is the answer given for Rava to the difficulty from the first clause. Its own text says 'Rava would say to you'. Abaye does not speak here.",
+   "fix": "Gemara, for Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with three arrows for the thief's double payment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "למי משלם לבעל הפקדון"
+   },
+   "problem": "There are only two views and two recipients: Abaye gives the double payment to the owner and Rava gives it to the guardian. The item itself then names only two arrows.",
+   "fix": "with two arrows for the thief's double payment"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Tavyumei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     20
+    ],
+    "quote": "אמר רבא אם באמת"
+   },
+   "problem": "Rava and Rav Tavyumei are exchanged through the whole topic. Rava gives the distinction between a true and a false oath and Rava asks the question; Rav Kahana and Rav Tavyumei are the two who teach versions of Rava's question. The summary correctly names Rava, so the screen also contradicts itself.",
+   "fix": "Exchange the names back everywhere in the topic: Rava says and asks; the second version is Rav Tavyumei's (step 4 speaker: Rav Tavyumei, in the name of Rava; text: Rav Tavyumei taught that Rava asked)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: It stays open whether a thief's admission to the owner exempts him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ושקול את דידך תיקו"
+   },
+   "problem": "The question ends in teiku and the page gives no halachic ruling. An unresolved question is presented as a ruling, while the topic's own resolution says that it remains unresolved.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "even a paid guardian is obligated when an armed robber takes the item",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "דשומר שכר פטור בו"
+   },
+   "problem": "Rashi says the opposite: a paid guardian is exempt when an armed robber takes the item (also Rashi 51).",
+   "fix": "even a paid guardian is exempt when an armed robber takes the item"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "הודה מעצמו משלם קרן וחומש ואשם"
+   },
+   "problem": "Nothing in the Mishnah or Rashi here speaks of doubt or gives such a general rule. The Mishnah only lists payments.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that there is no fifth or guilt offering unless he admitted.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "דאין חומש ואשם אלא אם הודה"
+   },
+   "problem": "This is Rashi's comment on the Mishnah, not a statement of the Gemara. No Gemara on this Mishnah stands on the amud.",
+   "fix": "Rashi explains that there is no fifth or guilt offering unless he admitted."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "it was stolen in a way beyond his control, and it came to be found that it was not so.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "הלכך על שומר זה לחזר"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi 14. In the case of the true oath it now says that the claim was found untrue, the reverse of Rashi.",
+   "fix": "of that one. Therefore it is up to this guardian to go"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "of that one. Therefore it is up to this guardian to go",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "נגנבה באונס ובא ומצא שאינו כן"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi 10. In the case of the false oath it now says that the guardian must go after the animal, the reverse of Rashi.",
+   "fix": "it was stolen in a way beyond his control, and it came to be found that it was not so."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "the more so where he did swear",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "היכא דלא נשבע דעליה רמיא"
+   },
+   "problem": "The Hebrew has 'did not swear'. Rashi argues from the case where he actually swore to the case where he did not; without the 'not' the argument collapses.",
+   "fix": "the more so where he did not swear, so that it is placed on him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "is liable, and afterwards the thief was recognized",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "פטור בו ואח\"כ הוכר הגנב"
+   },
+   "problem": "The Hebrew says exempt. A paid guardian is exempt for theft by an armed robber, as Rashi 51 repeats.",
+   "fix": "is exempt, and afterwards the thief was recognized, and he is able"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 607,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page or manuscripts: only the packet was available.",
+  "The wording of the verse Rashi quotes from Numbers 5:7 was checked from general knowledge, not from a source in the packet."
+ ]
+}

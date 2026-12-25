@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-20a-c5",
+ "daf": "20a",
+ "pageReading": "Lines 1-5: a goat climbs up to a turnip on a barrel, eats it and breaks the barrel; Rava: full damage for both, since climbing is also its way. 5-8: Ilfa: an animal in the public domain that eats from another animal's back is liable, since that back is like the courtyard of the damaged party. 8-11: a proposed support from the basket slung behind a man is set aside as a case of jumping, as Rava said. 11-15: Rava's words were said about Rabbi Oshaya: walked and ate, exempt; stood and ate, liable; Rava: it jumped. 15-18: Rabbi Zeira asks about a sheaf rolling from the private to the public domain; Rashi: do we follow the eating (exempt) or the taking (liable). 18-24: Rabbi Chiyya's teaching about a load partly in and partly out is offered as an answer and set aside twice: the parts of the load, or a long stalk of fodder. No decision. 24-26: on the Mishnah's garment, Rav: the exemption is about all, since whoever acts unusually and another acts unusually with him, the other is exempt. 26-27: Shmuel: only fruits and vegetables. 28-32: Reish Lakish agrees with Rav, following his ruling on two cows. 32-33: Rabbi Yochanan as Shmuel. 33-35: Rabbi Yochanan can accept the cows ruling: people put down cloaks and rest, but lying down is not an animal's way. 35-36: how much is the benefit: Rabbah, the value of stalks; Rava, barley at a cheap price. 36-37: Rabbi Shimon ben Yochai like Rabbah. 37-40: a baraita like Rava: estimate what a person would spend on fit food; wheat or something bad for it, exempt. 41-43: Rav Chisda to Rami bar Chama: one who lives in another's courtyard without his knowledge, does he pay rent. 43-45: neither benefit nor loss, and both, are set aside. 45-47: the question is a courtyard not for rent and a man who usually rents; the owner's side is cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content, P7",
+   "quote": "what was lying inside at first it is liable, for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ההוא ברחא. עז"
+   },
+   "problem": "The helper English is the translation of Rashi line 18, not of this line. The Hebrew explains that barcha is a goat and that the animal jumped and ate on its neck, which is not its way.",
+   "fix": "\"That goat\" - [barcha means] a goat. \"One that jumped\" - that it jumped and ate on its neck, which is not its way,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong content, P7",
+   "quote": "\"That goat\" - [barcha means] a goat. \"One that jumped\" - that it jumped and ate on its neck, which is not its way,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "המונח בתחילה בפנים חייבת"
+   },
+   "problem": "The helper English is the translation of Rashi line 1. This line says that for what lay inside at first it is liable, since we follow the taking.",
+   "fix": "what was lying inside at first it is liable, for"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "do we follow the eating, and it is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בתר אכילה אזלינן ופטורה"
+   },
+   "problem": "Rashi says that if we follow the eating, which was in the public domain, it is exempt. The English says the opposite.",
+   "fix": "do we follow the eating, and it is exempt, or do we follow"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "I do wish to feed it barley",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "אי אפשי להאכילה שעורין"
+   },
+   "problem": "The owner says that he does not wish to feed it barley. The negative was dropped, which reverses the claim.",
+   "fix": "to him: \"I do not wish to feed it barley, but rather"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "feed it barley; rather, he gives at a cheap price,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "מאכיל לה שעורין אלא בזול"
+   },
+   "problem": "The clause runs: perhaps he would feed it barley only at a cheap price; he gives as we say in Bava Batra. The English splits it so that Rashi seems to say that he would not feed it barley at all. The amount paid is unaffected.",
+   "fix": "feed it barley except at a cheap price; he gives",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].label",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "לימא רבי יוחנן לית ליה דריש לקיש"
+   },
+   "problem": "Shmuel and Rabbi Yochanan are exchanged through the whole topic. Shmuel speaks on lines 26 to 27, right after Rav, and Rabbi Yochanan on lines 32 to 33, after Reish Lakish. The Gemara's question and answer about the two cows are about Rabbi Yochanan, not Shmuel.",
+   "fix": "Exchange the two names in every listed field: step 5 speaker Shmuel, step 8 speaker Rabbi Yochanan with the label \"Rabbi Yochanan rules as Shmuel does\", and Rabbi Yochanan as the one who can accept Reish Lakish's ruling about the cows."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ושמואל אמר לא שנו אלא פירות וירקות"
+   },
+   "problem": "The step's lines, 26 and 27, are spoken by Shmuel. Rabbi Yochanan speaks only on line 32.",
+   "fix": "Shmuel"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Gemara, quoting the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "אכלה כסות וכו'"
+   },
+   "problem": "The quoted words are the Mishnah's (19b line 32), as the step's own label and the shown English say. They are not from a baraita.",
+   "fix": "Gemara, quoting the Mishnah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר רב אכולהו"
+   },
+   "problem": "It is Rav who says that it refers to all of them. The Mishnah is not quoted here.",
+   "fix": "Rav"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לא לעולם אית ליה"
+   },
+   "problem": "The page states no halachic decision between Rav and Reish Lakish on one side and Shmuel and Rabbi Yochanan on the other. The text turns the Gemara's explanation of one side of an open dispute into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "The goat did three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אכלה לליפתא ותבריה לדנא חייביה רבא אליפתא ואדנא נזק שלם"
+   },
+   "problem": "Rava's ruling is about two things, the turnip eaten and the barrel broken, and the sentence itself goes on to say \"both\". \"Three things\" does not fit the ruling or the rest of the sentence.",
+   "fix": "The goat did two things, and Rava made its owner pay full damage for both.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, P3",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "תניא כוותיה דרבה תניא כוותיה דרבא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling, and the page leaves the dispute of Rabbah and Rava undecided, as the topic's own resolution says.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains that it is obvious that he is obligated.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "ופשיטא דפטור"
+   },
+   "problem": "Rashi says that where there is no benefit and no loss it is obvious that he is exempt.",
+   "fix": "Rashi explains that it is obvious that he is exempt."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 635,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Tosefta references in the shown English (1:7), Bava Batra 146b and the spelling of the Hebrew against a printed Vilna page: outside the packet."
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-62a-c4",
+ "daf": "62a",
+ "pageReading": "Lines 1-4: end of the baraita from 61b: the dispute is where one lit on his own property and it spread; lit on another's, all agree he pays for all inside. Lines 4-10: Rabbi Yehuda concedes to the Sages for borrowed space (pays stack only); wrong grain or covering one grain with another pays barley only. Lines 10-15: Rava: gold dinar given as silver; damaged, pays gold; negligent, pays silver. Lines 15-21: Rav Mordekhai to Rav Ashi: clear to us from the baraita. Lines 21-24: Rav heard something about Rabbi Yehuda; Shmuel: the robbery victim's ordinance applies to his fire. Lines 24-27: Ameimar: also for an informer? only for the view that indirect damage is judged; teiku. Lines 27-33: chest thrown into river; Ravina/Rav Aha (or Rav Aha/Rav Ashi): the Mishnah of the building; coins yes, pearl teiku. Lines 33-36: Rav Yeimar: silver goblet; wealthy or trustworthy swears and takes. Lines 36-39: Rav Adda son of Rav Avya: gazlan and chamsan; Rav Huna's forced sale; said or did not say I want to. Line 40: new Mishnah heading.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "everyone disagrees that he pays for all that was inside",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "בתוך של חבירו (דברי הכל) משלם"
+   },
+   "problem": "The Hebrew says all agree (divrei hakol) that he pays; the text says everyone disagrees.",
+   "fix": "On another's property, everyone agrees that he pays for all that was inside."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Does the Mishnah say that Rabbi Yehuda and the Sages disagree about it?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "במה דברים אמורים במדליק בתוך שלו"
+   },
+   "problem": "The statement that all agree when the fire is lit on another's property is in the baraita continued from 61b, not in the Mishnah.",
+   "fix": "Does the baraita say that Rabbi Yehuda and the Sages disagree about it?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Mordekhai, to Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר רבא הנותן דינר זהב לאשה"
+   },
+   "problem": "The ruling that she pays a gold dinar if she damaged it is part of Rava's statement; Rav Mordekhai only starts speaking on lines 15-16.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמר רבא הנותן דינר זהב לאשה"
+   },
+   "problem": "The page states Rava's ruling and Rav Mordekhai's support but never says that the halacha follows it.",
+   "fix": "Rava's ruling: she pays a gold dinar if she damaged it, and a silver one if she was negligent with it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged through the topic)",
+   "quote": "Rav says that he heard something about Shmuel and does not know what it is. Rabbi Yehuda asks whether Rav really does not know",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "שמעית מילתא לר' יהודה ולא ידענא מאי"
+   },
+   "problem": "Shmuel and Rabbi Yehuda are exchanged: Rav heard something about Rabbi Yehuda, Shmuel asks whether Abba does not know it, and it is for Rabbi Yehuda (who makes one liable for hidden items) that the ordinance was applied.",
+   "fix": "Rav heard something about Rabbi Yehuda; Shmuel supplies it: for Rabbi Yehuda, who makes one liable for hidden items in a fire, the ordinance of the robbery victim was applied to his fire."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three kinds of people does Rav Ashi allow",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אי נמי איניש מהימנא הוא"
+   },
+   "problem": "Rav Ashi names two kinds of claimant, a wealthy person or a trustworthy one (the quiz answer itself lists two). The learning blocker likewise announces three questions and then gives two.",
+   "fix": "Which two kinds of people does Rav Ashi allow to swear about a silver goblet and take payment? (and in the blocker: two questions)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule not on the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "הא דאמר רוצה אני הא דלא אמר רוצה אני"
+   },
+   "problem": "Nothing on the page speaks of doubt or of stringency; the sentence is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 reversed Rashi",
+   "quote": "And it is like one who lends space to another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ולא דמי למשאיל מקום לחבירו"
+   },
+   "problem": "Rashi says it is not like the case of lending space; the English says it is like it.",
+   "fix": "into the sea. And it is not like one who lends space to another"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English exchanged between lines",
+   "quote": "was robbed from him and takes [payment], as we learned in Tractate Shevuot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "להגדיש שעורין והגדיש חטים דאמרן"
+   },
+   "problem": "The English of entries 9 and 21 is exchanged: each translates the other's Hebrew line.",
+   "fix": "rashi[9]: to stack barley and he stacked wheat, of which we said. rashi[21]: was robbed from him and takes [payment], as we learned in Tractate Shevuot."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English exchanged between lines",
+   "quote": "in which money is put. \"Wealthy\" - a rich person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "כדרך השומרים ואבד"
+   },
+   "problem": "The English of entries 14 and 27 is exchanged: each translates the other's Hebrew line.",
+   "fix": "rashi[14]: in the way of guardians, and it was lost. \"From Rava. rashi[27]: in which money is put. \"Wealthy\" - a rich person"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-062a-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn speaker the Hebrew does not name",
+   "quote": "Rav Ashi <b>said to him: If</b> the claimant",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-062a-l32",
+    "quote": "אֲמַר לֵיהּ: אִי דְּקָא טָעֵין זוּזֵי"
+   },
+   "problem": "The Hebrew names no answerer. In the first version (l29) Ravina asks Rav Aha, so the answer there would be Rav Aha's, not Rav Ashi's; only the second version makes it Rav Ashi.",
+   "fix": "He said to him",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Context only shows the end of 61b; the 61b baraita was checked only against those lines.",
+  "Outside sources for Sefaria's English and verse context beyond the page were not consulted."
+ ]
+}

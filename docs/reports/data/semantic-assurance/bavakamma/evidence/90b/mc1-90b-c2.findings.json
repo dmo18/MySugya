@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-90b-c2",
+ "daf": "90b",
+ "pageReading": "Lines 1-15 end of the Mishnah: all according to his honor; Rabbi Akiva on the poor of Israel; the story of the uncovered head, 400 zuz, the jug, the man's claim, Rabbi Akiva's reply (self-injury exempt though forbidden, others liable; same for saplings). Lines 16-35: Gemara asks Tyrian or provincial maneh, proves Tyrian from Rabbi Yehuda Nesia; asks what 'here I am' means; if 'I saw you', a witness would judge, against the baraita of Rabbi Tarfon and Rabbi Akiva; two answers (seen at night; or he holds like Rabbi Yosei HaGelili and witnesses testify). Lines 35-46: does Rabbi Akiva hold that a witness cannot judge; baraita of Shimon HaTimni and Rabbi Akiva on the fist; inference; answer that he spoke according to Shimon HaTimni. Lines 46-52: baraita on tam and mu'ad that killed and damaged; question; Rava reports the Sages of the school of Rav that it follows Rabbi Shimon HaTimni; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "problem": "The story of the man waiting and breaking the jug is the Mishnah's narration; Rabbi Akiva is not speaking.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שמרה עומדת"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three answers",
+   "problem": "The Gemara gives two answers (they saw at night, or he holds like Rabbi Yosei HaGelili), and the sentence itself lists only two.",
+   "fix": "The Gemara gives two answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ואיבעית אימא הכי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It gives three explanations of",
+   "problem": "There are only two explanations of \"here I am\": \"I saw you\" (with the night answer) and \"I hold like Rabbi Yosei HaGelili\".",
+   "fix": "It gives two explanations of \"here I am\" and does not choose between them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ואיבעית אימא הכי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "In the Mishnah Rabbi Akiva says that a witness does not become a judge",
+   "problem": "Rabbi Akiva's statement about a witness and a judge is in a baraita quoted by the Gemara, not in the Mishnah.",
+   "fix": "In a baraita Rabbi Akiva says that a witness does not become a judge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     27
+    ],
+    "quote": "והתניא סנהדרין שראו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is liable, although witnesses saw it",
+   "problem": "Rashi says that he is exempt (patur) although witnesses saw the stone, because assessment in court is needed.",
+   "fix": "he is exempt, although witnesses saw it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שראוה עדים פטור"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, reversed",
+   "quote": "he is liable, for we need an assessment",
+   "problem": "The Hebrew says exempt (patur), not liable.",
+   "fix": "witnesses saw it, he is exempt, for we need an assessment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שראוה עדים פטור דבעינן אומדנא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another line)",
+   "quote": "and since witnesses saw it, we rely on their testimony",
+   "problem": "The line reads \"from there. Does the court go to the building\"; the English of line 37 stands here.",
+   "fix": "from there. \"Does the court go to the building\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "הולכין אצל בירה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another line)",
+   "quote": "from there. \"Does the court go to the building\"",
+   "problem": "The line reads \"and since witnesses saw it, we rely on their testimony\"; the English of line 31 stands here.",
+   "fix": "and since witnesses saw it, we rely on their testimony,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "וכיון דראו עדים סמכינן"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "And we do need it to be",
+   "problem": "Rashi says we do NOT need it to be given over to the assembly, only to the witnesses; the \"not\" is missing.",
+   "fix": "when they tell us that it was such and such. And we do not need it to be",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ולא בעינן"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "problem": "Nothing on the page or in its Rashi says that either reading became accepted practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אף כל שהוא מסור לעדים"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "problem": "The reporter who found the Sages of the school of Rav is Rava, not Rabbi Shimon.",
+   "fix": "Rava (in each place)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "אמר רבא אשכחתינהו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rava HaTimni",
+   "problem": "The tanna is Rabbi Shimon HaTimni, not Rava HaTimni.",
+   "fix": "Rabbi Shimon HaTimni (in each place)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "התימני היא דאמר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in on an unfinished discussion",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic states no halachic conclusion and its resolution says the answer is cut off, so no bottom line may be given.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "דיתבי וקאמרי"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The cross reference to 58b and 37a in Rashi was not looked up (not in the packet).",
+  "Vocalization and Hebrew letters were not compared with a printed Vilna."
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-67a-c2",
+ "daf": "67a",
+ "pageReading": "Lines 1-3: the Gemara's inference from 66b that without the enactment the beam would be returned as is; Rav Yosef answers a beam keeps its name, with a baraita on tzela'ot and ubbim (Ezekiel 41:26). Lines 3-4: Rabbi Zeira: a change of name that can revert is not a change. Lines 5-13: the Gemara objects from a duct (hollowed then attached invalidates a mikveh, attached then hollowed does not); answers that drawn water is rabbinic, and the first had the status of a vessel while detached. Lines 14-18: objection from a baraita that a thief's consecration, terumah and tithes are valid; answer: change of name (tevel to terumah, chullin to hekdesh). Lines 18-22: Rav Chisda in the name of Rabbi Yonatan: a change acquires, from asher gazal; the words are needed for the father's theft; two things are learned. Lines 22-25: another version: change does not acquire; asher gazal is for the fifth. Lines 25-27: Ulla: ye'ush does not acquire, from Malachi 1:13; the robbed is like the lame which has no remedy; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan, in the name of Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר רב חסדא א\"ר יונתן"
+   },
+   "problem": "The Hebrew has Rav Chisda reporting Rabbi Yonatan; the write-up reverses the two names (also 'Rabbi Yonatan taught the opposite in the name of Rav Chisda' in display.whats).",
+   "fix": "Rav Chisda, in the name of Rabbi Yonatan"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three answers, Rav Yosef's and Rabbi Zeira's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "אמר רב יוסף מריש"
+   },
+   "problem": "Only two answers are given for the beam: Rav Yosef's and Rabbi Zeira's.",
+   "fix": "For the beam there are two answers, Rav Yosef's and Rabbi Zeira's."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three ducts look the same in the end",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "צינור שחקקו ולבסוף קבעו"
+   },
+   "problem": "The page compares two ducts (hollowed then attached, attached then hollowed), not three.",
+   "fix": "The two ducts look the same in the end."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "רבי זירא אמר שינוי"
+   },
+   "problem": "Nothing on the amud or in Rashi states how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it is valid because of drawn water",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "פסלו משום מים"
+   },
+   "problem": "Rashi says the drawn water rule invalidates the mikveh; the text says it is valid.",
+   "fix": "and it invalidates the mikveh because of drawn water."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "התם איכא תורת כלי עליו"
+   },
+   "problem": "The distinction between the two ducts is the unnamed Gemara's answer; no sage is named for it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "התם איכא שינוי השם"
+   },
+   "problem": "The lines give the Gemara's answer to an objection and state no halakhic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "from the Mishnah that lists the robbed animal together with the lame one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "שנאמר והבאתם גזול את"
+   },
+   "problem": "Ulla learns it from a verse (Malachi 1:13), not from a Mishnah.",
+   "fix": "from the verse that lists the robbed animal together with the lame one."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "(below, page 104b) it is explained: even if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "היינו טעמא דלא מקניא בשינוי"
+   },
+   "problem": "The English belongs to Rashi line 20; this Hebrew says 'this is the reason it is not acquired through a change'.",
+   "fix": "this is the reason that it is not acquired through a change"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "this is the reason that it is not acquired through a change",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מפרש לה אפילו"
+   },
+   "problem": "The English belongs to Rashi line 5; this Hebrew cites page 104b and says 'it explains it: even if'.",
+   "fix": "(below, page 104b) it is explained: even if"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "it is a vessel; rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לאו כלי הוא אלא"
+   },
+   "problem": "Rashi says it is not a vessel; the English says it is a vessel.",
+   "fix": "it is not a vessel; rather,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it is permitted to benefit from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "הקדש ואסור ליהנות"
+   },
+   "problem": "Rashi says it is forbidden to benefit from it.",
+   "fix": "and it is forbidden to benefit from it."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "P5 / P1 (conclusion of the cut-off comparison worded as if stated)",
+   "quote": "The robbed beside the lame: no remedy at all.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "מה פסח דלית ליה תקנתא כלל"
+   },
+   "problem": "The page says only that the lame animal has no remedy; that the robbed one has none follows from the comparison, but the sentence is cut off before saying so.",
+   "fix": "The robbed beside the lame: the lame one has no remedy at all.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 24,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The page citations inside the shown English (104b) and the Rambam's ruling were not checked against outside sources.",
+  "Ezekiel 41:26 and Malachi 1:13 were checked from memory, not from a text on file."
+ ]
+}

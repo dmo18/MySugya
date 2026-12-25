@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-41b-c1",
+ "daf": "41b",
+ "pageReading": "Lines 1-2 finish Mar Zutra's objection from 41a: the prohibition may hold only where he slaughtered with flint, like stoning, not with a knife. Lines 2-4: the Gemara rejects this (a knife is not written in the Torah; a Mishnah validates sickle, flint and reed). Lines 5-9: if eating and benefit are both learned from 'shall not be eaten', 'the owner is clear' is needed for the hide. Lines 9-13: Tannaim who use those words otherwise learn the hide from 'et'. Lines 13-21: this Tanna does not expound 'et', as in the baraita of Shimon (or Nechemyah) HaAmsoni, who withdrew, until Rabbi Akiva included Torah scholars. Lines 21-28: a baraita, Rabbi Eliezer says clear of half kofer; Rabbi Akiva objects that payment is only from the body; Rabbi Eliezer means one witness or the owner's admission; the Gemara objects that this is admitting to a fine and answers that kofer is atonement. Lines 28-31: another baraita, he means an ox that intended to kill an animal, a non-Jew or a nonviable baby. Lines 31-33: which answer came first, Rav Kahana ('intended') and Rav Tavyomei ('killed'), both in the name of Rava; Rav Kahana's fisherman comparison is left open. Line 34 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Kahana objects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר לו ר' עקיבא"
+   },
+   "problem": "The objection that payment comes only from the body of the ox is made by Rabbi Akiva, not Rav Kahana.",
+   "fix": "Rabbi Akiva objects"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר לו ר' עקיבא"
+   },
+   "problem": "The speaker of the objection \"but it is paid only from its body\" is Rabbi Akiva. The source note of the same step says so too.",
+   "fix": "Rabbi Akiva"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "רב כהנא משמיה דרבא אמר"
+   },
+   "problem": "The report in the name of Rava that \"intended\" came first, and the fisherman comparison, are said by Rav Kahana, not Rabbi Akiva.",
+   "fix": "Rav Kahana, in the name of Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva and Rav Tavyomei disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רב כהנא משמיה דרבא אמר"
+   },
+   "problem": "The two who disagree in the name of Rava are Rav Kahana and Rav Tavyomei.",
+   "fix": "Rav Kahana and Rav Tavyomei disagree"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva's comparison to a fisherman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רב כהנא משמיה דרבא אמר מתכוון אמר ליה ברישא משל לצייד"
+   },
+   "problem": "The fisherman comparison belongs to Rav Kahana in the name of Rava.",
+   "fix": "Rav Kahana's comparison to a fisherman"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "According to Rabbi Akiva in the name of Rava, which answer did Rabbi Eliezer give Rav Kahana first?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "רב כהנא משמיה דרבא אמר מתכוון"
+   },
+   "problem": "The names are exchanged: Rav Kahana reports in the name of Rava, and Rabbi Eliezer was answering Rabbi Akiva.",
+   "fix": "According to Rav Kahana in the name of Rava, which answer did Rabbi Eliezer give Rabbi Akiva first?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Eliezer, in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ת\"ר ובעל השור נקי רבי אליעזר אומר"
+   },
+   "problem": "The teaching opens with the baraita formula \"the Sages taught\", so it is a baraita and not a Mishnah. The summary and the topic text also call it a baraita.",
+   "fix": "Rabbi Eliezer, in a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one might have said that benefit from the hide is forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אבל עורו נשתרי בהנאה"
+   },
+   "problem": "Reversed. What one might have said is that the hide is permitted for benefit; the verse then teaches that it is forbidden.",
+   "fix": "one might have said that benefit from the hide is permitted"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separate the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבל היכא דשחטיה בסכין לא"
+   },
+   "problem": "The objection separates two cases, slaughter with flint and slaughter with a knife. There is no third case.",
+   "fix": "separate the two cases"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "והתנן השוחט במגל יד בצור ובקנה שחיטתו כשירה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמרי אטו סכין כתיבא באורייתא"
+   },
+   "problem": "The page states no halachic conclusion. The Gemara only rejects a distinction in an analytical exchange, so the bottom line is the write-up's own ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mar Zutra (continued from 41a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמרי אטו סכין כתיבא באורייתא והתנן השוחט"
+   },
+   "problem": "The Mishnah is quoted by the Gemara as part of its reply against the objection of Mar Zutra. He does not bring the proof against himself.",
+   "fix": "Gemara, citing a Mishnah"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he does not expound\" - as it is taught in a baraita, that he withdrew from them,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "היכא דבדק צור. דהיינו כעין סקילה"
+   },
+   "problem": "This English belongs to Rashi line 5. Line 1 explains that checking flint is like stoning with stones, and opens the comment on the knife.",
+   "fix": "\"Where he checked flint\" - which is like stoning with stones. \"Is a knife"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Where he checked flint\" - which is like stoning with stones. \"Is a knife",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לא דריש. כדתניא דפירש מהן"
+   },
+   "problem": "This English belongs to Rashi line 1. Line 5 says that he does not expound \"et\", as taught in a baraita, that he withdrew from them.",
+   "fix": "he does not expound\" - as it is taught in a baraita, that he withdrew from them,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "it is obvious that he is obligated!",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "פשיטא דפטור"
+   },
+   "problem": "The Hebrew says that he is exempt, the opposite.",
+   "fix": "it is obvious that he is exempt!"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed (negative dropped)",
+   "quote": "for it is stoned,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "על פי עד אחד שאינו נסקל"
+   },
+   "problem": "The Hebrew says that the ox is not stoned on the word of one witness. The English drops the \"not\".",
+   "fix": "for it is not stoned,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 381,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The Mishnah reference (Chullin 15b) and verse citations in the shown English were checked from memory only"
+ ]
+}

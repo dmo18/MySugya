@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-86b-c2",
+ "daf": "86b",
+ "pageReading": "Line 1: end of 86a's answer (a minor who is humiliated when people humiliate him). Lines 1-5: Mishnah (humiliating naked, blind, sleeping: liable; sleeping person who humiliated: exempt; fall from roof: liable for damage, exempt for humiliation unless intended). Lines 5-8: baraita on naked and bathhouse. Lines 8-14: Gemara asks how, Rav Pappa: wind rolled up clothes; on the river bank. Lines 14-18: Rabbi Abba bar Memel asks about a sleeping person who died; Rav Zevid: embarrassment or disgrace. Lines 18-24: Rabbi Meir's baraita as proof for disgrace, shoteh objection, rejected per Rav Pappa. Lines 24-30: Rav Pappa's version: own embarrassment or family's humiliation; same proof, rejected. Lines 31-32: Rabbi's baraita on two kinds of minor. Lines 33-37: Mishnah is not Rabbi Yehuda; he exempts a blind person from humiliation, exile, lashes, death; source for humiliation from conspiring witnesses; baraita with Rabbi Meir on exile. Lines 37-42: each side's reading of the verses. Lines 42-43: death from exile, lashes from death. Lines 43-44: another baraita of Rabbi Yehuda, cut off with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, direction reversed",
+   "quote": "A sleeping person who humiliated is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "וישן שבייש פטור"
+   },
+   "problem": "The Mishnah says a sleeping person who humiliated is exempt, not liable.",
+   "fix": "A sleeping person who humiliated is exempt."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "וישן שבייש פטור"
+   },
+   "problem": "This ruling is the Mishnah's own wording. Rav Pappa does not say it.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ופטור על הבושת עד שיהא מתכוין"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 names; S1 wrong speaker",
+   "quote": "Rabbi Meir bar Memel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "בעי ר' אבא בר ממל"
+   },
+   "problem": "The one who asks is Rabbi Abba bar Memel, not Rabbi Meir bar Memel. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rabbi Abba bar Memel"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ר\"מ אומר"
+   },
+   "problem": "The teaching cited here is Rabbi Meir's, not Rabbi Abba's.",
+   "fix": "Gemara, citing Rabbi Meir; Rabbi Meir says that a deaf-mute and a minor have humiliation"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "משום כיסופא דידיה הוא והא מיית ליה או דלמא משום בושת משפחה"
+   },
+   "problem": "Each version of the question has two sides, not three: embarrassment or disgrace for Rav Zevid, and own embarrassment or family humiliation for Rav Pappa. Each item itself lists only two.",
+   "fix": "two sides"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "או דלמא משום בושת משפחה"
+   },
+   "problem": "The topic is an unresolved question and states no halachic conclusion, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that for Rabbi Yehuda a blind person who humiliated another is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ר' יהודה אומר סומא אין לו בושת"
+   },
+   "problem": "The Gemara only quotes that a blind person has no humiliation. That this means a blind person who humiliated another is exempt, against the Mishnah, is Rashi's explanation.",
+   "fix": "Rashi explains that for Rabbi Yehuda a blind person who humiliated another is exempt, while according to the Mishnah he is liable."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English says the opposite",
+   "quote": "he is liable. But our Mishnah teaches",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "פטור ומתניתין קתני"
+   },
+   "problem": "The Hebrew says exempt, completing the sentence from the previous line: if he humiliated another he is exempt.",
+   "fix": "is exempt. But our Mishnah teaches, \"a sleeping person who humiliated is exempt\","
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "and about a blind person it did teach this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ובסומא לא תנא הכי"
+   },
+   "problem": "The Hebrew says the Mishnah did not teach this about a blind person; the English drops the not.",
+   "fix": "and about a blind person it did not teach this. Therefore a blind person"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "of the other person, how can he testify?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "לא תחוס עינך עליו בבושת נמי כתיב"
+   },
+   "problem": "This English translates line 18, not line 14.",
+   "fix": "\"your eye shall not pity him\". About humiliation too it is written"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English belongs to another line",
+   "quote": "About humiliation too it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "של חבירו היאך יעיד"
+   },
+   "problem": "This English translates line 14, not line 18.",
+   "fix": "of the other person, how can he testify? \"Without seeing\" -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Tosefta reference 9:12 in the shown English of line 5 cannot be checked from the packet.",
+  "Verse wording and numbers were checked from memory, not from a Bible text."
+ ]
+}

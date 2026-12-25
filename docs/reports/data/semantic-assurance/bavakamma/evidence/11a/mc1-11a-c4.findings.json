@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-11a-c4",
+ "daf": "11a",
+ "pageReading": "Lines 1-7: end of the baraita: bring witnesses and be exempt; Abba Shaul: bring the carcass (aduda) to court. The Gemara proposes they dispute who bears the carcass's depreciation, rejects it (all say the injured party) and says they dispute the work of the carcass; a baraita (Acherim) obligates the pit owner to raise the ox. Lines 8-13: Abaye asks Rava about that work; if it is worth 1 in the pit and 4 at the edge he works for himself; Rava: needed where it is 1 in both places, as people say of a beam. Lines 14-27: Shmuel: no appraisal for thief or robber, only damages, and I say also borrower and Abba agrees; dilemma on his meaning; axe case before Rav; Rav Kahana and Rav Asi, Rav silent; Ulla in R. Elazar's name vs Rav Pappi; the law: not for thief or robber, yes for borrower. Lines 27-36: Ulla in R. Elazar's name: afterbirth partly on day 1 and partly on day 2, count from the first; Rava: a stringency leading to leniency; rather she is concerned but counts from the second; what is new, the Mishnah already teaches it; if from the Mishnah I would say (cut off; catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava asks Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אמר ליה אביי לרבא"
+   },
+   "problem": "The Hebrew says Abaye asked Rava; the answer (אמר ליה) is therefore Rava's. The write-up exchanges the two throughout the topic.",
+   "fix": "Abaye asks Rava; Rava answers. Speakers: 'Abaye to Rava' and 'Rava'; 'Rava looks for a case'; 'Rava speaks of a case'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Baraita (continued from 10b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "לא דכ\"ע דניזק"
+   },
+   "problem": "The rejection 'No, everyone agrees' is the Gemara's own answer, not words of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "שאול אומר יביא עדודה"
+   },
+   "problem": "The page states no halakhic ruling on these two views; the topic's lines give no 'halacha follows' statement.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אין שמין לא לגנב ולא"
+   },
+   "problem": "Nothing on the page or in Rashi states or derives a general rule that doubt is treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "over three days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "מקצתה ביום ראשון ומקצתה ביום שני"
+   },
+   "problem": "The afterbirth comes out over two days, the first and the second.",
+   "fix": "An afterbirth that came out over two days"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, same screen contradiction",
+   "quote": "Rava separates three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לחוש חוששת מימנא לא ממניא"
+   },
+   "problem": "Rava separates two things, concern and counting, and the sentence itself lists only two.",
+   "fix": "Rava separates two things: being careful from the first day, and counting from the second."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Mishnah already permits an afterbirth of which part came out.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "מקצתה אסורה באכילה"
+   },
+   "problem": "The Mishnah forbids eating it; it does not permit it.",
+   "fix": "The Mishnah already forbids eating an afterbirth of which part came out."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "From the baraita alone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אי ממתני' הוה אמינא"
+   },
+   "problem": "The source quoted is the Mishnah (ממתני'), not a baraita, and the step's own text says Mishnah.",
+   "fix": "From the Mishnah alone"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "said calmly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "בניחותא כסף ישיב לבעליו"
+   },
+   "problem": "The helper English of lines 14 and 25 is exchanged: line 14 (דהשתא לא איצטריך) shows the English of line 25 and line 25 shows that of line 14.",
+   "fix": "rashi[14]: 'of now, it is not needed, for now if he has'; rashi[25]: 'said calmly: \"He shall give back money to its owner, and the dead one\" -'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "who does learn this lesson from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דלא מפיק ליה"
+   },
+   "problem": "The Hebrew says the first Tanna does not derive this lesson; the English says he does.",
+   "fix": "who does not learn this lesson from it, holds that the lost value"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "impure from the first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "דקא מטהרת לה מראשון"
+   },
+   "problem": "Rashi's lemma is 'for you make her pure from the first'; the English says impure, which destroys the objection.",
+   "fix": "pure from the first\" - that she counts fourteen days of a girl together with the first day, and blood"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Outside citations in the shown English (Nidda 24b and 29a, Hullin 77a, Leviticus 12:1-5) could not be verified from the packet.",
+  "Bava Metzia 96b reference in Rashi was not looked up.",
+  "The visual layout of the page was not rendered."
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "reviewId": "mc1-95a-c2",
+ "daf": "95a",
+ "pageReading": "L1-2 (continued from 94b): one source is where the stolen thing exists, the other where it does not. Objection from the belt; answer: the value of the belt. L3-7: does the ordinance never apply when the thing exists? The beam built into a building (mishnah: its value is taken, takkanat hashavim); answer: loss of the building, the Sages treated it as not there. L7-12: lemma of the mishnah (pregnant cow); baraita: R. Meir, pays it with shearings and offspring; R. Yehuda, returns as is; R. Shimon, viewed as appraised in money. L12-16: is R. Meir's reason that a changed thing stays in place, or a penalty while change acquires; difference where it lost value. L16-23: proof from animal and slaves that aged; change acquires. L23-28: rejected, R. Meir speaks within the Sages' view; Sages: a slave is like movables. L28-34: proof from dyed wool (R. Meir: value of wool); change acquires and here a penalty; learn from it. L34-39: other version: Rav reversed the opinions, so it was certain. L39-41: question is whether he penalizes the unintentional too. L41-46: five collected from free property. L46-48: it is R. Meir (missing guarantee is not a scribe's error). L48-50: case of produce gain: robbed field sold and improved, taken away; cut off at 'when he collects'. L51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (obligated / exempt)",
+   "quote": "he is exempt to return it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "חייב להחזירה"
+   },
+   "problem": "Rashi says that when the stolen thing exists he is obligated (chayav) to return it. The English says the opposite, in the Rashi line and in the first step.",
+   "fix": "he is obligated to return it"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ר' יהודה אומר גזילה חוזרת בעיניה רבי שמעון אומר רואין"
+   },
+   "problem": "Rabbi Yehuda says that the stolen thing returns as it is, and Rabbi Shimon says it is viewed as appraised in money. The write-up exchanges them in the overview, in two step speakers and in the misconception.",
+   "fix": "Rabbi Yehuda: the stolen thing returns as it is. Rabbi Shimon: it is viewed as if appraised with him in money."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that he returns the animal empty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "כמות שהיא עכשיו ריקנית יחזירנה"
+   },
+   "problem": "The Gemara says only that the stolen thing returns as it is. Returning the animal empty and then paying for the shearings and fetus is Rashi's explanation.",
+   "fix": "Rashi explains that he returns the animal empty and then pays the value of the shearings and the fetus as at the time of the robbery."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שינוי קונה והכא קנסא הוא דקא קניס שמע מינה"
+   },
+   "problem": "Nothing on the page speaks of doubt or of any rule of stringency in doubtful cases.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "קסבר ר\"מ שינוי קונה והכא קנסא הוא דקא"
+   },
+   "problem": "The page only concludes what Rabbi Meir holds. It states no halachic ruling, and the other opinions remain.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ר' מאיר אומר נותן לו דמי צמרו"
+   },
+   "problem": "The text about the dyed wool is quoted for Rabbi Meir's ruling, and Rabbi Shimon does not appear in it. It is the mishna on dyeing wool.",
+   "fix": "Gemara, citing a mishnah: Rabbi Meir"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three objections get different kinds of answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "תקנתא והרי מריש דגזילה קיימת היא"
+   },
+   "problem": "There are two objections, from the belt and from the beam, and two answers. The same sentence then names only those two.",
+   "fix": "The two objections get different kinds of answers"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two lines exchanged)",
+   "quote": "(Where there is no penalty, here too there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ומשלם דמים כשעת הגזילה ולקמן"
+   },
+   "problem": "The English of Rashi lines 16 and 25 is exchanged: line 16 says he pays money as at the time of the robbery and later on, and line 25 is the parenthesis about a case with no penalty.",
+   "fix": "rashi[16]: and he pays money as at the time of the robbery. Later on [the Gemara]. rashi[25]: (Where there is no penalty, here too there is"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (did / did not write)",
+   "quote": "and did write in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "טעה ולא כתב בו"
+   },
+   "problem": "Rashi says the scribe erred and did not write the guarantee in it. The English says he did write it.",
+   "fix": "the borrower, and the scribe erred and did not write in it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Mishnah and baraita texts on other pages (96b, 100b) and Gittin, Bava Metzia cross references were not opened."
+ ]
+}

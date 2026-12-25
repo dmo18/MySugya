@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-26b-c1",
+ "daf": "26b",
+ "pageReading": "Lines 1-3: the Gemara asks for the source (Rashi: that one is liable for damage even when unintentional). Chizkiyah, and so the school of Chizkiyah: \"wound for wound\" makes him liable for the unintentional as for the intentional and for the accident as for the willing act. Lines 3-5: objection, the verse is needed to give payment for pain in a case of damage; answer, it could have said petza befatza, so tachat patza teaches two things.\nLines 6-10: Rabbah: a stone in his lap he never knew of, he stood and it fell: damages liable, four things exempt, Shabbat the Torah forbade planned labor (Rashi: exempt), exile exempt, slave a dispute of Rabban Shimon ben Gamliel and the Rabbis. Lines 11-14: baraita of the doctor master: the slave goes free; Rabban Shimon ben Gamliel: only if he intends to destroy. Lines 14-19: he knew and forgot: damages liable, four things exempt, exile liable because \"in error\" implies awareness, Shabbat exempt, slave the same dispute.\nLines 19-24: intended two and threw four: damages liable, four things exempt, Shabbat needs planned labor, exile \"who did not lie in wait\" excludes this (Rashi: liable for exile; other version: exempt), slave dispute. Lines 24-30: intended four and threw eight: the same, but Shabbat depends on saying \"wherever it wants, let it rest\".\nLines 30-32: Rabbah: a vessel thrown from a roof and broken by another with a stick: exempt, he broke a broken vessel. Lines 32-35: cushions below removed by another or by the thrower: exempt, his arrows were stopped at the time of the throw. Lines 35-39: a child thrown and received by another with a sword: the dispute of Rabbi Yehuda ben Beteira and the Rabbis; baraita of ten people with ten sticks, together or one after another, all of them, cut off. Line 40 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The page only derives two teachings from a verse. It never says that the halacha follows this, and the topic is an analytical derivation, so the bottom line is an addition.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: even where there is damage, he also pays for pain.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דאפי' היכא דאיכא נזק משלם נמי צער"
+   },
+   "problem": "This sentence is Rashi's explanation of \"in a case of damage\", not a statement of the Gemara, which says only that the verse is needed for pain in a case of damage.",
+   "fix": "Rashi explains: even where there is damage, he also pays for pain."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "Now exempt for exile",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "לענין גלות חייב"
+   },
+   "problem": "For one who knew of the stone and forgot it the Gemara rules liable for exile. The label says the reverse and contradicts the text of its own step.",
+   "fix": "Now liable for exile"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].prerequisiteKnowledge[0]",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "intended to throw three and threw four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "נתכוין לזרוק שתים וזרק ארבע"
+   },
+   "problem": "The first throw was intended for two, not three. The number three is wrong everywhere it describes the intended distance in this topic, and it contradicts the page summary, the source notes and the shown English.",
+   "fix": "Replace three with two wherever the intended distance is given: \"intended to throw two and threw four\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three versions of what the verse means for exile",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "לישנא אחרינא ואשר לא צדה"
+   },
+   "problem": "Rashi gives two versions: his first explanation (liable for exile) and one \"other version\" (exempt). The same sentence then lists only two.",
+   "fix": "Rashi gives two versions of what the verse means for exile"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "באומר כל מקום שתרצה תנוח אין אי לא לא"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, mentions the Rambam or later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "is liable, because he broke a broken vessel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ושברו במקל פטור מאי טעמא מנא תבירא תבר"
+   },
+   "problem": "Rabbah rules that the one who broke the vessel with a stick is exempt, and the reason given is a reason for exemption.",
+   "fix": "is exempt, because he broke a broken vessel"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradiction on the speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "פטור מאי טעמא בעידנא דשדייה פסוקי מפסקי גיריה"
+   },
+   "problem": "The reason follows Rabbah's ruling with no change of speaker, and the identical form \"What is the reason?\" in step 2 of this topic is credited to Rabbah. The two steps contradict each other on who gives the reasons.",
+   "fix": "Rabbah",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "for there is planned labor here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "אפקינן שוגג כמזיד ואונס כרצון"
+   },
+   "problem": "This is not the translation of this line. Rashi says that we have derived the unintentional like the intentional and the accident like the willing act. The English is that of line 39.",
+   "fix": "we have derived the unintentional like the intentional and the accident like the willing act."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "we have derived the unintentional like the intentional",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "חייב שהרי יש כאן מלאכת מחשבת"
+   },
+   "problem": "This is not the translation of this line. Rashi says that he is liable, for there is planned labor here. The English is that of line 9.",
+   "fix": "he is liable, for there is planned labor here,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed negation",
+   "quote": "this one did mean to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "וזה לא נתכוין"
+   },
+   "problem": "Rashi says that this person did not mean to do a labor, which is why he is exempt on Shabbat. The English drops the negative.",
+   "fix": "is a weekday, and this one did not mean to. \"To throw two\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed ruling",
+   "quote": "he is liable, for his main intention",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "שתרצה תנוח פטור שעיקר מחשבתו"
+   },
+   "problem": "Rashi says exempt: even if he said the words, one who intended two and threw four is exempt because his main intention is not for a labor.",
+   "fix": "it wants, let it rest\", he is exempt, for his main intention"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15, P16",
+   "quote": "(continued from 26a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מנא הני מילי"
+   },
+   "problem": "The question itself opens on this amud; only its first word stands at the foot of 26a as a catchword. The \"continued from\" mark is meant for a statement already begun on the previous amud.",
+   "fix": "Gemara",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 482,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Tosefta reference (9:25) in the shown English of segment l10, which cannot be checked from the packet.",
+  "Rashi cross reference to 84b, whose text is not in the packet."
+ ]
+}

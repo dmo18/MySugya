@@ -1,0 +1,136 @@
+{
+ "module": "bavakamma",
+ "daf": "81b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-81b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[0].learning.coreMove. The clean text there reads: \"For a new spring, the Gemara rejects the view that the people of the city pay. For fishing, the baraita sets out what may be done and what may not, and then turns to the shares of the tribes.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[1].argumentFlow[11].text. The clean text there reads: \"When they reached him, one of them saw him and said to him (the Gemara does not name the speaker): if you were not Yehuda ben Kanosa, I would have cut your legs with iron shears. Rashi explains that t\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[1].argumentFlow[5].speaker. The clean text there reads: \"Baraita\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-number) at sugyot[2].learning.coreMove. The clean text there reads: \"The Gemara separates two ways out: going around by the boundaries, and cutting a way through the vines.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (coherent-name-swap) at sugyot[4].display.whats. The clean text there reads: \"The Gemara objects that the list called ten has eleven. It answers that Solomon is the one who said that people may walk on the permitted paths, and brings a baraita about a person who keeps others ou\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (coherent-name-swap) at sugyot[4].display.whats. The clean text there reads: \"The Gemara objects that the list called ten has eleven. It answers that Solomon is the one who said that people may walk on the permitted paths, and brings a baraita about a person who keeps others ou\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[4].learning.ahaMoment. The clean text there reads: \"Letting people walk through a field whose produce is finished is tied here to a verse about not withholding good.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[5].en. The clean text there reads: \"wants may take, for they were like movable goods and the rest\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[31].en. The clean text there reads: \"the borders of the vineyards, and does not pass\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-negation) at rashi[36].en. The clean text there reads: \"he did not acquire his place, for if he had acquired his place, [then]\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-polarity) at rashi[54].en. The clean text there reads: \"Yehuda and that of Rabbi Yishmael are individual opinions,\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "אבל צד הוא ברשתות ובמכמרות stands after the clause of the baraita; the shown English calls it a comment of the Gemara, and the next baraita teaches the same clause. Both labels are possible; minor."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Rashi 38 to 40 speaks of people who carry pure things passing over the body, Sefaria's added words of priests. Both explain why a body on the narrow path is moved. Two blind outside checkers looked at this line before the page was reviewed. Minor."
+   }
+  },
+  "mc1-81b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"One may relieve himself behind a fence, even in a field full of saffron. Rav Acha bar Yaakov says that this was needed only for taking a stone from it, and Rav Chisda adds that this is so even on Shab\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"One may relieve himself behind a fence, even in a field full of saffron. Rav Acha bar Yaakov says that this was needed only for taking a stone from it, and Rav Chisda adds that this is so even on Shab\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (speaker-swap) at sugyot[1].argumentFlow[8].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (beyond-page) at sugyot[0].learning.ahaMoment. The clean text there reads: \"The Sea of Tiberias was in Naphtali's share, and the tribes stipulated with each other how one may fish there.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[2].learning.coreMove. The clean text there reads: \"The Gemara separates two ways out: going around by the boundaries, and cutting a way through the vines.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (layer-swap) at sugyot[4].argumentFlow[2].text. The clean text there reads: \"If someone's produce is finished from the field, and he does not let people enter his field, what do people say about him? \"What benefit does so-and-so have, and what harm do people do to him?\" About \"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[9].en. The clean text there reads: \"and Israel, who inherited [the land], had, each one of them,\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[48].en. The clean text there reads: \"and gives him money. \"And saves his honey\" - this one is coming\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-negation) at rashi[36].en. The clean text there reads: \"he did not acquire his place, for if he had acquired his place, [then]\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-polarity) at rashi[54].en. The clean text there reads: \"Yehuda and that of Rabbi Yishmael are individual opinions,\"."
+   }
+  }
+ }
+}

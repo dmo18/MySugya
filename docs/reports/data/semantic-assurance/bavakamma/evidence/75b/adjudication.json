@@ -1,0 +1,161 @@
+{
+ "module": "bavakamma",
+ "daf": "75b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-75b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-negation) at rashi[1].en. The clean text there reads: \"This is the text: \"Rather, is it not this that it teaches us: he stole by the word of two and slaughtered and sold by his own word or by the word of one, where he does not obligate himself for the pri\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[2].en. The clean text there reads: \"That is to say: in such a case it is that he said it is like one witness, to make him liable when witnesses come afterwards. But where he himself admits the theft, we do not say it is like\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[22].en. The clean text there reads: \"that he stole is not an admission, for it is because of\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[31].en. The clean text there reads: \"the slaughter, and it is an admission. And even though [he] brought,\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (polarity-flip) at sugyot[0].argumentFlow[6].text. The clean text there reads: \"No. The case itself is what it teaches: since he said \"I stole\", even though he said \"I did not slaughter and did not sell\" and witnesses came that he slaughtered and sold, he is exempt.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[0].argumentFlow[7].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (layer-swap) at sugyot[1].learning.coreTension. The clean text there reads: \"Sumakhos's words do not fit either clause of the baraita: in the first the whole testimony is void, and in the second what the Rabbis say is right.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (beyond-page) at sugyot[1].learning.ahaMoment. The clean text there reads: \"The thief makes both admissions in one sentence, and yet for the Rabbis the two differ: he admitted the theft because of the witnesses, while the admission of the slaughter is an admission.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[2].display.whats. The clean text there reads: \"Rav Acha son of Rav Ika explains the dispute differently: everyone holds that the admission of slaughter is not an admission, and they dispute testimony that you cannot show to be conspiring. In his c\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[2].learning.takeaway.text. The clean text there reads: \"The Gemara separates two kinds of testimony that you cannot show to be conspiring: witnesses who do not know the day or hour, and witnesses here, where there is support.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The words are דקא מסייעי ליה, they support him; Sefaria turns it round and says the thief supports the witnesses. Rashi 63 writes מסייעי להו, supporting them, which points to Sefaria's sense. Either way the point is the same: the two confirm each other, so the testimony counts. Minor."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Sefaria's added word is 'fine', where דלא חייב עצמו בקרן speaks of the principal. The bold words of the line carry the principal itself, and the write-up says it rightly; minor."
+   }
+  },
+  "mc1-75b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (layer-swap) at sugyot[0].argumentFlow[4].text. The clean text there reads: \"Why does it need to teach that he said \"I stole, but I did not slaughter and did not sell\"? Let it teach: either \"I stole\", or \"I slaughtered and sold\". Rashi explains that we would then have learned \"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (beyond-page) at sugyot[0].display.whats. The clean text there reads: \"The amud opens in the middle of an inference. Where the theft was shown by two witnesses and the slaughter by one witness or by the thief's own word, he does not obligate himself for the principal, an\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-number) at sugyot[1].display.whats. The clean text there reads: \"The Gemara suggests that the matter is a dispute between Tannaim, and quotes a baraita about two witnesses to a theft and two to the slaughter and sale. If the theft witnesses were found to be conspir\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-number) at sugyot[1].learning.learningBlocker. The clean text there reads: \"There are two sets of witnesses to the theft in the new case. The first set was found to be conspiring and pays. The second set, brought by the owner, says that he stole and slaughtered and sold.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-number) at sugyot[1].display.whats. The clean text there reads: \"The Gemara suggests that the matter is a dispute between Tannaim, and quotes a baraita about two witnesses to a theft and two to the slaughter and sale. If the theft witnesses were found to be conspir\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[1].argumentFlow[5].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[1].quizSeeds[1].answer. The clean text there reads: \"The Rabbis say that it is an admission and he is exempt. Sumakhos says that it is not an admission.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"Rav Acha son of Rav Ika explains the dispute differently: everyone holds that the admission of slaughter is not an admission, and they dispute testimony that you cannot show to be conspiring. In his c\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[2].argumentFlow[7].speaker. The clean text there reads: \"Rabbi Elazar, in the name of Rav\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"Rav Acha son of Rav Ika explains the dispute differently: everyone holds that the admission of slaughter is not an admission, and they dispute testimony that you cannot show to be conspiring. In his c\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-polarity) at rashi[5].en. The clean text there reads: \"of the theft, where he does not obligate himself for the principal, to exempt him\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[34].en. The clean text there reads: \"for the principal. And Sumakhos says to them: they pay\"."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[57].en. The clean text there reads: \"and fivefold payment. Instead he pays the owner the principal alone, and he takes the double payment from the first ones, who wanted to make him lose the double payment, and he does not pay a fine. Wh\"."
+   },
+   "F16": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-negation) at rashi[44].en. The clean text there reads: \"admission \"that I stole\" is like one who said \"I did not steal\",\"."
+   },
+   "F17": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Sefaria's added words speak of a fine, where the reason is that the admission of slaughter exempts him from everything (Rashi 65, פוטר עצמו מכלום). The result is the same and the write-up says it rightly; minor."
+   }
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "module": "bavakamma",
+ "daf": "41b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-41b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a5bf9a2e540f8e8f6",
+   "rulings": {
+    "mc1-41b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean whats and coreTension say 'Rabbi Akiva objects', matching אמר לו ר' עקיבא on line 23. This describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[1].speaker is 'Rabbi Akiva', as אמר לו ר' עקיבא והלא הוא עצמו requires. This describes only a planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[7] and [9] speakers are 'Rav Kahana, in the name of Rava', matching רב כהנא משמיה דרבא אמר. This describes only a planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean resolution reads 'In the name of Rava, Rav Kahana and Rav Tavyomei disagree', matching רב טביומי משמיה דרבא אמר המית. This describes only a planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean whats ends with 'Rav Kahana's comparison to a fisherman', matching רב כהנא משמיה דרבא אמר מתכוון ... משל לצייד. This describes only a planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean quiz asks 'According to Rav Kahana in the name of Rava' what Rabbi Eliezer gave Rabbi Akiva first, as רב כהנא משמיה דרבא אמר מתכוון states. This describes only a planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[0].speaker is 'Rabbi Eliezer, in a baraita', which fits ת\"ר ובעל השור נקי רבי אליעזר אומר. This describes only a planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean coreTension says one might have said benefit from the hide is permitted, matching עורו נשתרי בהנאה. This describes only a planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean coreTension says 'separate the two cases', matching בדק צור against אבל היכא דשחטיה בסכין לא. This describes only a planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean ahaMoment has no sentence about the Rambam; it speaks only of flint and the Mishnah השוחט במגל יד בצור ובקנה. This describes only a planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean finalRuling of this topic is empty, so nothing is derived from אטו סכין כתיבא באורייתא. This describes only a planted change."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2].speaker is 'Gemara, citing a Mishnah', as אמרי ... והתנן השוחט requires. This describes only a planted change."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[1].en renders דהיינו כעין סקילה באבנים: אטו סכין as flint being like stoning, then 'Is a knife'. This describes only a planted change."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[5].en renders לא דריש. כדתניא דפירש מהן as 'he does not expound ... that he withdrew from them'. This describes only a planted change."
+     },
+     "F15": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[11].en says 'it is obvious that he is exempt', matching פשיטא דפטור. This describes only a planted change."
+     },
+     "F16": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[16].en says 'for it is not stoned', keeping the negative of עד אחד שאינו נסקל. This describes only a planted change."
+     }
+    },
+    "mc1-41b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean whats, resolution, speakers of steps 7 to 9 and the quiz give both reports in the name of Rava by Rav Kahana (מתכוון) and Rav Tavyomei (המית), as רב טביומי משמיה דרבא אמר requires. This describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[6].speaker is 'Gemara', which is right for the anonymous question הי אמר ליה ברישא. This describes only a planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[0].speaker says 'in a baraita', fitting ת\"ר ובעל השור נקי. This describes only a planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean hint asks when a verse is needed to exempt the owner from half the kofer, matching נקי מחצי כופר. This describes only a planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean coreTension reads 'the two cases', matching צור against אבל היכא דשחטיה בסכין. This describes only a planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean finalRuling is empty, so no halacha is derived from בצור ובקנה שחיטתו כשירה. This describes only a planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean takeaway text ends with the word et beside 'its flesh' and says nothing of later practice, as the lines at והאי תנא את לא דריש require. This describes only a planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[7].en says 'he did not know what', matching לא ידע מה. This describes only a planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[19].en is the English of its own line דמפטר מקטלא מפטר נמי מכופר: exemption from killing means exemption from kofer. This describes only a planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[23].en is the English of its own line מעטיה הוה אמינא ליחייב בין בעד: had it not excluded him he would be liable. This describes only a planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[34].en says 'he is also exempt' in the case of a mu'ad, matching ואפילו גבי מועד נמי פטור. This describes only a planted change."
+     }
+    }
+   }
+  }
+ ]
+}

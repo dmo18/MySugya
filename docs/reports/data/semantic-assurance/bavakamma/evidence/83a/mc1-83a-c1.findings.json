@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-83a-c1",
+ "daf": "83a",
+ "pageReading": "Lines 1-4: the amud opens inside Rabbi's statement carried over from 82b: why Sursi, rather the holy tongue or Greek; Rabbi Yosei says the same of Babylonia, why Aramaic, rather the holy tongue or Persian. Answer: the Greek language and Greek wisdom are separate. Lines 4-10: is Greek wisdom forbidden? Rav Yehuda, Shmuel, in the name of Rabban Shimon ben Gamliel: a thousand children in father's house, 500 learned Torah and 500 Greek wisdom, only he here and his cousin in Asya remained. Lines 10-16: that house was different, being close to the government; a baraita: komi haircut is of the ways of the Amorites, permitted to Avtolmos bar Reuven, and Greek wisdom permitted to the house of Rabban Gamliel, both for closeness to the government. Lines 16-20: Mishnah on a chained dog; baraita adds a border city, tied by day and loose at night (Rashi: the border needs guarding). Lines 21-23: Rabbi Eliezer the Great likens raising dogs to raising pigs, for the curse. Lines 23-25: Rav Yosef bar Minyumi in the name of Rav Nachman: Babylonia is like a border city, interpreted as Neharde'a (Rashi: permitted there). Lines 25-31: Rabbi Dostai of Birei: the Shekhinah does not rest on fewer than 22,000; one missing, a dog barks and a pregnant woman miscarries, and this causes it to depart. Lines 31-34: a woman went in to bake, a dog barked, its owner says its fangs are removed, she says the baby has already moved. Lines 34-37: Mishnah on pigeon traps; do they go so far, when a dovecote is distanced fifty cubits? Abaye: they fly far but fill up within fifty. Lines 37-38: only thirty ris? A baraita forbids a trap in a settled area even at a hundred mil. Rav Yosef: vineyards; Rabbah: dovecotes. Lines 38-40: then forbid because of the dovecotes themselves? Three answers: a non-Jew's, ownerless, or his own. Line 41: end of the chapter Merubah.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara quotes the baraita: a person may not raise a dog unless it is tied with chains.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "לא יגדל אדם את הכלב"
+   },
+   "problem": "This opening line is the Mishnah being quoted (with the shortening etc.); the baraita only begins with the words Our Rabbis taught on lines 17 to 18. The topic's own first step and core tension call it the Mishnah.",
+   "fix": "The Gemara quotes the Mishnah: a person may not raise a dog unless it is tied with chains."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three thousand and three myriads",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "פחות משני אלפים ושני רבבות"
+   },
+   "problem": "The Hebrew says two thousand and two myriads, which is twenty-two thousand. The write-up gives three and three.",
+   "fix": "two thousand and two myriads (in the overview: two thousand and two myriads, which is twenty-two thousand)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which is twenty-three thousand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "פחות משני אלפים ושני רבבות"
+   },
+   "problem": "Two thousand and two myriads make twenty-two thousand. The sum given is wrong for the Hebrew and does not even fit the wrong figures beside it.",
+   "fix": "which is twenty-two thousand"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Two thousand and three myriads",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "משני אלפים ושני רבבות"
+   },
+   "problem": "The Hebrew has two myriads, not three.",
+   "fix": "Two thousand and two myriads"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "חסר אחת והיתה אשה מעוברת ביניהם"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling; the lines are an exposition of a verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Dostai of Birei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אמר לה מריה לא תיסתפי מיניה"
+   },
+   "problem": "The words are said by the dog's owner in the story, not by Rabbi Dostai.",
+   "fix": "The dog's owner"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A dog's bark alone can do harm",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ונבח בה כלב והפילה נמצא זה גורם לשכינה"
+   },
+   "problem": "The topic is an exposition and a story. No line states a halacha, so the bottom line must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "since a baraita permits spreading a trap in a settled area even at a hundred mil",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אפילו מאה מיל לא יפרוס"
+   },
+   "problem": "The baraita forbids spreading a trap even at a hundred mil. As written, the objection makes no sense and contradicts the summary and step 4.",
+   "fix": "since a baraita forbids spreading a trap in a settled area even at a hundred mil"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "הדרן עלך מרובה"
+   },
+   "problem": "The line is the closing formula of the chapter. No baraita is cited.",
+   "fix": "Closing line of the chapter"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "it is forbidden to raise dogs in the city that is near",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "מותר לגדל כלבים בעיר הסמוכה"
+   },
+   "problem": "Rashi says it is permitted; the English says forbidden.",
+   "fix": "it is permitted to raise dogs in the city that is near"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"His own\" - that those dovecotes are his, and about",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ארבע שיני הכלב"
+   },
+   "problem": "This Rashi line gives a foreign word for fangs and then another explanation, the dog's four (long teeth). The English belongs to Rashi line 37.",
+   "fix": "[in Old French:] yinayvish. Another explanation: the dog's four"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "[in Old French:] yinayvish. Another explanation: the dog's four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "שאותן שובכין שלו ומשום"
+   },
+   "problem": "This Rashi line explains that the dovecotes are his own. The English belongs to Rashi line 23.",
+   "fix": "\"His own\" - that those dovecotes are his, and about"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "so that they will spoil the grain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "שלא יפסידו תבואה"
+   },
+   "problem": "Rashi says the dovecote is distanced so that the pigeons will not spoil the grain; the English says the opposite.",
+   "fix": "so that they will not spoil the grain"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 539,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Old French word in Rashi line 23: its spelling and sense cannot be checked from the page.",
+  "Whether the mishnah cited in lines 35 to 36 stands at the Bava Batra page the shown English gives: not verifiable from the packet."
+ ]
+}

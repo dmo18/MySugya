@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-83b-c2",
+ "daf": "83b",
+ "pageReading": "Lines 1-16: Mishnah, five payments for injury (damage, pain, healing, loss of work, humiliation) and how each is measured. 16-38: Gemara asks why 'eye for eye' is not literal; baraita derives money from striking person/animal, or from 'no ransom for a murderer'; Gemara identifies the verses (Lev 24:18-19), answers 'shall be put to death' (24:17) as money, with two reasons. 38-51: why the baraita needed the second source (learn person from person), whether the ransom verse is needed for two punishments or for taking money and letting him off, and why the comparison is still needed (otherwise he may choose eye or its value). 51-54: baraita of Rabbi Dostai ben Yehuda: money, since a large and small eye cannot be exchanged, and one law for all; Gemara objects that sight for sight may be meant; cut off at 'for if you do not say so'. 55: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "obligated if they did not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "שלא מחמת המכה פטור"
+   },
+   "problem": "The Mishnah says he is exempt for growths that are not due to the blow; the correction says he is obligated.",
+   "fix": "He is liable if the growths came because of the blow, and exempt if they did not."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "It answers with a Mishnah that gives two sources for money",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "דתניא יכול"
+   },
+   "problem": "The source with the two derivations is a baraita (דתניא), not a Mishnah.",
+   "fix": "It answers with a baraita that gives two sources for money"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "אי בעי עינו ניתיב"
+   },
+   "problem": "The page raises the choice only as a mistake that the comparison removes; nothing says it became accepted practice, and the Gemara rules the opposite.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If three eyes are not the same size",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "עינו של זה גדולה ועינו של זה"
+   },
+   "problem": "The case compares two eyes, not three.",
+   "fix": "If two eyes are not the same size, can taking one for the other be called \"an eye for an eye\"?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "when the three eyes are different in size",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "עינו של זה גדולה ועינו של זה"
+   },
+   "problem": "The case has two eyes, not three.",
+   "fix": "when the two eyes are different in size"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Dostai ben Yehuda (Mishnah)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "תניא ר' דוסתאי"
+   },
+   "problem": "Rabbi Dostai's statement is a baraita (תניא), not a Mishnah.",
+   "fix": "Rabbi Dostai ben Yehuda (baraita)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "אמרת הרי שהיתה"
+   },
+   "problem": "The large eye and small eye proof is Rabbi Dostai's own answer inside the baraita, not the anonymous Gemara.",
+   "fix": "Rabbi Dostai ben Yehuda (baraita)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "אמרי מאי קושיא"
+   },
+   "problem": "The topic is cut off with an open objection; no ruling is stated, and the field even presents a question as the halakha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "there is none there. \"Striking, striking, we learn\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "כאב המכה: כיוצא בזה"
+   },
+   "problem": "The English belongs to another line (entry 24); this line is about the pain of the blow and 'like this one'.",
+   "fix": "the pain of the blow. \"Like this one\" - according to how pampered he is, so his pain and his hurt are great."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "the pain of the blow. \"Like this one\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "הכאה הכאה גמרינן"
+   },
+   "problem": "The English belongs to entry 3; this line says there is no payment there and begins the striking-striking comparison.",
+   "fix": "there is none there. \"Striking, striking, we learn\" - even though"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "in the school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שהרי נקטעה ידו ורגלו"
+   },
+   "problem": "The English belongs to entry 26; this line says 'without the illness, since his hand and leg were cut off'.",
+   "fix": "without the illness, since his hand and his leg were cut off"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "without the illness, since his hand and his leg were cut off",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ושב הכהן ובא הכהן"
+   },
+   "problem": "The English belongs to entry 7; this line cites the school of Rabbi Yishmael on 'and the priest shall return'.",
+   "fix": "in the school of Rabbi Yishmael: \"and the priest shall return\", \"and the priest shall come\""
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "\"That do return\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שאין חוזרין. לאחר"
+   },
+   "problem": "Rashi's lemma is 'that do not return'; the English drops the 'not'.",
+   "fix": "there was for him to object. \"That do not return\" - after"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-083b-l53].en"
+   ],
+   "severity": "S3",
+   "rule": "P10 same-screen wording on who speaks",
+   "quote": "The Gemara continues the derivation",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-083b-l53",
+    "quote": "וְכִי תֵּימָא"
+   },
+   "problem": "The words are part of Rabbi Dostai's baraita, as the step speaker says; the gloss credits the Gemara.",
+   "fix": "The baraita continues the derivation",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan",
+  "Old French gloss malant beyond its plausibility"
+ ]
+}

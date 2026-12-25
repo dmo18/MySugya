@@ -1,0 +1,296 @@
+{
+ "reviewId": "mc1-7a-c3",
+ "daf": "7a",
+ "pageReading": "Lines 1-4: end of the objection from 6b: a creditor collects from middle land; even if Rabbi Akiva gives a creditor the best, a creditor is strong in damages and the Temple is weak. Lines 4-10: the case is our ox that gored a Temple ox, and Rabbi Akiva follows Rabbi Shimon ben Menasya: a Temple ox that gored is exempt, an ordinary ox that gored a Temple ox pays in full, tam or mu'ad. Lines 11-15: perhaps then all value by the injured party and Rabbi Akiva and Rabbi Yishmael dispute only the Temple. Lines 15-20: rejected from 'the verse comes only', from 'all the more so for the Temple', and from the baraita Rav Ashi cites. Lines 21-24: Abaye asks Rava: best only, or even bran? Answer: willingly or against his will. Lines 25-26: Ulla son of Rav Ilai supports from 'he shall pay'. Lines 26-27: Abaye rejects the support. Lines 27-34: Abaye answers as the Master (Rabbah, per Rashi) did on the baraita of the landowner with no buyer, fed from the poor tithe up to half: if all land fell, give even a lot; rather all land rose and his fell because he goes in and out for money. Line 35: catchword, left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "for Rabbi Akiva disagrees with Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "דמודה ר\"ע"
+   },
+   "problem": "Rashi says that on this suggestion Rabbi Akiva agrees (מודה) with Rabbi Yishmael about the land. The English says he disagrees.",
+   "fix": "it is like the best land of the one who was harmed, for Rabbi Akiva agrees with Rabbi"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"Willingly\" - if the one who did damage pays him for his damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "דמשמע דבקרא גופיה פליגי"
+   },
+   "problem": "This English belongs to Rashi line 40. The Hebrew of line 25 is on \"the verse\", and says it implies that they disagree about the verse itself.",
+   "fix": "only'\" - which implies that they disagree about the verse itself,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "which implies that they disagree about the verse itself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "אי משלם ליה מזיק נזקו"
+   },
+   "problem": "This English belongs to Rashi line 25. The Hebrew of line 40 explains \"willingly\": if the one who did damage pays him for his damage.",
+   "fix": "\"Willingly\" - if the one who did damage pays him for his damage"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "for he is a poor person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "דלאו עני הוא"
+   },
+   "problem": "Rashi says he is not a poor person, and therefore robs the poor by taking. The English drops the negative.",
+   "fix": "for he is not a poor person, and so he robs the poor"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "it has not gored four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "בין תם בין מועד"
+   },
+   "problem": "A mu'ad is an ox that has gored three times, as the English shown on this segment and the page summary say. The gloss \"four times\" gives a wrong number and contradicts the summary.",
+   "fix": "tam (it has not gored three times)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "A Temple ox that gored an ordinary person's ox is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "של הקדש שנגח שור של הדיוט פטור"
+   },
+   "problem": "The baraita says that a Temple ox that gored an ordinary person's ox is exempt, not liable.",
+   "fix": "A Temple ox that gored an ordinary person's ox is exempt."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "ר\"ע סבר לה כר\"ש בן מנסיא"
+   },
+   "problem": "The page only explains Rabbi Akiva by Rabbi Shimon ben Menasya, whom the Rabbis dispute (lines 13 to 15). It never says that the halacha follows this view.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Yishmael ben Menasya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "ר\"ע סבר כר\"ש בן מנסיא"
+   },
+   "problem": "The Sage is Rabbi Shimon ben Menasya. The names Shimon and Yishmael are exchanged through the topic.",
+   "fix": "Rabbi Shimon ben Menasya"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "דברי רבי ישמעאל ר\"ע אומר"
+   },
+   "problem": "Rabbi Akiva's opponent about whose land sets the standard, and the one who would hold like the Rabbis, is Rabbi Yishmael, not Rabbi Shimon.",
+   "fix": "Rabbi Yishmael"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the first proof",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "דמשמע דבקרא גופיה פליגי"
+   },
+   "problem": "The Gemara only asks what \"the verse comes only\" means. That it shows a dispute about the verse itself, and so about an ordinary person too, is Rashi's explanation.",
+   "fix": "Rashi explains the first proof"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ישלם כתיב מדעתו משמע אלא אמר אביי"
+   },
+   "problem": "Nothing on the page speaks of the Rambam or of a later ruling, and the amud moves on to another answer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר עולא בריה דרב עילאי דיקא נמי"
+   },
+   "problem": "Ulla son of Rav Ilai brings this support. Abaye is the one who rejects it in the next step.",
+   "fix": "Ulla son of Rav Ilai"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P10, loose speaker label",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     24
+    ],
+    "quote": "רמי ליה אביי לרבא"
+   },
+   "problem": "Abaye puts the contradiction to Rava, so the unnamed answer is most naturally Rava's, and the English shown on the same line says \"Rava resolves the contradiction\". The step labels it Gemara.",
+   "fix": "Rava (not named in this line)",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The words show the opposite",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "אבל ישלם משמע נמי מדעתו"
+   },
+   "problem": "Rashi says that \"he shall pay\" implies willingly also, so Abaye removes the proof rather than proving the reverse. The label is stronger than Rashi and than the English shown (\"can also indicate\").",
+   "fix": "The words do not show it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 411,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Rashi line 45 prints that one who pays by force pays only 'money' (כסף), while the Gemara contrasts bran with the best; the helper English follows the print, and whether the print is right cannot be settled from the page.",
+  "References to Gittin 48b and Peah 8:8 were not looked up in a book."
+ ]
+}

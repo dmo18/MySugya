@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-79a-c1",
+ "daf": "79a",
+ "pageReading": "Lines 1-4: end of a baraita begun on the previous amud: a thief who consecrated the animal, sold on credit, exchanged, gave as a gift, paid a debt, paid for goods taken on credit, or sent presents to his father-in-law's house pays four or five. Lines 4-10: what does it teach? The first clause (gave to another who slaughtered) teaches that here there is agency for transgression, because slaughter is compared to sale, which needs another party. Lines 10-12: the later clause teaches that consecrating is a sale to Heaven. Lines 12-17: Mishnah: if the theft or the slaughter or sale was outside the owner's domain he pays four or five; all inside, exempt. Lines 17-19: pulling it out and it died inside, exempt; lifted or took it out, liable. Lines 19-23: the same when he gave it for his firstborn, to a creditor or to guardians. Rashi: the owner gave it, or (the main version) the thief gave it, and liable is said of the thief through his agents. Lines 23-24: Ameimar asks if pulling was instituted for guardians. Lines 24-26: Rav Yeimar proves it from the Mishnah, where the guardian is pulling. Lines 26-27: Ameimar: no, a thief. Lines 27-28: the first clause taught that already; it taught theft from the owner's house and from a guardian's house. Lines 28-30: Rav Ashi: do not reject it, there is no difference; so it is the guardian, conclude from it. Lines 30-31: Rabbi Elazar says the same. Lines 31-33: a baraita too, adding that rental is acquired by money, document and possession like land. Lines 33-34: rental of what? If we say; cut off, with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "What is the Mishnah teaching us?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מאי קמ\"ל אשמעינן"
+   },
+   "problem": "The question is about the baraita quoted in lines 1 to 4 (its first clause and later clause are then explained). The Mishnah only starts on line 12.",
+   "fix": "What is the baraita teaching us?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara explains three clauses of the baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ואשמעינן סיפא"
+   },
+   "problem": "The Gemara explains only two clauses, the first (רישא, line 5) and the later one (סיפא, line 10). The field itself then names only two.",
+   "fix": "The Gemara explains two clauses of the baraita."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "שכירות דמאי אילימא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The topic ends with the cut-off question about rental.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, reversed term",
+   "quote": "it died in the owner's domain: obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ברשות הבעלים פטור"
+   },
+   "problem": "The Mishnah that Rav Yeimar quotes says exempt when the animal died in the owner's domain, not obligated.",
+   "fix": "it died in the owner's domain: exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yeimar",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-079a-l26",
+    "quote": "לֵיהּ: לָא, גַּנָּב"
+   },
+   "problem": "Rav Yeimar brought the proof in the step before. The one who answers him 'No, a thief' is Ameimar, as the topic's whats and learningBlocker also say.",
+   "fix": "Ameimar"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: the owner gave the animal for his firstborn son",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והכי קאמר נתן בעל"
+   },
+   "problem": "The Gemara says only 'No, a thief'. The account of the owner giving the animal and a thief coming to steal it from there is Rashi's explanation.",
+   "fix": "Rashi explains: the owner gave the animal for his firstborn son and so on, and a thief came to steal it from there"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, a ruling the page does not state",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "תניא נמי הכי כדרך שתיקנו"
+   },
+   "problem": "No line on the page says that the halacha follows this. The rule is stated by Rabbi Elazar and a baraita, and the Gemara only concludes from the Mishnah that pulling was instituted.",
+   "fix": "Rabbi Elazar and a baraita: just as the Sages instituted pulling for buyers, so they instituted pulling for guardians."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "can be said to be liable for unavoidable accidents, but the other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מכלום: הגביהו. אפי' ברשות בעלים"
+   },
+   "problem": "The Hebrew says 'from everything. He lifted it, even in the owner's domain'. The English shown belongs to Rashi line 20.",
+   "fix": "from everything. \"He lifted it\" - even in the owner's domain,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "from everything. \"He lifted it\" - even in the owner's domain,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "מצי למימר חייב באונסין אלא שאר"
+   },
+   "problem": "The Hebrew says that a borrower can be said to be liable for unavoidable accidents, but the other guardians. The English shown belongs to Rashi line 8.",
+   "fix": "can be said to be liable for unavoidable accidents, but the other"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "this \"exempt\", about the thief",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "האי חייב אגנב"
+   },
+   "problem": "Rashi speaks of the word 'liable' (חייב), not 'exempt'. His proof in the next lines is about how the thief becomes liable.",
+   "fix": "And the other version is the main one: this \"liable\", about the thief"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation lost across printed lines",
+   "quote": "a guardian should become liable to guard until he pulls.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "שלא יתחייב שומר בשמירה עד שימשוך"
+   },
+   "problem": "The comment opens with שלא at the end of line 24: the guardian should NOT become liable until he pulls. Read together, lines 24 and 25 now say the opposite, since neither has a 'not'.",
+   "fix": "a guardian should not become liable to guard until he pulls."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 95,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page: not possible from the packet.",
+  "Rashi's reference to Kiddushin 25b was not looked up."
+ ]
+}

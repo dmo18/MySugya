@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-41a-c4",
+ "daf": "41a",
+ "pageReading": "Lines 1-9: end of Abaye's answer (continued from 40b) on the ox that had relations with a woman; Rava (lines 1-4) says it did kill her but sought its own pleasure; they differ on regel trampling a child in the injured party's courtyard (4-7); a baraita supports Rav on the stadium ox (7-9). Lines 9-14: Mishnah, ox that killed a person: muad pays kofer, tam exempt, both die, same for a boy or girl, slave or maidservant thirty sela. Lines 14-34: how can there be a muad: Rabbah (assessment of three), Rav Ashi (assessment is nothing, endangered three), Rav Zevid (three animals, challenged), Rav Shimi (three gentiles, challenged), Reish Lakish (three tereifot, challenged), Rav Pappa (fled to marsh), Rav Aha son of Rav Ika (refuters refuted, with question of warning the man answered), Ravina (knew owner not ox, guard the whole herd). Lines 34-56: baraita on lo yeakhel: forbidden even if slaughtered after verdict; benefit from veba'al hashor naki (Shimon ben Zoma); Gemara asks if the verse is about benefit from a stoned ox per Rabbi Abbahu in the name of Rabbi Elazar; answered from the wording 'its flesh'; Mar Zutra's objection is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Then a Mishnah is taught in accordance with Rav",
+   "problem": "The stadium ox teaching in accordance with Rav is a baraita (תניא), not a Mishnah.",
+   "fix": "Then a baraita is cited in accordance with Rav.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "תניא כוותיה דרב"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halacha. Abaye and Rava are left in dispute, and the field turns one side into a ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "לאביי משלם כופר לרבא לא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "forty sela",
+   "problem": "The Mishnah says thirty sela, not forty.",
+   "fix": "thirty sela",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "נותן שלשים סלעים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the owner of a tam is obligated from kofer",
+   "problem": "The owner of a tam is exempt from kofer, not obligated.",
+   "fix": "the owner of a tam is exempt from kofer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ותם פטור מן הכופר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "problem": "The assessment answer is Rabbah's, not Reish Lakish's.",
+   "fix": "Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר רבה הכא במאי עסקינן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shimi says that an assessment is nothing",
+   "problem": "Rav Ashi and Rav Shimi are exchanged through the topic. Rav Ashi rejects the assessment and says the ox endangered three people; Rav Shimi says it killed three non-Jews (line 21).",
+   "fix": "Exchange the two names in all these fields: Rav Ashi for the endangering answer, Rav Shimi for the three non-Jews, and the challenged answers are those of Rav Zevid, Rav Shimi and Reish Lakish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "רב אשי אמר אומדנא לאו כלום"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "problem": "Nothing on the page speaks of doubt or of a general rule of stringency. The words teach only that the slaughtered ox is still forbidden.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "דאף על גב דעבדיה כעין בשר"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "that I should guard it, because the refuting witnesses",
+   "problem": "The English of Rashi 19 and Rashi 32 is exchanged. Line 19 says two groups testified against it; line 32 says 'that I should guard it, because the refuting witnesses'.",
+   "fix": "rashi[19]: gorings, and two groups of witnesses testified against it. rashi[32]: two gorings, that I should guard it, because the refuting witnesses.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "והעידו בו ב' כיתות"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "where it was stoned for the first two",
+   "problem": "Rashi says the ox was not stoned for the first two gorings.",
+   "fix": "where it was not stoned for the first two, such as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "דלא נסקל בשתים הראשונות"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is permitted",
+   "problem": "Rashi says it is forbidden (אסור), not permitted.",
+   "fix": "like meat that was properly slaughtered, it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "בשר שחוטה בהכשר אסור"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-041a-l48].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 shown English carries the next segment's words",
+   "quote": "unless the verse specifies for you</b> that one may derive benefit",
+   "problem": "The English of l48 ends with the clause 'unless the verse specifies ... animal carcass' (עד שיפרט לך הכתוב), which is not in this segment's Hebrew and is repeated under l50.",
+   "fix": "End the English of l48 at 'are indicated'.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-041a-l48",
+    "quote": "ואחד איסור הנאה במשמע"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis",
+   "quote": "beside an ox trampling a child with its foot in a courtyard",
+   "problem": "The page contrasts horns (intent to harm) with relations (the ox's own pleasure); trampling is the separate case where Abaye and Rava differ.",
+   "fix": "Contrast the ox charging with its horns with the ox acting for its own pleasure.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse citations were checked from knowledge of the verses, not from a copy of the Bible text"
+ ]
+}

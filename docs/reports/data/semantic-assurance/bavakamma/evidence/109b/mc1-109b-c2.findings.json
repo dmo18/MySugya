@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-109b-c2",
+ "daf": "109b",
+ "pageReading": "L1-3: Gemara: by inference from Rava (109a), Rabbi Yosei HaGelili holds one can forgive even to himself; then how is there ever giving of gezel hager to priests? L3-6: Rava: robbed the convert, swore, convert died, admitted after death; at admission God acquired it and gave it to the priests. L6-8: Ravina asks about a female convert: man excludes woman, or the way of the verse? L9-14: Rav Aharon to Ravina: baraita includes woman from hamushav (two here); man teaches that for a man one must search for redeemers, for a minor not. L14-19: baraita: to the priest of that watch, not any priest, from ram of atonement. L20-33: baraita: a priest robber may not keep it; a fortiori argument, R. Natan's other wording, rejected since others share; it is divided among fellow priests. L33-36: Gemara objects from ve-ish et kodashav, answers impure priest, rejects since no share, derives lakohen lakohen from ancestral field. L36-44: baraita on ancestral field: priest who redeemed it may not keep it; divided. L44-49: baraita: priest may offer his offerings any time; service and hide his; blemished priest gives it to a priest of that watch; ends with catchword ואם.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Aharon asks about what was stolen from a female convert",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     9
+    ],
+    "quote": "בעי רבינא גזל הגיורת מהו"
+   },
+   "problem": "Ravina raises the question and Rav Aharon answers him with the baraita (אמר ליה רב אהרן לרבינא תא שמע). The topic exchanges the two sages throughout.",
+   "fix": "Ravina asks about a female convert; Rav Aharon answers him from a baraita. Speakers: Ravina, Ravina, then 'Rav Aharon, citing a baraita'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תא שמע דתניא"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תא שמע דתניא"
+   },
+   "problem": "The lines bring a baraita and its derivation; they do not state that the halacha follows it, and the write-up adds that verdict itself.",
+   "fix": "Leave finalRuling empty, or name it only as the baraita's teaching without saying the halacha follows it."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Natan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "אלא אתיא לכהן לכהן משדה אחוזה"
+   },
+   "problem": "The derivation from the ancestral field is the Gemara's own answer after its objections; Rabbi Natan only rewords the logical argument on lines 23 to 28.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "the baraita speaks of an pure priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "הכא במאי עסקינן בכהן טמא"
+   },
+   "problem": "The answer the Gemara rejects is that the baraita speaks of an impure priest, not a pure one.",
+   "fix": "Why does the Gemara reject the answer that the baraita speaks of an impure priest?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number (lowered for doubt)",
+   "quote": "The three logical arguments, the first wording and Rabbi Natan's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "רבי נתן אומר בלשון אחר"
+   },
+   "problem": "The sentence says three arguments but names two: the first wording and Rabbi Natan's other wording. The count and the list contradict each other.",
+   "fix": "The two wordings of the logical argument, the first and Rabbi Natan's, are arguments for letting the priest keep it.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that since he is not fit to offer it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "אין יכול לעשות שליח להקרבה מי שירצה"
+   },
+   "problem": "The reason that he cannot appoint whomever he wishes as agent is Rashi's; the Gemara on this amud states no such thing.",
+   "fix": "Rashi explains that since he is not fit to offer it, he cannot appoint whomever he wishes as his agent to offer it."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "and admitted it after the convert's death: \"What belongs to others\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "לו בנים יתנהו לכהנים ומהכא נפקא"
+   },
+   "problem": "This line says he has no children, he should give it to the priests, and from here we derive. The English shown belongs to Rashi line 25.",
+   "fix": "has no children; let him give it to the priests. And from here we derive"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "has no children; let him give it to the priests. And from here we derive",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "והודה לאחר מיתת הגר"
+   },
+   "problem": "This line says he admitted it after the convert's death, then opens the lemma 'what belongs to others'. The English shown belongs to Rashi line 14.",
+   "fix": "and admitted it after the convert's death: \"What belongs to others\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "If a thing (that has entered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "מה דבר (שלא נכנס"
+   },
+   "problem": "The Hebrew says שלא נכנס, that has not entered; the English drops the negative.",
+   "fix": "Another version: \"If a thing (that has not entered"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (impure for pure)",
+   "quote": "really it is a impure priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "לעולם בכהן טהור"
+   },
+   "problem": "Rashi says the case is really a pure priest.",
+   "fix": "really it is a pure priest"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Tosefta Menahot 13:17 reference in the English of line 44 (not shown on the page)."
+ ]
+}

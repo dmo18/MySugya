@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-71b-c4",
+ "daf": "71b",
+ "pageReading": "Lines 1-2 (continuing 71a): why do the Sages exempt, according to the one who says rabbinic? Anonymous answer: about the rest, idol worship and the ox to be stoned. 2-6: anonymous question on Rabbi Meir about slaughter for idol worship (forbidden after the first bit, so not the owner's). 6-7: Rava: he says he worships with the end of the slaughter. 7-9: anonymous question about the ox to be stoned. 9-17: Rava: it was given to a guardian, damaged, warned and sentenced there; Rabbi Meir holds like Rabbi Yaakov (returnable after sentence) and like Rabbi Shimon (what causes money is like money), with the mishna on consecrated animals. 18-23: Rav Kahana before Rav Zevid: how can the mishna be Rabbi Meir and not Rabbi Shimon, since Rabbi Shimon exempts only in these two; answer: it implies agreement only about healing and dogs. 23-30: mishna on stealing from the father; Rava asks Rav Nachman about an ox of two partners with admission to one; Rav Nachman: not five half-oxen. 30-38: Rava objects from the father who died; answer: the father stood in court; further question on the last clause; answer: it mirrors the first clause. 38-40: in the morning Rav Nachman says even five half-oxen; his explanation is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "The answer 'about the rest' is anonymous Gemara. Rava first speaks on line 6 (and line 9).",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "פטרי רבנן אשארא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the amud or its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "באומר בגמר זביחה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he worships the idol with the end of the slaughter and not with its beginning.",
+   "problem": "The wording 'the idol ... and not with its beginning' is Rashi's (Rashi 10-11), not the Gemara's, which only says he worships it with the end of the slaughter.",
+   "fix": "Rashi explains that he worships the idol with the end of the slaughter and not with its beginning.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "לע\"ז הוא עובד בגמר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / names exchanged",
+   "quote": "Rabbi Yaakov holds like Rabbi Meir",
+   "problem": "Rabbi Meir and Rabbi Yaakov are exchanged through the topic. The Gemara says Rabbi Meir holds like Rabbi Yaakov (and like Rabbi Shimon), and it is Rabbi Yaakov who says that a guardian can still return the sentenced ox. The text says the reverse (also 'Rabbi Yaakov makes him liable' and 'Rabbi Meir says that even after ...').",
+   "fix": "Rabbi Meir holds like Rabbi Yaakov and like Rabbi Shimon; Rabbi Yaakov says that even after the sentence the guardian can return the ox.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ור\"מ סבר לה כרבי יעקב"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "joins three opinions",
+   "problem": "It announces three opinions and then lists only two (returning the sentenced ox, and what causes money).",
+   "fix": "Rava has Rabbi Meir join two opinions: ...",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "About Yom Kippur he agrees",
+   "problem": "Rashi says that about Yom Kippur Rabbi Shimon disagrees, not agrees.",
+   "fix": "About Yom Kippur he disagrees, because one does not receive lashes and also pay.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אבל ביום הכפורים פליג"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The amud states no halachic ruling, and the discussion is cut off mid-explanation. The finalRuling is added.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "באורתא דלא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "from its beginning it became permitted",
+   "problem": "נאסרה means it became forbidden, not permitted.",
+   "fix": "and from its beginning it became forbidden because of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ומתחילתה נאסרה משום"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "and set this one aside. \"He is liable\"",
+   "problem": "This English does not translate the line. It belongs to Rashi 22; lines 11 and 22 are exchanged.",
+   "fix": "of the slaughter and not with its beginning. \"That he gave it over\" - its owner,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "זביחה ולא בתחילה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "of the slaughter and not with its beginning.",
+   "problem": "This English does not translate the line. It belongs to Rashi 11; lines 11 and 22 are exchanged.",
+   "fix": "and set this one aside. \"He is liable\" - to pay the double payment, for although",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "והפריש זו: חייב"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "it was his but belonged to hekdesh",
+   "problem": "דלאו דידיה הוה means it was not his; the 'not' is dropped.",
+   "fix": "it was not his but belonged to hekdesh [Temple property], since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "דלאו דידיה הוה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear wording",
+   "quote": "according to the one who says it is by rabbinic law",
+   "problem": "The reader is never told what 'it' is. It is the prohibition on eating what was prepared by forbidden work on Shabbat.",
+   "fix": "according to the one who says that the prohibition on food prepared by forbidden Shabbat work is rabbinic"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The cross reference to 74b in the shown English (mishna location) cannot be verified from the packet.",
+  "Who asks and who answers in the Rav Kahana and Rav Zevid exchange is not fixed by the Hebrew beyond the wording; I accepted the reading shown."
+ ]
+}

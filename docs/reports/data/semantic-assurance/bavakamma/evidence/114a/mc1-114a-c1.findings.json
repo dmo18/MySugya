@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-114a-c1",
+ "daf": "114a",
+ "pageReading": "Lines 1-3: end of the reason from 113b (on the word of one). Said only of one witness, not two, and only in courts of the magista; in the government court they too impose only an oath for one. 4-8: Rav Ashi reports a question from Rav Huna's house: an important person relied on like two, may he testify? Teiku. 9-16: Rav Ashi: one who sells a non-Jew land on a fellow Jew's border is excommunicated; not for the bordering neighbor law, which does not apply, but for setting a lion on the border, until he accepts all harm. 16-26: Mishnah: exchanged donkey or garment are his since owners despair; one who saves from river, troop or bandits, and a swarm of bees, only if they despaired. Rabbi Yochanan ben Beroka: a woman or minor is believed about a swarm; he may enter and pays damage but may not cut the branch; Rabbi Yishmael his son: he may cut and pay. 26-29: baraita in two versions: he returns it (despair alone does not acquire), or if he comes to return it (despair alone acquires). 29-35: Rav Ashi limits the first rule to a non-Jewish bandit; Rav Yosef: the opposite is reasonable; the statement is moved to the later rule. 35-39: Mishnah on hides: householder yes, tanner no, robber no, thief yes; Rabbi Shimon reverses. 39-43: Ulla: dispute only in an unspecified case; Rabbah: also where known. Abaye supports Ulla from the wording; Rabbah reads 'there is no despair for owners'. 43-46: whose view is our Mishnah? Rabbis: robber difficult; Rabbi Shimon: thief difficult. Fine for Ulla (known); for Rabbah it is an armed bandit and Rabbi Shimon, two kinds of robber. 46-51: the same for the baraita on consecration, terumah and tithes. 51: or the baraita is Rabbi, a thief is like a robber; the sentence continues past the amud. 52: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 (S2): bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ומצי לאסהודי תיקו"
+   },
+   "problem": "The question ends in teiku, so there is no conclusion for the halacha to follow, and the page states no such ruling. The field must be empty when the topic is unresolved.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "not to two witnesses and not to one witness in the government court",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא חד אבל בתרי"
+   },
+   "problem": "The sentence says the rule \"was said about\" one witness and then continues \"not to\", which does not fit the verb.",
+   "fix": "The opening rule was said about one witness in a court of the magista, not about two witnesses and not about one witness in the government court."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "משמתינן ליה עד דקביל עליה כל אונסא"
+   },
+   "problem": "Neither the Gemara nor Rashi on this amud mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three versions of the baraita differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ואיכא דאמרי"
+   },
+   "problem": "The page gives two versions of the baraita: the first, and the one introduced by \"and there are those who say\". The summary and the resolution also count two.",
+   "fix": "The two versions of the baraita differ about whether despair alone acquires."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Others, reporting the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ר' ישמעאל בנו של ר' יוחנן בן ברוקה אומר"
+   },
+   "problem": "The rule that he may even cut the branch and pay is said in the Mishnah by Rabbi Yishmael, son of Rabbi Yochanan ben Beroka, not by those who report a version of the baraita.",
+   "fix": "Rabbi Yishmael, son of Rabbi Yochanan ben Beroka"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita says that if he did damage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ואם הזיק משלם מה שהזיק"
+   },
+   "problem": "This rule stands in the Mishnah, before the Gemara opens on line 26. It is not from the baraita.",
+   "fix": "The Mishnah says that if he did damage, he pays for what he damaged."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Mishnah disagrees with Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "דתנן במתני' כוותיה"
+   },
+   "problem": "Abaye says that the Mishnah is in accordance with Ulla. The label says the opposite and contradicts the step's own text.",
+   "fix": "The Mishnah agrees with Ulla"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].argumentFlow[2].text",
+    "sugyot[5].argumentFlow[3].text",
+    "sugyot[5].argumentFlow[4].text",
+    "sugyot[5].argumentFlow[7].text",
+    "sugyot[5].argumentFlow[8].text",
+    "sugyot[5].argumentFlow[9].text",
+    "sugyot[5].argumentFlow[2].label",
+    "sugyot[5].argumentFlow[8].label",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].quizSeeds[0].question",
+    "sugyot[5].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 two sages exchanged",
+   "quote": "If it is Ulla, the thief is difficult.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אי ר\"ש קשיא גנב בשלמא לעולא דאמר בידוע קני"
+   },
+   "problem": "Rabbi Shimon and Ulla are exchanged through the whole topic. It is Rabbi Shimon for whom the thief is difficult and whom the armed bandit answer follows, and it is Ulla who says that where despair is known he acquires. The topic's own link notes (\"Fine for Ulla\") show the right name.",
+   "fix": "Exchange the names back everywhere in the topic: \"If it is Rabbi Shimon, the thief is difficult\"; \"It is fine for Ulla, who says that where it is known he acquires\"; \"Neither the Rabbis nor Rabbi Shimon\"; \"an armed bandit, and it is Rabbi Shimon\"; quiz: \"according to Ulla\", answer \"Rabbi Shimon's\"."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "the party to the case is exempt to swear",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אבל מחייבין בעל דין שבועה"
+   },
+   "problem": "Rashi says that the party is made liable to swear, not exempt.",
+   "fix": "but the party to the case is obligated to swear"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English of another line",
+   "quote": "heard that he despairs, for about this they disagree: one Master holds that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ע\"מ ליתן דמים גמ' אם נטל"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 50.",
+   "fix": "on condition of paying its value. Gemara: \"If he took\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English of another line",
+   "quote": "on condition of paying its value. Gemara: \"If he took\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "שמעינן דמייאש דבהא פליגי דמר סבר"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 22.",
+   "fix": "heard that he despairs, for about this they disagree: one Master holds that"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "something that does lack any work",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "בדבר שאין בו חסרון מלאכה"
+   },
+   "problem": "Rashi speaks of a use for which no work is lacking. The negative is missing, so the line says the opposite.",
+   "fix": "about them to use them for something that does not lack any work,"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-114a-l48].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording: bold words out of place",
+   "quote": "that <b>all agree</b> that if <b>it is known</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-114a-l48",
+    "quote": "בְּיָדוּעַ, וְדִבְרֵי הַכֹּל הִיא"
+   },
+   "problem": "The Hebrew has \"and all agree\" at the end of the clause, about whose view the baraita is. The English moves the bold \"all agree\" into Ulla's statement and leaves the end of the clause without it. The sense of Ulla's view stays right.",
+   "fix": "Granted, according to Ulla, who says that if it is known, he acquires, here too it is a case where it is known, and all agree.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 257,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 30
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The Bava Metzia and Megillah passages Rashi cites, and the Mishnah in Kelim, were not opened, since only the packet may be used."
+ ]
+}

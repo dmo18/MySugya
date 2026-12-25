@@ -1,0 +1,255 @@
+{
+ "module": "bavakamma",
+ "daf": "3b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-3b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-name-swap) at sugyot[0].display.whats. The clean text there reads: \"The amud opens in the middle of a question about objects that can do damage. If their owner did not make them ownerless, then for Shmuel, who learns all of these from the pit, this is the pit. For Rav\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[1].argumentFlow[0].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (layer-swap) at sugyot[1].quizSeeds[0].answer. The clean text there reads: \"A Mishnah says that a person is always mu'ad, whether awake or asleep.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[2].learning.learningBlocker. The clean text there reads: \"\"From the animal's body\" and \"from the owner's own property\" are two ways of paying. Rashi explains that in the second, if the damage is more than the animal is worth, he pays it from his house.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[2].argumentFlow[7].text. The clean text there reads: \"To exempt it in the public domain. Rashi explains that this is like the foot, which is liable only if the animal entered the property of the one who was harmed and did damage there.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (beyond-page) at sugyot[3].learning.ahaMoment. The clean text there reads: \"Rashi connects Shmuel's word to the tooth through uncovering, since the tooth is sometimes uncovered and sometimes covered.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-negation) at rashi[3].en. The clean text there reads: \"who says\" - every hazard that he did not make ownerless we learned from the ox: just as an ox is his property, and if\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[36].en. The clean text there reads: \"at Sinai, that it is an ordinary payment and not a fine. And even though\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[61].en. The clean text there reads: \"uncovered, and this is the tooth, which is sometimes uncovered and sometimes covered: \"Niv'eh\" - which implies that it itself is uncovered and revealed. It teaches \"mav'eh\", that it uncovers something\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[53].en. The clean text there reads: \"To exempt it in the public domain\" - like the foot, for the foot is not\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "For Rava the manner of payment is in doubt (לרבא דמבעיא ליה), and Sefaria's added words count it as a difference. The doubt itself is stated in full on the lines before; minor."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Sefaria has 'his phlegm or his spittle' for כיחו וניעו, and Rashi explains the second as moisture of the nose. The argument is the same for every such discharge; minor."
+   }
+  },
+  "mc1-3b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[0].display.whats. The clean text there reads: \"The amud opens in the middle of a question about objects that can do damage. If their owner did not make them ownerless, then for Shmuel, who learns all of these from the pit, this is the pit. For Rav\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (beyond-page) at sugyot[1].learning.ahaMoment. The clean text there reads: \"Rashi names the other force: the wind carries the objects, just as it carries a fire.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (layer-swap) at sugyot[2].learning.learningBlocker. The clean text there reads: \"\"From the animal's body\" and \"from the owner's own property\" are two ways of paying. Rashi explains that in the second, if the damage is more than the animal is worth, he pays it from his house.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[3].learning.learningBlocker. The clean text there reads: \"Rav and Shmuel use two different meanings of similar words: asking for something, and being uncovered.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-negation) at rashi[2].en. The clean text there reads: \"28b), that every hazard is a pit, even though he did not make it ownerless, this is the pit: \"And according to Rav,\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[18].en. The clean text there reads: \"is his spit and his mucus. \"Kicho\" is the spit of the mouth,\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-polarity) at rashi[53].en. The clean text there reads: \"To exempt it in the public domain\" - like the foot, for the foot is not\"."
+   },
+   "F9": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "For Rava the manner of payment is in doubt (לרבא דמבעיא ליה), and Sefaria's added words count it as a difference. The doubt itself is stated in full on the lines before; minor."
+   }
+  },
+  "mc1-3b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (polarity-flip) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rashi explains Rav's comparison: just as an ox is his property and he is liable if it does damage, so too with any property of his.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"The Gemara asks what a subcategory of mav'eh is. For Shmuel, mav'eh is the tooth, and its subcategories were already found to be like it. For Rav, mav'eh is a person, and the Gemara asks what primary \"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].argumentFlow[3].text. The clean text there reads: \"Rather, it is his spit and his mucus. What is the case? If they do damage as they go, that is his own force. If it is after they rest, then for both Rav and Shmuel it is the pit. Rashi explains that a\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"The Gemara asks what a subcategory of mav'eh is. For Shmuel, mav'eh is the tooth, and its subcategories were already found to be like it. For Rav, mav'eh is a person, and the Gemara asks what primary \"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (speaker-swap) at sugyot[1].argumentFlow[6].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[3].learning.takeaway.text. The clean text there reads: \"Rav says that mav'eh is a person, since \"ox\" already includes everything about an ox. Shmuel says that it is the tooth, and Rav Yehuda explains that for him \"ox\" is only the horn.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[3].argumentFlow[2].text. The clean text there reads: \"It is a person, as it is written, \"The watchman said: Morning has come, and also night; if you will ask, ask.\" Rashi explains that this kind of word is written about people, who ask for forgiveness.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[3].learning.learningBlocker. The clean text there reads: \"Rav and Shmuel use two different meanings of similar words: asking for something, and being uncovered.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-negation) at rashi[1].en. The clean text there reads: \"\"If he did not make them ownerless: according to Shmuel, who says\" - there, in \"One who puts down the jug\" (below, folio\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-polarity) at rashi[29].en. The clean text there reads: \"and he is not liable. But in an ordinary wind it is\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[34].en. The clean text there reads: \"pebbles with its feet and they broke vessels,\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[52].en. The clean text there reads: \"\"And for Rava, why is it called a subcategory of the foot?\"."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "For Rava the manner of payment is in doubt (לרבא דמבעיא ליה), and Sefaria's added words count it as a difference. The doubt itself is stated in full on the lines before; minor."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Sefaria's question before כדמתרגם רב יוסף is worded a little loosely; the answer that follows, being uncovered, is given as Rashi has it. Minor."
+   }
+  },
+  "mc1-3b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Gemara objects that a subcategory of the foot was already found to be like the foot. It answers that Rav Pappa meant the half damage paid for pebbles, a halacha received by tradition. Why is this \"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[2].argumentFlow[3].text. The clean text there reads: \"So that he pays from his own property. Rashi explains that this is like the foot and unlike the horn, where payment is only from the animal's body.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (speaker-swap) at sugyot[1].argumentFlow[0].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rashi explains Rav's comparison: just as an ox is his property and he is liable if it does damage, so too with any property of his.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (beyond-page) at sugyot[3].learning.takeaway.text. The clean text there reads: \"Rav says that mav'eh is a person, since \"ox\" already includes everything about an ox. Shmuel says that it is the tooth, and Rav Yehuda explains that for him \"ox\" is only the horn.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-number) at sugyot[3].learning.learningBlocker. The clean text there reads: \"Rav and Shmuel use two different meanings of similar words: asking for something, and being uncovered.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-negation) at rashi[13].en. The clean text there reads: \"said\" that the subcategory is not like its primary category, it was about a subcategory\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[28].en. The clean text there reads: \"for if it was in a wind that is not ordinary, it is beyond his control\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-polarity) at rashi[53].en. The clean text there reads: \"To exempt it in the public domain\" - like the foot, for the foot is not\"."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The Gemara says that the verses fit neither view (מכדי קראי לא כמר דייקי), and the field says that the word does not fit exactly. The verses are quoted for that very word; loose, minor."
+   }
+  }
+ }
+}

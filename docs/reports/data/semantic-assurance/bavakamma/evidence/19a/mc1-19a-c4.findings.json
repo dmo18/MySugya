@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-19a-c4",
+ "daf": "19a",
+ "pageReading": "Lines 1-4: continuing 18b, the suggestion that the dispute is about forewarning for pebbles is rejected (one time, Sumakhos against the Rabbis); objection that the act is unusual, answered by seeds. Lines 4-10: Rav Ashi asks if an unusual act lowers pebbles to a quarter; an attempt to resolve from Rava's question is rejected (Rava may have said 'if you say'); teiku. Lines 10-13: Rav Ashi asks about force of its force for Sumakhos; teiku. Lines 13-15: Mishnah on kicking and flying pebbles, half damage. Lines 15-32: dilemma whether it follows the Rabbis or Sumakhos; proof from the seifa; suggested reading for Sumakhos is refuted by Rav Ashi's question; Rav Ashi reads it as the Rabbis and asks quarter or half for a kick; teiku. Lines 32-35: Rabbi Abba bar Memel asks Rabbi Ami (some say Rabbi Chiyya bar Abba) about a kick where pebbles must fly; teiku. Lines 36-47: Rabbi Yirmeya asks Rabbi Zeira: public domain, keren or regel (regel); public to private (no liability, rhetorical); two objections, each answered by damage in the private domain and followed by 'I retract'; a third objection begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לא בחד זמנא ובפלוגתא דסומכוס"
+   },
+   "problem": "The Gemara rejects the suggestion that they disagree about forewarning (לא). The text says it accepts it, which contradicts step 2 and the page summary.",
+   "fix": "The Gemara rejects this"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "תפשוט ליה מדרבא"
+   },
+   "problem": "'Resolve it for him from Rava' is the Gemara addressing Rav Ashi's question; Rav Ashi is the one being answered, not the speaker. The topic's own whats and coreMove say the Gemara makes this attempt.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty when unresolved",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "העדאה תיקו"
+   },
+   "problem": "The question ends in teiku, yet a bottom line is filled in and presented as a halakhic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong names (P8)",
+   "quote": "Rabbi Ami bar Memel asked Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבי אבא בר ממל מרבי אמי"
+   },
+   "problem": "The names are exchanged: Rabbi Abba bar Memel asked Rabbi Ami (or Rabbi Chiyya bar Abba).",
+   "fix": "Rabbi Abba bar Memel asked Rabbi Ami"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ami bar Memel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבי אבא בר ממל מרבי אמי"
+   },
+   "problem": "The questioner is Rabbi Abba bar Memel; there is no Rabbi Ami bar Memel on the page.",
+   "fix": "Rabbi Abba bar Memel"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "He asked this of Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ממל מרבי אמי"
+   },
+   "problem": "The one asked was Rabbi Ami, not Rabbi Abba, who is the questioner.",
+   "fix": "He asked this of Rabbi Ami"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yirmeya raises three objections",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "הדרי בי איני והאמר"
+   },
+   "problem": "Only two objections are raised and answered (lines 39 and 41); the third begins with 'Is that so?' and is cut off. Saying three, each answered with 'I retract', and then a further one, is false and contradicts the summary's 'twice'.",
+   "fix": "Rabbi Yirmeya raises two objections"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 sentence beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מסתברא תולדה דרגל הוא"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "citing the baraita and what was taught about it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "איתיביה דרסה על הכלי ושברתו"
+   },
+   "problem": "The text about stepping on a vessel is the Mishnah (quoted at line 21 as the seifa); only the gloss introduced by ותני עלה is a baraita. The topic's related link also calls it the Mishnah.",
+   "fix": "Rabbi Yirmeya, citing the Mishnah and what was taught about it"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else",
+   "quote": "in the courtyard of the one who was damaged, full of pebbles",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "יש שנוי לצרורות או אין שנוי"
+   },
+   "problem": "This line says 'above, whether there is a change for pebbles or there is no change'; it carries the English of line 44.",
+   "fix": "above, whether there is a change for pebbles or there is no change,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else",
+   "quote": "above, whether there is a change for pebbles",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "בחצר הניזק מלאה צרורות"
+   },
+   "problem": "This line says 'in the courtyard of the one who was damaged, full of pebbles, and it is impossible'; it carries the English of line 41.",
+   "fix": "in the courtyard of the one who was damaged, full of pebbles, and it is impossible"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is exempt for half the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "וחייבת ח\"נ כי קרן"
+   },
+   "problem": "The Hebrew says it is liable for half damage, like keren; the English says exempt.",
+   "fix": "(it kicked, and) it is liable for half the damage, like keren. \"Or"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-019a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn: speaker named differently",
+   "quote": "<b>Sage,</b> Rav Yosef, <b>holds:",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-019a-l01",
+    "quote": "וּמַר סָבַר"
+   },
+   "problem": "The Hebrew names no one here, and on 18b Rav Yosef only reports the ruling of the school of Rav (אמרי בי רב); the English presents him as the Sage who holds it.",
+   "fix": "one Sage, the school of Rav cited by Rav Yosef, holds",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Text of the previous and next amudim beyond the context lines given",
+  "Vilna layout and segment line breaks beyond comparison with the printed lines"
+ ]
+}

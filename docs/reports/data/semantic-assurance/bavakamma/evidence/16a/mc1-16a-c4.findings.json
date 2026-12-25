@@ -1,0 +1,318 @@
+{
+ "reviewId": "mc1-16a-c4",
+ "daf": "16a",
+ "pageReading": "Lines 1-4: continuing Rabbi Elazar in Rav's name from 15b, the whole mishna is Rabbi Tarfon's; the first clause is a courtyard for one partner's produce and both partners' oxen. Lines 4-10: Rav Kahana reports Rav Zevid's objection from 'fit for it' against Rabbi Tarfon's full damage for unusual keren. Lines 10-13: rather it is the Rabbis, words are missing; shen and regel from the start, in the damaged one's courtyard. Lines 13-23: Ravina objects from the later 'how so' and rewords; dispute of Rabbi Tarfon and the Rabbis; other mu'ad animals. Lines 23-28: baraita. Lines 28-36: version as contradiction, answered by Ravina. Lines 37-45: Rabbi Elazar on large and small jars, three versions. Lines 45-51: bardelas, nafreza, appa; objection from Rabbi Meir; male and female hyena; seven-year changes; spine to snake if one did not bow at Modim. Lines 51-52: Rabbi Meir quoted again; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "set aside for the produce of one of the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "לאחד מהן ולזה ולזה לשורים"
+   },
+   "problem": "The courtyard belongs to two partners: one of them for produce, and both for oxen. There is no third person.",
+   "fix": "one of the two partners for produce; the oxen of two people"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The same courtyard can count in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "שן הויא לה חצר הניזק"
+   },
+   "problem": "The Hebrew gives two ways only: for shen the damaged one's courtyard, for keren a public domain.",
+   "fix": "The same courtyard counts in two ways"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Tarfon objects to the last explanation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "מתקיף לה רבינא"
+   },
+   "problem": "Ravina objects and Ravina supplies the fuller wording (lines 13, 17, 31). The topic gives both to Rabbi Tarfon.",
+   "fix": "Ravina in place of Rabbi Tarfon as objector and author of the wording"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "dispute between Ravina and the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "מחלוקת ר' טרפון ורבנן"
+   },
+   "problem": "The dispute about the ox that damages in the damaged one's property is between Rabbi Tarfon and the Rabbis, not Ravina.",
+   "fix": "a dispute between Rabbi Tarfon and the Rabbis"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "obligated in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ואם רבצה עליהן ברה\"ר פטור"
+   },
+   "problem": "Rashi says that crouching on small jars in the public domain is exempt, not obligated.",
+   "fix": "exempt in the public domain, and liable for full damage in the property of the one who was damaged"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah that may support him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לימא מסייע ליה הבהמה מועדת להלך כדרכה"
+   },
+   "problem": "The source brought in support is a baraita, as the step's own speaker says. The mishna is the text that says the animal is not mu'ad to crouch.",
+   "fix": "A baraita that may support him"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     45
+    ],
+    "quote": "אמר רבי אלעזר דלמא מן הצד"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "לא קשיא כאן בצבוע זכר"
+   },
+   "problem": "The page states no ruling; this is an answer to an objection between sources.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "in the first chapter, that is why it teaches its explanation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "רבינא הא קתני לקמן"
+   },
+   "problem": "This English belongs to another line. Line 19 reads 'Ravina: But it teaches later, An ox that damages'.",
+   "fix": "Ravina: But it teaches later, 'An ox that damages"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "objected to it: But it teaches later",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "היינו דתני פירושא"
+   },
+   "problem": "This English belongs to another line. Line 26 says that in the first chapter, hence it teaches its explanation in the second chapter, 'how so?'.",
+   "fix": "in the first chapter; that is why it teaches its explanation in the second chapter, 'how so?'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is exempt for full damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "וברשות הניזק חייבת נזק שלם"
+   },
+   "problem": "Rashi says the animal is liable for full damage there, not exempt.",
+   "fix": "and in the property of the one who was damaged it is liable for full damage,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "teaches that it is mu'ad to crouch",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "קתני דאינה מועדת לרבוץ"
+   },
+   "problem": "Rashi says the mishna teaches that it is not mu'ad to crouch.",
+   "fix": "teaches that it is not mu'ad to crouch"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 same-screen contradiction, wrong speaker",
+   "quote": "The Gemara, no speaker named",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     10
+    ],
+    "quote": "ואי ר' טרפון האמר משונה קרן"
+   },
+   "problem": "These words continue Rav Zevid's objection to Rav Kahana with no new speaker. The topic's coreMove and takeaway, and the shown English, give them to Rav Zevid.",
+   "fix": "Rav Zevid of Neharde'a, as told by Rav Kahana"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-016a-l10].en"
+   ],
+   "severity": "S2",
+   "rule": "segmentEn: speaker the Hebrew does not name",
+   "quote": "Rav Kahana said: <b>Actually</b> it must be",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-016a-l10",
+    "quote": "אלא לעולם רבנן היא"
+   },
+   "problem": "The Hebrew names no speaker for 'Rather, actually it is the Rabbis'; the English gives it to Rav Kahana, while the write-up says it is unnamed.",
+   "fix": "Rather, actually the mishna is in accordance with the Rabbis",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Verse or cross-page references in the shown English (the later mishna at 24b) could not be checked from the packet."
+ ]
+}

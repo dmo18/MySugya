@@ -1,0 +1,287 @@
+{
+ "reviewId": "mc1-29a-c1",
+ "daf": "29a",
+ "pageReading": "Lines 1 to 6: the end of the baraita begun on 28b. The Sages: exempt in human law, liable in the law of Heaven. The Sages concede to Rabbi Meir that he is liable for his stone, knife or load left on top of his roof that fell in a common wind (1 to 4). Rabbi Meir concedes to the Rabbis that he is exempt for pitchers put on the roof to dry that fell in an uncommon wind (4 to 6).\nLines 6 to 11: Abaye: they disagree about two things. At the time of the fall: is one who stumbles negligent. After the fall: is one who gives up ownership of his hazards liable or exempt. Rashi places this in the mishna and names Rabbi Meir as holding him liable and Rabbi Yehuda as exempting.\nLines 12 to 15: the Gemara derives this from the mishna's two cases: slipped in the water at the time of the fall, hurt by the shards after it.\nLines 15 to 24: since the mishna is about two, so is the baraita. The jug fits both times; the camel fits after the fall, when he gives up ownership of the carcass, but how at the time of the fall? Rav Acha: he led it through the flooded part of a river. Rejected: with another road he is negligent, without one it is beyond his control. Rather, he stumbled and the camel stumbled over him.\nLines 24 to 26: where he gives up ownership, what intention is there? Rav Yosef, and so too Rav Ashi: he intends to acquire the shards.\nLines 26 to 31: Rabbi Elazar: the dispute is at the time of the fall. And after it? Not all exempt, since Rabbi Meir makes him liable; not all liable, since the Rabbis exempt. So he means even at the time of the fall, the same as Abaye. No dispute is decided. Line 32 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "is negligent. And about damage after the fall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "לאו פושע הוא"
+   },
+   "problem": "Rashi says that one who stumbles is NOT negligent, which is why Rabbi Yehuda exempts him. The English drops the negative and says the opposite.",
+   "fix": "is not negligent. And about damage after the fall"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "the fall that they disagree. \"Even at the time of the fall\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שרעתא דנהרא. שגדל הנהר וכסה"
+   },
+   "problem": "This English belongs to Rashi line 36. The Hebrew here explains the flooded part of the river: the river rose and covered the road.",
+   "fix": "\"The flooded part of the river\" - the river rose and covered"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "\"The flooded part of the river\" - the river rose and covered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "נפילה פליגי: אף בשעת נפילה."
+   },
+   "problem": "This English belongs to Rashi line 24. The Hebrew here ends the comment that they disagree about damage after the fall, and opens the comment on \"even at the time of the fall\".",
+   "fix": "the fall that they disagree. \"Even at the time of the fall\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling, P7",
+   "quote": "his hazards is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "נזקיו פטור"
+   },
+   "problem": "Rashi says that one who gives up ownership of his hazards is exempt. The English says obligated, the opposite.",
+   "fix": "his hazards is exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "the other holds that he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ומר סבר פטור"
+   },
+   "problem": "The second Sage holds that he is exempt. As written, both Sages hold him liable and there is no dispute.",
+   "fix": "the other holds that he is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he is speaking about the mishna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "במתני' כשהזיק הכד בשעת נפילה"
+   },
+   "problem": "The explanation that Abaye speaks of the mishna, with the jug doing damage as it fell or its shards afterwards, is Rashi's comment. The Gemara's line 7 says only that they disagree at the time of the fall and after it.",
+   "fix": "Rashi explains that he is speaking about the mishna"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi's explanation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אלא לאו ה\"ק הוחלק אחד במים בשעת נפילה"
+   },
+   "problem": "These words are the Gemara's own reading of the mishna, on lines 13 to 15. They are not a comment of Rashi.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "מר סבר מפקיר נזקיו חייב ומר סבר פטור"
+   },
+   "problem": "The page states no halacha here. It reports two undecided disputes, and the topic's own resolution says that they are not decided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "in which case does Rabbi Meir concede that a person is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "ומודה ר\"מ לרבנן במעלה קנקנין על הגג ע\"מ לנגבן ונפלו ברוח שאינה מצויה והזיקו שהוא פטור"
+   },
+   "problem": "Rabbi Meir concedes that the person is exempt in the case of the pitchers. The question says liable, so question and answer together teach the reverse.",
+   "fix": "in which case does Rabbi Meir concede that a person is exempt"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "רב אשי במתכוין לזכות בחרסיה"
+   },
+   "problem": "Nothing on the page speaks of later practice. Rav Yosef and Rav Ashi only explain what intention there is after the fall.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "רבי אלעזר אמר בשעת נפילה מחלוקת"
+   },
+   "problem": "The statement that the dispute is at the time of the fall is Rabbi Elazar's, not Abaye's. The names are exchanged through the whole topic; line 31 says that this statement teaches the same as Abaye (כדאביי). It also contradicts the page summary.",
+   "fix": "Name Rabbi Elazar as the one who makes the statement in all these fields, and Abaye as the one it agrees with."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8 (other half of the exchange in F11)",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "וקמשמע לן כדאביי"
+   },
+   "problem": "The Gemara says that the statement teaches us the same as Abaye. These fields say that it teaches the same as Rabbi Elazar, who is the one making the statement.",
+   "fix": "the same as Abaye"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S2 test considered (one side given as the whole source); rated S3",
+   "quote": "The baraita says that he is exempt in human law and liable in the law of Heaven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "פטור מדיני אדם וחייב בדיני שמים ומודים חכמים לר\"מ"
+   },
+   "problem": "This is the Sages' side of the baraita's dispute, as step 1 labels it and as the concession that follows shows. The sentence gives it as what the baraita says, without saying whose view it is.",
+   "fix": "In the baraita, the Sages say that he is exempt in human law and liable in the law of Heaven",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 244,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page; no scan is in the packet.",
+  "Rashi's page references (49b) and the text of the mishna itself, which are not in the packet."
+ ]
+}

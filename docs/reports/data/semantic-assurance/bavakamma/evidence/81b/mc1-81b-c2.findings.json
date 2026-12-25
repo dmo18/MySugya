@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-81b-c2",
+ "daf": "81b",
+ "pageReading": "81b: l.1-2 end of the shoot-cutting rule (not from the side facing the sun, Deut 33:14); l.2-4 new spring free to the townspeople, Rabba bar Rav Huna says pay, rejected; l.5-9 fishing in Tiberias with nets and traps, no barrier, tribes stipulated; l.10-12 baraita on Naphtali's share and net strip; l.12-17 R. Shimon b. Elazar on detached and attached, every tribe had all terrains; l.17-20 behind a fence, Rav Acha b. Yaakov, Rav Chisda even on Shabbat, Mar Zutra; l.20-21 permitted paths until second rain, Rav Pappa dew; l.21-28 sides of roads, Shmuel and Rav Yehuda, Rabbi and R. Chiya with R. Yehuda b. Kanosa; l.28-35 lost among vineyards, what 'and likewise' adds, Torah law objection, answer by boundaries versus cutting; l.35-39 met mitzvah, contradiction, Rav Beivai on the path; l.40-52 eleven not ten (Solomon), baraita on closing a field, R. Yehuda's manure, R. Yishmael's court conditions, individual opinions are not counted; l.52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda adds that this is so even on Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב חסדא ואפילו בשבת"
+   },
+   "problem": "The words 'even on Shabbat' are said by Rav Chisda, not Rav Yehuda. The same error is in step 3 speaker and text.",
+   "fix": "Rav Chisda adds that this is so even on Shabbat."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "telling Rav Chisda that this applies even outside the Land",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "שמואל ורב יהודה הוו שקלי ואזלי"
+   },
+   "problem": "Shmuel's companion who asks about Babylonia is Rav Yehuda, not Rav Chisda (also in step 7 speaker and text and quiz question 2).",
+   "fix": "telling Rav Yehuda that this applies even outside the Land"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רבי ורבי חייא הוו שקלי ואזלי"
+   },
+   "problem": "The story of Rabbi and Rabbi Chiya is narrated by the Gemara; Rav Acha bar Yaakov says only the remark about the stone on lines 18-19.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "אפילו בחוצה לארץ"
+   },
+   "problem": "The page states no halachic decision here; it gives Shmuel's view in an exchange, and the write-up derives a ruling itself.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "התנו שבטים זה עם זה"
+   },
+   "problem": "Nothing on the page or Rashi speaks of doubt or stringency; this is an invented general rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three ways out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "דאורייתא הוא דקאי בי מיצרי"
+   },
+   "problem": "There are two ways, going by the boundaries and cutting through, and the sentence itself lists only two.",
+   "fix": "The Gemara separates two ways out"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "About him the Mishnah says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "עליו הכתוב אומר"
+   },
+   "problem": "The baraita says 'about him the verse says'; it is not a Mishnah.",
+   "fix": "About him the verse says"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and gives him money. \"And saves his honey\" - this one is coming",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "וישראל שירשו היה להם"
+   },
+   "problem": "The English belongs to another Rashi line; this line says that Israel, who inherited, had, each one.",
+   "fix": "and Israel, who inherited [it], had, each one of them,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and Israel, who inherited [the land], had, each one of them,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "ונותן לו דמים: ומציל דובשנו"
+   },
+   "problem": "The English belongs to another Rashi line; this line says 'and gives him money. And saves his honey - this one is coming'.",
+   "fix": "and gives him money. \"And saves his honey\" - this one is coming"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he did acquire his place, for if he had acquired his place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "לא קנה מקומו"
+   },
+   "problem": "Rashi says he did NOT acquire his place; the English says the opposite.",
+   "fix": "he did not acquire his place, for if he had acquired his place, [then]"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "are communal opinions",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "יחידאי נינהו"
+   },
+   "problem": "Yechidai means individual opinions, the opposite of communal.",
+   "fix": "are individual opinions"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Glossary transliteration against pointed text beyond the words that appear on the page",
+  "Vilna line 52 catchword continuation (next amud)"
+ ]
+}

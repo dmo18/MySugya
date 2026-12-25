@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-78a-c2",
+ "daf": "78a",
+ "pageReading": "Lines 1-9: the Gemara objects that 'an ox or a sheep' about offerings should include kilayim (1-2); since the latter clause excludes so does the first (3); the reverse is proposed and rejected: two exclusions are needed (kilayim, nidmeh) but two inclusions would not be (3-9). Lines 9-16: for which law did Rava say that seh excludes kilayim; offerings (11-12), tithe (12-13), firstborn (13-16) each have another source. Lines 16-21: it is for the firstborn donkey, per the Mishnah; lines 19-21: per Rabbi Elazar who permits kilayim, what is it for. Lines 21-26: Rabbi Elazar: for a non-kosher animal born from a kosher one, unlike Rabbi Yehoshua who derives it from 'seh of sheep and seh of goats'. Line 26-27: can a kosher animal conceive from a non-kosher one; yes, as we hold, continuing on 78b (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "תרי מיעוטי"
+   },
+   "problem": "The page has two exclusions and two inclusions (תרי), and 'an ox or a sheep' names two animals; these fields say three.",
+   "fix": "Replace 'three' with 'two' (two animals, two exclusions, two inclusions)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "למעט הוא דאיצטריך תרי מיעוטי"
+   },
+   "problem": "The lines state no halakhic ruling; this is a step in an analysis of a verse, and 'the halacha follows' is added.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אלא כי איתמר דרבא לענין פטר חמור"
+   },
+   "problem": "The step 'Rather, Rava's rule was said about the firstborn donkey' is the Gemara's answer; the Mishnah is quoted only afterwards with כדתנן.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Elazar forbids kilayim in that very case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "מתיר בכלאים מפני שהוא שה"
+   },
+   "problem": "Rabbi Elazar permits kilayim there; the text says Rabbi Elazar forbids it.",
+   "fix": "But Rabbi Elazar permits kilayim in that very case, because it is a \"seh\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is the tithe of animals, and that \"under the rod\" is learned from \"under its mother\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "תחת תחת יליף מקדשים"
+   },
+   "problem": "The Gemara says only 'under, under'; the phrases 'under the rod' and 'under its mother' are Rashi's explanation, not the Gemara's words.",
+   "fix": "Rashi explains that \"under the rod\" is learned from \"under its mother\"."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "כלאים מבעיא"
+   },
+   "problem": "Nothing on the page speaks of doubts or of a stringency rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "העברה העברה יליף ממעשר"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "which is forbidden to eat, for it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ודאי למעט אתא שהרי"
+   },
+   "problem": "The English belongs to another Rashi line (entry 27); this line says the latter part of the verse certainly comes to exclude.",
+   "fix": "to exclude. The \"or\" of the latter part of the verse, \"a sheep or a goat\", certainly comes to exclude, for"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "the \"or\" of the latter part of the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "דאסור באכילה דכתיב זאת הבהמה"
+   },
+   "problem": "The English belongs to entry 2; this line says it is forbidden to eat, for it is written 'This is the animal'.",
+   "fix": "which is forbidden to eat, for it is written, \"This is the animal"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a kosher one, nor a kosher one from a non-kosher one.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "לענין פדיון פטר חמור"
+   },
+   "problem": "The English belongs to entry 35; this line is the heading 'About the redemption of a firstborn donkey' after a citation of chapter 27.",
+   "fix": "27). \"About the redemption of a firstborn donkey\" - for it is written"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "About the redemption of a firstborn donkey",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ולא טהורה מן הטמאה"
+   },
+   "problem": "The English belongs to entry 18; this line completes 'neither a non-kosher from a kosher one, nor a kosher from a non-kosher one'.",
+   "fix": "a kosher one, nor a kosher one from a non-kosher one."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "one may redeem with kilayim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "אין פודין בכלאים"
+   },
+   "problem": "Rashi quotes the Mishnah that one may not redeem with kilayim; the English drops the 'not'.",
+   "fix": "which teaches \"one may not redeem with kilayim\" is from here."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-078a-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss beyond the Hebrew",
+   "quote": "unless</b> the fathering animal",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-078a-l14",
+    "quote": "עַד שֶׁיְּהֵא\nהוּא שׁוֹר"
+   },
+   "problem": "The Hebrew says only 'it is an ox and its firstborn is an ox'; 'fathering animal' is an added gloss, while firstborn status follows the animal that gives birth.",
+   "fix": "unless the animal giving birth is an ox and its firstborn is an ox",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 388,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Verse citations outside the page were checked from memory only; Bekhorot 7a and 12a references were not looked up."
+ ]
+}

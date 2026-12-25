@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-15b-c1",
+ "daf": "15b",
+ "pageReading": "Lines 1-2 (continuing a proof opened at the foot of 15a): one who admits that his ox killed a person or another's ox pays on his own admission. Lines 2-8: the Gemara suggests this is a tam (so half the damage is money), rejects it as a mu'ad, asks why the slave case was used instead of distinguishing in the first case, and answers that all of it is about a mu'ad. Lines 8-16: from the closing rule \"whoever pays more than he damaged does not pay on his own admission\", is one who pays less liable on admission? No, only one who pays exactly the damage; then the rule should have said \"whoever does not pay as much as he damaged\"; refutation. Lines 16-21: yet the halacha is that half the damage is a fine; the wording was not clear-cut because of half the damage for pebbles, which is money. Lines 21-32: therefore a dog that ate lambs or a cat that ate a chicken is unusual and not collected in Babylonia; that is for large ones, small ones are its way; seizure stands; a date is set for the Land of Israel, with excommunication for refusal; either way he is excommunicated until he removes the harm, from Rabbi Natan's baraita (vicious dog, rickety ladder, verse). Lines 32-40, Mishnah: five tam (gore, push, bite, crouch, kick), five mu'ad (tooth, foot, mu'ad ox, ox in the domain of the damaged party, person), wild animals and the snake; Rabbi Elazar: tame ones are not mu'ad, the snake always is. Lines 41-49, Gemara: the tooth shows the place is the courtyard of the damaged party; first clause half the damage, the Rabbis; latter clause full damage, Rabbi Tarfon; yes, as Shmuel told Rav Yehuda; then Rabbi Elazar in the name of Rav begins, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an ox that has not gored four times",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ושור המועד. ג' פעמים"
+   },
+   "problem": "Rashi on this page makes the ox mu'ad after three times, and the glossary says three. \"Four\" is false and contradicts the glossary on the same screen.",
+   "fix": "an ox that has not gored three times"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Natan, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ואי אמר קבעו לי זימנא"
+   },
+   "problem": "The rule about setting a date is the Gemara's own statement. Rabbi Natan's baraita is introduced only on line 29 (דתניא רבי נתן) and speaks of a vicious dog and a ladder.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rabbi Natan, in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "דתניא רבי נתן אומר"
+   },
+   "problem": "The Hebrew introduces Rabbi Natan with דתניא, the formula for a baraita, not a Mishnah.",
+   "fix": "Rabbi Natan, in a baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "והאדם הזאב והארי והדוב והנמר והברדלס והנחש הרי אלו מועדין"
+   },
+   "problem": "The page only lists the person among the mu'adin. Nothing on it speaks of the practice of later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that a mu'ad ox did one of the five acts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "ושור המועד. ג' פעמים ליגח או לגוף או לרבוץ או לבעוט או לשוך"
+   },
+   "problem": "This explanation (three times, any of the five acts, and a tam in the domain of the one damaged being like a mu'ad) is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that a mu'ad ox did one of the five acts"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "שמואל לרב יהודה"
+   },
+   "problem": "Shmuel said this to Rav Yehuda, not to Rabbi Elazar. The step's own source note says \"Shmuel to Rav Yehuda\".",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "רבי אלעזר משמיה דרב אמר"
+   },
+   "problem": "The statement in the name of Rav at the foot of the amud is Rabbi Elazar's, not Rav Yehuda's. The page summary names Rabbi Elazar, so the screen also contradicts itself.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     49
+    ],
+    "quote": "רישא רבנן וסיפא רבי טרפון רבי אלעזר משמיה דרב אמר כולה"
+   },
+   "problem": "No halacha is stated here. Shmuel only identifies whose view each clause is, another statement begins at once, and the topic's own resolution says the discussion is still open. The bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "And an ox that does damage in the domain of the one who was damaged",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "המית שורי כו' מאי לאו בתם"
+   },
+   "problem": "The English belongs to Rashi line 41. This line quotes \"My ox killed\" and explains the question whether it is about a tam.",
+   "fix": "\"My ox killed\" etc. \"Is this not about a tam?\" - and this is what it says: if one says \"my ox killed so-and-so\", he pays"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "if one says \"my ox killed so-and-so\", he pays",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "הוא: ושור המזיק ברשות הניזק"
+   },
+   "problem": "The English belongs to Rashi line 1. This line ends the previous comment (\"it is one matter\") and opens the comment on an ox that does damage in the domain of the one who was damaged.",
+   "fix": "matter. \"And an ox that does damage in the domain of the one who was damaged\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "one does pay on his own admission",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דליהוי משמע דפחות אינו משלם ע\"פ עצמו"
+   },
+   "problem": "The Hebrew says that wording would imply that for less one does NOT pay on his own admission. The negative is dropped, which reverses Rashi's argument from the pebbles case.",
+   "fix": "one does not pay on his own admission, since there is"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "it asks why it does count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "ולקמן פריך אמאי לא חשיב"
+   },
+   "problem": "The Hebrew asks why the Mishnah does NOT count the lion, the bear and the rest. The negative is dropped.",
+   "fix": "a pit and fire. And further on it asks why it does not count"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 550,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page or any outside edition",
+  "Everything the 15a and 16a context lines do not show"
+ ]
+}

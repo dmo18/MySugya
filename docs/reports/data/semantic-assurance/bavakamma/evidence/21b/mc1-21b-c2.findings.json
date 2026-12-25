@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-21b-c2",
+ "daf": "21b",
+ "pageReading": "Lines 1-6: continuing from 21a, Rav can say a pit in one's own property is generally exempt, and produce differs because the ox owner can object that the produce was brought near the public domain (1-3). Shmuel can say such a pit is generally liable, since one may be unaware of a pit but the animal sees produce (3-6). Lines 6-19: is turning a tannaitic dispute? Baraita: R. Meir and R. Yehuda, inside the square pays benefit, at the sides pays damage; R. Yosei and R. Elazar, its way is to walk, not eat (6-10). Gemara: R. Yosei equals the first tanna; rather they differ about turning (10-13); rejected, they differ on 'in another's field' (excluding public domain, or the damager's domain) (13-17); objection that no verse is needed for the damager's domain; rather Ilfa's and R. Oshaya's cases (17-19). Lines 20-24: Mishnah: dog and goat jumping from a roof pay full damage as mu'ad; dog with a cake pays full for the cake, half for the stack. Lines 25-38: inference that falling is exempt; baraita the same; how for the one who holds liable? vessels near the wall; Rav Zevid in Rava's name: sometimes liable even for a fall, unstable wall; objection; rather a narrow wall. Lines 38-42: baraita: dog and goat upward exempt, downward liable; person and chicken liable both ways; catchword veha-tanya.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halacha here; the sugya only shows how each amora can explain his view, so the write-up derives a ruling of its own.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דבשלמא בור איכא למימר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "The page says nothing about the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דאילפא ורבי אושעיא איכא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita presents three opinions",
+   "problem": "The baraita has two opinions: Rabbi Meir and Rabbi Yehuda (the first tanna), and Rabbi Yosei and Rabbi Elazar. The hint's 'the three' repeats the error.",
+   "fix": "The baraita presents two opinions ... ; hint: where do they really disagree?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "דברי ר\"מ ורבי יהודה רבי יוסי ור\"א אומרים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, Rabbi Yosei and Rabbi Elazar",
+   "problem": "The rejection (no, everyone may agree about turning) is the Gemara's own voice, not the baraita or Rabbi Yosei and Rabbi Elazar.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "לא דכולי עלמא מחזרת"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava then says in the name of Rav Zevid",
+   "problem": "The order is reversed: Rav Zevid says it in the name of Rava. The other fields that call it Rav Zevid's case should be checked with it, since the statement is Rava's.",
+   "fix": "Rav Zevid says in the name of Rava; call it Rava's case.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah says the same",
+   "problem": "The supporting source is a baraita (תניא), not a Mishnah, and the step's own speaker says Baraita.",
+   "fix": "A baraita says the same",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "תניא נמי הכי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "what does \"liable\" mean for a dog that jumped from below to above?",
+   "problem": "The baraita says a dog that jumped from below to above is exempt, not liable; Rashi explains the word 'exempt', and the answer itself begins 'Exempt from full damage'.",
+   "fix": "what does \"exempt\" mean for a dog that jumped from below to above?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "ממטה למעלה פטורין"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a pit in his own property: obligated",
+   "problem": "Rashi's heading quotes פטור, exempt; the English says obligated.",
+   "fix": "\"In general, a pit in his own property: exempt\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "בור ברשותו פטור"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "its way is to eat",
+   "problem": "The Hebrew says its way is NOT to eat; the negative is missing.",
+   "fix": "it is about the sides of the square that he speaks: its way is not to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דאין דרכה לאכול"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged with entry 48)",
+   "quote": "for they fell, and a fall was not something he needed",
+   "problem": "This line reads 'in the Gemara. GEMARA: It begins with negligence'; the English shown belongs to entry 48.",
+   "fix": "in the Gemara. GEMARA: \"It begins with negligence\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "בגמ': גמ' תחלתו בפשיעה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged with entry 45)",
+   "quote": "in the Gemara. GEMARA: \"It begins with negligence\"",
+   "problem": "This line says 'for they fell, and a fall he did not have to'; the English shown belongs to entry 45.",
+   "fix": "for they fell, and a fall was not something he needed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "דהא נפלו ונפילה לא הוה ליה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text",
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P1/P13",
+   "quote": "The Gemara begins to quote another baraita",
+   "problem": "The last word is the catchword (first word of 22a); calling it a challenge from another baraita only names the kind of move the formula signals.",
+   "fix": "Keep, or say that the next amud opens with 'But was it not taught'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "חייבין והתניא"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 641,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Exodus verse numbering checked from memory only, no outside text opened",
+  "Rambam and later rulings are outside the page"
+ ]
+}

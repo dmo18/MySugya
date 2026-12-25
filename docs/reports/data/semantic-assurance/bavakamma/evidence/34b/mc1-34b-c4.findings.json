@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-34b-c4",
+ "daf": "34b",
+ "pageReading": "Lines 1-4: Abaye, continuing from 34a, objects that for Rabbi Yehuda a tam would be stricter than a mu'ad, and rejects the defence from his view on guarding (not payment). Lines 5-11: a baraita of Rabbi Yehuda (maneh ox gores five sela ox): the mu'ad was singled out to be stricter, so a tam pays no more than the damage. Lines 11-13: Rabbi Yochanan: they differ over the carcass's gain. Lines 13-20: the difficulty for Rabbi Yehuda, his baraita case (five sela ox gores maneh ox), no damager profits, shalem yeshalem. Lines 20-26: why the verse is needed where the injured party has no loss. Lines 26-34: Rav Acha bar Tachlifa to Rava: then a tam pays more than half; Rabbi Yehuda also divides the loss of death from the live ox, learned with the word vegam. Lines 34-44: Mishnah, liable for his ox and exempt himself and the reverse (shame, slave's eye and tooth, parents, fire on Shabbat). Lines 44-52: Rabbi Abbahu teaches before Rabbi Yochanan that destructive acts are exempt except wounding and kindling; Rabbi Yochanan rejects, or limits to need for dog or ash; the Mishnah's fire case is quoted and the comparison of the person to his ox is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong sage (names exchanged through the topic)",
+   "quote": "Rabbi Yehuda asks Rava: if so, we find that for Rav Acha bar Tachlifa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "א\"כ מצינו לרבי יהודה"
+   },
+   "problem": "Rav Acha bar Tachlifa asks Rava, and the view under discussion is Rabbi Yehuda's. The topic exchanges the two names throughout, which also contradicts the summary and the source note 'Rav Acha asks Rava'.",
+   "fix": "Rav Acha bar Tachlifa asks Rava: if so, we find that for Rabbi Yehuda a tam pays more than half the damage. Swap the two names back in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "בעלים משלמין ואין בעלים נוטלין"
+   },
+   "problem": "The page states no halachic decision; this is one Tanna's (Rabbi Yehuda's) view in an unsettled dispute with Rabbi Meir.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואומר שלם ישלם בעלים משלמין"
+   },
+   "problem": "Nothing on the page concerns doubt or a rule of stringency in doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "liable for the act of his ox and obligated for his own act",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ופטור על מעשה עצמו"
+   },
+   "problem": "The Mishnah's first half is liable for his ox and exempt for his own act.",
+   "fix": "There is one who is liable for the act of his ox and exempt for his own act, and one who is exempt for the act of his ox and liable for his own act."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is about Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "כל המקלקלין פטורין חוץ מחובל"
+   },
+   "problem": "Neither Rabbi Abbahu's teaching nor the Gemara on it says it is about Shabbat; that is Rashi's explanation (לענין שבת).",
+   "fix": "Rashi explains that this is about Shabbat."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "these three acts exceptions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "חוץ מחובל"
+   },
+   "problem": "There are two exceptions, wounding and kindling, not three. Rashi's 'they too are exempt' names no third act.",
+   "fix": "these two acts exceptions; 'with two exceptions'; 'these two are also exempt'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "תני רבי אבהו קמיה דרבי"
+   },
+   "problem": "The teaching is recited by Rabbi Abbahu before Rabbi Yochanan, not stated by the anonymous Gemara.",
+   "fix": "Rabbi Abbahu, teaching before Rabbi Yochanan"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "for a mu'ad he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ומועד פטור"
+   },
+   "problem": "The Hebrew says the owner of a mu'ad is exempt.",
+   "fix": "and for a mu'ad he is exempt."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "zuz of those ten zuz that it gained, since no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "כדמפרש התם"
+   },
+   "problem": "This English belongs to Rashi line 32, not to this line.",
+   "fix": "verses\" - as is explained there. \"This one takes half"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "as is explained there. \"This one takes half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "באותן י' זוזי שהשביחה"
+   },
+   "problem": "This English belongs to Rashi line 5, not to this line.",
+   "fix": "zuz of those ten zuz that it gained, since no"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation (P7)",
+   "quote": "for they do have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "להו שום שותפות"
+   },
+   "problem": "דלית להו שום שותפות means they have no partnership at all; read across the two lines the English says the opposite.",
+   "fix": "for they do not have (line 10) any partnership (line 11)."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Vilna line letters against a printed page",
+  "Halachic ruling outside the page"
+ ]
+}

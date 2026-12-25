@@ -1,0 +1,409 @@
+{
+ "module": "bavakamma",
+ "daf": "10a",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-10a-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[1].en. The clean text there reads: \"\"Which is not so with fire\" - with fire one is not liable for the burning of a person, for he should have run away,\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-negation) at rashi[3].en. The clean text there reads: \"as it explains further on in the chapter \"One who brings a flock into a pen\" (folio 61b): \"And what is not fit\" -\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[8].en. The clean text there reads: \"to burn vessels as fuel: the dispute of Rabbi Yehudah\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[57].en. The clean text there reads: \"\"Is there nothing else\" - to say \"like one who prepared all of its damage\": \"But\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-number) at sugyot[0].learning.coreMove. The clean text there reads: \"The baraita compares two at a time, and each time it goes both ways.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (polarity-flip) at sugyot[1].display.whats. The clean text there reads: \"Why does the baraita not add that the ox is liable for vessels, which is not so with a pit? The Gemara answers that it follows Rabbi Yehudah, who says that one pays for vessels damaged in a pit. But t\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (beyond-page) at sugyot[1].learning.ahaMoment. The clean text there reads: \"Rabbi Yehudah says that one pays for vessels in a pit. So for him vessels are not a difference between an ox and a pit.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Zeira objects: is there nothing else? There is one who gave his ox to five people, and one of them was careless with it and it did damage: he must pay. The Gemara asks what the case is. If witho\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Zeira objects: is there nothing else? There is one who gave his ox to five people, and one of them was careless with it and it did damage: he must pay. The Gemara asks what the case is. If witho\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (speaker-swap) at sugyot[3].argumentFlow[1].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The words כל שור דקתני הכא stand in the second half of a printed line that is linked to the first half's segment. P2, minor; the link was added in the next version."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Sefaria explains דבר שאינו ראוי לה as non-flammable, while the Gemara soon explains it as vessels. That explanation follows on the same amud, so the reader is told; minor."
+   }
+  },
+  "mc1-10a-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[1].argumentFlow[1].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Why does the baraita not add that the ox is liable for vessels, which is not so with a pit? The Gemara answers that it follows Rabbi Yehudah, who says that one pays for vessels damaged in a pit. But t\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (layer-swap) at sugyot[0].learning.coreMove. The clean text there reads: \"The baraita compares two at a time, and each time it goes both ways.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (beyond-page) at sugyot[0].learning.ahaMoment. The clean text there reads: \"The pit is made for damage from the start, and the baraita says that this is not so with fire. Yet fire is mu'ad from its start.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Zeira objects: is there nothing else? There is one who gave his ox to five people, and one of them was careless with it and it did damage: he must pay. The Gemara asks what the case is. If witho\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (polarity-flip) at sugyot[3].learning.learningBlocker. The clean text there reads: \"The Gemara does not simply free the careless guard. If the ox would not have been guarded without him, it is obvious that he did it. It rejects him only as an example of doing part of the damage.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-polarity) at rashi[1].en. The clean text there reads: \"\"Which is not so with fire\" - with fire one is not liable for the burning of a person, for he should have run away,\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-negation) at rashi[2].en. The clean text there reads: \"and if he was tied up, the one who lit it is liable to death, and he gets the greater penalty [and does not pay as well],\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[8].en. The clean text there reads: \"to burn vessels as fuel: the dispute of Rabbi Yehudah\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[34].en. The clean text there reads: \"since it left out\" hidden things and vessels, \"it left out\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The question היכי דמי is worked out here only for the five guards; for the bundle the amud stops after it. Loose; minor, reworded in the next version."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The Gemara argues לא הוה מינטר פשיטא about the guard of the ox, and the field worded it as a rule for everyone. Minor, limited to the ox in the next version."
+   }
+  },
+  "mc1-10a-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Why does the baraita not add that the ox is liable for vessels, which is not so with a pit? The Gemara answers that it follows Rabbi Yehudah, who says that one pays for vessels damaged in a pit. But t\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Why does the baraita not add that the ox is liable for vessels, which is not so with a pit? The Gemara answers that it follows Rabbi Yehudah, who says that one pays for vessels damaged in a pit. But t\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Zeira objects: is there nothing else? There is one who gave his ox to five people, and one of them was careless with it and it did damage: he must pay. The Gemara asks what the case is. If witho\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[3].learning.coreMove. The clean text there reads: \"The Gemara tests the case of the five guards with one question: would the ox have been guarded without this person?\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[3].argumentFlow[0].speaker. The clean text there reads: \"Rabbi Zeira\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[3].learning.learningBlocker. The clean text there reads: \"The Gemara does not simply free the careless guard. If the ox would not have been guarded without him, it is obvious that he did it. It rejects him only as an example of doing part of the damage.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (beyond-page) at sugyot[0].learning.takeaway.text. The clean text there reads: \"Fire goes about, is mu'ad from its start and consumes both what is fit for it and what is not. The ox and the pit are stricter when they were given to someone who cannot guard them.\"."
+   },
+   "F9": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right: the baraita lists four points for the ox (כופר, שלשים של עבד, אסור בהנאה, חרש שוטה וקטן) and two for the pit, and the field said one. Corrected in the next version."
+   },
+   "F10": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The summary said that the ox and the pit are stricter 'in another', although there are several points (תחילת עשייתו לנזק). The topic lists them all; corrected in the next version."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (layer-swap) at sugyot[2].learning.ahaMoment. The clean text there reads: \"Rashi explains that nine tefachim are not enough to kill. So it is the last tefach that turns the pit into one that can kill.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-polarity) at rashi[1].en. The clean text there reads: \"\"Which is not so with fire\" - with fire one is not liable for the burning of a person, for he should have run away,\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-negation) at rashi[3].en. The clean text there reads: \"as it explains further on in the chapter \"One who brings a flock into a pen\" (folio 61b): \"And what is not fit\" -\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[13].en. The clean text there reads: \"hidden things\" - for it could have taught that the ox\"."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[36].en. The clean text there reads: \"and nothing is left out here, for with vessels in a pit and hidden things\"."
+   }
+  },
+  "mc1-10a-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Zeira objects: is there nothing else? There is one who gave his ox to five people, and one of them was careless with it and it did damage: he must pay. The Gemara asks what the case is. If witho\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[1].argumentFlow[1].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (polarity-flip) at sugyot[1].display.whats. The clean text there reads: \"Why does the baraita not add that the ox is liable for vessels, which is not so with a pit? The Gemara answers that it follows Rabbi Yehudah, who says that one pays for vessels damaged in a pit. But t\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (layer-swap) at sugyot[1].learning.coreTension. The clean text there reads: \"The baraita leaves out a clear difference between ox and pit, and each view must explain why.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[2].display.whats. The clean text there reads: \"The Gemara returns to the Mishnah: \"I prepared part of its damage.\" A baraita gives the case. One digs a pit of nine tefachim, and another comes and completes it to ten. The last one must pay. This is\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[0].learning.coreMove. The clean text there reads: \"The baraita compares two at a time, and each time it goes both ways.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[1].en. The clean text there reads: \"\"Which is not so with fire\" - with fire one is not liable for the burning of a person, for he should have run away,\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[18].en. The clean text there reads: \"for we learn (further on, folio 60a) from \"or the standing grain\"\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[53].en. The clean text there reads: \"said\" - our Mishnah, which teaches \"like one who prepared all\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-negation) at rashi[43].en. The clean text there reads: \"to land does not apply to it: \"For it taught\" -\"."
+   }
+  },
+  "mc1-10a-c5": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[5].en. The clean text there reads: \"\"Is liable for vessels\" - if it broke them\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[17].en. The clean text there reads: \"even though it is hidden in the sack, which is not so with fire,\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[54].en. The clean text there reads: \"of its damage\", that only the last one is liable, speaks of death,\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-negation) at rashi[61].en. The clean text there reads: \"\"And was careless with it\" - that he went off and did not guard it:\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[0].learning.coreMove. The clean text there reads: \"The baraita compares two at a time, and each time it goes both ways.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (polarity-flip) at sugyot[1].argumentFlow[5].text. The clean text there reads: \"Let it teach that the ox is stricter than the pit, since the ox is liable for an ox that is a disqualified offering, which is not so with a pit! For the Rabbis, since it left out the one it left out t\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (layer-swap) at sugyot[2].learning.takeaway.text. The clean text there reads: \"A pit of nine tefachim cannot kill, as Rashi explains, so the one who completed it to ten pays for a death.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[2].learning.ahaMoment. The clean text there reads: \"Rashi explains that nine tefachim are not enough to kill. So it is the last tefach that turns the pit into one that can kill.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Zeira objects: is there nothing else? There is one who gave his ox to five people, and one of them was careless with it and it did damage: he must pay. The Gemara asks what the case is. If witho\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[3].learning.coreMove. The clean text there reads: \"The Gemara tests the case of the five guards with one question: would the ox have been guarded without this person?\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[3].argumentFlow[3].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Sefaria explains דבר שאינו ראוי לה as non-flammable, while the Gemara soon explains it as vessels. That explanation follows on the same amud, so the reader is told; minor."
+   }
+  },
+  "mc1-10a-c6": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[0].learning.coreMove. The clean text there reads: \"The baraita compares two at a time, and each time it goes both ways.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[5].en. The clean text there reads: \"\"Is liable for vessels\" - if it broke them\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[37].en. The clean text there reads: \"in a fire Rabbi Yehudah makes one pay, \"what did it leave out\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[40].en. The clean text there reads: \"oxen are trained to thresh, it is a subcategory of horn,\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-negation) at rashi[50].en. The clean text there reads: \"for nine tefachim are not enough to kill:\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[1].argumentFlow[4].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (polarity-flip) at sugyot[1].argumentFlow[5].text. The clean text there reads: \"Let it teach that the ox is stricter than the pit, since the ox is liable for an ox that is a disqualified offering, which is not so with a pit! For the Rabbis, since it left out the one it left out t\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (layer-swap) at sugyot[2].display.whats. The clean text there reads: \"The Gemara returns to the Mishnah: \"I prepared part of its damage.\" A baraita gives the case. One digs a pit of nine tefachim, and another comes and completes it to ten. The last one must pay. This is\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (beyond-page) at sugyot[2].learning.ahaMoment. The clean text there reads: \"Rashi explains that nine tefachim are not enough to kill. So it is the last tefach that turns the pit into one that can kill.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[3].argumentFlow[0].speaker. The clean text there reads: \"Rabbi Zeira\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Zeira objects: is there nothing else? There is one who gave his ox to five people, and one of them was careless with it and it did damage: he must pay. The Gemara asks what the case is. If witho\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The words כל שור דקתני הכא stand in the second half of a printed line that is linked to the segment of its first half. P2, minor."
+   }
+  }
+ }
+}

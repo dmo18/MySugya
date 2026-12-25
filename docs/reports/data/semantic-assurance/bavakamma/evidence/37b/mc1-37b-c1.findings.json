@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-37b-c1",
+ "daf": "37b",
+ "pageReading": "Lines 1 to 20: continuing a question begun at the foot of 37a, the Gemara asks four paired questions. Ox, ox, ox, donkey, camel (1 to 6): is the last ox counted with the oxen (mu'ad for oxen only) or with donkey and camel (mu'ad for all kinds)? Donkey, camel, ox, ox, ox (6 to 10): the same about the first ox. Shabbat three times, Sunday, Monday (10 to 15): the last Shabbat. Thursday, Friday, Shabbat, Shabbat, Shabbat (15 to 20): the first Shabbat. Teiku (20).\nLines 20 to 25: goring on the 15th, 16th and 17th of successive months depends on Rav and Shmuel about a woman who saw on those dates. Rav: she has set a veset. Shmuel: not until she skips three times. Rashi: for Shmuel the first is not counted, so a fourth on the 18th is needed; likewise for the ox. Undecided here.\nLines 25 to 29: Rava: three gorings, each on hearing a shofar, make it mu'ad for shofars. Obvious? You might have said the first was only a fright; he teaches otherwise.\nLines 29 to 35: Mishnah. Jew's ox and hekdesh ox, either way: exempt, \"ox of his fellow\" and not of hekdesh. Jew's ox gored a non-Jew's: exempt. Non-Jew's ox gored a Jew's: full damage, tam or mu'ad.\nLines 35 to 47: the Mishnah is not like Rabbi Shimon ben Menasya. Baraita: first opinion exempts both ways; he exempts when the hekdesh ox gored but gives full damage, tam or mu'ad, when an ordinary person's ox gored hekdesh. The Gemara asks: if \"his fellow\" is precise exempt both, if not obligate both. Proposal: precise, and liability by kal vachomer. The Gemara rejects it by dayo: a tam would pay half. Reish Lakish: all were in full damage; \"his fellow\" said about a tam limits half damage to a fellow's ox, so hekdesh gets full damage. The reason goes on past the foot of the amud; line 48 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "הוא דאייעד תיקו"
+   },
+   "problem": "The Gemara ends these questions with teiku and learning.resolution says it does not decide, so there is no halacha to state. The field also calls an open question a conclusion that the halacha follows.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "פלוגתא דרב ושמואל"
+   },
+   "problem": "The lines only say that the case is a dispute of Rav and Shmuel and do not decide it. No halachic conclusion is stated here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "קול שופר ונגח קול שופר ונגח קול שופר ונגח נעשה מועד לשופרות"
+   },
+   "problem": "Rava names three gorings at the sound of a shofar, not four. The topic also contradicts itself: coreTension says three gorings and step 1 lists three.",
+   "fix": "Write \"three times\" in every one of these fields (\"these three times\" in the correction, \"the three times\" in the resolution)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "with \"liable\" or \"full damage\" beside each",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "לשור של הדיוט פטור"
+   },
+   "problem": "Three of the four cases in the Mishnah are exempt (patur). The chart would label them \"liable\", the opposite of the ruling.",
+   "fix": "with \"exempt\" or \"full damage\" beside each"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "מתניתין דלא כר\"ש בן מנסיא"
+   },
+   "problem": "Nothing on the page speaks of the Rambam or of a ruling like Rabbi Shimon ben Menasya. The page says only that the Mishnah does not follow him.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "מנסיא דתניא שור של הדיוט"
+   },
+   "problem": "His words are quoted from a baraita (detanya), and the Gemara has just said that the Mishnah does not follow him. display.whats also says it is a baraita.",
+   "fix": "Rabbi Shimon ben Menasya, in the baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "דיו לבא מן הדין להיות כנדון מה להלן תם חצי נזק הכא נמי חצי נזק אלא אמר ריש לקיש"
+   },
+   "problem": "The dayo objection is the Gemara's own rejection of its proposal. Reish Lakish is introduced only afterwards, on line 46, with a different explanation.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew (P7)",
+   "quote": "she does have a fixed veset until she sees a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "אין לה וסת קבוע"
+   },
+   "problem": "Rashi says that for Shmuel she has no fixed veset until a fourth time. The English drops the negative.",
+   "fix": "she does not have a fixed veset until she sees a"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line (P7)",
+   "quote": "For if it came to exempt him entirely, let it write it as an exemption about a mu'ad.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "במועד שלם ישלם שור וגו' ולא פרט"
+   },
+   "problem": "The English of entries 52 and 60 is exchanged. Entry 52 is about the verse \"he shall surely pay an ox\" and the verse not singling out; the English shown there translates entry 60, and entry 60 shows the English of entry 52.",
+   "fix": "Entry 52: about a mu'ad, \"he shall surely pay an ox\" etc., and the verse did not single out. Entry 60: For if it came to exempt him entirely, let it write it as an exemption about a mu'ad. But hekdesh [whose ox gored] an ordinary person's, since \"his fellow\" is precise, was not included in full damage, for since [an ox of] hekdesh"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "to obligated an ordinary person for hekdesh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "לפטור הדיוט בהקדש בא אלא"
+   },
+   "problem": "Lifetor means to exempt. Rashi says that \"his fellow\" about a tam did not come to exempt an ordinary person for hekdesh but to be stricter with him; the English says the reverse.",
+   "fix": "to exempt an ordinary person for hekdesh that it came, but"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 320,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Gemara catchword segment for line 48 is not in the packet's segment list, so its display was not checked; the link of Rashi entry 64 to it was accepted by the catchword convention.",
+  "The Hebrew letters were not compared with a printed page."
+ ]
+}

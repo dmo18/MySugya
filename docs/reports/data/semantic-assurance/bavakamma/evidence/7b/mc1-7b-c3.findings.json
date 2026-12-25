@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-7b-c3",
+ "daf": "7b",
+ "pageReading": "Lines 1-6: inside Abaye's quotation of the Master (from 7a): then even a little should not be given (Rashi: his lands are worth 200 zuz). The Master answered: land is dear in Nisan and cheap in Tishrei; everyone waits, this man needs money and sells now; land falls up to half and not more. 6-9: Abaye applies this to damages: due is best land; if he asks for a little more middle land he is told: your due at today's price, otherwise at the later dear price. 9-12: Rav Acha bar Yaakov objects: you weakened the harmed party, for the Torah said from the best. 12-17: he compares it instead to a creditor (due: middle; asks for more poor land). 17-20: Rav Acha son of Rav Ika objects: this locks the door before borrowers. 20-26: he compares it to a ketubah (due: poor; asks for a little less middle land). 26: the difficulty remains. 26-27: Rava: whatever he gives, he gives of its best. 28: but 'the best of his field' is written. 28-30: Rav Pappa and Rav Huna son of Rav Yehoshua from the study hall: everything is best since it can be sold in another town, except land, given from the best so that buyers jump at it. 30-34: Rav Shmuel bar Abba of Akronya asks Rabbi Abba whether they value by his own or by the world's; asked only for Rabbi Akiva; does 'his field' exclude only the harmed party's land or the world's too. 34-35: Rabbi Abba: by his own. 35-39: objection from a source on one, three and two kinds of land. 40: catchword; the objection is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that his lands are worth two hundred zuz.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שהרי שוות קרקעותיו מאתים"
+   },
+   "problem": "The two hundred zuz is Rashi's explanation, not a statement of the Gemara. The topic's own 'whats' credits Rashi.",
+   "fix": "Rashi explains that his lands are worth two hundred zuz."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, reversed objection",
+   "quote": "Abaye objects to Rav Acha bar Yaakov.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מתקיף לה רב אחא בר יעקב"
+   },
+   "problem": "The objector is Rav Acha bar Yaakov, and he objects to Abaye's explanation. The names are exchanged.",
+   "fix": "Rav Acha bar Yaakov objects to Abaye."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מתקיף לה רב אחא בר יעקב"
+   },
+   "problem": "The objection 'you have weakened those who were harmed' is said by Rav Acha bar Yaakov, not Abaye.",
+   "fix": "Rav Acha bar Yaakov"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "אמר רב אחא בר יעקב"
+   },
+   "problem": "The comparison to a creditor is said by Rav Acha bar Yaakov, not Abaye.",
+   "fix": "Rav Acha bar Yaakov"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye agrees with Rav Acha bar Yaakov that the rule applies to one who was harmed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מתקיף לה רב אחא בר יעקב"
+   },
+   "problem": "The names are exchanged. The rule for one who was harmed is Abaye's, and Rav Acha bar Yaakov is the one who objects, so 'He objects' in the correction points to the wrong sage.",
+   "fix": "Rav Acha bar Yaakov agrees with Abaye that the rule applies to one who was harmed."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מתקיף לה רב אחא בריה דרב איקא"
+   },
+   "problem": "The objection about locking the door is said by Rav Acha son of Rav Ika, against Rav Acha bar Yaakov.",
+   "fix": "Rav Acha son of Rav Ika"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer: Mishnah for Torah",
+   "quote": "the one who was harmed because of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "דרחמנא אמר ממיטב"
+   },
+   "problem": "The objection rests on what the Torah said ('the best'), not on a Mishnah.",
+   "fix": "the one who was harmed because of the Torah's words"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Yehoshua son of Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ורב הונא בריה דרב יהושע"
+   },
+   "problem": "The sage is Rav Huna son of Rav Yehoshua. Father and son are exchanged. The topic tag has it right.",
+   "fix": "Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "פרשוה כל מילי מיטב הוא"
+   },
+   "problem": "The Gemara gives an explanation of the verse. No line says that the halacha follows it, so the write-up adds a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "איתיביה אין לו אלא"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the discussion is still open at the foot of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for the poor until his lands become more expensive, so that he can",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "מקרקעות המזיק ודינו בעידית"
+   },
+   "problem": "This English belongs to Rashi line 41. Line 15 says something else.",
+   "fix": "from the lands of the one who did damage. And his law is from the best land,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "from the lands of the one who did damage. And his law is from the best land,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "עני עד שיתייקרו קרקעותיו שיוכל"
+   },
+   "problem": "This English belongs to Rashi line 15. Line 41 says something else.",
+   "fix": "for the poor until his lands become more expensive, so that he can"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for more than half their value, let them feed him until",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "וכרמים ואינו מוצא למכור אפילו"
+   },
+   "problem": "This English belongs to Rashi line 44. Line 39 says something else.",
+   "fix": "and vineyards and cannot find a buyer even"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and vineyards and cannot find a buyer even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "יותר מחצי דמיהן ליספו ליה עד"
+   },
+   "problem": "This English belongs to Rashi line 39. Line 44 says something else.",
+   "fix": "for more than half their value, let them feed him until"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negative dropped",
+   "quote": "For if it is sold here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דאי לא מיזדבן הכא"
+   },
+   "problem": "The Hebrew has 'not': if it is NOT sold here, it is sold in another town. The English says the opposite.",
+   "fix": "For if it is not sold here"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-007b-l28b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "<b>came from Rav’s academy,",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-007b-l28b",
+    "quote": "מִבֵּי רַב"
+   },
+   "problem": "The phrase is the usual term for the study hall, as the write-up has it. The English reads it as the academy of the sage Rav.",
+   "fix": "came from the study hall",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 203,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Whether the source quoted from line 35 is a baraita (the page says only that he objected); it could not be looked up.",
+  "The Gittin folio references in Rashi 53 and 66 were compared with the printed Rashi only."
+ ]
+}

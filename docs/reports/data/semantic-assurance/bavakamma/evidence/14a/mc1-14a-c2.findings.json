@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-14a-c2",
+ "daf": "14a",
+ "pageReading": "Lines 1-6: continuing from 13b, the Gemara notes he did not accept guarding the ox's damage and objects from the baraita's end (night or robbers exempt, so by day liable); answer: if he accepted guarding against damage he is liable, and at night or by robbers exempt. Lines 6-9: Rav Yosef's baraita (partners' courtyard and inn: liable for shen and regel) refutes Rabbi Elazar; he answers that baraitot disagree. Lines 10-22: Rabbi Shimon ben Elazar's four rules (damaged's: liable for all; damager's: exempt; both, such as courtyard of partners and valley: exempt shen and regel, goring etc. tam half, muad full; neither: liable shen and regel, tam half, muad full). Lines 22-29: contradiction resolved: courtyard set aside for produce and oxen versus for produce only; wording supports; Rabbi Zeira objects from field of another, Abaye answers; Rav Acha of Difti asks Ravina whether the Amoraim agree; yes, or they dispute Zeira versus Abaye. Lines 30-43: back to the four rules; liable in everything means full damage, Rabbi Tarfon; last clause, neither means one of them, gives half for tam, the Rabbis; yes, as Shmuel told Rav Yehuda; Ravina in Rava's name: all Rabbi Tarfon, one for produce, both for oxen; then only three rules; Rav Nachman bar Yitzchak said, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "כולה רבי טרפון היא"
+   },
+   "problem": "The topic gives Rav Yehuda as the Tanna whose view the baraita follows. The Hebrew names Rabbi Tarfon (lines 32, 38, 39, 40), and the screen also contradicts the summary.",
+   "fix": "Replace Rav Yehuda with Rabbi Tarfon wherever the Tanna of the first clause or of the whole baraita is meant."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "to Rabbi Tarfon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "אמר ליה שמואל לרב יהודה"
+   },
+   "problem": "Shmuel spoke to Rav Yehuda, not to Rabbi Tarfon (a Tanna).",
+   "fix": "Shmuel said to Rav Yehuda."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "does not belong to the three of them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "כגון חצר שאינו של שניהם"
+   },
+   "problem": "The Hebrew says of the two of them, not three.",
+   "fix": "a courtyard that does not belong to the two of them"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three people bring their oxen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "לזה ולזה לשוורים"
+   },
+   "problem": "For oxen the courtyard belongs to the two parties (this one and that one), not to three people.",
+   "fix": "One courtyard where one person keeps produce and both bring their oxen"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אלא חייב בכל בכולי נזק"
+   },
+   "problem": "The page says nothing about doubt or stringency; the sentence is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "what the Mishnah does not say. It says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "אי הכי אימא סיפא"
+   },
+   "problem": "The words about being broken open at night are the end of a baraita (quoted on 13b), not a Mishnah.",
+   "fix": "The objection comes from what the baraita does not say. It says \"exempt\" about the night..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one is obligated for shen and regel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "והבקעה פטור בה על השן ועל הרגל"
+   },
+   "problem": "The baraita just quoted says exempt, not obligated.",
+   "fix": "one is exempt for shen and regel"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מתקיף לה רבי זירא"
+   },
+   "problem": "This objection is Rabbi Zeira's, named in the Hebrew, not the anonymous Gemara's.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ואם תמצא לומר פליגי"
+   },
+   "problem": "No line of the topic states that the halacha follows this; the ruling claim is added.",
+   "fix": "Remove the words about the halacha; keep only the Gemara's explanation, or leave the field empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "and it is like a public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "ולא הוי כרה"
+   },
+   "problem": "Rashi says it is NOT like a public domain; the English drops the negation.",
+   "fix": "and it is not like a public domain, for since it is not set aside..."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "We need the field of another, and it is missing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "תולדותיו של קרן תם משלם חצי נזק"
+   },
+   "problem": "The English belongs to a different line; this line says offshoots of keren, a tam pays half the damage.",
+   "fix": "offshoots of keren, a tam pays half the damage,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "offshoots of keren, a tam pays half the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "בעינן שדה אחר וליכא"
+   },
+   "problem": "The English belongs to a different line; this line says we need the field of another and it is missing.",
+   "fix": "\"We need the field of another, and it is missing\" - for"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "the damager is exempt for damage by shen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "וחייב המזיק בנזקי שן"
+   },
+   "problem": "Rashi says the damager is liable for shen damage, not exempt.",
+   "fix": "and the damager is liable for damage by shen"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-014a-l22b].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss that contradicts the page",
+   "quote": "they are not liable for any damage their oxen cause in the jointly owned space",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-014a-l22b",
+    "quote": "בְּחָצֵר\nמְיוּחֶדֶת לָזֶה וְלָזֶה"
+   },
+   "problem": "In a partners' courtyard the baraita (lines 13 to 16) still makes the owner pay for goring and its offshoots; the exemption is only for shen and regel.",
+   "fix": "they are not liable for eating and trampling damage their oxen cause there.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-014a-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "that is used by the public",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-014a-l13",
+    "quote": "וְהַבִּקְעָה"
+   },
+   "problem": "The third rule is about a place belonging to both parties (לָזֶה וְלָזֶה), not one used by the public.",
+   "fix": "a field in the valley shared by both",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 30
+ },
+ "notChecked": [
+  "The Tosefta reference (1:9) and the 15b cross reference in the Sefaria English could not be checked from the packet."
+ ]
+}

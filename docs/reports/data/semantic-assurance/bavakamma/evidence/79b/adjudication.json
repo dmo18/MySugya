@@ -1,0 +1,131 @@
+{
+ "module": "bavakamma",
+ "daf": "79b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-79b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (polarity-flip) at sugyot[0].learning.coreMove. The clean text there reads: \"The Gemara rejects the reading about movable property, and Rav Chisda explains that the rental of land is meant.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rabbi Elazar says that if people saw someone who hid in the woods, and he slaughtered or sold, he pays the payment of four and five. The Gemara asks why, since he did not pull the animal, and Rav Chis\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rabbi Elazar says that if people saw someone who hid in the woods, and he slaughtered or sold, he pays the payment of four and five. The Gemara asks why, since he did not pull the animal, and Rav Chis\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[1].argumentFlow[3].text. The clean text there reads: \"Since they saw him, he is a robber. Rashi explains that the woods are a grazing place for everyone and he does not know whose animal it is, and since he is not afraid of anyone he is a robber.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[2].argumentFlow[4].speaker. The clean text there reads: \"Rabbi Meir, in the name of Rabban Gamliel\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[2].learning.takeaway.text. The clean text there reads: \"The Torah was stricter with the thief, who, as Rashi explains, was afraid of people and was not careful about the Eye above.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-negation) at rashi[12].en. The clean text there reads: \"But the woods are a grazing place for everyone, and he does not know\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[31].en. The clean text there reads: \"the Land it is permitted to raise [them], for we are not concerned about settling [it],\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[47].en. The clean text there reads: \"in the forests, as we translate [the word] \"forest\" [in Aramaic as] \"chursha\".\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-polarity) at rashi[40].en. The clean text there reads: \"the pure foods\" - for the priests eat terumah,\"."
+   }
+  },
+  "mc1-79b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (beyond-page) at sugyot[0].display.whats. The clean text there reads: \"The amud opens in the middle of a question about rental and a deed. Could this be the rental of movable property? The Gemara answers with a question of surprise: is movable property subject to a deed?\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rabbi Elazar says that if people saw someone who hid in the woods, and he slaughtered or sold, he pays the payment of four and five. The Gemara asks why, since he did not pull the animal, and Rav Chis\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rabbi Elazar says that if people saw someone who hid in the woods, and he slaughtered or sold, he pays the payment of four and five. The Gemara asks why, since he did not pull the animal, and Rav Chis\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[2].display.whats. The clean text there reads: \"The students of Rabban Yochanan ben Zakkai ask why the Torah was stricter with a thief than with a robber. He answers that the robber made the honor of the servant equal to the honor of his Master, an\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[2].display.whats. The clean text there reads: \"The students of Rabban Yochanan ben Zakkai ask why the Torah was stricter with a thief than with a robber. He answers that the robber made the honor of the servant equal to the honor of his Master, an\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (polarity-flip) at sugyot[2].argumentFlow[6].text. The clean text there reads: \"Come and see how great human dignity is. For an ox, which walked on its own feet, he pays five. For a sheep, which he carried on his shoulder, he pays four. Rashi explains that the thief lowered himse\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-polarity) at rashi[24].en. The clean text there reads: \"therefore the Holy One, blessed be He, was lenient with him in the payment.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-negation) at rashi[8].en. The clean text there reads: \"they saw him, he is a robber\" - and he is not like one who steals\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[26].en. The clean text there reads: \"in the Land of Israel\" - because of the settling of the Land of Israel,\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[51].en. The clean text there reads: \"and [others] close to the festival, he should not say:\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[3].quizSeeds[0].question. The clean text there reads: \"Where does the Mishnah allow small animals to be raised?\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[4].argumentFlow[3].speaker. The clean text there reads: \"Second baraita\"."
+   }
+  }
+ }
+}

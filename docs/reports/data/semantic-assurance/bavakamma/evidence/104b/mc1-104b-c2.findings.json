@@ -1,0 +1,219 @@
+{
+ "reviewId": "mc1-104b-c2",
+ "daf": "104b",
+ "pageReading": "Lines 1-3: (Shmuel, continued) money is not sent on a dyoknei even with witnesses; Rabbi Yochanan permits with witnesses. Lines 3-17: remedy per Shmuel: Rabbi Abba asked Rav Safra to collect from Rav Yosef bar Chama; Rava asks for a receipt, then says even that is nothing since Rabbi Abba may die; transfer along with land and Rav Safra writes the receipt; Rav Pappa and the threshold. Lines 17-24: Gemara infers from the Mishnah and a baraita that the fifth is money heirs pay. Lines 24-30: contradiction from a baraita exempting the heir from the fifth whoever swore. Line 30: Rav Nachman: admitted vs not admitted. Lines 31-34: then no principal either, but the baraita implies the principal is paid. Lines 34-38: baraita derives the principal. Lines 38-42: Rav Huna states it, Rabbah his son asks yesh talmud or yishtalmu. Lines 42-43: father did not admit, son did. Lines 43-48: why no fifth on the son's oath; item not extant; then no principal; there is property with a guarantee; but it is an oral loan; answer begins (beshaamad), cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמר רב נחמן"
+   },
+   "problem": "Rav Nachman and Rav Huna are exchanged throughout the topic. Rav Nachman gives the answer (line 30). Rav Huna sat and said the teaching and his son Rabbah asked him (lines 38-39: ויתיב רב הונא). The summary, the English and the related-topic reasons contradict these fields.",
+   "fix": "Rav Nachman answers 'where he admitted / did not admit'; Rav Huna sat and taught the teaching, Rabbah son of Rav Huna asked, and Rav Huna answered."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Safra; Rava son of Rav Yosef bar Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ורבי יוחנן אמר"
+   },
+   "problem": "The statement that money may be sent when witnesses are signed is Rabbi Yochanan's, not Rav Safra's or Rava's.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three receipts in the story",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ותא את כתוב לן התקבלתי"
+   },
+   "problem": "The story has only two receipts: the one from Rabbi Abba and the one Rav Safra writes. The field itself lists only a first and a second.",
+   "fix": "There are two receipts in the story."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ואלא מאי תקנתא זיל"
+   },
+   "problem": "Nothing on the page says anything about later generations adopting this.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ומלוה על פה אינו גובה"
+   },
+   "problem": "The topic is an open question cut off at the foot of the amud; no ruling is stated and Rashi even says the question is not read.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "since the son swore and admitted, why is he obligated?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "לפטורא דכיון דבן נשבע והודה אמאי פטור"
+   },
+   "problem": "Rashi asks why he is exempt, not why he is obligated.",
+   "fix": "since the son swore and admitted, why is he exempt?"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "he pays the principal but not the fifth, for the verse excluded him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אי כתב לך"
+   },
+   "problem": "This English does not translate line 3 (in his hand. If he writes for you, Rabbi Abba: I have received, my money in the receipt of Rav). It belongs to line 40.",
+   "fix": "in his hand. \"If he writes for you\" - Rabbi Abba. \"I have received\" - my money, through the receiving of Rav"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "in his hand. \"If he writes for you\" - Rabbi Abba.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "קרן משלם אבל חומש לא"
+   },
+   "problem": "This English does not translate line 40 (he pays the principal but not the fifth, for [the verse] excluded him). It belongs to line 3.",
+   "fix": "he pays the principal but not the fifth, for the verse excluded him"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity (P7)",
+   "quote": "is where he did admit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "בשלא הודה"
+   },
+   "problem": "Rashi says the baraita in Torat Kohanim is where he did NOT admit.",
+   "fix": "pay it. And the baraita in Torat Kohanim is where he did not admit,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity (P7)",
+   "quote": "they are exempt to return it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "חייבים להחזיר"
+   },
+   "problem": "Rashi says they are obligated to return it, not exempt.",
+   "fix": "that because of their father's honor they are obligated to return it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 578,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Cited verse Leviticus 5:23 and Kiddushin 26a / 111b references checked from memory only, not from a text.",
+  "Segment l48 has no shown English."
+ ]
+}

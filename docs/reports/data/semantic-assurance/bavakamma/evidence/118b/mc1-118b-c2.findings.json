@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-118b-c2",
+ "daf": "118b",
+ "pageReading": "Lines 1-2: Rava, continued from 118a, gives Rav Chisda's reason: the thief taught the lamb to step outside. Lines 2-6: how can Rava say this, given his ruling that one whose lamb was lifted and thrown down, not knowing if it was returned, leaves the thief liable if it died or was stolen? Is that even if he counted? No, where he did not count. Lines 6-8: but Rav said returning to the flock in the wilderness suffices; Rav Chanan bar Abba: Rav concedes with a spotted lamb. Lines 8-17: suggested parallel with the baraita of R. Yishmael (return to the place) and R. Akiva (owner's knowledge needed); a sela taken with knowledge (Rav and Shmuel); no, a lamb taken without knowledge (Rav Chisda and R. Yochanan); Rav Zevid in Rava's name: from the owner's domain all agree with Rav Chisda, the dispute is a guardian who stole from his own domain, whether his guardianship ended. Lines 17-26: is counting-exempts a dispute of tannaim, from two baraitot on slipping the money into a reckoning; answered three ways (R. Yitzchak's statement itself; purse or hand; other coins in the purse or not). Lines 26-29: Mishnah on not buying from shepherds and fruit guards, buying from women, hiding, eggs and chickens. Lines 29-47: baraita on buying from shepherds, R. Yehuda on home and wilderness animals, the owner-notices rule; why five after four (Rav Chisda, two versions); three sheep (healthy or lean); whether R. Yehuda is stricter on the first clause or lenient on the last, with a baraita brought as come and hear, continuing on 119a. Line 47 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three difficulties are answered",
+   "problem": "The topic raises two difficulties only, one from Rava (lines 2-6) and one from Rav (lines 6-8). The same field goes on to name just those two.",
+   "fix": "The two difficulties are answered.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     7
+    ],
+    "quote": "ומי אמר רבא הכי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "in the name of Shmuel",
+   "problem": "Rav Zevid speaks in the name of Rava, not Shmuel.",
+   "fix": "Rav Zevid, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "זביד משמיה דרבא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael would be like Rava",
+   "problem": "The dispute named is that of Rav and Shmuel, and Rashi puts Rabbi Yishmael with Shmuel. The write-up says 'Rav and Rava' and 'like Rava'.",
+   "fix": "the dispute of Rav and Shmuel; Rabbi Yishmael would be like Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ובפלוגתא דרב ושמואל"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "no one agrees",
+   "problem": "The Hebrew says no one disagrees (all agree). The text says the opposite.",
+   "fix": "Where a guardian stole from the owner's domain, no one disagrees: it is as Rav Chisda says.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "כ\"ע לא פליגי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     29
+    ],
+    "quote": "אין לוקחין מן הרועים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is the women's own work",
+   "problem": "It is Rashi who says this is the women's work sold with their husbands' knowledge. The Gemara on this amud states no such thing.",
+   "fix": "Rashi explains that this is the women's own work, and they sell it with their husbands' knowledge.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     58
+    ],
+    "quote": "זו היא מלאכת הנשים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda, in another version",
+   "problem": "The answer about healthy and lean sheep is the anonymous Gemara. Rav Chisda's two versions concern only 'four or five'.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "לא קשיא הא בברייתא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The amud states no halachic decision; this is a baraita's rule inside a discussion that is still open at the foot of the page.",
+   "fix": "Leave finalRuling empty, or give it only as the baraita's rule without 'The halacha follows'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "כל שהרועה מוכר ובעל"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "than the price of the merchandise, and recognized that he had returned to him what was robbed from him.",
+   "problem": "The line says 'when it is added to his flock, even if he did not count'. The English shown belongs to entry 44.",
+   "fix": "when it is added to his flock, even if he did not count.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "כשניתוסף על צאנו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "when it is added to his flock, even if he did not count.",
+   "problem": "The line says 'than the price of the merchandise, and recognized that he had returned to him what was robbed'. The English shown belongs to entry 7.",
+   "fix": "than the price of the merchandise, and recognized that he had returned to him what was robbed from him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מדמי המקח והכיר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "he wants to liable himself from",
+   "problem": "למפטר means to exempt or free himself; the English says the opposite and is ungrammatical.",
+   "fix": "we are dealing, and he wants to exempt himself from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "ובעי למפטר נפשיה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "and we do say that it is enough",
+   "problem": "Rashi says we do NOT say that the guardian's knowledge is enough.",
+   "fix": "and we do not say that it is enough",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "ולא אמרינן סגיא"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The Tosefta 11:9 citation in the shown English of the baraita on line 29 is not on the page and could not be checked."
+ ]
+}

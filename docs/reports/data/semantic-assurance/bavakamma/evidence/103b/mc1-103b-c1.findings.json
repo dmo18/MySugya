@@ -1,0 +1,356 @@
+{
+ "reviewId": "mc1-103b-c1",
+ "daf": "103b",
+ "pageReading": "Lines 1-5, Mishnah continued from 103a: he pays a fifth on the fifth until the principal is less than a peruta; so too a deposit, with the verse, and he pays principal, fifth and guilt offering. Lines 6-15: the Gemara infers that the duty depends on an oath and asks whose view this is; in the case of one who robbed one of five, Rabbi Tarfon has him place the item and leave, Rabbi Akiva has him pay each one, and neither seems to depend on an oath. Lines 15-19: it is Rabbi Akiva, who spoke where he swore, from the verse. Lines 19-24: Rabbi Tarfon relies on the ordinance, taught by Rabbi Elazar son of Rabbi Tzadok. Lines 24-28: for Rabbi Akiva the ordinance is only where he knows whom he robbed. Lines 28-35: Rav Huna bar Yehuda objects from Rabbi Shimon ben Elazar: no dispute about a buyer from one of five, only about a robber; if he swore, buying and robbing should be the same. Lines 35-42: Rava objects from the pious man who bought from one of two people; a pious man does not swear falsely, and he was pious from the start. Lines 42-44: rather it is Rabbi Tarfon, who concedes where he swore because of the verse; Rabbi Akiva penalizes even without an oath. Lines 44-46: if so why say \"and swore\", since one who swears must also have admitted, and a baraita has Rabbi Tarfon concede without an oath to one who says to two people that he robbed one of them. Left open at the foot; line 47 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, Rashi English says the opposite",
+   "quote": "he does need to bring it after him until it reaches",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "לא בעי להוליך אחריו"
+   },
+   "problem": "Rashi says that if he did not swear he does NOT need to bring it after him. The English drops the negative and reverses the rule.",
+   "fix": "he does not need to bring it after him until it reaches"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "if he did not swear, no; and we established it as Rabbi Tarfon's view.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "הנגזל כאן דאע\"פ דכתיב לאשר הוא"
+   },
+   "problem": "The Hebrew of entry 21 says that the robbed person is not here, for even though it is written \"to him to whom it\". The English shown is that of entry 37 (exchanged).",
+   "fix": "the robbed person is not here; for even though it is written \"to him to whom it"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "the robbed person is not here; for even though it is written \"to him to whom it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "לא נשבע לא ואוקימנא כר' טרפון"
+   },
+   "problem": "The Hebrew of entry 37 says: if he did not swear, no; and we established it as Rabbi Tarfon's view. The English shown is that of entry 21 (exchanged).",
+   "fix": "if he did not swear, no; and we established it as Rabbi Tarfon's view."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, Rashi English says the opposite",
+   "quote": "The tanna of \"a certain pious man\" agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "תנא דחסיד אחד פליג אדר' שמעון בן אלעזר"
+   },
+   "problem": "פליג means disagrees. In the incident Rabbi Akiva makes a buyer pay each one, while in Rabbi Shimon ben Elazar's version he does not.",
+   "fix": "came into his hand. The tanna of \"a certain pious man\" disagrees"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     28
+    ],
+    "quote": "ור' עקיבא כי עבוד רבנן תקנתא היכא דידע"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, mentions the Rambam or a later ruling. The lines only explain how each view understands the ordinance, and it is not even clear which view is meant.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: In this answer both sides know of the ordinance.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "אלא לעולם ר' טרפון היא"
+   },
+   "problem": "The topic's lines state no halacha. They explain two sides of an undecided dispute within a first answer, which line 42 replaces after the objections.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "bought from one of three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "שלקח משני בני אדם"
+   },
+   "problem": "The pious man bought from one of two people, not three.",
+   "fix": "bought from one of two people (in every place listed)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three Sages did not dispute the case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "לא נחלקו רבי טרפון ורבי עקיבא"
+   },
+   "problem": "Only two Sages are named in the dispute, Rabbi Tarfon and Rabbi Akiva.",
+   "fix": "the two Sages did not dispute the case"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ועוד מתיב רבא מעשה בחסיד אחד"
+   },
+   "problem": "Only two sources are brought against the answer: Rabbi Shimon ben Elazar's words and the incident of the pious man.",
+   "fix": "The two sources"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, Rashi misreported",
+   "quote": "Rashi says that the three tannas disagree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "תנא דחסיד אחד פליג אדר' שמעון בן אלעזר"
+   },
+   "problem": "Rashi speaks of two tannas: the tanna of the incident of the pious man disagrees with Rabbi Shimon ben Elazar.",
+   "fix": "Rashi says that the two tannas disagree"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "hearing three different answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "לפני רבי טרפון אמר לו הנח דמי מקחך ביניהם והסתלק בא לפני רבי עקיבא"
+   },
+   "problem": "He came before two Sages and heard two answers.",
+   "fix": "hearing two different answers"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (his objection continues)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     32
+    ],
+    "quote": "מתיב רב הונא בר יהודה א\"ר שמעון בן אלעזר"
+   },
+   "problem": "Lines 32 to 34 are still Rabbi Shimon ben Elazar's words, quoted by Rav Huna bar Yehuda. Rava first speaks on line 35.",
+   "fix": "Rav Huna bar Yehuda, quoting Rabbi Shimon ben Elazar"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "something that came into his hand in a forbidden way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אתשומת יד דבהיתר אתא לידיה"
+   },
+   "problem": "Rashi says that tesumet yad came into his hand in a permitted way. That is his contrast with robbery.",
+   "fix": "something that came into his hand in a permitted way"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "אלא לעולם ר' טרפון היא"
+   },
+   "problem": "This is the Gemara's own second answer to its question about the Mishnah, not a baraita. The baraita is quoted only from line 45.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "why the baraita speaks of an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אמתניתין פריך דאמר נשבע אין"
+   },
+   "problem": "The words \"and swore\" are the Mishnah's, as Rashi says. The baraita in this topic mentions no oath, and the topic's own coreTension says so.",
+   "fix": "Does Rabbi Tarfon's view explain why the Mishnah speaks of an oath?"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-103b-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "Rabbi Tarfon says: He places the stolen item between them and withdraws, and Rabbi Akiva says: He has no remedy",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-103b-l28",
+    "quote": "מניח דמי גזילה ביניהם"
+   },
+   "problem": "The Hebrew has \"the money of the robbery\", its value, and the bold English gives \"the stolen item\".",
+   "fix": "He places the value of the stolen item between them and withdraws"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-103b-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss differs from Rashi",
+   "quote": "This ordinance would apply here as well, as the expense required to pay all five claimants is greater than the principal.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-103b-l19",
+    "quote": "עבוד רבנן תקנתא"
+   },
+   "problem": "The gloss gives the cost of paying five as the reason the ordinance applies. Rashi (entries 18 and 19) gives another reason: it is an ordinance for those who repent, and since he is in doubt placing the item is enough.",
+   "fix": "This ordinance for those who repent would apply here as well, since he is in doubt whom he robbed.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 550,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The shown English of l06 and l42 calls the quoted dispute a mishna in Yevamot although the Hebrew introduces it with דתניא; the packet alone cannot settle which it is.",
+  "The Tosefta and Yevamot references in the shown English were not looked up, since no outside source may be opened.",
+  "The Hebrew letters were not compared with a printed page."
+ ]
+}

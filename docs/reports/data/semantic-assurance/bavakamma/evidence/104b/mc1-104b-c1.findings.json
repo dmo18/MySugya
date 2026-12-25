@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-104b-c1",
+ "daf": "104b",
+ "pageReading": "Lines 1-3: continuing Rav Yehuda in the name of Shmuel, money is not sent on a dyoknei even if witnesses are signed on it; Rabbi Yochanan says that with witnesses it is sent. Lines 3-14: the remedy according to Shmuel. Rabbi Abba was owed money by Rav Yosef bar Chama and asked Rav Safra to bring it. Rava, Rav Yosef's son, first asks for a receipt from Rabbi Abba, then says that it is nothing since Rabbi Abba may die and the money fall to orphans; the remedy is a transfer to Rav Safra along with land, and Rav Safra writes the receipt. Lines 14-17: so Rav Pappa transferred 12,000 zuz in Bei Chozai to Rav Shmuel bar Abba along with his threshold and went out to Tavakh to meet him. Lines 17-26: from the Mishnah (twice) and a baraita, the fifth is money and heirs pay it, but not the guilt offering. Lines 26-30: contradiction from a baraita (Torat Kohanim) that exempts the heir from the fifth whoever swore, since he did not rob or withhold. Lines 30-31: Rav Nachman: here he admitted, here he did not. Lines 31-38: objection, then the principal should not be paid either, yet the baraita implies and then teaches that it is paid. Lines 38-42: Rav Huna and his son Rabbah on yesh talmud or yishtalmu; Rav Huna derives it from extra words of the verses. Lines 42-43: rather, the father did not admit and the son did. Lines 43-46: then let the son owe a fifth for his own oath; the item no longer exists; then no principal either; there is land. Lines 46-47: that is an oral loan, not collected from heirs or buyers (Rashi does not read this). Lines 47-48: the reply opens and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "owed money by Rav Shmuel bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "זוזי בדרב יוסף בר חמא"
+   },
+   "problem": "Rabbi Abba's debtor is Rav Yosef bar Chama, not Rav Shmuel bar Abba. The same field later calls Rava \"Rav Yosef's son\", so the screen also contradicts itself.",
+   "fix": "owed money by Rav Yosef bar Chama"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rava son of Rav Shmuel bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     7
+    ],
+    "quote": "יוסף בר חמא"
+   },
+   "problem": "The speaker is Rava, the son of the debtor Rav Yosef bar Chama (\"Rava his son said to him\"). Rav Shmuel bar Abba is Rav Pappa's agent in the other story.",
+   "fix": "Rava son of Rav Yosef bar Chama"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "to Rav Yosef bar Chama along with the threshold of his house",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אקנינהו ניהליה לרב שמואל בר אבא"
+   },
+   "problem": "Rav Pappa transferred the money to Rav Shmuel bar Abba, not to Rav Yosef bar Chama. The next sentence of the step (\"When Rav Yosef bar Chama came\") has the same error.",
+   "fix": "to Rav Shmuel bar Abba along with the threshold of his house; and in the step: When Rav Shmuel bar Abba came"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three receipts in the story.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "ותא את כתוב לן התקבלתי"
+   },
+   "problem": "The story has two receipts: the one Rabbi Abba would write and the one Rav Safra writes. The field itself lists only two and the visual item says \"Two receipts\".",
+   "fix": "There are two receipts in the story."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ורמינהו עדיין אני אומר"
+   },
+   "problem": "The topic ends with an open contradiction between two baraitot, and its resolution says so. No halachic ruling is stated on these lines, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "from the extra words of the Mishnahs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "ומריבויא דקראי"
+   },
+   "problem": "Rav Huna derives it from the extra words of the verses (dikra'ei), not of Mishnahs. Step 6 and Rashi 36 to 39 also say verses.",
+   "fix": "from the extra words of the verses"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he became exempt for the fifth and the heirs pay it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שנשבע ונתחייב לו חומשא"
+   },
+   "problem": "Rashi says that the father became liable for the fifth, which is why the heirs pay it. The text says the opposite.",
+   "fix": "he became liable for the fifth and the heirs pay it"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ועוד תניא ועדיין אני אומר"
+   },
+   "problem": "The words of this step are a baraita that the Gemara cites (\"and further it is taught\"). Rav Huna appears only on lines 38 to 42, in the next steps.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אמרי בשעמד"
+   },
+   "problem": "Nothing on the page speaks of later practice. The topic ends with an open question and a sentence that is cut off.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "\"His father did admit and his son admitted\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "לא הודה אביו והודה בנו"
+   },
+   "problem": "The negative is dropped. Rashi quotes that his father did not admit and his son admitted.",
+   "fix": "\"His father did not admit and his son admitted\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "for it does not rest on him to pay",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "קרן משלם אבל חומש לא דמעטיה"
+   },
+   "problem": "This English belongs to Rashi line 45. Line 40 says that he pays the principal but not the fifth, for the verse excluded him.",
+   "fix": "he pays the principal but not the fifth, for the verse excluded him"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "he pays the principal but not the fifth, for the verse excluded him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "קיימת דלאו עליה רמיא לשלומי"
+   },
+   "problem": "This English belongs to Rashi line 40. Line 45 ends the quoted words (the stolen item does not exist) and explains that it does not rest on him to pay.",
+   "fix": "exist\" - for it does not rest on him to pay,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "And let him be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ונחייב חומש אשבועתא דידיה"
+   },
+   "problem": "The quoted words mean \"let him be liable\" to a fifth for his own oath. \"Exempt\" reverses the Gemara's question.",
+   "fix": "\"And let him be liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 550,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Passages cited from outside the page (Kiddushin 26a, Bava Kamma 111b, Torat Kohanim) were not looked up",
+  "What follows on 105a was not used beyond the packet's context lines"
+ ]
+}

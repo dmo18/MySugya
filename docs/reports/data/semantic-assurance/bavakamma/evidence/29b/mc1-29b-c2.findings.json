@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-29b-c2",
+ "daf": "29b",
+ "pageReading": "Lines 1-10: Rabbi Yochanan says the dispute is after the fall. The Gemara asks about the time of the fall: not all exempt (his later words imply Rabbi Meir holds him liable), not all liable (they imply the Rabbis exempt); rather he teaches that the Rabbis exempt giving up hazards only here, where it was an accident, but in general hold him liable. Lines 10-22: Rabbi Yochanan and Rabbi Elazar dispute giving up ownership of hazards; the Gemara says all agree about Rabbi Meir and they differ about the Rabbis; it concludes Rabbi Elazar said liable from his statement in the name of Rabbi Yishmael (pit in public domain, chametz from six hours). Lines 22-43: objection from Rabbi Elazar on turning over dung; Rav Adda bar Ahava: he returned it; Ravina's parable; Mar Zutra rejects; Rav Ashi: less than three handbreadths; why not above three; Rava: turned over, not lifted, means below three. Lines 43-54: so Rabbi Yochanan said exempt; objection from thorns and fence Mishnah, answered with Rav Acha son of Rav Ika; objection from the unattributed Mishnah rule, so Rabbi Yochanan said liable; then whether Rabbi Elazar said exempt, cut off at his next statement; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Yochanan is the one who said liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "תסתיים דר\"א הוא דאמר חייב"
+   },
+   "problem": "The Gemara concludes that Rabbi Elazar, not Rabbi Yochanan, is the one who said liable, and the statement in the name of Rabbi Yishmael that proves it is Rabbi Elazar's.",
+   "fix": "Rabbi Elazar is the one who said liable."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דאמר רבי אלעזר משום רבי ישמעאל"
+   },
+   "problem": "The statement about the pit and chametz is said by Rabbi Elazar in the name of Rabbi Yishmael, not by Rabbi Yochanan, and it shows that Rabbi Elazar said liable.",
+   "fix": "Replace Rabbi Yochanan with Rabbi Elazar in the speaker, the text, the takeaway and the learning blocker."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan and Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ומאן דמחייב אמר לך"
+   },
+   "problem": "This step is the Gemara's own explanation of what the one who says liable could answer; neither amora says these words, and certainly not both.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "כשהפכה לפחות משלשה"
+   },
+   "problem": "The measure on the page is three handbreadths (less than three, above three), not four.",
+   "fix": "Change four to three in every listed field."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line: a ruling the write-up derives itself",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אלא אמר רב אשי כשהפכה לפחות משלשה"
+   },
+   "problem": "Nothing on the page states that the halacha follows Rav Ashi's explanation; it is one amora's reading of Rabbi Elazar, and the topic states no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "ר\"א אמר פטור והאמר ר\"א"
+   },
+   "problem": "The page says nothing about later practice; it ends in the middle of a question about Rabbi Elazar.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that this is about a fence of thorns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "לא שנו אלא במפריח אבל במצמצם פטור"
+   },
+   "problem": "The Gemara's words do not say this is about a fence of thorns, nor mention tips in the public domain; that explanation is Rashi's (Rashi 59 to 61).",
+   "fix": "Rashi explains that this is about a fence of thorns: in the first case the tips of the thorns are in the public domain, and in the second he keeps them inside his own."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not say what its line says",
+   "quote": "and had it been in its first place this one would not have stumbled",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שתחילתו ע\"י נפילה אבל"
+   },
+   "problem": "This line says that it is where it began through a fall, but through (throwing); the English belongs to Rashi line 29.",
+   "fix": "is where its beginning was through a fall; but [when it came] through"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not say what its line says",
+   "quote": "where its beginning was through a fall; but [when it came] through",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ואם היה במקומו הראשון לא נתקל"
+   },
+   "problem": "This line says that had it been in its first place he would not have stumbled; the English belongs to Rashi line 7.",
+   "fix": "there, and had it been in its first place this one would not have stumbled"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "at the time of the fall they do disagree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "דבשעת נפילה לא פליגי"
+   },
+   "problem": "Rashi says not to infer that at the time of the fall they do not disagree; the English drops the not.",
+   "fix": "Yochanan that at the time of the fall they do not disagree. \"According to"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi 50 prints a word that reads as striking where Bava Metzia 118a concerns looking at an ownerless thing; the Hebrew spelling against the print could not be checked from the packet.",
+  "The Mishnah locations cited in the shown English (30a, 50b) and the later statement at 31a were not looked up outside the packet.",
+  "The previous amud background was checked only against the context lines given."
+ ]
+}

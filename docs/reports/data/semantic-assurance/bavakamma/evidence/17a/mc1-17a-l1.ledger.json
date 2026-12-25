@@ -1,0 +1,7485 @@
+{
+ "module": "bavakamma",
+ "daf": "17a",
+ "candidateFingerprint": "a1abe82acf6d9f38ac98db4ed7882090f300067c1dff786c8c9661c38fc69148",
+ "topics": [
+  {
+   "sugyaId": "bavakamma-017a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 16
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "16b",
+    "startVilnaLine": 53,
+    "endVilnaLine": 55,
+    "justification": "The amud opens with the second half of the dispute about the yeshiva at Hezekiah's grave, begun at the foot of 16b."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared every authored field with the Hebrew; no leftover wrong reading found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked each speaker label against the names on the lines."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, summary and quizzes."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared takeaway, resolution, aha and memory anchor with the flow."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and bottom line against what the lines decide."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked fields against next amud first lines; none of the Gemara discussion there is stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim was matched to Gemara or Rashi words on this page, or to 16b in the background item."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read both or all quiz questions and answers against the lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked the bottom line field of the topic against the lines."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and the topic overview against the lines."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read each learning field against the lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and correction."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The topic has no related sugya descriptions."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read the visual element items against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each source note against its cited line."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked every source line against the topic's line range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "With bared shoulders. Rashi: they tore their clothes until their shoulders could be seen.",
+     "claims": [
+      {
+       "claim": "with bared shoulders",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שיצאו לפניו שלשים וששה אלף חלוצי כתף"
+       }
+      },
+      {
+       "claim": "Rashi: tore clothes until shoulders seen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שקרעו בגדיהם עד שנראו"
+       }
+      },
+      {
+       "claim": "shoulders were seen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "כתפיהם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "חלוצי כתף",
+     "claims": [
+      {
+       "claim": "term on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "חלוצי כתף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "chalutzei chatef",
+     "claims": [
+      {
+       "claim": "transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "חלוצי כתף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A canopy, linked here to Joseph.",
+     "claims": [
+      {
+       "claim": "canopy linked to Joseph",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה כיוסף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "כילה",
+     "claims": [
+      {
+       "claim": "term on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "kilah",
+     "claims": [
+      {
+       "claim": "transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Literally, forewarned. The feminine form of mu'ad.",
+     "claims": [
+      {
+       "claim": "forewarned, said of the foot (feminine)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיצד  הרגל מועדת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "מועדת",
+     "claims": [
+      {
+       "claim": "term on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "הרגל מועדת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "mu'edet",
+     "claims": [
+      {
+       "claim": "transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "הרגל מועדת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Pebbles, here pebbles that fly from under an animal's feet and break vessels.",
+     "claims": [
+      {
+       "claim": "pebbles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "או שהיו צרורות"
+       }
+      },
+      {
+       "claim": "fly from under feet and break vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מנתזין מתחת רגליה ושברה את הכלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "צרורות",
+     "claims": [
+      {
+       "claim": "term on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "או שהיו צרורות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "tzerorot",
+     "claims": [
+      {
+       "claim": "transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "או שהיו צרורות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Something tied to a chicken's leg. Rashi: anything tied to its leg is called this.",
+     "claims": [
+      {
+       "claim": "tied to chicken's leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ברגליו או שהיה מהדס ומשבר את הכלים"
+       }
+      },
+      {
+       "claim": "Rashi: anything tied to the leg",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "כל דבר הנקשר ברגל התרנגול"
+       }
+      },
+      {
+       "claim": "is called delil",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "קרי דליל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "דליל",
+     "claims": [
+      {
+       "claim": "term on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "היה דליל קשור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "delil",
+     "claims": [
+      {
+       "claim": "transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "היה דליל קשור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Hopping.",
+     "claims": [
+      {
+       "claim": "hopping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "שהיה מהדס"
+       }
+      },
+      {
+       "claim": "Rashi glosses as dancing about",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "מהדס. מרקד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "מהדס",
+     "claims": [
+      {
+       "claim": "term on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "שהיה מהדס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "mehades",
+     "claims": [
+      {
+       "claim": "transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "שהיה מהדס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with one opinion that says seven, which Rashi explains as seven days, or, in another version, thirty. A baraita then discusses the honor done to King Hezekiah at his death: Rabbi Yehuda speaks of 36,000 people with bared shoulders, and Rabbi Nechemya of a Torah scroll laid on his bier with the words \"this one fulfilled what is written in this\". The Gemara asks how this differs from what is done nowadays, and Rabbi Yochanan says that \"fulfilled\" is said but \"taught\" is not. Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai, then teaches from a verse that whoever engages in Torah and in acts of kindness merits the portion of two tribes, Joseph and Issachar. The first chapter ends there, and the second begins with a Mishnah about damage done by the feet of animals. It tells apart things broken by ordinary walking from cases in which half the damage is paid, such as kicking or pebbles flying from under the feet. It ends with the same distinction for chickens.",
+     "claims": [
+      {
+       "claim": "opens with seven, or thirty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וחד אמר שבעה"
+       }
+      },
+      {
+       "claim": "thirty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ואמרי לה שלשים"
+       }
+      },
+      {
+       "claim": "Rashi: days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וחד אמר שבעה. ימים"
+       }
+      },
+      {
+       "claim": "baraita on honor of Hezekiah at death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וכבוד עשו לו במותו זה חזקיה מלך יהודה"
+       }
+      },
+      {
+       "claim": "Yehuda: 36,000 bared shoulders",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שיצאו לפניו שלשים וששה אלף חלוצי כתף"
+       }
+      },
+      {
+       "claim": "Nechemya: scroll on bier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא שהניחו ס\"ת על מטתו"
+       }
+      },
+      {
+       "claim": "'this one fulfilled'",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ואמרו קיים זה מה שכתוב בזה"
+       }
+      },
+      {
+       "claim": "Gemara asks about nowadays",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נמי עבדינן הכי"
+       }
+      },
+      {
+       "claim": "Yochanan: fulfilled said, taught not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      },
+      {
+       "claim": "Yochanan in name of RShbY",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן משום ר\"ש בן יוחאי"
+       }
+      },
+      {
+       "claim": "Torah and kindness merit two tribes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "חסדים זוכה לנחלת שני שבטים"
+       }
+      },
+      {
+       "claim": "Joseph",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה כיוסף"
+       }
+      },
+      {
+       "claim": "Issachar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וזוכה לנחלת יששכר"
+       }
+      },
+      {
+       "claim": "chapter ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הדרן עלך ארבעה אבות"
+       }
+      },
+      {
+       "claim": "Mishnah on damage by feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיצד  הרגל מועדת"
+       }
+      },
+      {
+       "claim": "ordinary walking breaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לשבר בדרך הלוכה"
+       }
+      },
+      {
+       "claim": "kicking or pebbles pay half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      },
+      {
+       "claim": "same distinction for chickens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התרנגולין מועדין להלך כדרכן ולשבר"
+       }
+      },
+      {
+       "claim": "chickens half for tied or hopping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].label",
+     "class": "SEMANTIC",
+     "value": "Seven or thirty",
+     "claims": [
+      {
+       "claim": "seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וחד אמר שבעה"
+       }
+      },
+      {
+       "claim": "thirty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ואמרי לה שלשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Seven, and some say thirty",
+     "claims": [
+      {
+       "claim": "seven, and some say thirty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שבעה ואמרי לה שלשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "One of two opinions (continued from 16b)",
+     "claims": [
+      {
+       "claim": "one of two opinions, continuing 16b",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "חד אמר שלשה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the other says seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וחד אמר שבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].text",
+     "class": "SEMANTIC",
+     "value": "One said seven, and some say that he said thirty. Rashi explains that seven means days.",
+     "claims": [
+      {
+       "claim": "one said seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וחד אמר שבעה"
+       }
+      },
+      {
+       "claim": "some say thirty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ואמרי לה שלשים"
+       }
+      },
+      {
+       "claim": "Rashi: days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וחד אמר שבעה. ימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 gives the two versions of the other disputant's number, completing the dispute opened on 16b."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].label",
+     "class": "SEMANTIC",
+     "value": "36,000 with bared shoulders",
+     "claims": [
+      {
+       "claim": "36,000 bared shoulders",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שיצאו לפניו שלשים וששה אלף חלוצי כתף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The verse, about Hezekiah",
+     "claims": [
+      {
+       "claim": "verse about Hezekiah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וכבוד עשו לו במותו זה חזקיה מלך יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "36,000 with bared shoulders",
+     "claims": [
+      {
+       "claim": "36,000",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שיצאו לפניו שלשים וששה אלף חלוצי כתף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "The words of Rabbi Yehuda",
+     "claims": [
+      {
+       "claim": "words of Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דברי ר' יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda, in a baraita",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דברי ר' יהודה"
+       }
+      },
+      {
+       "claim": "in a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שלשים ת\"ר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].text",
+     "class": "SEMANTIC",
+     "value": "\"And they did him honor at his death\": this is Hezekiah, king of Judah, before whom 36,000 people with bared shoulders went out. Rashi explains that they tore their clothes until their shoulders could be seen.",
+     "claims": [
+      {
+       "claim": "honor at death is Hezekiah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וכבוד עשו לו במותו זה חזקיה מלך יהודה"
+       }
+      },
+      {
+       "claim": "36,000 went out before him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שיצאו לפניו שלשים וששה אלף חלוצי כתף"
+       }
+      },
+      {
+       "claim": "Rashi: tore clothes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שקרעו בגדיהם עד שנראו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].type",
+     "class": "METADATA",
+     "value": "interpretation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The baraita explains what honor the verse words refer to."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].label",
+     "class": "SEMANTIC",
+     "value": "The same was done before Ahab",
+     "claims": [
+      {
+       "claim": "same before Ahab",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אחאב עשו כן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Nechemya said to him",
+     "claims": [
+      {
+       "claim": "Nechemya said to him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "א\"ל ר' נחמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "They did so before Ahab",
+     "claims": [
+      {
+       "claim": "did so before Ahab",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אחאב עשו כן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Nechemya, in the baraita",
+     "claims": [
+      {
+       "claim": "Rabbi Nechemya",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ר' נחמיה והלא לפני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].text",
+     "class": "SEMANTIC",
+     "value": "He said to him: but did they not do this before Ahab?",
+     "claims": [
+      {
+       "claim": "did they not do so before Ahab",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ר' נחמיה והלא לפני"
+       }
+      },
+      {
+       "claim": "Ahab",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אחאב עשו כן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Nechemya challenges Rabbi Yehuda by saying the same was done for Ahab."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].label",
+     "class": "SEMANTIC",
+     "value": "A Torah scroll on his bier",
+     "claims": [
+      {
+       "claim": "scroll on bier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא שהניחו ס\"ת על מטתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A Torah scroll on his bier",
+     "claims": [
+      {
+       "claim": "scroll on bier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא שהניחו ס\"ת על מטתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"This one fulfilled\"",
+     "claims": [
+      {
+       "claim": "this one fulfilled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ואמרו קיים זה מה שכתוב בזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Nechemya, in the baraita",
+     "claims": [
+      {
+       "claim": "Nechemya continues",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ר' נחמיה והלא לפני"
+       }
+      },
+      {
+       "claim": "rather",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא שהניחו ס\"ת על מטתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].text",
+     "class": "SEMANTIC",
+     "value": "Rather, they laid a Torah scroll on his bier and said: this one fulfilled what is written in this.",
+     "claims": [
+      {
+       "claim": "rather, scroll on bier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא שהניחו ס\"ת על מטתו"
+       }
+      },
+      {
+       "claim": "said fulfilled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ואמרו קיים זה מה שכתוב בזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Nechemya offers a different honor, introduced by 'rather'."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Nowadays we do this too",
+     "claims": [
+      {
+       "claim": "nowadays we do this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נמי עבדינן הכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Nowadays",
+     "claims": [
+      {
+       "claim": "nowadays",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "והאידנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "We do this too",
+     "claims": [
+      {
+       "claim": "we do this too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נמי עבדינן הכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נמי עבדינן הכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].text",
+     "class": "SEMANTIC",
+     "value": "But nowadays too we do this!",
+     "claims": [
+      {
+       "claim": "nowadays too we do this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נמי עבדינן הכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara asks that nowadays too this is done."
+    },
+    {
+     "path": "argumentFlow[s01-step-06].label",
+     "class": "SEMANTIC",
+     "value": "Taken out, but not laid down",
+     "claims": [
+      {
+       "claim": "taken out, not laid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אפוקי מפקינן אנוחי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "We take it out",
+     "claims": [
+      {
+       "claim": "take it out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אפוקי מפקינן אנוחי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "We do not lay it down",
+     "claims": [
+      {
+       "claim": "do not lay it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מנחינן ואיבעית אימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אפוקי מפקינן אנוחי לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].text",
+     "class": "SEMANTIC",
+     "value": "We take a Torah scroll out, but we do not lay it down. Rashi explains that it is taken out before a great man, and is not laid on his bier.",
+     "claims": [
+      {
+       "claim": "take out, not lay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אפוקי מפקינן אנוחי לא"
+       }
+      },
+      {
+       "claim": "Rashi: before a great man",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תורה קמי גברא רבה"
+       }
+      },
+      {
+       "claim": "not laid on bier",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "מטתו לא מנחינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words about taking out but not laying down answer that question."
+    },
+    {
+     "path": "argumentFlow[s01-step-07].label",
+     "class": "SEMANTIC",
+     "value": "Laid down, but \"fulfilled\" is not said",
+     "claims": [
+      {
+       "claim": "laid but fulfilled not said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אנוחי נמי מנחינן"
+       }
+      },
+      {
+       "claim": "not said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "קיים לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "We also lay it down",
+     "claims": [
+      {
+       "claim": "also lay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אנוחי נמי מנחינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "We do not say \"fulfilled\"",
+     "claims": [
+      {
+       "claim": "not say fulfilled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "קיים לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous alternative",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מנחינן ואיבעית אימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].text",
+     "class": "SEMANTIC",
+     "value": "If you wish, say that we also lay it down, but we do not say \"fulfilled\".",
+     "claims": [
+      {
+       "claim": "also lay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אנוחי נמי מנחינן"
+       }
+      },
+      {
+       "claim": "not say fulfilled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "קיים לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Introduced by 'and if you wish', it is a second answer."
+    },
+    {
+     "path": "argumentFlow[s01-step-08].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan waits before he answers",
+     "claims": [
+      {
+       "claim": "Yochanan waits to answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פשיט לן עד דמשי ידיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Going with Rabbi Yochanan to ask",
+     "claims": [
+      {
+       "claim": "going to ask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אזילנא בהדיה דר' יוחנן למשאל שמעתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-08].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Not until he washed his hands",
+     "claims": [
+      {
+       "claim": "not until washed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פשיט לן עד דמשי ידיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-08].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Tefillin, and the blessing",
+     "claims": [
+      {
+       "claim": "tefillin and blessing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ומנח תפילין ומברך והדר אמר לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbah bar bar Chana",
+     "claims": [
+      {
+       "claim": "Rabbah bar bar Chana",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רבה בר בר חנה הוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-08].text",
+     "class": "SEMANTIC",
+     "value": "I was going with Rabbi Yochanan to ask about a teaching. When he went into the lavatory and I wanted to ask him something, he did not answer us until he had washed his hands, put on tefillin and said the blessing. Then he spoke to us.",
+     "claims": [
+      {
+       "claim": "going with Yochanan to ask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אזילנא בהדיה דר' יוחנן למשאל שמעתא"
+       }
+      },
+      {
+       "claim": "lavatory, wanted to ask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "כי הוה עייל לבית הכסא והוה בעינא"
+       }
+      },
+      {
+       "claim": "did not answer until washed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "לא פשיט לן עד דמשי ידיה"
+       }
+      },
+      {
+       "claim": "tefillin, blessing, then spoke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ומנח תפילין ומברך והדר אמר לן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-08].type",
+     "class": "METADATA",
+     "value": "narrative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbah bar bar Chana tells a story of what happened with Rabbi Yochanan."
+    },
+    {
+     "path": "argumentFlow[s01-step-09].label",
+     "class": "SEMANTIC",
+     "value": "\"Fulfilled\", but not \"taught\"",
+     "claims": [
+      {
+       "claim": "fulfilled but not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"Fulfilled\", but not \"taught\"",
+     "claims": [
+      {
+       "claim": "fulfilled not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan, reported by Rabbah bar bar Chana",
+     "claims": [
+      {
+       "claim": "Yochanan's words reported",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ומנח תפילין ומברך והדר אמר לן"
+       }
+      },
+      {
+       "claim": "by Rabbah bar bar Chana",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר רבה בר בר חנה הוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-09].text",
+     "class": "SEMANTIC",
+     "value": "We even say \"fulfilled\", but we do not say \"taught\". Rashi explains that \"taught\" was said of Hezekiah, and it is not said nowadays because of his honor, since \"taught\" is greater than \"fulfilled\".",
+     "claims": [
+      {
+       "claim": "even fulfilled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אמר לן אפילו"
+       }
+      },
+      {
+       "claim": "not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      },
+      {
+       "claim": "Rashi: taught said of Hezekiah, not now for his honor",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמרו לחזקיה והאידנא לא משום"
+       }
+      },
+      {
+       "claim": "taught greater than fulfilled",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כבודו דחזקיה דלימד עדיף מקיים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-09].type",
+     "class": "METADATA",
+     "value": "position",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Yochanan states which praise is said and which is not."
+    },
+    {
+     "path": "argumentFlow[s01-step-10].label",
+     "class": "SEMANTIC",
+     "value": "Study leads to action",
+     "claims": [
+      {
+       "claim": "study leads to action",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "גדול למוד תורה שהלמוד מביא לידי"
+       }
+      },
+      {
+       "claim": "action",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מעשה ל\"ק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-10].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The Master said",
+     "claims": [
+      {
+       "claim": "the Master said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "והאמר מר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-10].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Study is great: it leads to action",
+     "claims": [
+      {
+       "claim": "study great, leads to action",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "גדול למוד תורה שהלמוד מביא לידי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-10].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "והאמר מר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-10].text",
+     "class": "SEMANTIC",
+     "value": "But the Master said: Torah study is great, because study leads to action! Rashi explains that this shows that action is greater.",
+     "claims": [
+      {
+       "claim": "Master said study great",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "גדול למוד תורה שהלמוד מביא לידי"
+       }
+      },
+      {
+       "claim": "leads to action",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מעשה ל\"ק"
+       }
+      },
+      {
+       "claim": "Rashi: action greater",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "מביא לידי מעשה. אלמא מעשה"
+       }
+      },
+      {
+       "claim": "greater",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "עדיף: למיגמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-10].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara challenges with the Master's statement that study leads to action."
+    },
+    {
+     "path": "argumentFlow[s01-step-11].label",
+     "class": "SEMANTIC",
+     "value": "Learning and teaching",
+     "claims": [
+      {
+       "claim": "learning and teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הא למיגמר הא לאגמורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-11].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "To learn, and to teach",
+     "claims": [
+      {
+       "claim": "to learn and to teach",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הא למיגמר הא לאגמורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-11].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous resolution",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הא למיגמר הא לאגמורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-11].text",
+     "class": "SEMANTIC",
+     "value": "It is not difficult: this is about learning, and that is about teaching. Rashi explains that action is greater than learning for oneself, but teaching others is greater than action.",
+     "claims": [
+      {
+       "claim": "not difficult: learning vs teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הא למיגמר הא לאגמורי"
+       }
+      },
+      {
+       "claim": "Rashi: for himself action greater",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לעצמו מעשה עדיף"
+       }
+      },
+      {
+       "claim": "teaching others greater",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אבל לאגמורי לאחריני עדיף ממעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-11].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The answer separates learning from teaching."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The passage has two answers, a story and an objection with a distinction, which suits an intermediate level."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "What honor was done for King Hezekiah that is not done for others?",
+     "claims": [
+      {
+       "claim": "honor done to Hezekiah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וכבוד עשו לו במותו זה חזקיה מלך יהודה"
+       }
+      },
+      {
+       "claim": "not done for others",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The honor done to King Hezekiah at his death",
+     "claims": [
+      {
+       "claim": "honor to Hezekiah at death",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וכבוד עשו לו במותו זה חזקיה מלך יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens with one opinion that says seven, or, in another version, thirty. Rashi explains that seven means days. A baraita explains \"and they did him honor at his death\" about Hezekiah, king of Judah. Rabbi Yehuda says that 36,000 people with bared shoulders went out before him. Rabbi Nechemya objects that the same was done before Ahab, and says instead that they laid a Torah scroll on his bier and said, \"This one fulfilled what is written in this.\" The Gemara asks what is special about this, since it is done nowadays too, and gives two answers. Rabbah bar bar Chana then reports from Rabbi Yochanan that nowadays even \"fulfilled\" is said, but \"taught\" is not. The Gemara asks how this fits with the saying that study is great because it leads to action, and answers by separating learning from teaching.",
+     "claims": [
+      {
+       "claim": "seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וחד אמר שבעה"
+       }
+      },
+      {
+       "claim": "thirty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ואמרי לה שלשים"
+       }
+      },
+      {
+       "claim": "Rashi: days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "וחד אמר שבעה. ימים"
+       }
+      },
+      {
+       "claim": "baraita on the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וכבוד עשו לו במותו זה חזקיה מלך יהודה"
+       }
+      },
+      {
+       "claim": "Yehuda 36,000",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שיצאו לפניו שלשים וששה אלף חלוצי כתף"
+       }
+      },
+      {
+       "claim": "Nechemya: before Ahab",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אחאב עשו כן"
+       }
+      },
+      {
+       "claim": "scroll and saying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא שהניחו ס\"ת על מטתו"
+       }
+      },
+      {
+       "claim": "fulfilled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ואמרו קיים זה מה שכתוב בזה"
+       }
+      },
+      {
+       "claim": "done nowadays too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נמי עבדינן הכי"
+       }
+      },
+      {
+       "claim": "first answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אפוקי מפקינן אנוחי לא"
+       }
+      },
+      {
+       "claim": "second answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אנוחי נמי מנחינן"
+       }
+      },
+      {
+       "claim": "Rabbah reports from Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "אזילנא בהדיה דר' יוחנן למשאל שמעתא"
+       }
+      },
+      {
+       "claim": "fulfilled said, taught not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      },
+      {
+       "claim": "study leads to action",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "גדול למוד תורה שהלמוד מביא לידי"
+       }
+      },
+      {
+       "claim": "learning vs teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הא למיגמר הא לאגמורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "According to Rabbi Yochanan, \"taught\" is held back while \"fulfilled\" is said. Rashi explains that this is for the honor of Hezekiah, of whom \"taught\" was said, since it is greater than \"fulfilled\".",
+     "claims": [
+      {
+       "claim": "taught held back, fulfilled said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      },
+      {
+       "claim": "Rashi: honor of Hezekiah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כבודו דחזקיה דלימד עדיף מקיים"
+       }
+      },
+      {
+       "claim": "said of Hezekiah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אמרו לחזקיה והאידנא לא משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara looks for the exact detail that is not done nowadays: laying the scroll on the bier, or saying \"fulfilled\", or, according to Rabbi Yochanan, saying \"taught\".",
+     "claims": [
+      {
+       "claim": "laying on bier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אפוקי מפקינן אנוחי לא"
+       }
+      },
+      {
+       "claim": "saying fulfilled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "קיים לא אמרינן"
+       }
+      },
+      {
+       "claim": "per Yochanan taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The honors named for Hezekiah do not seem to be his alone: Rabbi Nechemya says that bared shoulders were also seen before Ahab, and the Gemara says that the Torah scroll is brought nowadays too.",
+     "claims": [
+      {
+       "claim": "Ahab too had it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אחאב עשו כן"
+       }
+      },
+      {
+       "claim": "scroll done nowadays",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "נמי עבדינן הכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What was special about the honor done to Hezekiah at his death?",
+     "claims": [
+      {
+       "claim": "what was special",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וכבוד עשו לו במותו זה חזקיה מלך יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The answer \"this is for learning, that is for teaching\" is very short. Rashi fills it in: the saying that study leads to action is about learning for oneself, and \"taught\" is about teaching others.",
+     "claims": [
+      {
+       "claim": "short answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הא למיגמר הא לאגמורי"
+       }
+      },
+      {
+       "claim": "Rashi: learning for oneself",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לעצמו מעשה עדיף"
+       }
+      },
+      {
+       "claim": "teaching others",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אבל לאגמורי לאחריני עדיף ממעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "\"Fulfilled\" we say; \"taught\" we do not say.",
+     "claims": [
+      {
+       "claim": "fulfilled said, taught not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara gives more than one answer about what is not done nowadays and does not choose between them. On Rabbi Yochanan's words, it explains that the saying about study leading to action is about learning, while \"taught\" is about teaching.",
+     "claims": [
+      {
+       "claim": "first answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אפוקי מפקינן אנוחי לא"
+       }
+      },
+      {
+       "claim": "second answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "קיים לא אמרינן"
+       }
+      },
+      {
+       "claim": "Yochanan's: learning vs teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הא למיגמר הא לאגמורי"
+       }
+      },
+      {
+       "claim": "saying about action",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "גדול למוד תורה שהלמוד מביא לידי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Gemara separates learning from teaching. Rashi explains that action is greater than learning for oneself, but teaching others is greater than action.",
+     "claims": [
+      {
+       "claim": "separates learning and teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הא למיגמר הא לאגמורי"
+       }
+      },
+      {
+       "claim": "Rashi: action greater for oneself",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לעצמו מעשה עדיף"
+       }
+      },
+      {
+       "claim": "teaching greater than action",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אבל לאגמורי לאחריני עדיף ממעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lasting point is the conceptual difference between learning and teaching."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers that the saying is about learning, while \"taught\" is about teaching. Rashi explains that teaching others is greater than action.",
+     "claims": [
+      {
+       "claim": "saying about learning, taught about teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הא למיגמר הא לאגמורי"
+       }
+      },
+      {
+       "claim": "Rashi: teaching greater",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אבל לאגמורי לאחריני עדיף ממעשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Since study is great because it leads to action, \"fulfilled\" must be greater praise than \"taught\".",
+     "claims": [
+      {
+       "claim": "study leads to action",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "גדול למוד תורה שהלמוד מביא לידי"
+       }
+      },
+      {
+       "claim": "taught not said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "This is so in the first answer. In the second answer the scroll is laid down too, but \"fulfilled\" is not said.",
+     "claims": [
+      {
+       "claim": "first answer not laid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אפוקי מפקינן אנוחי לא"
+       }
+      },
+      {
+       "claim": "second: laid, not fulfilled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אנוחי נמי מנחינן"
+       }
+      },
+      {
+       "claim": "fulfilled not said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "קיים לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara's two answers agree that a Torah scroll is not laid down nowadays.",
+     "claims": [
+      {
+       "claim": "first answer not laid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אפוקי מפקינן אנוחי לא"
+       }
+      },
+      {
+       "claim": "second lays",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אנוחי נמי מנחינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud (16b): the words \"and they did him honor at his death\" are read as teaching that they set up a yeshiva at his grave. Rabbi Natan and the Rabbis disagree about this, and one of them said three.",
+     "claims": [
+      {
+       "claim": "verse: they set up yeshiva at his grave",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "מלמד שהושיבו ישיבה על קברו"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "verse words",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         53,
+         53
+        ],
+        "quote": "וכבוד עשו לו במותו"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Natan and Rabbis disagree",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "פליגי בה ר' נתן ורבנן"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "one said three",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         54,
+         54
+        ],
+        "quote": "חד אמר שלשה"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "He says that the same was done before Ahab.",
+     "claims": [
+      {
+       "claim": "same done before Ahab",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אחאב עשו כן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why does Rabbi Nechemya not accept that the 36,000 with bared shoulders were the honor done to Hezekiah?",
+     "claims": [
+      {
+       "claim": "36,000",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שיצאו לפניו שלשים וששה אלף חלוצי כתף"
+       }
+      },
+      {
+       "claim": "Nechemya objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ר' נחמיה והלא לפני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "They did so before Ahab",
+     "claims": [
+      {
+       "claim": "before Ahab",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אחאב עשו כן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "\"Fulfilled\" is said, but \"taught\" is not.",
+     "claims": [
+      {
+       "claim": "fulfilled said, taught not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to Rabbi Yochanan, which of the two words is said nowadays: \"fulfilled\" or \"taught\"?",
+     "claims": [
+      {
+       "claim": "which word nowadays",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"Fulfilled\", but not \"taught\"",
+     "claims": [
+      {
+       "claim": "fulfilled not taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קיים אמרינן לימד לא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A Torah scroll lying on the bier of King Hezekiah",
+     "claims": [
+      {
+       "claim": "scroll on Hezekiah's bier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא שהניחו ס\"ת על מטתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "scene",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A scroll lying on a bier is a physical scene."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "A Torah scroll taken out before a great man, beside a Torah scroll laid on the bier",
+     "claims": [
+      {
+       "claim": "taken out before great man",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תורה קמי גברא רבה"
+       }
+      },
+      {
+       "claim": "laid on bier",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אלא שהניחו ס\"ת על מטתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two uses of a Torah scroll are set against each other."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-017a-s02",
+   "lineRange": {
+    "startVilnaLine": 16,
+    "endVilnaLine": 32
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared every authored field with the Hebrew; no leftover wrong reading found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked each speaker label against the names on the lines."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, summary and quizzes."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared takeaway, resolution, aha and memory anchor with the flow."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and bottom line against what the lines decide."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked fields against next amud first lines; none of the Gemara discussion there is stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim was matched to Gemara or Rashi words on this page, or to 16b in the background item."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read both or all quiz questions and answers against the lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked the bottom line field of the topic against the lines."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and the topic overview against the lines."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read each learning field against the lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and correction."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The topic has no related sugya descriptions."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read the visual element items against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each source note against its cited line."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked every source line against the topic's line range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s02-step-01].label",
+     "class": "SEMANTIC",
+     "value": "What does the verse mean?",
+     "claims": [
+      {
+       "claim": "what does verse mean",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מאי דכתיב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "In the name of Rabbi Shimon ben Yochai",
+     "claims": [
+      {
+       "claim": "in name of RShbY",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן משום ר\"ש בן יוחאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"Happy are you that sow\"",
+     "claims": [
+      {
+       "claim": "happy are you that sow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אשריכם זורעי על כל מים משלחי רגל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai",
+     "claims": [
+      {
+       "claim": "Yochanan from RShbY",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן משום ר\"ש בן יוחאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].text",
+     "class": "SEMANTIC",
+     "value": "What is the meaning of the verse \"Happy are you that sow beside all waters, that send forth the feet of the ox and the donkey\"?",
+     "claims": [
+      {
+       "claim": "meaning of",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מאי דכתיב"
+       }
+      },
+      {
+       "claim": "the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אשריכם זורעי על כל מים משלחי רגל"
+       }
+      },
+      {
+       "claim": "ox and donkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השור והחמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 17 opens with 'what is the meaning of that which is written'."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].label",
+     "class": "SEMANTIC",
+     "value": "The portion of two tribes",
+     "claims": [
+      {
+       "claim": "two tribes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "חסדים זוכה לנחלת שני שבטים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Whoever engages in Torah",
+     "claims": [
+      {
+       "claim": "engages in Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כל העוסק בתורה ובגמילות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The portion of two tribes",
+     "claims": [
+      {
+       "claim": "two tribes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "חסדים זוכה לנחלת שני שבטים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai",
+     "claims": [
+      {
+       "claim": "Yochanan from RShbY",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן משום ר\"ש בן יוחאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].text",
+     "class": "SEMANTIC",
+     "value": "Whoever engages in Torah and in acts of kindness merits the portion of two tribes. Rashi explains the verse: your feet will be sent into the portion of the ox and the donkey, Joseph and Issachar.",
+     "claims": [
+      {
+       "claim": "Torah and kindness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כל העוסק בתורה ובגמילות"
+       }
+      },
+      {
+       "claim": "merit two tribes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "חסדים זוכה לנחלת שני שבטים"
+       }
+      },
+      {
+       "claim": "Rashi: feet sent into portion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רגליכם ישולחו בנחלת השור והחמור"
+       }
+      },
+      {
+       "claim": "Joseph and Issachar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "יוסף ויששכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].type",
+     "class": "METADATA",
+     "value": "interpretation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The sage reads the verse as speaking of one who does Torah and kindness."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].label",
+     "class": "SEMANTIC",
+     "value": "Sowing is charity",
+     "claims": [
+      {
+       "claim": "sowing is charity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ואין זריעה אלא צדקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Sowing is charity",
+     "claims": [
+      {
+       "claim": "sowing charity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ואין זריעה אלא צדקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"Sow for yourselves for charity\"",
+     "claims": [
+      {
+       "claim": "sow for charity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שנאמר זרעו לכם לצדקה וקצרו לפי חסד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai",
+     "claims": [
+      {
+       "claim": "continuing Yochanan's teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן משום ר\"ש בן יוחאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].text",
+     "class": "SEMANTIC",
+     "value": "Sowing means nothing other than charity, as it says: \"Sow for yourselves for charity, and reap according to kindness\".",
+     "claims": [
+      {
+       "claim": "sowing only charity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ואין זריעה אלא צדקה"
+       }
+      },
+      {
+       "claim": "Hosea verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "שנאמר זרעו לכם לצדקה וקצרו לפי חסד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The meaning of sowing is derived from a second verse."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].label",
+     "class": "SEMANTIC",
+     "value": "Water is Torah",
+     "claims": [
+      {
+       "claim": "water is Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין מים אלא תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Water is Torah",
+     "claims": [
+      {
+       "claim": "water is Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין מים אלא תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"Go to water\"",
+     "claims": [
+      {
+       "claim": "go to water",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "צמא לכו למים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai",
+     "claims": [
+      {
+       "claim": "continuing Yochanan's teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן משום ר\"ש בן יוחאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].text",
+     "class": "SEMANTIC",
+     "value": "Water means nothing other than Torah, as it says: \"Ho, all who are thirsty, go to water\".",
+     "claims": [
+      {
+       "claim": "water only Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין מים אלא תורה"
+       }
+      },
+      {
+       "claim": "thirsty go to water",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "צמא לכו למים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The meaning of water is derived from a second verse."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].label",
+     "class": "SEMANTIC",
+     "value": "A canopy like Joseph",
+     "claims": [
+      {
+       "claim": "canopy like Joseph",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה כיוסף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A canopy like Joseph",
+     "claims": [
+      {
+       "claim": "canopy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה כיוסף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"Run over the wall\"",
+     "claims": [
+      {
+       "claim": "over the wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בנות צעדה עלי שור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai",
+     "claims": [
+      {
+       "claim": "Yochanan's first version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן משום ר\"ש בן יוחאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].text",
+     "class": "SEMANTIC",
+     "value": "He merits a canopy like Joseph, as it is written: \"Joseph is a fruitful vine, its branches run over the wall\". Rashi explains that the words about the wall refer to a canopy.",
+     "claims": [
+      {
+       "claim": "canopy like Joseph",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה כיוסף"
+       }
+      },
+      {
+       "claim": "Joseph fruitful vine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "דכתיב בן פורת יוסף"
+       }
+      },
+      {
+       "claim": "branches over wall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "בנות צעדה עלי שור"
+       }
+      },
+      {
+       "claim": "Rashi: canopy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "היינו כילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It explains what the portion of Joseph consists of."
+    },
+    {
+     "path": "argumentFlow[s02-step-06].label",
+     "class": "SEMANTIC",
+     "value": "The portion of Issachar",
+     "claims": [
+      {
+       "claim": "portion of Issachar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וזוכה לנחלת יששכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The portion of Issachar",
+     "claims": [
+      {
+       "claim": "portion of Issachar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וזוכה לנחלת יששכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"Issachar is a large-boned donkey\"",
+     "claims": [
+      {
+       "claim": "large-boned donkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דכתיב יששכר חמור גרם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai",
+     "claims": [
+      {
+       "claim": "Yochanan's first version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן משום ר\"ש בן יוחאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].text",
+     "class": "SEMANTIC",
+     "value": "And he merits the portion of Issachar, as it is written: \"Issachar is a large-boned donkey\". Rashi brings the translation of this verse: rich in possessions.",
+     "claims": [
+      {
+       "claim": "merits portion of Issachar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וזוכה לנחלת יששכר"
+       }
+      },
+      {
+       "claim": "verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דכתיב יששכר חמור גרם"
+       }
+      },
+      {
+       "claim": "Rashi: translation rich in possessions",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "עתיר בניכסין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It explains the portion of Issachar with its verse."
+    },
+    {
+     "path": "argumentFlow[s02-step-07].label",
+     "class": "SEMANTIC",
+     "value": "Enemies fall before him, like Joseph",
+     "claims": [
+      {
+       "claim": "enemies fall like Joseph",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אויביו נופלין לפניו כיוסף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "His enemies fall before him",
+     "claims": [
+      {
+       "claim": "enemies fall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אויביו נופלין לפניו כיוסף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-07].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"He shall gore nations\"",
+     "claims": [
+      {
+       "claim": "gore nations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "עמים ינגח יחדו אפסי ארץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Some say",
+     "claims": [
+      {
+       "claim": "some say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אית דאמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-07].text",
+     "class": "SEMANTIC",
+     "value": "His enemies fall before him like Joseph, as it is written: \"With them he shall gore nations together, the ends of the earth\".",
+     "claims": [
+      {
+       "claim": "enemies fall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אויביו נופלין לפניו כיוסף"
+       }
+      },
+      {
+       "claim": "gore verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "עמים ינגח יחדו אפסי ארץ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-07].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "'Some say' introduces a different reading of the Joseph reward."
+    },
+    {
+     "path": "argumentFlow[s02-step-08].label",
+     "class": "SEMANTIC",
+     "value": "Understanding like Issachar",
+     "claims": [
+      {
+       "claim": "understanding like Issachar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וזוכה לבינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "He merits understanding",
+     "claims": [
+      {
+       "claim": "merits understanding",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וזוכה לבינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-08].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"And of the children of Issachar\"",
+     "claims": [
+      {
+       "claim": "children of Issachar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "כיששכר דכתיב ומבני יששכר יודעי בינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Some say",
+     "claims": [
+      {
+       "claim": "some say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אית דאמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-08].text",
+     "class": "SEMANTIC",
+     "value": "And he merits understanding like Issachar, as it is written: \"And of the children of Issachar, those who had understanding of the times, to know what Israel should do\".",
+     "claims": [
+      {
+       "claim": "understanding",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וזוכה לבינה"
+       }
+      },
+      {
+       "claim": "sons of Issachar verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "כיששכר דכתיב ומבני יששכר יודעי בינה"
+       }
+      },
+      {
+       "claim": "what Israel should do",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לעתים לדעת מה יעשה ישראל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-08].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It is the second half of the 'some say' alternative, about Issachar."
+    },
+    {
+     "path": "argumentFlow[s02-step-09].label",
+     "class": "SEMANTIC",
+     "value": "The end of the chapter",
+     "claims": [
+      {
+       "claim": "chapter end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הדרן עלך ארבעה אבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The closing line (Hadran)",
+     "claims": [
+      {
+       "claim": "hadran",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הדרן עלך ארבעה אבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Closing line of the chapter",
+     "claims": [
+      {
+       "claim": "closing line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הדרן עלך ארבעה אבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-09].text",
+     "class": "SEMANTIC",
+     "value": "We will return to you, chapter \"Arba'ah Avot\" (four categories).",
+     "claims": [
+      {
+       "claim": "we will return to you, Arba'ah Avot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הדרן עלך ארבעה אבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-09].type",
+     "class": "METADATA",
+     "value": "transition",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The closing formula marks the move from the first chapter to the second."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A short aggadic reading of one verse with no legal argument suits an intro level."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How does a verse about sowing, water, an ox and a donkey speak of Torah and kindness?",
+     "claims": [
+      {
+       "claim": "sowing water ox donkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אשריכם זורעי על כל מים משלחי רגל"
+       }
+      },
+      {
+       "claim": "ox and donkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השור והחמור"
+       }
+      },
+      {
+       "claim": "Torah and kindness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כל העוסק בתורה ובגמילות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Torah and acts of kindness: the portion of two tribes",
+     "claims": [
+      {
+       "claim": "Torah and kindness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כל העוסק בתורה ובגמילות"
+       }
+      },
+      {
+       "claim": "two tribes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "חסדים זוכה לנחלת שני שבטים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai, explains the verse \"Happy are you that sow beside all waters, that send forth the feet of the ox and the donkey\". Whoever engages in Torah and in acts of kindness merits the portion of two tribes. Sowing means charity and water means Torah, each shown from another verse. The two tribes are Joseph and Issachar: he merits a canopy like Joseph, and he merits the portion of Issachar. Some say it differently: his enemies fall before him like Joseph, and he merits understanding like Issachar. The closing line of the first chapter follows.",
+     "claims": [
+      {
+       "claim": "Yochanan from RShbY",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן משום ר\"ש בן יוחאי"
+       }
+      },
+      {
+       "claim": "the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אשריכם זורעי על כל מים משלחי רגל"
+       }
+      },
+      {
+       "claim": "merit two tribes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "חסדים זוכה לנחלת שני שבטים"
+       }
+      },
+      {
+       "claim": "sowing charity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ואין זריעה אלא צדקה"
+       }
+      },
+      {
+       "claim": "water Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין מים אלא תורה"
+       }
+      },
+      {
+       "claim": "Joseph canopy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה כיוסף"
+       }
+      },
+      {
+       "claim": "portion of Issachar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וזוכה לנחלת יששכר"
+       }
+      },
+      {
+       "claim": "some say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אית דאמרי"
+       }
+      },
+      {
+       "claim": "enemies fall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אויביו נופלין לפניו כיוסף"
+       }
+      },
+      {
+       "claim": "understanding",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וזוכה לבינה"
+       }
+      },
+      {
+       "claim": "closing line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "הדרן עלך ארבעה אבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The two activities and the two tribes are both found in one verse: sowing and water stand for charity and Torah, and, as Rashi explains, the ox and the donkey stand for Joseph and Issachar.",
+     "claims": [
+      {
+       "claim": "sowing is charity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ואין זריעה אלא צדקה"
+       }
+      },
+      {
+       "claim": "water is Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין מים אלא תורה"
+       }
+      },
+      {
+       "claim": "Rashi: Joseph and Issachar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "יוסף ויששכר"
+       }
+      },
+      {
+       "claim": "ox donkey portion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רגליכם ישולחו בנחלת השור והחמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Two of its words are explained with other verses: sowing is charity and water is Torah. Rashi explains that the ox is Joseph and the donkey is Issachar.",
+     "claims": [
+      {
+       "claim": "sowing charity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ואין זריעה אלא צדקה"
+       }
+      },
+      {
+       "claim": "water Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין מים אלא תורה"
+       }
+      },
+      {
+       "claim": "Rashi: ox Joseph, donkey Issachar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רגליכם ישולחו בנחלת השור והחמור"
+       }
+      },
+      {
+       "claim": "names",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "יוסף ויששכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The verse speaks of sowing, water, an ox and a donkey, and on its surface it mentions neither Torah, nor kindness, nor tribes.",
+     "claims": [
+      {
+       "claim": "verse speaks of sowing and water",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אשריכם זורעי על כל מים משלחי רגל"
+       }
+      },
+      {
+       "claim": "ox and donkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השור והחמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does someone who engages in both Torah and acts of kindness merit?",
+     "claims": [
+      {
+       "claim": "Torah and kindness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כל העוסק בתורה ובגמילות"
+       }
+      },
+      {
+       "claim": "merit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "חסדים זוכה לנחלת שני שבטים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The Gemara does not spell out how the end of the verse speaks of two tribes. Rashi explains it: your feet will be sent into the portion of the ox and the donkey, who are Joseph and Issachar.",
+     "claims": [
+      {
+       "claim": "Gemara states two tribes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "חסדים זוכה לנחלת שני שבטים"
+       }
+      },
+      {
+       "claim": "Rashi explains feet",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רגליכם ישולחו בנחלת השור והחמור"
+       }
+      },
+      {
+       "claim": "Joseph and Issachar",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "יוסף ויששכר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Sowing is charity, water is Torah.",
+     "claims": [
+      {
+       "claim": "sowing charity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ואין זריעה אלא צדקה"
+       }
+      },
+      {
+       "claim": "water Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין מים אלא תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "He merits the portion of two tribes. One version says a canopy like Joseph and the portion of Issachar. The other says that his enemies fall before him like Joseph, and that he has understanding like Issachar.",
+     "claims": [
+      {
+       "claim": "merits two tribes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "חסדים זוכה לנחלת שני שבטים"
+       }
+      },
+      {
+       "claim": "canopy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה כיוסף"
+       }
+      },
+      {
+       "claim": "portion of Issachar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וזוכה לנחלת יששכר"
+       }
+      },
+      {
+       "claim": "other version: enemies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אויביו נופלין לפניו כיוסף"
+       }
+      },
+      {
+       "claim": "understanding",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וזוכה לבינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai, teaches that whoever engages in Torah and in acts of kindness merits the portion of two tribes.",
+     "claims": [
+      {
+       "claim": "Yochanan from RShbY",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "יוחנן משום ר\"ש בן יוחאי"
+       }
+      },
+      {
+       "claim": "Torah and kindness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כל העוסק בתורה ובגמילות"
+       }
+      },
+      {
+       "claim": "two tribes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "חסדים זוכה לנחלת שני שבטים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The point is an idea about reward and not a legal ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "It is the other way around: his enemies fall before him like Joseph, and he merits understanding like Issachar.",
+     "claims": [
+      {
+       "claim": "enemies fall like Joseph",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אויביו נופלין לפניו כיוסף"
+       }
+      },
+      {
+       "claim": "understanding like Issachar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "כיששכר דכתיב ומבני יששכר יודעי בינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "In the version of \"some say\", understanding is linked to Joseph and victory over enemies to Issachar.",
+     "claims": [
+      {
+       "claim": "some say version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "אית דאמרי"
+       }
+      },
+      {
+       "claim": "enemies linked to Joseph",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אויביו נופלין לפניו כיוסף"
+       }
+      },
+      {
+       "claim": "understanding",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וזוכה לבינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Sowing stands for charity, and water stands for Torah.",
+     "claims": [
+      {
+       "claim": "sowing charity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ואין זריעה אלא צדקה"
+       }
+      },
+      {
+       "claim": "water Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין מים אלא תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "In this explanation of the verse, which word stands for charity and which stands for Torah?",
+     "claims": [
+      {
+       "claim": "which word stands for what",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ואין זריעה אלא צדקה"
+       }
+      },
+      {
+       "claim": "Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין מים אלא תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Sowing is charity",
+     "claims": [
+      {
+       "claim": "sowing charity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ואין זריעה אלא צדקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Water is Torah",
+     "claims": [
+      {
+       "claim": "water Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין מים אלא תורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "In the first version, a canopy. In the version of \"some say\", that his enemies fall before him.",
+     "claims": [
+      {
+       "claim": "first: canopy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה כיוסף"
+       }
+      },
+      {
+       "claim": "some say: enemies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אויביו נופלין לפניו כיוסף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does he merit that is like Joseph, in each of the two versions?",
+     "claims": [
+      {
+       "claim": "like Joseph",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה כיוסף"
+       }
+      },
+      {
+       "claim": "like Joseph other version",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אויביו נופלין לפניו כיוסף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A canopy like Joseph",
+     "claims": [
+      {
+       "claim": "canopy like Joseph",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה כיוסף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "His enemies fall before him",
+     "claims": [
+      {
+       "claim": "enemies fall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אויביו נופלין לפניו כיוסף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The verse with its words matched: sowing with charity, water with Torah, and, following Rashi, the ox with Joseph and the donkey with Issachar",
+     "claims": [
+      {
+       "claim": "sowing charity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ואין זריעה אלא צדקה"
+       }
+      },
+      {
+       "claim": "water Torah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ואין מים אלא תורה"
+       }
+      },
+      {
+       "claim": "Rashi ox/donkey",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רגליכם ישולחו בנחלת השור והחמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The element is the verse text with its words matched."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The two versions side by side: a canopy and the portion of Issachar, or enemies falling and understanding",
+     "claims": [
+      {
+       "claim": "canopy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "זוכה לכילה כיוסף"
+       }
+      },
+      {
+       "claim": "portion of Issachar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וזוכה לנחלת יששכר"
+       }
+      },
+      {
+       "claim": "enemies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "אויביו נופלין לפניו כיוסף"
+       }
+      },
+      {
+       "claim": "understanding",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "וזוכה לבינה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It sets the two versions side by side."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-017a-s03",
+   "lineRange": {
+    "startVilnaLine": 33,
+    "endVilnaLine": 42
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared every authored field with the Hebrew; no leftover wrong reading found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked each speaker label against the names on the lines."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared speakers across steps, summary and quizzes."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Compared takeaway, resolution, aha and memory anchor with the flow."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Checked resolution and bottom line against what the lines decide."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Checked fields against next amud first lines; none of the Gemara discussion there is stated."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim was matched to Gemara or Rashi words on this page, or to 16b in the background item."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Read both or all quiz questions and answers against the lines."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Checked the bottom line field of the topic against the lines."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary and the topic overview against the lines."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Read each learning field against the lines."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Checked each misconception and correction."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The topic has no related sugya descriptions."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Read the visual element items against the lines."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked each source note against its cited line."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Checked every source line against the topic's line range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s03-step-01].label",
+     "class": "SEMANTIC",
+     "value": "In what way is the foot mu'ad?",
+     "claims": [
+      {
+       "claim": "in what way is foot mu'ad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיצד  הרגל מועדת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "To break as it walks",
+     "claims": [
+      {
+       "claim": "to break as it walks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לשבר בדרך הלוכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah text",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיצד  הרגל מועדת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].text",
+     "class": "SEMANTIC",
+     "value": "How is the foot mu'ad (literally, forewarned)? To break things as it walks. Rashi explains the question: in what is the foot mu'ad?",
+     "claims": [
+      {
+       "claim": "how is foot mu'ad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיצד  הרגל מועדת"
+       }
+      },
+      {
+       "claim": "to break as it walks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לשבר בדרך הלוכה"
+       }
+      },
+      {
+       "claim": "Rashi: in what",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "במה הרגל מועדת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Mishnah opens with a question about the foot."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].label",
+     "class": "SEMANTIC",
+     "value": "An animal walking in its usual way",
+     "claims": [
+      {
+       "claim": "animal walking usual way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "הבהמה מועדת להלך כדרכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "To walk in its usual way",
+     "claims": [
+      {
+       "claim": "walk usual way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "הבהמה מועדת להלך כדרכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "And to break",
+     "claims": [
+      {
+       "claim": "and to break",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ולשבר היתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "הבהמה מועדת להלך כדרכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].text",
+     "class": "SEMANTIC",
+     "value": "An animal is mu'ad to walk in its usual way and to break things.",
+     "claims": [
+      {
+       "claim": "mu'ad to walk its way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "הבהמה מועדת להלך כדרכה"
+       }
+      },
+      {
+       "claim": "and break",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ולשבר היתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Mishnah states the rule that an animal is forewarned for walking."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].label",
+     "class": "SEMANTIC",
+     "value": "Kicking",
+     "claims": [
+      {
+       "claim": "kicking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "היתה מבעטת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "It was kicking",
+     "claims": [
+      {
+       "claim": "was kicking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "היתה מבעטת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Half the damage",
+     "claims": [
+      {
+       "claim": "half damage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "היתה מבעטת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].text",
+     "class": "SEMANTIC",
+     "value": "If it was kicking and broke vessels, he pays half the damage. Rashi explains that this is unusual behavior and comes under keren (damage by goring).",
+     "claims": [
+      {
+       "claim": "kicking broke vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מנתזין מתחת רגליה ושברה את הכלים"
+       }
+      },
+      {
+       "claim": "half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      },
+      {
+       "claim": "Rashi: unusual, keren",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שינוי הוא זה ותולדה דקרן הלכך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Kicking is a particular case with its payment."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].label",
+     "class": "SEMANTIC",
+     "value": "Flying pebbles",
+     "claims": [
+      {
+       "claim": "flying pebbles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "או שהיו צרורות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Or there were pebbles",
+     "claims": [
+      {
+       "claim": "pebbles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "או שהיו צרורות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Flying from under its feet",
+     "claims": [
+      {
+       "claim": "flying from under feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מנתזין מתחת רגליה ושברה את הכלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Half the damage",
+     "claims": [
+      {
+       "claim": "half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "או שהיו צרורות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].text",
+     "class": "SEMANTIC",
+     "value": "The same is paid if pebbles were flying from under its feet and broke vessels. Rashi explains that this is the animal's usual way, but half is paid because of a law received by tradition. He adds that this is in the courtyard of the one who was damaged, since in the public domain the owner is exempt.",
+     "claims": [
+      {
+       "claim": "pebbles broke vessels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מנתזין מתחת רגליה ושברה את הכלים"
+       }
+      },
+      {
+       "claim": "half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      },
+      {
+       "claim": "Rashi: usual way",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא אורחיה הוא אפ\"ה ח\"נ ותו לא"
+       }
+      },
+      {
+       "claim": "tradition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "דהלכתא גמירי להו"
+       }
+      },
+      {
+       "claim": "damaged party's courtyard",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "וברשות הניזק"
+       }
+      },
+      {
+       "claim": "public domain exempt",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "קאמר דברה\"ר פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Flying pebbles are a particular case with its payment."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].label",
+     "class": "SEMANTIC",
+     "value": "The first vessel and the last",
+     "claims": [
+      {
+       "claim": "first and last vessel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "על הראשון"
+       }
+      },
+      {
+       "claim": "last",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "It stepped on a vessel",
+     "claims": [
+      {
+       "claim": "stepped on vessel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דרסה על הכלי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Full damage; and for the last",
+     "claims": [
+      {
+       "claim": "full; and for last",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Half the damage",
+     "claims": [
+      {
+       "claim": "half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דרסה על הכלי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].text",
+     "class": "SEMANTIC",
+     "value": "If it stepped on a vessel and broke it, and that fell on a vessel and broke it, he pays full damage for the first and half the damage for the last. Rashi explains that the first is damage by walking, and the last was broken by way of pebbles.",
+     "claims": [
+      {
+       "claim": "stepped, broke, fell, broke",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ושברתו ונפל על כלי ושברו"
+       }
+      },
+      {
+       "claim": "full for first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      },
+      {
+       "claim": "half for last",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חצי נזק"
+       }
+      },
+      {
+       "claim": "Rashi: first is walking damage",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "נזקי רגל הן ומשלמת"
+       }
+      },
+      {
+       "claim": "last via pebbles",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "כולה ואחרון ע\"י צרורות נשבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It separates full damage for the first vessel from half for the last."
+    },
+    {
+     "path": "argumentFlow[s03-step-06].label",
+     "class": "SEMANTIC",
+     "value": "Chickens",
+     "claims": [
+      {
+       "claim": "chickens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התרנגולין מועדין להלך כדרכן ולשבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Chickens are mu'ad",
+     "claims": [
+      {
+       "claim": "chickens mu'ad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התרנגולין מועדין להלך כדרכן ולשבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התרנגולין מועדין להלך כדרכן ולשבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].text",
+     "class": "SEMANTIC",
+     "value": "Chickens are mu'ad to walk in their usual way and to break things.",
+     "claims": [
+      {
+       "claim": "chickens walk and break",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התרנגולין מועדין להלך כדרכן ולשבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Mishnah states a rule about chickens."
+    },
+    {
+     "path": "argumentFlow[s03-step-07].label",
+     "class": "SEMANTIC",
+     "value": "Something tied to the leg, or hopping",
+     "claims": [
+      {
+       "claim": "tied to leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "היה דליל קשור"
+       }
+      },
+      {
+       "claim": "or hopping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ברגליו או שהיה מהדס ומשבר את הכלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Something tied",
+     "claims": [
+      {
+       "claim": "something tied",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "היה דליל קשור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Hopping; half the damage",
+     "claims": [
+      {
+       "claim": "hopping; half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "היה דליל קשור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].text",
+     "class": "SEMANTIC",
+     "value": "If something was tied to its leg, or if it was hopping, and it breaks vessels, he pays half the damage. Rashi explains that these are cases of pebbles: the chicken flung the tied thing, or its hopping sent pebbles flying, and they broke the vessels.",
+     "claims": [
+      {
+       "claim": "tied to leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "היה דליל קשור"
+       }
+      },
+      {
+       "claim": "hopping breaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ברגליו או שהיה מהדס ומשבר את הכלים"
+       }
+      },
+      {
+       "claim": "half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      },
+      {
+       "claim": "Rashi: pebbles",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "דדליל היינו צרורות"
+       }
+      },
+      {
+       "claim": "chicken flung it; hopping",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "דאדייה אדויי הידוס נמי כגון"
+       }
+      },
+      {
+       "claim": "sent pebbles and broke",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "שהתיז והצרורות שברו את הכלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Tied object and hopping are particular cases with half damage."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A plain Mishnah of damage cases with no dispute suits an intro level."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When an animal breaks something with its feet, when is full damage paid and when is it half?",
+     "claims": [
+      {
+       "claim": "full damage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      },
+      {
+       "claim": "half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Mishnah: what animals and chickens break as they walk",
+     "claims": [
+      {
+       "claim": "Mishnah on animals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "הבהמה מועדת להלך כדרכה"
+       }
+      },
+      {
+       "claim": "chickens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התרנגולין מועדין להלך כדרכן ולשבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The second chapter begins. The Mishnah asks in what way the foot is mu'ad (literally, forewarned), and answers: to break things as it walks. An animal is mu'ad to walk in its usual way and to break things. If it was kicking, or if pebbles flew from under its feet, and it broke vessels, half the damage is paid. If it stepped on a vessel and broke it, and that fell on another vessel and broke it, full damage is paid for the first and half the damage for the last. Chickens too are mu'ad to walk in their usual way and to break things. But if something was tied to a chicken's leg, or if it was hopping, and it broke vessels, half the damage is paid.",
+     "claims": [
+      {
+       "claim": "chapter begins: foot mu'ad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "כיצד  הרגל מועדת"
+       }
+      },
+      {
+       "claim": "break as walks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לשבר בדרך הלוכה"
+       }
+      },
+      {
+       "claim": "animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "הבהמה מועדת להלך כדרכה"
+       }
+      },
+      {
+       "claim": "kicking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "היתה מבעטת"
+       }
+      },
+      {
+       "claim": "pebbles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מנתזין מתחת רגליה ושברה את הכלים"
+       }
+      },
+      {
+       "claim": "half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      },
+      {
+       "claim": "falls and breaks another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ושברתו ונפל על כלי ושברו"
+       }
+      },
+      {
+       "claim": "full first half last",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      },
+      {
+       "claim": "half last",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חצי נזק"
+       }
+      },
+      {
+       "claim": "chickens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התרנגולין מועדין להלך כדרכן ולשבר"
+       }
+      },
+      {
+       "claim": "tied or hopping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ברגליו או שהיה מהדס ומשבר את הכלים"
+       }
+      },
+      {
+       "claim": "half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "The Mishnah rules that full damage is paid for a vessel the animal stepped on and broke, and half the damage for one that the first vessel fell on and broke, for kicking, and for pebbles that flew from under its feet.",
+     "claims": [
+      {
+       "claim": "full for stepped vessel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      },
+      {
+       "claim": "half for the last",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חצי נזק"
+       }
+      },
+      {
+       "claim": "kicking and pebbles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "היתה מבעטת"
+       }
+      },
+      {
+       "claim": "half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "One step can lead to two different payments: full damage for the first vessel and half for the last. Rashi explains that the first is damage by walking, and the last was broken by way of pebbles.",
+     "claims": [
+      {
+       "claim": "two payments",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      },
+      {
+       "claim": "half last",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חצי נזק"
+       }
+      },
+      {
+       "claim": "Rashi: first is walking",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "נזקי רגל הן ומשלמת"
+       }
+      },
+      {
+       "claim": "last by pebbles",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "כולה ואחרון ע\"י צרורות נשבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Mishnah places ordinary walking beside cases that differ from it: kicking, flying pebbles, and a broken vessel that falls on another one.",
+     "claims": [
+      {
+       "claim": "walking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לשבר בדרך הלוכה"
+       }
+      },
+      {
+       "claim": "kicking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "היתה מבעטת"
+       }
+      },
+      {
+       "claim": "pebbles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "או שהיו צרורות"
+       }
+      },
+      {
+       "claim": "falling vessel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ושברתו ונפל על כלי ושברו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Walking, kicking and sending pebbles flying all involve the animal's feet, yet the Mishnah does not give them one payment.",
+     "claims": [
+      {
+       "claim": "walking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לשבר בדרך הלוכה"
+       }
+      },
+      {
+       "claim": "kick and pebbles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "או שהיו צרורות"
+       }
+      },
+      {
+       "claim": "payments differ: half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      },
+      {
+       "claim": "full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does it matter how an animal's feet broke the vessel?",
+     "claims": [
+      {
+       "claim": "how feet broke vessel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דרסה על הכלי"
+       }
+      },
+      {
+       "claim": "kicking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "היתה מבעטת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Kicking and flying pebbles both lead to half the damage, but Rashi gives them different reasons. Kicking is unusual behavior, and comes under keren (damage by goring). Flying pebbles are the animal's usual way, and half is paid because of a law received by tradition.",
+     "claims": [
+      {
+       "claim": "both half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      },
+      {
+       "claim": "Rashi kicking unusual keren",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שינוי הוא זה ותולדה דקרן הלכך"
+       }
+      },
+      {
+       "claim": "pebbles usual",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא אורחיה הוא אפ\"ה ח\"נ ותו לא"
+       }
+      },
+      {
+       "claim": "tradition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "דהלכתא גמירי להו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "The first vessel, full damage; the last vessel, half.",
+     "claims": [
+      {
+       "claim": "first full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      },
+      {
+       "claim": "last half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "For a vessel the animal stepped on, full damage is paid. For kicking, for flying pebbles, and for the last vessel, broken when the first fell on it, half the damage is paid. Half is also paid when a chicken had something tied to its leg or was hopping, and broke vessels.",
+     "claims": [
+      {
+       "claim": "stepped full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      },
+      {
+       "claim": "kicking/pebbles half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      },
+      {
+       "claim": "last half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חצי נזק"
+       }
+      },
+      {
+       "claim": "chicken tied or hopping half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      },
+      {
+       "claim": "tied",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "היה דליל קשור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In this Mishnah, full damage is paid for the vessel the animal stepped on, and half the damage for the vessel that the first one fell on and broke.",
+     "claims": [
+      {
+       "claim": "full for stepped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      },
+      {
+       "claim": "half for fallen-on vessel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חצי נזק"
+       }
+      },
+      {
+       "claim": "fell on vessel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ושברתו ונפל על כלי ושברו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway states a rule of damage payment."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rashi explains that this is the animal's usual way, and that half is paid because of a law received by tradition. It is kicking that he calls unusual.",
+     "claims": [
+      {
+       "claim": "usual way",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא אורחיה הוא אפ\"ה ח\"נ ותו לא"
+       }
+      },
+      {
+       "claim": "tradition",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "דהלכתא גמירי להו"
+       }
+      },
+      {
+       "claim": "kicking unusual",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שינוי הוא זה ותולדה דקרן הלכך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Half the damage is paid for flying pebbles because the animal did something unusual.",
+     "claims": [
+      {
+       "claim": "half for pebbles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      },
+      {
+       "claim": "pebbles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "או שהיו צרורות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says that chickens are mu'ad to walk in their usual way and to break things. It gives half the damage for a chicken with something tied to its leg, or one that was hopping.",
+     "claims": [
+      {
+       "claim": "chickens mu'ad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התרנגולין מועדין להלך כדרכן ולשבר"
+       }
+      },
+      {
+       "claim": "half for tied",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "היה דליל קשור"
+       }
+      },
+      {
+       "claim": "or hopping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The Mishnah has a chicken's owner pay half the damage whenever it breaks something with its feet.",
+     "claims": [
+      {
+       "claim": "chicken half only in these cases",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      },
+      {
+       "claim": "ordinary walking forewarned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התרנגולין מועדין להלך כדרכן ולשבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Full damage for the first vessel, and half the damage for the last.",
+     "claims": [
+      {
+       "claim": "full first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      },
+      {
+       "claim": "half last",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "An animal steps on a vessel and breaks it, and that falls on another vessel and breaks it. What is paid for each?",
+     "claims": [
+      {
+       "claim": "steps and breaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דרסה על הכלי"
+       }
+      },
+      {
+       "claim": "falls and breaks another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ושברתו ונפל על כלי ושברו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Full damage",
+     "claims": [
+      {
+       "claim": "full",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Half the damage",
+     "claims": [
+      {
+       "claim": "half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Kicking. Sending pebbles flying is the animal's usual way, although in both cases half the damage is paid.",
+     "claims": [
+      {
+       "claim": "Rashi: kicking unusual",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "שינוי הוא זה ותולדה דקרן הלכך"
+       }
+      },
+      {
+       "claim": "pebbles usual",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אלא אורחיה הוא אפ\"ה ח\"נ ותו לא"
+       }
+      },
+      {
+       "claim": "both half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "משלם חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to Rashi, which of these is unusual behavior for the animal: kicking, or sending pebbles flying from under its feet?",
+     "claims": [
+      {
+       "claim": "kicking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "היתה מבעטת"
+       }
+      },
+      {
+       "claim": "pebbles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מנתזין מתחת רגליה ושברה את הכלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Kicking, or pebbles",
+     "claims": [
+      {
+       "claim": "kicking or pebbles",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "היתה מבעטת או שהיו צרורות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Flying from under its feet",
+     "claims": [
+      {
+       "claim": "flying from under feet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "מנתזין מתחת רגליה ושברה את הכלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "An animal stepping on a vessel, which breaks and falls on a second vessel: full damage for the first, half for the last",
+     "claims": [
+      {
+       "claim": "stepping and falling vessel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ושברתו ונפל על כלי ושברו"
+       }
+      },
+      {
+       "claim": "full first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "משלם נזק שלם ועל האחרון משלם"
+       }
+      },
+      {
+       "claim": "half last",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "scene",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A stepping animal and falling vessel form a physical scene."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "A chicken walking in its usual way, beside a chicken with something tied to its leg",
+     "claims": [
+      {
+       "claim": "chicken walking",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "התרנגולין מועדין להלך כדרכן ולשבר"
+       }
+      },
+      {
+       "claim": "tied to leg",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "היה דליל קשור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It contrasts two chickens."
+    }
+   ]
+  }
+ ]
+}

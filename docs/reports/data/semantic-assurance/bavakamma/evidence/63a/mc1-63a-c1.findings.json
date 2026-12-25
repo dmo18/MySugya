@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-63a-c1",
+ "daf": "63a",
+ "pageReading": "Lines 1-2 finish the statement begun on 62b: each specific word is expounded as a general and specific term by itself, but birds are not included. 2-3: if so, write one specific word. 3-7: which one? Ox alone would suggest only what is offered on the altar; donkey alone only what is sacred as a firstborn. 7-8: then ox and donkey would suffice, so sheep includes birds. 9-12: perhaps kosher birds, whose carcass makes garments impure when swallowed, and not non-kosher ones; answer: kol is an including word. 13-15: but in the tithe verse kol is expounded as general and specific. 15-20: the baraita, general, specific, general, so what is like the specific: produce from produce and grown from the ground. 20-22: two answers: bakol is general and kol includes; or kol is general but here it includes. 22-29: the passage already has a general, specific and general term (if a man gives; money or vessels; to guard); had 'for every matter of trespass' been the same, its specific words should have been written there, so it is an including word. 29-32: then why the specific words? They exclude land, slaves and documents; garment excludes an item that is not distinctive. 32-34: 'for every lost item' is for the teaching of Rabbi Chiya bar Abba in the name of Rabbi Yochanan on one who claims a thief took it, cut off at the foot. 35 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "ואיבעית אימא כל כללא הוא"
+   },
+   "problem": "The Gemara gives two answers: bakol against kol, and 'if you wish, say' that kol here is an including word. The passage that follows supports the second answer. The same field and the resolution ('On both answers') count two.",
+   "fix": "The Gemara gives two answers"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three features does the baraita find",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "פרי מפרי וגידולי קרקע"
+   },
+   "problem": "The baraita names two features, produce from produce and grown from the ground, and the quiz answer lists only two.",
+   "fix": "What two features does the baraita find"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "חייא בר אבא דאמר ר' חייא"
+   },
+   "problem": "The names are exchanged. The teaching is that of Rabbi Chiya bar Abba in the name of Rabbi Yochanan. There is no Rabbi Yochanan bar Abba on the page.",
+   "fix": "Rabbi Chiya bar Abba (in display.whats: Rabbi Chiya bar Abba in the name of Rabbi Yochanan)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan bar Abba, in the name of Rabbi Chiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "בר אבא אמר ר' יוחנן הטוען טענת גנב"
+   },
+   "problem": "The names are exchanged: Rabbi Chiya bar Abba says this in the name of Rabbi Yochanan.",
+   "fix": "Rabbi Chiya bar Abba, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiya bar Abba, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "על כל אבידה לכדר' חייא בר אבא"
+   },
+   "problem": "The Gemara itself says that these words are needed for Rabbi Chiya bar Abba's teaching. His own words begin only in the next step.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "an item on which the owner has no mark is liable from kefel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שאין לבעלים סימן בו שפטור מכפל"
+   },
+   "problem": "Rashi says such an item is exempt from kefel, not liable. The Gemara also says it is excluded.",
+   "fix": "an item on which the owner has no mark is exempt from kefel (double payment)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "each part of the Mishnah its own work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "כל הני פרטי למה לי"
+   },
+   "problem": "The Gemara is explaining the specific words of the verse (Exodus 22:8), not parts of a Mishnah.",
+   "fix": "The Gemara gives each part of the verse its own work"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "חד למעוטי קרקע וחד למעוטי עבדים"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "השתא דאמרת כל ריבויא כל הני פרטי למה לי"
+   },
+   "problem": "The lines state no halachic ruling. They explain what the words of the verse are for, and the topic is cut off at the foot of the amud. The field must be empty.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, mistranslation",
+   "quote": "for there is some impurity in their carcass, to make impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "מטמאה ומדכתב פרטי יתירי תנם"
+   },
+   "problem": "The English belongs to line 24. This line says 'makes impure. And since it wrote extra specific words, apply them'.",
+   "fix": "makes impure. And since it wrote extra specific words, apply them"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, mistranslation",
+   "quote": "makes impure. And since it wrote extra specific words, apply them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "דיש טומאה בנבלתם קצת לטמא"
+   },
+   "problem": "The English belongs to line 11. This line says that there is some impurity in the carcass of kosher birds.",
+   "fix": "for there is some impurity in their carcass, to make impure"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "makes pure. But a gazelle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ונבלתו מטמאה אבל צבי ואיל"
+   },
+   "problem": "The Hebrew says its carcass makes impure. The English reverses it.",
+   "fix": "makes impure. But a gazelle and a deer, which resemble"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "because of \"do eat a nevelah or a terefah\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "משום בל תאכל נבילה וטריפה"
+   },
+   "problem": "The Hebrew is a prohibition, 'do not eat'. The English drops the 'not' and turns it into a command to eat.",
+   "fix": "because of \"do not eat a nevelah or a terefah\", but"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 242,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed page",
+  "Verses and Rashi's cross references (Chullin 100b, Bava Metzia 27a) were checked from memory only, since no other file or web source may be opened"
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-21b-c1",
+ "daf": "21b",
+ "pageReading": "Lines 1-3: Rav can hold that one is exempt for a pit in his own property; the produce is different because the ox's owner can say, it is not in your power to bring your produce near the public domain and make my ox liable. Lines 3-6: Shmuel can hold that one is liable for such a pit; of a pit one can say it was not noticed, but produce is seen. Lines 6-10: perhaps machzeret is a dispute of tannaim: Rabbi Meir and Rabbi Yehuda (inside the square, benefit; at the sides, damage) against Rabbi Yosei and Rabbi Elazar (its way is not to eat but to walk). Lines 10-13: Rabbi Yosei seems the same as the first tanna, so they differ about machzeret. Lines 13-17: rejected; they differ whether \"in another's field\" excludes the public domain or the damager's domain. Lines 17-19: the latter needs no verse; they differ about the cases of Ilfa and Rabbi Oshaya. Lines 20-24, Mishnah: dog or goat that jumped from a roof and broke vessels, full damage, mu'ad; dog with a cake, full for the cake and half for the stack. Lines 25-29: if they fell, exempt, so negligence then accident is exempt; a baraita says so too. Lines 29-33: for the one who says liable, the vessels were close to the wall and there is no negligence even at the start. Lines 33-38: Rav Zevid in the name of Rava: sometimes liable even for a fall, an unstable wall; objected that the bricks did not fall and the animals did; so a narrow wall. Lines 38-41, baraita: dog and goat, upward exempt, downward liable; person and chicken liable both ways. Line 42: catchword opening a challenge, left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one is obligated for a pit in his own property",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בור ברשותו פטור"
+   },
+   "problem": "Rav says that one is exempt for a pit in his own property. The step says the opposite, and contradicts the next sentence, its own source note and the rest of the topic.",
+   "fix": "In general, one is exempt for a pit in his own property."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: since he made his property ownerless",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "הואיל והפקירו"
+   },
+   "problem": "The reason that he made the property ownerless is said only by Rashi. The Gemara lines give no such words.",
+   "fix": "Rashi explains: since he made his property ownerless."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דבשלמא בור איכא למימר לאו אדעתיה"
+   },
+   "problem": "The Gemara only shows how Rav and Shmuel can each explain his view. No line rules the halacha for either, so the bottom line is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ר' יוסי היינו תנא קמא"
+   },
+   "problem": "Throughout the topic the opinion compared with the first tanna is credited to Rabbi Elazar. The Gemara names Rabbi Yosei (lines 10 to 13), and so does Rashi throughout. The page summary, the source notes and the shown English also say Rabbi Yosei.",
+   "fix": "Rabbi Yosei wherever the topic discusses the opinion that is compared with the first tanna; in the baraita itself, \"Rabbi Yosei and Rabbi Elazar\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, Rabbi Yosei and Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אלא דאילפא ורבי אושעיא איכא בינייהו"
+   },
+   "problem": "This is the anonymous Gemara's own conclusion about where the tannaim differ. It is not part of the baraita and not said by Rabbi Yosei and Rabbi Elazar.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "על החררה משלם נזק שלם ועל הגדיש משלם חצי נזק"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita divides the jumpers into three pairs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     41
+    ],
+    "quote": "אדם ותרנגול שדלגו"
+   },
+   "problem": "The baraita has two pairs: dog and goat, person and chicken. The resolution of the same topic says \"both pairs\".",
+   "fix": "The baraita divides the jumpers into two pairs."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "wall\" - that the parapet of the roof is unstable, so that even with regard to falling it is negligence.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ואתא רבי יוסי למימר אין דרכה"
+   },
+   "problem": "The English belongs to a different Rashi line (entry 56). This line introduces Rabbi Yosei's position on the cases of Ilfa and Rabbi Oshaya.",
+   "fix": "and Rabbi Yosei comes to say: it is not its way"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and Rabbi Yosei comes to say: it is not its way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "שמעקה הגג רעוע דאפילו לגבי נפילה הוי פשיעה"
+   },
+   "problem": "The English belongs to a different Rashi line (entry 36). This line explains the unstable wall as an unstable parapet of the roof.",
+   "fix": "wall\" - that the parapet of the roof is unstable, so that even with regard to falling it is negligence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "\"That even if they fell, he is exempt\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "שאפילו נפלו חייבין"
+   },
+   "problem": "Rashi quotes Rava's words that they are liable even if they fell. The English says exempt, the opposite.",
+   "fix": "\"That even if they fell, they are liable\" - and even"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-021b-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "concerning to jumping",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-021b-l20",
+    "quote": "מִפְּנֵי שֶׁהֵן\nמוּעָדִין"
+   },
+   "problem": "The shown English has a grammatical slip: \"concerning to jumping\". The meaning is not affected.",
+   "fix": "with regard to jumping"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 621,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The statements of Ilfa and Rabbi Oshaya themselves, and the Bava Metzia passage Rashi cites, are not in the packet; only Rashi's description here was checked.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

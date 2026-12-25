@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-31b-c1",
+ "daf": "31b",
+ "pageReading": "Lines 1-3: the first who fell is certainly negligent; the second is liable for his body, since he could have stood up and did not, and exempt for his property, since he says that he did not dig this pit. This continues the answer to the either way question about Rava's ruling. Lines 3-5: objection from a baraita, all are liable for damage of their bodies and exempt for damage of their property, seemingly even the first. Lines 5-7: no, except the first; but it says all of them; Rav Adda bar Ahava: all those who were damaged. Lines 7-10: rejected, it should have said those who were damaged. Lines 10-14: rather Rava said, the first is liable for damage to the second's body and property; the second is liable for damage to the third's body and not to his property, since he is a pit and a pit is not liable for vessels. Lines 14-16: fits Shmuel (every obstacle is a pit) and not Rav (only if disowned). Lines 17-19: really as at first, and Rav Adda bar Minyumi before Ravina explains the baraita as vessels damaged by vessels. Rashi: the bodies of both are direct doers of damage; the first's property is a pit, liable for a body and not for vessels; the second's property is exempt entirely. Lines 19-23: how did they fall because of the first? Rav Pappa: he blocked the road like a shilda (Rashi: carcass). Rav Zevid: like the stick of the blind. No decision. Lines 23-26: Mishnah, barrel and beam, exempt since both have permission to walk. Lines 26-27: beam first, barrel last, broken by the beam, the owner of the beam is exempt (Rashi: he walked as usual and the other hurried). Line 28: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Adda bar Minyumi, before Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אלא אמר רבא ראשון חייב"
+   },
+   "problem": "This step is the other version of Rava's own words, and the Hebrew names Rava. Rav Adda bar Minyumi speaks only on lines 18 to 19, about the baraita.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that the first person's property is exempt there because it is a pit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ראשון ממונו פטור היינו היכא דהוזקו כלים דשני בכליו דראשון דמיפטר משום דבור נינהו"
+   },
+   "problem": "The Gemara says only that vessels were damaged by vessels (line 19). The reason, that the first person's property is a pit in this case, is Rashi's explanation.",
+   "fix": "Rashi explains that the first person's property is exempt there because it is a pit, and one is not liable for vessels damaged by a pit."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three versions of Rava's words here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "לעולם כדאמר מעיקרא"
+   },
+   "problem": "There are two versions: the first one, and the one on lines 10 to 14 opened by \"Rather, Rava said\". The Gemara then returns to the first. The field itself lists only two (\"In one\", \"In the other\").",
+   "fix": "There are two versions of Rava's words here."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "לעולם כדאמר מעיקרא"
+   },
+   "problem": "Nothing on the page says that the halacha follows this. The lines only return to the first explanation of Rava's words in order to answer an objection.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "רב פפא אמר דפסקה לאורחיה כשלדא רב זביד אמר"
+   },
+   "problem": "The two sages are exchanged through the topic. Rav Pappa says that he blocked the road like a shilda, and Rav Zevid says that it was like the stick of the blind (lines 21 to 23).",
+   "fix": "Exchange the names in all these fields: Rav Pappa for the shilda, Rav Zevid for the stick of the blind."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רב זביד אמר כחוטרא דסמיותא"
+   },
+   "problem": "The page gives two pictures of how the others fell and says nothing about any later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling (reversed)",
+   "quote": "The Mishnah rules that the owner of the beam is obligated in both cases.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "פטור בעל הקורה"
+   },
+   "problem": "The Mishnah says exempt in both cases (lines 25 and 27), as every other field of this topic says.",
+   "fix": "The Mishnah rules that the owner of the beam is exempt in both cases."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "And if he is negligent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ואי לאו פושע הוא"
+   },
+   "problem": "The negative is missing. Rashi quotes \"and if he is not negligent\", and the next line continues \"and you treat him as blameless\".",
+   "fix": "of the third: \"And if he is not negligent\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "And liable for the damage of their property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "ופטורין על נזקי ממונן"
+   },
+   "problem": "Rashi quotes the baraita's \"and exempt\". The English says liable, and so contradicts its own continuation that the baraita exempts them completely.",
+   "fix": "\"And exempt for the damage of their property\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "are like those who do damage directly, and they are liable for everything.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "דתחילתו אנוס חייב דבגופו לא משוינן ליה דין בור"
+   },
+   "problem": "This is the English of Rashi line 51. Line 43 says that although he was blameless at the start he is liable, because his body is not given the law of a pit.",
+   "fix": "at the start he was blameless, he is liable, for we do not give his body the law of a pit, so as to say that he is one who disowns his hazards after a blameless fall. Rather, he is an actual doer of damage, for a person is not a pit,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "at the start he was blameless, he is liable, for we do not give his body the law of a pit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "הוה כמזיקין בידים וחייבין על הכל ואפילו לשמואל"
+   },
+   "problem": "This is the English of Rashi line 43. Line 51 says that the bodies are like direct doers of damage and liable for everything, and that even Shmuel's rule applies to property and not to the body.",
+   "fix": "are like those who do damage directly, and they are liable for everything. And even for Shmuel, who says that a thing he did not disown is a pit, that applies to property, but as for his body, he is a person and not a pit,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 319,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Rashi's cross references (29a, Niddah 28a) and the source of the phrase about the ox on Rashi line 54, which are not in the packet.",
+  "The previous amud's Rashi, which is not in the packet."
+ ]
+}

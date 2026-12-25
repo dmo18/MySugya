@@ -1,0 +1,192 @@
+{
+ "reviewId": "mc1-98a-c2",
+ "daf": "98a",
+ "pageReading": "Lines 1-4: end of the changed-coin discussion begun on 97b: if the fall is due to the market nothing is deducted; the Gemara objects that the coin gained as bullion, and answers by the case of Rav Pappa and Rav Huna son of Rav Yehoshua with the zuzim of Agardemis, up to ten for eight. Lines 4-15: Rabbah: one who throws another's coin into the Great Sea is exempt (it lies before you), only in clear water and only if knocked, not taken in hand; Rava objects from tithe redemption onto money not in one's possession; Rabbah answers that tithe needs the money in hand. Lines 15-24: Rabbah: one who effaces another's coin is exempt, by hammering, not filing; Rava objects from the slave freed for blinding or deafening; answer: Rabbah follows his view that deafening involves a drop of blood. Lines 24-34: Rabbah: slitting a cow's ear is exempt; Rava objects from work with the water and heifer of purification (damage not evident); answer: slitting is exempt too, the teaching stresses liability in Heaven's law. Lines 34-37: Rabbah: burning another's document is exempt (I burned your paper); Rami bar Chama objects: what case; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker or name (P8)",
+   "quote": "Rav Yehoshua and Rav Huna son of Rav Pappa",
+   "problem": "The page names Rav Pappa and Rav Huna son of Rav Yehoshua. The fields exchange the two names, contradicting the page summary, the topic tags and the shown English.",
+   "fix": "Rav Pappa and Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דרב פפא ורב הונא בריה דרב יהושע"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the ten are the first coins and the eight are the second ones.",
+   "problem": "The Gemara says only up to ten for eight and does not say which coins are which. That identification is Rashi's (entries 6 and 7).",
+   "fix": "Rashi explains that the ten are the first coins and the eight are the second ones.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "עד י' בתמניא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara limits this in three ways.",
+   "problem": "The Gemara gives two limitations (clear water, and knocked rather than taken in the hand), and the field itself lists only those two.",
+   "fix": "The Gemara limits this in two ways.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "והני מילי בצלולין דקא חזי ליה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about accepted practice or later generations.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "הוא הדין דאפילו צורם פטור"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines give the Gemara's answer defending Rabbah and never state that the halacha follows it. The bottom line is derived by the write-up.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "הוא הדין דאפילו צורם פטור"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rami bar Chama",
+   "problem": "The reason 'I burned your paper' is given for Rabbah's ruling, before Rami bar Chama speaks. Rami bar Chama only challenges it.",
+   "fix": "Gemara, explaining Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "דאמר ליה ניירא קלאי מינך"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than its line",
+   "quote": "With a file",
+   "problem": "The English of entries 5 and 29 is exchanged: entry 5 (an Ishmaelite, and he had of the first coin) shows the file gloss, and entry 29 (the file gloss) shows the Ishmaelite sentence.",
+   "fix": "rashi[5]: Ishmaelite, and he had some of the first coin and some of. rashi[29]: 'With a file' - lima in Old French, of smiths.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "בשופינא. לימ\"א בלע\"ז"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction (P7)",
+   "quote": "that he did take it in his hand but knocked it",
+   "problem": "Rashi says he did NOT take it in his hand but knocked it. The English drops the negation.",
+   "fix": "that he did not take it in his hand but knocked it:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "דלא שקליה בידיה אלא דאדייה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "liable from paying",
+   "problem": "'Liable from paying' is garbled; the question asks when he is exempt from paying, or when he is liable to pay.",
+   "fix": "When is a person who sends another's coin into the sea exempt from paying?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 484,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Tosefta citation numbers in the shown English (Ma'aser Sheni 1:6 and 9:26) cannot be checked from the packet.",
+  "Old French glosses were compared by transliteration only."
+ ]
+}

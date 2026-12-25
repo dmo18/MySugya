@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-87b-c1",
+ "daf": "87b",
+ "pageReading": "Lines 1-2: Rav (answering Rabbi Elazar's question from the foot of 87a) says the Torah gave the father only the gain of youth. Lines 2-3: objection from the rule that one who injures a Hebrew slave pays all but loss of work when the slave is his; Rashi: his own slave's work is his, so a daughter's loss of work should be the father's. Lines 4-5: Abaye: Rav concedes loss of work, since her work is her father's until bagrut. Lines 5-9: objection from a baraita: grown son is paid at once, minor son gets a segulla, minor daughter exempt, and others who injured her pay her father; answer: this too is loss of work. Lines 9-13: contradiction with a second baraita: others' children, grown paid at once, minors a segulla; his own children, exempt. Lines 13-14: one is where they depend on his table (exempt), one where they do not (pays). Lines 14-18: if the first baraita is about children not at his table, the daughter needs food and the payment should be hers. Lines 19-22: even the view that a master may refuse to feed a slave is about a Canaanite slave, not a Hebrew slave, all the more so a daughter. Lines 23-24: Rava son of Rav Ulla: only for the surplus. Lines 24-25: if the second baraita is about children at his table, others should pay the father. Lines 25-26: he insists on his own loss, not on what comes from elsewhere. Lines 26-29: a found object is from elsewhere and he insists; that is gain without bodily pain, unlike an injury. Lines 29-30: but the daughter in the first baraita had pain and he insists. Lines 31-33: there he is an insistent man, as they are not at his table; here he is not. Lines 33-34: segulla: Rav Chisda, a Torah scroll; Rabbah bar Rav Huna, a date palm whose dates he eats. Lines 34-36: Reish Lakish says as Rav; Rabbi Yochanan: even a wound. Line 36: a wound? even Rabbi Elazar asked only about an injury; the sentence is cut off. Line 37: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, reversed term",
+   "quote": "One who injures his minor daughter is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "החובל בבתו קטנה פטור"
+   },
+   "problem": "The baraita says the father who injures his minor daughter is exempt. The step says he is liable, which also contradicts its own source note (\"His minor daughter: exempt\").",
+   "fix": "One who injures his minor daughter is exempt"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The first Mishnah said that a father who injures his grown son",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ובבנו גדול יתן לו מיד ורמינהו"
+   },
+   "problem": "The rule about a father and his grown son is quoted here from the baraita of lines 5 to 9, not from a Mishnah. The rest of the same field calls it \"the first baraita\", as do the title and the resolution.",
+   "fix": "The first baraita said that a father who injures his grown son must give him the money at once."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמרי התם דגברא קפדנא הוא"
+   },
+   "problem": "The lines only explain why the two baraitot differ. No words on them state a halachic ruling, so the bottom line adds a ruling the page does not give.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רב חסדא אמר ספר תורה"
+   },
+   "problem": "The Torah scroll opinion is Rav Chisda's, not Rav Huna's. The summary, the glossary and the shown English name Rav Chisda.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbah bar Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "רבה בר רב הונא אמר דיקלא"
+   },
+   "problem": "The date palm opinion is that of Rabbah bar Rav Huna. No Rabbah bar Rav Chisda is on the page.",
+   "fix": "Rabbah bar Rav Huna"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ורבי יוחנן אמר אפילו פציעה"
+   },
+   "problem": "\"Even a wound\" is said by Rabbi Yochanan, who disagrees with Reish Lakish. The step gives it to Reish Lakish, against its own source note and the rest of the topic.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "לא קמיבעיא ליה אלא חבלה"
+   },
+   "problem": "Nothing on the page speaks of later practice. The lines only say what Rabbi Elazar asked about, and the topic is cut off unresolved.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "פציעה ס\"ד אפילו רבי אלעזר לא קמיבעיא ליה אלא חבלה"
+   },
+   "problem": "The Gemara sets two words against each other, petziah and chavalah. The text says three and then lists only two.",
+   "fix": "two words"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "a person is not forbidden to injure his daughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דאין אדם רשאי לחבול בבתו"
+   },
+   "problem": "Rashi says a person is not permitted to injure his daughter. The English says the opposite, and contradicts its own continuation that he transgresses a prohibition.",
+   "fix": "for a person is not permitted to injure his daughter"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "the Merciful One did grant him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לא זכי ליה רחמנא"
+   },
+   "problem": "Rashi says that in the case of his son the Torah did not grant the father anything, in contrast to his minor daughter on the next line. The English drops the \"not\".",
+   "fix": "\"His son\" - the Merciful One did not grant him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "\"It should be given to their father\" - for what is the difference?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "סחר סבב לפתחי העיר"
+   },
+   "problem": "This is the English of Rashi line 17. Line 14 says: \"go around\", circle about to the doors of the city, and then opens the comment on \"for the surplus\".",
+   "fix": "\"go around\" - circle about to the doors of the city. \"For the surplus\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "\"go around\" - circle about to the doors of the city. \"For the surplus\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לאבוה בעי למיתבא ליה"
+   },
+   "problem": "This is the English of Rashi line 14. Line 17 comments on \"it should be given to their father\" and asks what the difference is.",
+   "fix": "\"It should be given to their father\" - for what is the difference?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 315,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Passages cited from elsewhere (Gittin chapter 2, Ketubot 43a, Bava Metzia 12b) were not looked up, since only the packet may be opened.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

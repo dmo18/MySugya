@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-8b-c4",
+ "daf": "8b",
+ "pageReading": "Lines 1-4: objection (let the buyer make the threat to an injured party too), answered by the Gemara: orphans, so the threat cannot be the reason. Lines 4-7: instead the buyer may refuse the rule that was made for his benefit. Lines 7-9: this follows Rava (one who refuses such a rule is heeded). Lines 9-11: 'such as this' is Rav Huna's wife who refuses support and does not work. Lines 11-16: obviously a buyer who sold middle and poor and kept the best has all claimants collect from the best. Lines 16-27: if he sold the best, Abaye thought all collect from it; Rava: the second buyer gets every right of the first and may send them to middle and poor. Lines 27-38: Rava: Reuven sold all to Shimon, Shimon one field to Levi; the creditor collects from either, only if Levi bought middle land and left none like it with Shimon. Lines 39-45: Abaye: seller with guarantee may litigate with the creditor; some say even without. Lines 45-46: Abaye begins a case of a sale without guarantee, cut off; line 47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "This is like Rav Huna, who says that if a person says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     11
+    ],
+    "quote": "דאמר רבא כל האומר אי אפשי בתקנת חכמים"
+   },
+   "problem": "Rava and Rav Huna are exchanged through the topic. Rava says that one who refuses such a rule is listened to (lines 7-9); Rav Huna says that a wife may refuse support and not work (lines 9-11).",
+   "fix": "Give the general rule to Rava (display.whats, takeaway, step 4 speaker, finalRuling) and the wife example to Rav Huna (display.whats, step 5 speaker and text, learningBlocker, misconception correction, quiz question)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     7
+    ],
+    "quote": "אלא משום דאמר להו טעמא מאי אמור"
+   },
+   "problem": "The answer that the buyer may refuse the rule is the Gemara's own, not Rava's; Rava is cited only afterwards, as support (line 7).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that the Sages gave a wife support in return for her work because her work might not be enough to feed her",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "יכולה אשה שתאמר לבעלה איני ניזונית ואיני עושה"
+   },
+   "problem": "The Gemara gives no reason for the enactment; the reason that her work might not suffice is Rashi's (Rashi lines 25 to 28).",
+   "fix": "Say that Rashi explains this reason."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "דכל זכותא דה\"ל לראשון בגוה זבין"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency; the sentence is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "הנחתי לך מקום לגבות ממנו"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency; the sentence is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     27
+    ],
+    "quote": "מה מכר ראשון לשני כל זכות שתבא לידו"
+   },
+   "problem": "The page reports Rava's answer to Abaye but never states that the halakha follows it.",
+   "fix": "Rava says that a second buyer gets every right that the first buyer had in the field, so he can use the first buyer's argument."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Some say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "ולא מצי א\"ל לאו בעל דברים דידי את"
+   },
+   "problem": "This reason is part of Abaye's statement; the 'some say' view begins only afterwards on line 43.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "\"I will be supported\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "איני ניזונית. משלך"
+   },
+   "problem": "The Hebrew says I will not be supported; the English drops the negation.",
+   "fix": "\"I will not be supported\" - from what is yours: \"And I will not do\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "I do want a rule of the Sages",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "אי אפשי בתקנת חכמים"
+   },
+   "problem": "אי אפשי means I do not want; the English says the opposite.",
+   "fix": "that we said, \"I do not want a rule of the Sages\","
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "what you take from Shimon will come back to me, for I took the guarantee upon myself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "גובה מזיבורית דא\"ל את בעל דברים"
+   },
+   "problem": "This English belongs to line 65; line 53 says he collects from poor land, for he says to him, You are the one.",
+   "fix": "he collects from poor land, for he says to him, \"You are the one"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "he collects from poor land, for he says to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "מה שאתה מוציא משמעון יחזור עלי"
+   },
+   "problem": "This English belongs to line 53; line 65 says that what you take from Shimon will come back to me.",
+   "fix": "what you take from Shimon will come back to me, for I took the guarantee upon myself:"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi's citation of Ketubot and Shevuot 41a was not looked up outside the packet."
+ ]
+}

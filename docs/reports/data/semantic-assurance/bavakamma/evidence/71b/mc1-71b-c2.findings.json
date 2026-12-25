@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-71b-c2",
+ "daf": "71b",
+ "pageReading": "Lines 1-2: end of the question carried from 71a, why the Sages exempt according to the view that it is rabbinic; answer: they exempt in the other cases, idol worship and the stoned ox. Lines 3-7: why does Rabbi Meir make the slaughterer for idol worship liable, since the first bit forbids the animal; Rava: he worships it at the end of slaughter. Lines 7-17: the stoned ox is forbidden for benefit; Rava: it was given to a guardian, damaged, warned and sentenced there; Rabbi Meir holds like Rabbi Yaakov (returnable after sentence) and Rabbi Shimon (what causes money is money; mishna of consecrated animals). Lines 18-23: Rav Kahana before Rav Zevid: how only Rabbi Meir when Rabbi Shimon exempts only in these two; answer: he concedes only about slaughter for healing or dogs. Lines 23-30: mishna quoted; Rava asks Rav Nachman about an ox of two partners with admission to one; five oxen or also halves; Rav Nachman: not halves. Lines 30-38: Rava objects from the father's case; Rav Nachman: the father stood trial; Rava: then distinguish within that case; Rav Nachman: yes, the latter clause follows the first. Lines 38-40: in the morning Rav Nachman says even five half-oxen; why not said at night is cut off (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted/forbidden)",
+   "quote": "the animal is permitted for any benefit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אסרה אידך איסורי"
+   },
+   "problem": "The Hebrew says the first bit of slaughter makes the animal forbidden for benefit, not permitted.",
+   "fix": "after the first bit of slaughter the animal is forbidden for any benefit"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בגמר זביחה הוא עובדה"
+   },
+   "problem": "Nothing on this amud mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "באומר בגמר זביחה הוא עובדה"
+   },
+   "problem": "The page states no halachic ruling; Rava only sets up the case that answers an objection.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Meir answers that the owner had given the ox to a guardian",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     12
+    ],
+    "quote": "אמר רבא הכא במאי עסקינן"
+   },
+   "problem": "Rava and Rabbi Meir are exchanged through the topic: Rava gives the answer and says Rabbi Meir holds like Rabbi Yaakov and Rabbi Shimon.",
+   "fix": "Rava answers; Rabbi Meir holds like Rabbi Yaakov and like Rabbi Shimon; it is Rabbi Meir who makes him liable. Correct every listed field."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that this is a thief who stole offerings from the owner's house",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     23
+    ],
+    "quote": "גנב שגנב קדשים"
+   },
+   "problem": "The thief who stole offerings from the owner's house and the double payment are Rashi's explanation; the Gemara only quotes Rabbi Shimon's words.",
+   "fix": "Rashi explains that this is a thief who stole offerings from the owner's house, and he is liable to pay the double payment."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an ox of three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "של שני שותפין"
+   },
+   "problem": "The ox belongs to two partners, not three.",
+   "fix": "two partners (and 'the other one' of the two)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "ואפי' חמשה"
+   },
+   "problem": "Rav Nachman reads the words in two ways: first excluding five half-oxen, then including them.",
+   "fix": "Rav Nachman reads the same words in two ways."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three clauses about the father",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "נסיב סיפא נמי"
+   },
+   "problem": "The mishna has two clauses about the father here, the first and the last.",
+   "fix": "The two clauses about the father differ in order."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, citing the mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "א\"ל חמשה בקר אמר רחמנא"
+   },
+   "problem": "This step is Rav Nachman's reply to Rava; it is not Rava and it does not cite the mishna.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "it is a slaughter that is fit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דשחיטה שאינה ראויה"
+   },
+   "problem": "Rashi says it is a slaughter that is not fit.",
+   "fix": "because it is a slaughter that is not fit, and like the words of Rabbi Shimon."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "from its beginning it became permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ומתחילתה נאסרה"
+   },
+   "problem": "Rashi says it became forbidden from the beginning.",
+   "fix": "and from its beginning it became forbidden because of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "it was not his but belonged to hekdesh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ונאסרה עליו והוה"
+   },
+   "problem": "The English of line 7 is that of line 23; line 7 says it became forbidden to him and it is as if he threw it.",
+   "fix": "and it became forbidden to him, and it is as if he had thrown it"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "and it became forbidden to him, and it is as if he had thrown it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "דלאו דידיה הוה אלא דהקדש"
+   },
+   "problem": "The English of line 23 is that of line 7; line 23 says it was not his but belonged to hekdesh.",
+   "fix": "it was not his but belonged to hekdesh, since"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The mishna text at 74b and the Exodus verse numbering were not checked against any outside source."
+ ]
+}

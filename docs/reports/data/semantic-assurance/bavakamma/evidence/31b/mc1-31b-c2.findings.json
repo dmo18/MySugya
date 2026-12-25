@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-31b-c2",
+ "daf": "31b",
+ "pageReading": "Lines 1-3 (continuing 31a): the first who fell is certainly negligent; the second is liable for his body since he could have stood up, exempt for his property since he did not dig this pit. Lines 3-5: objection from a teaching that all are liable for their bodies and exempt for their property, seemingly including the first; answer: except the first. Lines 6-10: it says all of them; Rav Adda bar Ahava: the injured; rejected, it should then say the injured. Lines 10-14: rather Rava said the first is liable for the second's body and property, the second for the third's body but not property, being a pit, and a pit is not liable for vessels. Lines 14-16: fine for Shmuel (every obstacle is a pit), not for Rav (only if disowned). Lines 17-19: really as first said; Rav Adda bar Minyumi before Ravina: the teaching is about vessels damaged by vessels. Lines 19-23: if they fell because of the first he is liable for all; how? Rav Pappa: blocked the road like a shilda; Rav Zevid: like a blind man's stick. Lines 23-27: Mishnah: barrel and beam, broken jug, exempt since both may walk; beam owner first, barrel owner last, broken barrel, beam owner exempt. Line 28: catchword ואם, continuing on 32a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "רב זביד אמר"
+   },
+   "problem": "The stick of the blind is Rav Zevid's picture, not Rav Pappa's.",
+   "fix": "Rav Zevid"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity (P7)",
+   "quote": "a thing he did disown is a pit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "דמידי דלא אפקריה הוי בור"
+   },
+   "problem": "Rashi says that for Shmuel a thing he did NOT disown is a pit; the English says the opposite.",
+   "fix": "who says that a thing he did not disown is a pit"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "some of them are liable and some of them are obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "יש מהן חייב ויש מהן פטור"
+   },
+   "problem": "Rashi says some are liable and some are exempt; 'obligated' reverses the second half.",
+   "fix": "some of them are liable and some of them are exempt"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 helper English does not translate its line (P7)",
+   "quote": "for he says to him: This pit, I did not dig it. And we do not read here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "תקלותיו ברה\"ר משום הכי ממון"
+   },
+   "problem": "The helper English of Rashi 27 and Rashi 61 is exchanged: line 27 speaks of his obstacles in the public domain, line 61 of 'This pit, I did not dig it' and the reading.",
+   "fix": "Swap the English of rashi[27] and rashi[61]."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "There are three versions of Rava's words here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "לעולם כדאמר מעיקרא"
+   },
+   "problem": "The amud has two versions of Rava's words (the first explanation and the one after 'Rather, Rava said'), and the same field then describes only two.",
+   "fix": "There are two versions of Rava's words here."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "The Mishnah gives three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "היה בעל הקורה ראשון ובעל חבית"
+   },
+   "problem": "Only two cases are given on the amud, and the field itself lists two and says 'In both'.",
+   "fix": "The Mishnah gives two cases"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "לעולם כדאמר מעיקרא"
+   },
+   "problem": "The page states no halachic ruling; it only returns to the first explanation of Rava's words.",
+   "fix": "Leave finalRuling empty, or name it as Rava's statement without saying the halacha follows it."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מחמת ראשון נפלו ראשון חייב בנזקי כולם"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that they struck one another.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "ופגע זה בזה"
+   },
+   "problem": "That they struck one another is Rashi's comment; no Gemara on this amud states it.",
+   "fix": "Rashi explains that they struck one another."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "not arguing about whether the first is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "ראשון חייב בנזקי כולם"
+   },
+   "problem": "The teaching makes the first liable, so 'exempt' is the odd term here and may confuse.",
+   "fix": "not arguing about whether the first is liable",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-031b-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "segment gloss against Rashi",
+   "quote": "he blocked the road like a skeleton",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-031b-l19",
+    "quote": "לְאוֹרְחֵיהּ כְּשִׁלְדָּא"
+   },
+   "problem": "Rashi 63 explains shilda as a carcass (nevela), not a skeleton.",
+   "fix": "like a carcass [keshilda]",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-031b-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "segment gloss against Rashi",
+   "quote": "He fell diagonally",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-031b-l19",
+    "quote": "כְּחוּטְרָא דְסַמְיוּתָא"
+   },
+   "problem": "The Hebrew has no 'diagonally', and Rashi 64 speaks of the stick stretched across the width of the road.",
+   "fix": "He fell across the road like a blind man's stick",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The verses or cross references Rashi cites (29a, Niddah 28a) were not looked up on those pages.",
+  "Rashi 54's idiom 'tafach be'apei' was left as rendered; its sense cannot be settled from the packet.",
+  "Rambam attribution cannot be checked from the packet."
+ ]
+}

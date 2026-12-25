@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-17a-c2",
+ "daf": "17a",
+ "pageReading": "L1: end of the 16b dispute (seven, some say thirty). L1-6 baraita: Rabbi Yehuda, Hezekiah had 36,000 with bared shoulders; Rabbi Nechemya objects (done before Ahab) and says a Torah scroll was laid on the bier and they said he fulfilled it. L6-9 Gemara: we do this now; two answers (we take out but do not lay down; or we lay it down but do not say fulfilled). L9-14 Rabbah bar bar Chana with Rabbi Yohanan: even fulfilled is said, taught is not. L14-16 Gemara: study leads to action; learning versus teaching. L16-31 Rabbi Yohanan citing Rabbi Shimon ben Yohai on Isaiah 32:20: Torah and kindness merit two tribes, Joseph and Issachar; two versions. L32 Hadran. L33-41 Mishnah: foot mu'ad to break while walking; kicking or pebbles half; first vessel full, last half; chickens mu'ad, tied object or hopping half. L42 Gemara heading.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (the two sages exchanged)",
+   "quote": "Rabbi Nechemya says that 36,000 people with bared shoulders went out before him. Rabbi Yehuda objects",
+   "problem": "The 36,000 with bared shoulders is Rabbi Yehuda's view; Rabbi Nechemya objects that this was done before Ahab and gives the Torah scroll. The topic exchanges the two in whats, three step speakers, coreTension and the first quiz question.",
+   "fix": "Swap the names: Rabbi Yehuda says 36,000; Rabbi Nechemya objects and says they laid a Torah scroll on his bier.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דברי ר' יהודה א\"ל ר' נחמיה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah bar bar Chana",
+   "problem": "This answer is the anonymous Gemara's. Rabbah bar bar Chana first speaks on line 9, after it.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אפוקי מפקינן אנוחי לא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is aggadic and analytical; the page states no halachic ruling, so a bottom line saying the halacha follows it goes beyond the page.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "הא למיגמר הא לאגמורי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "כל העוסק בתורה ובגמילות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the meaning of the Mishnah",
+   "problem": "The words quoted are a verse (Isaiah 32:20), introduced by מאי דכתיב, not a Mishnah.",
+   "fix": "What is the meaning of the verse \"Happy are you that sow ...\"?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מאי דכתיב אשריכם זורעי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since in the public domain the owner is liable",
+   "problem": "Rashi says that in the public domain the owner is exempt for pebbles, not liable.",
+   "fix": "since in the public domain the owner is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דברה\"ר פטור כדאוקימנא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One step can lead to three different payments",
+   "problem": "The Mishnah gives only two payments for one step: full damage for the first vessel and half for the last.",
+   "fix": "One step can lead to two different payments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "משלם נזק שלם ועל האחרון משלם"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "for the delil is a case of pebbles, as is explained in the Gemara:",
+   "problem": "The line says he went into the lavatory and told us this; the English shown belongs to line 46.",
+   "fix": "he was going into the lavatory, he said this to us:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "הוה עייל לבית הכסא אמר לן הכי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "he went into the lavatory, he told us this:",
+   "problem": "The line says the delil is a case of pebbles, as explained in the Gemara; the English shown belongs to line 9.",
+   "fix": "for the delil is a case of pebbles, as is explained in the Gemara:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "דדליל היינו צרורות כדמפרש בגמ'"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to liable him in the public domain",
+   "problem": "לפוטרו means to exempt him, the opposite of liable.",
+   "fix": "of regel [damage by walking], to exempt him in the public domain.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "לפוטרו בר\"ה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S3",
+   "rule": "P1 / P14 the catchword is not a comment",
+   "quote": "it is a comment of its own",
+   "problem": "The line is only the catchword for the next amud, not a comment in its own right.",
+   "fix": "Drop \"it is a comment of its own\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "גמ'"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-017a-l14].en"
+   ],
+   "severity": "S2",
+   "rule": "segmentEn gloss contradicting the Hebrew and Rashi",
+   "quote": "why mention that he studied it",
+   "problem": "The unique praise in question is that Hezekiah taught (לימד), per Rabbi Yohanan and Rashi, not that he studied.",
+   "fix": "why mention that he taught it?",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-017a-l14",
+    "quote": "הָא לְמִיגְמַר, הָא לְאַגְמוֹרֵי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-017a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn added gloss",
+   "quote": "to ask</b> him about this <b>statement",
+   "problem": "The Hebrew says to ask about a teaching, not about 'this' statement on Hezekiah.",
+   "fix": "to ask him about a teaching",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-017a-l09",
+    "quote": "לְמִשְׁאַל שְׁמַעְתָּא"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 140,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rambam reference and II Chronicles/Aramaic translations were not looked up outside the packet",
+  "Tosafot and the printed page scan were not available"
+ ]
+}

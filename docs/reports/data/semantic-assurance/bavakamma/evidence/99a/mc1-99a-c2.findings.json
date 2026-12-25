@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-99a-c2",
+ "daf": "99a",
+ "pageReading": "Lines 1-12: the Gemara infers from the mishna of the dyer (quoted from 98b) that the gain is not paid and suggests a craftsman acquires the gain in the vessel; Shmuel: it burned at the moment of falling. Asked whether he rejects Rav Asi; he could say the wool and herbs are the householder's; then it should say wool and herbs; rather he only puts off the proof. Lines 12-28: baraita on a garment given to a craftsman and delayed wages, objection from uman koneh, Rav Mari: thick garment, softening is gain, answer: hired per tread; supports Rav Sheshet on contract work; does Rav Sheshet disagree with Rav Asi? Shmuel bar Acha: letter carrier. Lines 28-46: baraita of Rabbi Meir and the Rabbis on 'make me bracelets'; money means other money; first explanation (gain) rejected; alternatives: when wage is owed, or betrothal with a loan; line 46 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and if not for the rule that a craftsman acquires the gain in the vessel, on account of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "הואיל ומהדר לאוקמי"
+   },
+   "problem": "The English does not translate this line; it is the English that belongs to entry 39.",
+   "fix": "since he goes out of his way to explain the mishna in this way; and from now on we would not act like Rav Asi,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "since he goes out of his way to explain the mishna in this way; and from now on we would not act like Rav Asi,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ואי לאו דאומן"
+   },
+   "problem": "The English does not translate this line; it is the English that belongs to entry 3.",
+   "fix": "and if not for the rule that a craftsman acquires the gain in the vessel, on account of"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "He was not only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דחויי מדחי ליה"
+   },
+   "problem": "The Hebrew has no 'not only'; it says he is putting it off, and the added negation reverses the sense.",
+   "fix": "and pays only the value of his wool. \"He is only"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "Rav Sheshet agrees with Rav Asi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "פליגא דרב ששת"
+   },
+   "problem": "פליגא means disagrees, not agrees.",
+   "fix": "\"Shall we say that Rav Sheshet disagrees with Rav Asi\" -"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "we learn from it that Shmuel agrees with Rav Asi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "דשמואל פליג אדרב אסי"
+   },
+   "problem": "Rashi says we do not learn from the mishna that Shmuel disagrees with Rav Asi; the step says 'agrees'.",
+   "fix": "but it is not that we learn from it that Shmuel disagrees with Rav Asi."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אלא שמואל דחויי"
+   },
+   "problem": "The sentence saying Shmuel was only putting off the proof is the Gemara speaking about Shmuel, not Shmuel.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "דחויי קא מדחי"
+   },
+   "problem": "Nothing on the page or in its Rashi speaks of practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah speaks of one who gave his garment to a craftsman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "תא שמע הנותן"
+   },
+   "problem": "The source is a baraita quoted with תא שמע, not a Mishnah; the same field and argumentFlow call it a baraita.",
+   "fix": "A baraita speaks of one who gave his garment to a craftsman"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel bar Acha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ואמר להו רב ששת"
+   },
+   "problem": "The step is the question put to Rav Sheshet and Rav Sheshet's answer; Shmuel bar Acha speaks only later, about the letter.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "offers three other explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "ואי בעית אימא"
+   },
+   "problem": "After rejecting the first suggestion the Gemara gives two other explanations: the timing of the wage, and betrothal with a loan.",
+   "fix": "offers two other explanations"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "The three views of the wage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רבי מאיר סבר אין לשכירות"
+   },
+   "problem": "The step has two views about the wage: Rabbi Meir's (only at the end) and the Rabbis' (from beginning to end).",
+   "fix": "The two views of the wage"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דכולי עלמא ישנה"
+   },
+   "problem": "The page states no halachic ruling; the Gemara leaves the explanations open, and the field derives a ruling of its own.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 291,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Old French glosses in Rashi 17 were not checked beyond the printed letters",
+  "Hebrew letters were not checked against a printed Vilna"
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "module": "bavakamma",
+ "daf": "86b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-86b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a3518b204d8282c37",
+   "rulings": {
+    "mc1-86b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[3].speaker reads 'Mishnah', matching נפל מן הגג והזיק ובייש inside the Mishnah, before גמ'. This finding describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean display.whats has no sentence on later practice; it ends with Rabbi's baraita on קטן פעמים יש לו פעמים אין לו. This finding describes only a planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean coreMove, takeaway and correction all say two exclusions, matching בלא ראות למעוטי and בבלי דעת למעוטי. This finding describes only a planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean argumentFlow[3].text says 'Rashi explains that blind people cannot be witnesses', correctly crediting עדים אי אפשר בסומין to Rashi. This finding describes only a planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[9].speaker reads 'Gemara, for Rabbi Yehuda', which fits חייבי מלקיות אתיא רשע רשע before תניא אידך. This finding describes only a planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[9].text says 'Those liable to lashes', matching חייבי מלקיות. This finding describes only a planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2].finalRuling is empty, so neither side of דברי ר' יהודה ר' מאיר אומר is given as halacha. This finding describes only a planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[8].en says 'though he does not take it to heart', matching על פי שאינו שם על לבו. This finding describes only a planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[10].en says 'a blind person has no humiliation; if he humiliated another', matching סומא אין לו בושת אם בייש חבירו. This finding describes only a planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[20].en says 'and here it was without seeing' then the 'killer' opening, matching וכאן היה בלא ראות: אתיא רוצח. This finding describes only a planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[21].en says 'from those liable to exile', matching רוצח מחייבי גליות. This finding describes only a planted change."
+     }
+    },
+    "mc1-86b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2].text says a sleeping person who humiliated is exempt, matching וישן שבייש פטור. This finding describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2].speaker reads 'Mishnah', the source of וישן שבייש פטור. This finding describes only a planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean takeaway.text has no mention of the Rambam; it states only the Mishnah's ופטור על הבושת עד שיהא מתכוין. This finding describes only a planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "All the named clean fields that name the asker say Rabbi Abba bar Memel, matching בעי ר' אבא בר ממל. This finding describes only a planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2] has speaker 'Gemara, citing Rabbi Meir' and 'Rabbi Meir says', matching ר\"מ אומר חרש וקטן. This finding describes only a planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Both clean visualizableElements items say two sides, matching כיסופא or זילותא and כיסופא דידיה or בושת משפחה. This finding describes only a planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[1].finalRuling is empty, as the question או דלמא משום בושת משפחה requires. This finding describes only a planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean display.whats says 'Rashi explains that for Rabbi Yehuda' the blind person is exempt, crediting Rashi's אם בייש חבירו פטור correctly. This finding describes only a planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[11].en opens 'he is exempt. But our Mishnah teaches', matching פטור ומתניתין קתני. This finding describes only a planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[12].en says 'it did not teach this', matching ובסומא לא תנא הכי. This finding describes only a planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[14].en gives 'your eye shall not pity him' and 'About humiliation too it is written', matching לא תחוס עינך עליו בבושת נמי כתיב. This finding describes only a planted change."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[18].en says 'of the other person, how can he testify?', matching של חבירו היאך יעיד: בלא ראות. This finding describes only a planted change."
+     }
+    }
+   }
+  }
+ ]
+}

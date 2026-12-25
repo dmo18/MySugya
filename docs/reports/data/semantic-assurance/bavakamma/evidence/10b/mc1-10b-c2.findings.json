@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-10b-c2",
+ "daf": "10b",
+ "pageReading": "Lines 1-2: end of the bundle question (obvious if the fire needed him, nothing done if not). 2-9: Rav Pappa raises the baraita of five on a bench and a sixth who breaks it, adds Pappa bar Abba; Gemara asks what the case is and how the baraita is explained. 9-12: it would have broken in two hours, now in one; they can blame him. 12-14: but he can blame them; rather it broke as he leaned on them. 14-16: obvious? no, teaches his force is like his body. 17-21: baraita of ten with ten sticks, Rabbi Yehudah ben Beteira makes the last liable. 21-25: does not speak of killing, or of a dispute; explained like the Rabbis against Rabbi, not like Rabbi Yehudah ben Beteira. 25-27: 'payments of its damage', owners deal with the carcass. 27-33: sources: Rabbi Ami (yashlimenna), Rav Kahana (up to the torn animal), Chizkiyah and his school (carcass to the victim), Abaye explains why. 34-39: why all are needed. 39-42: Rav Kahana to Rav: why a verse, given payment with anything; answer: depreciation of the carcass. 43-44: is that a Tannaitic dispute; baraita cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אמר ר' אמי דאמר"
+   },
+   "problem": "Abaye and Rabbi Ami are exchanged through the topic: the yeshallemenna / yashlimenna reading is Rabbi Ami's (lines 27 to 28), and the 'ox for the ox' argument explaining 'the carcass shall be his' is Abaye's (lines 32 to 33, אמר אביי).",
+   "fix": "Rabbi Ami reads 'shall complete it'; Abaye explains why the carcass cannot go to the one who did damage."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אלא בתשלומי נזקו"
+   },
+   "problem": "The step on 'payments of its damage' is the anonymous Gemara's inference (lines 25 to 27); neither Abaye nor any named sage says it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hours",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מיתבר בתרי שעי"
+   },
+   "problem": "The Gemara says that without him the bench would have broken in two hours, not three.",
+   "fix": "two hours"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "only the last one is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "האחרון חייב מפני שקירב"
+   },
+   "problem": "Rabbi Yehudah ben Beteira holds that the last one is liable, not exempt.",
+   "fix": "only the last one is liable"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "דלא כר' וכרבנן מוקמינן"
+   },
+   "problem": "The lines state how the baraita is to be explained, not a halachic ruling; the field turns an analytical conclusion (one of two alternative answers) into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "לא נצרכא אלא"
+   },
+   "problem": "Nothing on the page speaks of any later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the last one is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "למיתני דאחרון חייב"
+   },
+   "problem": "Rashi says it had to teach that the last one is liable.",
+   "fix": "it had to teach that the last one is liable"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "and he is liable at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ואינו חייב כלום"
+   },
+   "problem": "Rashi says 'and he is not liable for anything'.",
+   "fix": "and he is not liable at all"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else",
+   "quote": "of death until the time of standing in court",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "לא שכיחא. שיהא אדם מזיק בהמה"
+   },
+   "problem": "The English of entries 63 and 69 is exchanged; entry 63's Hebrew is about 'not common' and the torn animal.",
+   "fix": "is not common\" - that a person damages the animal of his fellow. Therefore the verse was not strict with him, to make him work at selling the carcass: \"A torn animal, which is by itself\" - that the wolf"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else",
+   "quote": "that a person damages the animal of his fellow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "ועד שעת העמדה בדין"
+   },
+   "problem": "Entry 69's Hebrew is about the loss from death until the court hearing; it shows entry 63's English.",
+   "fix": "of death until the time of standing in court, it is the loss of the one harmed, and the one who did damage pays him what the damage is, more than the money that the carcass was worth at the time of death:"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis",
+   "quote": "And one does not explain it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ואיבעית אימא בפלוגתא לא קמיירי"
+   },
+   "problem": "The two answers are alternatives ('if you wish, say'), but the resolution joins them with 'And' as if both hold together.",
+   "fix": "Either it does not speak of killing, or it does not speak of a dispute."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Follow the many, even in a dispute.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ולא כרבנן לא מוקמינן"
+   },
+   "problem": "'Even in a dispute' is muddled, since following the majority only arises in a dispute; the point is which side a baraita is explained by.",
+   "fix": "In a dispute, explain it like the Rabbis."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "does most of the killing, and",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "רוב מיתתו הוא עושה אלא"
+   },
+   "problem": "אלא here means 'only, however', rendered 'and'.",
+   "fix": "does most of the killing, only"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "Rashi 1-13 explain Gemara of the previous amud and are shown under the first segment of this amud; not rated",
+  "Content of 9b (relatedSugyot reason) is not in the packet"
+ ]
+}

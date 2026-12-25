@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-21a-c2",
+ "daf": "21a",
+ "pageReading": "L1 end of Rabbah's sentence from 20b. L1-5 Rabbi Abba bar Zavda's question for Rav Huna, who dies. L5-10 Rabbah bar Rav Huna in the name of Rav: no rent; renter from Reuven pays Shimon; Gemara: standing for rent or not. L11-18 Rabbi Chiyya bar Avin, same pair, same resolution. L18-24 Rav Sechorah with the verse, Mar bar Rav Ashi, Rav Yosef; difference: wood and straw. L24-31 Rav Nachman and the mansion on orphans' heap. L31-35 Mishnah quoted; Rav: when it turns; Shmuel: even turning exempt; liability when it left the square. L35-40 second version, Rav liable, Shmuel exempt. L40-44 Rav Nachman bar Yitzchak objects from the store entrance and answers: corner. L44-53 third version: all agree turning is liable, dispute on a place set aside; suggestion about a pit in one's own property. L53-54 reply for Rav cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak says that even when it turns, he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ושמואל אמר אפילו"
+   },
+   "problem": "The one who disagrees with Rav and exempts even when the animal turns is Shmuel, not Rav Nachman bar Yitzchak, in both versions of the dispute.",
+   "fix": "Replace Rav Nachman bar Yitzchak with Shmuel wherever he is named as Rav's opponent."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel raises the objection and also gives the answer to it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "מתיב רב נחמן בר יצחק"
+   },
+   "problem": "The objection from the store entrance, and its answer, are Rav Nachman bar Yitzchak's, not Shmuel's.",
+   "fix": "Rav Nachman bar Yitzchak raises the objection and answers it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah bar Rav Huna, in the name of his father, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בעלים מאי עבידתייהו הכי קאמר"
+   },
+   "problem": "The question about the owners and its explanation are the anonymous Gemara's, on a statement reported by Rabbi Chiyya bar Avin. Rabbah bar Rav Huna does not speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that then the one benefits and the other loses.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דהוה ליה זה נהנה וזה חסר"
+   },
+   "problem": "The Gemara only distinguishes standing for rent from not standing for rent. The reason that one benefits and the other loses is Rashi's.",
+   "fix": "When the house stands for rent. Rashi explains that then the one benefits and the other loses."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara says that the three reasons differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "Only two reasons are given, the verse of She'iyah and Rav Yosef's. Mar bar Rav Ashi only adds that he saw the demon.",
+   "fix": "two reasons"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רב יוסף אמר ביתא"
+   },
+   "problem": "The page states no ruling in these words. The line presents Rashi's explanation as a halachic conclusion that the Gemara never draws.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "זיל פייסינהו ליתמי ולא אשגח"
+   },
+   "problem": "Nothing on the page speaks of doubt or of any general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he would hold the owner of the pit exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "קסבר בור ברשותו חייב"
+   },
+   "problem": "The Gemara says that Rav, who exempts here, holds that one is liable for a pit in one's own property.",
+   "fix": "where Rav exempts the animal's owner, he would hold the owner of the pit liable, and Shmuel the other way around."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says other than the line",
+   "quote": "its walking and ate it. \"Shall we say\" - that Rav and Shmuel,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "וקאמר צריך להעלות"
+   },
+   "problem": "The English belongs to a different Rashi line (59). This line says that he must pay rent.",
+   "fix": "and he says that he must pay him rent, and the first part"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says other than the line",
+   "quote": "and he says that he must pay him rent, and the first part",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "הלוכה ואכלתן"
+   },
+   "problem": "The English belongs to Rashi line 5. This line says the animal ate the produce in the course of walking, then opens the lemma 'Shall we say'.",
+   "fix": "its walking, and ate them. \"Shall we say\" - that Rav and Shmuel,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation reversed",
+   "quote": "for this [storage] is settling it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "דאין זה ישוב"
+   },
+   "problem": "Rashi says that this is not settling the house. The English drops the negation.",
+   "fix": "is present, for this [storage] is not settling it, and this one who lived in it did well"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says the opposite",
+   "quote": "holds that he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70
+    ],
+    "quote": "ושמואל סבר פטור"
+   },
+   "problem": "Rashi says that Shmuel holds exempt (for the pit). The English says obligated.",
+   "fix": "has acquired them. \"And Shmuel\" - holds that he is exempt; therefore an animal that ate it is liable, since"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 72,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Tosafot and printed page scan are not in the packet",
+  "Isaiah 24:12 reference checked from memory only"
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-28a-c2",
+ "daf": "28a",
+ "pageReading": "Lines 1-5: reply to the objection from Ben Bag Bag (lone opinion, Rabbis disagree); Rabbi Yannai: break his teeth means in judgment; wording objection, left as kashya. Lines 5-11: baraita of ox on ox, pulled own away exempt; assumed mu'ad, rejected: tam with loss; latter clause liable for pushing, because he should have pulled away. Lines 11-14: courtyard filled with jugs; Rav Nachman bar Yitzchak: out to court, in to bring proof. Lines 14-23: baraita on pierced slave wounded by master, exempt, from lo tikchu kofer; answered as thief slave (why now: fear of master gone); Rav Nachman bar Yitzchak: Canaanite maidservant, permitted until now, forbidden now. Lines 23-30: Mishnah of the jug, stumbled; Rav Zevid for Rava: same if broken, stumbled for the sake of the latter clause. Lines 30-40: baraita cut off her hand means money; when she can save otherwise; Gemara objects and answers that her hand is like a court agent when she cannot. Lines 40-50: Mishnah of public path moved; Rav Zevid for Rava decree; Rav Mesharshiya winding path given; Rav Ashi any side path is winding; why not recover his own: Rav Yehuda's rule. Lines 50-53: pe'ah taken from another side; Rava: exempt from tithe; baraita of ownerless vineyard. Lines 53-54: Mishnah broken jug, Rabbi Yehuda intent. Lines 54-55: Rav Yehuda for Rav, clothes soiled; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ת\"ש שור שעלה ע\"ג חבירו"
+   },
+   "problem": "The ox case is brought with תא שמע as a baraita, not a Mishnah; the topic's own display calls it a baraita.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "a maidservant who is now permitted to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "האידנא היתירא והשתא איסורא"
+   },
+   "problem": "The maidservant was permitted until now and is forbidden now.",
+   "fix": "In the other the slave has a maidservant who was permitted to him until now and is now forbidden."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three explanations of the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "הכא במאי עסקינן בעבדא גנבא"
+   },
+   "problem": "The page gives two explanations of the baraita (a thief slave; Rav Nachman bar Yitzchak's maidservant), and both fields list only two while saying three.",
+   "fix": "two explanations / explained in two ways"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations of who that is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "לישנא אחרינא לשב למי שדינו"
+   },
+   "problem": "Rashi gives two explanations of 'for the one who returns' (one who wants to return to being a slave; another version: one who by law returns to his family), and the sentence lists only two.",
+   "fix": "Rashi gives two explanations of who that is"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אחר אבל אינה יכולה להציל ע\"י דבר אחר"
+   },
+   "problem": "Nothing on the page speaks of doubt or a rule of stringency.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "נעשה ידה כשליח ב\"ד ופטורה"
+   },
+   "problem": "The page states no halachic ruling; it only gives the Gemara's reading of the baraita.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Zevid, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ע\"י דבר אחר פטורה אי הכי אדתני סיפא"
+   },
+   "problem": "The objection from 'but if she cannot save' is the anonymous Gemara; Rav Zevid's statement was about the jug only.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "answers with Rav Ashi's rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "משום דרב יהודה דאמר רב יהודה מיצר שהחזיקו בו רבים"
+   },
+   "problem": "Rav Ashi and Rav Yehuda are exchanged through the topic: Rav Ashi says any path at the side is winding (line 47), and the path-held-by-the-public rule is Rav Yehuda's (line 49).",
+   "fix": "Rav Ashi for 'any path at the side is winding'; Rav Yehuda for 'a path that the public has taken hold of may not be ruined'."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "it was permitted\" - as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "היתירא. דכתיב אם אדוניו יתן לו"
+   },
+   "problem": "The English of Rashi lines 4 and 18 is exchanged: line 4 (mu'ad ox) shows the maidservant verse and line 18 shows the mu'ad ox.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (dropped negative)",
+   "quote": "for it is for himself that this judgment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "דהאי דינא לאו לנפשיה"
+   },
+   "problem": "Rashi says this judgment is not for himself.",
+   "fix": "and to separate him, for this judgment is not for himself"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "anything ownerless is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "אלמא הפקר כל דהו פטור"
+   },
+   "problem": "The Hebrew says ownerless property is exempt, not liable.",
+   "fix": "so it follows that anything ownerless is exempt"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 32
+ },
+ "notChecked": [
+  "The speaker of the opening reply (Rav Yehuda) is not named by any formula on this amud or in the context lines shown; it was accepted as following from the dispute.",
+  "Rashi's cited Peah 1:4 and Bava Kamma 94a were not looked up beyond the page."
+ ]
+}

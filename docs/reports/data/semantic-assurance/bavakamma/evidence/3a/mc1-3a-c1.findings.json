@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-3a-c1",
+ "daf": "3a",
+ "pageReading": "Lines 1: the end of the verse of the baraita from 2b (galal until it is gone; Rashi: the tooth, or dung). 1-7: the Gemara on 've-shilach is the foot': without the verse 'who send the foot', what else could it mean, since horn and tooth are written? Needed, for one might put both phrases on the tooth, one where the principal is destroyed and one where not. 7-11: how then is the tooth liable where the principal is not destroyed? Like the foot, no difference. 11-17: the same on 'u-vi'er is the tooth': one might put both on the foot, one going by itself and one sent. 17-21: the foot going by itself is learned from the tooth. 21-25: let the Torah write only ve-shilach, which fits both foot and tooth (two verses). 25-27: one might take only one of them, foot (common damage) or tooth (pleasure). 27-28: they are equal, so both would come in. 28-30: needed, since one might limit it to where he sent the animal. 30-35: subcategories of tooth (rubbing on a wall, dirtying produce) are like the tooth, so Rav Pappa meant the foot. 35-42: subcategories of foot (body, hair, load, bit, bell) are like the foot, so he meant the pit. 42-43: is ten the primary and nine the subcategory? Neither is written. 44-46: 'the dead one shall be his', and the Sages know ten kills and nine only injures. 46-47: still, one is primary for death and one for injury. 47-49: rather his stone, knife or load left in the public domain; if he made them ownerless, for both Rav and Shmuel this is the pit. 50: catchword 've-i'; the other side is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "comes to make him exempt where it was not destroyed completely",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ושלח אתא לחיוביה היכא דלא כליא קרנא"
+   },
+   "problem": "Rashi says that the word comes to make him liable (לחיוביה) where the principal is not destroyed. The English says exempt, the opposite.",
+   "fix": "are about the tooth, and \"and he sends\" comes to make him liable where it was not destroyed completely, which means, for example,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en",
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its Hebrew line, P7",
+   "quote": "\"and the dead one shall be his\", which means that for a pit of ten,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "נפל שור בבור תשעה ומת פטור"
+   },
+   "problem": "The English of Rashi lines 46 and 49 is exchanged. Line 46 says that an ox fell into a pit of nine and died; line 49 quotes the verse and speaks of a pit of ten. Read in order, the comment now says that the owner is exempt for a pit of ten and liable for death in a pit of nine.",
+   "fix": "rashi[46]: \"an ox fell into a pit of nine and died, the owner of the pit\"; rashi[49]: \"\"and the dead one shall be his\", which means that for a pit of ten,\""
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "it did die because of the pit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "דלא מחמת הבור מת"
+   },
+   "problem": "The negative דלא (end of line 59) is lost. Rashi says that the ox did not die because of the pit, which is why the owner is exempt. The English says that it did, and contradicts its own second half.",
+   "fix": "it did not die because of the pit, since the pit is not deep enough to kill."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 2b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "איצטריך סד\"א אידי ואידי"
+   },
+   "problem": "The answer 'it was needed, you might have thought' is the Gemara's own Aramaic reply to its own question about the baraita. It is not part of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אף רגל לא שנא שלחה שלוחי"
+   },
+   "problem": "Nothing on the page speaks of a doubt or of a general rule of stringency. The lines only compare the foot to the tooth for an animal that was sent or went by itself.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the foot is exempt where the animal goes by itself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רגל דאזלה ממילא מנלן"
+   },
+   "problem": "The Gemara asks for the source that the foot is liable where the animal goes by itself, and the next step answers that sent or by itself makes no difference. 'Exempt' reverses the question and contradicts the topic's resolution.",
+   "fix": "from where do we know that the foot is liable where the animal goes by itself?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "אבל אזלא ממילא לא"
+   },
+   "problem": "The page says nothing about later practice. The lines only explain why the extra phrase was needed.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "הני מילי היכי דשלח שלוחי אבל אזלא ממילא לא"
+   },
+   "problem": "The topic is an analysis of why the Torah wrote two phrases. No line states a ruling or says that the halacha follows anything.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[1].label",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "ten is the primary category and ten is the subcategory",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אב י' ותולדה ט' לא ט' כתיבי ולא י' כתיבי"
+   },
+   "problem": "The shallower pit is nine handbreadths deep, not ten. The topic says ten for both pits throughout, so it makes one depth both cause death and not cause death, and has Rashi exempt the owner for a death in a pit of ten, where he is liable. The page summary and the step notes correctly say nine.",
+   "fix": "Say nine for the shallower pit in every listed field: ten is the primary category and nine is the subcategory; neither nine nor ten is written; ten causes death, while nine causes injury but not death; a pit of nine is primary for injury; Rashi's exemption is for a pit of nine."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that both Rav and Shmuel learn from the pit that a person is liable for any hazard that he made ownerless.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     67
+    ],
+    "quote": "דתרוייהו אמרו כל תקלה שהפקיר נפקא לן מבור דחייב"
+   },
+   "problem": "The Gemara on this amud says only 'both according to Rav and according to Shmuel this is the pit'. The explanation that both learn from the pit liability for any hazard made ownerless is Rashi's.",
+   "fix": "Rashi explains that both Rav and Shmuel learn from the pit that a person is liable for any hazard that he made ownerless."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[4].learning.learnerQuestion"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "Rav Pappa said that some subcategories are not like the primary ones",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "וכי קאמר רב פפא אתולדה דרגל"
+   },
+   "problem": "The wording of Rav Pappa's statement stands only on 2b (lines 4 and 5). This amud only refers back to it. The contrast 'like the tooth, and when Rav Pappa spoke' implies its content, so it does not mislead, but the topic gives it with no mark that it was said on 2b.",
+   "fix": "Mark the statement as carried over from 2b, for example 'Rav Pappa's statement, quoted on 2b, is about subcategories that are not like the primary ones'.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-003a-l48].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, loose gloss",
+   "quote": "any obstacle declared ownerless by its owner that causes damage in the public domain is a subcategory of Pit",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-003a-l48",
+    "quote": "בֵּין לְרַב וּבֵין לִשְׁמוּאֵל הַיְינוּ בּוֹר"
+   },
+   "problem": "The Hebrew says 'this is the pit' (היינו בור), that is, the case is the same as the pit, which is why it does not help find a subcategory unlike it. The gloss 'a subcategory of Pit' blurs that point and differs from the write-up beside it, which follows the Hebrew.",
+   "fix": "any obstacle declared ownerless by its owner that causes damage in the public domain is like Pit itself",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 633,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Verse citations were checked from memory, not against a text of Tanach, because no source outside the folder may be opened.",
+  "The Hebrew letters were not compared with a scan of the printed page.",
+  "The lines 28b, 49b and 50a that Rashi refers to are not in the packet."
+ ]
+}

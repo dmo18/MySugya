@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-9a-c1",
+ "daf": "9a",
+ "pageReading": "1-7: a sentence begun on 8b continues. Claimants came; until he took possession he can back out, afterwards not, since he accepted a tied sack. Possession is from walking the borders (4). Only without a guarantee (4-5); some say even with one, since the seller says show me your deed of seizure and I will pay (5-7).\n7-12: Rav Huna: either money or the best. Rav Nachman objects: \"yashiv\" includes what is worth money, even bran. Answer: he has neither (Rashi: neither money nor fields). Obvious? One might have made him sell and bring money; it teaches not.\n12-35: Rav Asi: money is like land. For what? The best: that is Rav Huna. Two brothers, one with land and one with money: obvious, or the opposite holds. A creditor took one share: Rav Asi already said it in a dispute (Rav: division cancelled; Shmuel: he gave up; Rav Asi: a quarter in land and a quarter in money). Rav: like heirs; Shmuel: like buyers without a guarantee; Rav Asi: in doubt. Return to the best: say \"and so said Rav Asi\".\n35-37: Rabbi Zeira in the name of Rav Huna: for a mitzvah up to a third. What third? Cut off at the catchword, open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "עד שלא החזיק בה יכול לחזור בו משהחזיק בה אין יכול לחזור בו"
+   },
+   "problem": "Nothing on lines 1 to 7 states or implies a general rule about doubts. The lines deal only with when a buyer can back out.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רב הונא אמר או כסף או מיטב"
+   },
+   "problem": "The position \"either money or the best\" is said by Rav Huna. Rav Nachman is the one who objects to it in the next step.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר רב אסי כספים הרי הן כקרקע"
+   },
+   "problem": "Rav Asi and Shmuel are exchanged through the whole topic. Rav Asi says that money is like land and that he takes a quarter in land and a quarter in money (lines 26 to 27), and he is the one in doubt (lines 30 to 32). The page summary, the shown English and the note \"And so said Rav Asi\" have it right.",
+   "fix": "Exchange the two names back in every listed field: Rav Asi says money is like land, takes a quarter and a quarter, and is in doubt; Shmuel says he gave up."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Asi say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ושמואל אמר ויתר"
+   },
+   "problem": "\"He gave up\" is the view of Shmuel, not of Rav Asi. Same exchange of names as the previous finding, seen from the other side; line 29 explains Shmuel by the view that brothers are buyers.",
+   "fix": "Shmuel says that he gave up. Rav Asi says that he takes a quarter in land and a quarter in money."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Huna gives a limit of a third for a mitzvah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מאי שליש אילימא"
+   },
+   "problem": "The amud gives no halachic conclusion and stops in the middle of asking what the third is. The topic itself says that the question is still open, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "divided into four parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "במצוה עד שליש"
+   },
+   "problem": "The limit is a third, so a picture of it needs three parts. Four parts would show a quarter.",
+   "fix": "A pile of coins divided into three parts"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "He does have them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "בדלית ליה לא כסף ולא שדות"
+   },
+   "problem": "The Hebrew says \"he does not have\". The English says the opposite and contradicts the rest of its own line.",
+   "fix": "\"He does not have them\" - neither money nor fields:"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "should not be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דבעל כספים לא ליחייב"
+   },
+   "problem": "לא ליחייב means \"should not be liable\". The brother with the money argues that he does not have to pay.",
+   "fix": "should not be obligated, for he says to the one who has the land,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"Or they are like buyers\" - and he has nothing to claim from him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "כבקרקע בטלה מחלוקת אותה"
+   },
+   "problem": "The English belongs to Rashi line 46. This line ends \"as with land\" and opens the comment on \"the division is cancelled\".",
+   "fix": "as with land: \"The division is cancelled\" - that"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "as with land: \"The division is cancelled\" - that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "אי כלקוחות דמו ואין לו עליו כלום"
+   },
+   "problem": "The English belongs to Rashi line 37. This line explains the side that they are like buyers, so that he has no claim on him.",
+   "fix": "\"Or they are like buyers\" - and he has nothing to claim from him."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 374,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "That the source quoted by Rav Nachman (line 9) is a baraita: this amud does not name its source, only the shown English does.",
+  "Hebrew letters against a printed Vilna."
+ ]
+}

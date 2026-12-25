@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-81a-c1",
+ "daf": "81a",
+ "pageReading": "Lines 1 to 12: a baraita begun on 80b lists permissions: grazing in forests, gathering wood in fields, gathering grasses except from fenugreek, cutting shoots except from olive stumps, using a new spring, hook fishing in the Sea of Tiberias without a barrier that stops boats, relieving oneself behind a fence, walking the paths until the second rainfall, moving to the roadside because of the pegs, cutting one's way out of vineyards, and a met mitzvah acquiring his place. Lines 12 to 14: Rav Pappa limits grazing to small animals among large trees. Lines 15 to 19: the Gemara, unattributed, limits wood to thorns and shrubs, attached, moist, and not uprooted. Lines 20 to 23: are grasses good for fenugreek? A teaching that one need not uproot them suggests not (Rashi: they harm it, so he will remove them anyway). Lines 23 to 26: Rav Yirmeya: that teaching is for seed, the baraita for stalks. Lines 26 to 30: or that is for people and the baraita for animals; Rav Pappa: beds mean people, no beds mean animals. Lines 30 to 37: Rabbi Tanchum and Rabbi Berayes for a certain elder: olive, an egg's size; reeds and vines, from the knot up; other trees, from ubo and not from the point (Rashi has two explanations), from new without fruit and not old with fruit, from a place not facing the sun; then the catchword, with the sentence unfinished.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "from there one may cut",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ומשם אין לקטום"
+   },
+   "problem": "Rashi says one may NOT cut from there, because (line 11) that harms the stumps. The English permits it.",
+   "fix": "and put out branches; and from there one may not cut"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "hard on them. \"And move to the sides of the roads\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ולעשות גדרי קנים במים להלכד שם"
+   },
+   "problem": "The Hebrew speaks of making reed fences in the water to trap fish. The English shown belongs to Rashi line 35.",
+   "fix": "and make fences of reeds in the water, for fish to be caught"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and make fences of reeds in the water, for fish to be caught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ומסתלקין לצידי הדרכים"
+   },
+   "problem": "The Hebrew ends the comment on footsteps being hard on the seeds and opens the comment on moving to the sides of the roads. The English shown belongs to Rashi line 18.",
+   "fix": "hard on them. \"And move to the sides of the roads\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "it is permitted to take them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "ותלשן אסור ליטלן דדעתיה"
+   },
+   "problem": "Rashi says it is forbidden to take the detached thorns, since the owner has them in mind.",
+   "fix": "it is forbidden to take them, for he has"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר רב פפא לא אמרן אלא דקה בגסה"
+   },
+   "problem": "The limit to small animals among large trees is said by Rav Pappa, not by the baraita the Gemara quotes.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ואפי' במחוברין לא אמרן אלא בלח"
+   },
+   "problem": "The moist or dry limit is an unattributed statement of the Gemara about gathering wood. Rav Pappa is named only for the grazing limit in this topic.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "The Gemara forbids only attached thorns and shrubs, not detached ones.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לא אמרן אלא במחוברין אבל בתלושין לא"
+   },
+   "problem": "The Gemara permits only attached thorns and shrubs and does not permit detached ones. The correction states the opposite.",
+   "fix": "It is the reverse. The Gemara permits only attached thorns and shrubs, not detached ones."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah does not let people gather grasses from a field of fenugreek.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ומלקטין עשבים בכל מקום חוץ משדה תלתן"
+   },
+   "problem": "These words are quoted from the baraita of Joshua's conditions at the head of the amud, not from a Mishnah. The other fields of this topic call it the baraita.",
+   "fix": "The baraita does not let people gather grasses from a field of fenugreek."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations of these words",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "ל\"א מחובו של אילן"
+   },
+   "problem": "Rashi gives two explanations: soft thin branches against big thick ones, and (another version) the middle of the tree against its topmost branch.",
+   "fix": "Rashi gives two explanations of these words"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi explains the words about the parts of the tree in three ways",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     59
+    ],
+    "quote": "ל\"א מחובו של אילן"
+   },
+   "problem": "Rashi has two explanations, and the same sentence then lists only two.",
+   "fix": "Rashi explains the words about the parts of the tree in two ways"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מן חדש שאינו עושה פירות ולא מן ישן"
+   },
+   "problem": "Nothing in these lines speaks of doubt or of a general rule of stringency. The elder only says which branches may be cut.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ממקום שאינו רואה את החמה ולא"
+   },
+   "problem": "No line rules that the halacha follows the elder, and his explanation is cut off on this amud, as the topic's own resolution says. The bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-081a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "P10",
+   "quote": "except for olive shoots",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-081a-l01",
+    "quote": "חוּץ\nמִגְּרוֹפִיּוֹת שֶׁל זַיִת"
+   },
+   "problem": "The baraita excludes stumps of an olive tree: Rashi (entries 6 to 11) explains that the two stumps left after the tree is cut down are what may not be cut from. 'Olive shoots' reads as if no shoot may be taken from any olive tree, and differs from the write-up's 'stumps of an olive tree'.",
+   "fix": "except for the stumps of an olive tree",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-081a-l30].en"
+   ],
+   "severity": "S3",
+   "rule": "P10",
+   "quote": "except for olive shoots",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-081a-l30",
+    "quote": "חוּץ מִגְּרוֹפִיּוֹת שֶׁל זַיִת"
+   },
+   "problem": "The baraita excludes stumps of an olive tree: Rashi (entries 6 to 11) explains that the two stumps left after the tree is cut down are what may not be cut from. 'Olive shoots' reads as if no shoot may be taken from any olive tree, and differs from the write-up's 'stumps of an olive tree'.",
+   "fix": "except for the stumps of an olive tree",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 505,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Outside sources named in the shown English and in Rashi (Mishnah Kilayim 2:5, Bava Batra 80a, Taanit) were not opened.",
+  "Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

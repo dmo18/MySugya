@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-94b-c3",
+ "daf": "94b",
+ "pageReading": "Lines 1-2: end of the report begun on 94a: they said the halakha follows Rabbi Shimon ben Elazar, but he (Shmuel, per Rashi) does not hold so. Lines 2-6: Rabbi Chiya bar Abba in the name of Rabbi Yochanan: by Torah law a changed stolen item goes back as it is, from the verse; our Mishnah is due to the ordinance for those who repent. Lines 6-8: objection from his rule that the halakha follows an unattributed Mishnah, and the Mishnah that one who dyed it is exempt. Lines 8-11: Rabbi Yaakov reports from Rabbi Yochanan that the case is planed wood made into vessels, a change that goes back. Lines 11-13: baraita: we do not accept from robbers and lenders at interest who return. Lines 14-20: Rabbi Yochanan dates it to the days of Rabbi, supported by the story of the man and the belt. Lines 20-23: objection from a baraita on interest money left to children, implying that the father must return. Lines 24-28: the father too is not obligated; children are named because of the latter clause on a specific item and the father's honor. Lines 28-32: is he owed honor? As Rav Pinchas said, when he repented; he died before he managed to return it. Lines 32-35: baraita that they return; robbers here means lenders at interest; they return but we do not accept, to fulfill the duty toward Heaven. Lines 35-39: baraita on shepherds, collectors and tax collectors; same answer; two difficulties (why difficult, and the latter clause on public needs with Rav Chisda); answer: before and after the ordinance. Lines 39-41: with Rav Nachman's statement about a stolen item that does not exist, both can be after the ordinance; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, reversed term",
+   "quote": "if he did not manage to give it to him before he dyed it, he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לו עד שצבעו פטור"
+   },
+   "problem": "The quoted Mishnah says he is exempt, not liable. The objection depends on the exemption, and step 5 of the same topic says exempt.",
+   "fix": "if he did not manage to give it to him before he dyed it, he is exempt"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three statements of Rabbi Yochanan no longer clash",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ומי אמר ר' יוחנן הכי והאמר רבי יוחנן הלכה כסתם משנה"
+   },
+   "problem": "The Gemara sets two statements of Rabbi Yochanan against each other: that a changed stolen item goes back as it is, and that the halakha follows an unattributed Mishnah. There are not three.",
+   "fix": "The two statements of Rabbi Yochanan no longer clash"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "כגון שגזל עצים משופין ועשאן כלים דהוה ליה שינוי החוזר לברייתו"
+   },
+   "problem": "Nothing on the page speaks about doubt or stringency. Rabbi Yaakov only limits the case to a change that goes back to how it was.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "One of the Rabbis, named Rabbi Yaakov, reporting Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     6
+    ],
+    "quote": "א\"ר חייא בר אבא אמר רבי יוחנן"
+   },
+   "problem": "The words 'and if you say: our Mishnah' on lines 5 and 6 continue the statement that Rabbi Chiya bar Abba reports from Rabbi Yochanan. Rabbi Yaakov speaks only from line 8, after the objection.",
+   "fix": "Rabbi Chiya bar Abba in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "this is how Rabbi Yochanan sets the case of our baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מתניתין מוקי לה רבי יוחנן בגוזל עצים משופים"
+   },
+   "problem": "Rashi says that Rabbi Yochanan sets our Mishnah as this case, not a baraita. Step 4 of the topic also calls it our Mishnah.",
+   "fix": "this is how Rabbi Yochanan sets the case of our Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pinchas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמר רבי יוחנן בימי רבי נשנית משנה זו"
+   },
+   "problem": "Rabbi Yochanan, not Rav Pinchas, says that this was taught in the days of Rabbi, and the story is brought to support him. The page summary and the background item of the third topic name Rabbi Yochanan.",
+   "fix": "Rabbi Yochanan (in step 3: Baraita, brought as support for Rabbi Yochanan)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "כדאמר רב פנחס בשעשה תשובה"
+   },
+   "problem": "The Gemara cites Rav Pinchas here, not Rabbi Yochanan. The source note of the same step says 'As Rav Pinchas said'.",
+   "fix": "Speaker: Gemara, citing Rav Pinchas. Text: It is as Rav Pinchas said: when he repented."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The teaching not to accept from robbers and lenders at interest who return what they took followed the case of a man who wanted to repent and held back.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "באותה שעה אמרו הגזלנין ומלוי רביות שהחזירו אין מקבלין מהם"
+   },
+   "problem": "No line says that the halakha follows this. The field presents an account of when the teaching was given as a halakhic ruling.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "but he himself does hold so.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "וליה לא סבירא ליה"
+   },
+   "problem": "The negative is dropped. Rashi says that he himself does not hold so.",
+   "fix": "but he himself does not hold so."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "before he dyed it, he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "עד שצבעו פטור"
+   },
+   "problem": "The Hebrew says exempt, not obligated.",
+   "fix": "before he dyed it, he is exempt\" - entirely,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not match the Hebrew line, P7",
+   "quote": "\"Pits, ditches and caves\" - to gather into them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ואמאי קרי להו גזלנין"
+   },
+   "problem": "This is the English of Rashi line 31. Line 23 asks why it calls them robbers and then opens the comment on 'even though they collected'.",
+   "fix": "and why does it call them robbers? \"Even though they collected\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not match the Hebrew line, P7",
+   "quote": "and why does it call them robbers? \"Even though they collected\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "בורות שיחין ומערות. להכניס בהן"
+   },
+   "problem": "This is the English of Rashi line 23. Line 31 explains pits, ditches and caves: to gather into them (water to drink).",
+   "fix": "\"Pits, ditches and caves\" - to gather into them"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, same-screen agreement",
+   "quote": "those who are recognized",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "למי שמכיר שלו שגזלוהו"
+   },
+   "problem": "Rashi explains that they return to the person who recognizes what is his. The passive wording suggests that the victims are the ones recognized, and differs from the Rashi English on the same screen.",
+   "fix": "those who recognize what is theirs",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-094b-l35b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi on the page",
+   "quote": "as victims of their theft",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-094b-l35b",
+    "quote": "וּמַחְזִירִין לְמַכִּירִין"
+   },
+   "problem": "The gloss makes the robbers the ones who recognize their victims. Rashi line 30 explains it as the victim who recognizes what is his.",
+   "fix": "they return it to those who recognize what is theirs",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 422,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Tosefta chapter and paragraph number in the shown English of l11, and the Chagigah and Chullin page numbers, which this packet cannot confirm."
+ ]
+}

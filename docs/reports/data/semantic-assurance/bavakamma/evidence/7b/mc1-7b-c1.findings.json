@@ -1,0 +1,327 @@
+{
+ "reviewId": "mc1-7b-c1",
+ "daf": "7b",
+ "pageReading": "Lines 1-6: the Master's analysis quoted by Abaye from 7a: if only his land fell, give him nothing (1); answer: Nisan is dear, Tishrei cheap, all wait, he needs money and sells now, land falls up to half (1-6). Lines 6-9: Abaye applies this to damages: due from the best at today's price, more middle land only at the later price. Lines 9-12: Rav Acha bar Yaakov objects that this weakens those harmed; 12-17 he compares a creditor, due from middle land. Lines 17-20: Rav Acha son of Rav Ika objects: door locked before borrowers; 20-26 he compares a ketubah, due from poor land. Line 26: still difficult. 26-27 Rava: whatever he gives, from its best. 28: but the verse says his field. 28-30 Rav Pappa and Rav Huna son of Rav Yehoshua: all things are best as they sell elsewhere, except land. 30-34 Rav Shmuel bar Abba asks Rabbi Abba: by his own or the world's, for Rabbi Akiva only; two sides of what his field excludes. 34-35 Rabbi Abba: his field. 35-39 objection from a baraita: one kind, three kinds, best and middle, middle and poor. 40 catchword; the objection is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "שקול כדהשתא ואי לא שקיל כיוקרא דלקמיה"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency. The passage is about the price at which land is taken.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha son of Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מתקיף לה רב אחא בר יעקב"
+   },
+   "problem": "This objection is by Rav Acha bar Yaakov. Rav Acha son of Rav Ika speaks only from line 17.",
+   "fix": "Rav Acha bar Yaakov"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa and Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אמר רבא כל דיהיב ליה ממיטב"
+   },
+   "problem": "Rava says this. Rav Pappa and Rav Huna son of Rav Yehoshua give the later explanation.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara objects that the Mishnah says \"the best of his field\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "והא מיטב שדהו כתיב"
+   },
+   "problem": "The words are a verse (כתיב, it is written), not a Mishnah.",
+   "fix": "The Gemara objects that the verse says \"the best of his field\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אלא כי אתא רב פפא ורב הונא בריה דרב יהושע מבי רב פרשוה כל מילי מיטב הוא"
+   },
+   "problem": "The lines explain how verses fit together. No ruling is stated, and nothing says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "or three kinds, or three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "עידית ובינונית נזקין בעידית"
+   },
+   "problem": "After one kind and three kinds, the baraita lists cases of two kinds (best and middle, middle and poor).",
+   "fix": "or three kinds, or two"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "למעוטי דניזק או דלמא למעוטי דעלמא נמי"
+   },
+   "problem": "The question has two sides: only the land of the one harmed is left out, or the world's too.",
+   "fix": "The two sides"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "רחמנא אמר מיטב שדהו ואת אמרת בשל עולם הן שמין איתיביה"
+   },
+   "problem": "No later ruling is on the page, and the objection to Rabbi Abba is still open at the foot of the amud.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "else too it is worth two hundred now.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "עלמא נמי לא הוי שוין השתא מאתים"
+   },
+   "problem": "Rashi says that for everyone else too the lands are NOT worth two hundred now, which is why he is not rich. The English says the opposite.",
+   "fix": "else too they are not worth two hundred now."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line's English",
+   "quote": "for the poor until his lands become more expensive, so that he can",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לאביי לאוקמא בהכי כדאמרן דסופה"
+   },
+   "problem": "This is the English of Rashi line 41, not of this line.",
+   "fix": "to set it in this case, as we said, that in the end it will"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line's English",
+   "quote": "to set it in this case, as we said, that in the end it will",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "עני עד שיתייקרו קרקעותיו שיוכל"
+   },
+   "problem": "This is the English of Rashi line 28, not of this line.",
+   "fix": "for the poor until his lands become more expensive, so that he can"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "and he was careless in any way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "ולא פשע מידי"
+   },
+   "problem": "Rashi says that he was not careless at all. The English says the opposite.",
+   "fix": "to the whole world, and he was not careless in any way:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning across two printed lines",
+   "quote": "[if] you take middle land, take it at the later, expensive price",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "שקלת בינונית שקול כיוקרא דלקמיה"
+   },
+   "problem": "Lines 54 and 55 read together say ואי לא שקלת בינונית, \"and if you do not take middle land\", take [the poor land] at the later price. The bracketed [if] detaches the \"not\", so middle land, the creditor's due that he takes at today's price, is said to be taken at the later price. This contradicts the Gemara on lines 14 to 17.",
+   "fix": "you do not take middle land, take [the poor land] at the later, expensive price\" (with line 54 ending \"and if\")"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15, P16",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "והכא נמי גבי נזקין"
+   },
+   "problem": "Abaye is named only on 7a, and no speaker formula on this amud introduces him. The label lacks the \"continued from\" mark. The background item does name him as the one bringing this.",
+   "fix": "Abaye (continued from 7a)",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "one who buys it left unplowed plows it in the days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שהלוקח ניר חורש אותן בימות"
+   },
+   "problem": "Rashi speaks of plowing the land as ניר (fallow breaking). \"Left unplowed\" reads as a condition on the land bought, which the line does not clearly say.",
+   "fix": "because the buyer breaks up the ground and plows it in the days",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-007b-l28b].en"
+   ],
+   "severity": "S3",
+   "rule": "P10",
+   "quote": "came from Rav’s academy",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-007b-l28b",
+    "quote": "מִבֵּי רַב, פָּרְשׁוּהָ"
+   },
+   "problem": "בי רב is the common phrase for the study hall, as our write-up has it. The shown English makes it the academy of the sage Rav, so the two disagree on the screen.",
+   "fix": "came from the study hall",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Whether the Hebrew matches a printed Vilna page.",
+  "Rashi's cross references to Gittin beyond general knowledge of the chapter.",
+  "writeupFieldsChecked is an approximate count; every field was read."
+ ]
+}

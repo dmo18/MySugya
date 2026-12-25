@@ -1,0 +1,183 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "18a",
+ "candidateFingerprint": "b00093586038f203983a348dda1d3cbf770f2d1b28a5df8cd74b993aa8151f87",
+ "layerFingerprints": {
+  "writeup": "34c6380eb93ad1c4669d31e76f4f5a6f2bd36bac2cad40e7c2102c7e6310ddc4",
+  "rashiEn": "cfdf4a5c49377a427f0d66a940a40827d8078ff877e1e6cf3270e51f951fe650",
+  "rashiLink": "e448ccdf05c7a3436f168efe2e9017f6069e4b2698d9bd3b27be0145d5a8449b",
+  "segmentEn": "d1dd24505bb28b1c19337d922487a410cb0194bc8ca5eb5ebbae732295e9e8cd",
+  "layout": "63cfd2d180eaaf09225592ccafc7010c7c692ea280000507aeddf1ceccfd7118",
+  "rashiHe": "2fbddca9f21c8de91f0d1566e42bd3fdf14f6fafa4f09b3ee36c9249335ab6bf"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-18a-c1",
+   "contextId": "a347eb4c021627a0f",
+   "role": "discovery",
+   "candidateFingerprint": "b529d35c3efc73d738cb065ef1fd7a6a097217f4472b9a9d21d7aa89cfcb2f1d",
+   "reviewerModel": "opus",
+   "agentId": "a347eb4c021627a0f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "cb027c9907788a93c2847323cabe5be60d6ef6d112a41d592aafa4af07f5fb3b",
+    "handback": "bf585be92fe2a7cdfdea5315e10a0c5359a4123843d04b10304547acf231ec36",
+    "key": "f09d51a2adffc4bf06c49f44999f035e4b92ca59590b1c54b722c696e42af6db"
+   }
+  },
+  {
+   "reviewId": "mc1-18a-c2",
+   "contextId": "a9e3a736006f887bb",
+   "role": "discovery",
+   "candidateFingerprint": "b529d35c3efc73d738cb065ef1fd7a6a097217f4472b9a9d21d7aa89cfcb2f1d",
+   "reviewerModel": "sonnet",
+   "agentId": "a9e3a736006f887bb",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "rejectedBlocking": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "9df0a7b81e6c636cda8f9d6f61567a2fef11884ce0accfae21a6b5d08e54b8f2",
+    "handback": "872e7699393a4960fc19b76d3b59a42503e5d2e557419c9f754a27ac69748447",
+    "key": "f2b022307d5cadc475a16e9fb8423ce72120f86ac695f4ceaf4699b50f24bb51"
+   }
+  },
+  {
+   "reviewId": "mc1-18a-l1",
+   "contextId": "a159149ffbc36ee9e",
+   "role": "ledger",
+   "candidateFingerprint": "b529d35c3efc73d738cb065ef1fd7a6a097217f4472b9a9d21d7aa89cfcb2f1d",
+   "reviewerModel": "sonnet",
+   "agentId": "a159149ffbc36ee9e",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "0cfd5d5d92b3dcb82bb24d9a5f8bb53cf83e423b71fcf569be477157985bc769",
+    "handback": "9002f0cb5fa8b98d7c498b1155dcadd9e6374e021208f10d9d66ad45f64aeadd"
+   },
+   "ledgerEntries": 259,
+   "ledgerClaims": 419
+  },
+  {
+   "reviewId": "mc1-18a-c3",
+   "contextId": "a400a7a25647aee05",
+   "role": "confirmation",
+   "candidateFingerprint": "b00093586038f203983a348dda1d3cbf770f2d1b28a5df8cd74b993aa8151f87",
+   "reviewerModel": "opus",
+   "agentId": "a400a7a25647aee05",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 2
+   },
+   "evidence": {
+    "findings": "e02203f78f4d4ad6161361a9ce9b217da757248219a90fe6eb71c9b93bbff5b7",
+    "handback": "10d511ac0da5e45a8f1ce129bb178c5c642b49eb45b9206c9bdb7a0d85aa1efd",
+    "key": "edac5e74a276469ec4b0ae9768f4b87ef6ad2eabafe32976e9b29f9bf78f75ef"
+   }
+  },
+  {
+   "reviewId": "mc1-18a-c4",
+   "contextId": "a5ce438834d37d6ca",
+   "role": "confirmation",
+   "candidateFingerprint": "b00093586038f203983a348dda1d3cbf770f2d1b28a5df8cd74b993aa8151f87",
+   "reviewerModel": "sonnet",
+   "agentId": "a5ce438834d37d6ca",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "42637ef382894a2c112604c87cde4bdb89a09551082101cb1d1ef6fe837a33cd",
+    "handback": "ac9a36d6ba88ddb601f4571b8e02fdea1806b716cc013f069d2da9f4f381f9bc",
+    "key": "7232a95dd202aab2dc72481f6b7f6573b0d9902235f26863e10847a73ce7c0b5"
+   }
+  },
+  {
+   "reviewId": "mc1-18a-l2",
+   "contextId": "aefacecf97dedbb03",
+   "role": "ledger",
+   "candidateFingerprint": "b00093586038f203983a348dda1d3cbf770f2d1b28a5df8cd74b993aa8151f87",
+   "reviewerModel": "sonnet",
+   "agentId": "aefacecf97dedbb03",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "3fbaa5c71a4901a277380f9a0199b91627f4ebbfc109b7e18fe48e4a6e355128",
+    "handback": "5f87b21bb808534becb3375435c9a9e6d740c6a6995082d9dad74c44c984ba6e"
+   },
+   "ledgerEntries": 259,
+   "ledgerClaims": 335,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "7c9b98f5f7307ef3a5f2de26718bbdf53c2e4e6c45fa09bede1eab2673a25b59",
+ "independentRulingsSha256": "fffcf4cc5a8db547a0490a3a71041cede95a9041e7c8c70535f674d9363e8713",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerFlaggedFindings": [
+  "mc1-18a-c2 F14"
+ ],
+ "ownerLayerFlags": [
+  "mc1-18a-c2 F14: segments[bavakamma-018a-l14].en: The segment only says Rav Ashi's question would be settled; the Gemara then concludes the baraita is the Rabbis', not that Sumakhos makes no distinction. Rav Ashi's question stays open. Corrected in a later version of the page."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Second version: Sefaria's English on l14 was corrected and Rashi lines 35 and 36 were reworded."
+ ]
+}

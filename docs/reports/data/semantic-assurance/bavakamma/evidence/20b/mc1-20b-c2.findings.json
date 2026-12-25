@@ -1,0 +1,317 @@
+{
+ "reviewId": "mc1-20b-c2",
+ "daf": "20b",
+ "pageReading": "L1-3: the end of Rav Chisda's question from 20a (perhaps he can say: you benefited); Rami bar Chama: it is a mishna; asks to be served first; Rav Chisda folds the scarf; the mishna line: if it benefited it pays. L3-7: Rava: Rami bar Chama had heavenly help that it was accepted though unlike (benefit with loss vs without). L7-8: the Gemara for Rami bar Chama: produce in the public domain is made ownerless. L8-13: mishna of surrounding on three sides, inferred fourth side liable; rejected (extra fencing). L13-18: Rabbi Yosei, surrounded man fenced; inferred that otherwise exempt; rejected (a zuz fence suffices). L18-24: house and upper story mishna; expenses but no rent; rejected (house bound to upper story). L24-28: Rabbi Yehuda must pay rent; rejected (blackened walls). L28-33: sent to Rabbi Ami (what loss?), Rabbi Chiyya bar Abba (let us consider; no reason found). L33-35: Rav Kahana and Rabbi Abbahu report opposite rulings of Rabbi Yochanan. L36-47: Rav Pappa: Rabbi Abbahu's is inferred: mishna Me'ila stone or beam, Shmuel: placed over a skylight; Rabbi Abbahu cites Shmuel before Rabbi Yochanan, who is silent; not agreement. L47: Rabba: consecrated property without knowledge; cut off; L48 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava separates three cases, benefit with a loss and benefit without a loss",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "זה נהנה וזה חסר והאי זה נהנה"
+   },
+   "problem": "Rava sets out two cases, the mishna's (benefit with a loss) and the one asked about (benefit without a loss). Both fields say there are three.",
+   "fix": "coreMove: 'Rava separates two cases, ...'. resolution: 'compare the two cases'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi names Rami bar Chama and Rav Chisda as the three people in this exchange",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רמי בר חמא"
+   },
+   "problem": "Two names cannot be three people, and Rashi says nothing about a count of people; he only identifies who is meant in two phrases.",
+   "fix": "Rashi names Rami bar Chama and Rav Chisda as the two people in this exchange."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שאני התם דאמר ליה לדידי סגי לי"
+   },
+   "problem": "The rejection 'It is different there' is the Gemara's answer, not Rabbi Yosei's words, which end with the mishna clause on lines 14 and 15.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שאני התם דאמר ליה לדידי סגי לי"
+   },
+   "problem": "The lines state no halachic ruling; the topic is analytical and its own resolution says neither inference settles the question.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שאני התם משום שחרוריתא דאשייתא"
+   },
+   "problem": "Nothing on the page or in Rashi mentions any rule about doubts or stringency; the claim is invented.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rashi explains that he agrees with the first opinion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "אתנא קמא פליג"
+   },
+   "problem": "Rashi says Rabbi Yehuda disagrees with the first tanna (פליג), not that he agrees.",
+   "fix": "Rashi explains that he disagrees with the first opinion: ..."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "he agrees with the first tanna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "אתנא קמא פליג"
+   },
+   "problem": "פליג means he disagrees with the first tanna.",
+   "fix": "he disagrees with the first tanna, [and holds] that the owner of"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed negative",
+   "quote": "and that one does lose",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "וזה לא חסר"
+   },
+   "problem": "The Hebrew says that one does not lose.",
+   "fix": "since he would have had to rent another, and that one does not lose,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the line",
+   "quote": "that is not up for rent. \"Let us think it over\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "זה נהנה. שמעון: וזה לא חסר"
+   },
+   "problem": "The English shown is that of another line (Rashi 56). This line says 'This one benefits' is Shimon, then opens 'And that one does not lose'.",
+   "fix": "\"This one benefits\" - Shimon. \"And that one does not lose\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the line",
+   "quote": "\"This one benefits\" - Shimon. \"And that one does not lose\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "דלא קיימא לאגרא: נתיישב בדבר"
+   },
+   "problem": "The English shown is that of Rashi 23. This line says the house is not up for rent and then quotes 'Let us think it over'.",
+   "fix": "that is not up for rent. \"Let us think it over\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana and Rabbi Abbahu, each in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ואמר שמואל והוא שהניחה"
+   },
+   "problem": "The skylight qualification is said by Shmuel, not by Rav Kahana and Rabbi Abbahu in Rabbi Yochanan's name.",
+   "fix": "Shmuel"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "This is the claim made to the one who lived in the courtyard",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "או דלמא מצי אמר"
+   },
+   "problem": "Across the amud break these words are a possible claim the owner might make (or perhaps he can say), inside Rav Chisda's question, not a claim actually made.",
+   "fix": "This is the claim the owner might make to the one who lived in the courtyard: ...",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wrong layer for a gloss",
+   "quote": "The Gemara states that Rabbi Abbahu did not hear it outright from Rabbi Yochanan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     59
+    ],
+    "quote": "בהדיא שמעה רבי אבהו מיניה"
+   },
+   "problem": "That wording is Rashi's explanation; the Gemara line says only that it was not stated outright but from an inference.",
+   "fix": "Rashi explains that Rabbi Abbahu did not hear it outright from Rabbi Yochanan.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P5 inference about the speaker",
+   "quote": "Rav Pappa, citing Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אשגוחי לא אשגח ביה כדרבה דאמר רבה"
+   },
+   "problem": "No formula on the page shows whether Rav Pappa or the anonymous Gemara brings Rabbah's statement.",
+   "fix": "Gemara, citing Rabbah",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-020b-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss",
+   "quote": "A proof that the owner of the upper story must pay rent is from",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-020b-l24",
+    "quote": "אַף זֶה הַדָּר בַּחֲצַר חֲבֵירוֹ"
+   },
+   "problem": "The added gloss turns Rabbi Yehuda's statement that this man too is one who lives in another's courtyard into a proof from a separate halakha.",
+   "fix": "Rabbi Yehuda says: This one too is like one who resides in another's courtyard without his knowledge, and must pay him rent.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Mishnah and verse tractate citations in the shown English (Bava Batra 4b, Bava Metzia 117a, Me'ila 5:4) were checked from memory only, not against a source."
+ ]
+}

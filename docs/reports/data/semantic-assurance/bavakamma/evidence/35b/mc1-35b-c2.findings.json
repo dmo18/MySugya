@@ -1,0 +1,224 @@
+{
+ "reviewId": "mc1-35b-c2",
+ "daf": "35b",
+ "pageReading": "Lines 1-14: end of the Mishnah. Two pursuers of one ox are exempt, both liable if one owner (1-2). Large/small or tam/muad pursuer: injured names large/muad, damager names small/tam, claimant must prove (2-6). Two injured and two damagers: injured says large hurt large and small hurt small (or muad hurt large, tam small), damager the reverse; claimant must prove (6-14). Lines 15-17: R. Chiyya bar Abba: colleagues of Sumakhos disagree with him. 17-22: R. Abba bar Memel asks whether Sumakhos says so even with certain against certain; yes; shown from the Mishnah. 22-37: R. Pappa: then the latter clause is certain/certain, refuting Rabbah bar Natan; so certain and uncertain; injured uncertain and damager certain; then first clause too, and would Sumakhos divide there? 37-39: no, first clause injured certain, damager uncertain; certain/uncertain and reverse are one matter. 39-42: Rabbah bar Natan, wheat and barley, completely exempt. 42-44: objection from two injured oxen, fit to take but has nothing; baraita, he seized. 44-48: objection from tam/muad clause, open at the end; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אומר לא כי אלא"
+   },
+   "problem": "Nothing on the amud or its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and speaker",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "היה אחד גדול ואחד קטן"
+   },
+   "problem": "The case of one large and one small ox is part of the Mishnah, which runs to line 14; it is not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[12].label",
+    "sugyot[1].argumentFlow[12].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three certain claims",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "תרי מילי נינהו"
+   },
+   "problem": "The page speaks of two claims (certain and certain), two clauses, two sides and two matters; the topic says three.",
+   "fix": "Replace three with two: two certain claims, two clauses, two sides, two matters."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an analytical discussion, ruling added",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "חד מילתא היא ברי וברי שמא וברי תרי מילי נינהו"
+   },
+   "problem": "The passage is analytical and states no halachic ruling; nothing says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later practice added, beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "קמ\"ל דפטור לגמרי"
+   },
+   "problem": "Nothing on the amud says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah bar Natan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "תנן היו הניזקין שנים"
+   },
+   "problem": "The objection from the Mishnah is raised by the Gemara against Rabbah bar Natan's statement; Rabbah bar Natan does not raise it.",
+   "fix": "Gemara, citing the Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line",
+   "quote": "take from the large one. Gemara. \"On Sumakhos\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "קח מן הגדול"
+   },
+   "problem": "The helper English of Rashi lines 5 and 32 is exchanged: line 5 reads 'take from the large one: Gemara, on Sumakhos' but shows the English of line 32, and line 32 the reverse.",
+   "fix": "rashi[5]: take from the large one. Gemara. \"On Sumakhos\" - ; rashi[32]: and the injured party is certain\" - and there Sumakhos said"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "that I am not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "שאיני חייב"
+   },
+   "problem": "The Hebrew says 'that I am not liable'; 'not exempt' means the opposite.",
+   "fix": "that I am not liable\"; and even so, since the court"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he is certain that he is not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ברי לי שאיני חייב"
+   },
+   "problem": "Rashi has the defendant claim he is certain that he is not liable; 'not exempt' says the opposite.",
+   "fix": "he is certain that he is not liable"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "and do infer from it as you inferred",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "ולא תדוק מינה כדקדייקת"
+   },
+   "problem": "The Hebrew says 'and do not infer from it as you inferred'; the English drops the not, and contradicts the topic's ahaMoment.",
+   "fix": "bring [proof]; and do not infer from it as you inferred."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 466,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Citation Shevuot 38b and Rashi's 46a reference were not looked up outside the packet."
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-3a-c2",
+ "daf": "3a",
+ "pageReading": "Lines 1: end of the baraita's verse from 2b (the galal until it is gone). Lines 1-7: Gemara on 'and he sends' = foot: without the verse, horn and tooth are already written; one might have read both phrases of the tooth (destroyed completely or not). Lines 7-11: tooth not destroying completely is learned from the foot. Lines 11-17: same on 'and it consumes' = tooth: one might have read both of the foot (went by itself or sent). Lines 17-21: foot going by itself learned from tooth. Lines 21-30: why not only 'and he sends' (means foot and tooth); without the extra phrase one might take only one; they are equal; needed so tooth going by itself is liable. Lines 30-35: toladah of tooth (rubbing a wall, sullying produce) is like the tooth. Lines 35-42: toladot of foot (body, hair, load, bit, bell) are like the foot, so Rav Pappa meant a toladah of pit. Lines 42-47: ten as av and nine as toladah; numbers not written; Sages know ten kills, nine injures; rejected, each is primary. Lines 47-50: his stone, knife, load left in the public domain; if made ownerless, both Rav and Shmuel say it is pit; cut off at 'and if'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that galal means the tooth",
+   "problem": "The Gemara on these lines only ends the verse; the gloss that galal is the tooth, and the other version that it is dung, are Rashi's (entries 1 and 2). The next sentence's 'He' then has no referent.",
+   "fix": "Rashi explains that galal means the tooth, which is sometimes uncovered and sometimes covered.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לישנא אחרינא גלל זה רעי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 2b)",
+   "problem": "The comparison of the tooth to the foot is the Gemara's own answer to its question on lines 7-8, not part of the baraita.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "דומיא דרגל מה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line derived by the write-up",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines give a derivation inside an analytical discussion and say nothing about the halacha following it; the bottom line is added by the write-up.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אף שן לא שנא מכליא קרנא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page speaks of doubts or of any rule of stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "שן לא שנא שלחה שלוחי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page speaks of doubts or of any rule of stringency.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אבל אזלא ממילא לא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Sent or strayed, the owner is exempt.",
+   "problem": "The Gemara concludes that the owner is liable whether he sent the animal or it went by itself, not exempt.",
+   "fix": "Sent or strayed, the owner is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אף רגל לא שנא שלחה שלוחי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[1].label",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a pit of ten causes injury but not death",
+   "problem": "Throughout this topic the shallower pit is given as ten handbreadths. The page says nine: ten is primary and nine the subcategory, ten causes death and nine only injury, and in Rashi it is a pit of nine where the owner is exempt if the ox dies.",
+   "fix": "Read nine wherever the shallower pit is meant (for example 'Ten and nine', 'Neither ten nor nine is written', 'Ten for death, nine for injury').",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "עבדן מיתה ט' נזיקין"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "on a subcategory of the tooth and the foot: Any damage done by way",
+   "problem": "The English of Rashi 16 and Rashi 38 is exchanged: entry 16 reads 'the foot of the ox: Just as with the foot it makes no difference', and entry 38 reads 'on a subcategory of the tooth and the foot: any damage by way'.",
+   "fix": "rashi[16]: 'the foot of the ox': 'Just as with the foot it makes no difference' etc. -  rashi[38]: on a subcategory of the tooth and the foot: Any damage done by way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "מה רגל לא שנא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "for it is written about it,",
+   "problem": "Rashi says it is NOT written about it (the next line supplies 'and he sends'); the English drops the not and says the opposite.",
+   "fix": "it makes no difference\" etc. - for it is not written about it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "דהא לא כתיב ביה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "in a pit of nine he is obligated",
+   "problem": "Rashi says the owner is exempt (for the death) in a pit of nine; the English says obligated.",
+   "fix": "the Rabbis said that in a pit of nine he is exempt, for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "בבור תשעה פטור"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose word",
+   "quote": "not the foot: \"But\"",
+   "problem": "The quoted word מכדי means 'since' or 'now', not 'But'.",
+   "fix": "not the foot: \"Since\" - the tooth and the foot are equal,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "רגל לא: מכדי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-003a-l44].en"
+   ],
+   "severity": "S3",
+   "rule": "wrong verse number in gloss",
+   "quote": "(Exodus 21:33), which mentions the death of the animal",
+   "problem": "The death of the animal is mentioned in Exodus 21:34, not 21:33, which speaks only of opening the pit and the fall.",
+   "fix": "(Exodus 21:33-34)",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-003a-l44",
+    "quote": "וְהַמֵּת יִהְיֶה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The cross reference in Rashi entries 65 and 68 to folios 28b and 49b-50a was not looked up."
+ ]
+}

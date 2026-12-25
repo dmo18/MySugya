@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-70b-c2",
+ "daf": "70b",
+ "pageReading": "Lines 1-5: continuing the baraita begun on 70a, one Sage asks the other about eating a field's produce three years before three different pairs; the answer is that it is a chazakah; the first agrees but says Rabbi Akiva disputes it (a matter, not half a matter). Lines 6-13: Abaye says even Rabbi Akiva: betrothal witnesses and relations witnesses, and likewise theft and slaughter, since the first pair does not need the second. Lines 13-19: what do the Rabbis exclude: not one and one (half a matter and half a testimony) but two and two, each pair saying she is a minor. Lines 19-20: Mishnah's sold on Shabbat against a baraita saying exempt. Lines 20-25: Rami bar Chama, pick a fig; objection that it is then no sale. Lines 25-27: Rav Pappa, throw into my courtyard. Lines 27-31: only like Rabbi Akiva? For the Rabbis acquisition precedes Shabbat liability; answered by a condition of not acquiring until it rests. Lines 31-37: Rava defends Rami bar Chama from etnan; cut off at the foot, then the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "גניבה כיון דעדי"
+   },
+   "problem": "Nothing on the amud or in Rashi states or derives any rule about treating a doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: one pair says that so-and-so betrothed the woman in Nisan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "את האשה בניסן"
+   },
+   "problem": "The dates Nisan and Iyar and the second man are Rashi's explanation; the Gemara says only that two say he betrothed and two say he had relations.",
+   "fix": "Rashi explains: one pair says that so-and-so betrothed the woman in Nisan, and the other says that another man had relations with her in Iyar."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: one Sage to the other (continued from 70a)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "איכא למימר פנויה היא"
+   },
+   "problem": "This step is Rashi's explanation of why the relations witnesses need the betrothal witnesses; it is not said in the baraita.",
+   "fix": "Rashi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It answers that the case is three pairs: three say that there is one on her back, and three say that there is one on her abdomen.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שנים אומרים אחד בגבה ושנים אומרים"
+   },
+   "problem": "The page has one witness and one witness, then two and two (two pairs). The topic turns this into three: three single witnesses, three things missing, three pairs, three witnesses per hair, three kinds of half.",
+   "fix": "Two single witnesses in the first case; two pairs (two say, and two say) in the final case; two things missing (half a matter and half a testimony)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "for her betrothal to be invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "לענין שיהו קידושיה"
+   },
+   "problem": "Rashi says the testimony would make her an adult so that her betrothal is a valid betrothal, not an invalid one.",
+   "fix": "for punishments or for her betrothal to be valid"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמרי קטנה היא"
+   },
+   "problem": "The topic's lines state no halachic ruling; they are an analytical identification of what the Rabbis exclude, and no line says the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "כיון דכי יהיב לה"
+   },
+   "problem": "Nothing on the amud or in Rashi speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "\"We do say\" - to the thief",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "לא אמרינן"
+   },
+   "problem": "The Hebrew says we do NOT say to the thief go and pay; the English says the opposite.",
+   "fix": "\"We do not say\" - to the thief, \"Go, pay\". It turns out"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English of two lines exchanged",
+   "quote": "Shabbat. So the liability for Shabbat and the liability for the sale come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "חיוב שבת וחיוב מכירה"
+   },
+   "problem": "The helper English of entries 28 and 34 is exchanged: 28 shows the translation of line 34, and 34 shows 'and five?). Throw the stolen item into my courtyard', which is line 28.",
+   "fix": "rashi[28]: and five?). \"Throw the stolen item into my courtyard\" - on Shabbat, and I. rashi[34]: Shabbat. So the liability for Shabbat and the liability for the sale come"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and this one became exempt to death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "וזה נתחייב מיתה"
+   },
+   "problem": "The Hebrew says he became liable to death, not exempt.",
+   "fix": "and this one became liable to death."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-070b-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 confusing gloss",
+   "quote": "who disagree with Rabbi Akiva that the Torah stipulates that testimony must be about",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-070b-l13",
+    "quote": "הַאי ״דָּבָר״"
+   },
+   "problem": "The gloss reads as if the Rabbis reject the requirement of a matter and not half a matter, while the Hebrew asks what the Rabbis themselves exclude with it.",
+   "fix": "the Rabbis, who accept that testimony must be about a matter and not half a matter but do not apply it as Rabbi Akiva does",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 416,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse text of Deuteronomy 23:19 and 19:15 and the Shabbat 97a reference were checked from memory only; they are not in the packet.",
+  "Printed layout against a page image."
+ ]
+}

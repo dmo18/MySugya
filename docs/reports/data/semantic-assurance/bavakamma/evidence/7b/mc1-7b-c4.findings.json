@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-7b-c4",
+ "daf": "7b",
+ "pageReading": "Lines 1-6: the Master's discussion, continued from 7a: then not even a little should they feed him; answer: land is dear in Nisan and cheap in Tishrei, others wait, this one needs money; land falls up to half. Lines 6-9: Abaye applies this to damages: due is the best land at today's price; other land at the later price. Lines 9-12: Rav Acha bar Yaakov objects that this weakens the injured party; lines 12-17: he compares it instead to a creditor. Lines 17-20: Rav Acha son of Rav Ika objects it locks the door to borrowers; lines 21-26: compares it to a ketubah. Line 26: still difficult. Lines 26-27: Rava: whatever he gives must be of the best. Line 28: but it says his field. Lines 28-30: Rav Pappa and Rav Huna son of Rav Yehoshua: all items are best since sellable elsewhere, except land. Lines 30-34: Rav Shmuel bar Abba asks Rabbi Abba whether appraisal is by his own land or the world's, a question only for Rabbi Akiva. Lines 34-35: Rabbi Abba: his field. Lines 35-39: objection from a baraita on one, three and two kinds of land, cut off; line 40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב אחא בר יעקב"
+   },
+   "problem": "The first objection and the comparison to a creditor are said by Rav Acha bar Yaakov, not by Rav Ika.",
+   "fix": "Rav Acha bar Yaakov"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha son of Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רב אחא בריה דרב איקא"
+   },
+   "problem": "The second objection and the comparison to a ketubah are said by Rav Acha son of Rav Ika.",
+   "fix": "Rav Acha son of Rav Ika"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וביומי תשרי זילי שאין סיפק לזורען"
+   },
+   "problem": "Neither the Gemara nor Rashi says anything about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "רב פפא ורב הונא בריה דרב יהושע מבי רב פרשוה"
+   },
+   "problem": "The explanation that everything is the best because it can be sold elsewhere is given by Rav Pappa and Rav Huna son of Rav Yehoshua, not by the anonymous Gemara.",
+   "fix": "Rav Pappa and Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "כל מילי מיטב הוא"
+   },
+   "problem": "The page states no halachic ruling in these words; the claim that the halacha follows this conclusion is added.",
+   "fix": "Leave empty, or name it as the explanation of Rav Pappa and Rav Huna son of Rav Yehoshua."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / wrong layer",
+   "quote": "Baraita, quoted by Rav Shmuel bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "מיניה רב שמואל בר אבא מאקרוניא מרבי אבא"
+   },
+   "problem": "This is the question Rav Shmuel bar Abba asks Rabbi Abba himself; no baraita is quoted here.",
+   "fix": "Rav Shmuel bar Abba"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "or three kinds, or three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "עידית ובינונית נזקין בעידית"
+   },
+   "problem": "The baraita deals with one kind, three kinds, or two kinds of land, not three twice.",
+   "fix": "when a person has only one kind of land, or three kinds, or two."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "למעוטי דניזק או דלמא למעוטי דעלמא נמי"
+   },
+   "problem": "The dilemma has two sides, not three.",
+   "fix": "The two sides"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "איתיביה אין לו אלא"
+   },
+   "problem": "The source quoted with the objection is a baraita, as the rest of the topic says, not the Mishnah.",
+   "fix": "in the baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "it is worth two hundred now",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "לא הוי שוין השתא מאתים"
+   },
+   "problem": "The Hebrew says the lands are not worth two hundred now; the English drops the negation.",
+   "fix": "else too they are not worth two hundred now."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "become expensive, why would the verse be needed? It is obvious that if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "לאותה בינונית של מזיק וניחא ליה"
+   },
+   "problem": "The English of Rashi lines 25 and 30 is exchanged, so each line shows the other's translation.",
+   "fix": "rashi 25: to that middle land of the one who did damage and he is pleased. rashi 30: become expensive, why would the verse be needed? It is obvious that if"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "For if it is sold here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58,
+     58
+    ],
+    "quote": "דאי לא מיזדבן הכא"
+   },
+   "problem": "The quoted words say if it is not sold here; the English drops the negation.",
+   "fix": "\"For if it is not sold here\" - for so much:"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-007b-l28b].en"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "S3 wording",
+   "quote": "came from Rav’s academy",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-007b-l28b",
+    "quote": "מִבֵּי רַב"
+   },
+   "problem": "מבי רב reads as from the study hall in general; the English may lead a learner to think of the academy of the amora Rav.",
+   "fix": "came from the study hall"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 383,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Printed-page letter accuracy of the Hebrew against a scan (only the packet was used)."
+ ]
+}

@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-34a-c2",
+ "daf": "34a",
+ "pageReading": "Lines 1-6: continuing 33b, the Gemara objects that even if the damage preceded the debt the creditor came first (seized first), and asks whether a later creditor who collected first keeps nothing; it answers no, this case differs because the injured party is paid from this very ox. Lines 6-12: baraita on an ox of 200 goring an ox of 200, injury 50; if the injured ox gained (400, would have been 800) pay as at the time of damage, if it weakened as at standing in court; the same for the ox that did damage. Lines 12-17: the Gemara asks whose view; Rabbi Yishmael (creditor) for the first clause but Rabbi Akiva (partners) for the last; all is Rabbi Akiva, where he fattened it. Lines 18-24: objection from the first clause; Rav Pappa: first clause both fattened or by itself, last only fattened. Lines 24-29: why did it weaken; if from work he need not pay; Rav Ashi: from the blow, the horn is buried in it. Lines 29-37: Mishnah: Rabbi Meir, carcass worth nothing fulfils 'sell the live ox'; Rabbi Yehuda accepts the law but says 'the dead they shall divide' is unfulfilled, and reads it of a carcass worth 50, each taking half of live and dead. Lines 38-47: baraita with the same dispute; Rabbi Meir reads 'the dead' as the loss from death shared from the live ox. Lines 47-51: both give 125 each, what differs; Rava: depreciation of the carcass, injured party's for Meir, half on the damager for Yehuda; Abaye begins 'if so, we find for Rabbi Yehuda', cut off; line 51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: bottom line not stated by the topic's lines",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לעולם אימא לך מה שגבה"
+   },
+   "problem": "The topic states no halachic ruling. It only rejects an inference by distinguishing this case, so a filled bottom line is derived by the write-up and presented as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "It is Rav Ashi, who says that the injured party is a creditor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מני ר' ישמעאל היא דאמר"
+   },
+   "problem": "The view that the injured party is a creditor who claims money is Rabbi Yishmael's, not Rav Ashi's. The same swap appears in the whats, the step label and the next step (Is the first clause Rav Ashi).",
+   "fix": "Rabbi Yishmael, who says that the injured party is a creditor (in all listed fields)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael explains that the",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמר רב אשי דכחש מחמת מכה"
+   },
+   "problem": "The explanation that the injured ox weakened because of the blow is Rav Ashi's, not Rabbi Yishmael's. The step speaker and two other fields credit Rabbi Yishmael.",
+   "fix": "Rav Ashi."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אמר רב פפא רישא משכחת לה"
+   },
+   "problem": "This step is Rav Pappa's answer, not the baraita. The step text also explains the baraita's clauses, which the baraita does not do.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this goes back to the first clause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "בדין. ארישא מהדר"
+   },
+   "problem": "The remark that this goes back to the first clause is Rashi's. The Gemara does not say it.",
+   "fix": "Rashi explains that this goes back to the first clause."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an ox worth three hundred that gored an ox worth three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שור שוה מאתים שנגח שור שוה מאתים"
+   },
+   "problem": "The Mishnah's oxen are worth two hundred, not three hundred, and there are two owners and two halves, not three. The wrong numbers run through the topic and contradict its own step on a damage of a hundred and fifty.",
+   "fix": "two hundred; each split into two halves for the two owners."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (accepts/rejects)",
+   "quote": "Rabbi Yehuda rejects the law that Rabbi Meir states",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבי יהודה וכן"
+   },
+   "problem": "Rabbi Yehuda says 'and so is the halacha', accepting Rabbi Meir's law. He disputes only that this is the case the verse describes.",
+   "fix": "Rabbi Yehuda accepts the law that Rabbi Meir states, but disagrees about which case the verse describes."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "רבא פחת נבילה איכא בינייהו"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any ruling, and 'this view' is unclear after Abaye's cut off reply.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: helper English exchanged between lines",
+   "quote": "two hundred, half of four hundred, as half of the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ליה ניזק אי לא אזיקתן"
+   },
+   "problem": "The English of Rashi 14 and Rashi 17 is exchanged. Line 14 says the injured party tells him that had you not damaged me it would have gained; line 17 says two hundred, half of four hundred, as half the damage.",
+   "fix": "rashi[14]: 'the injured party says to him: If you had not damaged me, it would have gained'; rashi[17]: 'two hundred, half of four hundred, as half of the damage'."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: helper English exchanged between lines",
+   "quote": "And it is difficult to me: surely this did need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "שהפסידו אינו נותן לו"
+   },
+   "problem": "The English of Rashi 18 and Rashi 50 is exchanged. Line 18 says that he made him lose, he gives only twenty-five as at the time of damage; line 50 says it is difficult to me, surely it was needed.",
+   "fix": "rashi[18]: 'that he made him lose: he gives him only twenty-five, as at the time'; rashi[50]: 'And it is difficult to me: surely this did need'."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 and S1 reversed statement",
+   "quote": "therefore the injured party does take",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "הלכך לא שקיל"
+   },
+   "problem": "Rashi says the injured party does not take a share in the gain. The English drops the negation and reverses it.",
+   "fix": "his money on its gain; therefore the injured party does not take"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Vilna page layout and image were not checked; only the packet text.",
+  "The Ketubot 94a reference and the Exodus verse number were not checked against outside texts."
+ ]
+}

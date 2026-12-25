@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-17b-c2",
+ "daf": "17b",
+ "pageReading": "Lines 1-16: Ravina asks Rava why foot and animal; Rava: primary categories then subcategories (1-2). Ravina asks about the later clause on the tooth; Rava answers in jest (2-6). Rav Ashi: tooth of wild animal then domesticated, from 've-shilach et beiro' (6-9). Gemara: why not domesticated first; the derived one is dear; then why not in the first clause; there both are primary, here he would leave a primary for a subcategory; or since he ended with foot he opened with foot (9-16). Lines 16-37: baraita on walking damage, full damage; Sumakhos: pebbles and rooting pig full (16-23); Gemara corrects to propelled, asks who mentioned pebbles, completes the text: half, Sumakhos full (23-29); baraita of flying chickens: wings full, wind half, Sumakhos full (30-33); hopping on dough: soiled/pecked full, dust/pebbles half, Sumakhos full (33-35); rooster's wind half, unattributed like the Rabbis (35-37). Lines 37-40: Rava: Sumakhos holds force like body; Rabbis: all or nothing; answer: like body, half by tradition. Lines 40-46: Rava's zav rule; is it pebbles; no, calf pulling cart; baraita supports (42-46). Lines 46-53: chickens pecking a bucket rope, full; Rava's question on a rolled vessel; proof from Rabbah (exempt, broke a broken vessel) rejected: clear to Rabbah, doubt to Rava; proof from hopping dispute, reinterpreted as propelling; Gemara says no, cut off; line 54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "problem": "Lines 21-23 (full damage for pebbles and the pig) are Sumakhos's words. The step labels them as the baraita's own ruling and never names him, so a learner would take it as the unattributed opinion, which says the opposite after the correction.",
+   "fix": "Sumakhos (in the baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "סומכוס אומר צרורות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "sets the three opinions about pebbles side by side",
+   "problem": "The filled-in baraita has two opinions about pebbles: half damage (first opinion) and full damage (Sumakhos).",
+   "fix": "sets the two opinions about pebbles side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     29
+    ],
+    "quote": "סומכוס אומר צרורות וחזיר שהיה נובר"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can lead to three different payments",
+   "problem": "The page knows only two payments, full damage and half damage, and the sentence itself then lists only two.",
+   "fix": "can lead to two different payments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "ברוח שבכנפיהן משלמין חצי נזק"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page speaks of doubt or a rule of stringency. The lines only say half damage for pebbles is a learned halakha.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "וחצי נזק צרורות הלכתא גמירי לה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah that supports Rava",
+   "problem": "The supporting text is a baraita (tanya), not a Mishnah.",
+   "fix": "The baraita that supports Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "תניא כותיה דרבא בהמה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is obligated, for we say to him",
+   "problem": "Rabbah rules that the one who broke it with a stick is exempt, not obligated.",
+   "fix": "he is exempt, for we say to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "פטור דאמרינן ליה מנא תבירא תבר"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The question is open and the reply is cut off, yet the field presents a halakhic conclusion. P3 requires it to be empty.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "בתר תבר מנא אזלינן לא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between two lines)",
+   "quote": "it is as if he had [already] broken it",
+   "problem": "The helper English of Rashi 1 and Rashi 65 is exchanged: entry 1 shows the translation of entry 65's Hebrew (and entry 65 shows entry 1's).",
+   "fix": "rashi[1]: Gemara: \"The foot is the same as the animal\": what is \"foot\" and what is \"animal\", that he taught two things; rashi[65]: it is as if he had [already] broken it. \"Hopping\" [hidus]:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "היינו רגל היינו בהמה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the one that is written",
+   "problem": "The Hebrew says the one that is NOT written.",
+   "fix": "the one that is not written.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "דלא כתיבא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "Whatever with a zav is pure",
+   "problem": "The lemma is 'whatever with a zav is impure' (tamei), and actual touching is what makes impure.",
+   "fix": "\"Whatever with a zav is impure\" - this suggests actual touching.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "שבזב טמא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose secondary detail",
+   "quote": "A donkey with a saddle, a load, a halter and a bell",
+   "problem": "The baraita gives saddle, load, halter and bell as parts of an animal generally, and the donkey with its burden as a separate case.",
+   "fix": "An animal with a saddle, a load, a halter and a bell, and a donkey with its burden, in a courtyard full of vessels",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ובזוג שבצוארה וחמור במשאו"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 622,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Deuteronomy and Exodus verse wording checked from memory only, not against an outside text.",
+  "Tosefta 2:1 citation in the shown English cannot be checked from the packet."
+ ]
+}

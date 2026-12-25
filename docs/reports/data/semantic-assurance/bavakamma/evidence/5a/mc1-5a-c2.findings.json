@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-5a-c2",
+ "daf": "5a",
+ "pageReading": "L1-2: why not list scheming witnesses? Rabbi Oshaya holds like Rabbi Akiva that they do not pay by their own admission. L2-9: then list two kinds of ox, since Rabbi Akiva (Mishnah) says a tam injuring a person pays full damage for the difference; answered by Rabbi Akiva's baraita that it pays only from its body. L9-13: rapist, seducer, defamer: each part is already listed or is a fine. L13-17: one who makes impure, mixes terumah, pours libation: damage, already listed, or a fine. L17-20: shall we say Rabbi Chiya holds invisible damage is not damage? He lists visible and invisible. L21-32: Rabbi Chiya's number excludes informer and mefagel; informer is speech; defamer is speech with action; scheming witnesses are called action by the Torah. L32-37: why call them primary? Rabbi Abbahu: all pay from the best, derived from four words. L37-40: Rav Zevid for Rava on ox and maveh: one is not learned from one. L41-43: Rav Mesharshiya for Rava begins on the next phrase, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / sages exchanged",
+   "quote": "Shall we say that Rabbi Oshaya holds that damage that is not visible is not called damage?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לימא קסבר ר' חייא היזק שאינו ניכר"
+   },
+   "problem": "Rabbi Chiya and Rabbi Oshaya are exchanged throughout this topic. Rabbi Chiya lists these cases and the question 'shall we say he holds' is about Rabbi Chiya; Rabbi Oshaya is the one who leaves them off.",
+   "fix": "Exchange the two names in this topic: these are cases left off Rabbi Oshaya's list, and 'Shall we say that Rabbi Chiya holds ...'."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity (dropped not)",
+   "quote": "that Rabbi Chiya holds that it is called damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "לא שמיה היזק"
+   },
+   "problem": "The Hebrew says it is NOT called damage; the English drops the negative.",
+   "fix": "that Rabbi Chiya holds that it is not called damage\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "land to the one who was harmed for his damage, he collects it from the best land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דאמר במס' מכות"
+   },
+   "problem": "This is the English of another Rashi line (58). The Hebrew here says 'it, like Rabbi Akiva, who says in tractate Makkot, in the first chapter'.",
+   "fix": "with Rabbi Akiva\" - who says in tractate Makkot, in the first chapter"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "with Rabbi Akiva\" - who says in tractate Makkot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "קרקע לניזק בשביל הזיקו"
+   },
+   "problem": "This is the English of Rashi line 5. The Hebrew here speaks of giving land to the injured party from the best, or 'giving'.",
+   "fix": "land to the one who was harmed for his damage, he collects it from the best land; or \"giving\", and we compare \"giving\""
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "made it permitted for any benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "ואסרו בהנאה"
+   },
+   "problem": "ואסרו means he made it forbidden for benefit, not permitted.",
+   "fix": "to an idol and made it forbidden for any benefit, since he did"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ועשיתם לו כאשר זמם"
+   },
+   "problem": "Nothing on the page says anything about accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three others on the list also did harm by speaking",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "מוציא שם רע דדיבורא"
+   },
+   "problem": "The Gemara raises only two other speech cases, the defamer (line 27) and scheming witnesses (lines 28-29).",
+   "fix": "yet two others on the list also did harm by speaking"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רבי אבהו"
+   },
+   "problem": "The answer that all of them are like primary categories is said by Rabbi Abbahu.",
+   "fix": "Rabbi Abbahu"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "כאבות לשלם ממיטב"
+   },
+   "problem": "The lines give Rabbi Abbahu's statement but never say that the halacha follows it.",
+   "fix": "Leave empty, or state it only as Rabbi Abbahu's ruling."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita seems only to describe differences",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "לא הרי השור"
+   },
+   "problem": "The words 'the ox is not like the mav'eh' are from the Mishnah, not a baraita.",
+   "fix": "The Mishnah seems only to describe differences"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "just as an ox does damage and he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70
+    ],
+    "quote": "שהוא מזיק וחייב"
+   },
+   "problem": "Rashi says the ox does damage and he is liable, not exempt.",
+   "fix": "just as an ox does damage and he is liable"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "P5 inference not on the page",
+   "quote": "the Gemara does not see what the subcategories of a thief or a guardian would be",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "תולדותיהן מאי ניהו"
+   },
+   "problem": "The Gemara only asks what their subcategories are; it names no thief or guardian.",
+   "fix": "but it is not clear what the subcategories of their many cases would be",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse citations and folio references were checked from memory only, not against an outside text",
+  "Rashi 63: the print reads ובשבת where the English brackets shame; not filed because the English flags it openly"
+ ]
+}

@@ -1,0 +1,344 @@
+{
+ "reviewId": "mc1-35a-c1",
+ "daf": "35a",
+ "pageReading": "Lines 1-2: end of the challenge to Rabbi Yochanan begun on 34b: the man too does not need the ashes, yet he is exempt because he is judged for his life. Lines 2-3: rejected, the ox is like the man, so both need the ashes. Lines 3-6: where is such an ox? Rav Avya: a clever ox bitten on its back that wants to burn and roll in the ashes. Lines 6-7: how do we know? After burning it rolls in the ashes. Lines 7-10: is there such a thing? Yes, an ox of the house of Rav Pappa had a toothache, pushed off the lid, drank beer and was cured. Lines 10-14: the Sages before Rav Pappa object from humiliation, where the ox is exempt and the man liable: how can an ox intend to humiliate? Lines 14-16: it intended to injure, for the Master said that intent to injure is enough. Rashi: a person is then liable for humiliation. Lines 16-24: Rava: the Mishnah is about an unintentional act, as the school of Chizkiyah taught: as no distinction is made for one who strikes an animal, who always pays, so none is made for one who strikes a person, who is always exempt from paying. Lines 24-28: the Sages to Rava: it says 'because he is judged for his life'. Answer: since intentionally he is judged for his life, where he needs the ashes, now unintentionally he is exempt. Lines 28-31: Mishnah: an ox chased another and it was hurt, your ox or a rock: the claimant must bring proof. Lines 31-33: two chasing one, each blames the other's ox; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "א\"ל רב אויא"
+   },
+   "problem": "The Hebrew names Rav Avya as the one who describes the clever ox. Rav Pappa is only the owner of the ox in the story on lines 8 to 10.",
+   "fix": "Rav Avya"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa says it is a clever ox",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "א\"ל רב אויא"
+   },
+   "problem": "The clever ox answer is Rav Avya's, not Rav Pappa's. The page summary also says Rav Avya, so the screen contradicts itself.",
+   "fix": "Rav Avya says it is a clever ox"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa then describes such an ox.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "א\"ל רב אויא"
+   },
+   "problem": "The one who describes such an ox is Rav Avya.",
+   "fix": "Rav Avya then describes such an ox."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "an ox in the house of Rav Avya whose teeth hurt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "רב פפא דהוה"
+   },
+   "problem": "The ox with the toothache was in the house of Rav Pappa, not Rav Avya.",
+   "fix": "an ox in the house of Rav Pappa whose teeth hurt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "The story of the ox in Rav Avya's house",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "רב פפא דהוה"
+   },
+   "problem": "The story is about the ox in Rav Pappa's house.",
+   "fix": "The story of the ox in Rav Pappa's house"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "The ox in Rav Avya's house",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "רב פפא דהוה"
+   },
+   "problem": "The ox was in Rav Pappa's house.",
+   "fix": "The ox in Rav Pappa's house"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "there was an ox in the house of Rav Avya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "רב פפא דהוה"
+   },
+   "problem": "The ox was in the house of Rav Pappa.",
+   "fix": "there was an ox in the house of Rav Pappa"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which of the three sets the case for the other?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "שורו דומיא דידיה"
+   },
+   "problem": "Only two cases are compared, the man and his ox. There is no third.",
+   "fix": "which of the two sets the case for the other?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three are placed in one kind of case",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "תרוייהו בחדא"
+   },
+   "problem": "Rashi says תרוייהו, both of them: the man and the ox. There are two, not three.",
+   "fix": "The two are placed in one kind of case"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אמרו רבנן קמיה דרב פפא"
+   },
+   "problem": "This challenge is said by the Sages before Rav Pappa, as the next step and the topic text say. It is not the anonymous Gemara.",
+   "fix": "The Sages, before Rav Pappa"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "a person in such a case is exempt for the humiliation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "כי האי גוונא מחייב אבושת"
+   },
+   "problem": "Rashi says that a person who intended to injure is liable for the humiliation. The step says the opposite and contradicts the resolution of the topic.",
+   "fix": "a person in such a case is liable for the humiliation"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אלא לפוטרו ממון"
+   },
+   "problem": "Nothing on the page speaks of the practice of later generations. The lines hold only the teaching of the school of Chizkiyah.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the two were compared in the Mishnahs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ומכה אדם יומת. הוקשו יחד"
+   },
+   "problem": "Rashi quotes a verse of the Torah (Leviticus 24) and says that its two halves were compared. No Mishnah makes this comparison.",
+   "fix": "the two were compared in the verse"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, S2 beyond the page",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "המוציא מחבירו עליו הראיה"
+   },
+   "problem": "The page has only the rule of the Mishnah. It does not say that the halacha follows it.",
+   "fix": "In the Mishnah's case of an ox that chased another ox, whoever wants to take from his fellow must bring the proof."
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "of himself is only where he intends to humiliate,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "חייב על מעשה שורו ופטור על"
+   },
+   "problem": "This English belongs to Rashi line 21. Line 7 says that he is liable for the act of his ox and exempt for his own act, and has nothing about humiliation.",
+   "fix": "[a case where] he is liable for the act of his ox and exempt for"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "he is liable for the act of his ox and exempt for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דידיה ליתא אלא במתכוין לבייש"
+   },
+   "problem": "This English belongs to Rashi line 7. Line 21 says that his own liability is only where he intends to humiliate.",
+   "fix": "of himself is only where he intends to humiliate,"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "for he is obligated from payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "דפטור מתשלומין"
+   },
+   "problem": "The Hebrew says that he is exempt from payment. The English says the opposite.",
+   "fix": "for he is exempt from payment, as taught by"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 482,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Hebrew letters were not checked against a printed Vilna page.",
+  "Cited passages outside the packet (Bava Kamma 26a, Makkot 7b, Leviticus 24) were judged from memory only, not looked up."
+ ]
+}

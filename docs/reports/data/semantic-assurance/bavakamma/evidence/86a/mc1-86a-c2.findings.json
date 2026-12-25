@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-86a-c2",
+ "daf": "86a",
+ "pageReading": "Line 1: end of the teaching from 85b (liable for all). 1-3 Gemara: what is the no-bruise case, is it not a hand that will heal. 3-7 answer: deafened; objection from Rabbah (no deafening without blood). 7-8 shaved; rejected, hair returns, that is our question. 8-10 smeared with nasha. 10-14 pain, healing, loss of work (tavern dancer), humiliation. 14-16 Rabbah's question was clear to Abaye one way, Rava the other. 16-19 Abaye: large and small; Rava: only daily loss. 19-23 Hebrew slave's hand: Abaye large to slave, small to master; Rava all to slave, land bought, master eats produce. 23-26 loss to slave only (ear, nostril tip): all his; loss to master: the dispute. 26-28 Mishnah humiliation rule; it is Rabbi Shimon. 29-34 three views (Meir, Yehuda, Shimon). 34-40 why not Meir or Yehuda. 40-42 perhaps Yehuda (take vs give). 42-44 rejected from the Mishnah's wording: Shimon. 44-47 baraita: intended one, humiliated another; fits none. 47-52 why, with Shimon's reason from killing. 53-54 Yehuda: not paid but assessed. 54-55 Meir: actual adult and minor. 56-57 has a minor humiliation: yes, as Rav Pappa; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says that he gives him a large and a small payment for loss of work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אביי אמר נותן לו שבת גדולה ושבת קטנה"
+   },
+   "problem": "Abaye and Rava are exchanged through the whole topic. Abaye gives the large and small payments (and divides them between slave and master); Rava gives only each day's loss (and gives everything to the slave to buy land).",
+   "fix": "Abaye: large and small (slave gets large, master small). Rava: only day by day (all to the slave, land bought, master takes the produce)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "פיחת אצל רבו פלוגתא דאביי ורבא"
+   },
+   "problem": "The sentence that this case is the dispute of Abaye and Rava is the Gemara's own, not Abaye's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of the six payments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "חייב בכולן"
+   },
+   "problem": "A person who injures another owes five payments, not six (Rashi on line 1: חמשה דברים).",
+   "fix": "Loss of work (shevet) is one of the five payments of a person who injures another."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the Mishna makes one who humiliates a blind person exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "קתני המבייש את הסומא חייב"
+   },
+   "problem": "The Mishna says one who humiliates a blind person is liable, not exempt.",
+   "fix": "the Mishna makes one who humiliates a blind person liable"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "אלא מחוורתא מתניתין רבי שמעון היא"
+   },
+   "problem": "The page only identifies the author of the Mishna; it says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: the least among the poor, to be lenient",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "פחותים שבעניים להקל דכיון דעני"
+   },
+   "problem": "The explanation 'the least among the poor, to be lenient, since a poor man's humiliation is light' is Rashi's; the Gemara says only כפחותין שבהן.",
+   "fix": "Rashi explains: the least among the poor, to be lenient, since a poor man's humiliation is light."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "ואי בעית אימא אפילו תימא רבי מאיר"
+   },
+   "problem": "The lines state no ruling; this is one of two undecided answers that place a baraita, so finalRuling must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "since according to Rava he does give him the value",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "דהא לרבא לא יהיב ליה דמי"
+   },
+   "problem": "The Hebrew says that according to Rava he does not give him the value.",
+   "fix": "of cucumbers, since according to Rava he does not give him the value"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "(Sanhedrin page 79): if he meant to kill this one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "שהרי אין לדמי בשתו סוף אלא"
+   },
+   "problem": "This English belongs to Rashi line 44; line 34 says there would be no end to the payment for his humiliation.",
+   "fix": "for there is no end to the payment for his humiliation. Rather,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "for there is no end to the payment for his humiliation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "נתכוון להרוג את זה"
+   },
+   "problem": "This English belongs to Rashi line 34; line 44 cites Sanhedrin 79: if he meant to kill this one.",
+   "fix": "(Sanhedrin page 79): if he meant to kill this one"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "this one, etc., he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "זה כו' פטור"
+   },
+   "problem": "The Hebrew says he is exempt (פטור), not obligated.",
+   "fix": "this one, etc., he is exempt"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-086a-l29].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (P19)",
+   "quote": "as we learned in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-086a-l29",
+    "quote": "דִּתְנַן: וְכוּלָּן"
+   },
+   "problem": "The Hebrew introduces the quotation with the Mishnah formula תנן, while the English calls it a baraita. The page alone cannot decide, so under P19 it goes to the outside check.",
+   "fix": "as we learned in a mishna (subject to the outside check)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Whether the passage cited with תנן on line 29 is in the Mishnah (page only)",
+  "Text of Sanhedrin 79a and verses beyond the quoted words were checked from memory only"
+ ]
+}

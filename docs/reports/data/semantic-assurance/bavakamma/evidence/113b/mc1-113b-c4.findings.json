@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-113b-c4",
+ "daf": "113b",
+ "pageReading": "The amud opens inside Rabbi Akiva's teaching begun on 113a. Lines 1-2: one may not pull the Hebrew slave from his non-Jewish owner and leave, nor stretch the sum; 'he shall reckon with his buyer' means to be exact. Lines 2-3: Rav Yosef separates a non-Jew from a ger toshav. Lines 4-8: Abaye objects that both stand together in the verse (to a ger = ger toshav; family of a ger = non-Jew; offshoot = one sold to idol worship). Lines 9-10: Rava separates robbing him from canceling his loan. Lines 10-11: Abaye objects that the slave is a case of canceling a loan. Lines 11-12: Rava follows his view that the slave's body is owned.\nLines 12-14: Rav Beivai bar Giddel for Rabbi Shimon Chasida: robbing a non-Jew is forbidden, his lost item permitted. Lines 14-18: Rav Huna's verse for robbery. Lines 18-21: Rav Chama bar Gurya for Rav on the lost item. Lines 22-24: the Gemara objects, perhaps only before it came to hand. Lines 24-25: Ravina answers from 'and you found it'. Lines 25-26: baraita of Rabbi Pinchas ben Yair on desecration of God's name. Line 27: Shmuel permits his mistake. Lines 27-31: stories of Shmuel, Rav Kahana, Ravina. Lines 31-35: Rav Ashi and the grapes.\nLines 35-36: Shmuel, the law of the kingdom is the law; Rava's support from palms and bridges. Lines 36-38: Abaye, perhaps the owners gave up; Rava rejects. Lines 38-41: the Gemara objects that they cut from one valley; the king's agent is like the king, and the owners caused their own loss. Lines 41-42: Rava, the one found at the granary pays; a partner, not a sharecropper. Lines 42-44: Rava, a townsman is seized for a townsman, for this year's land and head tax only.\nLines 44-47: Rava forbids buying from those who keep pens inside the boundary, since the town's animals mix with theirs; outside it is permitted; Ravina forbids it if the owners are chasing.\nLines 47-50: Rava, or Rav Huna, announces a ban on a Jew who, unasked, testifies for a non-Jew in a non-Jewish court against a fellow Jew. The reason begins, 'because they take money away', and is cut off; line 50 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רבא לטעמיה דאמר רבא עבד עברי גופו קנוי"
+   },
+   "problem": "The unit ends with Rava following his own view. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: a bottom line the lines do not state",
+   "quote": "The halacha follows this conclusion: Rava separates robbing a non-Jew from canceling his loan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "כאן בגזילו וכאן בהפקעת הלוואתו"
+   },
+   "problem": "Rava resolves a contradiction between two sources. The Gemara states no halachic decision here, so 'the halacha follows' is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term: forbidden for permitted",
+   "quote": "canceling his loan is not actual robbery and is forbidden when there is no desecration of God's name",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "שאין גזל ממש שרי כי ליכא חילול"
+   },
+   "problem": "Rashi says it is permitted (שרי) when there is no desecration of God's name. The step says forbidden, which also removes the point of Rava's distinction.",
+   "fix": "canceling his loan is not actual robbery and is permitted when there is no desecration of God's name"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chama bar Gurya, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ואימא הני מילי היכא דלא אתי לידיה"
+   },
+   "problem": "The objection ואימא is the Gemara's challenge to the derivation of Rav Chama bar Gurya in the name of Rav, and Ravina answers it. It is not said by the author of the derivation.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye: the law of the kingdom is the law.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר שמואל דינא דמלכותא דינא"
+   },
+   "problem": "The rule is Shmuel's. The topic gives it to Abaye ('Abaye's statement', 'Rava's support for Abaye', the first step's speaker and the bottom line). The page summary rightly says Shmuel, so the screen also contradicts itself.",
+   "fix": "Shmuel: the law of the kingdom is the law. Change Abaye to Shmuel in all these fields."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel suggests that this may be because the owners gave up on the trees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "א\"ל אביי ודלמא משום דאייאוש להו מינייהו מרייהו"
+   },
+   "problem": "The objection that the owners gave up is Abaye's, said to Rava. The topic gives it to Shmuel ('Shmuel's other reason', 'That is Shmuel's suggestion', the third step's speaker).",
+   "fix": "Abaye suggests that this may be because the owners gave up on the trees. Change Shmuel to Abaye in all these fields."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four took their shares home and the fourth was found at the granary",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "היו ארבעה שותפין בגורן והביאו שלשה חלקן בביתן"
+   },
+   "problem": "Rashi has four partners, of whom three brought their shares home and the fourth was at the granary. The text says four took theirs home. The visual item repeats it ('four have taken theirs home').",
+   "fix": "three took their shares home and the fourth was found at the granary; in the visual: three have taken theirs home"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that they are non-Jews who have animals and fertilize fields with them for pay.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     65
+    ],
+    "quote": "עכו\"ם שיש להם בהמות ומזבלין מהן שדות בשכר"
+   },
+   "problem": "This identification is Rashi's comment on דדיירי דרי. The Gemara says only 'those who keep pens inside the boundary'.",
+   "fix": "Rashi explains that they are non-Jews who have animals and fertilize fields with them for pay."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "a non-Jew is permitted.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אלמא גזל כנעני אסור"
+   },
+   "problem": "Read with line 10, the English says that robbing a non-Jew is permitted. The Hebrew says forbidden (אסור), which is the whole point of the objection.",
+   "fix": "a non-Jew is forbidden."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: the English belongs to another Rashi line",
+   "quote": "the whole fixed sum that he took on for last year, and from now on the tax is his own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לא יצא על כרחו: גופו קנוי. כל שש"
+   },
+   "problem": "The English here translates Rashi line 64 (last year's tax and the keepers of pens). Line 16 says that he does not leave against his will, and begins the comment on 'his body is owned'.",
+   "fix": "that he does not leave against his [the owner's] will. \"His body is owned\" - all six"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: the English belongs to another Rashi line",
+   "quote": "that he does not leave against his [the owner's] will.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "כל קצבה שקיבל עליו שנה שעברה ומעתה המס שלו"
+   },
+   "problem": "The English here translates Rashi line 16 about the Hebrew slave. Line 64 is about the collector who already paid last year's sum and the opening of the comment on those who keep pens.",
+   "fix": "the whole fixed sum that he took on for last year, and from now on the tax is his own, and he has no power to take security from this one for his fellow. \"Who keep pens\" - non-Jews who have"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 the English says the opposite of the Hebrew, P7",
+   "quote": "he does count them, so as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אינו מונה אותם כדי להוציא עצמו מן החשד"
+   },
+   "problem": "The Hebrew says אינו מונה, he does not count them. The English says he does. It also contradicts the write-up's step on the barrels, which says he did not count them.",
+   "fix": "I am relying\"; he does not count them, so as"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 600,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Hebrew letters were not compared with a printed Vilna page.",
+  "Verses were checked from memory, since no outside source may be opened.",
+  "The baraita that the page only refers to was judged from the previous amud's context lines alone."
+ ]
+}

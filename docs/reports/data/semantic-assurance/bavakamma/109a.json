@@ -1,0 +1,140 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "109a",
+ "candidateFingerprint": "b08ff6f672ae306bb5a529eefe4acb2f8417a64ee00da199898ad549b5d77b7f",
+ "layerFingerprints": {
+  "writeup": "38cd995565c55a6216003b1113389a978aaf25aade1964db4df4c63b6390a148",
+  "rashiEn": "c39eedf743143e7bdd451e73a528474e34c46e71d2cdded2b5dece0377247a77",
+  "rashiLink": "16ba71eb05882f2d8b72a6d5d7167f6d90d3a329044d32f1fdaed5704c317ddc",
+  "segmentEn": "362421d8d1b2c08613a13e0eb626940cf34863ebbe688319ed6cbf3be6e067ef",
+  "layout": "e91f73a28607c6d7739358ca64148cfc6aebe1a265cb3674e8c3c97d42527d71",
+  "rashiHe": "e9589627e87ec6729f0f0133c9182393d4490edc43b5881318c22deb66dc7497"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-109a-c1",
+   "contextId": "aa741b0be85525cf3",
+   "role": "discovery",
+   "candidateFingerprint": "42012afbb04c550b2dc6c1cf651c4d149968136a8a0884d1dab324083c4aa590",
+   "reviewerModel": "opus",
+   "agentId": "aa741b0be85525cf3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F11"
+    ]
+   },
+   "evidence": {
+    "findings": "cb2bd40f0ab573d7fc3d10d34c16023b7ee34906ebfa04e2ef7c3bdc17145ccc",
+    "handback": "7dc56677265632ebf0e4d84dfddedccc2e206fe5d3f265dff859588528c9e64f",
+    "key": "3fe1e11c60932f9a41f71ee0b7ac5016974c75e6547fb07c98c9e1913690bb98"
+   }
+  },
+  {
+   "reviewId": "mc1-109a-c3",
+   "contextId": "a1f17dbd176d7acd7",
+   "role": "confirmation",
+   "candidateFingerprint": "b08ff6f672ae306bb5a529eefe4acb2f8417a64ee00da199898ad549b5d77b7f",
+   "reviewerModel": "opus",
+   "agentId": "a1f17dbd176d7acd7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "d5eea82f48c96ae796ac5be96879efa236548ad8ed840f2f804a05e27bd6b6c0",
+    "handback": "29f9996958e7c45c7b35aaa45f3610c4405a881ecfa37a37b632f310149d6704",
+    "key": "00ae9bd78a81112859a64d46cbf15f0289422ee8c6da4e4b08152290b7ef27d9"
+   }
+  },
+  {
+   "reviewId": "mc1-109a-c4",
+   "contextId": "adaaefb996552c3ac",
+   "role": "confirmation",
+   "candidateFingerprint": "b08ff6f672ae306bb5a529eefe4acb2f8417a64ee00da199898ad549b5d77b7f",
+   "reviewerModel": "sonnet",
+   "agentId": "adaaefb996552c3ac",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "31a7d98fa0e227a8639392abb8a52346cd62f9c2e23fb2436ccd71c85cca6c04",
+    "handback": "de63fc9a87c52fb5eb17ec295fe04b1ca8b58122f083f180f108f0ceb13ea869",
+    "key": "78bc8235393ba023c023bf5ba548f21939b26ee679210d5ecb9b151f36a2f9d8"
+   }
+  },
+  {
+   "reviewId": "mc1-109a-l1",
+   "contextId": "a8bf434f07fce912c",
+   "role": "ledger",
+   "candidateFingerprint": "b08ff6f672ae306bb5a529eefe4acb2f8417a64ee00da199898ad549b5d77b7f",
+   "reviewerModel": "opus",
+   "agentId": "a8bf434f07fce912c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "c29286c1416cc78ebc79151c3a34a2d33fc0e62d122143343ce2df50b722514e",
+    "handback": "e9cc7029da04b028f3a758c7867f134138da1d64409957cdcd218f9703b326a4"
+   },
+   "ledgerEntries": 222,
+   "ledgerClaims": 412,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "c34dcfe12e72c10f2da9bcc6c03af33fadee24ec092fee7a09dbff5820b3708d",
+ "independentRulingsSha256": "4a0299b4570bb8437a41c9d68f67d004eeadc2a1d0061854eaff4339f73d5b16",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerFlaggedFindings": [
+  "mc1-109a-c1 F11"
+ ],
+ "ownerLayerFlags": [
+  "mc1-109a-c1 F11 line l24: Sefaria's English named the robbery victim where 'to himself' means the robber who now owns the claim (S1); corrected in the second version",
+  "mc1-109a-c4 F11 line l17: Sefaria names Rabbi Yochanan where the Hebrew names no speaker (S3)",
+  "mc1-109a-c4 F12 line l20: Sefaria names Rabbi Yochanan where the Hebrew names no speaker (S3)"
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person, and not with a second scan.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "The printed Hebrew was compared with scans of the Vilna page before measuring; no difference was found on this range.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Second version: Sefaria's English on line l24 was corrected after the first review, when two outside checkers agreed; the second review of the first version had not been run."
+ ]
+}

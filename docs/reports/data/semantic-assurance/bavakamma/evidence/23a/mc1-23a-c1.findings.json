@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-23a-c1",
+ "daf": "23a",
+ "pageReading": "1-2: end of the baraita cited by Rava on 22b: the verse opens with damage by one's property and ends with damage by one's body, to teach that his fire is because of his arrows. 2-4: Rava reports Abaye's difficulty: on that view, when is something hidden in a fire exempt? 4-7: Abaye's own answer: a fire in one courtyard, a fence fell not because of the fire, and it burned in another courtyard; his arrows are finished. 7-8: Gemara: then exposed items too should be exempt. 8-11: rather, the one who holds arrows also holds property, and the case is where he could have fenced it in and did not; it is his ox and he did not shut it in. 11-13: what then separates the opinions? Liability for the four things (Rashi: damage, pain, healing, lost work, not shame; Rabbi Yochanan against Reish Lakish). 13-14: Mishnah quoted, for the cake he pays; who is liable? The owner of the dog. 15: let the owner of the coal be liable too; he guarded his coal. 15-16: then what is the dog doing there? It dug (anonymous Gemara). 17-18: Rav Mari son of Rav Kahana: this tells us that ordinary doors are considered dug through for a dog. 18-21: where did it eat the cake? Not on a stranger's stack, for the verse needs the field of another (Rashi: of the injured party); it ate on the stack of the cake's owner. 21-22: you could settle that the mouth of a cow, cut off; line 22 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "איכא בינייהו לחייבו בארבעה דברים"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling. The unit ends with the difference of the four things.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: On this amud, the one who says that a person's fire is like his arrows also says that it is like his property.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אלא למאן דאית ליה משום חציו אית ליה נמי משום ממונו"
+   },
+   "problem": "The Gemara only clarifies what one side of a dispute holds, and goes on to ask what separates the two sides. No line states a halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "When are hidden items obligated?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "טמון באש דפטר רחמנא היכי משכחת לה"
+   },
+   "problem": "Abaye asks when there can be a case of hidden items being exempt. The label asks the opposite.",
+   "fix": "When are hidden items exempt?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Kahana son of Rav Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אמר רב מרי בריה דרב כהנא"
+   },
+   "problem": "The speaker is Rav Mari, son of Rav Kahana. The names of father and son are exchanged, which also contradicts the summary and the shown English.",
+   "fix": "Rav Mari son of Rav Kahana"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Mari son of Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בשחתר אמר רב מרי בריה דרב כהנא"
+   },
+   "problem": "The answer that the dog dug its way in is the anonymous Gemara's. Rav Mari begins to speak only after it, with the inference about ordinary doors.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "but the Mishnah speaks of eating \"in the field of another\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "בעינן וביער בשדה אחר"
+   },
+   "problem": "The words are a verse (Exodus 22:4, as the shown English cites) that the Gemara requires. They are not words of the Mishnah.",
+   "fix": "but the verse speaks of eating \"in the field of another\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The answer makes the last three the same person.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "דאכלה בגדיש דבעל חררה"
+   },
+   "problem": "The answer identifies only the owner of the stack with the owner of the cake. Of the three owners listed, the last three would include the owner of the dog, who is the damager and a different person.",
+   "fix": "The answer makes the last two the same person."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "But I did hear [this from my teachers].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ומזיק ולא שמעתי"
+   },
+   "problem": "Rashi says of the other version that he did not hear it. The English says that he did.",
+   "fix": "But I did not hear [this from my teachers]."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that they disagree also where the coal is his, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "והיכא דליכא לחיוביה משום חציו ואיכא"
+   },
+   "problem": "The English belongs to Rashi line 30. This line says: and where there is no way to make him liable because of his arrows, but there is.",
+   "fix": "and where there is no way to make him liable because of his arrows, but there is"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and where there is no way to make him liable because of his arrows, but there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "היכא דגחלת שלו נמי פליגי דהא"
+   },
+   "problem": "The English belongs to Rashi line 13. This line says that they disagree also where the coal is his, since.",
+   "fix": "that they disagree also where the coal is his, since"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "he is liable, unless it spreads [the fire] along",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "ולמאן דלית ליה חציו פטור אא\"כ מסכסכת"
+   },
+   "problem": "The Hebrew says exempt. The one who does not hold the reason of arrows exempts him in the cases of the dog and the camel, unless it spreads the fire along.",
+   "fix": "he is exempt, unless it spreads [the fire] along"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-023a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "Gloss does not fit Rashi",
+   "quote": "under the fence, entered the property",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-023a-l15",
+    "quote": "סְתָם דְּלָתוֹת חֲתוּרוֹת הֵן אֵצֶל כֶּלֶב"
+   },
+   "problem": "The added gloss has the dog go under a fence. The Hebrew speaks of doors, and Rashi (53 and 55) of the shut doors of the house and of digging through the door. The same segment then speaks of the door, so the main point is still clear.",
+   "fix": "through the door, entered the house",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Cross references in Rashi to other pages (26b, end of the chapter) were read as printed, not looked up.",
+  "The Hebrew letters were not compared with a printed Vilna page.",
+  "writeupFieldsChecked is an approximate count; every authored field was read."
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-37b-c2",
+ "daf": "37b",
+ "pageReading": "Lines 1-10: continuation of the question begun at the foot of 37a. Ox, ox, ox, donkey, camel: does the last ox count with the oxen (mu'ad for oxen only) or with donkey and camel (all kinds)? Lines 6-10: donkey, camel, ox, ox, ox: does the first ox count with donkey and camel (all kinds) or with the oxen? Lines 10-15: Shabbat three times then Sunday and Monday: last Shabbat with Shabbatot (Shabbat only) or with the weekdays (all days)? Lines 15-20: Thursday, Friday, Shabbat, Shabbat, Shabbat: first Shabbat with Thursday and Friday (all days) or with Shabbatot? Teiku. Lines 20-25: ox gored 15th, 16th, 17th of successive months: dispute of Rav and Shmuel about a woman's veset (Rav: established; Shmuel: not until she skips three times). Lines 25-29: Rava: three gorings on hearing a shofar make it mu'ad for shofars; obvious? you might say the first was a mere fright. Lines 29-35: Mishnah: Israelite ox gores hekdesh or hekdesh gores hedyot, exempt ('ox of his fellow'); Israelite gores gentile ox exempt; gentile gores Israelite, full damage tam or mu'ad. Lines 35-47: Gemara: not Rabbi Shimon ben Menasya (baraita: first view exempts both ways; he: hekdesh goring hedyot exempt, hedyot goring hekdesh pays full). What does he hold about 'his fellow'? Kal vachomer proposed, rejected by dayo (half only). Reish Lakish: all included in full damage; 'his fellow' for tam limits half payment to the fellow; hekdesh gets full. Line 48 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement; P7",
+   "quote": "for the first is part of the count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "דקמייתא לאו ממניינא"
+   },
+   "problem": "Rashi says the first time is NOT part of the count; the English says it is.",
+   "fix": "fourth month, for the first is not part of the count. And it seems"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "since one cannot say [of it] \"and its owner was warned\", and all the more so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "לרב נעשה מועד דקתני אשלישית"
+   },
+   "problem": "The English does not translate this line; it is the English of entry 37.",
+   "fix": "for Rav, when it teaches \"it becomes mu'ad\", of the third"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "for Rav, when it teaches \"it becomes mu'ad\", of the third",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דליכא למימר והועד בבעליו"
+   },
+   "problem": "The English does not translate this line; it is the English of entry 18.",
+   "fix": "since one cannot say [of it] \"and its owner was warned\", and all the more so"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / liable)",
+   "quote": "an ordinary person's is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אבל הקדש בהדיוט פטור"
+   },
+   "problem": "Rashi says an ox of hekdesh that gored an ordinary person's ox is exempt; the English says liable.",
+   "fix": "about a mu'ad. But hekdesh [whose ox gored] an ordinary person's is exempt,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אמר רבא שמע"
+   },
+   "problem": "The ruling on this step is Rava's statement, not the anonymous Gemara's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "לשור של כנעני פטור"
+   },
+   "problem": "The Mishnah exempts a Jew whose ox gored a non-Jew's ox; the step says he is obligated.",
+   "fix": "If the ox of a Jew gored the ox of a non-Jew, he is exempt."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "מנסיא דתניא שור של הדיוט"
+   },
+   "problem": "The view exempting in both directions is the first, unnamed opinion of the baraita, not Reish Lakish.",
+   "fix": "Baraita, first opinion"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that \"full damage\" here is what is stated about a mu'ad, where \"his fellow\" is not written.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "האמור במועד דכתיב במועד"
+   },
+   "problem": "This explanation is Rashi's; the Gemara on the page says nothing about a mu'ad verse lacking \"his fellow\".",
+   "fix": "Rashi explains that \"full damage\" here is what is stated about a mu'ad, where \"his fellow\" is not written."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אלא אמר ריש לקיש"
+   },
+   "problem": "Nothing on the amud speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אלא אמר ריש לקיש"
+   },
+   "problem": "The lines state no halachic ruling; this is Reish Lakish's explanation of one tanna's view and it is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "whether three such times are enough",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "עד שתשלש בדילוג"
+   },
+   "problem": "After saying the first is not counted, \"three such times\" reads as if Rav and Shmuel differ whether three skips suffice. They differ whether these three dates (two skips) suffice.",
+   "fix": "Rav and Shmuel differ about whether these three dates are enough.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "one of the three oxen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מתני' שור של ישראל"
+   },
+   "problem": "Each case of the Mishnah has two oxen; no three oxen are introduced.",
+   "fix": "What is paid when one of the two oxen belongs to hekdesh or to a non-Jew?"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-037b-l01b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss, loose",
+   "quote": "that was gored together with the donkey and the camel",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-037b-l01b",
+    "quote": "שור בתרא"
+   },
+   "problem": "The third ox was gored in sequence, before the donkey and the camel, not together with them.",
+   "fix": "this last ox, which stands next to the donkey and the camel",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Exodus 21 verse numbers cited in the shown English and Rashi quotations were not checked against a text of Tanakh (none is on the packet).",
+  "Source links and line ranges were checked against the Vilna line text only."
+ ]
+}

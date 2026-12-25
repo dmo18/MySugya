@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-39b-c2",
+ "daf": "39b",
+ "pageReading": "Lines 1-3: end of the reason that stewards would refrain (begun on 39a), then Rabbi Yosei bar Chanina: from the steward's best property, repaid by the orphans when grown. Lines 3-4: appointing a steward to collect from a tam's body is a tannaitic dispute. Lines 4-24: baraita, owner became deaf-mute, imbecile or went overseas; Yehuda ben Nakosa in Sumakhos's name: remains tam until testimony before owner; Sages: appoint stewards. On recovery or return Sumakhos: reverts to tam; Rabbi Yosei: keeps status. Gemara: 'in its tam status' means left whole, so Sumakhos appoints no steward and the Sages do; the latter clause disputes whether a change of custody changes the ox. Lines 24-31: baraita, ox of deaf-mute, imbecile, minor, Rabbi Yaakov pays half, emended to 'says he pays half'; anonymous question, tam obvious, mu'ad either nothing or all. Lines 31-38: Rava, a mu'ad with reduced guarding; Rabbi Yaakov holds like Rabbi Yehuda on the tam side and guarding, and like the Sages on the steward. Lines 38-42: Abaye brings a baraita with Rabbi Yehuda liable and Rabbi Yaakov half; Rabba bar Ulla: Rabbi Yaakov explains Rabbi Yehuda. Lines 42-49: for Abaye, mu'ad not guarded at all; Rabbi Yaakov agrees on the tam side, disagrees on the steward, so pays only the mu'ad half. Lines 50-53: Rav Acha bar Abaye asks Ravina why Rava did not set the case as a tam; unanswered; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "רבי יעקב משלם"
+   },
+   "problem": "Rabbi Yaakov and Rabbi Yehuda are exchanged throughout this topic. The first baraita and its correction are about Rabbi Yaakov, and it is Rabbi Yaakov who holds like Rabbi Yehuda (lines 33 to 36) on the tam side and on guarding.",
+   "fix": "Say that Rabbi Yaakov pays (says that half is paid), and that Rabbi Yaakov holds like Rabbi Yehuda on the tam side and on reduced guarding, and like the Sages on the steward."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ר' יעקב מאי עבידתיה"
+   },
+   "problem": "The question and the emendation on lines 26 and 27 are the anonymous Gemara. Rava speaks only from line 31.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ור' יוסי סבר רשות אינה משנה"
+   },
+   "problem": "Nothing on the page says anything about later practice. The dispute is left undecided, and the next words begin a new baraita.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "There are three disputes in the baraita.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וסיפא במאי קמיפלגי רשות משנה"
+   },
+   "problem": "The baraita holds two disputes (the steward, and the change of custody), as the same field and the resolution list.",
+   "fix": "There are two disputes in the baraita."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "תנאי היא דתניא"
+   },
+   "problem": "The statement is part of the baraita introduced by דתניא, not a Mishnah.",
+   "fix": "Yehuda ben Nekosa, in the name of Sumakhos, in the baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "According to Rava he disagrees that one is appointed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כרבנן דאמרי מעמידין אפוטרופוס לתם"
+   },
+   "problem": "According to Rava, Rabbi Yaakov holds that a steward is appointed for a tam. The text says the opposite.",
+   "fix": "According to Rava he holds that one is appointed, and according to Abaye he holds that one is not."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "לא פליגי אדמוקי לה במועד נוקמא בתם"
+   },
+   "problem": "The page states no halacha. The topic ends on an unanswered question, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (dropped not)",
+   "quote": "the gorings of a tam is collected",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "דלא גבי נגיחות תמות"
+   },
+   "problem": "Rashi says that payment for the gorings of a tam is not collected from it. The English drops the negative.",
+   "fix": "\"in its wholeness\" - for [payment for] the gorings of a tam is not collected"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "But for half the damage he is exempt,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "בחצי נזק מחייב"
+   },
+   "problem": "Rashi says he is liable for half the damage, not exempt.",
+   "fix": "from the full damage. But for half the damage he is liable,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for on this he disagrees with him, since he holds that a steward is not appointed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "של פיקח ח\"נ ותו לא"
+   },
+   "problem": "This English belongs to Rashi line 61. Line 48 speaks of the ox of a competent person, half damage and no more.",
+   "fix": "of a mentally competent person it is half the damage and no more; and if it is where he did not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of a mentally competent person it is half the damage and no more; and if it is where he did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "דבהך פליג עליה דקסבר אין מעמידין"
+   },
+   "problem": "This English belongs to Rashi line 48. Line 61 says that on this point he disagrees, holding that no steward is appointed.",
+   "fix": "for on this he disagrees with him, since he holds that a steward is not appointed"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Printed letters against a scan of the Vilna page",
+  "Page view layout"
+ ]
+}

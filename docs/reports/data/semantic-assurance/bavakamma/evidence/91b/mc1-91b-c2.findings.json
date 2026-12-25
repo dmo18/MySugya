@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-91b-c2",
+ "daf": "91b",
+ "pageReading": "91b opens mid-answer (lines 1-5): an injurer of himself is exempt though forbidden; others who injure him are liable. Lines 5-9 baraita on an oath to harm oneself; Shmuel (9-10) says an oath to fast; 10-12 Gemara tests with harm to others; 12-14 baraita speaks of a blow; 14-16 tannaim dispute. 16-31 search for the tanna: Rabbi Elazar on blood (18-20, rejected 20-21), Rabbi Elazar on tearing garments (21-24, rejected 24-27 with Rabbi Yochanan and Rav Chisda), Rabbi Elazar HaKappar on the nazir (27-31). 31-37 Mishnah quote, Rabbah bar bar Chana's baraita before Rav (exempt), Rav's objection and answer, Gemara asks what is claimed, baraita on covering blood and Rabban Gamliel. 37-43 Rav on a palm tree, objection from olives, Rabbi Chanina on his son, Ravina on value, baraita on the verse, cut off at yachol.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "any tree that leans over the public domain, and he fears that it may",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "להם מה לאכול"
+   },
+   "problem": "Rashi line 12 says 'to them what to eat' and then the lemma 'of your souls I will require'. The English given is that of line 18.",
+   "fix": "to them anything to eat. \"Of your souls will I require\" -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "nothing to eat. \"Of your souls will I require\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "כל עץ הנוטה"
+   },
+   "problem": "Rashi line 18 speaks of any tree leaning over the public domain. The English given is that of line 12.",
+   "fix": "any tree that leans over the public domain, and he fears that it may"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 polarity reversed",
+   "quote": "they do not become obligated through this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לא מפטרי בהכי"
+   },
+   "problem": "The Hebrew says they are not exempted by this (מפטרי, exempt); the English says they do not become obligated, the reverse.",
+   "fix": "they are not exempted because of this"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 polarity reversed",
+   "quote": "only that which is food",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "רק אשר לא הוא מאכל"
+   },
+   "problem": "Rashi says the verse could have written 'only that which is not food'; the English drops the 'not'.",
+   "fix": "for it should have written just \"only that which is not food\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 ruling reversed",
+   "quote": "He is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "פטור א\"ל"
+   },
+   "problem": "The baraita says he is exempt (פטור), not liable.",
+   "fix": "He is exempt."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אי הכי"
+   },
+   "problem": "After Rav's answer, the question 'If so, what is he claiming from him?' is the Gemara's own (no speaker named), as the topic's learningBlocker itself says.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "תתרגם מתניתך בשור העומד להריגה"
+   },
+   "problem": "The page states no ruling that the halacha follows this; the write-up derives a halachic bottom line itself.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "המצער עצמו מכל דבר"
+   },
+   "problem": "Nothing on the page speaks of doubts or a rule of stringency; the passage is about a nazir being called a sinner.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "חנינא לא שכיב שיבחת ברי"
+   },
+   "problem": "The two sages are exchanged through the topic: Rabbi Chanina says his son Shivchat died for cutting a fig tree, and Ravina (line 40) permits when the tree is worth more.",
+   "fix": "Rabbi Chanina tells of his son Shivchat; Ravina says it is permitted if it is worth more money."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds of tree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "זה אילן מאכל"
+   },
+   "problem": "The baraita splits the verse into two kinds of tree (a fruit tree and a barren tree), not three.",
+   "fix": "two kinds of tree"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah includes the fruit tree as well",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "תניא נמי הכי רק עץ אשר"
+   },
+   "problem": "The derivation from 'only a tree that you know' is a baraita (תניא), not the Mishnah.",
+   "fix": "The baraita includes the fruit tree as well"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Verse numbers and the Shevi'it 4:10 reference were checked from memory only, as no outside text may be opened."
+ ]
+}

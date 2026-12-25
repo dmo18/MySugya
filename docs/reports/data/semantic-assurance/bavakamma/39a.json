@@ -1,0 +1,120 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "39a",
+ "candidateFingerprint": "0d925c5b0432e4700955359f0ee57a81f472d97ac2e0da55c5f9e4dc6b42abb5",
+ "layerFingerprints": {
+  "writeup": "831736c509a063cd0e7c30c21ae463123335a1cce03b99801ad6080b1cf22ae3",
+  "rashiEn": "d5ea636860b96d1442c11a1f38b8e681dc221a70d17563469ffdeb92c767fe5e",
+  "rashiLink": "7fc8b7a3879606a4276cfe1e4a695d2a42359974d0771856fefa011bdb2d0532",
+  "segmentEn": "aa6816fc6d6570ed29205193b5b5551c65934d3ff13e34a3b682b7c2046aad6a",
+  "layout": "2449f42d8ff8737f0371e9dec8c7ca57217b3ff0aba1fe0a2e65eb12bc4368e0",
+  "rashiHe": "f5070fe41b487844b1090547201b70d29256f085cdf961ce39b587debeeccddf"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-39a-c1",
+   "contextId": "a0b160b5728f5b0ed",
+   "role": "confirmation",
+   "candidateFingerprint": "0d925c5b0432e4700955359f0ee57a81f472d97ac2e0da55c5f9e4dc6b42abb5",
+   "reviewerModel": "opus",
+   "agentId": "a0b160b5728f5b0ed",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "rejectedBlocking": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "03e35739bd82a3c63a356d3ec54716bfe18261a2d9af9ee67c792d76ba192b3a",
+    "handback": "c3a9708c3533cfb932fce0b45cee68820a63f85300d0811eb26ef308417ace17",
+    "key": "dddf366e303eacc395ec212fc459449f6c289c47686a46efb8d79d97456cfb31"
+   }
+  },
+  {
+   "reviewId": "mc1-39a-c2",
+   "contextId": "a575d80bbfb5b40ec",
+   "role": "confirmation",
+   "candidateFingerprint": "0d925c5b0432e4700955359f0ee57a81f472d97ac2e0da55c5f9e4dc6b42abb5",
+   "reviewerModel": "sonnet",
+   "agentId": "a575d80bbfb5b40ec",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "6d4fc327f0140ba07237773fce568f08afdf05ea0aa9aabcc60b7739261f3abf",
+    "handback": "36f2ffd40dff706b60146f87666c87f9da4f6ba56f45c632b5cf7ce86c1c1dd2",
+    "key": "27df0f11a4a0a5cc9b26599ff226c9258ffe95f0b807a61032474ccb5ff9e5b6"
+   }
+  },
+  {
+   "reviewId": "mc1-39a-l1",
+   "contextId": "ab57107a3dc226d5a",
+   "role": "ledger",
+   "candidateFingerprint": "0d925c5b0432e4700955359f0ee57a81f472d97ac2e0da55c5f9e4dc6b42abb5",
+   "reviewerModel": "sonnet",
+   "agentId": "ab57107a3dc226d5a",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "ff65feedf5437150092ca32e439117449c25df9504061bd00f7234f1883a312b",
+    "handback": "0222349d630650ac6fc1de079223b0a86c16b85f5d997b541f920a1d44eb8c71"
+   },
+   "ledgerEntries": 254,
+   "ledgerClaims": 362,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "9b9c89d8f48083d4e843cb5f5ccb7bf7677a262d30d445a9fe13be279baafae7",
+ "independentRulingsSha256": "a69b1f9f71b93eea1d7318b642e90a1d9973481ef81c77cf7a2999c35dd17da6",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerFlaggedFindings": [
+  "mc1-39a-c1 F15",
+  "mc1-39a-c2 F13"
+ ],
+ "ownerLayerFlags": [
+  "mc1-39a-c1 F15 (Sefaria's English, segments[bavakamma-039a-l10].en): The Mishnah speaks only of the ox not being liable to death. The added gloss speaks of the owner's liability in general, which these words do not state. Left after an outside check.",
+  "mc1-39a-c2 F13 (Sefaria's English, segments[bavakamma-039a-l10].en): The Hebrew says only that the stadium ox is not liable to death; the gloss widens this to the owner being exempt from liability generally. Left after an outside check."
+ ],
+ "limitations": [
+  "The Sefaria English shown and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "The Hebrew letters were compared with one scan by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "The printed Hebrew was compared with a scan of the Vilna page by program, and every flagged spot was looked at. No wrong letter was found."
+ ]
+}

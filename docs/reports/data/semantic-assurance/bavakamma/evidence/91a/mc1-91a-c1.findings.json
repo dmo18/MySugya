@@ -1,0 +1,237 @@
+{
+ "reviewId": "mc1-91a-c1",
+ "daf": "91a",
+ "pageReading": "Lines 1-3: end of the report, begun on 90b, of the Rabbis of the study hall: court assessment is needed, and an ox sentenced to death is not held back for it. Lines 3-5: Rava: it can fit even Rabbi Akiva, where the owner fled. Lines 5-7: if he fled, how is money judged without the owner? Witnesses were received and then he fled. Lines 7-10: from what is it paid? From plowing. Then a tam should also be judged for money first and pay from plowing. Lines 10-12: Rav Mari son of Rav Kahana: plowing income is the owner's aliyah (Rashi: like his other property, from which a tam does not pay).\nLines 12-15: is there an assessment for damage, or only for killing? Lines 15-20: proof from the pit, counting from the bottom up, that there is none. Lines 20-23: rejected, it counts from the top down. Lines 23-26: proof from a blow opposite a slave's eye or ear that there is one; rejected, he frightened himself. Lines 26-28: baraita on one who frightens another: exempt by human law, liable by the law of Heaven; if he held him, liable. Lines 28-31: proof from the five things assessed. Lines 31-33: assessing the person is certain, the question is about the object. Lines 33-35: Shimon HaTimni's fist: there is an assessment for damage, accepted. Lines 35-38: full estimate paid on early recovery, supporting Rava.\nLines 38-41: Rav Pappa: spit only on him, not on his garment; why not like humiliation with words? In the West in the name of Rabbi Yosei bar Avin: with words he is exempt. Lines 41-46: is the first tanna's 'according to his honor' lenient or strict? From Rabbi Akiva's words on the poor of Israel: lenient. Lines 46-48: is time given, when Rabbi Chanina says not for injuries? Gemara: not for injury, which cost him money, but yes for humiliation.\nLines 48-50: the Mishnah's woman at her courtyard against a baraita where Rabbi Akiva says a person may injure himself. Rava: one is injury, one humiliation. Objection: our Mishnah is about humiliation; cut off at the foot, line 50 being the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "a person may be made liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ואין חבין לו לאדם"
+   },
+   "problem": "Rashi says a person may NOT be made liable when he is not present; the negative is missing, so the comment says the opposite and no longer explains the question.",
+   "fix": "to assess whether it was fit for this goring. \"Where he fled\" - its owner, and a person may not be made liable"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "(Rosh Hashanah 16a). \"Recovered\" - was healed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שלא בפניו: דקביל סהדי. על נגיחות וברח"
+   },
+   "problem": "The English belongs to Rashi line 38. Line 4 speaks of judging a person who is not present and of receiving witnesses about the goring.",
+   "fix": "when he is not present. \"Where they received witnesses\" - about the goring, and he fled; therefore we have nothing from which"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "when he is not present. \"Where they received witnesses\" - about the goring",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "אתפח. נתרפא"
+   },
+   "problem": "The English belongs to Rashi line 4. Line 38 gives the source reference and explains that itpach means he was healed.",
+   "fix": "(Rosh Hashanah 16a). \"Recovered\" - was healed."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "why does he not make exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "אמאי לא מחייב ליה"
+   },
+   "problem": "Rashi asks why Rabbi Akiva does not make the man LIABLE to give more; \"exempt\" reverses the argument.",
+   "fix": "than four hundred zuz, why does he not make liable"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "זאת אומרת רידייא עלייה דמרה"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this amud mentions the Rambam or a later ruling. The page has only the statement of Rav Mari son of Rav Kahana and Rashi on it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "למימד גברא"
+   },
+   "problem": "The Gemara separates two kinds of assessment, the person (גברא) and the object (חפצא), and the opening question has two sides (only for killing, or no difference). The number three is wrong in all these places, and the fields themselves list only two.",
+   "fix": "\"separates two kinds of assessment\"; \"has two uses here\"; \"The two sides\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as The Gemara states, a person is sometimes damaged by anything at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דזמנין דאתזק"
+   },
+   "problem": "The reason that a person is sometimes damaged by anything at all is Rashi's explanation. The Gemara says only \"but for damage, anything at all\", as one side of its question.",
+   "fix": "since, as Rashi explains, a person is sometimes damaged by anything at all"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אמר רב פפא לא שנו אלא בו"
+   },
+   "problem": "The limit \"only when it reached him, not his garment\" is said by Rav Pappa, not by Rabbi Akiva.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "מדקאמר ר' עקיבא אפילו עניים שבישראל"
+   },
+   "problem": "The words about the poor of Israel, from which the Gemara learns that the first tanna speaks as a leniency, are Rabbi Akiva's. Rashi too explains the exchange as the first tanna and Rabbi Akiva.",
+   "fix": "Rabbi Akiva"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "כי לא יהבינן ליה זמן לחבלה"
+   },
+   "problem": "The answer separating injury from humiliation is given by the anonymous Gemara. No sage is named on these lines.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rava separates injury from humiliation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "והא מתניתין בבושת הוא"
+   },
+   "problem": "No halacha is stated here. The topic ends with an objection that is cut off at the foot of the amud, so the bottom line must be empty; the sentence also calls an open matter a conclusion.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 642,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Tosefta and other outside reference numbers in the shown English, which the packet cannot confirm",
+  "The Hebrew letters against a printed Vilna page"
+ ]
+}

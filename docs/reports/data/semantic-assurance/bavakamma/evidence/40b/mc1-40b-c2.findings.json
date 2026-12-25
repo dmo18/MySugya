@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-40b-c2",
+ "daf": "40b",
+ "pageReading": "Lines 1-3 continue from 40a: the borrower could say that for a tam he would have admitted (half damage as a fine), and even if it is monetary that he would have smuggled it to the marsh. Lines 3-4: the court seized it first. Lines 4-8: the owner asks why he pays half when the borrower let the ox be seized; reply, it would have been taken from you too. Lines 9-11: owner says he would have smuggled it; reply, they would be paid from the best property. Lines 11-17: with no property, the borrower is obligated to the injured party as to the owner, from Rabbi Natan's baraita. Lines 18-19: the baraita's last clause (mu'ad with borrower, returned: owner pays half, borrower exempt). Lines 19-21: contradiction about change of custody; Rabbi Yochanan: two teachers. Lines 21-24: Rabbah, custody does not change. Lines 25-27: Rav Pappa, custody changes. Lines 27-31: stadium ox and the altar, Rav fit (forced), Shmuel unfit (a transgression was committed with it). Lines 31-33: objection from a baraita excluding animals by four phrases. Lines 33-37: Rabbi Shimon on why rovea and goring are both stated (force and will, kofer). Lines 37-40: is it for an offering; no, for putting to death, with support. Lines 40-42: the Master's statement on kofer and the two cases. Lines 43: Abaye: did not kill her, the court did; cut off at 'what might you say'. Line 44: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Shimon said that it is unfit",
+   "problem": "Shmuel and Rabbi Shimon are exchanged through the whole topic. The one who disputes Rav and says the stadium ox is unfit is Shmuel. The one in the baraita who asks why both are stated, gives the differences, and whose words are placed with putting to death is Rabbi Shimon.",
+   "fix": "Rav and Shmuel dispute the altar question (Shmuel: unfit, a transgression was committed with it). Rabbi Shimon is the speaker of the baraita's explanation (steps 5 to 8, coreMove, resolution, takeaway, ahaMoment, quiz 2).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ושמואל אמר פסול"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The amud states no halachic ruling; this is the Gemara's answer inside the give and take, and the write-up declares it the halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כי היכא דמשתעבדנא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the borrower is liable from everything",
+   "problem": "The baraita says the borrower is exempt from everything, not liable.",
+   "fix": "the borrower is exempt from everything",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ושואל פטור מכלום"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that an ox that gored willingly and killed a person is clearly unfit",
+   "problem": "The Gemara's lines do not say this; it is Rashi's explanation of why the question was asked only about the stadium ox.",
+   "fix": "Rashi says it is obvious that an ox that gored willingly and killed a person is unfit.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "פשיטא לן דפסול"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The five phrases",
+   "problem": "The baraita expounds four phrases (from the animals, from the herd, from the flock, and from the flock), and the item itself lists four.",
+   "fix": "The four phrases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "מן הצאן להוציא את המוקצה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "problem": "This answer is Abaye's, named on the line; the step credits the anonymous Gemara.",
+   "fix": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר אביי לעולם"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Nothing on the page or its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר אביי לעולם"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "the verse had not excluded it with regard to an offering",
+   "problem": "This English belongs to Rashi line 33. Line 16 says: or by the word of the owner, so that it was not stoned, it is unfit.",
+   "fix": "or by the word of the owner, so that it was not stoned; it is unfit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "הבעלים שלא נסקל דפסול"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "or by the word of the owner, so that it was not stoned",
+   "problem": "This English belongs to Rashi line 16. Line 33 says: the verse had not excluded it with regard to an offering, we would not.",
+   "fix": "the verse had not excluded it with regard to an offering, we would not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "לא מעטיה קרא לענין קרבן"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it did treat",
+   "problem": "The Hebrew says it did not treat being forced like acting willingly; the English drops the not.",
+   "fix": "\"For the goring animal, it did not treat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "נוגח לא עשה בו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is more stringent than the animal that had relations with a woman",
+   "problem": "קל means more lenient; the English says more stringent.",
+   "fix": "for [the goring animal] is more lenient than the animal that had relations with a woman with regard to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "דהא קל הוא מרובע"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "The owner's complaint is answered in two ways",
+   "problem": "The first reply to the owner's complaint, that the court would have taken the ox from the owner too, is left out of the count of answers.",
+   "fix": "Mention that the first answer is that they would have taken it from the owner too, before the two further answers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "לאו מינך הוו שקלי ליה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Verse wording and chapter numbers were checked from memory only, not against a source text.",
+  "Outside editions or commentaries were not consulted."
+ ]
+}

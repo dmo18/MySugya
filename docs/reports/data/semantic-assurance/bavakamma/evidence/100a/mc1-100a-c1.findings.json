@@ -1,0 +1,315 @@
+{
+ "reviewId": "mc1-100a-c1",
+ "daf": "100a",
+ "pageReading": "Lines 1-3: the end of Rav Yosef's teaching from 99b on a verse: the house of their life (Rashi: Torah study), the way = acts of kindness, walk = visiting the sick, in it = burial, the deed = the law, that they shall do = beyond the letter of the law. Lines 3-10: Reish Lakish shows a dinar to Rabbi Elazar, who says it is good. Reish Lakish: I rely on you. Rabbi Elazar: does that mean I must exchange it if it is bad? You yourself said that it is Rabbi Meir who judges garmi, surely meaning that we do not hold like him. Reish Lakish: no, Rabbi Meir, and we do hold like him. Lines 10-19: the Gemara asks which Rabbi Meir, with a mnemonic. Judge who erred and pays (mishna, 12-14): rejected, Rabbi Ile'a in the name of Rav says he took and gave by hand (14-15). Dyer of the wrong color (15-16): rejected, by hand. One who drapes his vine over another's grain (17-18): rejected, by hand too. A baraita about a vineyard partition broken open begins on line 18 and is cut off; line 19 is the catchword. The search is open at the end of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, English says the opposite (P7)",
+   "quote": "for whom it is in keeping with his honor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בזקן ואינו לפי כבודו"
+   },
+   "problem": "Rashi says the burial is NOT in keeping with the elder's honor; the English drops the negative.",
+   "fix": "burial as being for an elder for whom it is not in keeping with his honor; and even so he is obligated."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1, reversed term",
+   "quote": "and even so he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ואפילו הכי חייב"
+   },
+   "problem": "Rashi says that even so the elder is obligated, not exempt.",
+   "fix": "and even so he is obligated."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, reversed term (P7)",
+   "quote": "And he cleared the one who was exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "וזיכה את החייב"
+   },
+   "problem": "The Hebrew says the judge cleared the one who was liable, not the one who was exempt.",
+   "fix": "And he cleared the one who was liable"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, English of a different line (P7)",
+   "quote": "the grain. \"The partition of a vineyard\" - we hold that if there was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ושילם לתובע וטימא את הטהור נטל"
+   },
+   "problem": "This is the English of Rashi line 15. Line 7 is about the judge paying the claimant and declaring the pure impure.",
+   "fix": "and paid it to the claimant. \"And he declared the pure impure\": he took"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, English of a different line (P7)",
+   "quote": "and paid it to the claimant. \"And he declared the pure impure\": he took",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "התבואה: מחיצת הכרם. קיימא לן היה"
+   },
+   "problem": "This is the English of Rashi line 7. Line 15 ends the comment on the grain and opens the one on the vineyard partition.",
+   "fix": "the grain. \"The partition of a vineyard\" - we hold that if there was"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Which phrase of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "את המעשה זה הדין אשר יעשון זו לפנים משורת הדין"
+   },
+   "problem": "The phrases explained are words of a verse, taught by Rav Yosef. No Mishnah is being explained, and the rest of the topic says verse.",
+   "fix": "Which phrase of the verse refers to going beyond the letter of the law, and which refers to the law itself?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "which three refer to visiting the sick and to burial",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ילכו זו ביקור חולים בה זו קבורה"
+   },
+   "problem": "Only two phrases refer to these: they shall walk (visiting the sick) and in it (burial). The question's own answer also gives two.",
+   "fix": "and which two refer to visiting the sick and to burial?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "לא ר' מאיר וסבירא לן כוותיה"
+   },
+   "problem": "The page has only Reish Lakish's statement that we hold like Rabbi Meir. Nothing is said about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Ile",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "הי רבי מאיר אילימא רבי מאיר"
+   },
+   "problem": "The Gemara looks for the statement of Rabbi Meir, and the dyer ruling is his by name (line 16). The topic gives the view to Rabbi Ile throughout.",
+   "fix": "Rabbi Meir in every one of these places."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Meir'a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמר רבי אילעא אמר רב"
+   },
+   "problem": "The one who reports in Rav's name that the judge took and gave by hand is Rabbi Ile'a, not Rabbi Meir.",
+   "fix": "Rabbi Ile'a"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ile'a, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "התם קא עביד בידים"
+   },
+   "problem": "The rejection of the dyer case is the Gemara's own. Rabbi Ile'a in Rav's name speaks only about the mishna of the judge (line 14).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The judge, the dyer and the one who draped his vine all acted by hand, so on this amud the source for Rabbi Meir's view of garmi is still being sought.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אלא הא ר\"מ דתניא מחיצת הכרם שנפרצה"
+   },
+   "problem": "The topic is an open search cut off at the foot of the amud. No halacha is stated in it, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "he understood Reish Lakish to have said that we do not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "ולא סבירא לן כוותיה"
+   },
+   "problem": "The sentence breaks off without a verb it can refer back to, so it is unclear what we do not do.",
+   "fix": "he understood Reish Lakish to have said that we do not hold like Rabbi Meir, who imposes it.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-100a-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, added gloss names a loosely fitting speaker",
+   "quote": "is Rabbi Elazar referring to?",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-100a-l10",
+    "quote": "הֵי רַבִּי\nמֵאִיר"
+   },
+   "problem": "The statement that it is Rabbi Meir is Reish Lakish's (segment l03: you are the one who said it), and Rabbi Elazar only quotes it. The same gloss recurs in segments l14, l15 and l16.",
+   "fix": "is Reish Lakish referring to?",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-100a-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, bold word not in the Hebrew",
+   "quote": "<b>If we say</b> it is <b>this</b> statement of <b>Rabbi Meir,</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-100a-l10",
+    "quote": "אִילֵימָא רַבִּי מֵאִיר"
+   },
+   "problem": "The bold word this has no Hebrew word behind it in this segment; the sense is unchanged.",
+   "fix": "<b>If we say</b> it is this statement of <b>Rabbi Meir,</b>",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 338,
+  "rashiLinesChecked": 19,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Citations outside the packet (Bekhorot 28b, Kilayim 7:4, Tosefta Kilayim 3:4, Sanhedrin 33a, Bava Batra 26a) were not opened; nothing on the page contradicts them.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-67a-c1",
+ "daf": "67a",
+ "pageReading": "Lines 1 to 3: the end of the objection from 66b (were it not for the enactment, the beam would be returned as is). Rav Yosef: a beam keeps its name, shown by a baraita on Ezekiel's 'tzalot habayit' (maltetin) and 'ubbim' (merishot). Lines 3 to 4: Rabbi Zeira: a change that can revert is, as to change of name, no change; Rashi: this is why the beam is not acquired. Lines 5 to 11: the Gemara asks about a change of name that does not revert, from a duct: baraita, hollowed then attached invalidates a mikveh, attached then hollowed does not; if a new name matters the second should invalidate too. Lines 11 to 13: drawn water is rabbinic; then the first clause too? There it was a vessel while detached, here not. Lines 14 to 18: objection from a baraita that the consecration, terumah and tithes of a thief, robber and forcer take effect (Rashi: so ye'ush acquires); answer: there is a change of name, tivla to terumah, chullin to hekdesh. Lines 18 to 22: Rav Chisda in the name of Rabbi Yonatan: a change acquires, from 'that he robbed'; objection that it is needed to exclude the fifth on his father's robbery; answer: 'his robbed item' would do, learn two things. Lines 22 to 25: other version: a change does not acquire, from 'and he shall return' in any case; 'that he robbed' is for the fifth. Lines 25 to 27: Ulla: ye'ush does not acquire, from Malachi 1:13, robbed like lame; just as the lame has no remedy at all, cut off; line 27 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and then hollowed it out\" - it is not a vessel; rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "פתחי חלונות ופתחין ובמקום חורי קיבוע הקורות"
+   },
+   "problem": "The English belongs to Rashi line 13. This Hebrew line finishes the explanation of the maltetin: boards around window and door openings and at the holes where the beams are fixed.",
+   "fix": "the openings of windows and doorways, and at the place of the holes where the beams are fixed. \"These are the beams\" -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the openings of windows and doorways, and at the place of the holes where the beams are fixed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ולבסוף חקקו. לאו כלי הוא אלא"
+   },
+   "problem": "The English belongs to Rashi line 3. This Hebrew line says that a duct attached and then hollowed out is not a vessel, but (solid ground).",
+   "fix": "and then hollowed it out\" - it is not a vessel; rather,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "this is the reason that it is acquired through a change",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "היינו טעמא דלא מקניא בשינוי"
+   },
+   "problem": "The Hebrew says that the beam is NOT acquired (דלא מקניא) through a change of name. The negative is missing, and the reason that follows makes no sense without it.",
+   "fix": "this is the reason that it is not acquired through a change"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "and it is permitted to benefit from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "הקדישן הקדש. ואסור ליהנות"
+   },
+   "problem": "Rashi says that it is forbidden (ואסור) to benefit from what they consecrated. The English says permitted.",
+   "fix": "and it is forbidden to benefit from it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "For the beam there are three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "רבי זירא אמר שינוי"
+   },
+   "problem": "The page gives two answers for the beam, Rav Yosef's and Rabbi Zeira's, and the sentence itself names only those two.",
+   "fix": "For the beam there are two answers, Rav Yosef's and Rabbi Zeira's."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three ducts look the same in the end",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "קבעו ולבסוף חקקו אינו"
+   },
+   "problem": "The baraita speaks of two ducts: hollowed out and then attached, and attached and then hollowed out. There is no third.",
+   "fix": "The two ducts look the same in the end."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "ותניא צינור שחקקו ולבסוף קבעו"
+   },
+   "problem": "The line about a duct attached and then hollowed out is the second clause of the baraita that the Gemara introduced with ותניא. Rabbi Zeira's words ended on line 4.",
+   "fix": "Baraita, cited by the Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "א\"ר יונתן מניין לשנוי שהוא קונה שנאמר"
+   },
+   "problem": "The derivation from the verse is the continuation of the statement of Rav Chisda in the name of Rabbi Yonatan (שנאמר), not the Gemara's own. The topic's display.whats also credits it to him, so the screen contradicts itself.",
+   "fix": "Rav Chisda, in the name of Rabbi Yonatan"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the wording \"his robbed item\" would by itself exclude what his father robbed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וממילא אימעוט גזל אביו"
+   },
+   "problem": "That the wording \"his robbed item\" by itself excludes the father's robbery is Rashi's explanation. The Gemara only asks why \"that he robbed\" was written.",
+   "fix": "Rashi explains that the wording \"his robbed item\" would by itself exclude what his father robbed."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains that the verse does make him exempt for the principal.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אבל אקרן מחייב ליה קרא"
+   },
+   "problem": "Rashi says that the verse makes him liable for the principal. The correction says exempt, which also contradicts step 3 of the same topic.",
+   "fix": "Rashi explains that the verse does make him liable for the principal."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line, undecided dispute given as decided",
+   "quote": "The halacha follows this conclusion: In the first version, \"that he robbed\" teaches two things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואיכא דאמרי אמר רב חסדא א\"ר יונתן מניין לשנויי שאינו קונה"
+   },
+   "problem": "The page brings two opposite versions and decides neither, as the topic's own resolution says. No ruling is stated on these lines.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אמר עולא מניין ליאוש שאינו קונה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling. The lines hold only Ulla's derivation, cut off in the middle.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, near P1",
+   "quote": "The robbed beside the lame: no remedy at all.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "מה פסח דלית ליה תקנתא כלל"
+   },
+   "problem": "On this amud \"no remedy at all\" is said only of the lame animal. The short wording can be read as saying it of the robbed one too, which only the next amud completes.",
+   "fix": "The robbed beside the lame, and the lame has no remedy at all.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 484,
+  "rashiLinesChecked": 24,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page, which the packet does not contain.",
+  "Verse references (Ezekiel 41:26, Leviticus 5:21 to 24, Malachi 1:13) were checked from memory only, since no outside source may be opened.",
+  "Rashi's cross references to Bava Batra 6a and Bava Kamma 104b were not opened."
+ ]
+}

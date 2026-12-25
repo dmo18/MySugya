@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-51a-c2",
+ "daf": "51a",
+ "pageReading": "Lines 1-3: end of the exchange from 50b: Rav Nachman answers that the exemption is for lack of bad air; Rava asks why then liable for injury; answer: no bad air for death, there is for injury. Lines 3-10: Rava objects from the two-height stoning house; reply: then make it ten; rather the reason is the verse of loving one's fellow, choose a good death; not higher because of disfigurement. Lines 10-24: Rava objects from the parapet teaching; a house under ten is not a house; challenges on inside and outside measurement; rather Rav Nachman's reason is four from belly plus six of the channel; the Mishnah's ten is for an animal that rolled in. Lines 25-34: Mishnah of two partners; Gemara asks how; courtyard by Rabbi Akiva; public domain: agent and five plus five fail (partly); Rabbi Yochanan: both removed a clump at once. Lines 34-46: baraita nine to ten, Rabbis and Rabbi; derivations of the Rabbis and Rabbi; which digger is liable; Rava's use of the verse. Lines 46-49: baraita of ten, twenty, thirty, contradicted by the plastering teaching; left open at 'leima'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three heights tall",
+   "problem": "The stoning house was two heights tall; only with the condemned person's own height does it make three. The text also describes a three-height house plus a person adding another height.",
+   "fix": "two heights tall (with the person's own height, three)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "גבוה שתי קומות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah says",
+   "problem": "The words 'and you shall love your fellow as yourself' are cited as a verse (אמר קרא), not as a Mishnah.",
+   "fix": "the verse says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר קרא ואהבת לרעך כמוך"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic is analytical and its lines state no ruling that 'the halacha follows' a conclusion about why the house was tall.",
+   "fix": "leave finalRuling empty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ברור לו מיתה יפה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rather, this is Rava's reason",
+   "problem": "Rava and Rav Nachman are exchanged throughout the topic. Rava is the objector and Rav Nachman answers; the reason given at 'rather' is Rav Nachman's.",
+   "fix": "Swap the names: objections are Rava's, answers and the final reason are Rav Nachman's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "היינו טעמא דר\"נ סבר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines exchanged)",
+   "quote": "Nachman it is not a difficulty, for Rav Nachman holds etc.",
+   "problem": "The English of Rashi lines 7 and 25 is exchanged: line 7 reads 'from inside it into it, that is to say that the one who falls falls', and line 25 reads 'Nachman it is not difficult, for Rav Nachman holds etc.'",
+   "fix": "Exchange the two English lines",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "מתוכה לתוכו. כלומר שהנופל נופל"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and he is exempt",
+   "problem": "The Hebrew says וחייב, he is liable, not exempt.",
+   "fix": "and he is liable. \"Rather\" - the reason is certainly because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "וחייב: אלא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "since he did make the measure for",
+   "problem": "The Hebrew says he did not make the measure for death; the English says he did.",
+   "fix": "no verse is needed, since he did not make the measure for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "דהא לא עבד שיעור"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "says that the last one is exempt",
+   "problem": "The first opinion in the baraita says the last digger is liable, not exempt.",
+   "fix": "says that the last one is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "האחרון חייב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: the first opinion; Rabbi",
+   "problem": "The question about the Rabbis' reason and its derivation from 'opens' and 'digs' is the Gemara's, not the baraita's or Rabbi's.",
+   "fix": "Gemara, for the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "טעמא דרבנן דאמר קרא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the amud says anything about later practice.",
+   "fix": "Delete the sentence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אחד ולא שנים"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-051a-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "speaker the Hebrew does not name",
+   "quote": "Rav Naḥman answered him",
+   "problem": "The Hebrew names no speaker for this reply, and it cites Rav Nachman in the third person ('rather, as Rav Nachman'), so attributing the reply to him reads oddly.",
+   "fix": "The Gemara answers",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-051a-l07",
+    "quote": "אֶלָּא כְּרַב נַחְמָן"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 30
+ },
+ "notChecked": [
+  "Verse wording and chapter numbers were checked from memory only; no outside text was opened.",
+  "Sefaria's reference to Sanhedrin 45a and the 50a cross reference were not looked up."
+ ]
+}

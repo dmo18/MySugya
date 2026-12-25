@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-85b-c1",
+ "daf": "85b",
+ "pageReading": "Lines 1-3: the end of an objection begun on 85a (the verse is needed to include unwitting like intentional and compulsion like willing). Answer: the verse could have said petza befatza; petza tachat patza teaches two things. Lines 3-5: Rav Pappa in the name of Rava learns from verappo yerappe that healing is paid where there is damage. Lines 5-9: objection, it is needed for the school of Rabbi Yishmael's teaching that a doctor is permitted to heal; answer, then write verofe yerappe. Lines 9-12: objection, it is needed for the verse to repeat healing; answer, then write one form twice. Lines 12-20: it follows that the payments exist without damage. Pain: a burn on the fingernail. Healing: a sharp drug whitened the flesh. Loss of work: shut in a room. Humiliation: spat in his face. Lines 20-27: the Mishnah's rule of the watchman of cucumbers, the same in a baraita, which raises the claim that justice was harmed (explained by the Gemara: once recovered he would draw water or go on errands) and answers that he already received the value of his hand and leg. Lines 27-33: Rava: hand, watchman of cucumbers; leg, watchman of the door; eye, grinding at a mill; deafened, the value of all of him. Lines 33-44: Rava asks about hand, leg, eye and then deafening with no estimates: one estimate or one by one, the difference being pain and humiliation for each; and if one estimate there, what if they had estimated but he had not paid. Teiku. Lines 44-46: Rabbah asks about loss of work that lowers value when the hand contracted and will recover: nothing, or liable for the present lowering. Lines 46-48: a proof begins from one who strikes his parents without a bruise and one who injures on Yom Kippur; cut off, with the catchword chayav on line 48.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Gemara (continued from 85a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "רב פפא משמיה דרבא אמר"
+   },
+   "problem": "The derivation from verappo yerappe is stated by Rav Pappa in the name of Rava, who is named on this very line. It is not the anonymous Gemara and it is not continued from 85a.",
+   "fix": "Rav Pappa, in the name of Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The verse forbids a doctor to heal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מכאן שניתנה רשות לרופא לרפאות"
+   },
+   "problem": "The school of Rabbi Yishmael learns that permission was given to a doctor to heal. The label says the opposite, and contradicts the step's own text.",
+   "fix": "The verse permits a doctor to heal"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "דמשכחת להו שלא במקום נזק"
+   },
+   "problem": "Nothing in these lines speaks of doubt or of treating a doubt stringently. The lines only give cases of the four payments without damage.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Pain, healing, loss of work and humiliation can each come up where there is no damage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "שלא במקום נזק היכי משכחת להו"
+   },
+   "problem": "The Gemara asks how such cases are found and gives examples. No line states a halachic ruling or says that the halacha follows this, so the bottom line is the write-up's own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah says that justice was not harmed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     26
+    ],
+    "quote": "תנו רבנן שבת רואין אותו"
+   },
+   "problem": "The statement that justice was not harmed belongs to the baraita opened by \"The Sages taught\", not to the Mishnah. Steps 3 and 5 and the display text of this topic credit the baraita, so the screen contradicts itself.",
+   "fix": "The baraita says that justice was not harmed."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradiction about the speaker (compare P15)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ואם תימצי לומר כיון דלא אמדוהו"
+   },
+   "problem": "The second question continues Rava's inquiry with no new speaker. The next step, which gives the two sides of this same question, is labelled \"Rava's question, continued\", and the shown English says \"Rava continues\". Labelling the question itself \"Gemara\" contradicts them.",
+   "fix": "Rava's question, continued",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three sides of Rabbah's question?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "כיון דסופה לחזור לא יהיב ליה ולא מידי או דלמא השתא מיהת אפחתיה"
+   },
+   "problem": "The question has two sides, joined by one \"or perhaps\". The quiz answer itself gives two.",
+   "fix": "What are the two sides of Rabbah's question?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and humiliation for each one\" - but as for healing, no, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לדלות ולילך בשליחות: קיטע ידו."
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi line 29. The Hebrew here ends the comment that he is not fit to draw water or go on an errand, and opens the comment on the cut off hand.",
+   "fix": "to draw water or to go on an errand. \"He cut off his hand\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to draw water or to go on an errand. \"He cut off his hand\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ובשת דכל אחד. אבל ריפוי לא שהרי"
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi line 13. The Hebrew here finishes the quotation about pain and humiliation for each one and begins to explain why healing is not paid for each.",
+   "fix": "and humiliation for each one\" - but as for healing, no, since"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed by an added not",
+   "quote": "there is not only loss of work here;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ואין כאן אלא שבת"
+   },
+   "problem": "The Hebrew ein kan ela means that there is only loss of work here, since he will be whole as at first. The English says the opposite, and also contradicts topic 5's ahaMoment.",
+   "fix": "whole as at first, and there is only loss of work here;"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "is he exempt for the lowering of his present value",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "מי מחייב אפחת דמיו דהשתא"
+   },
+   "problem": "The Hebrew asks whether he is liable for the lowering of his present value. The English says exempt, which reverses the sides of the question.",
+   "fix": "\"What is the law\" - is he liable for the lowering of his present value"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-085b-l44].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, wording",
+   "quote": "his hand became weakened",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-085b-l44",
+    "quote": "וְצָמְתָה יָדוֹ"
+   },
+   "problem": "The Hebrew says that the hand contracted. Rashi (lines 39 to 41) explains the word from the junction where the sinews come together. \"Weakened\" loses this and differs from our own text, which says \"contracted\". The law of the case is not affected.",
+   "fix": "his hand contracted",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 711,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page: no scan in the packet.",
+  "Cross references outside the packet (Bava Kamma 26b, Chullin 76a, Sanhedrin 84b, Mishnah 87a, Tosefta 9:2): not looked up.",
+  "writeupFieldsChecked counts every stored value in the write-up, ids and line numbers included."
+ ]
+}

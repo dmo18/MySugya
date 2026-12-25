@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-112b-c2",
+ "daf": "112b",
+ "pageReading": "L1-4: end of the exchange about witnesses without a litigant: Rabbi Yirmeya cites that adults and minors alike are liable; Rabbi Avin answers that Sumakhos disputes; Yirmeya protests. L4-11: Rabbi Abbahu cites Rav Yosef bar Chama in the name of Rabbi Oshaya: a child who entered another's field is removed at once. L11-14: the Gemara distinguishes where there is a father's holding. L14-19: Rav Ashi says Rabbi Shabbtai: witnesses accepted without the litigant; Rabbi Yochanan wonders; Rabbi Yosei bar Chanina receives it as illness or travel after summons. L20-27: Rav Yehuda says Shmuel; Mar Ukva: case opened; objection; Ravina: letter from the great court. L27-33: Rav against Rabbi Yochanan on confirming documents; Rav Sheshet gives the reason. L33-43: Rava's halacha, time to bring witnesses, Monday Thursday Monday, ninety days of peticha, adrachta, immediately if not coming or a deposit. L43-54: land not movables; lender's land may lose value; inform if near; twelve months with caravan, rejected; Tuesday, Wednesday, Thursday. L54-58: Ravina on the court agent and on setting a time through a woman or neighbors, when not in town; continues.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "whether adults or minors, they are exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בין קטנים חייבין"
+   },
+   "problem": "The teaching quoted says that adults and minors alike are liable, not exempt.",
+   "fix": "whether adults or minors, they are liable"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "מי דמי התם"
+   },
+   "problem": "No line of this topic states a halacha; the write-up presents its own summary of the Gemara's distinction as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמר רב אשי א\"ר שבתאי"
+   },
+   "problem": "The ruling of Rabbi Shabbtai is reported by Rav Ashi, not by Rabbi Yosei.",
+   "fix": "Rav Ashi, in the name of Rabbi Shabtai"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi bar Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "קיבלה מיניה ר' יוסי בר חנינא"
+   },
+   "problem": "The one who received the explanation is Rabbi Yosei bar Chanina; there is no Rav Ashi bar Chanina here.",
+   "fix": "Rabbi Yosei bar Chanina"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "א\"ל רב ששת לרבי יוסי בר אבהו"
+   },
+   "problem": "The explanation of Rabbi Yochanan's reason is given by Rav Sheshet, not Rava.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רבא הלכתא"
+   },
+   "problem": "Nothing on the page says anything about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is a document of excommunication for not paying the debt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שמתא על שאין פורע החוב"
+   },
+   "problem": "The Gemara only says a peticha is written for ninety days; the explanation that it is a document of excommunication is Rashi's.",
+   "fix": "Rashi explains that this is a document of excommunication for not paying the debt."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "thirty months",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "תריסר ירחי שתא"
+   },
+   "problem": "The wait is twelve months, not thirty.",
+   "fix": "twelve months"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "into the property of the borrower and to take it by valuation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ולכשיגדיל יביא רבי ירמיה"
+   },
+   "problem": "This line's English is that of a different Rashi line (line 24); the Hebrew says that when he grows up Rabbi Yirmeya brings his witnesses.",
+   "fix": "and when he grows up Rabbi Yirmeya will bring his witnesses and go to judgment"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "and when he grows up Rabbi Yirmeya will bring his witnesses and go to judgment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "לתוך נכסים של לוה"
+   },
+   "problem": "This line's English is that of Rashi line 7; the Hebrew speaks of going into the borrower's property and taking it by valuation.",
+   "fix": "into the property of the borrower and to take it by valuation"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"Through a woman\" - who is going to him on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "פסק דין לירד המלוה"
+   },
+   "problem": "The Hebrew defines adrachta as a court ruling for the lender to go down; the English is that of line 38.",
+   "fix": "\"Adrachta\" - a court ruling for the lender to go down"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"Adrachta\" - a court ruling for the lender to go down",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "על פי אשה"
+   },
+   "problem": "The Hebrew is about a woman going to him; the English is that of line 23.",
+   "fix": "\"Through a woman\" - who is going to him on"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "for he does lie",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "דלא משקר"
+   },
+   "problem": "Rashi says the agent does not lie; the English says he does.",
+   "fix": "for he does not lie"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-112b-l14].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker in shown English",
+   "quote": "wondered at this</b> statement of Rav Ashi",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-112b-l14",
+    "quote": "אָמַר רַב אָשֵׁי אָמַר רַבִּי שַׁבְּתַאי"
+   },
+   "problem": "The statement Rabbi Yochanan wondered at is Rabbi Shabbtai's ruling, which Rav Ashi only reports; Rav Ashi's own statement it is not.",
+   "fix": "wondered at this statement of Rabbi Shabbtai",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Exodus 21:29 and Rashi's cross reference to 82a were checked from memory only; no outside text opened.",
+  "Field count is approximate."
+ ]
+}

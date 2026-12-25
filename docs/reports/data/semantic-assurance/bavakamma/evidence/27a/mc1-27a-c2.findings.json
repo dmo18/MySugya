@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-27a-c2",
+ "daf": "27a",
+ "pageReading": "Lines 1-2: end of the baraita on ten who struck (first opinion exempt, R. Yehuda ben Beteira: the last is liable). Lines 3-6: an ox caught him (the thrown child) on its horns, the dispute of R. Yishmael son of R. Yochanan ben Beroka and the Rabbis on pidyon nafsho (value of damaged or of damager). Lines 6-10: Rabbah, one who fell from a roof into a woman pays four things, does not acquire a yevama; not shame, per the Mishnah. Lines 11-18: Rabbah, uncommon wind: damage only; common wind: four, not shame; turned over: shame too; baraita on vehecheziqah. Lines 18-20: Rabbah, coal on heart exempt, on garment liable. Lines 20-25: Rava, both are in Mishnahs. Lines 25-28: Rabbah asks about slave and ox and resolves it. Line 29: hadran. Lines 30-32: Mishnah, jug in the public domain. Lines 32-39: Gemara, jug versus barrel, two more Mishnahs. Lines 39-43: Rav Pappa, same; matters for buying and selling; mixed place; cut off before the answer about the majority; line 43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "They are obligated.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "פטורין ר' יהודה"
+   },
+   "problem": "The Hebrew says they are exempt; the step says they are obligated, against its own label and Rashi sentence.",
+   "fix": "They are exempt."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The first opinion in a Mishnah says \"exempt\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "פטורין ר' יהודה"
+   },
+   "problem": "The dispute is a baraita (the ten people with ten sticks, quoted with דתניא at the foot of 26b), not a Mishnah. The same topic's speaker field and prerequisite say baraita.",
+   "fix": "The first opinion in a baraita says \"exempt\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "and he died, he is liable. Rashi explains that the person should have removed it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "על לבו ומת פטור"
+   },
+   "problem": "For a coal on the heart Rabbah says exempt, not liable.",
+   "fix": "If one put a coal on another person's heart and he died, he is exempt."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "עבדו כגופו שורו כממונו"
+   },
+   "problem": "Neither the Gemara nor Rashi states any rule about treating doubts stringently; Rabbah simply resolves his question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "הדר פשטה"
+   },
+   "problem": "The one who then resolved the question is Rabbah, who asked it (בעי רבה, line 25). Rava is a different sage.",
+   "fix": "Rabbah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "it quotes three other Mishnahs that also change the word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "זה בא בחביתו"
+   },
+   "problem": "The Gemara quotes two other Mishnahs (the beam, and the wine and honey), not three.",
+   "fix": "it quotes two other Mishnahs that also change the word"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].display.hint",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a place where the three names are never exchanged",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "היינו כד היינו חבית"
+   },
+   "problem": "There are only two names, kad and chavit. The hint asks about \"three things or one\" and the misconception speaks of \"three vessels\" while listing two.",
+   "fix": "two names; \"two things or one?\"; \"two vessels\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "היינו כד היינו חבית"
+   },
+   "problem": "No line states a halachic ruling; Rav Pappa explains the wording, and the discussion of its use is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "\"he did acquire her\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לא קנה"
+   },
+   "problem": "The lemma is לא קנה, he did not acquire her.",
+   "fix": "\"he did not acquire her\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "\"He is exempt for the shame too\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "חייב אף על הבשת"
+   },
+   "problem": "The lemma says he is liable for the shame too.",
+   "fix": "\"He is liable for the shame too\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate the line",
+   "quote": "for it teaches: This one came with his barrel.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "שתקפו שם עד שמת"
+   },
+   "problem": "The line is about holding him down until he died; the English belongs to line 37 (exchanged).",
+   "fix": "\"He held him down\" - he overpowered him there until he died."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate the line",
+   "quote": "he overpowered him there until he died.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דקתני זה בא בחביתו"
+   },
+   "problem": "The line says: for it teaches, this one came with his barrel; and ended with a jug. The English belongs to line 23.",
+   "fix": "for it teaches: This one came with his barrel. \"And ended with a jug\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15 continued statement labelled Gemara",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "וקבלו בקרניו"
+   },
+   "problem": "The ox case continues Rabbah's statement begun at the foot of 26b (no new speaker formula before it).",
+   "fix": "Rabbah (continued from 26b)",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "The next case is an ox that came and caught a person on its horns.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "וקבלו בקרניו"
+   },
+   "problem": "The person is the child thrown from the roof; the topic body never says so, so the claim that he had no value is hard to follow (the background item mentions only the sword case).",
+   "fix": "The next case is an ox that caught on its horns the child thrown from the roof.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 586,
+  "rashiLinesChecked": 48,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The mishnah page citations in the Sefaria English (31b, 86a, 92a, 115a, Sanhedrin 76b) were checked only from memory, not against the text.",
+  "Deuteronomy 25:11 and Exodus 21:30 wording was checked from memory."
+ ]
+}

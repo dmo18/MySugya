@@ -1,0 +1,371 @@
+{
+ "reviewId": "mc1-4b-c1",
+ "daf": "4b",
+ "pageReading": "Lines 1: end of the answer from 4a: here too teach, a person's guarding of his body is on him (Rashi: 'guarding them is on you' is said of the others). Lines 1 to 4: Rav Mari suggests mav'eh is water, from Isaiah; rejected, the verse has tiv'eh esh, the fire is the subject. Lines 4 to 11: Rav Zevid suggests mav'eh is fire; rejected: the Mishnah lists mav'eh and fire, the count would be three, and if ox counts as two (Rashi: tooth and foot) 'spirit of life' and 'like the fire' do not fit. Lines 11 to 14: Rabbi Oshaya's thirteen: four guardians, five payments, the Mishnah's four. Lines 14 to 17: why our Tanna left them out: for Shmuel only damage by property, for Rav included in 'person'. Lines 17 to 25: Rabbi Oshaya lists two kinds of person because the payments differ; an ox pays only damage in both cases. Lines 25 to 28: the guardians are listed since their damage happens by itself. Lines 28 to 32: Rabbi Chiya's twenty-four: eleven and those thirteen. Lines 32 to 35: Rabbi Oshaya leaves out fines; thief and robber are within the guardians. Lines 36 to 38: Rabbi Chiya separates money that came in a permitted way from money that came in a forbidden way. Line 39: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Zevid then suggests that mav'eh is water",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "רב מרי ואימא מבעה זה המים"
+   },
+   "problem": "The names are exchanged. Rav Mari suggests water. The summary and the shown English also say so.",
+   "fix": "Rav Mari then suggests that mav'eh is water"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Mari suggests that mav'eh is therefore the fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מתקיף לה רב זביד ואימא מבעה זה האש"
+   },
+   "problem": "The names are exchanged. Rav Zevid suggests fire.",
+   "fix": "Rav Zevid suggests that mav'eh is therefore the fire"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "רב מרי ואימא מבעה זה המים"
+   },
+   "problem": "The water suggestion is Rav Mari's, not Rav Zevid's.",
+   "fix": "Rav Mari"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מתקיף לה רב זביד ואימא מבעה זה האש"
+   },
+   "problem": "The fire suggestion is Rav Zevid's, not Rav Mari's.",
+   "fix": "Rav Zevid"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Mari's suggestion, that mav'eh is fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רב זביד ואימא מבעה זה האש"
+   },
+   "problem": "The fire suggestion is Rav Zevid's. This misnames whose suggestion it is, apart from the mistake the item means to correct.",
+   "fix": "Rav Zevid's suggestion, that mav'eh is fire"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts it, since the Mishnah lists",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שיש בהן רוח חיים אש מאי רוח חיים אית ביה"
+   },
+   "problem": "The Gemara rejects the suggestion that mav'eh is fire, for the very reasons the sentence gives. The correction says the opposite.",
+   "fix": "The Gemara rejects it, since the Mishnah lists"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "תני הזיקא דבידים וקתני הזיקא דממילא"
+   },
+   "problem": "Nothing on these lines speaks of doubt or stringency. The unit ends with two kinds of damage, by hand and by itself.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rabbi Oshaya lists separately",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "תני הזיקא דבידים וקתני הזיקא דממילא"
+   },
+   "problem": "The topic is analytical: it explains how a list is counted. No line states a halacha, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "האי מאי בשלמא אדם דאזיק שור"
+   },
+   "problem": "The reply is the anonymous Gemara's answer to its own challenge, in Aramaic, explaining Rabbi Oshaya's list. Rabbi Oshaya does not speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twenty-five",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "תני ר' חייא עשרים וארבעה אבות נזיקין"
+   },
+   "problem": "Rabbi Chiya taught twenty-four, which is eleven and thirteen. The summary, the source note and the shown English say twenty-four.",
+   "fix": "twenty-four (Twenty-four in the title and label)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the payment of five and five",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ותשלומי ארבעה וחמשה"
+   },
+   "problem": "The Hebrew has the payment of four and five.",
+   "fix": "the payment of four and five"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he admitted it himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "וגנב. שמשלם ע\"פ עצמו ואינו משלם כפל אלא קרן בלבד וכגון שהודה מעצמו"
+   },
+   "problem": "The Gemara says only that the thief is an ordinary payment (line 34). That he admitted it himself is Rashi's explanation.",
+   "fix": "Rashi explains that he admitted it himself"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed statement",
+   "quote": "for he does speak of tam",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דבתמין לא קמיירי"
+   },
+   "problem": "Rashi says that he does not speak of tam animals, which is why the horn is not counted. The negative is missing.",
+   "fix": "for he does not speak of tam"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "one who makes the claim of a thief is like a thief",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "אדם דאזיק שור. כלומר נזקי ממון"
+   },
+   "problem": "The English belongs to Rashi line 64. This line says: a person who harmed an ox, that is to say, damage to property.",
+   "fix": "a person who harmed an ox\" - that is to say, damage to property,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that is to say, damage to property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "דטוען טענת גנב כגנב וטוען טענת גזלן כגזלן"
+   },
+   "problem": "The English belongs to Rashi line 45. This line says that one who claims theft is like a thief and one who claims robbery like a robber, and that \"the borrower\" is not exact.",
+   "fix": "Put here the English that now stands at line 45: in the chapter \"Merubah\" (below, folio 63b) that one who makes the claim of a thief is like a thief, and so on."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "That came to his hand in a forbidden way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "דאתא לידיה בהיתירא. שומר חנם"
+   },
+   "problem": "The opening words are \"in a permitted way\", said of the unpaid guardian. The English reverses them and contradicts the next line.",
+   "fix": "That came to his hand in a permitted way"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, wording",
+   "quote": "makes the fire bubble: when one puts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "שמבעבעים את האש כשנותנין"
+   },
+   "problem": "The colon breaks one sentence in two. In this English a colon marks the end of a comment, and the Hebrew has none here.",
+   "fix": "makes the fire bubble when one puts",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-004b-l30].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, bold words the Hebrew does not have",
+   "quote": "enumerated by <b>Rabbi Ḥiyya and these thirteen</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-004b-l30",
+    "quote": "וְהָנֵי תְּלֵיסַר"
+   },
+   "problem": "The name Rabbi Chiya is bold as if translated, but the Hebrew has only \"and these thirteen\". The added name is correct as a gloss.",
+   "fix": "enumerated by Rabbi Ḥiyya <b>and these thirteen</b>"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 433,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Tosefta reference in the shown English of l11, and the folio references in Rashi, against the works themselves: no outside source was opened.",
+  "Hebrew letters against a printed page."
+ ]
+}

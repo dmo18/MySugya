@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-100a-c2",
+ "daf": "100a",
+ "pageReading": "Lines 1-3: end of Rav Yosef's teaching from 99b on Exodus 18:20: house of their life, the way = kindness, they shall walk = visiting the sick, in it = burial, the deed = law, that they shall do = beyond the letter of the law. Lines 3-10: Reish Lakish shows Rabbi Elazar a dinar; Rabbi Elazar says it is good; Reish Lakish says he relies on him; Rabbi Elazar asks whether he would have to exchange it, since Reish Lakish said Rabbi Meir is the one who judges garmi, implying we do not hold so; Reish Lakish answers that we do hold like Rabbi Meir. Lines 10-19: the Gemara asks which Rabbi Meir (mnemonic), tries the judge mishna (rejected by Rabbi Ile'a in Rav's name: he took and gave by hand), the dyer mishna (acts by hand), the vine mishna (acts by hand), and begins a baraita on a breached vineyard partition, cut off; line 19 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+   "quote": "Rabbi Elazar shows a dinar to Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לקיש אחוי ליה דינרא לרבי אלעזר"
+   },
+   "problem": "Reish Lakish and Rabbi Elazar are exchanged through the whole topic. Reish Lakish shows the dinar and says he relies; Rabbi Elazar says it is good, asks what relying means and cites Reish Lakish's own garmi statement; Reish Lakish answers that we hold like Rabbi Meir. This also contradicts the summary and the shown English.",
+   "fix": "Swap the two names in every listed field (title: Reish Lakish relies on Rabbi Elazar about a dinar)."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "for whom it is in keeping with his honor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ואינו לפי כבודו"
+   },
+   "problem": "Rashi says it is NOT in keeping with the elder's honor; the English says it is.",
+   "fix": "one sixtieth of his illness, and burial as being for an elder for whom it is not in keeping with his honor; and even so he is obligated."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7), two lines exchanged",
+   "quote": "with the other produce of the man who asked him. And so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שרץ בידים וזרקו עליה לטמאו ודאי"
+   },
+   "problem": "The English of Rashi lines 8 and 11 is exchanged: line 8 is about throwing a sheretz by hand, line 11 about the other produce of the man who asked.",
+   "fix": "rashi[8]: a sheretz by hand and threw it on it, to make it definitely impure. rashi[11]: with the other produce of the man who asked him. And so."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 pure for impure",
+   "quote": "the judge took the pure produce and mixed it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "נטל הדיין לפירות טמאים וערבן"
+   },
+   "problem": "Rashi says the judge took the impure produce; the English says pure.",
+   "fix": "the judge took the impure produce and mixed it"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אשר יעשון זו לפנים משורת הדין"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, two parts of the screen contradict",
+   "quote": "which three refer to visiting the sick and to burial",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ביקור חולים בה זו קבורה"
+   },
+   "problem": "Only two phrases (they shall walk, in it) refer to visiting the sick and burial, and the answer itself gives only those two beside acts of kindness.",
+   "fix": "Which phrases refer to acts of kindness, to visiting the sick and to burial?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "לא ר' מאיר וסבירא לן כוותיה"
+   },
+   "problem": "The bottom line is a recap of the exchange, not a ruling named as its source's: the page's words are Reish Lakish saying that we hold like Rabbi Meir. It also names Reish Lakish where the rest of the topic names Rabbi Elazar.",
+   "fix": "Reish Lakish: we hold like Rabbi Meir, who holds a person liable for garmi. (Or leave empty.)",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted for forbidden",
+   "quote": "he has made it permitted and he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "הרי זה קידש וחייב"
+   },
+   "problem": "Kidesh means he has made it forbidden; the text says permitted and then contradicts itself with Rashi.",
+   "fix": "he has made it forbidden and he is liable"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ile'a, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "התם נמי קא עביד בידים"
+   },
+   "problem": "The rejection of the vine case is the anonymous Gemara; Rabbi Ile'a in Rav's name spoke only about the judge mishna (line 14).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ר\"מ דתניא מחיצת הכרם שנפרצה"
+   },
+   "problem": "The source is introduced by detanya, a baraita, not a Mishnah.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-100a-l10].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong person named in an added gloss",
+   "quote": "is Rabbi Elazar referring to?",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-100a-l10",
+    "quote": "אילימא רבי מאיר"
+   },
+   "problem": "The garmi statement being tested is Reish Lakish's (Rabbi Elazar tells him that he said it, lines 7 to 8, and Reish Lakish answers that we hold like Rabbi Meir). The Gemara asks which statement of Rabbi Meir Reish Lakish meant, not Rabbi Elazar.",
+   "fix": "Replace Rabbi Elazar with Reish Lakish in this gloss.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-100a-l14].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong person named in an added gloss",
+   "quote": "that Rabbi Elazar was referring to",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-100a-l14",
+    "quote": "שֶׁנָּטַל וְנָתַן בַּיָּד"
+   },
+   "problem": "The garmi statement being tested is Reish Lakish's (Rabbi Elazar tells him that he said it, lines 7 to 8, and Reish Lakish answers that we hold like Rabbi Meir). The Gemara asks which statement of Rabbi Meir Reish Lakish meant, not Rabbi Elazar.",
+   "fix": "Replace Rabbi Elazar with Reish Lakish in this gloss.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-100a-l15].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong person named in an added gloss",
+   "quote": "Rabbi Elazar must be referring to",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-100a-l15",
+    "quote": "אֶלָּא הָא רַבִּי מֵאִיר"
+   },
+   "problem": "The garmi statement being tested is Reish Lakish's (Rabbi Elazar tells him that he said it, lines 7 to 8, and Reish Lakish answers that we hold like Rabbi Meir). The Gemara asks which statement of Rabbi Meir Reish Lakish meant, not Rabbi Elazar.",
+   "fix": "Replace Rabbi Elazar with Reish Lakish in this gloss.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-100a-l16].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong person named in an added gloss",
+   "quote": "Rabbi Elazar must be referring to",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-100a-l16",
+    "quote": "אֶלָּא הָא רַבִּי מֵאִיר"
+   },
+   "problem": "The garmi statement being tested is Reish Lakish's (Rabbi Elazar tells him that he said it, lines 7 to 8, and Reish Lakish answers that we hold like Rabbi Meir). The Gemara asks which statement of Rabbi Meir Reish Lakish meant, not Rabbi Elazar.",
+   "fix": "Replace Rabbi Elazar with Reish Lakish in this gloss.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 19,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Mishnah and Tosefta chapter and page citations in the shown English (Bekhorot 28b, Kilayim 7:4, Tosefta Kilayim 3:4, 100b) could not be verified from the packet alone, except that the dyer mishna follows on the next amud.",
+  "The Rambam sentence was not checked against the Rambam; it is filed because it is beyond the page."
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "19b",
+ "candidateFingerprint": "a72cf7a6649f3ed4ad31d78bc99cd093ea5816ec4aff9d6e92617aa41443d28e",
+ "layerFingerprints": {
+  "writeup": "46884aad51ac5d396ac574418ea5ebb47a8dd8163f381171e95ba9f0fd82fc31",
+  "rashiEn": "caeb13c9325ea9966b9988a8663967411a277f1c96d1e29d915420b125dae811",
+  "rashiLink": "30ec9d132c8e4aeab6e84c00d02a2cd6bacabcec7a5d871d54d2472d20430ab5",
+  "segmentEn": "d4a0077f6bd4d6b9908e7818878a5510ffe53cb44b7c208ecd38be330d2b8d1e",
+  "layout": "d0c9e53304d3711e88e59697ec46b0556d10dd1c3a5384d51538cfa2812b961e",
+  "rashiHe": "c9bc6c113fc524d9607324f7093feab6a10dea2c540cc321e98a1d92ae550eb5"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-19b-c1",
+   "contextId": "add69dbeab1720823",
+   "role": "discovery",
+   "candidateFingerprint": "ddbdec70c744b6dd29ec9c4f5501eccdb32726666b1a54690d73b56cf0a94a64",
+   "reviewerModel": "opus",
+   "agentId": "add69dbeab1720823",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "26d23a91b307d3ae76ea17575d04eafebc9d27ad05dc7e834897468937bd14a4",
+    "handback": "94a9063ae03ab6621835443fe2dfbb010774cd37aa4b7d4bbe1f2f3be29b239c",
+    "key": "9024be924b0e859e372601a32b70e701c71f43279567fa4843524f8eff12808c"
+   }
+  },
+  {
+   "reviewId": "mc1-19b-c2",
+   "contextId": "a9080c7db15bf6d08",
+   "role": "discovery",
+   "candidateFingerprint": "ddbdec70c744b6dd29ec9c4f5501eccdb32726666b1a54690d73b56cf0a94a64",
+   "reviewerModel": "sonnet",
+   "agentId": "a9080c7db15bf6d08",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "bed038c7ef3a5a060b1c84dd2a93d0f53727d073bf4a8eea2d8279d05d682a2b",
+    "handback": "e0b278fa6f0da22df4dacfdeb956a8559d03e5189763231d79254aa52696f4eb",
+    "key": "05a17bc29e060fa024717dd427acad12a2480edbe36476d74f3b3bda0a4d587a"
+   }
+  },
+  {
+   "reviewId": "mc1-19b-l1",
+   "contextId": "af2f76b5df4b1c1a1",
+   "role": "ledger",
+   "candidateFingerprint": "ddbdec70c744b6dd29ec9c4f5501eccdb32726666b1a54690d73b56cf0a94a64",
+   "reviewerModel": "sonnet",
+   "agentId": "af2f76b5df4b1c1a1",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "2711630ae101631799873f744a54afc33a385c9b49ea4300cfb582e2b84678f4",
+    "handback": "0cbd9c09b94dea7989f165595ab80681dc08b15a6fdb46aafe3d552786ba6505"
+   },
+   "ledgerEntries": 401,
+   "ledgerClaims": 500
+  },
+  {
+   "reviewId": "mc1-19b-c3",
+   "contextId": "a5f1fd81cf7252283",
+   "role": "confirmation",
+   "candidateFingerprint": "a72cf7a6649f3ed4ad31d78bc99cd093ea5816ec4aff9d6e92617aa41443d28e",
+   "reviewerModel": "opus",
+   "agentId": "a5f1fd81cf7252283",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "59d940ec4f62d4af01235741ecd6ba4d08e8fb5e5005b428e3ef20498b87c4f7",
+    "handback": "9b5d65bf27d9580dffe93ec99b533702b654eea3d67704f991011d7c8b7fee16",
+    "key": "bf1314891820ae55e954cb7a13450b9c9e9b9e00cbb4ec4423f9cab068271a73"
+   }
+  },
+  {
+   "reviewId": "mc1-19b-c4",
+   "contextId": "a4264e032a1d31403",
+   "role": "confirmation",
+   "candidateFingerprint": "a72cf7a6649f3ed4ad31d78bc99cd093ea5816ec4aff9d6e92617aa41443d28e",
+   "reviewerModel": "sonnet",
+   "agentId": "a4264e032a1d31403",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "902351bc46db99cdce0149d0876a34ed08b8b2f71d9701b9ec2d6509d32ecb32",
+    "handback": "d80654ac5f39092543f213f160e0c8c21e7f9e9e1c1c2ef4192f91a3ebdc9f22",
+    "key": "161cb468b69818039691679a6cd66e126c9c5337733c73f519bb24da0154b90c"
+   }
+  },
+  {
+   "reviewId": "mc1-19b-l2",
+   "contextId": "a71ed0d33d7e4a60d",
+   "role": "ledger",
+   "candidateFingerprint": "a72cf7a6649f3ed4ad31d78bc99cd093ea5816ec4aff9d6e92617aa41443d28e",
+   "reviewerModel": "sonnet",
+   "agentId": "a71ed0d33d7e4a60d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "78e9e21a54b6c9b5a7bcacf6c95b44613c4334096660beacd4b696e94badda67",
+    "handback": "bf093716429ea31d7feb5f415f9d0b43dfd98994aed06e0b9b7bae8291064ed5"
+   },
+   "ledgerEntries": 401,
+   "ledgerClaims": 528,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "4c5cc67da6a7872cc8601efe1c784c55d48d25330c0ac2f0049ecaa007f86f9e",
+ "independentRulingsSha256": "ee7648c776fa41ef3f3644eaf750de9bca6fe81dbc134302098d0fe7007d6e07",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 0
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Second version: a sentence of topic 5 that pointed an objection at the wrong statement was corrected, with Sefaria's English on l25 and l46. Rashi line 62 was measured with the word corrected to the print (owner decision 2026-12-24). The first adjudicator of the second version (mc1-19b-i2) sent a hand-back too short for the record, so a fresh one (mc1-19b-i3) ruled every finding again; the two differ only on mc1-19b-c4 F13 (the speaker of the opening objection), which i2 confirmed as S3 and i3 rejected."
+ ]
+}

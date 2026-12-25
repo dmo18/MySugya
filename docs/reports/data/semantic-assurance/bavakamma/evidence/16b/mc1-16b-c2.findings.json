@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-16b-c2",
+ "daf": "16b",
+ "pageReading": "Lines 1-3: Rabbi Elazar 'also the snake' is challenged from his mishnaic statement (tame ones are not mu'ad, snake always is); answer: teach 'snake'. Lines 3-5: Shmuel on a lion in the public domain: clawed and ate exempt, tore and ate liable. 5-8: clawing is its way (shen in public domain), tearing is not. 8-12: challenge from Nahum, answered as for cubs, lionesses, lairs. 13-16: baraita (full damage in the injured party's courtyard); tore to leave, then reconsidered. 16-19: objected; Rav Nachman bar Yitzchak: two cases. 19-24: Ravina: Shmuel on a tame lion per Rabbi Elazar; then clawing should be liable; moved to the baraita. 25-27: half damage? it was mu'ad; why listed with shen? difficulty. 27-29: Mishnah tam vs mu'ad. 30-34: Rabbi Elazar: aliyah is best property; Hezekiah verse, Rabbi Elazar: beside David and Solomon. 34-39: Asa's burial, spices: Rabbi Elazar vs Rabbi Shmuel bar Nachmani. 39-49: Jeremiah's pit: zonah or married woman; each view answered. 49-53: Rava on stumbling over charity. 53-55: yeshiva at Hezekiah's grave; Rabbi Natan and the Rabbis, one says three, other cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is a form of keren (damage by goring), and he pays half the damage in the public domain.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "טרף לאו אורחיה הוא"
+   },
+   "problem": "The Gemara on these lines says only that tearing is not its usual way. Keren and half damage are said by Rashi (entries 4 and 5), not by the Gemara.",
+   "fix": "Rashi states that this is a form of keren (damage by goring), and he pays half the damage in the public domain."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (obligated for exempt)",
+   "quote": "Why does Shmuel obligated the owner when the lion clawed and ate",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "דרס ואכל פטור"
+   },
+   "problem": "Shmuel exempts the owner when the lion clawed and ate; the question says he obligates him.",
+   "fix": "Why does Shmuel exempt the owner when the lion clawed and ate in the public domain?"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "as in this case, is its usual way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כי האי לאו אורחיה"
+   },
+   "problem": "Rashi says that tearing and eating at once is NOT its usual way; the English drops the negation.",
+   "fix": "itself, as in this case, is not its usual way. And the Gemara objects:"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi translation (two entries exchanged)",
+   "quote": "\"To leave it\" - to put it away; its usual way is to kill [for this].",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "לחוריו ולהצניע אבל לאכול"
+   },
+   "problem": "The English of entries 15 and 21 is exchanged: entry 15 reads 'to its holes and to put away, but to eat at once after', and entry 21 reads 'To leave it - to put it away; its usual way is to kill'.",
+   "fix": "rashi[15]: to its holes and to put away, but to eat at once after. rashi[21]: \"To leave it\" - to put it away; its usual way is to kill [for this]."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for liable)",
+   "quote": "when it clawed he should be exempt too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "דרס נמי לחייב"
+   },
+   "problem": "Rashi's words are that for clawing too he should be liable; the English says exempt.",
+   "fix": "when it clawed he should be liable too"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three differences",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "משלם חצי נזק מגופו"
+   },
+   "problem": "The Mishnah gives two differences (half against full damage, from the body against from the aliyah), as the field and the answer themselves list.",
+   "fix": "two differences"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ואמר ר' אלעזר במעלה אצל מעולים"
+   },
+   "problem": "The interpretation of ma'aleh is stated by Rabbi Elazar by name.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava bar Nachmani",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "ר' שמואל בר נחמני אמר"
+   },
+   "problem": "The second view in both disputes is Rabbi Shmuel bar Nachmani's; there is no Rava bar Nachmani on the page.",
+   "fix": "Rabbi Shmuel bar Nachmani"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "דרש רבא"
+   },
+   "problem": "The interpretation of 'Let them be made to stumble' is Rava's, not Rabbi Shmuel's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "מלמד שהושיבו ישיבה על קברו"
+   },
+   "problem": "The page says only that a yeshiva was set up at Hezekiah's grave; nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "מלמד שהושיבו ישיבה על קברו"
+   },
+   "problem": "This is aggadic interpretation of a verse; the page states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].relatedSugyot[0].reason"
+   ],
+   "severity": "S2",
+   "rule": "S2 same-screen contradiction (P10)",
+   "quote": "It explains another verse about Hezekiah's burial.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "וכבוד עשו לו במותו"
+   },
+   "problem": "These words are the continuation of the same verse (II Chronicles 32:33) quoted in topic s03, as the English shown for this line says ('the continuation of that verse'), not another verse.",
+   "fix": "It explains the earlier part of the same verse about Hezekiah's burial.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Printed Hebrew letters against a Vilna scan.",
+  "Cited verses were checked from memory, not from a text."
+ ]
+}

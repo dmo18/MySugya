@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-75a-c2",
+ "daf": "75a",
+ "pageReading": "Lines 1-10: answer to 74b (Rabbi Yehoshua was not in court); objection from a baraita with 'you already admitted'; suggestion of a tannaitic dispute on admitting a fine then witnesses; rejected, all exempt, they differ whether it was in court. Lines 10-18: Rav exempts, Shmuel obligates; Rava bar Ahilai derives Rav from himatzei timatzei given asher yarshiun; Shmuel uses it for the thief himself (school of Chizkiyah). Lines 18-33: Rav objects to Shmuel from a baraita; witnesses turned back; the seifa of Rabbi Elazar b. R. Shimon; Shmuel follows him; for Shmuel a tannaitic dispute, Rav says even Rabbi Elazar concedes when one admits on his own. Lines 33-46: Rav Hamnuna's distinction; Rava's challenge from Rabban Gamliel; Rabbi Chiya bar Abba in Rabbi Yochanan's name. Lines 46-51: Rav Ashi supports from a Mishnah and a baraita, asks why the Mishnah says two witnesses; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ליה שמואל לאו איכא"
+   },
+   "problem": "Throughout this topic Shmuel is called Rabbi Shimon, and Rabbi Elazar son of Rabbi Shimon is called Rabbi Elazar son of Shmuel. The page has Rav objecting to Shmuel, and Shmuel relying on Rabbi Elazar son of Rabbi Shimon.",
+   "fix": "Exchange back: Shmuel for Rabbi Shimon, and Rabbi Elazar son of Rabbi Shimon for Rabbi Elazar son of Shmuel."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "והך תנא דאמר"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מודה בקנס ואח\"כ באו עדים פטור"
+   },
+   "problem": "No ruling is stated on these lines; this is one answer about two baraitot, and the law is then disputed by Rav and Shmuel.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "witnesses came is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "בקנס ואח\"כ באו עדים פטור"
+   },
+   "problem": "The Gemara infers that he is exempt, and the text says obligated.",
+   "fix": "... afterward witnesses came is exempt."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "גנב על פי שנים וטבח"
+   },
+   "problem": "The Mishnah has two witnesses to the theft, not three, and the second case of Rav Hamnuna has two sets of witnesses, not three.",
+   "fix": "two witnesses; two sets of witnesses."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Hamnuna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "מכלום אמר רב אשי"
+   },
+   "problem": "The question why the Mishnah says two witnesses is part of Rav Ashi's argument, not Rav Hamnuna's.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "citing the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מתניתין וברייתא נמי דיקא מתניתין דתנן"
+   },
+   "problem": "The step quotes the Mishnah; no baraita is quoted on this amud.",
+   "fix": "Rav Ashi, citing the Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "But I did slaughter and I did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "אבל לא טבחתי ולא"
+   },
+   "problem": "The Hebrew says he did not slaughter.",
+   "fix": "liable for the principal. \"But I did not slaughter and I did not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "and he will become exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "לאחר שהודה ויתחייב"
+   },
+   "problem": "ויתחייב means he will become liable, not exempt.",
+   "fix": "and he will become liable"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "he calls Rav Hamnuna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "היה מחייב עצמו בכלום שהיה יודע"
+   },
+   "problem": "The English belongs to another line. This line says he was not making himself liable for anything, for he knew.",
+   "fix": "would make himself liable for anything, for he knew"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "make himself liable for anything, for he knew",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "רב המנונא קרי סבי דבי רב"
+   },
+   "problem": "The English belongs to another line. This line says he calls Rav Hamnuna the elders of the school of Rav.",
+   "fix": "of the school of Rav\" - he calls Rav Hamnuna \"the elders of the school of Rav\","
+  },
+  {
+   "id": "F12",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[4].links",
+    "rashi[5].links",
+    "rashi[6].links"
+   ],
+   "severity": "S3",
+   "rule": "S2 test on Rashi placement, lowered: continuation of one comment",
+   "quote": "bavakamma-075a-l12",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "והאי קרא למ\"ל מאשר ירשיעון"
+   },
+   "problem": "These lines explain the question and inference of segment l14, which shows no Rashi; they are shown only under l12, where the comment begins.",
+   "fix": "Also link lines 4 to 6 to bavakamma-075a-l14.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The baraita Rav Ashi mentions is on 75b and was not checked.",
+  "Verse texts for Exodus 22:3 and 22:8 were checked from memory, not from a source in the folder."
+ ]
+}

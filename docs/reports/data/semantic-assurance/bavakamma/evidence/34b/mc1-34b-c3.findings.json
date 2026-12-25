@@ -1,0 +1,285 @@
+{
+ "reviewId": "mc1-34b-c3",
+ "daf": "34b",
+ "pageReading": "Lines 1-4: the end of Abaye's objection from 34a: for Rabbi Yehuda a tam would be stricter than a mu'ad. The suggestion that he accepts this, from his view that with a lesser guarding a tam is liable and a mu'ad exempt, is rejected: that was heard about guarding, where verses are written, not about payment. Lines 5-11: a baraita in which Rabbi Yehuda rejects an equal split when an ox worth 100 zuz gores one worth 20 and the carcass is worth 4, since a mu'ad pays only the damage and all the more so a tam. Lines 11-13: Rabbi Yochanan says the dispute is the gain in the carcass: all the injured party's (Rabbi Meir, Rashi) or half. Lines 13-20: this is what was difficult for Rabbi Yehuda; he rejects a split when an ox worth 20 gores one worth 100 and the carcass is worth 50, since no damager gains, and owners pay and do not take. Lines 20-26: the verse is needed for a case where the injured party has no loss (20, 20, carcass 30). Lines 26-29: Rav Acha bar Tachlifa to Rava: for Rabbi Yehuda a tam would pay more than half the damage. Lines 29-34: Rabbi Yehuda also divides the loss caused by death from the live ox; the word \"too\" lets the verse teach two things. Lines 34-44: Mishnah: shaming and the slave's eye and tooth, exempt for his ox and liable for himself; wounding parents and burning a stack on Shabbat, liable for his ox and exempt for himself, because he is liable with his life. Lines 44-48: Rabbi Abbahu teaches before Rabbi Yochanan that destructive acts are exempt except wounding and kindling; Rabbi Yochanan rejects this, or explains it as needing it for his dog or needing the ash. Lines 48-52: the Gemara quotes our Mishnah and compares him with his ox, which does not need it; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehuda, to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "א\"ל רב אחא בר תחליפא לרבא"
+   },
+   "problem": "The objection is spoken by Rav Acha bar Tachlifa to Rava. Rabbi Yehuda is the one whose view is questioned.",
+   "fix": "Rav Acha bar Tachlifa, to Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 two sages exchanged (P8)",
+   "quote": "Rav Acha bar Tachlifa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מצינו לרבי יהודה תם משלם יותר מחצי נזק"
+   },
+   "problem": "Through the whole topic the two names are exchanged. The equal split, the derivation from the verse and the rule about the loss caused by death are Rabbi Yehuda's view; Rav Acha bar Tachlifa only asks Rava about it. The page summary says this correctly, so the screen also contradicts itself.",
+   "fix": "Exchange the names throughout the topic: Rabbi Yehuda holds the view, Rav Acha bar Tachlifa raises the difficulty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states: if the verse came only for the loss caused by death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     58
+    ],
+    "quote": "דלפחת שפחתתו מיתה לחוד אתא"
+   },
+   "problem": "The Gemara only says \"learn two things from it\". That the verse would otherwise come for the loss caused by death alone, and that the second teaching is partnership in the gain, is Rashi's explanation.",
+   "fix": "Rashi explains: if the verse came only for the loss caused by death, ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The reason is that he is exempt with his life.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מפני שהוא מתחייב בנפשו"
+   },
+   "problem": "The Mishnah says he is liable with his life; that liability is the reason he is exempt from payment. The text reverses it, against its own label.",
+   "fix": "The reason is that he is liable with his life."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Destructive acts, with three exceptions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "חוץ מחובל ומבעיר"
+   },
+   "problem": "The teaching names two exceptions, wounding and kindling, not three.",
+   "fix": "Destructive acts, with two exceptions"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "these three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "חובל ומבעיר אינה משנה"
+   },
+   "problem": "Only two acts are discussed, wounding and kindling; the fields speak of three.",
+   "fix": "these two"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abbahu, before Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "תנן שורו שהדליק את הגדיש בשבת חייב"
+   },
+   "problem": "The quotation of our Mishnah is brought by the Gemara. No line gives it to Rabbi Abbahu, and it follows Rabbi Yochanan's reply to him. The topic's own overview says \"The Gemara then quotes our Mishnah\".",
+   "fix": "Gemara, quoting our Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Is a person liable on Shabbat for wounding or kindling that is purely destructive?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     52
+    ],
+    "quote": "וקתני הוא דומיא דשורו מה שורו דלא קבעי ליה אף"
+   },
+   "problem": "The discussion is cut off on this amud and the topic's own resolution says it is open. The page states no halacha, and the field presents a question as a decided ruling.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ואם תימצי לומר משנה חובל בצריך לכלבו"
+   },
+   "problem": "Nothing in the Gemara or Rashi here speaks of a rule about doubts. Rabbi Yochanan only explains the teaching on the assumption that it is a mishnah.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "the live one comes to more than the full damage, he derives this,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "החי. ששוה חציו י\"ב סלעין ופלגא"
+   },
+   "problem": "The Hebrew says that half of the live ox is worth twelve and a half sela. The English is the translation of Rashi line 46.",
+   "fix": "the live one\" - half of which is worth twelve and a half sela,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "half of which is worth twelve and a half sela,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "החי יותר מנזק שלם נפקא ליה האי"
+   },
+   "problem": "The Hebrew says that where half the live ox is more than the full damage he derives this. The English is the translation of Rashi line 6, and its figure does not fit this case.",
+   "fix": "the live one comes to more than the full damage, he derives this,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "set fire to a stack of grain on Shabbat, he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שהדליק את הגדיש בשבת חייב"
+   },
+   "problem": "Rashi quotes the Mishnah: for his ox he is liable. The next line, \"for half the damage\", explains that liability.",
+   "fix": "set fire to a stack of grain on Shabbat, he is liable\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negative dropped",
+   "quote": "It is a mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "אינה משנה"
+   },
+   "problem": "The Hebrew says it is not a mishnah. The next line, \"for they too are exempt\", gives the reason for the rejection.",
+   "fix": "\"It is not a mishnah\" -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 556,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi's cross references to 10b, 26a, the chapter Shor shenagach and tractate Shabbat were not looked up, because only the packet may be opened.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

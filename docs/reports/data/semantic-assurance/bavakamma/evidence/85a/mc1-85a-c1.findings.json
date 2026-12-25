@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-85a-c1",
+ "daf": "85a",
+ "pageReading": "Lines 1-4: they (Rabbi and ben Azzai, from 84b) dispute a generalization and detail far apart; Rabbi does not expound them so, ben Azzai does; for Rabbi 'a bruise' is for extra money. Lines 4-20: how pain is assessed together with damage; Shmuel's father proposes the price to cut off a hand; rejected (all five payments, fools); severed hand rejected (humiliation); taking money for sword instead of drug on a hand under decree rejected; giving money for drug instead of sword stands; Rav Huna son of Rav Yehoshua explains 'to take'. Lines 20-41: baraita on growths: first opinion liable for both if due to the wound, neither if not; Rabbi Yehuda healing only; Sages link the two (Rashi: exempt from both). Rabbah rejects the study hall's account and says all allow bandaging but not too much, with the dispute over the repeated healing, the comparison and 'only'. Later Sages use the repetition for the school of Rabbi Yishmael: a doctor may heal. Lines 41-50: second baraita derives both payments and 'only'; Rabbi Yosei bar Yehuda exempts, with two reports; the Gemara explains 'not because of the wound' as eating honey against the doctor's words; Abaye explains garguteni; remedy. Lines 51-54: five offers and answers, three by the injurer, two by the injured. Lines 54-56: all are paid in a place of damage; Rav Zevid in the name of Rava, 'a wound for a wound'; an objection opens and is cut off; line 56 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ר' יהודה אומר אף מחמת המכה חייב לרפאותו"
+   },
+   "problem": "The tanna who obligates for healing but not for loss of work is Rabbi Yehuda (lines 24, 31, 34, 37), not Rabbi Yishmael. The page summary, the source notes and the shown English all say Rabbi Yehuda.",
+   "fix": "Replace \"Rabbi Yishmael\" with \"Rabbi Yehuda\" in all these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[11].speaker",
+    "sugyot[2].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "the school of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "דבי ר' ישמעאל"
+   },
+   "problem": "The teaching that a doctor has permission to heal is from the school of Rabbi Yishmael, not the school of Rabbi Yehuda.",
+   "fix": "the school of Rabbi Yishmael"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "במאי קא מיפלגי"
+   },
+   "problem": "The Gemara only explains the opinions and decides nothing; the topic's own resolution says it does not decide between them. No line states a halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "is reported in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "ואיכא דאמרי אף מחמת המכה פטור"
+   },
+   "problem": "There are two reports of Rabbi Yosei bar Yehuda's exemption: complete, or from loss of work alone. The topic's overview also gives two.",
+   "fix": "is reported in two ways"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three ways to understand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "איכא דאמרי אף מחמת המכה פטור לגמרי"
+   },
+   "problem": "The page has two ways, and the quiz answer itself lists only two.",
+   "fix": "What are the two ways to understand"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei bar Yehuda, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אמר מר יכול אפילו שלא מחמת המכה"
+   },
+   "problem": "This step is the Gemara quoting the first opinion of the baraita (\"the Master said\") and asking about it. Rabbi Yosei bar Yehuda does not speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states: dead flesh.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "נאתא כריכתא. בשר מת"
+   },
+   "problem": "\"Dead flesh\" is Rashi's explanation of nata kerichta. The Gemara does not say it.",
+   "fix": "Rashi explains: dead flesh."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "פצע תחת פצע ליתן צער במקום נזק"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency. The verse is brought only for paying pain in a place of damage.",
+   "fix": "Delete this sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that one is exempt for a burn alone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שהוא חייב בכויה גרידא"
+   },
+   "problem": "Rashi says that Rabbi learns from the beginning of the verse that he is liable for a burn alone, the opposite of exempt.",
+   "fix": "that one is liable for a burn alone"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that is in barrels of wine. \"And if he said to him\" - the one who caused the damage:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לי והיינו דקאמר כויה נאמרה תחילה"
+   },
+   "problem": "This English belongs to Rashi line 53. Line 6 finishes the question why Rabbi needs \"a bruise\" and explains \"a burn was stated first\".",
+   "fix": "do I need it? And this is what he means by \"a burn was stated first\":"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "do I need it? And this is what he means by \"a burn was stated first\":",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "שבחביות של יין: ואי אמר ליה. מזיק"
+   },
+   "problem": "This English belongs to Rashi line 6. Line 53 ends the comment on resin from wine barrels and says that the speaker of the offer is the one who caused the damage.",
+   "fix": "that is in barrels of wine. \"And if he said to him\" - the one who caused the damage:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "and we do say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ולא נאמר סופו מוכיח"
+   },
+   "problem": "The Hebrew has a negative: we do not say that the end of the verse proves that he is liable only when there is a bruise. The English says the opposite of Rabbi's view.",
+   "fix": "that he is liable for a burn alone, and we do not say"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "to be exempt for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "המזיק להתחייב עליהן"
+   },
+   "problem": "Rashi says that such growths are not upon the one who caused the damage to be liable for. \"Not ... to be exempt for\" reverses it.",
+   "fix": "the one who caused the damage to be liable for. \"Which it repeated\" -"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-085a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "in the study hall of Rav",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-085a-l28",
+    "quote": "בְּבֵי\nרַב"
+   },
+   "problem": "The phrase commonly means simply the study hall, as our write-up has it; the English makes it the hall of the amora Rav.",
+   "fix": "in the study hall",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 827,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The Tosefta reference (9:4) in the shown English of line 20: no outside source was available.",
+  "The botanical identification of ahala in the shown English: Rashi's foreign word alone does not settle it."
+ ]
+}

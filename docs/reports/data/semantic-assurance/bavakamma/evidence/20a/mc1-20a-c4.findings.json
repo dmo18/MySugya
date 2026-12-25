@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-20a-c4",
+ "daf": "20a",
+ "pageReading": "Lines 1-5: a goat climbs for a turnip on a barrel and breaks it; Rava obligates full damage for both, since climbing is its way. 5-8: Ilfa: eating from another animal's back in the public domain is liable, the back being like the injured party's courtyard. 8-11: support from a basket slung behind a man, deflected as a jumping animal, as Rava said. 11-15: Rava said it on Rabbi Oshaya's ruling (walking exempt, standing liable); objection that standing is also normal; Rava: jumping. 15-24: Rabbi Zeira asks about rolling food; Rabbi Chiyya's load partly inside and outside; answered by the parts, or a stalk of fodder. 24-35: to which Mishnah cases does exemption apply: Rav and Reish Lakish all; Shmuel and Rabbi Yochanan only fruit and vegetables; two cows. 35-40: benefit: Rabba value of stalks, Rava cheap barley; baraita for each. 41-47: Rav Chisda to Rami bar Chama: one living in another's courtyard without knowledge; case of not for rent and man who rents; left open at the foot of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Oshaya made the owner liable for full damage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "חייביה רבא"
+   },
+   "problem": "It is Rava who obligated full damage for the turnip and the barrel; the page summary and the shown English say Rava, but these fields say Rabbi Oshaya.",
+   "fix": "Rava made the owner liable for full damage (in every listed field)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].argumentFlow[7].text",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: Rava and Rabbi Oshaya exchanged",
+   "quote": "And where was this statement of Rabbi Oshaya said? About the following ruling of Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "איתמר דרבא אהא"
+   },
+   "problem": "The Hebrew says Rava's statement (a jumping animal) was said about Rabbi Oshaya's ruling (walking: exempt, standing: liable). The write-up exchanges the two sages: walking/standing is given to Rava and the jumping explanation to Rabbi Oshaya.",
+   "fix": "Walking and standing is Rabbi Oshaya's ruling; the answer 'a jumping animal' is Rava's; correct every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "rejects this with three other explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "מקצתו בפנים ומקצתו בחוץ"
+   },
+   "problem": "The Gemara gives two explanations (inside/outside parts, or a stalk of fodder), a load has two parts (inside and outside), and Rashi's question has two sides (eating or taking). The fields say three.",
+   "fix": "two other explanations; the two parts of the load; the two sides of the question."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "מתגלגל מהו"
+   },
+   "problem": "Nothing on the page speaks of any later practice; the question is left open and the sentence is also incoherent after an undecided question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "In the Mishnah brought for Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "כוותיה דרבא אם נהנית"
+   },
+   "problem": "The teaching brought for Rava is a baraita (tanya), not a Mishnah.",
+   "fix": "In the baraita brought for Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / layer",
+   "quote": "Gemara, quoting the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "רבי שמעון בן יוחי אמר"
+   },
+   "problem": "The line 'it pays only the value of stalks' is Rabbi Shimon ben Yochai in a baraita, not the Gemara quoting the Mishnah.",
+   "fix": "Baraita (Rabbi Shimon ben Yochai)"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "to him: \"I do not wish to feed it barley, but rather",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "מה שבחוץ פטורה"
+   },
+   "problem": "Rashi line 16 reads 'what is outside, it is exempt; for what was'; the English shown belongs to line 48.",
+   "fix": "what is outside it is exempt\" - for what was"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English wrong",
+   "quote": "what is outside it is exempt\" - for what was",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "אי אפשי להאכילה"
+   },
+   "problem": "Rashi line 48 reads 'to him: I do not wish to feed it barley, but rather'; the English shown belongs to line 16.",
+   "fix": "to him: \"I do not wish to feed it barley, but rather"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "kicked the one lying down, it is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ברבוצה פטורה"
+   },
+   "problem": "The Hebrew says the walking cow that kicked the prone one is exempt, not obligated.",
+   "fix": "kicked the one lying down, it is exempt\" - and even though"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "For an animal, it is its way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "בהמה לאו אורחה"
+   },
+   "problem": "The Hebrew says it is not an animal's way (to lie down); the English says the opposite.",
+   "fix": "For an animal, it is not its way\" - to lie down."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 added wrong gloss",
+   "quote": "[the neck of another animal]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ואכלה על צוארה"
+   },
+   "problem": "Rashi's 'one that jumped' is on the basket slung behind a man (or Rava's case), where no other animal is involved; the bracket adds that the neck is another animal's.",
+   "fix": "that it jumped and ate with [stretching] its neck, which is not its way (remove the bracket)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Tosefta citation numbers in the shown English (not verifiable from the packet)"
+ ]
+}

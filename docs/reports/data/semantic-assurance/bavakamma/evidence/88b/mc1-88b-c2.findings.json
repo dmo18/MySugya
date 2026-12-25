@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-88b-c2",
+ "daf": "88b",
+ "pageReading": "Lines 1-7: Rav Shmuel bar Abba goes before Rabbi Yirmeya bar Abba, who confirms him; Rabbi Abba tells Rav Hoshaya, who tells Rav Yehuda, who cites Shmuel: a wife sold usufruct property in her husband's lifetime and died, the husband takes it from the buyers. Lines 7-13: Rabbi Yirmeya bar Abba answers with a mishna: one who writes his property to his son for after death; neither can sell; the father's sale lasts until his death, the son's buyer has nothing until the father dies. Lines 13-18: so at the father's death the buyer has it even if the son died first, as Reish Lakish says. Lines 18-34: dispute where the son sold and died in the father's life: Rabbi Yochanan not acquired (produce ownership is like the property), Reish Lakish acquired (it is not). Lines 34-41: both Rabbi Yirmeya and Rav Yehuda hold like Reish Lakish, so the mishna shows produce ownership is not like the property. Lines 41-47: Rav Yehuda reports Shmuel: not similar to the mishna; Rav Yosef: the son is fit to inherit; Abaye rejects. Lines 47-51: the difference is the ordinance of Usha (Rabbi Yosei bar Chanina); Rav Idi bar Avin begins a support from a testimony about a divorce, cut off at the foot; line 51 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (the two disputants are exchanged)",
+   "quote": "Reish Lakish says that the buyer did not acquire it, and Rabbi Yochanan says that he did",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רבי יוחנן אמר לא קנה לוקח ר\"ל"
+   },
+   "problem": "Rabbi Yochanan and Reish Lakish are exchanged through the whole topic. Rabbi Yochanan says the buyer did not acquire (and so holds that ownership of the produce is like ownership of the property); Reish Lakish says the buyer acquired.",
+   "fix": "Exchange the two names in every listed field: Rabbi Yochanan: did not acquire, he sold what was not his; Reish Lakish: acquired, he sold what was his."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אמר קנה לוקח"
+   },
+   "problem": "The topic reports an undecided dispute and an analysis; its lines state no ruling, and the field presents an analytical sentence as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as The Gemara states it, the father has the produce",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "מפני שהן ברשות האב"
+   },
+   "problem": "The Gemara does not state that the son has the property itself and the father the produce; that is Rashi's explanation of the mishna.",
+   "fix": "In the mishna, as Rashi explains it, the father has the produce and the son has the property itself."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The mishna, quoted by Rabbi Yirmeya bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הכי אמר שמואל האשה"
+   },
+   "problem": "The statement about the woman who sold usufruct property is Shmuel's, reported by Rav Yehuda, not a mishna quoted by Rabbi Yirmeya bar Abba.",
+   "fix": "Shmuel, as reported by Rav Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sources side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אנא מתניתא ידענא"
+   },
+   "problem": "Only two sources stand side by side, Shmuel's statement and the mishna, and the sentence itself names only two.",
+   "fix": "This part ends with the two sources side by side."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מכר האב מכורים עד"
+   },
+   "problem": "Nothing on the page speaks of doubt or of treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (accepts for rejects)",
+   "quote": "After Abaye accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אטו ברא ירית אבא אבא לא ירית"
+   },
+   "problem": "Abaye rejects Rav Yosef's distinction; he does not accept it.",
+   "fix": "After Abaye rejects this, the Gemara places the difference in a special ordinance for the husband."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "it is like ownership of the property itself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "לאו כקנין הגוף דמי"
+   },
+   "problem": "The line says it is NOT like ownership of the property itself; the 'not' is dropped.",
+   "fix": "from this [etc.] it is not like ownership of the property itself\" - these"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "for its produce, is like ownership of the property itself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "לפירות לאו כקנין הגוף"
+   },
+   "problem": "The Hebrew has לאו: ownership for produce is not like ownership of the property itself.",
+   "fix": "for its produce, is not like ownership of the property itself, and her gift"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (helper English exchanged between lines)",
+   "quote": "to inherit him. And even though in general it is like ownership",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "שהיו קנוין לאב לפירות"
+   },
+   "problem": "The English of Rashi lines 8 and 24 is exchanged: line 8 speaks of what was held by the father for the produce and Reish Lakish, line 24 of being fit to inherit him.",
+   "fix": "rashi 8: [of property] that was held by the father for the produce. \"Like Reish Lakish. rashi 24: to inherit him. And even though in general it is like ownership"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-088b-l49].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "of the ordinance of Usha in the <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-088b-l49",
+    "quote": "אֲנַן נָמֵי תְּנֵינָא"
+   },
+   "problem": "The Hebrew introduces the source with תנינא, the formula for a Mishnah, and the English calls it a baraita.",
+   "fix": "in the mishna",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "for a husband",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דמי בעל"
+   },
+   "problem": "The word 'for' makes the husband clause a reason for the general rule, while it opens the exception that follows.",
+   "fix": "but a husband"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 416,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse and outside citations (Bava Batra 136a, Yevamot 36a) against their sources",
+  "Printed layout against a page image"
+ ]
+}

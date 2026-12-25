@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-41b-c2",
+ "daf": "41b",
+ "pageReading": "Lines 1-4: the amud opens inside Mar Zutra's objection from 41a: the eating ban applies where he checked flint and slaughtered with it, making it like stoning, not with a knife. The Gemara (amri) replies that a knife is not written in the Torah and cites a Mishnah validating slaughter with sickle, flint or reed. Lines 5-9: since eating and benefit come from 'its flesh shall not be eaten', 'the owner of the ox is clear' is for benefit from the hide. Lines 9-14: tannaim who use that phrase otherwise learn the hide from 'et besaro'; this tanna does not expound et. Lines 14-21: baraita of Shimon/Nechemyah HaAmsoni, who withdrew at 'et Hashem Elokecha'; Rabbi Akiva included Torah scholars. Lines 21-28: baraita: Rabbi Eliezer, clear of half kofer; Rabbi Akiva objects it pays only from its body; answer: one witness or owner's admission; admission to a fine objection; kofer is atonement. Lines 28-31: another baraita: intended to kill an animal, a gentile, a non-viable infant. Lines 31-34: which was said first: Rav Kahana in Rava's name 'intended', Rav Tavyumei in Rava's name 'killed'; Rav Kahana's version with the fisherman parable, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "in the name of Rav Tavyomei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רב טביומי משמיה דרבא אמר"
+   },
+   "problem": "Rava and Rav Tavyumei are exchanged: both reports are in the name of Rava, given by Rav Kahana and by Rav Tavyumei. The screen says they are in the name of Rav Tavyomei and that Rava reports 'killed' and disagrees with Rav Kahana.",
+   "fix": "Rav Kahana, in the name of Rava ('intended'); Rav Tavyomei, in the name of Rava ('killed'); resolution: 'Rav Kahana and Rav Tavyomei, both in the name of Rava, differ about which he gave first'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer, in another baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "הי אמר ליה ברישא"
+   },
+   "problem": "The question 'which did he say to him first?' is asked by the Gemara about the two baraitot; Rabbi Eliezer does not ask it and it is not in a baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Eliezer, in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ובעל השור נקי רבי אליעזר אומר"
+   },
+   "problem": "The statement is introduced by ת\"ר on line 21, so it is a baraita, not a Mishnah.",
+   "fix": "Rabbi Eliezer, in a baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "to liable its owner from half the kofer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "נקי מחצי כופר"
+   },
+   "problem": "The verse clears the owner of half the kofer; the hint asks when a verse would be needed to make him liable, the opposite (and is ungrammatical).",
+   "fix": "when would a verse be needed to clear its owner of half the kofer?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "separate the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבל היכא דשחטיה בסכין"
+   },
+   "problem": "The objection distinguishes two cases, slaughter with flint and slaughter with a knife; there are no three cases.",
+   "fix": "separate the two cases"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line derived by the write-up",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "בצור ובקנה שחיטתו כשירה"
+   },
+   "problem": "No line of the topic states a halachic ruling on the ox slaughtered with flint or knife; the write-up derives one and calls it the halacha.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "והאי תנא את לא דריש"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation (P7)",
+   "quote": "he did know what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "לא ידע מה"
+   },
+   "problem": "Rashi says he did not know what to include.",
+   "fix": "'et the Lord your God you shall fear'\" - he did not know what"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 English of another line",
+   "quote": "excluded him, I would have said that he should be liable, whether by one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "דמפטר מקטלא מפטר נמי מכופר"
+   },
+   "problem": "The line says that just as one is exempted from death he is also exempted from kofer; the English shown is that of entry 23.",
+   "fix": "there is an exemption from killing [the ox], there is also an exemption from kofer,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 English of another line",
+   "quote": "there is an exemption from killing [the ox], there is also an exemption from kofer,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "הוה אמינא ליחייב בין בעד"
+   },
+   "problem": "The line says '[had the verse not] excluded him, I would have said he should be liable, whether by one'; the English shown is that of entry 19.",
+   "fix": "excluded him, I would have said that he should be liable, whether by one"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "he is also obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "גבי מועד נמי פטור"
+   },
+   "problem": "Rashi says he is exempt even in the case of a mu'ad.",
+   "fix": "and even in the case of a mu'ad he is also exempt."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 379,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Printed letters against a scan of the Vilna page",
+  "The cross reference to 44a in Rashi 26-27 (not on this page)"
+ ]
+}

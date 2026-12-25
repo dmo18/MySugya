@@ -1,0 +1,1342 @@
+{
+ "daf": "32a",
+ "canonicalRef": "Bava Kamma 32a",
+ "summary": "The amud opens with the Mishnah's cases of a barrel broken by a beam, where the result depends on who was first, who stopped and whether he said \"stop\". Rabbah bar Natan asks Rav Huna whether a husband is liable for injuring his wife during marital relations. Rav Huna answers from the teaching about permission to walk, and Rava argues for liability. Reish Lakish then speaks of two cows in the public domain, one lying down and one walking, and the Gemara does not find support for him in the Mishnah. A new Mishnah exempts two people who damaged one another in the public domain when one was running and one walking, or both were running. Isi ben Yehuda holds one who runs liable, except at twilight on the eve of Shabbat, and Rabbi Yochanan says that the halacha is like him. The Gemara explains that when one runs and one walks, the Mishnah exempts the runner at that time and not on a weekday, while two who both run are exempt even on a weekday. At the foot of the amud it asks what permission there is to run on the eve of Shabbat, and begins an answer.",
+ "review": {
+  "learning": "ai_generated",
+  "argumentFlow": "ai_generated",
+  "sourceRefs": "ai_generated"
+ },
+ "glossary": [
+  {
+   "he": "ק\"ו",
+   "translit": "kal vachomer",
+   "en": "An a fortiori argument: if a rule holds in one case, all the more so in another."
+  },
+  {
+   "he": "רבוצה",
+   "translit": "revutzah",
+   "en": "Lying down, said of a cow."
+  },
+  {
+   "he": "כשלדא",
+   "translit": "keshilda",
+   "en": "Like a carcass, said of something that blocks the road."
+  },
+  {
+   "he": "משונה",
+   "translit": "meshuneh",
+   "en": "Unusual; Isi ben Yehuda's word for one who runs."
+  },
+  {
+   "he": "בין השמשות",
+   "translit": "bein hashmashot",
+   "en": "Twilight."
+  }
+ ],
+ "sugyot": [
+  {
+   "sugyaNumber": 1,
+   "id": "bavakamma-032a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 6
+   },
+   "lines": [
+    {
+     "vilnaLine": 1,
+     "sefariaRef": "Bava_Kamma.32a.1"
+    },
+    {
+     "vilnaLine": 2,
+     "sefariaRef": "Bava_Kamma.32a.2"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.32a.1",
+    "Bava_Kamma.32a.2"
+   ],
+   "display": {
+    "title": "A barrel and a beam: who stopped, and who said \"stop\"",
+    "whats": "The Mishnah goes on with a person carrying a barrel and a person carrying a beam. If the owner of the beam stopped, he is liable. If he told the owner of the barrel \"stop\", he is exempt. The Mishnah then gives the case in which the owner of the barrel was first and the owner of the beam was last: if the barrel was broken by the beam, the owner of the beam is liable. If the owner of the barrel stopped, the owner of the beam is exempt. If the owner of the barrel told him \"stop\", he is liable. The Mishnah adds that it is the same when one person comes with his lamp and another with his flax.",
+    "hint": "When the owner of the barrel stops and his barrel is broken by the beam, what difference does it make whether he said \"stop\"?"
+   },
+   "learning": {
+    "learnerQuestion": "When a barrel is broken by a beam, when does the owner of the beam have to pay?",
+    "coreTension": "The same breakage can leave the owner of the beam liable or exempt. The Mishnah asks who was first, who stopped, and whether he said \"stop\".",
+    "coreMove": "The Mishnah sets out the cases one by one. A stop without a word and a stop with the word \"stop\" have opposite results.",
+    "resolution": "The owner of the beam is liable if he stopped without telling the owner of the barrel to stop. When the owner of the barrel was first, the owner of the beam is liable, unless the owner of the barrel stopped without telling him to stop.",
+    "takeaway": {
+     "type": "legal_principle",
+     "text": "In these cases of a barrel and a beam, saying \"stop\" reverses the result of stopping: the owner of the beam who said it is exempt, and the owner of the beam who was told it is liable."
+    },
+    "ahaMoment": "The one word \"stop\" appears twice with opposite results for the owner of the beam. When he says it he is exempt, and when it is said to him he is liable.",
+    "learningBlocker": "After \"if the owner of the barrel stopped\" the Mishnah says \"exempt\" without saying who. It means the owner of the beam, since it is the barrel that breaks.",
+    "memoryAnchor": "Who stopped, and did he say \"stop\"?"
+   },
+   "argumentFlow": [
+    {
+     "id": "s01-step-01",
+     "type": "case",
+     "label": "The owner of the beam stopped",
+     "speaker": "Mishnah (continued from 31b)",
+     "text": "If the owner of the beam stopped, he is liable.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l01",
+       "vilnaLine": 1,
+       "note": "The owner of the beam stopped"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-02",
+     "type": "qualification",
+     "label": "He said \"stop\"",
+     "speaker": "Mishnah",
+     "text": "If he said to the owner of the barrel, \"Stop\", he is exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l01",
+       "vilnaLine": 2,
+       "note": "\"Stop\": exempt"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-03",
+     "type": "case",
+     "label": "The barrel is first",
+     "speaker": "Mishnah",
+     "text": "If the owner of the barrel was first and the owner of the beam was last, and the barrel was broken by the beam, the owner of the beam is liable.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l02",
+       "vilnaLine": 2,
+       "note": "The owner of the barrel was first"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l02",
+       "vilnaLine": 3,
+       "note": "Broken by the beam: liable"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-04",
+     "type": "qualification",
+     "label": "The owner of the barrel stopped",
+     "speaker": "Mishnah",
+     "text": "If the owner of the barrel stopped, the owner of the beam is exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l02",
+       "vilnaLine": 4,
+       "note": "The owner of the barrel stopped"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-05",
+     "type": "qualification",
+     "label": "The owner of the beam was told \"stop\"",
+     "speaker": "Mishnah",
+     "text": "If the owner of the barrel said to the owner of the beam, \"Stop\", the owner of the beam is liable.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l02",
+       "vilnaLine": 5,
+       "note": "\"Stop\": liable"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-06",
+     "type": "application",
+     "label": "A lamp and flax",
+     "speaker": "Mishnah",
+     "text": "It is the same when this one comes with his lamp and that one with his flax.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l02",
+       "vilnaLine": 5,
+       "note": "This one comes with his lamp"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l02",
+       "vilnaLine": 6,
+       "note": "With his flax"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [
+    "Background from the previous amud (31b): the Mishnah speaks of one person who comes with his barrel and another who comes with his beam. If the jug of the one was broken by the beam of the other, he is exempt, for each had permission to walk. If the owner of the beam was first and the owner of the barrel was last, and the barrel was broken by the beam, the owner of the beam is exempt."
+   ],
+   "misconceptions": [
+    {
+     "misconception": "Whenever the barrel is broken by a beam that came behind it, the owner of the beam pays.",
+     "correction": "The Mishnah says that if the owner of the barrel stopped, the owner of the beam is exempt. He is liable if he was told \"stop\"."
+    }
+   ],
+   "relatedSugyot": [
+    {
+     "daf": "32a",
+     "sugyaId": "bavakamma-032a-s03",
+     "reason": "The Gemara there quotes these cases and compares them with two cows in the public domain."
+    }
+   ],
+   "visualizableElements": [
+    {
+     "type": "contrast",
+     "item": "The owner of a beam who stops in silence, beside one who calls \"stop\" to the person with the barrel"
+    },
+    {
+     "type": "object",
+     "item": "A lamp carried by one person and flax carried by another"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "The owner of the barrel was first and he stopped, and his barrel was broken by the beam. When is the owner of the beam exempt, and when is he liable?",
+     "answer": "He is exempt if the owner of the barrel simply stopped, and liable if the owner of the barrel told him \"stop\".",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l02",
+       "vilnaLine": 4,
+       "note": "The owner of the barrel stopped"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l02",
+       "vilnaLine": 5,
+       "note": "\"Stop\": liable"
+      }
+     ]
+    },
+    {
+     "question": "The owner of the beam stopped. What did he have to say to the owner of the barrel in order to be exempt?",
+     "answer": "\"Stop\". If he stopped without saying it, he is liable.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l01",
+       "vilnaLine": 1,
+       "note": "He stopped: liable"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l01",
+       "vilnaLine": 2,
+       "note": "\"Stop\": exempt"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "The Mishnah: the owner of the beam is liable if he stopped, and exempt if he told the owner of the barrel to stop. When the owner of the barrel was first, the owner of the beam is liable; he is exempt if the owner of the barrel stopped, and liable if the owner of the barrel told him to stop.",
+   "difficulty": "intro",
+   "alternateAngles": [],
+   "topicTags": [
+    "barrel-and-beam",
+    "stopping-on-the-way",
+    "warning-to-stop",
+    "lamp-and-flax",
+    "damage-by-a-person"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 2,
+   "id": "bavakamma-032a-s02",
+   "lineRange": {
+    "startVilnaLine": 6,
+    "endVilnaLine": 18
+   },
+   "lines": [
+    {
+     "vilnaLine": 6,
+     "sefariaRef": "Bava_Kamma.32a.3"
+    },
+    {
+     "vilnaLine": 9,
+     "sefariaRef": "Bava_Kamma.32a.4"
+    },
+    {
+     "vilnaLine": 10,
+     "sefariaRef": "Bava_Kamma.32a.5"
+    },
+    {
+     "vilnaLine": 13,
+     "sefariaRef": "Bava_Kamma.32a.6"
+    },
+    {
+     "vilnaLine": 15,
+     "sefariaRef": "Bava_Kamma.32a.7"
+    },
+    {
+     "vilnaLine": 16,
+     "sefariaRef": "Bava_Kamma.32a.8"
+    },
+    {
+     "vilnaLine": 17,
+     "sefariaRef": "Bava_Kamma.32a.9"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.32a.3",
+    "Bava_Kamma.32a.4",
+    "Bava_Kamma.32a.5",
+    "Bava_Kamma.32a.6",
+    "Bava_Kamma.32a.7",
+    "Bava_Kamma.32a.8",
+    "Bava_Kamma.32a.9"
+   ],
+   "display": {
+    "title": "A husband who injures his wife during marital relations",
+    "whats": "Rabbah bar Natan asks Rav Huna about one who injures his wife during marital relations. Is he exempt, since he acts with permission, or should he have been careful? Rav Huna answers from a teaching: this one has permission to walk and that one has permission to walk. Rava argues the other way, with an a fortiori argument from the case of a forest, where each person enters his own domain, and yet one is like someone who entered another person's domain and is liable. The Gemara raises the teaching about permission to walk against this, and answers that there both are alike, while here the husband does an act. It then asks from a verse whether the wife is not also called one who does the act. It answers that both have pleasure, but he is the one who does an act.",
+    "hint": "If a person does something he has permission to do and someone is hurt, is the permission enough to exempt him?"
+   },
+   "learning": {
+    "learnerQuestion": "Is a husband liable for an injury he causes his wife during marital relations?",
+    "coreTension": "He acts with permission, and that is a reason to exempt him. But perhaps he should have been careful.",
+    "coreMove": "The Gemara separates two people who are alike in what they do from a case where one of them does the act and the other does not.",
+    "resolution": "Rav Huna answers from the teaching about two people who each had permission to walk. Rava argues that the husband is liable, and the Gemara answers the objections raised to his argument. It states no final ruling here.",
+    "takeaway": {
+     "type": "conceptual",
+     "text": "In the Gemara's answer, permission to walk does not settle the husband's case, because the two people walking are alike, while here he is the one who does the act."
+    },
+    "ahaMoment": "The verse calls both the man and the woman \"the souls that do\". The Gemara still separates them here: both have pleasure, and he is the one who does an act.",
+    "learningBlocker": "The Hebrew word reshut is used here in two senses. In the question and in Rav Huna's answer it means permission, and in Rava's argument it means a person's domain.",
+    "memoryAnchor": "Both have pleasure; he does the act."
+   },
+   "argumentFlow": [
+    {
+     "id": "s02-step-01",
+     "type": "question",
+     "label": "Exempt, or should he be careful?",
+     "speaker": "Rabbah bar Natan, to Rav Huna",
+     "text": "What is the law for one who injures his wife during marital relations? Since he acts with permission, is he exempt, or perhaps he should have been careful?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l06",
+       "vilnaLine": 7,
+       "note": "One who injures his wife"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l06",
+       "vilnaLine": 8,
+       "note": "He acts with permission"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l06",
+       "vilnaLine": 9,
+       "note": "He should have been careful"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-02",
+     "type": "answer",
+     "label": "Permission to walk",
+     "speaker": "Rav Huna",
+     "text": "You learned it: this one has permission to walk, and that one has permission to walk.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l09",
+       "vilnaLine": 9,
+       "note": "You learned it"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l09",
+       "vilnaLine": 10,
+       "note": "Permission to walk"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-03",
+     "type": "derivation",
+     "label": "A fortiori from a forest",
+     "speaker": "Rava",
+     "text": "In a forest, this one enters his own domain and that one enters his own domain, and yet he becomes like one who entered another person's domain, and he is liable. This one, who entered another person's domain, all the more so.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l10",
+       "vilnaLine": 11,
+       "note": "The forest"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l10",
+       "vilnaLine": 12,
+       "note": "Like one who entered another's domain"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l10",
+       "vilnaLine": 13,
+       "note": "All the more so"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-04",
+     "type": "objection",
+     "label": "But the teaching speaks of permission",
+     "speaker": "Gemara",
+     "text": "But it teaches that this one has permission to walk and that one has permission to walk.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l13",
+       "vilnaLine": 14,
+       "note": "Permission to walk"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-05",
+     "type": "distinction",
+     "label": "Both alike, or one who acts",
+     "speaker": "Gemara",
+     "text": "There, both of them are alike. Here, he does an act. Rashi explains \"alike\": both are equal in the breaking, since the owner of the barrel also helped to break it.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l15",
+       "vilnaLine": 15,
+       "note": "There both are alike"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l15",
+       "vilnaLine": 16,
+       "note": "He does an act"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-06",
+     "type": "objection",
+     "label": "\"The souls that do\"",
+     "speaker": "Gemara, citing a verse",
+     "text": "And does she not act? But it is written, \"And the souls that do shall be cut off from the midst of their people\". Rashi explains that these words imply both the man and the woman who commit adultery.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l16",
+       "vilnaLine": 16,
+       "note": "And does she not?"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l16",
+       "vilnaLine": 17,
+       "note": "\"The souls that do\""
+      }
+     ]
+    },
+    {
+     "id": "s02-step-07",
+     "type": "answer",
+     "label": "Pleasure and act",
+     "speaker": "Gemara",
+     "text": "Both of them have pleasure, but he is the one who does an act.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l17",
+       "vilnaLine": 17,
+       "note": "Both have pleasure"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l17",
+       "vilnaLine": 18,
+       "note": "He does it"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [
+    "An a fortiori argument (kal vachomer) reasons that if a rule holds in one case, it holds all the more in a case with a stronger reason for it."
+   ],
+   "misconceptions": [
+    {
+     "misconception": "The verse \"the souls that do\" shows that husband and wife are alike in this case, so he is exempt.",
+     "correction": "The Gemara rejects this. Both have pleasure, but he is the one who does an act."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "contrast",
+     "item": "Two people who each enter a forest as their own domain, beside one person who enters another person's domain"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "How does the Gemara explain that the teaching about permission to walk does not contradict Rava's argument?",
+     "answer": "There, both people are alike. Here, the husband is the one who does an act.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l15",
+       "vilnaLine": 15,
+       "note": "There both are alike"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l15",
+       "vilnaLine": 16,
+       "note": "He does an act"
+      }
+     ]
+    },
+    {
+     "question": "In Rava's argument, how does the husband's case differ from the case of the forest?",
+     "answer": "In the forest each person enters his own domain, while the husband enters another person's domain, so he is all the more liable.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l10",
+       "vilnaLine": 11,
+       "note": "The forest"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l10",
+       "vilnaLine": 13,
+       "note": "He entered another's domain"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "injury-to-a-wife",
+    "acting-with-permission",
+    "a-fortiori",
+    "rava",
+    "rav-huna",
+    "doing-an-act"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 3,
+   "id": "bavakamma-032a-s03",
+   "lineRange": {
+    "startVilnaLine": 18,
+    "endVilnaLine": 29
+   },
+   "lines": [
+    {
+     "vilnaLine": 18,
+     "sefariaRef": "Bava_Kamma.32a.10"
+    },
+    {
+     "vilnaLine": 20,
+     "sefariaRef": "Bava_Kamma.32a.11"
+    },
+    {
+     "vilnaLine": 22,
+     "sefariaRef": "Bava_Kamma.32a.12"
+    },
+    {
+     "vilnaLine": 24,
+     "sefariaRef": "Bava_Kamma.32a.13"
+    },
+    {
+     "vilnaLine": 25,
+     "sefariaRef": "Bava_Kamma.32a.14"
+    },
+    {
+     "vilnaLine": 27,
+     "sefariaRef": "Bava_Kamma.32a.15"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.32a.10",
+    "Bava_Kamma.32a.11",
+    "Bava_Kamma.32a.12",
+    "Bava_Kamma.32a.13",
+    "Bava_Kamma.32a.14",
+    "Bava_Kamma.32a.15"
+   ],
+   "display": {
+    "title": "Reish Lakish's two cows: does the Mishnah support him?",
+    "whats": "Reish Lakish speaks of two cows in the public domain, one lying down and one walking. If the walking cow kicked the one lying down, there is no liability; if the one lying down kicked the walking cow, there is. The Gemara suggests that the Mishnah supports him, since the owner of the beam who stopped is like the cow lying down, and he is liable. It rejects this: the Mishnah is even difficult for him, since in the Mishnah the damage happened by itself, without a kick. It answers that in the Mishnah the beam blocked the road like a carcass, while here the cow lay on one side and the other cow should have walked on the other side. The Gemara then looks for support in the latter clause, where the owner of the barrel stopped and the owner of the beam is exempt. It rejects this too: he was walking in his usual way, but the walking cow has no permission to kick the other.",
+    "hint": "Is a kick from a walking cow the same as a beam that breaks the barrel of someone who stopped in front of it?"
+   },
+   "learning": {
+    "learnerQuestion": "When one cow is lying in the public domain and another walks there, who is liable for a kick?",
+    "coreTension": "The two cows look like the two people in the Mishnah, one stopped and one walking. But the cows kicked, and the people did not.",
+    "coreMove": "The Gemara compares each clause of the Mishnah with one of Reish Lakish's two cases, and each time it finds a difference between them.",
+    "resolution": "Neither clause of the Mishnah turns out to support Reish Lakish. The difficulty raised against him from the first clause is answered.",
+    "takeaway": {
+     "type": "conceptual",
+     "text": "The Gemara separates a blocked road from a cow lying on one side, and walking in the usual way from kicking, so the Mishnah's cases do not support Reish Lakish's."
+    },
+    "ahaMoment": "The first clause was brought to help Reish Lakish, and the Gemara replies that it does not help him and is even difficult for him.",
+    "learningBlocker": "Reish Lakish says that the cow lying down is liable when it kicked. The Gemara infers from this that if the walking cow was hurt by itself, there is no liability, and the difficulty from the Mishnah rests on that inference.",
+    "memoryAnchor": "\"You have permission to walk over me. You have no permission to kick me.\""
+   },
+   "argumentFlow": [
+    {
+     "id": "s03-step-01",
+     "type": "case",
+     "label": "Two cows in the public domain",
+     "speaker": "Reish Lakish",
+     "text": "Two cows are in the public domain, one lying down and one walking. If the walking cow kicked the one lying down, it is exempt. If the one lying down kicked the walking cow, it is liable.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l18",
+       "vilnaLine": 18,
+       "note": "Two cows in the public domain"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l18",
+       "vilnaLine": 19,
+       "note": "The walking cow kicked: exempt"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l18",
+       "vilnaLine": 20,
+       "note": "The one lying down: liable"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-02",
+     "type": "proposal",
+     "label": "Support from the beam that stopped",
+     "speaker": "Gemara",
+     "text": "Let us say that the Mishnah supports him: if the owner of the beam stopped, he is liable. This is like a cow lying down against a walking one, and it teaches that he is liable. Rashi explains that the owner of the beam who stopped did something unusual, since it is not usual to rest in the public domain.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l20",
+       "vilnaLine": 20,
+       "note": "Let us say it supports him"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l20",
+       "vilnaLine": 21,
+       "note": "Like a cow lying down"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l20",
+       "vilnaLine": 22,
+       "note": "It teaches: liable"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-03",
+     "type": "objection",
+     "label": "It is even difficult for him",
+     "speaker": "Gemara",
+     "text": "Do you think so? Not only does it not support him, it is even difficult for him. The reason is that the cow kicked, but if the other was hurt by itself, there would be no liability. Yet in the Mishnah it happened by itself, and it teaches that he is liable.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l22",
+       "vilnaLine": 22,
+       "note": "Not only does it not support him"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l22",
+       "vilnaLine": 23,
+       "note": "If it was hurt by itself: exempt"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l22",
+       "vilnaLine": 24,
+       "note": "It teaches: liable"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-04",
+     "type": "answer",
+     "label": "The road was blocked",
+     "speaker": "Gemara",
+     "text": "The Mishnah speaks of a case where the beam blocked the road like a carcass. Here, the cow lay on one side, and the other cow should have walked on the other side. Rashi explains that the ends of the beam lay across the width of the road, so the owner of the barrel had no way to turn aside.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l24",
+       "vilnaLine": 24,
+       "note": "It blocked the road like a carcass"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l24",
+       "vilnaLine": 25,
+       "note": "Walk on the other side"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-05",
+     "type": "proposal",
+     "label": "Support from the latter clause",
+     "speaker": "Gemara",
+     "text": "Rather, the latter clause of the Mishnah supports Reish Lakish: if the owner of the barrel stopped, the owner of the beam is exempt. This is like a walking cow against one lying down, and it teaches that he is exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l25",
+       "vilnaLine": 25,
+       "note": "The latter clause supports him"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l25",
+       "vilnaLine": 27,
+       "note": "Like a walking cow; exempt"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-06",
+     "type": "rejection",
+     "label": "Walking is not kicking",
+     "speaker": "Gemara",
+     "text": "In the Mishnah he was walking in his usual way. Here, the cow lying down can say to the other: Granted that you have permission to walk over me, you have no permission to kick me. Rashi explains that a walking cow that kicked one lying down changed from its usual way, and one could say that it is liable.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l27",
+       "vilnaLine": 28,
+       "note": "He walks in his usual way"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l27",
+       "vilnaLine": 29,
+       "note": "No permission to kick me"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [
+    "bavakamma-032a-s01"
+   ],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "The Gemara ends by proving from the Mishnah that a walking cow that kicked one lying down is exempt.",
+     "correction": "It rejects that support. In the Mishnah the owner of the beam was walking in his usual way, but permission to walk is not permission to kick."
+    }
+   ],
+   "relatedSugyot": [
+    {
+     "daf": "32a",
+     "sugyaId": "bavakamma-032a-s01",
+     "reason": "It holds the clauses of the Mishnah that are compared here with the two cows."
+    }
+   ],
+   "visualizableElements": [
+    {
+     "type": "contrast",
+     "item": "A beam lying across the whole width of a road, beside a cow lying on one side with room to pass on the other"
+    },
+    {
+     "type": "scene",
+     "item": "A walking cow and a cow lying down in the public domain"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "Why is the owner of the beam liable in the Mishnah even though the barrel was broken by itself?",
+     "answer": "The beam blocked the road like a carcass. In Reish Lakish's case the cow lay on one side, and the other cow should have walked on the other side.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l24",
+       "vilnaLine": 24,
+       "note": "It blocked the road like a carcass"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l24",
+       "vilnaLine": 25,
+       "note": "Walk on the other side"
+      }
+     ]
+    },
+    {
+     "question": "Why does the exemption of the owner of the beam, when the owner of the barrel stopped, not support Reish Lakish about a walking cow that kicked?",
+     "answer": "The owner of the beam was walking in his usual way, while the walking cow has no permission to kick the one lying down.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l27",
+       "vilnaLine": 28,
+       "note": "He walks in his usual way"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l27",
+       "vilnaLine": 29,
+       "note": "No permission to kick me"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "reish-lakish",
+    "two-cows",
+    "public-domain",
+    "kicking",
+    "blocked-road",
+    "barrel-and-beam"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 4,
+   "id": "bavakamma-032a-s04",
+   "lineRange": {
+    "startVilnaLine": 29,
+    "endVilnaLine": 40
+   },
+   "lines": [
+    {
+     "vilnaLine": 29,
+     "sefariaRef": "Bava_Kamma.32a.16"
+    },
+    {
+     "vilnaLine": 30,
+     "sefariaRef": "Bava_Kamma.32a.17"
+    },
+    {
+     "vilnaLine": 32,
+     "sefariaRef": "Bava_Kamma.32a.18"
+    },
+    {
+     "vilnaLine": 34,
+     "sefariaRef": "Bava_Kamma.32a.19"
+    },
+    {
+     "vilnaLine": 35,
+     "sefariaRef": "Bava_Kamma.32a.20"
+    },
+    {
+     "vilnaLine": 38,
+     "sefariaRef": "Bava_Kamma.32a.21"
+    },
+    {
+     "vilnaLine": 39,
+     "sefariaRef": "Bava_Kamma.32a.22"
+    },
+    {
+     "vilnaLine": 40,
+     "sefariaRef": "Bava_Kamma.32a.23"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.32a.16",
+    "Bava_Kamma.32a.17",
+    "Bava_Kamma.32a.18",
+    "Bava_Kamma.32a.19",
+    "Bava_Kamma.32a.20",
+    "Bava_Kamma.32a.21",
+    "Bava_Kamma.32a.22",
+    "Bava_Kamma.32a.23"
+   ],
+   "display": {
+    "title": "Running in the public domain: the Mishnah and Isi ben Yehuda",
+    "whats": "The Mishnah speaks of two people in the public domain, one running and one walking, or both running. If they damaged one another, both are exempt. The Gemara says that this is not like Isi ben Yehuda, who holds one who runs liable, but concedes that he is exempt at twilight on the eve of Shabbat. Rabbi Yochanan says that the halacha is like Isi, and the Gemara asks how this fits his rule that the halacha is like an unattributed mishnah. It answers that the Mishnah speaks of twilight on the eve of Shabbat, and shows this from the extra case of two who run. In its reading, on a weekday one who runs while the other walks is liable, but two who both run are exempt. It then asks what permission there is to run at that time, and begins an answer in the name of Rabbi Chanina, which is cut off at the foot of the amud.",
+    "hint": "Is a person who runs in the public domain and causes damage treated like a person who walks there?"
+   },
+   "learning": {
+    "learnerQuestion": "Is one who runs in the public domain liable for the damage he causes?",
+    "coreTension": "Rabbi Yochanan says that the halacha is like an unattributed mishnah, and our Mishnah exempts one who runs. Yet he also says that the halacha is like Isi ben Yehuda, who holds him liable.",
+    "coreMove": "The Gemara asks why the Mishnah needs the case of two who run. It reads the Mishnah as two statements: one runs and one walks, exempt at twilight on the eve of Shabbat; both run, exempt even on a weekday.",
+    "resolution": "In the Gemara's reading of the Mishnah, when one runs and one walks, the exemption is for twilight on the eve of Shabbat, and on a weekday there is liability. When both run, they are exempt even on a weekday.",
+    "takeaway": {
+     "type": "legal_principle",
+     "text": "As the Gemara reads the Mishnah, one who runs while the other walks is liable on a weekday and exempt at twilight on the eve of Shabbat, and two who both run are exempt even on a weekday."
+    },
+    "ahaMoment": "A case that seems unnecessary, \"or both were running\", becomes the sign that the first case speaks of a particular time.",
+    "learningBlocker": "Two different statements of Rabbi Yochanan are set against each other here: that the halacha is like Isi ben Yehuda, and that the halacha is like an unattributed mishnah.",
+    "memoryAnchor": "One runs and one walks: ask what time it is. Both run: exempt even on a weekday."
+   },
+   "argumentFlow": [
+    {
+     "id": "s04-step-01",
+     "type": "ruling",
+     "label": "Both are exempt",
+     "speaker": "Mishnah",
+     "text": "Two people were going in the public domain, one running and one walking, or both of them running, and they damaged one another. Both are exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l29",
+       "vilnaLine": 29,
+       "note": "Two in the public domain"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l29",
+       "vilnaLine": 30,
+       "note": "Both are exempt"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-02",
+     "type": "dispute",
+     "label": "One who runs is liable",
+     "speaker": "Gemara, citing Isi ben Yehuda in a baraita",
+     "text": "The Mishnah is not like Isi ben Yehuda. Isi ben Yehuda says that one who runs is liable, because he acts in an unusual way.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l30",
+       "vilnaLine": 31,
+       "note": "Isi ben Yehuda: liable"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-03",
+     "type": "qualification",
+     "label": "The eve of Shabbat at twilight",
+     "speaker": "Baraita, about Isi",
+     "text": "Isi concedes that at twilight on the eve of Shabbat he is exempt, because he runs with permission.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l30",
+       "vilnaLine": 32,
+       "note": "Isi concedes"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-04",
+     "type": "ruling",
+     "label": "The halacha is like Isi",
+     "speaker": "Rabbi Yochanan",
+     "text": "The halacha is like Isi ben Yehuda.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l32",
+       "vilnaLine": 33,
+       "note": "The halacha is like Isi"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-05",
+     "type": "challenge",
+     "label": "Another rule of Rabbi Yochanan",
+     "speaker": "Gemara",
+     "text": "Did Rabbi Yochanan say this? But Rabbi Yochanan said that the halacha is like an unattributed mishnah, and we learned: one running and one walking, or both running, are exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l32",
+       "vilnaLine": 33,
+       "note": "Did Rabbi Yochanan say this?"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l32",
+       "vilnaLine": 34,
+       "note": "We learned: exempt"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-06",
+     "type": "answer",
+     "label": "The Mishnah speaks of a special time",
+     "speaker": "Gemara",
+     "text": "The Mishnah speaks of the eve of Shabbat at twilight.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l34",
+       "vilnaLine": 34,
+       "note": "The Mishnah: the eve of Shabbat"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l34",
+       "vilnaLine": 35,
+       "note": "At twilight"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-07",
+     "type": "inference",
+     "label": "Why add two who run?",
+     "speaker": "Gemara",
+     "text": "From what do we know this? From its teaching \"or both of them were running, exempt\". Why do I need this too? Now that one running and one walking is exempt, is it necessary to say it when both run? Rashi explains that in the first case the runner did something unusual and the walker did not, and still he is exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l35",
+       "vilnaLine": 35,
+       "note": "Why do I need this too?"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l35",
+       "vilnaLine": 36,
+       "note": "Is it necessary when both run?"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-08",
+     "type": "interpretation",
+     "label": "What the Mishnah says",
+     "speaker": "Gemara",
+     "text": "Rather, this is what it says: one running and one walking is exempt. When is this said? At twilight on the eve of Shabbat. But on a weekday, one running and one walking is liable. Both running, even on a weekday, are exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l35",
+       "vilnaLine": 37,
+       "note": "But on a weekday: liable"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l35",
+       "vilnaLine": 38,
+       "note": "Both running: exempt on a weekday"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-09",
+     "type": "question",
+     "label": "What permission is there?",
+     "speaker": "Gemara",
+     "text": "The Master said that Isi concedes that at twilight on the eve of Shabbat he is exempt, because he runs with permission. What permission is there on the eve of Shabbat?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l38",
+       "vilnaLine": 38,
+       "note": "The Master said"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l38",
+       "vilnaLine": 39,
+       "note": "What permission is there?"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-10",
+     "type": "answer",
+     "label": "A saying of Rabbi Chanina",
+     "speaker": "Gemara, citing Rabbi Chanina",
+     "text": "It is like Rabbi Chanina, for Rabbi Chanina said. His words are cut off here at the foot of the amud.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l39",
+       "vilnaLine": 39,
+       "note": "Like Rabbi Chanina"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [
+    "An unattributed mishnah is one that does not name the Sage who holds its opinion."
+   ],
+   "misconceptions": [
+    {
+     "misconception": "Since the halacha is like Isi ben Yehuda, two people who both run on a weekday are liable to each other.",
+     "correction": "In the Gemara's reading of the Mishnah, when both run they are exempt even on a weekday. The liability on a weekday is when one runs and the other walks."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "contrast",
+     "item": "One person running and one walking in the public domain, on a weekday and at twilight on the eve of Shabbat"
+    },
+    {
+     "type": "scene",
+     "item": "Two people both running in the public domain"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "On a weekday, how does the case of one running and one walking differ from the case where both run?",
+     "answer": "When one runs and one walks, there is liability on a weekday. When both run, they are exempt even on a weekday.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l35",
+       "vilnaLine": 37,
+       "note": "One running, one walking: liable"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l35",
+       "vilnaLine": 38,
+       "note": "Both running: exempt"
+      }
+     ]
+    },
+    {
+     "question": "What in the Mishnah's words leads the Gemara to say that it speaks of twilight on the eve of Shabbat?",
+     "answer": "The added case \"or both were running\", which would not be needed if one running and one walking were simply exempt.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l35",
+       "vilnaLine": 35,
+       "note": "Why do I need this too?"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-032a-l35",
+       "vilnaLine": 36,
+       "note": "Is it necessary when both run?"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "Rabbi Yochanan: the halacha is like Isi ben Yehuda, who says that one who runs is liable, and concedes that at twilight on the eve of Shabbat he is exempt.",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "running-in-the-public-domain",
+    "isi-ben-yehuda",
+    "rabbi-yochanan",
+    "unattributed-mishnah",
+    "eve-of-shabbat"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  }
+ ],
+ "rashiTranslations": [
+  {
+   "vilnaLine": 1,
+   "en": "\"Both of them are alike\" - both are equal in the breaking, for the owner of the barrel also helped",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l15"
+   ]
+  },
+  {
+   "vilnaLine": 2,
+   "en": "to break it. \"The souls that do\" - the adulterer and the adulteress are implied. \"Like a cow lying down",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l15",
+    "bavakamma-032a-l16",
+    "bavakamma-032a-l20"
+   ]
+  },
+  {
+   "vilnaLine": 3,
+   "en": "against a walking one\" - for the owner of the beam who stopped acted unusually, since it is not usual to rest in the public domain.",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l20"
+   ]
+  },
+  {
+   "vilnaLine": 4,
+   "en": "\"You wanted to support\" - that a cow lying down [that kicked] a walking one is liable. \"It is even difficult\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l22"
+   ]
+  },
+  {
+   "vilnaLine": 5,
+   "en": "the Mishnah [is difficult] for Reish Lakish, who said that when it kicked,",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l22"
+   ]
+  },
+  {
+   "vilnaLine": 6,
+   "en": "the cow lying down is liable. \"But if it was hurt by itself\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l22"
+   ]
+  },
+  {
+   "vilnaLine": 7,
+   "en": "a walking cow [hurt] by one lying down, [the one lying down] is exempt; and here it teaches",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l22"
+   ]
+  },
+  {
+   "vilnaLine": 8,
+   "en": "in the Mishnah that [when it happened] by itself he is liable. \"The Mishnah",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l22",
+    "bavakamma-032a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 9,
+   "en": "is where it blocked\" - the beam [blocked] the road like a carcass, for",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 10,
+   "en": "its ends were across the width of the road; therefore, even",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 11,
+   "en": "by itself, he is liable, for the owner of the barrel has no way",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 12,
+   "en": "to turn aside. \"To walk on the other side\" - therefore",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 13,
+   "en": "the reason is that it kicked, but by itself it is exempt.",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 14,
+   "en": "\"The Mishnah\" - where the owner of the beam is walking in",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 15,
+   "en": "his usual way, and there is nothing unusual here; therefore he is exempt.",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 16,
+   "en": "But a walking cow that kicked one lying down has changed",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 17,
+   "en": "its way, and I could tell you that it is liable. \"Both of them",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l27",
+    "bavakamma-032a-l29"
+   ]
+  },
+  {
+   "vilnaLine": 18,
+   "en": "are exempt\" - as is explained in the Gemara. \"Because",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l29",
+    "bavakamma-032a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 19,
+   "en": "he runs [with permission]\" - it is explained below. \"Why",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l30",
+    "bavakamma-032a-l35"
+   ]
+  },
+  {
+   "vilnaLine": 20,
+   "en": "do I need this too? [Now] one running and one",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l35"
+   ]
+  },
+  {
+   "vilnaLine": 21,
+   "en": "walking\" - where the one who runs did something unusual and the one who walks did not",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l35"
+   ]
+  },
+  {
+   "vilnaLine": 22,
+   "en": "do anything unusual, he is exempt; is it necessary [to say it when] both are running?",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l35"
+   ]
+  },
+  {
+   "vilnaLine": 23,
+   "en": "\"Come\"",
+   "linkedGemaraLineIds": [
+    "bavakamma-032a-l40"
+   ]
+  }
+ ]
+}

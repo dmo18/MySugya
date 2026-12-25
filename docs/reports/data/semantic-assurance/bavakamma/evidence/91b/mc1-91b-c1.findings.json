@@ -1,0 +1,327 @@
+{
+ "reviewId": "mc1-91b-c1",
+ "daf": "91b",
+ "pageReading": "Lines 1-5: the Mishnah quoted from 91a says one who injures himself is not permitted yet exempt; the Gemara explains: no need to speak of humiliation, which a person may do to himself, but even for injury, which he may not, others are liable. 5-9: objection from a baraita on an oath to harm oneself (harm is optional like doing good). 9-10: Shmuel: it means an oath to fast. 10-12: then harm to others would be making them fast; possible, by shutting them in a room. 12-14: but a baraita defines harm to others as a blow. 14-16: so it is a dispute of tannaim. 16-21: who forbids? Rabbi Elazar on \"your blood of your souls\"; perhaps killing is different. 21-27: a baraita on tearing garments, Rabbi Elazar on do not destroy, all the more so the body; perhaps garments are different, as with Rabbi Yochanan and Rav Chisda. 27-31: Rabbi Elazar HaKappar on the nazir; not rejected here. 31-34: Mishnah on saplings; Rabbah bar bar Chana's baraita before Rav; Rav limits it to an ox and tree that stand to be destroyed. 34-37: the owner claims the lost mitzvah; baraita on covering the blood, Rabban Gamliel and ten gold coins. 37-38: Rav forbids cutting a palm bearing a kav; objection from a quarter for an olive tree; olives are important. 38-39: Rabbi Chanina on his son Shivchat and the fig tree. 39-40: Ravina permits if worth more. 40-42: a baraita supports, both kinds of tree are included, the barren tree comes first. 43: catchword, a new point is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since a person is forbidden to humiliate himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "דאדם רשאי לבייש את עצמו"
+   },
+   "problem": "The Gemara says a person IS permitted to humiliate himself; the step says forbidden, which reverses the argument and contradicts the topic overview.",
+   "fix": "since a person is permitted to humiliate himself"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר שמואל באשב בתענית"
+   },
+   "problem": "The answer about an oath to fast is given by Shmuel by name, not by the anonymous Gemara.",
+   "fix": "Shmuel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "tries four teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אלא האי תנא הוא דתניא"
+   },
+   "problem": "The Gemara proposes three teachings: line 18 (your blood of your souls), line 21 (tearing garments) and line 27 (the nazir). The same field goes on to list only first, second and third.",
+   "fix": "tries three teachings"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "זה מעלה ארוכה וזה אינו מעלה ארוכה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling. The Hebrew only gives Rav Chisda's words.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah and Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "דתניא מקרעין על המת"
+   },
+   "problem": "The teaching is introduced with the word for a baraita, not as a Mishnah.",
+   "fix": "Gemara, citing a baraita and Rabbi Elazar"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "תתרגם מתניתך בשור העומד להריגה"
+   },
+   "problem": "The page never says that the halacha follows this. Rav is only explaining which case the baraita speaks of.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina says that his son Shivchat died only because he cut down a fig tree before its time. Rabbi Chanina adds that if the tree is worth more money, it is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "א\"ר חנינא לא שכיב שיבחת ברי"
+   },
+   "problem": "The two sages are exchanged. Rabbi Chanina speaks of his son Shivchat, and Ravina permits when the tree is worth more. The page summary has Ravina correctly, so the screen also contradicts itself.",
+   "fix": "Rabbi Chanina says that his son Shivchat died only because he cut down a fig tree before its time. Ravina adds that if the tree is worth more money, it is permitted"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina links his son's death to a fig tree that was cut down. Yet Rabbi Chanina permits it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר רבינא ואם היה מעולה בדמים מותר"
+   },
+   "problem": "Same exchange of names: the son is Rabbi Chanina's and the permission is Ravina's.",
+   "fix": "Rabbi Chanina links his son's death to a fig tree that was cut down. Yet Ravina permits it"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chanina permits when the tree is worth more",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר רבינא ואם היה מעולה בדמים מותר"
+   },
+   "problem": "The permission is Ravina's, not Rabbi Chanina's.",
+   "fix": "Ravina permits when the tree is worth more"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "א\"ר חנינא לא שכיב שיבחת ברי"
+   },
+   "problem": "Rabbi Chanina says this about his own son. The step's own source note reads \"Rabbi Chanina said\".",
+   "fix": "Rabbi Chanina"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר רבינא ואם היה מעולה בדמים מותר"
+   },
+   "problem": "Ravina says this, not Rabbi Chanina.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English reversed, P7",
+   "quote": "they do not become obligated through this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לא מפטרי בהכי"
+   },
+   "problem": "Rashi says the others are not EXEMPTED by this, meaning they are still liable. The English says the opposite.",
+   "fix": "they do not become exempt through this"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English reversed, P7",
+   "quote": "which he is permitted to do",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דאין רשאי בה"
+   },
+   "problem": "Rashi says a person is NOT permitted to do a real injury to himself.",
+   "fix": "which he is not permitted to do"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line, P7",
+   "quote": "for it should have written just \"only that which is not food\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "התם יכול נשבע להרע לאחרים ולא"
+   },
+   "problem": "The English belongs to Rashi line 27 (the extra phrase in the verse on trees). This line quotes the baraita on an oath to harm others.",
+   "fix": "there: one might have thought that one who swears to do harm to others and did not"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line, P7",
+   "quote": "there: one might have thought that one who swears to do harm to others and did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "למכתב רק אשר לא הוא מאכל"
+   },
+   "problem": "The English belongs to Rashi line 8 (oath to harm others). This line says why the phrase in the verse on trees is extra.",
+   "fix": "for it should have written just \"only that which is not food\"."
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-091b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, speaker not named in the Hebrew",
+   "quote": "which indicates that it is permitted to cut down only a barren tree? The Gemara answers:",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-091b-l41",
+    "quote": "להקדים סרק למאכל"
+   },
+   "problem": "The English gives this question and answer to the Gemara. The Hebrew names no speaker, and the exchange stands between two parts of the baraita (it runs on with \"one might have thought\" at the foot of the amud), which is how the write-up labels it.",
+   "fix": "Give the question and answer to the baraita.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 591,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed page: no scan in the packet.",
+  "The Shevuot 27a and Mishnah Sheviit 4:10 texts themselves, which are cited but not in the packet."
+ ]
+}

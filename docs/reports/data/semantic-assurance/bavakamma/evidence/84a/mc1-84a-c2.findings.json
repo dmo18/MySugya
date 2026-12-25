@@ -1,0 +1,213 @@
+{
+ "reviewId": "mc1-84a-c2",
+ "daf": "84a",
+ "pageReading": "Lines 1-6: end of the Gemara's answer begun on 83b: a small person who kills a large one or the reverse is killed because he took a life, so too sight is taken (rejecting the previous derivation). Lines 6-12: a baraita, Rabbi Shimon ben Yochai: eye for eye is money, from a blind, maimed or lame offender; the Gemara objects that where impossible he is exempt, supported from a tereifah who killed a whole person. Lines 13-17: school of Rabbi Yishmael, from 'so shall be given to him'; challenge from 'as he gives a blemish', answered as an extra verse. Lines 17-21: school of Rabbi Chiyya, from 'a hand for a hand'; same challenge and answer for 'a foot for a foot'. Lines 22-27: Abaye, from the school of Chizkiyah (not eye and life for eye); objection: estimate him, with the mishna of lashes (exempt). Lines 27-31: Rav Zevid for Rabbah, wound for wound, pain; objection: a delicate person, pay the difference. Lines 31-35: Rav Pappa for Rava, healing; objection: quick and slow healing. Lines 35-39: Rav Ashi from tachat of the ox; challenge from tachat of a life; damages from damages against person from person; Rav Ashi: from 'for he afflicted her'. Lines 39-41: baraita, Rabbi Eliezer: actual; Rabbah: not appraised as a slave; Abaye objects; Rav Ashi: appraise the damager. Lines 41-45: donkey and child, Rav Pappa bar Shmuel, Rava, Abaye; the father refuses and will appease from his own. Lines 45-47: ox chewed a child's hand; Rava: appraise as a slave; challenged from his own rule; answer: if he seizes. Lines 47-49: Rava's list of what is collected in Babylonia; the Gemara asks the difference (elohim required), cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "is estimated in place of the eye of the injured person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "בולא כלום והוי משפט שוה"
+   },
+   "problem": "The English of Rashi lines 3 and 25 is exchanged: line 3 (we exempt him with nothing at all) shows line 25's text, and line 25 (is estimated in place of the injured person's eye) shows line 3's.",
+   "fix": "Line 3: \"And we exempt him\" - with nothing at all, and it is an equal law: either to take an actual limb or. Line 25: is estimated in place of the eye of the injured person. \"And a donkey"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "to liable completely",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לפטור לגמרי"
+   },
+   "problem": "The Hebrew says to exempt him completely; the English says liable, the opposite (and is broken English).",
+   "fix": "to exempt completely. \"What do we do to him\" - for he is a dead man, and it is"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it is collected in Babylonia, and the reason is explained",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אין גובין אותו בבבל"
+   },
+   "problem": "Rashi quotes that it is not collected in Babylonia; the English drops the negative.",
+   "fix": "it is not collected in Babylonia, and the reason is explained"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Pappa learns from a teaching of the school of Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אביי אומר אתיא מדתני דבי חזקיה"
+   },
+   "problem": "Abaye and Rav Pappa are exchanged through the topic. Abaye brings the school of Chizkiyah derivation (line 22) and Rav Pappa, in the name of Rava, brings the healing derivation (line 31). The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Abaye learns from the school of Chizkiyah; Rav Pappa, in the name of Rava, learns about healing. Correct the speakers and the misconception accordingly."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he died under his hand, he is liable?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ומת תחת ידו פטור"
+   },
+   "problem": "The mishna says he is exempt, not liable.",
+   "fix": "Did we not learn about lashes: if they estimated him and he died under his hand, he is exempt?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "describes how the Mishnah could fit even if an actual eye were taken",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ומאי קושיא דלמא"
+   },
+   "problem": "The objections show how the Torah's verses could fit with an actual eye; no Mishnah is being reconciled here.",
+   "fix": "describes how the verse could fit even if an actual eye were taken."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "נפקא מינה למתבי ליה"
+   },
+   "problem": "Nothing on the page says this became accepted practice; it is only the Gemara's objection, and it even suggests the opposite of the accepted money ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, Rabbi Shimon ben Yochai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אלא היכא דאפשר אפשר"
+   },
+   "problem": "The line 'Rather, where it is possible it is possible ... we exempt him' is the Gemara concluding its own objection against Rabbi Shimon ben Yochai, not the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "these three schools",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "דבי רבי חייא תנא"
+   },
+   "problem": "The topic has two schools (Rabbi Yishmael at line 13 and Rabbi Chiyya at line 17) with two parallel answers, not three.",
+   "fix": "these two schools / The two schools use different verses / The two answers have the same form"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "רבא לטעמיה דאמר רבא"
+   },
+   "problem": "The page only reports Rava's own view and then questions it; nowhere does it state that the halacha follows it.",
+   "fix": "Rava's ruling: damage to an ox by an ox or by a person is collected in Babylonia, and damage to a person by a person or by an ox is not."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 763,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Verse citations checked from memory of the Torah text, not against a source file.",
+  "Rashi Hebrew not compared with a printed Vilna page."
+ ]
+}

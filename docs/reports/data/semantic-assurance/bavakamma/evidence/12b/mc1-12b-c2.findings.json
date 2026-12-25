@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-12b-c2",
+ "daf": "12b",
+ "pageReading": "Lines 1-5: continuing 12a, the Gemara says we maintain piling up is not needed, so movable property that moves differs from that which does not, and likewise land that moves (a slave) differs from land that does not; there the block of earth is one. Lines 6-17: Mishnah words about property without misuse; inferred that it is consecrated; R. Yochanan: offerings of lesser sanctity, per R. Yosei HaGelili (owners' property), baraita on Lev 5:21; objection from the mishna on betrothing with a portion; answered that he spoke of living animals, after slaughter it is from the table of the Most High. Lines 17-28: did he say so of living ones? mishna on selling a firstborn; R. Nachman in the name of Rabbah bar Avuh: only now, not when the Temple stands; Rava objects from the baraita; Ravina: firstborn outside the Land, per R. Shimon. Line 28: a new challenge 'and if it is so' cut off; line 29 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Yochanan HaGelili",
+   "problem": "The two names are exchanged throughout the topic. Rabbi Yochanan is the one who answers, and the tanna who calls offerings of lesser sanctity the owners' property is Rabbi Yosei HaGelili. The text says 'Rabbi Yosei' answers and 'Rabbi Yochanan HaGelili' holds the view.",
+   "fix": "Rabbi Yochanan answers; the view is that of Rabbi Yosei HaGelili, in every field listed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "א\"ר יוחנן בקדשים קלים ואליבא דר' יוסי הגלילי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's words",
+   "problem": "The quoted words are the Mishnah's words (ending with וכו'), not a baraita's. The speaker field of the same step says Mishnah.",
+   "fix": "The Mishnah's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "נכסים שאין בהן מעילה וכו'"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei HaGelili, in a baraita",
+   "problem": "This inference from the Mishnah's words is made by the anonymous Gemara. No baraita and no sage is named on this step.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מעילה הוא דלית בהו הא מקדש קדשי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twelve fields in twelve countries",
+   "problem": "Shmuel speaks of ten fields in ten countries, not twelve.",
+   "fix": "ten fields in ten countries",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "מכר לו עשר שדות בעשר מדינות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "Nothing on the page states a rule about treating doubts stringently. The amud ends in the middle of a challenge.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ואם איתא דכי א\"ר יוסי הגלילי ממונו הוא מחיים"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no ruling. The discussion is cut off, and the field presents an open question as a halachic conclusion.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ואם איתא דכי א\"ר יוסי הגלילי ממונו הוא מחיים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt/liable)",
+   "quote": "the verse makes the person exempt to a guilt offering",
+   "problem": "Rashi says the verse makes him liable to a guilt offering, not exempt.",
+   "fix": "the verse makes the person liable to a guilt offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "דמחייב ליה אשם"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "But if it does have misuse",
+   "problem": "The Hebrew says if it does not have misuse.",
+   "fix": "for damages. But if it has no misuse, even though",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "הא אי לית בהו מעילה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "[I] am exempt for damages",
+   "problem": "The Hebrew says I am liable for damages.",
+   "fix": "it is consecrated, [I] am liable for damages,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "קדשי [אני] חייב בנזקין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "in the breast and the thigh or the owners in the rest of the meat",
+   "problem": "This English belongs to Rashi line 29. Line 13 says that his ox damaged his fellow's peace offering ox, followed by the lemma 'property'.",
+   "fix": "his ox damaged his fellow's peace offering ox. \"They are the property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "שורו שור שלמים של חבירו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "his ox damaged his fellow's peace offering ox",
+   "problem": "This English belongs to Rashi line 13. Line 29 speaks of the breast and thigh and the owners in the rest of the meat.",
+   "fix": "in the breast and the thigh, or the owners in the rest of the meat,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "בחזה ושוק בין בעלים בשאר הבשר"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "in the time of the Temple, which does not stand",
+   "problem": "'which' reads as if the Temple does not stand; דלא קאי refers to the firstborn, which does not stand to be sacrificed.",
+   "fix": "in the time of the Temple, since it does not stand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "בזמן המקדש עסקינן דלא קאי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis",
+   "quote": "Did Rabbi Yosei HaGelili say \"his property\" about offerings of lesser sanctity that are alive?",
+   "problem": "What is left open at the foot is a challenge that builds on his having said it of living animals, rather than plainly the question whether he said so.",
+   "fix": "State that a further challenge, beginning 'and if it is so', is cut off.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ואם איתא דכי א\"ר יוסי הגלילי ממונו הוא מחיים"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The cross-reference Kiddushin 26a, Me'ilah 7b, Bava Metzia 56a, Temurah 21a and Ma'aser Sheni 1:2 were not checked against their sources."
+ ]
+}

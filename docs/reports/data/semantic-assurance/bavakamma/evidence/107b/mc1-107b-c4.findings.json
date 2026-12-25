@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-107b-c4",
+ "daf": "107b",
+ "pageReading": "Lines 1-3: end of Rami bar Chama's teaching (begun on 107a): the four guardians require partial denial and partial admission. 3-9: Rava gives the source for each: unpaid (\"this is it\"), paid (giving, giving), borrower (vav adds), renter (like paid or unpaid). 9-14: Rabbi Chiya bar Yosef: a claim of theft of a deposit is not liable unless he misappropriated it, from Exodus 22:7. 14-20: Rabbi Chiya bar Abba reports Rabbi Yochanan: about an animal at its trough; Rabbi Zeira asks specifically or even. 20-25: Chiya bar Abba cites a similar ruling (lost then stolen: exempt) and suggests acquisition by the first oath; Zeira: rather he discharged his duty to the owner. 25-29: Rabbi Avin report gives that reason. 29-33: Rav Sheshet: once he misappropriated it he is exempt. 33-41: Rav Nachman objects from the three oaths, likening to the possession oath. 41-45: Rav Sheshet likens to the negligence oath: exempt from double payment. 45-47: Rami bar Chama asks whether money or oath exempts from the fifth; a case (stolen then lost) is begun; line 48 catchword, left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "reach the other four?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואלו הן שומר חנם והשואל נושא שכר"
+   },
+   "problem": "There are four guardians in all, one of them the unpaid guardian, so the rule reaches three others, not four.",
+   "fix": "how does Rami bar Chama's rule reach the other three?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "ואלו הן שומר חנם והשואל נושא שכר"
+   },
+   "problem": "The list of the four guardians is part of Rami bar Chama's teaching; Rava begins only afterwards, with his question about its reason.",
+   "fix": "Rami bar Chama (continued from 107a)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר רבא מאי טעמא דרמי בר"
+   },
+   "problem": "The lines give Rava's sources for Rami bar Chama's teaching and state no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "learns this from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אם לא שלח ידו"
+   },
+   "problem": "The quoted words are a Torah verse (Exodus 22:7), not a Mishnah.",
+   "fix": "learns this from the verse \"if he did not lay his hand on his fellow's property\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "עדים פטור"
+   },
+   "problem": "A guardian who swore \"lost\" and then \"stolen\" is exempt, not obligated.",
+   "fix": "a guardian who swore \"lost\" and then \"stolen\" and is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "הואיל ויצא ידי בעלים בשבועה ראשונה"
+   },
+   "problem": "Nothing on the page states or derives a rule that a doubt is treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman: one who misappropriated the deposit is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמר רב ששת הטוען טענת גנב בפקדון"
+   },
+   "problem": "Rav Sheshet and Rav Nachman are exchanged throughout the topic: Rav Sheshet says he is exempt, Rav Nachman objects from the three oaths, and Rav Sheshet answers. It also contradicts the related-topic note of topic 2 and the shown English.",
+   "fix": "Swap the two names throughout: Rav Sheshet states the ruling and answers with the negligence comparison; Rav Nachman objects with the possession comparison."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "that he did lay his hand on it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "שלא שלח בה"
+   },
+   "problem": "Rashi says they taught it where he did not lay his hand on it.",
+   "fix": "\"About one standing at its trough\" - that he did not lay his hand on it,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged lines)",
+   "quote": "before the oath. \"This is what it says: if he did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "בשבועה ראשונה שמבית דין ראשון"
+   },
+   "problem": "The English of Rashi lines 38 and 43 is exchanged, so neither translates its own Hebrew.",
+   "fix": "rashi[38]: with the first oath\", for from the first court ; rashi[43]: his hand on it\" - before the oath. \"This is what it says: if he did not"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "הא שלח יד פטור"
+   },
+   "problem": "The Hebrew says that if he laid his hand on it he is exempt.",
+   "fix": "\"But if he laid his hand, he is exempt\" -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The shown English of line 45 calls the earlier source at 65b a baraita and describes its content; this packet does not show 65b.",
+  "Cross references to other dapim and tractates cited by Rashi (57b, 65b, 106a, Bava Metzia 41b) were not looked up."
+ ]
+}

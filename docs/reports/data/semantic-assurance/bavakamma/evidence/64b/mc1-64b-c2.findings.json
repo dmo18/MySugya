@@ -1,0 +1,205 @@
+{
+ "reviewId": "mc1-64b-c2",
+ "daf": "64b",
+ "pageReading": "L1-7: the Gemara grants the question, 'if it is indeed found' is needed because the last general term has 'alive' written in it. L7-11: two general terms are adjacent; Ravina, citing the West: put the specific term between them. L11-18: ox placed between includes non-animals, donkey includes a distinct item. L18-25: sheep is then unused, so ribbah umi'et veribbah as the school of Rabbi Yishmael (in the water two times); specific terms exclude land, slaves, documents; theft and alive are for Rav (restore principal). L25-33: view of one verse for a thief uses 'if it is indeed found' for Rava bar Ahilai's explanation of Rav (admits to a fine, then witnesses: exempt). L33-36: the other view learns self-incrimination from 'whom the judges convict'. L36-41: the first view uses that for one who admits; the second holds admitter liable once witnesses come. L41-44: why the specific terms? A repeated passage is for the new thing. L44-50: perhaps the thief pays only with an oath? Baraita: Rabbi Yaakov, without an oath; Abaye explains 'it was not so' by kal vachomer, so the written words teach even without an oath. L50-51: is 'if it is indeed found' for this? It is needed for a baraita on 'his hand', cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "במים במים ב' פעמים"
+   },
+   "problem": "The page has two general terms (שני כללות, line 7) and 'in the water' two times (line 20). The topic says three general terms, 'three words himmatze and timmatze' and 'three times' (also in Rashi's explanation, where the general terms are two).",
+   "fix": "Two general terms; 'the two words himmatze and timmatze'; 'in the water', 'in the water', two times."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Abaye says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "רבי יעקב אומר שנים ישלם שלא בשבועה"
+   },
+   "problem": "Abaye and Rabbi Yaakov are exchanged. Rabbi Yaakov says in the baraita that the thief pays double without an oath, and Abaye (line 46, אמר אביי) explains 'it was not so' with the kal vachomer.",
+   "fix": "Rabbi Yaakov states the baraita; Abaye explains 'it was not so' and gives the kal vachomer and the inference."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ואימא גנב עצמו בשבועה"
+   },
+   "problem": "The suggestion that the thief himself pays only with an oath is the unnamed Gemara's; no sage is named on it, and the step's own text says 'The Gemara states'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "afterwards witnesses came, is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "קסבר מודה בקנס ואח\"כ באו עדים חייב"
+   },
+   "problem": "The view that both verses are about the guardian holds that he is liable, not exempt; the step's own label says liable.",
+   "fix": "...holds that one who admits to a fine, and afterwards witnesses came, is liable."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "מאי לא כך היה אמר אביי"
+   },
+   "problem": "The page states no halachic ruling here; it explains a baraita and then raises a further question.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ומה טוען טענת גנב דבהיתירא אתא לידיה"
+   },
+   "problem": "Nothing on the page or in its Rashi speaks of doubt or of a general stringency rule; the kal vachomer is only about double payment.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 helper English exchanged between lines",
+   "quote": "he pays according to the time of the theft, for \"alive\" is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "בריבה ומיעט וריבה ואתרבי כל מילי"
+   },
+   "problem": "The English of Rashi 40 and Rashi 50 is exchanged: line 40 is about the amplification, restriction and amplification, and line 50 says he pays according to the time of the theft.",
+   "fix": "40: 'as an amplification, a restriction and an amplification, and everything is included,'; 50: 'he pays according to the time of the theft, for \"alive\" is written:'."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "אם המצא תמצא לפטור"
+   },
+   "problem": "Rashi says the verse is left over to exempt (לפטור); the English says 'to liable'.",
+   "fix": "is left over for him, to exempt"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "should pay the double payment until he swears falsely",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "לא ישלם כפל עד שישבע לשקר"
+   },
+   "problem": "Rashi says he should not pay the double payment until he swears falsely; the English dropped the 'not'.",
+   "fix": "should not pay the double payment until he swears falsely"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Printed letters against a scan of the Vilna page",
+  "Rashi's underlying verses beyond those quoted on the page were checked from memory only"
+ ]
+}

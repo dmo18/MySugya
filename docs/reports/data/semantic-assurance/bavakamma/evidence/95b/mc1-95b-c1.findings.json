@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-95b-c1",
+ "daf": "95b",
+ "pageReading": "Lines 1-3: continuing a teaching from 95a, the buyer of a stolen improved field collects principal from liened property and gain from free property, because the owner took land and gain. 3-6: is this not an unlearned buyer, so that Rabbi Meir penalizes even an unintentional act? 6-7: no, a scholar who knew. 7-13: the dyer who used the wrong color gives, for Rabbi Meir, the value of the wool and not the gain, so an intentional act is penalized and an unintentional one is not (Rashi: the dyer is unintentional, since many do not know it is forbidden to change). 13-15: Rabbi Yehuda, it returns as it is; Rabbi Shimon, viewed as appraised in money; what is between them? 15-17: Rav Zevid, gain still on the stolen thing: Rabbi Yehuda gives it to the one robbed, Rabbi Shimon to the robber. 17-22: Rav Pappa, all give it to the robber; Rabbi Yehuda all of it, Rabbi Shimon a half, third or quarter. 22-29: the mishna's \"gave birth\" implies that before birth it returns as it is; fits Rav Zevid's Rabbi Yehuda, but no one for Rav Pappa. 29-32: Rav Pappa: same law before birth, the wording follows the first clause. 32-34: a baraita supports Rav Pappa. 34-38: Rav Ashi reports a question at Rav Kahana's: for Rabbi Shimon, is the robber paid in money or from the meat? 38-41: resolved from Shmuel's three who are paid gain in money: firstborn to regular son, creditor to buyer, creditor to orphans. 42-44: Ravina to Rav Ashi: but Shmuel said a creditor collects the gain. 44-46: Rav Ashi: gain that reaches the shoulders versus gain that does not. 46-48: Ravina: Shmuel collects daily even gain that reaches the shoulders. 48-49: Rav Ashi: not difficult; the answer is cut off, and the last word is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "many people do not know that it is permitted to change from what the owner said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דלא ידעי דאסור לשנות בדבור"
+   },
+   "problem": "Rashi says that many people do not know that it is forbidden to change from the owner's word. The text says permitted, the opposite.",
+   "fix": "many people do not know that it is forbidden to change from what the owner said"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Zevid says that it is viewed as if it had been appraised in money",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ר\"ש אומר רואין אותה כאילו היא שומא אצלו בכסף"
+   },
+   "problem": "Rabbi Shimon and Rav Zevid are exchanged through the whole topic. The disputant of Rabbi Yehuda, who says it is viewed as appraised, is Rabbi Shimon.",
+   "fix": "Name Rabbi Shimon as Rabbi Yehuda's disputant, and Rav Zevid as the amora who explains the dispute, in every listed field"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר רב זביד בשבח שעל גבי גזילה קמיפלגי"
+   },
+   "problem": "The explanation that they disagree about gain still on the stolen thing is said by Rav Zevid, not by Rabbi Shimon.",
+   "fix": "Rav Zevid"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ופשטנא מהא דאמר רב נחמן אמר שמואל"
+   },
+   "problem": "Nothing on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "שלשה שמין להן השבח ומעלין אותן בדמים"
+   },
+   "problem": "The page states no halachic ruling. It only cites Shmuel's list to resolve a question, and the topic itself says that the lines do not spell out which answer follows.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that gain that reaches the shoulders is, for example, grain that has grown as much as it needs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "כגון תבואה שגדלה כל צרכה נותנה ללוקח או דמיה"
+   },
+   "problem": "The example of grain, and that it or its value is given to the buyer, are Rashi's words. The Gemara gives no definition.",
+   "fix": "Rashi explains that gain that reaches the shoulders is, for example, grain that has grown as much as it needs"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds of gain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "כאן בשבח המגיע לכתפים וכאן בשבח שאין מגיע לכתפים"
+   },
+   "problem": "Rav Ashi separates two kinds of gain, not three: gain that reaches the shoulders and gain that does not.",
+   "fix": "two kinds of gain"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Shmuel's three statements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     44
+    ],
+    "quote": "מי אמר שמואל בעל חוב ללוקח יהיב ליה שבח והאמר שמואל בעל חוב גובה את השבח"
+   },
+   "problem": "Two statements of Shmuel are set against each other, not three.",
+   "fix": "Shmuel's two statements"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "שבח המגיע לכתפים אמר ליה לא קשיא"
+   },
+   "problem": "Ravina raised the objection from the daily cases. The reply \"it is not difficult\" is Rav Ashi's, as the topic's own summary and resolution say.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "And he agrees with Rabbi Meir",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ופליגא אדר' מאיר דאמר"
+   },
+   "problem": "ופליגא means that Rabbi Yehuda's view disagrees with Rabbi Meir's. The English says that he agrees.",
+   "fix": "that he robbed from him. And this disagrees with Rabbi Meir, who says:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "that he does pay for the fleeces and the calves as they are now",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "דלא משלם גיזות וולדות כדהשתא"
+   },
+   "problem": "The Hebrew says that he does not pay for the fleeces and calves as they are now, but the value of a cow about to give birth. The negative was dropped.",
+   "fix": "that he does not pay for the fleeces and the calves as they are now,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he wishes. \"He collects the gain\" - and returns nothing to the buyer.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "לנכסי יתומים בשביל חוב אביהן"
+   },
+   "problem": "This is the English of Rashi line 63. Line 60 says: to the property of orphans for their father's debt.",
+   "fix": "from the property of orphans for their father's debt"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "from the property of orphans for their father's debt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "גובה את השבח. ואינו מחזיר ללוקח כלום"
+   },
+   "problem": "This is the English of Rashi line 60. Line 63 finishes \"if he wishes\", then explains \"He collects the gain\": and returns nothing to the buyer.",
+   "fix": "he wishes. \"He collects the gain\" - and returns nothing to the buyer. \"That reaches"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 462,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The mishna references 93b and 100b in the shown English, which are not in the packet, were checked only from general knowledge."
+ ]
+}

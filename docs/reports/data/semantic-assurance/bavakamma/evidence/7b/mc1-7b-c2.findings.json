@@ -1,0 +1,296 @@
+{
+ "reviewId": "mc1-7b-c2",
+ "daf": "7b",
+ "pageReading": "Lines 1-9: end of the Master's question (not even a little should he be fed) and answer: land is dear in Nisan, cheap in Tishrei; this man needs money and sells now; land falls by up to half. Applied (Abaye) to damages: due is best land; if the injured asks for more middle land, take your due at today's price or other land at the later price. Lines 9-12: Rav Acha bar Yaakov objects that this weakens the injured; lines 13-17: compare to a creditor instead. Lines 17-20: Rav Acha son of Rav Ika objects (door locked to borrowers); lines 21-26: compare to a ketubah. Lines 26-30: still difficult; Rava: give the best of whatever he gives; objection from 'his field'; Rav Pappa and Rav Huna: all things are best since sellable elsewhere, except land. Lines 30-35: Rav Shmuel bar Abba asks Rabbi Abba whether land is valued by his own or the world's (per Rabbi Akiva); answer: his field. Lines 35-39: objection from a baraita on one, three and two kinds of land; line 40 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that his lands are worth two hundred zuz.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אפילו פורתא נמי לא ליספו ליה"
+   },
+   "problem": "The Gemara does not say this; only Rashi (entry 1) says the lands are worth two hundred.",
+   "fix": "Rashi explains that his lands are worth two hundred zuz."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Master",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "והכא נמי גבי נזקין"
+   },
+   "problem": "The Master's statement covers only the landowner case; the exchange about middle land is part of Abaye's application to damages.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "כיוקרא דלקמיה"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רב אחא בר יעקב"
+   },
+   "problem": "The first objection and the creditor comparison are by Rav Acha bar Yaakov, not Rav Ika.",
+   "fix": "Rav Acha bar Yaakov"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha son of Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מתקיף לה רב אחא בריה"
+   },
+   "problem": "The second objector, who compares it to a ketubah, is Rav Acha son of Rav Ika (lines 17-18 and 21), not a son of Rav Acha bar Yaakov.",
+   "fix": "Rav Acha son of Rav Ika"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "כל מילי מיטב הוא"
+   },
+   "problem": "The page gives the explanation of Rav Pappa and Rav Huna but states no halachic ruling in these words.",
+   "fix": "Leave finalRuling empty, or name it as their explanation without saying the halacha follows it."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "or three kinds, or three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "עידית ובינונית נזקין בעידית"
+   },
+   "problem": "The baraita's cases are one kind, three kinds, or two kinds of land.",
+   "fix": "or three kinds, or two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "למעוטי דניזק או דלמא למעוטי"
+   },
+   "problem": "The dilemma has two sides, not three.",
+   "fix": "The two sides",
+   "doubt": false
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "איתיביה אין לו אלא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English contradicts the line",
+   "quote": "and since this poor land is worth as much as the best land of the one who was harmed, he gives him from poor land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "בה שקיל לה כיוקרא דלקמיה"
+   },
+   "problem": "This English belongs to another line; the Hebrew says he is pleased with it and takes it at the later price.",
+   "fix": "with it, he takes it at the later, expensive price, for it is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English contradicts the line",
+   "quote": "with it, he takes it at the later, expensive price, for it is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "וכיון דשויא הך זיבורית כעידית דניזק"
+   },
+   "problem": "This English belongs to another line; the Hebrew speaks of this poor land being worth the injured party's best land.",
+   "fix": "and since this poor land is worth as much as the best land of the one who was harmed, he gives him from poor land: \"To leave out that of the one who was harmed\" - that we do not go by the best of the one who was harmed. And even though this poor land of the one who did damage"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "and he was careless in any way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "ולא פשע מידי"
+   },
+   "problem": "The Hebrew says he was not careless at all.",
+   "fix": "and he was not careless in any way"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "For if it is sold here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דאי לא מיזדבן הכא"
+   },
+   "problem": "The Hebrew says if it is not sold here.",
+   "fix": "For if it is not sold here"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong sense across two lines",
+   "quote": "[if] you take middle land, take it at the later, expensive price",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "שקלת בינונית שקול כיוקרא דלקמיה"
+   },
+   "problem": "Joined to the end of entry 54 (ואי לא / שקלת בינונית) it means 'and if you do not take middle land, take at the later price'. The English says that one who takes middle land, the creditor's due, pays the later price.",
+   "fix": "[and if you do not] take middle land, take at the later, expensive price"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Whether the printed letters match a Vilna scan",
+  "Rashi references to Gittin 48b and 49b were not looked up"
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-5b-c2",
+ "daf": "5b",
+ "pageReading": "Lines 1-2: continuing Rav Mesharshiya in Rava's name from 5a: let the Torah write two categories and learn the other from them; then the tanna says one is not learned from two. Lines 2-5: Rava says that with the pit among them all are learned by the common factor, except the horn, since one can object that the others are mu'ad from the start. Lines 5-7: for the one who says the horn is stronger because it intends to damage, even the horn is learned. Lines 7-8: then why did the Torah write them: for their laws. Lines 8-9: horn, to distinguish tam from mu'ad. Lines 9-10: tooth and foot, to exempt in the public domain. Lines 10-12: pit, to exempt vessels; for Rabbi Yehuda, who makes one liable for vessels, to exempt a person. Line 12: person, to make him liable for four things. Line 13: fire, to exempt what is hidden. Lines 13-14: for Rabbi Yehuda, who makes one liable for hidden things, what does fire include? Line 15 is the catchword; the answer is not on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אפילו קרן נמי אתיא"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of doubt or of treating a doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אפילו קרן נמי אתיא"
+   },
+   "problem": "The page records no later practice or acceptance of this derivation; the horn is left as two views.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אפילו קרן נמי אתיא"
+   },
+   "problem": "The sugya is analytical and states no ruling; the horn is left as two views, yet a halacha is declared.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רבא וכולהו כי שדית בור"
+   },
+   "problem": "The statement about putting the pit among them is Rava's (אמר רבא), not the anonymous Gemara's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "P5: inference put in the mouth of the Gemara; wrong layer",
+   "quote": "The Gemara states how: an objection to one category is answered by the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "בינייהו אתיא כולהו במה הצד"
+   },
+   "problem": "The Gemara says only that all are learned through what they share; the working of objection and answer is spelled out by Rashi, not stated by the Gemara.",
+   "fix": "Rashi explains how: an objection to one category is answered by the other, and what the two have in common teaches the rest.",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for him those three categories need another reason",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ולרבי יהודה דמחייב על נזקי טמון באש"
+   },
+   "problem": "Rabbi Yehuda's two liabilities concern two categories, pit and fire, not three.",
+   "fix": "so for him those two categories need another reason"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "To liable them in the public domain.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שן ורגל לפוטרן ברשות"
+   },
+   "problem": "The Gemara says tooth and foot were written to exempt them in the public domain, not to make them liable.",
+   "fix": "To exempt them in the public domain."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en",
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: helper English of two lines exchanged",
+   "quote": "and stones. Will you say so of the tooth, which is mu'ad only for a thing that is fit for it?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "אבל קרן לא אתיא מינייהו דאיכא למיפרך"
+   },
+   "problem": "The English of entries 32 and 42 is exchanged: entry 32 says 'so I too will bring in all these, but the horn is not learned from them', and entry 42 says 'and stones, will you say so of the tooth'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "which is liable for vessels",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "תאמר בשן דפטור על הכלים"
+   },
+   "problem": "Rashi says the tooth is exempt for vessels (דפטור), the English says liable.",
+   "fix": "which is exempt for vessels"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "since it does follow from any two of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "דהא מכל תרי מינייהו לא נפק"
+   },
+   "problem": "Rashi says the pit does not follow from any two of them (לא נפק); the English says it does.",
+   "fix": "since it does not follow from any two of them"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-005b-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn added gloss beside Rashi",
+   "quote": "because the person who ultimately fell into the pit was capable of avoiding it",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-005b-l10",
+    "quote": "לִפְטוֹר\nבּוֹ אֶת הָאָדָם"
+   },
+   "problem": "The Hebrew gives no reason; Rashi (entry 64) bases the exemption of a person on the verse reading 'an ox and not a person', not on the person's ability to avoid the pit.",
+   "fix": "Drop the added reason, or give the verse derivation.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 211,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The cross references in Rashi (26a, 60a, the end of the chapter on an ox that gored a cow) were not looked up.",
+  "The verses Rashi quotes were checked from memory, not against a text."
+ ]
+}

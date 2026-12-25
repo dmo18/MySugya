@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-106a-c2",
+ "daf": "106a",
+ "pageReading": "105b to 106a: 'with a deposit, disqualified from testifying' ends Rav Idi bar Avin's statement (l1). Objection from Ilfa 'an oath acquires', so denial does not (l1-3); answer: deposit in a swamp (l3); or: it means as Rav Huna in Rav's name: once the owner accepted an oath there is no more payment, even if witnesses come (l3-8). That rule itself (l8-13). Rava: reasonable for a loan, not a deposit, but by God Rav said it even of a deposit (l13-16). Rav Nachman was repeating it; Rav Acha bar Minyumi objects from a mishnah (witnesses: pays principal) (l17-20); Rav Nachman: outside court; latter clause has double; he will not give a forced answer: both in court, one with jumping, one without (l20-26). Rami bar Chama: why defend Rav; to explain Rav (l26-28). Verse: all who swear in the Torah swear and do not pay (l28-30). Rav Hamnuna objects from five oaths, Rabbi Shimon's reason; answers it as separate cases (l30-35). Rava objects from the householder who claimed theft; Rather Rava: Rav did not say it for any admission, nor theft with witnesses; only claim of loss, swore, did not admit, witnesses (l35-42). Rav Gamda before Rav Ashi, who objects from Rav Hamnuna; Rav Acha the Elder begins to answer, cut off (l42-45).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling / polarity",
+   "quote": "and afterward witnesses came: he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "ונשבע ואח\"כ באו עדים פטור"
+   },
+   "problem": "The Hebrew says he is exempt (patur), and the text's own continuation says he no longer pays.",
+   "fix": "and afterward witnesses came: he is exempt."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הכא נמי דקיימא באגם ואיבעית אימא"
+   },
+   "problem": "There are only two answers (the swamp, or Rav Huna's rule). 'Three ways' and 'three answers' are wrong and contradict the resolution ('both answers') and the final ruling ('two ways').",
+   "fix": "Two answers / two ways."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואיבעית אימא מאי שבועה קונה"
+   },
+   "problem": "The lines state no ruling; the topic only offers two interpretations of Ilfa and does not choose between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Ilfa means it completely, that he no longer pays",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "לגמרי קאמר דתו לא משלם"
+   },
+   "problem": "The Gemara only says 'like Rav Huna'; 'he means it completely, that he no longer pays' is Rashi's wording.",
+   "fix": "Rashi explains that Ilfa means it completely, that he no longer pays."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].misconceptions[0]",
+    "sugyot[1].misconceptions[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Nachman says that this is reasonable for a loan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "אמר רבא מסתברא מילתיה דרב"
+   },
+   "problem": "Rava and Rav Nachman are exchanged throughout the topic. Rava distinguishes loan from deposit and swears Rav meant even a deposit (line 13). Rav Nachman is the one repeating it, answering Rav Acha bar Minyumi, and answering Rami bar Chama (lines 17-28). The summary has it right.",
+   "fix": "Swap the two names throughout the topic (steps 2-3: Rava; steps 5, 7, 8, 10: Rav Nachman; 'Rav Nachman's defense')."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, giving Rav Hamnuna's answer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ואמר ר' שמעון מה טעם"
+   },
+   "problem": "The reason 'since he can go back and admit' is stated by Rabbi Shimon within the cited teaching, not by the Gemara answering for Rav Hamnuna.",
+   "fix": "Rabbi Shimon, in the teaching Rav Hamnuna cites"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ואת אמרת הודה לא אמר רב"
+   },
+   "problem": "Nothing on the page speaks of doubt or any rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "And the latter clause is difficult for Rav",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "וסיפא לא קשיא ליה לרב"
+   },
+   "problem": "The Hebrew says the latter clause is NOT difficult for Rav.",
+   "fix": "places. And the latter clause is not difficult for Rav,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and all the more so the principal, Rav disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "וכל שכן קרן דמודה רב"
+   },
+   "problem": "דמודה רב means Rav agrees, not disagrees.",
+   "fix": "an oath, and all the more so the principal, for Rav agrees"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of the wrong line (exchanged)",
+   "quote": "to come in his place to resolve difficulties and to uphold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אלא בשבועת הדיינין"
+   },
+   "problem": "The helper English of lines 32 and 41 is exchanged: line 32 says '[double] is found only with an oath of the judges, in any case', and line 41 says 'to come in his place to resolve difficulties and to uphold'.",
+   "fix": "rashi[32]: 'found only with an oath of the judges; in any case'. rashi[41]: 'to come in his place to resolve difficulties and to uphold'."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 528,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Whether the teachings cited on lines 30 and 35 are a mishnah or a baraita in their sources (not shown in the packet)",
+  "The continuation of Rav Acha the Elder's words on 106b beyond the context lines"
+ ]
+}

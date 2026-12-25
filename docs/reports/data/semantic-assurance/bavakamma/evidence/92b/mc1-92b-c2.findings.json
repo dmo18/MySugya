@@ -1,0 +1,285 @@
+{
+ "reviewId": "mc1-92b-c2",
+ "daf": "92b",
+ "pageReading": "Line 1: the close of the unit from 92a, 'and he shall cry impure, impure' (Rava's alternative source for poverty following the poor). Lines 1-6: Rava asks Rabbah bar Mari the source of rising early to eat and of the sixty runners; answer Isaiah, 'they shall not hunger'. Lines 6-10: Rava offers Exodus 23:25 (Shema and prayer; bread with salt and water; removal of sickness). Lines 10-14: baraita, sickness is bile, 83 illnesses, bread with salt and water cancel them. Lines 14-18: friend calls you a donkey, saddle on your back; Hagar. Lines 19-22: state your shameful matter first; Abraham's servant. Lines 22-25: the goose stoops but its eyes look out; Abigail. Lines 25-29: sixty pains to the tooth; I Kings, he did not call. Lines 29-32: Rava's alternative, Isaac marries and Abraham takes Keturah. Lines 32-36: wine is the owner's, thanks to the pourer; Moses and Joshua. Lines 36-38: hungry dog swallows gelalei; Proverbs. Lines 38-45: bad palm among barren trees; Torah, Prophets, Writings, mishnah (attached to impure or pure), baraita of Rabbi Eliezer (starling and raven). Lines 45-47: friend did not answer, throw a wall; Ezekiel. Lines 47-50: well you drank from; Edomite and Egyptian. Lines 50-53: lift the load; Barak. Lines 53-56: small as men, old as children; at first the pillars of cloud and fire, and at the end it is written, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Impure, pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "וטמא טמא יקרא"
+   },
+   "problem": "The verse repeats 'impure'; the label says 'pure' for the second word.",
+   "fix": "\"Impure, impure\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "on a couch or a table, which can become impure themselves,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "עליו הכתוב חובה: שיתין רהוטי רהוט"
+   },
+   "problem": "The English does not translate this line at all (it belongs to a line about the hook on a couch or table).",
+   "fix": "an obligation on him. \"Sixty runners ran\" - sixty men ran and did not"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "an obligation on him. \"Sixty runners ran\" - sixty men ran and did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "בדרגש ובשולחן שמקבלין טומאה הן"
+   },
+   "problem": "The English does not translate this line; the line says that in the case of a couch and a table, which receive impurity, they...",
+   "fix": "on a couch or a table, which can become impure themselves,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "[that do not become pure]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "דפשוטי כלי עץ"
+   },
+   "problem": "Flat wooden utensils do not become impure; the bracket says they do not become pure.",
+   "fix": "[that do not become impure]"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "a person does want",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "שאין אדם רוצה"
+   },
+   "problem": "Rashi says a person does NOT want to enter such a risk unless a friend shares it.",
+   "fix": "a person does not want"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "eighty-four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "ששמונים ושלשה חלאין"
+   },
+   "problem": "The baraita gives eighty-three illnesses (also the gematria of machalah); these fields say eighty-four and contradict the summary and the source-link note.",
+   "fix": "eighty-three"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "והטיב ה' לאדני"
+   },
+   "problem": "These are sayings matched to verses; the page states no halachic ruling, so this invents one.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כלבא בכפניה גללי מבלע"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any ruling; it is added later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he was jealous of Yitzchak.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "נתקנא ביצחק"
+   },
+   "problem": "The jealousy is Rashi's explanation; the Gemara only quotes the two verses.",
+   "fix": "Rashi explains that he was jealous of Yitzchak."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah bar Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר ליה רבא לרבה בר מרי"
+   },
+   "problem": "This step is the question about the hungry dog, which Rava asks Rabbah bar Mari.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "ותנינא בברייתא רבי אליעזר אומר"
+   },
+   "problem": "Rava and Rabbi Eliezer are exchanged: Rava asks the question about the bad palm (line 38), and Rabbi Eliezer is the speaker of the starling baraita, whom Rashi says holds the starling impure.",
+   "fix": "Rava asks the question; Rabbi Eliezer says, in the baraita, that the starling did not go to the raven for nothing, and holds it is an impure bird."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-092b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording against the page's Hebrew",
+   "quote": "and they went out with him",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-092b-l41",
+    "quote": "ויהיו עמו"
+   },
+   "problem": "The Gemara quotes the verse as 'and they were with him', not 'went out with him' (the write-up has 'were with him').",
+   "fix": "and they were with him",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "S3 ambiguous background",
+   "quote": "the baskets and the fruits are given to the priests",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "הסלים והבכורים נותנים לכהנים"
+   },
+   "problem": "After naming both the gold or silver baskets and the willow ones, 'the baskets' reads as if all are given; the word used (סלים) is that of the poor's baskets, which is the point of the saying.",
+   "fix": "the willow baskets and the fruits are given to the priests",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 557,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse texts and chapter and verse numbers were checked from memory, not against a Tanakh.",
+  "The Ben Sira, Kelim, Ketubot, Pesachim and Chullin references were not looked up.",
+  "The Old French glosses were not verified."
+ ]
+}

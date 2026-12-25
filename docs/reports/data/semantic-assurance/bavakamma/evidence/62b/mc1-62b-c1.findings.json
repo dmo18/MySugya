@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-62b-c1",
+ "daf": "62b",
+ "pageReading": "Lines 1-6, Mishnah: a spark from under the hammer that does damage, liable. A camel laden with flax in the public domain, its flax enters a shop, catches from the shopkeeper's lamp and burns the building: the camel's owner is liable. If the shopkeeper put his lamp outside, he is liable. Rabbi Yehuda: with a Chanukah lamp, exempt. Lines 6-12: Ravina in the name of Rava infers that the lamp belongs within ten, for otherwise he could be told to put it above a camel and rider. Lines 12-14: rejected; it may be even above ten, and the Sages did not burden one busy with a mitzvah so much. Lines 14-16: Rav Kahana, Rav Natan bar Minyumi in the name of Rabbi Tanchum: above twenty amot is invalid, like a sukkah and an alleyway. Rashi: people do not see it and the miracle is not publicized. Line 17: end of HaKones. Lines 18-23, Mishnah: kefel covers more than the fourfold or fivefold payment, since it applies to living and not living things and the other only to an ox and a sheep; one who steals, slaughters or sells after a thief does not pay these. Lines 23-27: the Mishnah does not teach a difference about one who claims a thief took it, which supports Rabbi Chiya bar Abba in the name of Rabbi Yochanan. Lines 27-30: a second version asks whether it supports him, and rejects this: it says \"covers more\", not \"there is no difference except\", so it taught and left out. Lines 30-35: the Gemara asks the source; a baraita reads general, specific, general: movable and itself worth money, leaving out land, slaves, documents and hekdesh. Lines 35-37: objection, perhaps only things whose carcass makes impure by touching and carrying, not birds. Lines 37-39: but \"garment\" is written; the objection is about living creatures. Line 40 is the catchword, and the objection is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 the English is of a different Rashi comment (P7)",
+   "quote": "Merubah [the opening word of the chapter]. \"One who steals after the thief does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "למעלה מעשרים אמה"
+   },
+   "problem": "The Hebrew is Rashi on the spark and on a lamp above twenty amot. The English is that of Rashi line 4, on Merubah and one who steals after the thief. The two lines are swapped.",
+   "fix": "Mishnah. \"A spark\" - estencele [Old French]. Gemara. \"Above twenty amot\" - it is not seen by"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 the English is of a different Rashi comment (P7)",
+   "quote": "Mishnah. \"A spark\" - estencele [Old French]. Gemara. \"Above twenty amot\" - it is not seen by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אין הגונב אחר הגנב"
+   },
+   "problem": "The Hebrew is Rashi on the opening of Merubah and one who steals after the thief. The English is that of Rashi line 1, on the spark and the lamp above twenty amot.",
+   "fix": "Merubah [the opening word of the chapter]. \"One who steals after the thief does not"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite of the Hebrew (P7)",
+   "quote": "and the miracle is publicized",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ולא מפרסם ניסא"
+   },
+   "problem": "Rashi says the miracle is not publicized when the lamp is above twenty amot. The English drops the negative.",
+   "fix": "people, and the miracle is not publicized, and we need to publicize the miracle."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 says the opposite of the Hebrew (P7)",
+   "quote": "the Torah made him exempt for double payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דחייבו רחמנא כפילא"
+   },
+   "problem": "Rashi says the Torah made him liable for double payment, not exempt.",
+   "fix": "later in our discussion that the Torah made him liable for double payment"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "רבי יהודה אומר בנר חנוכה פטור"
+   },
+   "problem": "The Rambam is not on this page, and neither the Mishnah nor the Gemara here decides the dispute with Rabbi Yehuda. The sentence also presents an undecided dispute as decided.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The baraita's rulings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מתני' גץ שיצא מתחת הפטיש"
+   },
+   "problem": "These rulings are the Mishnah's, as the heading on line 1 shows, not a baraita's.",
+   "fix": "The Mishnah's rulings"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading, wrong number of things compared",
+   "quote": "a difference between the three payments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "מדת תשלומי כפל ממדת תשלומי ארבעה וחמשה"
+   },
+   "problem": "The Mishnah and Gemara compare two measures: kefel, and the fourfold or fivefold payment. No difference among three payments is discussed, and the rest of the topic speaks of two.",
+   "fix": "If the Mishnah does not mention a difference between the two payments, does that show there is no such difference?",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three versions.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "איכא דאמרי לימא מסייע ליה"
+   },
+   "problem": "There are two versions: the plain statement of support on line 25, and the one opened by the single \"there are those who say\" on line 27. The same field goes on to describe only two, and the summary says two.",
+   "fix": "The Gemara gives two versions."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "that a carcass makes one pure through touching and carrying",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "דבר שנבלתו מטמא במגע ובמשא"
+   },
+   "problem": "The Hebrew says the carcass makes one impure, not pure.",
+   "fix": "a carcass that makes one impure through touching and carrying"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "מנה\"מ דת\"ר על כל דבר"
+   },
+   "problem": "The question \"from where are these things known\" is the Gemara's. The baraita begins only afterwards, with \"the Sages taught\". The step's own text says that the Gemara asks.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that slaves are compared to land from the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שהוקשו לקרקעות. דכתיב והתנחלתם"
+   },
+   "problem": "The verse is brought by Rashi. The lines of the Gemara say only, inside the baraita, that slaves are compared to land, and cite no verse.",
+   "fix": "Rashi explains that slaves are compared to land from the verse \"and you shall pass them on as an inheritance\"."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, and S2 beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אבל עופות לא ומי מצית אמרת הכי"
+   },
+   "problem": "Nothing on the page says that the halacha follows this. The topic's own resolution says the objection about birds is still open where the amud is cut off, so under P3 this field must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 387,
+  "rashiLinesChecked": 17,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Whether the Rambam rules as the write-up says: not shown on this page.",
+  "The Old French gloss in Rashi line 1 against an outside source.",
+  "The Hebrew letters against a printed Vilna page.",
+  "Segments bavakamma-062b-l17 and bavakamma-062b-l40 have no shown English to check."
+ ]
+}

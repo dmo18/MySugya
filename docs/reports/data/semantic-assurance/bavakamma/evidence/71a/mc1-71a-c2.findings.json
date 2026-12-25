@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-71a-c2",
+ "daf": "71a",
+ "pageReading": "Lines 1-2: end of Rava's answer from 70b: since he transfers it to him this way, it is a sale. Lines 2-5: Gemara quotes the Mishnah (stole and slaughtered on Yom Kippur), asks why pay when there are lashes and one does not get lashes and pay; answer: Rabbi Meir, who says lashes and pays. Lines 5-10: then even on Shabbat; perhaps R. Meir holds lashes and payment but not death and payment; refuted by a baraita (Shabbat, idolatry, ox to be stoned: R. Meir obligates, Sages exempt). Lines 10-15: that baraita is about slaughter through another (R. Yaakov in name of R. Yochanan, some say R. Yirmeya in name of Reish Lakish; R. Avin, R. Ila and group in name of R. Yochanan). Lines 15-23: can one sin and another be liable: Rava from 'slaughter or sell'; School of R. Yishmael from 'or'; School of Chizkiyah from 'tachat'; Mar Zutra objects; Rav Ashi: himself he is not exempt for lack of liability but because of the greater penalty. Lines 23-34: why do the Sages exempt: they are R. Shimon (unfit slaughter is not slaughter); fine for idolatry and stoned ox, but Shabbat slaughter is valid; R. Shimon holds like R. Yochanan HaSandlar; mishna on cooking on Shabbat (R. Meir, R. Yehuda, R. Yochanan HaSandlar). Lines 34-38: R. Chiya's derivation from 'it is holy to you': not eaten, but benefit allowed, only intentional. Lines 38-40: Rav Acha and Ravina: Torah or rabbinic; lines 40-41: a question begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Gemara, citing Rabbi Shimon or Rabbi Yochanan ben Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שמעון בן לקיש"
+   },
+   "problem": "The sages cited are Rabbi Yochanan or Rabbi Shimon ben Lakish. The names are exchanged.",
+   "fix": "Gemara, citing Rabbi Yochanan or Rabbi Shimon ben Lakish"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Ya'akov said this in the name of Rabbi Shimon, and some say that Rabbi Yirmeya said it in the name of Rabbi Yochanan ben Lakish. Rabbi Avin, Rabbi Il'a and the whole group say it in the name of Rabbi Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "חבורתא משמיה דרבי יוחנן"
+   },
+   "problem": "Rabbi Ya'akov, and Rabbi Avin, Rabbi Il'a and the group, speak in the name of Rabbi Yochanan; the other version is in the name of Rabbi Shimon ben Lakish.",
+   "fix": "Rabbi Ya'akov said this in the name of Rabbi Yochanan, and some say Rabbi Yirmeya said it in the name of Rabbi Shimon ben Lakish. Rabbi Avin, Rabbi Il'a and the whole group say it in the name of Rabbi Yochanan."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמרי בטובח ע\"י אחר"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a sale is only between three people, a seller and a buyer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "אין מכירה אלא בשנים"
+   },
+   "problem": "Rashi says a sale is only between two people.",
+   "fix": "a sale is only between two people, a seller and a buyer"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "It is not that he is not exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "לאו משום דלא מיחייב"
+   },
+   "problem": "Rav Ashi says it is not that he is not liable. The answer says 'not exempt', the opposite.",
+   "fix": "It is not that he is not liable, but that he is under a punishment greater than the payment."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "מאן חכמים ר\"ש"
+   },
+   "problem": "The page only identifies the Rabbis as Rabbi Shimon; it states no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Rabbi Yehuda says this of the one who cooked, while others may eat it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הוא עולמית אבל אחרים"
+   },
+   "problem": "That others may eat is Rashi's explanation, not stated by the Gemara or the mishna.",
+   "fix": "Rashi explains that Rabbi Yehuda says this of the one who cooked, while others may eat it."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiya, at the entrance of the Nasi's house",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "בשלמא למ\"ד דאוריית'"
+   },
+   "problem": "The closing question about the view of Rav Acha and Ravina is the anonymous Gemara's, not Rabbi Chiya's teaching.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7); English belongs to line 22",
+   "quote": "by him himself, and even on that same day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מתחייב בתשלומי ד'"
+   },
+   "problem": "The line says the sender becomes liable for the fourfold and fivefold payments; the English is that of another line.",
+   "fix": "becomes liable for the fourfold and fivefold payments? But we hold"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7); English belongs to line 9",
+   "quote": "become liable for the fourfold and fivefold payments? But we hold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "הוא עצמו ואפילו בו ביום"
+   },
+   "problem": "The line says 'by him himself, and even on that same day. Intentionally'; the English is that of another line.",
+   "fix": "by him himself, and even on that same day. \"Intentionally,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (permitted / forbidden)",
+   "quote": "has not made it permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "לבהמת חבירו לא אסרה"
+   },
+   "problem": "The Hebrew says he has not made it forbidden.",
+   "fix": "to his fellow's animal has not made it forbidden, if he did to it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it may be eaten\" - on that same day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "לא יאכל. בו ביום"
+   },
+   "problem": "The line says it may not be eaten on that day.",
+   "fix": "it may not be eaten\" - on that same day, and the same is true for others."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 305,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The English of segment bavakamma-071a-l05 cites a mishna on 74b for exemption on Shabbat; 74b is not in the packet, so this was not checked.",
+  "Verse chapter and verse numbers (Exodus 21:37, 31:14) and outside mishna citations (Hullin 14a, Terumot 2:3) were checked from memory only."
+ ]
+}

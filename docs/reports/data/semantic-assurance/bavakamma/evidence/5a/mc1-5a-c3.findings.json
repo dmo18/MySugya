@@ -1,0 +1,311 @@
+{
+ "reviewId": "mc1-5a-c3",
+ "daf": "5a",
+ "pageReading": "Lines 1-9: scheming witnesses are an ordinary payment, so why does Rabbi Oshaya omit them? He holds like Rabbi Akiva that they do not pay by their own admission (a fine). Then he should teach two kinds of ox, since Rabbi Akiva has a tam that injured a person pay full damage for the difference. Answer: Rabbi Akiva limited this in a baraita, payment is only from the ox's body. Lines 9-13: rapist, seducer, defamer: damage, pain, shame and loss of value are already taught, and the fine is not his subject. Lines 13-17: one who makes impure, mixes terumah, pours a libation: either already damage or a fine. Lines 17-20: is Rabbi Chiya proved to hold that invisible damage is not damage? No, he taught both visible and not visible. Lines 21-32: Rabbi Chiya's number excludes the informer and the one who makes piggul; holy offerings and speech are not his subject; the defamer has an action, and the Torah calls the witnesses' speech an action. Lines 32-37: primary implies subcategories; Rabbi Abbahu: all are like primary categories to pay from the best, learned from four words. Lines 37-40: Rav Zevid in the name of Rava: one is not learned from one. Lines 41-43: Rav Mesharshiya in the name of Rava begins on the next phrase; cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "that scheming witnesses do pay by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "עדים זוממין אין משלמים על"
+   },
+   "problem": "Rashi says they do NOT pay by their own word; the English drops the negative.",
+   "fix": "(folio 3a), that scheming witnesses do not pay by"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "they are liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "פלוני פטורין אלמא קנסא הוא"
+   },
+   "problem": "Rashi says they are exempt, which is why it is seen to be a fine. The English says liable.",
+   "fix": "so-and-so\", they are exempt. So we see that it is a fine, and one who admits"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "who slaughtered a Jew's offering, a sin offering, as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "משום צער תנא ליה"
+   },
+   "problem": "The English belongs to Rashi 47. This line ends the comment on pain and opens the comment on one who mixes.",
+   "fix": "because of pain, he taught it: \"One who mixes\" - he mixes"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "because of pain, he taught it: \"One who mixes\" - he mixes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ששחט קרבנו של ישראל חטאת"
+   },
+   "problem": "The English belongs to Rashi 33. This line describes the priest who slaughtered a sin offering as another offering.",
+   "fix": "who slaughtered a Jew's offering, a sin offering, as"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds of ox",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ליתני תרי גווני שור"
+   },
+   "problem": "The Gemara says two kinds of ox, and only two are listed.",
+   "fix": "two kinds of ox"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Then three kinds of ox",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ליתני תרי גווני שור"
+   },
+   "problem": "The step label also says three; the Hebrew says two.",
+   "fix": "Then two kinds of ox"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "for one who admits to a fine is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ומודה בקנס פטור"
+   },
+   "problem": "Rashi says one who admits to a fine is exempt. The stated reason is reversed.",
+   "fix": "for one who admits to a fine is exempt"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For Rabbi Akiva a tam that injured a person pays the full damage for the difference, but only from its own body.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מגופו משלם ואינו משלם מן העלייה"
+   },
+   "problem": "The page only cites Rabbi Akiva's view to explain Rabbi Oshaya's list. Nothing on the page says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "הוה ליה קנסא ובקנסא לא קמיירי"
+   },
+   "problem": "The page explains what is on a list and says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that nothing can be seen in the produce, and nothing is missing from it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דאין הנזק ניכר בתוך הפירות דלא חסר להו"
+   },
+   "problem": "This explanation is Rashi's, not the Gemara's. The Gemara only uses the phrase damage that is not visible.",
+   "fix": "Rashi explains that nothing can be seen in the produce, and nothing is missing from it."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Mesharshiya, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The first explanation, one from one, is said by Rav Zevid in the name of Rava.",
+   "fix": "Rav Zevid, in the name of Rava"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Zevid, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אמר רב משרשיא משמיה דרבא"
+   },
+   "problem": "The explanation of the second phrase is said by Rav Mesharshiya in the name of Rava.",
+   "fix": "Rav Mesharshiya, in the name of Rava"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Mesharshiya explains in the name of Rava: the Mishnah first suggests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The two sages are exchanged: Rav Zevid gives this first explanation, and Rav Mesharshiya begins the second one (line 42).",
+   "fix": "Rav Zevid explains in the name of Rava ... Rav Mesharshiya begins to explain it in the name of Rava"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "In Rav Mesharshiya's explanation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The explanation asked about is Rav Zevid's.",
+   "fix": "In Rav Zevid's explanation"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "he collects it from the best land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "מגביהו מן העידית"
+   },
+   "problem": "The verb is causative: the one who pays gives him collection from the best land. After \"if he comes to pay\", the English can be read as if the payer collects.",
+   "fix": "he has him collect it from the best land",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Cross references to other tractates and folios named by Rashi or the shown English were not opened; the writeupFieldsChecked count is approximate."
+ ]
+}

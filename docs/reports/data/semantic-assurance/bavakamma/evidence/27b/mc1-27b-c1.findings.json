@@ -1,0 +1,351 @@
+{
+ "reviewId": "mc1-27b-c1",
+ "daf": "27b",
+ "pageReading": "Line 1 finishes the 27a discussion: in money matters one does not follow the majority (Rashi: where there is doubt; the claimant brings the proof). Lines 1 to 3 quote the Mishnah, that one who stumbled and broke the jug is exempt, and ask why, since he should have looked. Lines 3 to 5: Rav (through his school) sets it where the whole public domain is filled with barrels, Shmuel in the dark, Rabbi Yochanan at a corner. Lines 5 to 8: Rav Pappa says that the word stumbled fits only Shmuel or Rabbi Yochanan, since for Rav even one who broke it is exempt. Lines 8 to 13: Rav Zevid in the name of Rava defends Rav: stumbled is used because of the last clause, where one who broke it and was hurt harmed himself. Lines 13 to 16: Rabbi Abba tells Rav Ashi the explanation of the West in the name of Rabbi Ulla, that people do not usually look closely at the roads (Rashi: exempt even in the light). Lines 16 to 20: Shmuel in Neharde'a and Rava in Pumbedita held someone liable; Shmuel follows his own view, and Rav Pappa explains Rava's case as the corner of an olive press, where vessels are put down with permission. Lines 21 to 23: Rav Chisda asks Rav Nachman: knee three, kick five, sanokeret thirteen; what of the handle and kofina of a hoe? Lines 24 to 25: Rav Nachman asks whether he collects a fine in Babylonia and wants the story. Lines 26 to 29: a pit of two people, one drew on the other's day, ignored the protest and was hit with the handle. Lines 29 to 32: Rav Nachman: he should have hit him a hundred times; even the one who forbids taking the law into one's own hands allows it where there is a loss. Lines 32 to 40: Rav Yehuda forbids and Rav Nachman permits; all permit where there is a loss; without a loss Rav Yehuda sends him to the judge and Rav Nachman says he need not trouble himself. Lines 40 to 43: Rav Kahana objects (Rashi: against Rav Yehuda) from Ben Bag Bag. Lines 43 to 44: the reply opens and is cut off; the last word is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "רבי יוחנן אמר בקרן זוית"
+   },
+   "problem": "The corner explanation is Rabbi Yochanan's, not Rav Pappa's. The summary has it right, so the screen also contradicts itself.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר רב פפא לא דיקא מתניתין"
+   },
+   "problem": "The remark that the word 'stumbled' does not fit Rav is Rav Pappa's, not Rabbi Yochanan's.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "only according to Shmuel or according to Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אלא או כשמואל או כרבי יוחנן"
+   },
+   "problem": "The two views the Mishnah fits are those of Shmuel and Rabbi Yochanan.",
+   "fix": "only according to Shmuel or according to Rabbi Yochanan"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "אמר רב פפא קרנא דעצרא הוי"
+   },
+   "problem": "The olive press answer about Rava's ruling is Rav Pappa's, not Rabbi Yochanan's. The summary has it right.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is where we are in doubt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "היכא דמסתפקא לן מילתא"
+   },
+   "problem": "The limit to a case of doubt and the rule that the one taking money brings the proof are in Rashi (entries 1 to 4), not in the Gemara line, which says only that one does not follow the majority.",
+   "fix": "Rashi explains that this is where we are in doubt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one who stumbles is obligated even in the light",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אלא אפי' באורה פטור הנתקל"
+   },
+   "problem": "Rashi says the one who stumbles is exempt even in the light. The text says the opposite.",
+   "fix": "one who stumbles is exempt even in the light"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three people shared a water pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "דההוא גרגותא דבי תרי"
+   },
+   "problem": "The pit belonged to two people, not three.",
+   "fix": "two people shared a water pit"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "דההוא גרגותא דבי תרי"
+   },
+   "problem": "The pit belonged to two people, not three. The step's own source note says two.",
+   "fix": "two people"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "במקום פסידא עביד איניש דינא לנפשיה"
+   },
+   "problem": "Nothing on these lines speaks of doubt being treated stringently. The reply is about acting for oneself where there is a loss.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Nachman gives three separate replies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "שלח ליה חסדא חסדא קנסא קא מגבית"
+   },
+   "problem": "Rav Nachman replies twice (line 24 and line 29), and the field itself goes on to list only a first and a second.",
+   "fix": "Rav Nachman gives two separate replies"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, explaining Rav Nachman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "כלומר קח בחזקה וקשיא לרב יהודה"
+   },
+   "problem": "The objection is against Rav Yehuda, so the one answering Rav Kahana with א\"ל is Rav Yehuda, as the shown English also says. It is neither the Gemara nor an explanation of Rav Nachman, whom Ben Bag Bag's words support.",
+   "fix": "Rav Yehuda, replying to Rav Kahana (not named in the Hebrew)"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כי פליגי היכא דליכא פסידא"
+   },
+   "problem": "No ruling is stated in these lines. The dispute is left open and the reply is cut off, as the resolution field says, so finalRuling must be empty.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "he is liable. \"Specifically if he stumbled, but if he broke it\" - willingly,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "לא ראה אותה: אלא אי כשמואל"
+   },
+   "problem": "The English is that of entry 10. This line says that he did not see it, and opens the comment on Shmuel.",
+   "fix": "he did not see it. \"Except either according to Shmuel"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "he did not see it. \"Except either according to Shmuel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "חייב: דוקא נתקל אבל שבר. ברצון"
+   },
+   "problem": "The English is that of entry 7. This line says that he is liable, and opens the comment on one who broke it willingly.",
+   "fix": "he is liable. \"Specifically if he stumbled, but if he broke it\" - willingly,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 negation dropped",
+   "quote": "for the one who put it there was negligent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שהמניח לא פשע"
+   },
+   "problem": "Rashi says the one who put it there was not negligent. The English drops the negative and reverses the reason.",
+   "fix": "for the one who put it there was not negligent"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed term",
+   "quote": "the one who stumbles is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אלא אפי' באורה פטור הנתקל"
+   },
+   "problem": "The Hebrew says exempt, not obligated.",
+   "fix": "Rather, even in the light the one who stumbles is exempt."
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-027b-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "people put their jugs down while waiting for oil",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-027b-l19",
+    "quote": "קַרְנָא דְּעַצְרָא הָוֵי"
+   },
+   "problem": "The added gloss says they wait for oil. Rashi (entries 25 to 27) says that the press building was full and they waited until those inside came out.",
+   "fix": "people put their jugs down while waiting for those inside the full press to leave",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 455,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Hebrew letters and line breaks against a printed Vilna page: no scan in the packet.",
+  "Whether the subject of the opening words of line 1 is the Mishnah (as the shown English says) or Rav Pappa's statement on 27a: the packet does not decide it.",
+  "Rashi's cross-reference to 46a and the Old French word: no outside source allowed."
+ ]
+}

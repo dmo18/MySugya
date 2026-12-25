@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-23b-c2",
+ "daf": "23b",
+ "pageReading": "Lines 1-2 end an inference that the cow's mouth is like the courtyard of the injured party (else: what is your bread doing in my dog's mouth). Lines 2-4 say this was a standing dilemma. Lines 4-5 the Gemara: if like the damager's courtyard, where is shen? Lines 5-7 Rav Mari b. R. Kahana: rubbing a wall, soiling produce for pleasure. Lines 7-9 Mar Zutra: need until all gone; 9 Ravina: images rubbed off; 9-10 Rav Ashi: trampled. Lines 10-13 come and hear: inciting dog or snake is exempt, so the dog owner is liable; why not say what is your hand doing in my dog's mouth; 14-15 inciter also exempt, or the dog scratched with its tooth. 15-16 snake made to bite: R. Yehuda liable, Sages exempt; 17-21 Rav Acha b. Yaakov: venom between teeth (biter by sword) or spat out (snake stoned). 21-23 what is your hand doing in my snake's mouth: not said for capital matters. 24-29 baraita: trespasser gored; ox stoned, owner exempt from kofer; why not for the ox too: not said for killing. 30-33 Tarbu goats damage Rav Yosef, he sends Abaye, who says they will say build a fence. 33-35 then where is shen: dug under, or wall fell at night. 35-39 Rav Yosef or Rabba announced: warn owners of market goats two or three times, else slaughter. 40-44 Mishnah tam and muad: R. Yehuda three days, R. Meir three times. 45-47 Abaye counts three days then fourth goring; 47-48 Rava counts two then now liable. 48 R. Meir's reason begins (baraita), cut off; 49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged through the topic)",
+   "quote": "Goats of the house of Tarbu were causing damage to Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "יוסף א\"ל לאביי זיל"
+   },
+   "problem": "Rav Yosef and Abaye are exchanged: the goats damaged Rav Yosef, Rav Yosef told Abaye to go to the owners, Abaye asked why he should go, and Rav Yosef (some say Rabbah) made the announcement. The page summary says the opposite of the topic.",
+   "fix": "Goats damage Rav Yosef; Rav Yosef tells Abaye to speak to the owners; Abaye answers that they will tell the Master (Rav Yosef) to build a fence; Rav Yosef, or some say Rabbah, announces the rule."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "תרי ותלתא זמנין"
+   },
+   "problem": "Nothing on the amud says the announcement became accepted practice later.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for liable)",
+   "quote": "one teaching seems to make a dog's owner exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "פטור וחייב בעל כלב"
+   },
+   "problem": "The difficulty is that the first teaching is read as making the dog's owner liable, not exempt.",
+   "fix": "one teaching seems to make a dog's owner liable"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "לענין קטלא לא אמרינן"
+   },
+   "problem": "The amud gives the Gemara's distinction and states no halachic ruling that the halacha follows it.",
+   "fix": "Leave finalRuling empty, or give only the Gemara's distinction without saying the halacha follows it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker or layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ואמר רב אחא בר יעקב"
+   },
+   "problem": "The explanation of where the venom is belongs to Rav Acha bar Yaakov, not the anonymous Gemara; the topic's other fields credit Rav Acha bar Yaakov.",
+   "fix": "Rav Acha bar Yaakov"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number (two changed to three through the topic)",
+   "quote": "\"Yesterday\" is one, \"from yesterday\" is three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "חד מתמול תרי שלשום תלתא"
+   },
+   "problem": "Abaye counts from yesterday as two, and Rava counts the day before yesterday as two (line 48: מתמול חד שלשום תרי). There are two readings of the verse and two disputes, not three.",
+   "fix": "from yesterday is two; Rava: the day before yesterday is two; counted in two ways; the two disputes; Rava counts two days; Abaye counts yesterday and from yesterday as two."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that for Abaye the owner pays half the damage for the third goring",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "אשלישית פלגא נזקא הוא דמשלם"
+   },
+   "problem": "The half and full payment for the third goring are Rashi's explanation; the Gemara on this amud does not state it.",
+   "fix": "Rashi explains that for Abaye the owner pays half the damage for the third goring, and for Rava the full damage."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English (lines exchanged)",
+   "quote": "the snake bite him\" - he took the snake in his hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מיבער הגלל עד תומו"
+   },
+   "problem": "This English belongs to the line about the snake (Rashi 22); this line says the derivation from until it is all gone.",
+   "fix": "we derive from \"as the tooth consumes until it is all gone\", in the"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English (lines exchanged)",
+   "quote": "we derive from \"as the tooth consumes until it is all gone\", in the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שנטל את הנחש בידו"
+   },
+   "problem": "This English belongs to Rashi 9; this line says he took the snake in his hand.",
+   "fix": "\"the snake bite him\" - he took the snake in his hand"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The one who incited is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "פטור משסה"
+   },
+   "problem": "The Hebrew says the inciter is exempt, the opposite of obligated.",
+   "fix": "\"The one who incited is exempt\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (negation dropped)",
+   "quote": "\"We do say\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לא אמרינן"
+   },
+   "problem": "The lemma is We do not say.",
+   "fix": "\"We do not say\""
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "One statement says that the mouth of the cow",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "כחצר הניזק דמי"
+   },
+   "problem": "Line 1 is the end of the Gemara's proposed inference (begun on the previous amud), not a statement someone made.",
+   "fix": "The Gemara concludes that the mouth of the cow"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Tosefta 5:13 reference in the shown English of line 24 could not be checked from the packet."
+ ]
+}

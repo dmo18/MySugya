@@ -1,0 +1,309 @@
+{
+ "reviewId": "mc1-25b-c1",
+ "daf": "25b",
+ "pageReading": "1-3: end of the Mishnah quoted at the foot of 25a: ziva, spittle, semen, urine of a zav and blood of a niddah impart impurity by touch and carrying. 3-5: Gemara: perhaps the semen is only due to drops of ziva; no, it is taught beside spittle because derived from it. 5-13: Rav Acha of Difti asks Ravina from a baraita on a mat with a corpse, learned by kal vachomer from small flasks for both evening and seven day impurity, without dayo. 13-22: Ravina: Rav Nachman bar Zecharya already raised it to Abaye, who said the kal vachomer is for a mat with a creeping animal, and a mat with a corpse comes from the words garment and leather. 22-30: the words must be free, else lentil against olive refutes; free for the creeping animal because it is juxtaposed to semen. 30-40: only one side; the corpse too is juxtaposed to semen, so free on both sides. 40-44: fine for \"place it in its place\"; for \"from it and from it\" Rava cites \"and you shall wash your garments on the seventh day\": no corpse impurity under seven days. 44-47: let shen and regel be liable in the public domain by kal vachomer from keren; the verse \"in another's field\" excludes the public domain. 48: catchword, the discussion continues on 26a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The quoted Mishnah (continued from 25a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אלא משום דאתי מרוקו"
+   },
+   "problem": "The words \"rather, it is because it is derived from his spittle\" are the Gemara's conclusion about the order of the list, not words of the quoted Mishnah.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman bar Zecharya of Difti",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "רב אחא מדפתי לרבינא"
+   },
+   "problem": "The one who asks Ravina is Rav Acha of Difti. Rav Nachman bar Zecharya is the one who had raised the point to Abaye. The summary has it right, so the screen also contradicts itself.",
+   "fix": "Rav Acha of Difti"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha already raised this to Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רמא ניהליה ר\"נ בר זכריה לאביי"
+   },
+   "problem": "The one who already raised this to Abaye was Rav Nachman bar Zecharya, not Rav Acha.",
+   "fix": "Rav Nachman bar Zecharya already raised this to Abaye"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Abaye splits the baraita's teaching into three steps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אלא מפץ במת מניין נאמר בגד ועור בשרץ"
+   },
+   "problem": "There are two steps: the kal vachomer for a creeping animal, then the comparison of words for a corpse. The same field lists only two, and the visual item says two.",
+   "fix": "Abaye splits the baraita's teaching into two steps."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three derivations here, one after the other.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אלא מפץ במת מניין נאמר בגד ועור בשרץ"
+   },
+   "problem": "Abaye's reading has two derivations, and the field itself names only a first and a second.",
+   "fix": "There are two derivations here, one after the other."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "because of the decree of the Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "וגזירת הכתוב הוא דלא"
+   },
+   "problem": "Rashi says it is a decree of the verse. No Mishnah is involved.",
+   "fix": "because of the decree of the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אמר קרא ובער בשדה אחר ולא ברה\"ר"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אמר קרא ובער בשדה אחר ולא ברה\"ר"
+   },
+   "problem": "The lines give a reading of a verse that answers a proposed argument. They do not state that the halacha follows it, and the discussion continues past the foot of the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "make the owner exempt for eating and walking in the public domain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אינן דין שברה\"ר חייב"
+   },
+   "problem": "The kal vachomer tries to make the owner liable in the public domain, not exempt.",
+   "fix": "Why does the kal vachomer from goring not make the owner liable for eating and walking in the public domain?"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from a creeping animal], I would say that impurity until evening",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "זובו של זב. וכולהו הנך מפרש"
+   },
+   "problem": "The English belongs to Rashi line 50. This line says that all of these are explained in the chapter Dam HaNiddah (Niddah 55b), that they impart impurity.",
+   "fix": "\"The ziva of a zav\" - and all of these are explained in the chapter \"The Blood of a Niddah\" (Niddah 55b), that they impart impurity"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "all of these are explained in the chapter \"The Blood of a Niddah\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "הוה גמר] אמינא טומאת ערב"
+   },
+   "problem": "The English belongs to Rashi line 1. This line says: [it were learned from a creeping animal], I would say that impurity until evening.",
+   "fix": "from a creeping animal], I would say that impurity until evening"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "too [it is impure]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ובהיסט נמי להכי אפקיה רחמנא"
+   },
+   "problem": "Rashi is listing why small flasks are pure with a zav in all his ways of imparting impurity. With heset too they are pure, as lines 15 to 17 conclude.",
+   "fix": "And with heset [a zav's moving it] too [it is pure], for this is why the Torah expressed"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "is fit to become impure by his touching it does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דכל שאינו ראוי לטמא במגעו אינו"
+   },
+   "problem": "The Hebrew says whatever is NOT fit to become impure by his touching does not become impure by his moving it. The English drops the first negative and reverses the rule.",
+   "fix": "is not fit to become impure by his touching it does not"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-025b-l42].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 mistranslated verb",
+   "quote": "that you render impure",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-025b-l42",
+    "quote": "שֶׁאַתֶּם מִטַּמְּאִין"
+   },
+   "problem": "The pointed verb is reflexive: impurities that you contract, not items that you make impure. The English turns the person who becomes impure into the one who gives impurity. The write-up (\"contract from a corpse\") is right.",
+   "fix": "all impurities that you contract from a corpse must be no less than seven days",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-025b-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss inconsistent within itself",
+   "quote": "the <i>halakha</i> that a mat becomes impure from semen",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-025b-l40",
+    "quote": "דּוּן מִינַּהּ וּמִינַּהּ"
+   },
+   "problem": "The gloss names semen as the source of the mat's law and then ends by comparing with a creeping animal. Abaye (lines 19 to 22) learns the mat from the creeping animal; Rashi line 41 does mention semen, so this is only an unclear gloss.",
+   "fix": "Name the creeping animal as the source in both places.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 321,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The letters of the Hebrew against a printed Vilna page.",
+  "Passages cited from other tractates (Niddah 55b), which are not in the packet. Verse numbers were checked from memory only."
+ ]
+}

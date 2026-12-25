@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-10a-c1",
+ "daf": "10a",
+ "pageReading": "Lines 1-12: the baraita continued from 9b. Ox stricter than fire: kofer, the thirty for a slave, no benefit once judged, liable when given to a deaf-mute, one of unsound mind or a child. Fire stricter than ox: mu'ad from its start. Pit stricter than fire: made for damage from the start, and liable when handed over. Fire stricter than pit: goes about and does damage, and consumes fit and unfit things. Lines 13-34: the Gemara asks why the ox's liability for vessels is not listed. It is Rabbi Yehudah (14-15); rejected from the end of the baraita, where unfit things are vessels (16-22); rather the Rabbis, and it left out this and hidden things (23-24); or Rabbi Yehudah, and unfit means licking a plowed field and singeing stones (24-27). Rav Ashi: let it teach the disqualified offering; for the Rabbis it is another omission, for Rabbi Yehudah what else was omitted (27-32)? Trampling a plowed field; rejected, since it is included in \"it usually goes about and does damage\" (32-34). Lines 34-43: the Mishnah's part of its damage. Baraita: pit of nine completed to ten, the last is liable (34-38). Not like Rabbi, who says the last for death and both for damage (38-41). Rav Pappa: it speaks of death and all agree; a second version has this as a question and answer (41-43). Lines 43-50: Rabbi Zeira objects from an ox given to five people with one careless (43-45); the Gemara rejects it as all or nothing (45-48). Rav Sheshet objects from one who adds a bundle (48-49); what is the case, cut off with the catchword (49-50).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "with fire one is not exempt for the burning of a person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אש לא חייב בה שריפת אדם"
+   },
+   "problem": "Rashi says that one is NOT liable for the burning of a person by fire, since he should have run away. The English says the opposite.",
+   "fix": "\"Which is not so with fire\" - with fire one is not liable for the burning of a person, for he should have run away,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "\"And what is fit\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ובין שאין ראוי"
+   },
+   "problem": "The opening words are about what is NOT fit for the fire. The English drops the negative.",
+   "fix": "\"And what is not fit\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "\"Is there nothing else\" - to say \"like one who prepared all of its damage\": \"But",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "להסיק בכלים: פלוגתא דרבי יהודה"
+   },
+   "problem": "This is the English of Rashi line 57, not of this line. Line 8 ends the comment on vessels not being fit for fire and opens the comment on the dispute of Rabbi Yehudah and the Rabbis.",
+   "fix": "to burn vessels as fuel: the dispute of Rabbi Yehudah"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "to burn vessels as fuel: the dispute of Rabbi Yehudah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ותו ליכא. למימר כהכשר כל נזקו: והא"
+   },
+   "problem": "This is the English of Rashi line 8, not of this line. Line 57 explains Rabbi Zeira's words \"is there nothing else\".",
+   "fix": "\"Is there nothing else\" - to say \"like one who prepared all of its damage\": \"But"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita compares three at a time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "חומר בשור מבאש חומר באש מבשור"
+   },
+   "problem": "The baraita compares two at a time: ox against fire, then fire against pit, each pair in both directions. It never compares three at once, and \"goes both ways\" fits only a pair.",
+   "fix": "The baraita compares two at a time, and each time it goes both ways."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the ox is exempt for vessels, which is not so with a pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "שהשור חייב בו את הכלים"
+   },
+   "problem": "The Hebrew says that the ox is LIABLE for vessels, which is not so with a pit. The text reverses it and contradicts step 1 of the same topic.",
+   "fix": "Why does the baraita not add that the ox is liable for vessels, which is not so with a pit?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הא מני ר' יהודה היא דמחייב על נזקי כלים בבור"
+   },
+   "problem": "Nothing on the page speaks of a doubt or of a rule to be stringent in doubt. The lines only identify whose view the baraita follows.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מתקיף לה רבי זירא ותו ליכא"
+   },
+   "problem": "The objection \"is there nothing else\" with the five guards is Rabbi Zeira's, not Rav Sheshet's. The two sages are exchanged through the topic; the page summary and Rashi 59-60 have the right order.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "מתקיף לה רב ששת והא איכא מרבה בחבילה"
+   },
+   "problem": "The objection from one who adds a bundle is Rav Sheshet's, not Rabbi Zeira's.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "היכי דמי אילימא דבלאו איהו לא הוה מינטר"
+   },
+   "problem": "\"What is the case?\" is the Gemara's rejection of the objection from the five guards. Rav Sheshet speaks only afterwards, on line 48, and no sage is named for this step.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: If the damage depended on one person, that person did all of it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אלא דבלאו איהו נמי מינטר מאי קעביד"
+   },
+   "problem": "The lines state no halacha. They only reject the five guards as an example, and the topic is cut off at the foot of the amud, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[4].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary link missing",
+   "quote": "Every \"ox\" taught here speaks of horn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כל שור דקתני הכא בקרן קמיירי"
+   },
+   "problem": "The second half of this line explains the word \"ox\" in the baraita, which stands in segment l01b, but the line is shown only under l07, where the ox is not mentioned. The first half does belong to l07.",
+   "fix": "Add bavakamma-010a-l01b to the links and keep l07.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-010a-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose added gloss",
+   "quote": "both flammable and non-flammable items",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-010a-l07",
+    "quote": "בֵּין דָּבָר הָרָאוּי לָהּ, וּבֵין"
+   },
+   "problem": "The added gloss explains \"not fit\" as non-flammable. The Gemara on line 20 first explains it as vessels, and Rashi 7-8 says the reason is that it is not usual to burn vessels as fuel, not that they cannot burn.",
+   "fix": "i.e., both what is usually burned as fuel and what is not.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 215,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's references to other chapters and tractates, beyond the folio numbers printed in his own text",
+  "Ids of topics on 9b, which are not in the packet"
+ ]
+}
