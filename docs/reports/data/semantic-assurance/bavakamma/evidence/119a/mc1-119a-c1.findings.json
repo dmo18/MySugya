@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-119a-c1",
+ "daf": "119a",
+ "pageReading": "Lines 1-2: from \"in any place\" it is learned that Rabbi Yehuda (118b) refers to the latter clause, for leniency. Lines 2-6: Rava buys vine branches from a sharecropper; Abaye objects from the Mishnah about produce watchmen; Rava distinguishes a watchman, with nothing in the land, from a sharecropper, who has a share. Lines 7-10: baraita, one may buy from watchmen who sit and sell with baskets and scales before them; \"hide it\" is forbidden; at the garden entrance, not behind it. Lines 10-14: from when one may buy from a robber: Rav, when most is his own; Shmuel, even a minority; Rav Yehuda instructs Adda the attendant by the second view. Lines 14-19: an informer's property, Rav Huna and Rav Yehuda, one permits and one forbids destroying it by hand, with a reason for each and no decision. Lines 19-22: Rav Chisda removes his sharecropper and applies a verse. Lines 22-33: Rav Huna and Rav Chisda dispute whose life Job 27:8 means, robbed or robber, each with a verse and a reading of the other verse; undecided. Lines 33-42: Rabbi Yochanan, robbing a perutah's worth is like taking the soul, four verses, and what each later verse adds (children, one who paid, indirect cause). Lines 42-47: baraita on buying from women, Abba Shaul, \"hide it\", charity collectors (small yes, large no), olive pressers (by measure yes, small amount no), Rabban Shimon ben Gamliel on the Upper Galilee. Lines 47-49: Ravina accepts jewelry in Machoza, Rabbah Tosfa'ah objects, for Machoza it is small. Lines 49-53: Mishnah on leftovers of launderer, carder, tailor and carpenter. Line 53: baraita, one may buy fluff from the launderer, who takes the two upper threads. Line 54: catchword, the baraita continues on the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אבל לא מאחורי הגינה"
+   },
+   "problem": "Nothing on these lines states a general rule about doubt or calls this baraita its source. The baraita only gives cases of buying from watchmen.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, undecided dispute presented as decided",
+   "quote": "The halacha follows this conclusion: The one who forbids destroying an informer's property thinks of the good children he may have",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "וח\"א אסור לאבדו ביד"
+   },
+   "problem": "The Gemara gives a reason for each view on an informer's property and does not decide. The bottom line presents one side as the halacha, and contradicts learning.resolution, which says no choice is made.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna and Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "רב הונא ורב חסדא חד אמר"
+   },
+   "problem": "The dispute about \"his life\" is between Rav Huna and Rav Chisda, not Rabbi Yochanan.",
+   "fix": "Rav Huna and Rav Chisda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "א\"ר יוחנן כל הגוזל את חבירו"
+   },
+   "problem": "The statement that whoever robs another of the worth of a perutah is as if he takes his soul, with its four verses, is Rabbi Yochanan's, not Rav Chisda's.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "For charity collectors the small amount is forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "גבאי צדקה לוקחין מהן דבר מועט"
+   },
+   "problem": "The baraita permits charity collectors to take a small thing and forbids a large one. The sentence says the reverse.",
+   "fix": "For charity collectors the small amount is permitted"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "מתני' מוכין שהכובס מוציא הרי אלו שלו"
+   },
+   "problem": "The rule about the launderer and the carder is the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "מה שהחרש מוציא במעצד הרי אלו שלו"
+   },
+   "problem": "The rule about the adze and the axe is part of the Mishnah. The Gemara and its baraita begin only on line 53.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three upper threads",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "הכובס נוטל שני חוטין העליונים"
+   },
+   "problem": "The baraita says two upper threads. Three is the number in the Mishnah on line 50.",
+   "fix": "the two upper threads"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "that it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דמותר"
+   },
+   "problem": "Rashi says it is permitted to destroy his body by hand, which is the basis of the argument for permitting destruction of his property.",
+   "fix": "in the second chapter of Avodah Zarah (26b) that it is permitted"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong English for the line",
+   "quote": "to take it all, since the black spoils the look of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "עליהם כאילו שפכו דם נקי: המית"
+   },
+   "problem": "The English belongs to Rashi line 75 on the launderer. This line speaks of counting the robbery as shedding innocent blood and opens the comment on the Gibeonites.",
+   "fix": "against them as if they shed innocent blood. \"He put to death"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[75].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong English for the line",
+   "quote": "against them as if they shed innocent blood. \"He put to death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     75
+    ],
+    "quote": "ליטול הכל לפי שהשחור מגנה את"
+   },
+   "problem": "The English belongs to Rashi line 37 on the children of Judah. This line says the launderer may take it all because the black spoils the look of the white.",
+   "fix": "to take it all, since the black spoils the look of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "Where he did give money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "דלא יהיב דמי"
+   },
+   "problem": "The opening words quoted by Rashi are \"where he did not give money\". The English drops the negative.",
+   "fix": "[\"Where he did not give money\"] - a person who takes by force gives money, and this one"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-119a-l13].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss that contradicts Rashi",
+   "quote": "instructed Adda,</b> his <b>attendant",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-119a-l13",
+    "quote": "לֵיהּ רַב יְהוּדָה לְאַדָּא דַּיָּילָא"
+   },
+   "problem": "The Hebrew has only \"Adda the attendant\". The added \"his\" makes him Rav Yehuda's own attendant, while Rashi (lines 11 and 12) says he was an attendant of the Sages.",
+   "fix": "instructed Adda the attendant [of the Sages]",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-119a-l45b].en"
+   ],
+   "severity": "S3",
+   "rule": "loose gloss against Rashi",
+   "quote": "where olives are exceptionally expensive",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-119a-l45b",
+    "quote": "מִנָּשִׁים זֵיתִים בְּמוּעָט בַּגָּלִיל הָעֶלְיוֹן,"
+   },
+   "problem": "Rashi (line 58) says that the oil is expensive there. The added gloss says that the olives are.",
+   "fix": "where oil is expensive",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 453,
+  "rashiLinesChecked": 91,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Line 2: the unpointed print has Rav where the pointed text, the shown English and the write-up have Rava. Abaye speaking to him fits Rava, but the page alone cannot settle the spelling (P20), so it is not filed.",
+  "Rashi line 45: the bracketed note that the print seems to mean the one who was robbed was not checked against another edition.",
+  "The Old French words in Rashi lines 66, 67, 82 and 84 and the Tosefta reference numbers in the shown English were not checked."
+ ]
+}

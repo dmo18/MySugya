@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-67b-c2",
+ "daf": "67b",
+ "pageReading": "L1-2: end of Ulla's statement begun on 67a: a stolen animal, like the lame one, has no remedy, before or after ye'ush. L2-5: Rava learns it from 'his offering, and not a stolen one'; before ye'ush it would be obvious, so it is after ye'ush; ye'ush does not acquire. L5-8: objection from Rava's own statement about stealing another's offering; either he retracted, or Rav Pappa said one of them. L8-11: Mishnah quote on fourfold or fivefold payment; why not learn ox from Shabbat to include beasts and birds. L11-13: Rava: ox and sheep twice. L13-27: which is extra; the end pair cannot be (would pay nine); tachtav twice is needed for the baraita on weak animals; the opening pair cannot be (steals two, slaughters or sells); conclusion: ox at the end and sheep at the beginning. L28-30: Mishnah: one who steals after a thief pays no kefel; Rav: only before ye'ush. L30-32: Rav Sheshet: Rav said it while dozing; baraita of Rabbi Akiva, rooted in sin; 'when? if before ye'ush' is cut off. L33: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Pappa learns from a different source",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "רבא אמר מהכא"
+   },
+   "problem": "Rava and Rav Pappa are exchanged throughout the topic. Rava brings the proof from 'his offering' and made the other statement; the answers are that Rava retracted, or that Rav Pappa said one of the two.",
+   "fix": "Swap the names: Rava learns it from here; it was Rava who spoke of stealing another's offering; Rava took one back, or Rav Pappa said one of them."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "איבעית אימא הדר ביה"
+   },
+   "problem": "The answer 'if you wish, say he retracted' is the anonymous Gemara speaking about Rava, not Rava himself.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla (continued from 67a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "ואיבעית אימא חד מינייהו"
+   },
+   "problem": "The second answer is the anonymous Gemara's; Ulla's statement ended at the top of the amud.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "יאוש לא קני"
+   },
+   "problem": "The page states no halachic ruling; it only draws a conclusion from one source. The bottom line also holds a reasoning remark, not a rule.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "he is exempt only if he steals two animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "עד דגניב תרי וטבח להו"
+   },
+   "problem": "The mistake considered is that he would be liable only if he steals two, not exempt only then.",
+   "fix": "whether we would then think that he is liable only if he steals two animals"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "one from each half of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "שור דסיפא ושה דרישא"
+   },
+   "problem": "The extra words are in the two halves of the Torah verse, not of the Mishnah.",
+   "fix": "one from each half of the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אימת אילימא לפני יאוש"
+   },
+   "problem": "Nothing on the page speaks of doubts or a rule of stringency; the argument is only cut off at Rav Sheshet's question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "he became stronger in sin, for he acquired it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ישלם תחתיו לאו מילתא היא"
+   },
+   "problem": "The English of line 4 belongs to line 18; line 4 says 'he shall pay in place of it; this is nothing, for one can say one in place of it is extra'.",
+   "fix": "he shall pay in place of it\". This is nothing, for one can say that one \"in place of it\" is extra"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "This is nothing, for one can say that one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "כלומר נתחזק בחטא שקנאו"
+   },
+   "problem": "The English of line 18 belongs to line 4.",
+   "fix": "that is to say, he became stronger in sin, for he acquired it and his actions"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "at the beginning is needed. \"That he became rooted\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "גויעים כדמתרגמינן ויגוע ואיתנגיד"
+   },
+   "problem": "The English of line 7 belongs to line 17.",
+   "fix": "dying ones, as we translate [into Aramaic] \"and he died\": \"ve'itnegid\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "dying ones, as we translate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "שה דרישא שנשתרש"
+   },
+   "problem": "The English of line 17 belongs to line 7.",
+   "fix": "sheep\" at the beginning. \"That he became rooted\" - he grew roots,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that he stole, he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הוא דגנב מחייב"
+   },
+   "problem": "The Hebrew says he is liable, not exempt.",
+   "fix": "that he stole, he is liable"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-067b-l09].en"
+   ],
+   "severity": "S2",
+   "rule": "Shown English: verse cited by the wrong verse number",
+   "quote": "(Deuteronomy 5:13)",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-067b-l09",
+    "quote": "נֵילַף ״שׁוֹר״–״שׁוֹר״ מִשַּׁבָּת"
+   },
+   "problem": "The verse quoted ('and the seventh day is Sabbath ... your ox') is Deuteronomy 5:14; 5:13 is 'six days you shall labor'.",
+   "fix": "(Deuteronomy 5:14)"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-067b-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "Shown English: bold words the Hebrew does not have",
+   "quote": "“Or sell it,”</b> which is referring",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-067b-l21",
+    "quote": "״וּמְכָרוֹ״ כְּתִיב – לְחַד"
+   },
+   "problem": "The Hebrew quotes 'and sells it' here; 'or sells it' is the answer of the next step (l22). The write-up has 'and sells it'.",
+   "fix": "“And sell it,”"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-067b-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "Shown English: bold words differ from the Hebrew",
+   "quote": "and slaughter it or sell it, he shall pay five oxen for it and",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-067b-l13",
+    "quote": "וּטְבָחוֹ וּמְכָרוֹ"
+   },
+   "problem": "The Gemara's proposed wording reads 'and slaughters it and sells it'; the English has 'or'.",
+   "fix": "and slaughter it and sell it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 20,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse numbers checked from memory, not from a text on this machine (Leviticus 1:3, Exodus 21:37, Deuteronomy 5:14).",
+  "Whether 'his offering, and not a stolen one' is a baraita (segment l02 and l04 call it one) cannot be decided from the page."
+ ]
+}

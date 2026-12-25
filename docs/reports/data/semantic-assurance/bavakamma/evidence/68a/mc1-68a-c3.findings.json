@@ -1,0 +1,301 @@
+{
+ "reviewId": "mc1-68a-c3",
+ "daf": "68a",
+ "pageReading": "Lines 1-3: continuing Rav Sheshet's question from 67b, 'entrenched' can only be after ye'ush, and if ye'ush acquires, he slaughters and sells his own. 3-5: answered as Rava said, he repeated the sin. 5-10: an anonymous 'come and hear' from the comparison of sale to slaughter (cannot be undone), again only after ye'ush, with the same question. 10-12: answered as Rav Nachman said, it excludes a transfer for thirty days. 12-16: a baraita in three clauses: theft then theft, second pays principal; theft and sale, second pays kefel; theft and slaughter, second pays principal. 16-22: the middle clause must be after ye'ush, so the middle and first clauses show ye'ush does not acquire, difficult for Rav. 23-29: Rava: the baraita is not in order; all is before ye'ush and the rulings of the middle and last clauses are switched. 30: Rav Pappa: do not switch, the last clause is Beit Shammai. 31: then the first and middle clauses are difficult for Rav. 31-35: Rav Zevid: all before ye'ush, the owner gave up hope when it was with the buyer; ye'ush alone also acquires, but only so do both thieves pay. 35-39: one who sells before ye'ush: Rav Nachman liable, Rav Sheshet exempt, with reasons. 39-42: Rav Sheshet's proof from Rabbi Akiva, answered by Rava. 42-45: proof from 'cannot be undone', answered by Rav Nachman. 45-46: Rabbi Elazar too holds the liability is after ye'ush; his words are cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "the first pays the fourfold and fivefold payment, since there was no ye'ush",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ולעולם לפני יאוש ואע\"פ דלא אהנו"
+   },
+   "problem": "This English does not translate this printed line. The Hebrew says it is really before ye'ush, and even though his action had no effect; the text shown belongs to entry 53.",
+   "fix": "and it is really before ye'ush, and even though his action had no effect"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "and it is really before ye'ush, and even though his action had no effect",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "ראשון משלם ד' וה' דלא הוי יאוש"
+   },
+   "problem": "This English does not translate this printed line. The Hebrew says the first thief pays the fourfold and fivefold payment, since there was no ye'ush; the text shown belongs to entry 8.",
+   "fix": "the first pays the fourfold and fivefold payment, since there was no ye'ush"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (negation dropped)",
+   "quote": "And do say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ולא תימא"
+   },
+   "problem": "The negative is lost. The lemma is 'do not say'; Rashi rejects the reading that ye'ush and a change of possession are both required.",
+   "fix": "\"And do not say\" - that the reason"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (reversed term)",
+   "quote": "therefore he is exempt only before ye'ush",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "הלכך לא מיחייב אלא בלפני יאוש"
+   },
+   "problem": "The Hebrew says that for Rav he is liable only before ye'ush. After ye'ush it is his own that he slaughters and sells. The English reverses liable to exempt.",
+   "fix": "therefore he is liable only before ye'ush"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מפני ששנה בחטא"
+   },
+   "problem": "Nothing on this amud or in its Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "פרט לשהקנה"
+   },
+   "problem": "The topic only answers two proofs by giving their words another meaning. No line states a halacha, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that on these answers the teachings can speak of a time before ye'ush",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לעולם לפני יאוש"
+   },
+   "problem": "It is Rashi (entries 8 and 19) who says that on these answers the case is before ye'ush. The Gemara's own lines here do not say it.",
+   "fix": "Rashi explains that on these answers the teachings can speak of a time before ye'ush."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rav Sheshet (continued from 67b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ת\"ש וטבחו או מכרו"
+   },
+   "problem": "The continued question of Rav Sheshet was answered on lines 3 to 5. Line 5 opens a new anonymous proof with 'come and hear', and the next two steps of the same proof are labelled Gemara. Rav Sheshet is not named as its speaker.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Both proofs use the same three steps",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אלא לאחר יאוש ואי ס\"ד קנייה"
+   },
+   "problem": "Each proof has two steps, the ones the sentence itself lists: the sale must be after ye'ush, and then he is selling his own.",
+   "fix": "Both proofs use the same two steps"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The proof asks three different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא לאחר יאוש ואי ס\"ד"
+   },
+   "problem": "The proof asks two things, the ones the field lists: whether the sale works, and whether ye'ush alone had already made the animal the thief's.",
+   "fix": "The proof asks two different things"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "רב פפא אמר לעולם לא תיפוך סיפא ב\"ש היא"
+   },
+   "problem": "Not switching and giving the last clause to Beit Shammai is Rav Pappa's answer, not Rav Zevid's. The page summary has it right.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "רב פפא אמר לעולם לא תיפוך סיפא ב\"ש היא"
+   },
+   "problem": "The one who says not to switch and that the last clause is Beit Shammai is Rav Pappa.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[11].speaker",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].argumentFlow[12].speaker",
+    "sugyot[1].argumentFlow[13].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "א\"ר זביד לעולם כולה לפני יאוש"
+   },
+   "problem": "The answer that the owner gave up hope when the animal was with the buyer and not with the thief is Rav Zevid's. The topic credits it to Rav Pappa throughout, against the summary and the source note of step 12.",
+   "fix": "Rav Zevid"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Rav Nachman holds him exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רב נחמן אמר חייב"
+   },
+   "problem": "Rav Nachman says that he is liable; Rav Sheshet is the one who exempts.",
+   "fix": "Rav Nachman holds him liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 478,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Who speaks the proof on line 5 in other editions or commentaries; only the page was used.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

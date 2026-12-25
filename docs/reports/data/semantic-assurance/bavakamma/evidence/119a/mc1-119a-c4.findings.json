@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-119a-c4",
+ "daf": "119a",
+ "pageReading": "Lines 1-2 (continued from 118b): from the words \"in any place\" the Gemara concludes that Rabbi Yehuda refers to the latter clause, to be lenient. Lines 2-7: Rava bought bundles of vine branches from a sharecropper; Abaye objects from the Mishnah about produce watchmen; Rava answers that a watchman has nothing in the land, a sharecropper has a share. Lines 7-10: a baraita permits buying from watchmen who sit and sell openly with baskets and scales, forbids it if they said to hide it, permits at the garden entrance and not behind it.\nLines 10-14: buying from a robber: Rav, not until most is his own; Shmuel, even a minority; Rav Yehuda instructed Adda like the lenient view. Lines 14-19: an informer's property: Rav Huna and Rav Yehuda, unassigned, dispute destroying it by hand; reasons: no stricter than his body, or perhaps he will have good children. Lines 19-22: Rav Chisda removes a sharecropper and applies Proverbs 13:22 to himself.\nLines 22-33: Rav Huna and Rav Chisda, unassigned, dispute whether \"his life\" in Job 27:8 is the victim's or the robber's; a verse for each, and each explains the other's verse; undecided. Lines 33-37: Rabbi Yochanan: robbing a perutah's worth is like taking his soul, with four verses. Lines 37-42: the later three verses answer three thoughts: his children, where he paid, where he only caused it (Saul, Nob and the Gibeonites).\nLines 42-47: baraita on buying from women, Abba Shaul on four or five dinars, hiding forbidden, charity collectors a small thing only, olive pressers by measure only, Rabban Shimon ben Gamliel on the Upper Galilee. Lines 47-49: Ravina accepts chains and bracelets in Machoza; Rabbah Tosfa'ah objects; for them it is a small thing.\nLines 49-53: Mishnah on leftovers of launderer, carder, tailor and carpenter. Lines 53-54: Gemara opens with a baraita on buying from the launderer and the two upper threads, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "If they said \"hide it\", it is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "הטמן אסור"
+   },
+   "problem": "The baraita forbids buying when they said to hide it. The text says it is permitted, and so also contradicts step 7, the quiz and the bottom line.",
+   "fix": "If they said \"hide it\", it is forbidden"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "אורי ליה רב יהודה לאדא דיילא"
+   },
+   "problem": "This step is the Gemara's report that Rav Yehuda instructed Adda. Shmuel does not speak on these lines; his view is only the one Rav Yehuda followed.",
+   "fix": "Gemara, reporting Rav Yehuda's instruction"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna and Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מ\"ד מותר לאבדו ביד לא יהא ממונו חמור מגופו"
+   },
+   "problem": "This is the reason for only one of the two views, the one who permits. Naming both sages gives the reason also to the one who forbids, whose different reason is given in step 7.",
+   "fix": "Gemara, for the one who permits"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "They answer four thoughts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "וכ\"ת הני מילי היכא דלא יהיב דמי"
+   },
+   "problem": "The Gemara raises three thoughts (three times \"if you would say\"): his children, where he paid, and where he caused it. The sentence itself then lists only three. Four is the number of verses, not of thoughts.",
+   "fix": "They answer three thoughts"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "answers it with the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "מחמס בני יהודה אשר שפכו דם נקי"
+   },
+   "problem": "The words quoted are a verse from the Prophets (Joel 4:19) that Rabbi Yochanan cites, not a Mishnah.",
+   "fix": "answers it with the verse"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "כל הגוזל את חבירו שוה פרוטה כאילו נוטל נשמתו ממנו"
+   },
+   "problem": "The page states no halachic decision here. Rabbi Yochanan's saying is a comparison about how grave robbery is, and the topic's own resolution leaves the dispute about the verse undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "הכובס נוטל שני חוטין העליונים והן שלו"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed negative",
+   "quote": "they did steal it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דכיון דמוכרין בפרהסיא לא גנבום"
+   },
+   "problem": "Rashi says that since they sell in public they did not steal it. The English drops the negative.",
+   "fix": "for since they sell in public, they did not steal it."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "that it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "דמותר לאבד גופו בידים"
+   },
+   "problem": "Rashi says that it is permitted to destroy his body by hand, which is the premise of the view that permits destroying his property.",
+   "fix": "in the second chapter of Avodah Zarah (26b) that it is permitted"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"Its owner of now\" - the robber, who has now become",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ולקט שכחה ופאה המתחלקין"
+   },
+   "problem": "The English belongs to Rashi line 32. This line speaks of the gleanings, forgotten sheaves and corner of the field that are distributed.",
+   "fix": "and the gleanings, forgotten sheaves and corner of the field, which are distributed"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and the gleanings, forgotten sheaves and corner of the field, which are distributed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "בעלים דהשתא. גזלן שנעשה עכשיו"
+   },
+   "problem": "The English belongs to Rashi line 29. This line explains \"its owner of now\" as the robber who has now become the owner.",
+   "fix": "\"Its owner of now\" - the robber, who has now become"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 804,
+  "rashiLinesChecked": 91,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Line 2: the printed line has רב זבין (Rav) where the pointed segment has רבא (Rava). The write-up follows the pointed text, and Abaye's direct objection fits Rava, but under P20 the reading needs outside witnesses, which I could not consult.",
+  "Tosefta reference numbers in the shown English, and the Hebrew letters against a printed Vilna page, cannot be checked from the packet. Verse references were checked from memory only."
+ ]
+}

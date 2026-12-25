@@ -1,0 +1,374 @@
+{
+ "reviewId": "mc1-117a-c1",
+ "daf": "117a",
+ "pageReading": "Lines 1-2: end of the question carried from 116b (law or fine) and Rav Huna bar Chiyya's answer: law is learned from, a fine is not. 2-6: source sought; baraita: first impure and libation, then also mixing terumah; suggested proof that a fine is not learned from. 7-9: rejected: first only a large loss, later a small loss too. 9-13: the father of Rabbi Avin has impure and mixing first, libation added; same proof; rejected: first like Rabbi Avin (14-15, arrow, one act, exempt), later like Rabbi Yirmeya (16-17, money at lifting, life at pouring). 17-21: Rav Huna bar Yehuda tells Rava he made a forced man who showed property liable; Rava has him reverse it from a baraita: showing exempt, by hand liable. 21: Rabbah: of his own accord is like by hand. 21-25: forced man showed and carried Rav Mari's wine; Rav Ashi exempts; Rabbis object; he answers that once set over it at the outset it is as burned. 25-28: Rabbi Abbahu objects from hand me this bundle; answer: two sides of a river; support from the word hand. 28-31: disputed net given to the king's officer: Abaye, he can say I gave mine; Rava objects, ban until he brings it and stands in court. 31-38: man insists on showing straw before Rav; Rav Kahana dislodges his neck; Rav reads Isaiah 51:20; Persians and Greeks; go up and raise no difficulties to Rabbi Yochanan for seven years. 38-50: Reish Lakish, lion, first row, silence, seven rows back, fox, difficulties, seven cushions, eyebrows, split lips, Rav Kahana dies, the rabbis explain, Rabbi Yochanan goes to the cave and saw that it was, cut off. 51: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three versions of the baraita need three different answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "איני והא תני אבוה דרבי אבין בראשונה היו אומרים המטמא והמדמע חזרו לומר אף המנסך"
+   },
+   "problem": "The page has only two versions of the baraita (lines 3 to 5 and 9 to 11) and two answers (lines 7 to 9 and 13). The summary and the misconception also say two/both.",
+   "fix": "The two versions of the baraita need two different answers."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in the three orders of the list",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "בראשונה היו אומרים המטמא והמדמע חזרו לומר אף המנסך"
+   },
+   "problem": "The list is given in two orders only: the first baraita and that of the father of Rabbi Avin.",
+   "fix": "in the two orders of the list"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi explains the three sides",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואי קנסא. הוא דקנסיה רב נחמן"
+   },
+   "problem": "There are two sides, law or fine, and Rashi explains those two.",
+   "fix": "Rashi explains the two sides"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the first three pay even though the damage cannot be seen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "או מנסך יינו של חבירו לע\"ז דאע\"ג דקמיה מנח ואין הזיקו ניכר משלם"
+   },
+   "problem": "The first list has two cases, making impure and pouring a libation, and Rashi says this about those two.",
+   "fix": "the first two pay even though the damage cannot be seen"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yirmeya: three moments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "משעת הגבהה קנייה איחייב ליה ממון מתחייב בנפשו לא הוי עד שעת ניסוך"
+   },
+   "problem": "Rabbi Yirmeya names two moments: the lifting and the pouring.",
+   "fix": "Rabbi Yirmeya: two moments"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רב הונא בר יהודה איקלע לבי אביוני אתא לקמיה דרבא"
+   },
+   "problem": "The sage who came to Bei Abiyonei and told Rava of his ruling is Rav Huna bar Yehuda. Rav Mari is the owner of the wine in the later case.",
+   "fix": "Rav Huna bar Yehuda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Huna bar Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ואחוי אחמרא דרב מרי בריה דרב פנחס בריה דרב חסדא"
+   },
+   "problem": "The wine shown to the non-Jews belonged to Rav Mari, son of Rav Pinchas, son of Rav Chisda. The two names are exchanged through the topic; the step text has 'the wine of Rav Huna bar Yehuda, son of Rav Pinchas'.",
+   "fix": "Rav Mari's wine"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Abaye rejects the man's claim as his defense",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמר אביי יכול לומר אנא כי מסרי דידי מסרי"
+   },
+   "problem": "Abaye accepts the claim: he says that the man can say it. Rava is the one who objects.",
+   "fix": "Abaye accepts the man's claim as his defense."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "רבא משמתינן ליה עד דמייתי ליה וקאי בדינא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The Gemara ends with Rava's words.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, to Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ההוא שותא דהוו מנצו עלה בי תרי"
+   },
+   "problem": "The Gemara tells the case. Rava speaks to Abaye only in the third step.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Rashi explains Rav's words about the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "קרי רב עילויה בניך עולפו שכבו בראש כל חוצות"
+   },
+   "problem": "Rav's words are about a verse (Isaiah 51:20). There is no Mishnah in this topic; Rashi's 'you did well to kill him' is on Rav's reading of the verse.",
+   "fix": "Rashi explains Rav's words about the verse as telling him that he did well."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אף ממון של ישראל כיון שנפל ביד עובדי כוכבים אין מרחמין עליו"
+   },
+   "problem": "The topic is a narrative and Rav is comparing, not ruling. No line states a halacha that follows this, so the field must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "by hand he is liable. \"Where he did not set them\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "משום דרגיל היה בכך לא גמרינן מיניה: המטמא. טהרותיו של"
+   },
+   "problem": "This is the English of Rashi line 29. Line 3 says that the fine was because he was used to doing this, and opens the comment on one who makes impure.",
+   "fix": "because he was used to doing this, we do not learn from it. \"One who makes impure\" - the pure food of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "because he was used to doing this, we do not learn from it. \"One who makes impure\" - the pure food of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ביד חייב: היכא דלא אוקמינהו."
+   },
+   "problem": "This is the English of Rashi line 3. Line 29 ends \"gave by hand he is liable\" and opens the comment on where he did not set them.",
+   "fix": "by hand he is liable. \"Where he did not set them\" -"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "the one who makes pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "מרובה ממדמע ומטמא דהפסידן"
+   },
+   "problem": "מטמא is one who makes impure, not pure.",
+   "fix": "the one who makes impure"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "so that if he does give it to him it is not possible",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "זה דאי לא יהביה נהליה לא מצי"
+   },
+   "problem": "The Hebrew says that if he does NOT give it to him, the oppressor cannot take it. The English drops the first negative and reverses the reason.",
+   "fix": "side, so that if he does not give it to him it is not possible"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "P18, term without a gloss",
+   "quote": "say \"mardin, mardin\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ואמרי מרדין מרדין"
+   },
+   "problem": "The words are left untranslated, though the English shown beside them gives \"murder\". A reader will not know what the Greeks say.",
+   "fix": "say \"mardin, mardin\" (murder, murder)",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-117a-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, wording differs from Rashi",
+   "quote": "as an antelope in a net",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-117a-l33",
+    "quote": "כְּתוֹא מִכְמָר"
+   },
+   "problem": "Rashi lines 41 and 42 explain the to'o as the wild ox, and the write-up follows him, while the shown English has an antelope.",
+   "fix": "like a wild ox in a net",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 649,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Variant readings and parallel sources outside the packet",
+  "The verse and Targum citations were compared from memory only, since no outside source may be opened",
+  "writeupFieldsChecked counts every text value in the write-up, including ids, types and notes"
+ ]
+}

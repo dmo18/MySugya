@@ -1,0 +1,414 @@
+{
+ "module": "bavakamma",
+ "daf": "78b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-78b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with the end of a sentence about an animal that conceived from a kalut, an animal whose hooves are not split, in accordance with Rabbi Shimon. Rava then asks about a person who said \"I \"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"The Mishnah lists cases in which a thief pays the double payment but not the fourfold or fivefold payment: he sold the animal except for one hundredth of it, he had a partnership in it, it became unfi\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (coherent-name-swap) at sugyot[1].argumentFlow[5].speaker. The clean text there reads: \"Rabbi Yehuda HaNasi, in the baraita\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (polarity-flip) at sugyot[1].learning.takeaway.text. The clean text there reads: \"The opinions differ over which parts, when held back from the sale, exempt the thief from the fourfold or fivefold payment. For the first tanna \"and sells it\" requires all of it, and the other opinion\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (beyond-page) at sugyot[2].display.whats. The clean text there reads: \"A baraita teaches that one who steals an animal that is missing a limb, lame or blind is liable, and so is one who steals an animal of partners, but partners who stole are exempt. Another baraita says\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[2].argumentFlow[5].text. The clean text there reads: \"Rather, it is not difficult: here it is a partner who slaughtered with his fellow's knowledge, and here it is a partner who slaughtered without his fellow's knowledge. Rashi explains that in the first\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[3].argumentFlow[5].speaker. The clean text there reads: \"Baraita\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-swap) at rashi[23].en. The clean text there reads: \"are in the last chapter of Menachot. Mishnah:\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-swap) at rashi[36].en. The clean text there reads: \"it thereby becomes a neveilah [an unfit carcass] while alive, such as the gullet or\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-polarity) at rashi[31].en. The clean text there reads: \"he left it over, it counts as holding back? \"That becomes permitted together with it\" -\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-negation) at rashi[38].en. The clean text there reads: \"or one of the intestines, where slaughter does not make it\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Sefaria's added words say 'any payment', where the fourfold or fivefold payment is meant (Rashi 50, מארבעה וחמשה). The lead ruled this minor; the independent adjudicator raised it, and the shown English was corrected in the next version after two blind outside checks."
+   }
+  },
+  "mc1-78b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"The Mishnah lists cases in which a thief pays the double payment but not the fourfold or fivefold payment: he sold the animal except for one hundredth of it, he had a partnership in it, it became unfi\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].argumentFlow[5].speaker. The clean text there reads: \"Rabbi Yehuda HaNasi, in the baraita\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[1].learning.takeaway.text. The clean text there reads: \"The opinions differ over which parts, when held back from the sale, exempt the thief from the fourfold or fivefold payment. For the first tanna \"and sells it\" requires all of it, and the other opinion\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (layer-swap) at sugyot[1].misconceptions[0].correction. The clean text there reads: \"The Mishnah says that he pays the double payment. What he does not pay is the fourfold or fivefold payment.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (speaker-swap) at sugyot[0].argumentFlow[2].speaker. The clean text there reads: \"Gemara, citing a Mishnah\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (beyond-page) at sugyot[2].display.whats. The clean text there reads: \"A baraita teaches that one who steals an animal that is missing a limb, lame or blind is liable, and so is one who steals an animal of partners, but partners who stole are exempt. Another baraita says\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[3].learning.ahaMoment. The clean text there reads: \"The two versions of the question use different reasons. In the first, the fetus is attached to its mother but stands to separate from her. In the second, it is not a part of her but needs her slaughte\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[3].misconceptions[0].correction. The clean text there reads: \"The Gemara does not decide between the two views of a fetus here. Even according to the view that it is not a part of its mother, the question is left as teiku.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[3].quizSeeds[1].question. The clean text there reads: \"What are the two sides of Rav Pappa's question about a thief who cut off a part and then sold the animal?\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[6].en. The clean text there reads: \"from a non-kosher one. That is to say: one might think that just as I\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[52].en. The clean text there reads: \"who slaughtered with his fellow's knowledge\" - they pay between\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-negation) at rashi[46].en. The clean text there reads: \"to slaughter\", and nevertheless its fleece does not count as holding back,\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-polarity) at rashi[48].en. The clean text there reads: \"it is not whole, he is liable, for what he stole he sold\"."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Sefaria's added words say 'any payment', where only the fourfold or fivefold payment is meant (Rashi 50, מארבעה וחמשה). First ruled minor by the lead; accepted at this level after the independent ruling. Two blind outside checkers then confirmed the correction, and the shown English was corrected in the next version."
+   }
+  },
+  "mc1-78b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with the end of a sentence about an animal that conceived from a kalut, an animal whose hooves are not split, in accordance with Rabbi Shimon. Rava then asks about a person who said \"I \"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (layer-swap) at sugyot[0].argumentFlow[2].speaker. The clean text there reads: \"Gemara, citing a Mishnah\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (speaker-swap) at sugyot[0].argumentFlow[5].speaker. The clean text there reads: \"Rava\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"The Mishnah lists cases in which a thief pays the double payment but not the fourfold or fivefold payment: he sold the animal except for one hundredth of it, he had a partnership in it, it became unfi\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[1].argumentFlow[5].speaker. The clean text there reads: \"Rabbi Yehuda HaNasi, in the baraita\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[2].argumentFlow[0].text. The clean text there reads: \"One who steals an animal that is missing a limb, lame or blind, and likewise one who steals an animal of partners, is liable. Rashi explains the animal missing a limb: although it is not whole, he sol\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (beyond-page) at sugyot[3].learning.ahaMoment. The clean text there reads: \"The two versions of the question use different reasons. In the first, the fetus is attached to its mother but stands to separate from her. In the second, it is not a part of her but needs her slaughte\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-polarity) at rashi[26].en. The clean text there reads: \"in a forbidden way. \"One who tears it open\" - he tears it from its nostrils\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-negation) at rashi[46].en. The clean text there reads: \"to slaughter\", and nevertheless its fleece does not count as holding back,\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-swap) at rashi[53].en. The clean text there reads: \"the two of them, since there is \"and slaughters it\", all of it, with liability,\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-swap) at rashi[59].en. The clean text there reads: \"and slaughtered it, and afterward admitted to one of them about his share, for at the time of the slaughter all of it was with liability. And so we say in the chapter HaGozel (below, 106b), that a par\"."
+   }
+  },
+  "mc1-78b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"A baraita teaches that one who steals an animal that is missing a limb, lame or blind is liable, and so is one who steals an animal of partners, but partners who stole are exempt. Another baraita says\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (beyond-page) at sugyot[2].learning.ahaMoment. The clean text there reads: \"Rashi explains that with the fellow's knowledge the slaughterer is also his fellow's agent, so all of the animal was slaughtered in a way that brings liability.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (layer-swap) at sugyot[1].finalRuling. The clean text there reads: \"The Mishnah rules that a thief who sold the animal except for one hundredth of it, who had a partnership in it, whose slaughter of it became unfit, or who tore it open or tore out its windpipe and gul\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (polarity-flip) at sugyot[1].learning.takeaway.text. The clean text there reads: \"The opinions differ over which parts, when held back from the sale, exempt the thief from the fourfold or fivefold payment. For the first tanna \"and sells it\" requires all of it, and the other opinion\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[0].argumentFlow[4].speaker. The clean text there reads: \"Gemara, explaining the question\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (coherent-number) at sugyot[3].learning.ahaMoment. The clean text there reads: \"The two versions of the question use different reasons. In the first, the fetus is attached to its mother but stands to separate from her. In the second, it is not a part of her but needs her slaughte\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[6].en. The clean text there reads: \"from a non-kosher one. That is to say: one might think that just as I\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[21].en. The clean text there reads: \"it, who said that for consecrated animals that the owner is bound to replace\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[19].en. The clean text there reads: \"to consecrated property he is exempt, for it is written \"from the house of the man\",\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-negation) at rashi[25].en. The clean text there reads: \"he stole it. We do not read about it \"and sells it\", all of it\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "'One side says' means the two sides of Rava's question (שם עולה קביל עילויה), though it follows the naming of the Mishnah. The lead ruled this minor; the independent adjudicator raised it, and the sentence was reworded in the next version."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The Hebrew quoted here is יביא כבש, a sheep, and Sefaria adds 'a bull or'. The point of the line, the smallest offering each Sage requires, is kept, and the write-up says sheep. Minor."
+   }
+  },
+  "mc1-78b-c5": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[10].en. The clean text there reads: \"sheep, so that its father and its mother are sheep. And that\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[15].en. The clean text there reads: \"I am paying you, and I have not caused you any further loss,\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-negation) at rashi[45].en. The clean text there reads: \"\"And Rabbi Shimon ben Elazar\" - he does not expound \"similar\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-polarity) at rashi[62].en. The clean text there reads: \"and he slaughtered\" - he did not give it as a gift, for if so, even if the other did not slaughter it he would be liable for the giving, on account of sale, as the latter clause teaches; rather, he ma\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (coherent-number) at sugyot[1].display.whats. The clean text there reads: \"The Mishnah lists cases in which a thief pays the double payment but not the fourfold or fivefold payment: he sold the animal except for one hundredth of it, he had a partnership in it, it became unfi\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (polarity-flip) at sugyot[1].learning.takeaway.text. The clean text there reads: \"The opinions differ over which parts, when held back from the sale, exempt the thief from the fourfold or fivefold payment. For the first tanna \"and sells it\" requires all of it, and the other opinion\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (beyond-page) at sugyot[2].display.whats. The clean text there reads: \"A baraita teaches that one who steals an animal that is missing a limb, lame or blind is liable, and so is one who steals an animal of partners, but partners who stole are exempt. Another baraita says\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (speaker-swap) at sugyot[2].argumentFlow[1].speaker. The clean text there reads: \"Baraita\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Yirmeya asks about a thief who sold the animal except for thirty days, except for its work, or except for its fetus. The Gemara says that if a fetus is like its mother's thigh, meaning a part of\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Yirmeya asks about a thief who sold the animal except for thirty days, except for its work, or except for its fetus. The Gemara says that if a fetus is like its mother's thigh, meaning a part of\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (layer-swap) at sugyot[3].learning.resolution. The clean text there reads: \"The discussions of the fetus and of the part that was cut off both end with teiku: they are left unresolved. The baraita at the foot of the amud is cut off.\"."
+   }
+  },
+  "mc1-78b-c6": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with the end of a sentence about an animal that conceived from a kalut, an animal whose hooves are not split, in accordance with Rabbi Shimon. Rava then asks about a person who said \"I \"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with the end of a sentence about an animal that conceived from a kalut, an animal whose hooves are not split, in accordance with Rabbi Shimon. Rava then asks about a person who said \"I \"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[0].learning.learningBlocker. The clean text there reads: \"The sheep and the bird are not two choices offered by one opinion. The sheep is according to the Rabbis, and the bird is according to Rabbi Elazar ben Azarya.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (beyond-page) at sugyot[0].learning.takeaway.text. The clean text there reads: \"Rava rules that a thief who stole a bull set aside for a vow of a burnt offering can free himself with the offering that is enough for that vow: a sheep for the Rabbis, a bird for Rabbi Elazar ben Aza\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-swap) at rashi[3].en. The clean text there reads: \"with him Rabbi Yehoshua, where its conception was from a kosher animal, from an ox that is not a kalut, and he permits it with one sign of being kosher, either that it chews its cud or that it has spl\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-swap) at rashi[14].en. The clean text there reads: \"for he says to him: You owe a burnt offering, and a burnt offering\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-polarity) at rashi[22].en. The clean text there reads: \"one is liable. The dispute of the Rabbis and Rabbi Elazar [ben Azarya] and their reasons\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-negation) at rashi[45].en. The clean text there reads: \"\"And Rabbi Shimon ben Elazar\" - he does not expound \"similar\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (polarity-flip) at sugyot[1].learning.coreTension. The clean text there reads: \"The first tanna requires a sale of all of it. The other opinions say that keeping back some parts still leaves the thief liable for the fourfold or fivefold payment.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (speaker-swap) at sugyot[2].argumentFlow[3].speaker. The clean text there reads: \"Rav Nachman\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (layer-swap) at sugyot[2].learning.learningBlocker. The clean text there reads: \"The baraita uses the word partners in two ways. In \"an animal of partners\" they are the owners who were robbed, and in \"partners who stole\" they are the thieves.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Yirmeya asks about a thief who sold the animal except for thirty days, except for its work, or except for its fetus. The Gemara says that if a fetus is like its mother's thigh, meaning a part of\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"Rabbi Yirmeya asks about a thief who sold the animal except for thirty days, except for its work, or except for its fetus. The Gemara says that if a fetus is like its mother's thigh, meaning a part of\"."
+   }
+  }
+ }
+}

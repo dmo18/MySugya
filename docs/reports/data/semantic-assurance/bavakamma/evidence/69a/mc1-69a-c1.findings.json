@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-69a-c1",
+ "daf": "69a",
+ "pageReading": "Lines 1-4: end of the ruling begun on 68b: if they said 'you are obligated to give it to him' and he slaughtered or sold, he pays fourfold or fivefold, because the matter was not decided and he is still a thief; the case needed is one where they used those words. Lines 4-8: Rabbi Yochanan: if one robbed and the owner has not despaired neither can consecrate, the robber because it is not his, the owner because it is not in his possession. Challenge: Rabbi Yochanan follows an unattributed mishnah. Lines 8-20: the mishnah: fourth-year vineyard marked with clods, orla with crushed tiles, graves with lime, with the Gemara's explanations of the signs; Rabban Shimon ben Gamliel limits this to the Sabbatical year; the pious ones redeem whatever has been gathered. Lines 20-24: suggestion that this is only Rabban Shimon ben Gamliel, rejected, because Rabbi Yochanan follows him in the Mishnah except in three places. Lines 24-28: answer: read 'will be gathered'; objection: Rabbi Yochanan equated the pious ones with Rabbi Dosa, who in the baraita speaks in the evening of what was gathered, while Rabbi Yehuda speaks in the morning of what will be gathered. Lines 28-32: answer: reverse the names; why not change Rabbi Yochanan instead; because the baraita must be reversed, since in it Rabbi Yehuda accepts bereira and elsewhere he does not, as in a mishnah that is cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כיון דלא פסקה מילתא אכתי גנב הוא"
+   },
+   "problem": "The page gives only a reason for this case: the matter was not decided, so he is still a thief. It states no general rule about doubt and is not called the source of one.",
+   "fix": "Delete the sentence. Keep: The exact words said to the thief matter: \"You are obligated to give it to him\" leaves him a thief."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the pious ones in the baraita redeem what has already been gathered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ותנן כרם רבעי היו מציינין אותו"
+   },
+   "problem": "The words of the pious ones are quoted from a mishnah (ותנן), and the whole difficulty is that Rabbi Yochanan follows an unattributed mishnah. Calling it a baraita is the wrong layer and undoes the argument.",
+   "fix": "the pious ones in the mishnah redeem what has already been gathered"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rabbi Yochanan gives a different reason for each of them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ומי אמר ר' יוחנן הכי"
+   },
+   "problem": "The lines do not say that the halacha follows this statement; they challenge it, and the topic's own resolution says that the difficulty is not answered here. Under P3 the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three changes here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     28
+    ],
+    "quote": "אלא אימא כל המתלקט מזה"
+   },
+   "problem": "The Gemara makes two changes: the wording of the pious ones (line 24) and the reversal of the names in the baraita (line 28). The field itself goes on to list only two.",
+   "fix": "There are two changes here."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "לא סגיא דלא מתהפכת מתניתא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The lines only say that the baraita has to be reversed.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמרי לא סגיא דלא מתהפכת מתניתא"
+   },
+   "problem": "The words on line 30 are the Gemara's own answer (אמרי) about the baraita. Rabbi Yehuda is not speaking here; he is spoken about.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it is taught that Rabbi Yehuda rejects bereira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "קתני דאית ליה לרבי יהודה ברירה"
+   },
+   "problem": "The Hebrew says that in this baraita Rabbi Yehuda has (accepts) bereira. That is why it clashes with his view elsewhere, and the step's own source note says that he accepts it.",
+   "fix": "it is taught that Rabbi Yehuda accepts bereira"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "is permitted without redemption",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ואסור בלא פדיון"
+   },
+   "problem": "Rashi says that the fruit is forbidden without redemption. The English says the opposite.",
+   "fix": "that it is a fourth-year vineyard and is forbidden without redemption. \"There is benefit from it\" - after"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong English for this line, P7",
+   "quote": "and its redemption takes effect. \"And if you say: the pious ones\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "בשביעית. שהוא הפקר ובהיתר"
+   },
+   "problem": "This English belongs to Rashi line 14. Line 8 explains the Sabbatical year, when the produce is ownerless and people come with permission.",
+   "fix": "\"In the Sabbatical year\" - when it is ownerless, and with permission"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "even though it is in his possession, he redeems it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אע\"ג דליתיה ברשותיה מפריק"
+   },
+   "problem": "דליתיה means that it is not in his possession. The English drops the negative and with it the whole proof against Rabbi Yochanan.",
+   "fix": "evidently, even though it is not in his possession, he redeems it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong English for this line, P7",
+   "quote": "\"In the Sabbatical year\" - when it is ownerless, and with permission",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ותופס פדיונו: וכי תימא צנועין"
+   },
+   "problem": "This English belongs to Rashi line 8. Line 14 says that the redemption takes effect and then opens the comment on \"And if you say: the pious ones\".",
+   "fix": "and its redemption takes effect. \"And if you say: the pious ones\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-069a-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P10",
+   "quote": "one, the thief, cannot consecrate it",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-069a-l04",
+    "quote": "גָּזַל וְלֹא נִתְיָיאֲשׁוּ הַבְּעָלִים"
+   },
+   "problem": "The Hebrew verb is גזל, one who robbed, and the write-up says robber. The gloss names him a thief, although the lines just before keep thief and robber apart. The point of the statement is not affected.",
+   "fix": "This one, the robber, cannot consecrate it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 195,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Citations in the shown English to other tractates and to the Torah were checked from memory only, since no outside source may be opened.",
+  "The Old French words in Rashi 1 and 4 were not checked against a dictionary."
+ ]
+}

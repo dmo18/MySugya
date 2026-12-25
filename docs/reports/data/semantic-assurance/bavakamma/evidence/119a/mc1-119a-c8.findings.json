@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-119a-c8",
+ "daf": "119a",
+ "pageReading": "Lines 1-2: from \"in any place\" the Gemara concludes that the statement (Rabbi Yehuda, 118b) refers to the latter clause and is lenient. 2-6: the Mishnah's \"not from produce watchmen\"; Rava buys vine branches from a sharecropper, Abaye objects from the Mishnah, Rava distinguishes a watchman (nothing in the land) from a sharecropper (has a share). 7-10: baraita: one may buy from watchmen who sit and sell with baskets and scales before them; \"hide it\" is forbidden; at the garden entrance, not behind it. 10-14: robber: Rav, when most is his own; Shmuel, even a minority; Rav Yehuda instructed Adda like the view of a minority. 14-19: informer's property, Rav Huna and Rav Yehuda, one permits destroying it by hand (not stricter than his body), one forbids (perhaps good children); undecided. 19-22: Rav Chisda removed his sharecropper and applied Proverbs 13:22 to himself. 22-33: Job 27:8, Rav Huna and Rav Chisda, the life of the robbed or of the robber; a verse for each and how each reads the other's verse; undecided. 33-42: Rabbi Yochanan, robbing a perutah's worth is like taking a soul, four verses; the Gemara explains the need for each: sons and daughters, where he paid, where he only caused it (Saul, Nob and the Gibeonites). 42-47: the Mishnah's \"but one may buy from the women\"; baraita: wool in Judea, linen in the Galilee, not wines, oils, flours, nor from slaves or children; Abba Shaul, four or five dinars for a head covering; \"hide it\" forbidden; charity collectors a small thing only; olive pressers by measure and not a small amount; Rabban Shimon ben Gamliel on the Upper Galilee. 47-49: Ravina in Machoza, Rabbah Tosfa'ah's objection, a small thing for them. 49-53: Mishnah on leftovers of launderer, carder, tailor and carpenter. 53-54: Gemara opens with a baraita on the launderer, cut off at the foot of the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "If they said \"hide it\", it is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "וכולן שאמרו הטמן אסור"
+   },
+   "problem": "The baraita says that wherever they said \"hide it\", buying is forbidden. The sentence says the opposite, and contradicts the resolution, step 7, the quiz and the bottom line of the same topic.",
+   "fix": "If they said \"hide it\", it is forbidden"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לוקחין מהן כשהן יושבין ומוכרין"
+   },
+   "problem": "Neither the baraita nor Rashi says anything about later practice. The sentence is an added claim.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "א\"ל אביי והא תנן ולא משומרי פירות"
+   },
+   "problem": "Abaye raises this objection to Rava, and what he quotes is the Mishnah (תנן), not a baraita. The step's own source note names Abaye.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chisda instructed Adda ... dispute between Rav Huna and Rav Chisda ... Rav Yehuda had a sharecropper",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     20
+    ],
+    "quote": "אורי ליה רב יהודה לאדא"
+   },
+   "problem": "Rav Yehuda and Rav Chisda are exchanged through the whole topic. Rav Yehuda instructed Adda (line 13); the dispute about an informer's property is between Rav Huna and Rav Yehuda (lines 14 and 15, רב הונא ורב יהודה); and it was Rav Chisda who had the sharecropper, removed him and applied the verse to himself (lines 19 to 22, רב חסדא הוה ליה ההוא אריסא; Rashi 22, רב חסדא צדיק). The page summary has the informer dispute right.",
+   "fix": "Exchange the two names in every listed field: Rav Yehuda instructed Adda; Rav Huna and Rav Yehuda dispute the informer's property; Rav Chisda had the sharecropper and applied the verse to himself."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "חד אמר מותר לאבדו ביד וח\"א אסור לאבדו ביד"
+   },
+   "problem": "The Gemara gives a reason for each view on an informer's property and does not decide. The bottom line presents one side of an undecided dispute as the halacha, and contradicts the topic's own resolution field.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that for the robbery that they did, it is counted against them as if they shed innocent blood.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מגזל שעשו מעלה אני עליהם כאילו שפכו דם נקי"
+   },
+   "problem": "This explanation of the verse is Rashi's (Rashi 36 and 37). On these lines the Gemara only quotes the verse.",
+   "fix": "Rashi explains that for the robbery that they did, it is counted against them as if they shed innocent blood."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a woman may sell for five or five dinars",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מוכרת אשה בארבעה וחמשה דינר"
+   },
+   "problem": "Abba Shaul says four or five dinars, not \"five or five\". The step's own label has \"Four or five dinars\".",
+   "fix": "a woman may sell for four or five dinars"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "[\"But the life of his sons and daughters, no\"] - for ... and they sell produce by weight in the way of merchants,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "ומוכרין פירות במשקל כדרך התגרים"
+   },
+   "problem": "The English of Rashi 5 and Rashi 43 is exchanged. Rashi 5 says that they sell produce by weight in the way of merchants; Rashi 43 is the heading [אבל נפש בניו ובנותיו לא] and the word that opens its comment.",
+   "fix": "Rashi 5: \"and they sell produce by weight in the way of merchants,\". Rashi 43: \"[\"But the life of his sons and daughters, no\"] - for\"."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "that it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "דמותר לאבד גופו בידים"
+   },
+   "problem": "Rashi says that it is permitted to destroy the informer's body by hand. The English says forbidden, which also breaks the argument that his property should not be stricter than his body.",
+   "fix": "in the second chapter of Avodah Zarah (26b) that it is permitted"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negative dropped, P7",
+   "quote": "and does give up any of his share",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מדקדק בחלוקה ואינו מוותר מחלקו כלום"
+   },
+   "problem": "Rashi says that he does not give up anything of his share. The English dropped the \"not\" and says the opposite.",
+   "fix": "in the division and does not give up any of his share. Another"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 465,
+  "rashiLinesChecked": 91,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Line 2: the printed line has רב זבין and the pointed segment l02 has רבא זבין. The write-up follows the pointed text (Rava). Under P20 this needs an outside check; the page alone cannot decide it.",
+  "Tosefta numbers in the shown English (11:5, 11:8, 11:13) and the cross reference to I Samuel 22 were not looked up; Bible citations were checked from memory only, because no outside source was allowed.",
+  "The Old French words in Rashi 66, 67, 82 and 84 were not checked against an outside source."
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-117b-c4",
+ "daf": "117b",
+ "pageReading": "Lines 1 to 11: a snake is coiled around the cave. Rabbi Yochanan asks it to open for teacher to disciple, colleague to colleague (no), then disciple to teacher (it opens). He prays and raises Rav Kahana, says he would not have been hurt had he known his way, and invites him. Rav Kahana will come only if he can pray that he not die again, 'since the time has passed' (his own words in Rashi). He wakes him, asks all his doubts, and they are resolved; hence 'I said it was yours, it is theirs'. Lines 11 to 22: a man showed Rabbi Abba's silk. Three Sages, with Rabbi Ile'a beside them, think to make him liable from the Mishnah of the judge who erred; Rabbi Ile'a quotes Rav: only where he took and gave by hand. They send to Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat, who hold him liable from the Mishnah of the robber, established as showing. Lines 22 to 27: silver cup given to thieves; Rabbah exempts, Abaye objects, Rav Ashi: it depends on whether the man is wealthy. Lines 28 to 32: purse for captives; Rava exempts, Abaye objects, Rava: no greater redemption than this. Lines 32 to 42: donkey on the ferry; Rabbah exempts the one who pushed it, Abaye objects, Rabbah: it was a pursuer from the start. Rabbah's rules: pursuer exempt for all vessels because liable with his life; pursued exempt for the pursuer's vessels, liable for others'; rescuer exempt for all, not by strict law. Line 42: Mishnah, a river flooded it, 'here is yours before you'. Lines 42 to 51: baraita, Rabbi Elazar requires another field, the Sages do not; he reads inclusions and limitations (all but documents), they read general and detail (movable with intrinsic value; land, slaves and documents out). Lines 51 to 54: baraita on a stolen cow, what is that dispute; Rav Pappa begins, cut off at the foot, with the catchword 'cow'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara (continued from 117a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אי מצית למיבעי רחמי דתו לא שכיבנא אזילנא"
+   },
+   "problem": "The condition is spoken by Rav Kahana in reply to Rabbi Yochanan, on this amud. It is neither the Gemara's voice nor continued from 117a. The step's own label calls it Rav Kahana's condition.",
+   "fix": "Rav Kahana"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: invented general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ואוקימנא דאחוי אחוויי"
+   },
+   "problem": "Nothing in this topic speaks about doubt or stringency. The Mishnah was explained as a case of showing, and no such general rule is drawn from it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אזל לגבייהו חייבי ממתני"
+   },
+   "problem": "The page reports that two judges held one man liable. It never says that the halacha follows them, and the first judges did not hold him liable themselves.",
+   "fix": "Leave finalRuling empty, or name it only as the ruling of Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "He came before Abaye, who exempted him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אתא לקמיה דרבא פטריה א\"ל אביי והא מציל עצמו בממון חבירו"
+   },
+   "problem": "Abaye and Rava are exchanged through the whole topic. Abaye raises the objection in both cases (lines 24 and 31), and Rava exempts the man with the purse and answers that there is no greater redemption of captives. The write-up also contradicts its own source note ('Rava exempted him') and the English shown.",
+   "fix": "Exchange the two names throughout: Abaye objects to Rabbah about the cup and to Rava about the purse; Rava exempts the man with the purse and gives the answer."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "A pursued person who broke the pursuer's vessels is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ונרדף ששיבר את הכלים של רודף פטור"
+   },
+   "problem": "The Hebrew says he is exempt. The step says the opposite, and contradicts the rest of the topic.",
+   "fix": "A pursued person who broke the pursuer's vessels is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita rules that if a river flooded the stolen field",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מתני' שטפה נהר אומר לו הרי שלך לפניך"
+   },
+   "problem": "This rule is the Mishnah, not a baraita. The baraita is the next source, in which Rabbi Elazar disagrees.",
+   "fix": "The Mishnah rules that if a river flooded the stolen field"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides read the same verses by three different methods",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     47
+    ],
+    "quote": "ורבנן דרשי כללי ופרטי"
+   },
+   "problem": "There are two sides, Rabbi Elazar and the Sages, and two methods of reading. The learning blocker likewise says 'three tests' although the Hebrew gives two (movable, and with value in itself: דבר המיטלטל וגופו ממון), and the field itself lists only two.",
+   "fix": "the two sides read the same verses by two different methods; 'the two ways of reading the verses'; 'an item must pass two tests'"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "I would have gone into exile.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אי לאו דנסיבנא כהנתא לאו אנא גלאי"
+   },
+   "problem": "Rav Kahana says that had he not married a priest's daughter he would NOT have gone into exile. The negative לאו was dropped, so the comment says the reverse.",
+   "fix": "I would not have gone into exile. They said to him: But"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and rebellious son\": And these are the ones who may be stopped even at the cost of their lives:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "מבסרא ליה ואנתתיה דאבוה מיקרא"
+   },
+   "problem": "This English translates Rashi entry 50, not this line. This line finishes Rabbi Yochanan's saying about a person whose mother despises him while his father's wife honors him.",
+   "fix": "despises him, and whose father's wife honors him,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "despises him, and whose father's wife honors him,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "סורר ומורה ואלו ניתנו להציל בנפשו"
+   },
+   "problem": "This English translates Rashi entry 29, not this line. This line finishes the name of the chapter and opens the quoted Mishnah about those who may be stopped at the cost of their lives.",
+   "fix": "and rebellious son\": And these are the ones who may be stopped even at the cost of their lives:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "he is exempt with his life through this pursuit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "מתחייב בנפשו הוא ברדיפה זו"
+   },
+   "problem": "מתחייב בנפשו means liable with his life. That liability is the reason he is exempt from paying, so \"exempt with his life\" reverses the reason.",
+   "fix": "he is liable with his life through this pursuit,"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-117b-l04].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss that contradicts Rashi, P10",
+   "quote": "The Gemara comments: Since the time decreed for his death",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-117b-l04",
+    "quote": "הוֹאִיל וַחֲלֵיף שַׁעְתָּא, חֲלֵיף"
+   },
+   "problem": "The Hebrew has no change of speaker here. Rashi (entries 5 to 13) reads these words, in both of his explanations, as Rav Kahana's own reason for not going, not as a comment by the Gemara about the time decreed for his death. The write-up follows Rashi, so the two disagree on the screen.",
+   "fix": "Give the words to Rav Kahana, as the end of his reply: since the time has passed, it has passed.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 688,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Whether Rav Ashi's statement explains Rabbah's ruling (as the shown English says) or replaces it: the page does not settle this.",
+  "The wording of the sources Rashi quotes from Pesachim, the Jerusalem Talmud and Sanhedrin was checked only as printed on this page.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

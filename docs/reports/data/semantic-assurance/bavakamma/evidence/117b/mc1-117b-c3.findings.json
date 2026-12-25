@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-117b-c3",
+ "daf": "117b",
+ "pageReading": "Lines 1-11: the snake around the cave; Rabbi Yochanan asks to enter as teacher to disciple and colleague to colleague (no opening), then as disciple to teacher; it opens, he prays and raises Rav Kahana, apologizes and invites him; Rav Kahana's condition; Yochanan wakes him, asks all his doubts, he resolves them; 'it was yours, it is theirs'. Lines 11-22: the man who showed Rabbi Abba's silk; Abbahu, Chanina bar Pappi, Yitzchak Nappacha with Ile'a; proposal from the judge Mishnah; Ile'a in Rav's name limits it to taking and giving by hand; sent to Shimon ben Elyakim and Elazar ben Pedat who hold him liable from the robber's field Mishnah, explained as showing. Lines 22-32: silver cup deposit, Rabbah exempts, Abaye objects, Rav Ashi looks at whether he is wealthy; captives' purse, Rava exempts, Abaye objects, no greater redemption than this. Lines 32-42: donkey on the ferry, pushed off, Rabbah exempts, Abaye objects, he was a pursuer from the start; Rabbah's rules for pursuer, pursued, rescuer; not strict law. Lines 42-54: Mishnah flooded field; baraita Rabbi Elazar against Sages; readings by inclusion/limitation and general/detail; second baraita about a cow; Rav Pappa's answer cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "and I will stand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ולא אעמוד"
+   },
+   "problem": "Rashi says he will NOT stand with Rabbi Yochanan any more; the 'not' is missing, so the line says the opposite.",
+   "fix": "rather, I will go to my home alive, and I will not stand"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "he mocked him for having been dead and come back to life",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ואית דמפרש הואיל וחליף שעתא"
+   },
+   "problem": "The English of this line is that of another line (line 24); the Hebrew opens the second explanation, 'And some explain: since the time has passed'.",
+   "fix": "And some explain: \"since the time has passed\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "And some explain: \"since the time has passed\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שהיה מת וחיה"
+   },
+   "problem": "The Hebrew says that the man mocked him for having died and come back to life; the English gives the text of line 11.",
+   "fix": "that he mocked him for having been dead and come back to life. He said to him: The"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דאדבורא בעלמא"
+   },
+   "problem": "Line 35 opens with חייב, completing 'for mere speech he is liable'; the English says exempt, the opposite.",
+   "fix": "he is liable. \"When he took and gave with his own hand\" - and for all of them"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.display.whats",
+    "sugyot[1].authored.argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name / P8",
+   "quote": "Rabbi Abbahu Nappacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ור' יצחק נפחא"
+   },
+   "problem": "The title Nappacha belongs to Rabbi Yitzchak, not Rabbi Abbahu.",
+   "fix": "Rabbi Abbahu, Rabbi Chanina bar Pappi and Rabbi Yitzchak Nappacha sat"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the first word as waking him from his sleep",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "הקיצו משנתו"
+   },
+   "problem": "That תייריה means waking him from his sleep is Rashi's explanation, not a statement of the Gemara.",
+   "fix": "Rashi explains the first word as waking him from his sleep."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אזל לגבייהו חייבי'"
+   },
+   "problem": "The page reports only that the two judges held the man liable; it does not state that the halacha follows this.",
+   "fix": "Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat held the man who showed the silk liable."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement about later practice",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ולא מן הדין"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 obligated / exempt",
+   "quote": "is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ששיבר את הכלים של רודף פטור"
+   },
+   "problem": "A pursued person who broke the pursuer's vessels is exempt, not obligated.",
+   "fix": "A pursued person who broke the pursuer's vessels is exempt"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].authored.learning.coreMove",
+    "sugyot[4].authored.learning.resolution",
+    "sugyot[4].authored.learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides read the same verses by three different methods",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ריבויי ומיעוטי"
+   },
+   "problem": "There are two sides and two methods (Rabbi Elazar: inclusion and limitation; the Sages: general and detail), and the Sages' reading names two tests; the fields say three sides, three methods ('three ways of reading') and 'three tests'.",
+   "fix": "the two sides read the same verses by two different methods; two ways of reading; two tests"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].authored.argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "במאי קא מיפלגי"
+   },
+   "problem": "The explanation of Rabbi Elazar's reading is the anonymous Gemara; Rav Pappa speaks only at line 53 about the cow.",
+   "fix": "Gemara, explaining Rabbi Elazar"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-117b-l39].en"
+   ],
+   "severity": "S2",
+   "rule": "Shown English adds a gloss that contradicts the Hebrew's usage",
+   "quote": "i.e., the individual attempting murder",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-117b-l39",
+    "quote": "בֵּין שֶׁל נִרְדׇּף בֵּין שֶׁל כׇּל אָדָם"
+   },
+   "problem": "In this passage נרדף is the intended victim and the would-be murderer is called רודף (see line 37, 'a pursued one who broke the vessels of the pursuer'); the gloss identifies the pursued party as the one attempting murder.",
+   "fix": "belonged to the pursued individual, i.e., the intended victim",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 720,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna scan",
+  "Whether the baraita/Mishnah cross-references (Bekhorot 28b, Sanhedrin, Pesachim 49a) match their sources beyond the packet"
+ ]
+}

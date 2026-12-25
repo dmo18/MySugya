@@ -1,0 +1,330 @@
+{
+ "reviewId": "mc1-117b-c1",
+ "daf": "117b",
+ "pageReading": "Lines 1-11: the snake coiled around the cave does not open for teacher to disciple or colleague to colleague, but opens for disciple to teacher. Rabbi Yochanan prays and raises Rav Kahana, and invites him; Rav Kahana sets a condition, that he not die again. Rabbi Yochanan asks him all his doubts and he resolves them; hence \"I said it was yours, it is theirs\".\nLines 11-22: a man showed Rabbi Abba's silk. Rabbi Abbahu, Rabbi Chanina bar Pappi and Rabbi Yitzchak Nappacha sat with Rabbi Ile'a beside them. They thought to make him liable from the Mishnah of the erring judge; Rabbi Ile'a quotes Rav that this is when he took and gave by hand. He is sent to Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat, who hold him liable from the Mishnah of the robber's field, established as a case of showing.\nLines 22-32: silver cup given to thieves: Rabbah exempts, Abaye objects, Rav Ashi looks at whether the man is wealthy. Purse for captives: Rava exempts, Abaye objects, Rava answers that no redemption of captives is greater.\nLines 32-42: donkey on the ferry: Rabbah exempts, Abaye objects, Rabbah answers that this one was a pursuer from the start. Rabbah's rules: pursuer exempt for all vessels, being liable with his life; pursued exempt for the pursuer's vessels, liable for others'; one who chases to save exempt for all, not by strict law.\nLines 42-54: Mishnah: river flooded it, \"here is yours before you\". Baraita: Rabbi Elazar requires another field, the Sages do not. Rabbi Elazar expounds inclusions and limitations, excluding only documents; the Sages general and detail, excluding land, slaves and documents. Second baraita about a cow; Rav Pappa's answer is cut off. Line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שייליה כל ספיקא דהוה ליה ופשטינהו"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any ruling; the unit is a narrative with no view to rule by.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Elazar, Rabbi Chanina bar Pappi and Rabbi Yitzchak Nappacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "יתיב ר' אבהו ור' חנינא בר פפי"
+   },
+   "problem": "The first of the Sages who sat is Rabbi Abbahu, not Rabbi Elazar.",
+   "fix": "Rabbi Abbahu, Rabbi Chanina bar Pappi and Rabbi Yitzchak Nappacha"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Abbahu ben Pedat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ורבי אלעזר בן פדת דדייני דינא"
+   },
+   "problem": "The second judge of indirect damage is Rabbi Elazar ben Pedat. Rabbi Abbahu was one of the first group.",
+   "fix": "Rabbi Elazar ben Pedat"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "א\"ל אביי והא מציל עצמו בממון חבירו"
+   },
+   "problem": "The objection about the purse is spoken by Abaye by name, as the step text itself says.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אלא אמר רב אשי חזינן אי איניש אמיד"
+   },
+   "problem": "The page gives no halachic decision here. Rav Ashi only says for what the thieves came, and nothing says that the halacha follows this.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "For the pursuer's vessels he is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ונרדף ששיבר את הכלים של רודף פטור"
+   },
+   "problem": "The pursued person is exempt for the vessels of the pursuer. The answer reverses this and contradicts the rest of the topic.",
+   "fix": "For the pursuer's vessels he is exempt."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah shows a dispute",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ת\"ר הגוזל שדה מחבירו ושטפה נהר"
+   },
+   "problem": "The dispute of Rabbi Elazar and the Sages is in a baraita, opened by the formula for one. The Mishnah has only the one undisputed ruling. The same field later calls the cow source a second baraita.",
+   "fix": "A baraita shows a dispute"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides read the same verses by three different methods",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     47
+    ],
+    "quote": "ורבנן דרשי כללי ופרטי"
+   },
+   "problem": "There are two sides, Rabbi Elazar and the Sages, and two methods.",
+   "fix": "the two sides read the same verses by two different methods"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three ways of reading the verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ר\"א דרש ריבויי ומיעוטי"
+   },
+   "problem": "The Gemara gives two ways of reading: including and limiting, and general statement and detail.",
+   "fix": "the two ways of reading the verses"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an item must pass three tests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "מה הפרט דבר המיטלטל וגופו ממון"
+   },
+   "problem": "There are two tests, movable and having value in itself, as the rest of the sentence lists.",
+   "fix": "an item must pass two tests"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and I will stand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ולא אעמוד עוד אצלך פן אמות"
+   },
+   "problem": "Rashi says that he will NOT stand with him any more; the negative was dropped.",
+   "fix": "rather, I will go to my home alive, and I will not stand"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "and dig under the bank, and it spreads into",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "למקום תורה גלית א\"ל לאו אנא"
+   },
+   "problem": "This is English for Rashi line 61, about the river. Line 17 is the exchange with Rav Kahana about exile.",
+   "fix": "you went into exile to a place of Torah! He said [to them]: I did not"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "you went into exile to a place of Torah! He said [to them]: I did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "וכורין תחת השפה ומתפשט בתוך"
+   },
+   "problem": "This is English for Rashi line 17. Line 61 describes the water digging under the river bank.",
+   "fix": "and dig under the bank, and it spreads into"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דאדבורא בעלמא חייב"
+   },
+   "problem": "Rashi says that the judge is liable for mere speech, which is why the case was first thought a source. The English says the opposite.",
+   "fix": "he is liable"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-117b-l39].en"
+   ],
+   "severity": "S3",
+   "rule": "S2 or S3, gloss on the shown English",
+   "quote": "i.e., the individual attempting murder",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-117b-l39",
+    "quote": "בֵּין שֶׁל נִרְדׇּף"
+   },
+   "problem": "The gloss makes the pursued person here the would-be murderer. In the lines just before, the same word is the intended victim, set against the pursuer, and the write-up on the same screen uses it that way. Possibly S2; the page has no Rashi on the word.",
+   "fix": "i.e., the intended victim (or no gloss)",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-117b-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the Master come with me",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-117b-l04",
+    "quote": "לֵיתֵי מָר בַּהֲדַן"
+   },
+   "problem": "The bold words give a singular for the plural \"with us\". The write-up has \"with us\" correctly.",
+   "fix": "the Master come with us"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 122,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Whether the outside sources that Rashi and the shown English cite (Pesachim 49a, Jerusalem Talmud Berakhot, Bekhorot 28b, the chapter in Sanhedrin) say what is claimed: no outside text was opened.",
+  "Whether lines 40 to 42 (not by strict law) are Rabbah's own words, as the write-up labels them, or a note by the Gemara, as the shown English says: the Hebrew has no new speaker formula and does not settle it."
+ ]
+}

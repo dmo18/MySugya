@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-78b-c1",
+ "daf": "78b",
+ "pageReading": "Line 1: end of the 78a sentence, conceived from a kalut, as Rabbi Shimon. Lines 1 to 8: Rava asks whether a thief who stole a bull set aside for a vow of a burnt offering frees himself with a sheep (Rabbis) or a bird (Rabbi Elazar ben Azarya), two opinions in a Mishnah; the two sides are the name of a burnt offering against the mitzvah in the best way; Rava resolves that he does. Lines 8 to 10: Rav Acha son of Rav Ika teaches it as a direct statement. Lines 10 to 12: Mishnah, sale except one hundredth, partnership, failed slaughter, tearing: double payment only. Lines 12 to 14: Rav, a part permitted through slaughter; Levi and a baraita, even fleece. Lines 14 to 19: baraita of the first tanna, Rabbi and Rabbi Shimon ben Elazar. Lines 19 to 22: Levi fits the first tanna, Rav follows another baraita of Rabbi Shimon ben Elazar. Lines 22 to 28: the reason of each. Lines 28 to 30: two tannaim differ about Rabbi Shimon ben Elazar. Lines 30 to 35: baraitot on partners who stole; Rav Nachman's first answer, Rava's objection, Rav Nachman's second answer, with or without his fellow's knowledge. Lines 35 to 41: Rabbi Yirmeya on thirty days, work and fetus, two versions, teiku. Lines 41 to 43: Rav Pappa on a part cut off before sale, teiku. Line 43: a baraita opens about a thief who gave to another who slaughtered or sold; it is cut off at the foot. Line 44 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "these three opinions differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "יביא כבש ר\"א בן עזריה אומר יביא תור או בן יונה"
+   },
+   "problem": "The Mishnah quoted has two opinions, the unnamed Rabbis (a sheep) and Rabbi Elazar ben Azarya (a bird), not three.",
+   "fix": "these two opinions differ"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, beyond the page",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הדר פשט גנב פטר עצמו בכבש לרבנן"
+   },
+   "problem": "The page has only Rava's own resolution. Nothing on it says that the halacha follows this conclusion.",
+   "fix": "Drop the opening clause and begin: Rava rules that a thief who stole a bull ..."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[11].speaker",
+    "sugyot[1].argumentFlow[12].speaker",
+    "sugyot[1].argumentFlow[13].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "דר' שמעון בן אלעזר אדר' שמעון בן אלעזר"
+   },
+   "problem": "The tanna is Rabbi Shimon ben Elazar everywhere on the page (lines 17, 20, 24, 26 to 30). The topic calls him Rabbi Yehuda ben Elazar throughout.",
+   "fix": "Rabbi Shimon ben Elazar, in every listed field"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[10].speaker",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon HaNasi",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-078b-l14",
+    "quote": "רַבִּי אוֹמֵר"
+   },
+   "problem": "The Hebrew says only Rabbi, who is Rabbi Yehuda HaNasi. There is no Rabbi Shimon HaNasi here, and the shown English names Rabbi Yehuda HaNasi.",
+   "fix": "Rabbi Yehuda HaNasi, in every listed field"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "when held back from the sale, obligated the thief from the fourfold or fivefold payment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "חוץ מגיזותיה אינו משלם תשלומי ארבעה וחמשה"
+   },
+   "problem": "Holding back a part exempts the thief from the fourfold or fivefold payment. The takeaway says that it obligates him.",
+   "fix": "... which parts, when held back from the sale, exempt the thief from the fourfold or fivefold payment."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אלא אמר רב נחמן לא קשיא כאן בשותף שטבח לדעת חבירו"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or a later ruling. The page only gives Rav Nachman's answer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that in the first case they pay between the two of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "משלמין בין שניהם"
+   },
+   "problem": "That they pay between the two of them, and that the second is exempt, is Rashi's explanation (Rashi 52 to 57). The Gemara on lines 34 to 35 names only the two cases. The topic's own whats field credits Rashi.",
+   "fix": "Rashi explains that in the first case they pay between the two of them, and in the second he is exempt."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "תנו רבנן גנב ונתן לאחר וטבח"
+   },
+   "problem": "This is a new baraita opened by תנו רבנן. Rav Pappa's question ended with teiku before it.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "it thereby becomes a neveilah [an unfit carcass] while alive, such as the gullet or",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "בפרק בתרא דמנחות: מתני'"
+   },
+   "problem": "The Hebrew says: in the last chapter of Menachot. Mishnah. The English shown belongs to Rashi 36.",
+   "fix": "are in the last chapter of Menachot. Mishnah:"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "are in the last chapter of Menachot. Mishnah:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "נעשית בו נבילה מחיים כגון וושט או"
+   },
+   "problem": "The Hebrew says that the animal becomes a neveilah while alive, such as the gullet or. The English shown belongs to Rashi 23.",
+   "fix": "it thereby becomes a neveilah [an unfit carcass] while alive, such as the gullet or"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "That becomes forbidden together with it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "הניתר עמו"
+   },
+   "problem": "הניתר means that which becomes permitted. The English says forbidden, the opposite of Rav's words on line 13.",
+   "fix": "\"That becomes permitted together with it\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negation",
+   "quote": "where slaughter does make it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "דלא מתיר לה שחיטה"
+   },
+   "problem": "The Hebrew has a negative: slaughter does not make the animal permitted when one of these parts is missing. The English drops the not and says the opposite.",
+   "fix": "or one of the intestines, where slaughter does not make it"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-078b-l34].en"
+   ],
+   "severity": "S3",
+   "rule": "overstated gloss",
+   "quote": "which is why he is exempt from any payment",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-078b-l34",
+    "quote": "כָּאן בְּשׁוּתָּף שֶׁטָּבַח שֶׁלֹּא לְדַעַת חֲבֵירוֹ"
+   },
+   "problem": "The unbolded gloss says any payment. The Hebrew does not say this, and the exemption discussed rests on \"and slaughters it\", all of it, which is the fourfold or fivefold payment (Rashi 50 to 51 and 57). Nothing on the page frees a thief from the double payment.",
+   "fix": "which is why he is exempt from the fourfold or fivefold payment",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 490,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Rashi's references to Bekhorot 6b, Temurah 30b to 31a, 71a and 106b, and the Menachot 107a reference in the shown English, were not opened, because only the packet was allowed.",
+  "Whether the printed Hebrew matches a scan of the Vilna page."
+ ]
+}

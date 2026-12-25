@@ -1,0 +1,384 @@
+{
+ "module": "bavakamma",
+ "daf": "117b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-117b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].learning.ahaMoment. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].argumentFlow[6].speaker. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[3].quizSeeds[0].answer. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[4].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].learning.coreMove. The clean text there reads: \"not present\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].learning.resolution. The clean text there reads: \"not present\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].learning.learningBlocker. The clean text there reads: \"not present\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[9].en. The clean text there reads: \"rather, I will go to my home alive, and I will not stand\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[17].en. The clean text there reads: \"you went into exile to a place of Torah! He said [to them]: I did not\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[61].en. The clean text there reads: \"and dig under the bank, and it spreads into\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[35].en. The clean text there reads: \"he is liable. \"When he took and gave with his own hand\" - and for all of them\"."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The gloss makes the pursued person here the would-be murderer. In the lines just before, the same word is the intended victim, set against the pursuer, and the write-up on the same screen uses it that way. Possibly S2; the page has no Rashi on the word. Corrected in a later version of the page."
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The bold words give a singular for the plural \"with us\". The write-up has \"with us\" correctly. Corrected in a later version of the page."
+   }
+  },
+  "mc1-117b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[9].en. The clean text there reads: \"rather, I will go to my home alive, and I will not stand\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[11].en. The clean text there reads: \"And some explain: \"since the time has passed\" -\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[24].en. The clean text there reads: \"he mocked him for having been dead and come back to life. He said to him: The\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[35].en. The clean text there reads: \"he is liable. \"When he took and gave with his own hand\" - and for all of them\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].authored.display.whats. The clean text there reads: \"A man showed others Rabbi Abba's silk. Rabbi Abbahu, Rabbi Chanina bar Pappi and Rabbi Yitzchak Nappacha sat, with Rabbi Ile'a beside them, and though\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].authored.argumentFlow[4].text. The clean text there reads: \"He woke him and stood him up. He asked him about every doubt that he had, and Rav Kahana resolved them for him. Rashi explains the first word as wakin\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].authored.finalRuling. The clean text there reads: \"\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[3].authored.display.whats. The clean text there reads: \"A man went ahead and brought his donkey up onto a ferry before the people went up. The donkey was about to sink it, as Rashi explains, and another man\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[3].authored.argumentFlow[5].text. The clean text there reads: \"A pursued person who broke the pursuer's vessels is exempt, so that the pursuer's property should not be dearer to him than his body. Rashi explains t\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].authored.learning.coreMove. The clean text there reads: \"The Gemara shows that the two sides read the same verses by two different methods. By one method land is included, and by the other it is excluded.\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].authored.argumentFlow[3].speaker. The clean text there reads: \"Gemara, explaining Rabbi Elazar\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "In this passage נרדף is the intended victim and the would-be murderer is called רודף (see line 37, 'a pursued one who broke the vessels of the pursuer'); the gloss identifies the pursued party as the one attempting murder. Corrected in a later version of the page."
+   }
+  },
+  "mc1-117b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[0].argumentFlow[3].speaker. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].learning.ahaMoment. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[3].argumentFlow[5].text. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[4].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].learning.coreMove. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[16].en. The clean text there reads: \"I would not have gone into exile. They said to him: But\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[29].en. The clean text there reads: \"despises him, and whose father's wife honors him,\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[50].en. The clean text there reads: \"and rebellious son\": And these are the ones who may be stopped even at the cost of their lives:\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[48].en. The clean text there reads: \"he is liable with his life through this pursuit,\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "The Hebrew has no change of speaker here. Rashi (entries 5 to 13) reads these words, in both of his explanations, as Rav Kahana's own reason for not going, not as a comment by the Gemara about the time decreed for his death. The write-up follows Rashi, so the two disagree on the screen. Corrected in a later version of the page."
+   }
+  },
+  "mc1-117b-c5": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].learning.coreMove. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[4].argumentFlow[7].speaker. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[34].en. The clean text there reads: \"\"And he pays from his own house\" - for mere speech\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[7].en. The clean text there reads: \"to me, it has passed, and I will not go with you any more, lest\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[47].en. The clean text there reads: \"or of anyone else, he is exempt from paying, for\"."
+   },
+   "F9": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "אין הורגו means even if no one kills him (the pursuer is liable with his life by the pursuit itself). The English reads as if the pursuer does not kill his victim. Corrected in a later version of the page."
+   },
+   "F10": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "The gloss gives 'since the time has passed' to the Gemara as its own comment. Rashi (lines 6-13), in both explanations, reads it as part of Rav Kahana's reply, as the write-up does. Corrected in a later version of the page."
+   }
+  },
+  "mc1-117b-c6": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[1].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[2].argumentFlow[1].speaker. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[3].argumentFlow[3].text. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[3].argumentFlow[5].text. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].learning.coreMove. The clean text there reads: \"not present\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].learning.resolution. The clean text there reads: \"not present\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].learning.learningBlocker. The clean text there reads: \"not present\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[15].en. The clean text there reads: \"Rav Kahana said: Had I not married a priest's daughter,\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[32].en. The clean text there reads: \"it belonged to the people of the Land of Israel. \"It is theirs\" -\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[52].en. The clean text there reads: \"that payment and liability to death come together.\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[35].en. The clean text there reads: \"he is liable. \"When he took and gave with his own hand\" - and for all of them\"."
+   }
+  },
+  "mc1-117b-c7": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[0].learning.ahaMoment. The clean text there reads: \"not present\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports a planted change at sugyot[1].finalRuling. The clean text there reads: \"not present\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[2].display.whats. The clean text there reads: \"not present\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].argumentFlow[4].speaker. The clean text there reads: \"not present\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at sugyot[4].learning.coreMove. The clean text there reads: \"not present\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[15].en. The clean text there reads: \"Rav Kahana said: Had I not married a priest's daughter,\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[48].en. The clean text there reads: \"he is liable with his life through this pursuit,\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[16].en. The clean text there reads: \"I would not have gone into exile. They said to him: But\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports a planted change at rashi[47].en. The clean text there reads: \"or of anyone else, he is exempt from paying, for\"."
+   }
+  }
+ }
+}

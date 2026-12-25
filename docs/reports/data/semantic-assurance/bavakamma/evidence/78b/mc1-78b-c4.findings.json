@@ -1,0 +1,287 @@
+{
+ "reviewId": "mc1-78b-c4",
+ "daf": "78b",
+ "pageReading": "L1 end of the kalut sentence from 78a (Rabbi Shimon). L1-10 Rava asks whether a thief of a bull set aside for a vow of olah frees himself with a sheep (Rabbis) or a bird (R. Elazar b. Azarya), Mishnah cited, sides explained, Rava resolves that he does; Rav Acha b. Rav Ika teaches it as a direct statement. L10-12 Mishnah: partial sale, partnership, failed slaughter: double payment only. L12-30 Rav and Levi on the one hundredth; baraita with tanna kamma, Rabbi, R. Shimon b. Elazar objects to Rav; answered by another baraita of RSbE; reasons; two tannaim. L30-35 baraita on partners; Rav Nachman answers, Rava objects, Rav Nachman gives a second answer. L35-43 R. Yirmeya on thirty days, work, fetus (two versions), teiku; Rav Pappa on a cut off part, teiku. L43-44 baraita on giving to another, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[0].sourceRefs[0].note",
+    "sugyot[2].quizSeeds[0].sourceRefs[1].note"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rava answers that one speaks of a partner who stole from his fellow partner",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "איתיביה רבא לרב נחמן"
+   },
+   "problem": "Rav Nachman and Rava are exchanged through the whole topic. Rav Nachman gives both answers and Rava raises the objection from the baraita.",
+   "fix": "Rav Nachman answers (both times); Rava objects to Rav Nachman from a baraita."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "כאן בשותף שטבח לדעת חבירו"
+   },
+   "problem": "Neither the Gemara nor Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "בתר דאיבעיא הדר פשט"
+   },
+   "problem": "The page states only Rava's resolution. It does not say that the halacha follows it.",
+   "fix": "Rava rules that a thief who stole a bull set aside for a vow of a burnt offering can free himself with a sheep for the Rabbis, or a bird for Rabbi Elazar ben Azarya."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The baraita rules that a thief who sold the animal except for one hundredth of it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "מתני' מכרו חוץ מאחד ממאה"
+   },
+   "problem": "This ruling is the Mishnah's, not a baraita's.",
+   "fix": "The Mishnah rules that a thief who sold the animal except for one hundredth of it ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (obligated / exempt)",
+   "quote": "obligated the thief from the fourfold or fivefold payment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "הוי שיור ואינו משלם תשלום ארבעה וחמשה"
+   },
+   "problem": "A part that counts as held back exempts the thief from the fourfold or fivefold payment. It does not obligate him.",
+   "fix": "exempt the thief from the fourfold or fivefold payment"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker; two parts of the same screen disagree",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מאי מי אמרינן שם עולה קביל עילויה או דלמא"
+   },
+   "problem": "The two sides of one explanation of the question are given to different speakers: step 4 says 'Gemara, explaining the question' and step 5 says 'Rava', with no new speaker formula between them.",
+   "fix": "Gemara, explaining the question",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three versions of the question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "איכא דאמרי כיון"
+   },
+   "problem": "There are two versions of the fetus question, two views about a fetus, and two sides of Rav Pappa's question. The text says three in each place.",
+   "fix": "two versions; the two views of a fetus; the two sides of Rav Pappa's question"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another line)",
+   "quote": "it, who said that for consecrated animals that the owner is bound to replace",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "מן הטמא כלומר יכול כשם שאני"
+   },
+   "problem": "The English is that of Rashi line 21. This line says: from a non-kosher one; that is, one might think that just as I.",
+   "fix": "from a non-kosher one. That is to say: one might think that just as I"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another line)",
+   "quote": "from a non-kosher one. That is to say: one might think that just as I",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "לה דאמר קדשים שחייב באחריותן"
+   },
+   "problem": "The English is that of Rashi line 6.",
+   "fix": "it, who said that for consecrated animals that the owner is bound to replace"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / liable)",
+   "quote": "to consecrated property he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "דהקדש מיפטר דמבית האיש כתיב"
+   },
+   "problem": "Rashi says he is exempt for the loss to consecrated property.",
+   "fix": "of consecrated property he is exempt, for it is written 'from the house of the man',"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (dropped not)",
+   "quote": "We do read about it \"and sells it\", all of it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "לא קרינן ביה ומכרו כולו"
+   },
+   "problem": "Rashi says we do not read 'and sells it', all of it, about it.",
+   "fix": "he stole it. We do not read about it \"and sells it\", all of it"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording; reads as the Mishnah's two opinions",
+   "quote": "One side says that the person accepted upon himself the name of a burnt offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "שם עולה קביל עילויה"
+   },
+   "problem": "Placed right after 'A Mishnah is quoted in which these two opinions differ', 'One side says ... the other says' reads as if the two sides of Rava's question were the positions of the Rabbis and Rabbi Elazar ben Azarya in the Mishnah.",
+   "fix": "Rava's question has two sides: perhaps the person accepted ...; or perhaps the owner can say ...",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-078b-l01b].en"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "segmentEn added gloss not in the Hebrew",
+   "quote": "he must bring</b> a bull or <b>a sheep</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-078b-l01b",
+    "quote": "יָבִיא כֶּבֶשׂ"
+   },
+   "problem": "The quoted Mishnah says he brings a sheep; the added 'a bull or' is not in it.",
+   "fix": "he must bring a sheep"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Cited passages outside the page (Menachot, Bekhorot 6b, Temurah, 71a, 106b) were not looked up beyond what the packet shows."
+ ]
+}

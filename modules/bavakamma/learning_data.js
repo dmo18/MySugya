@@ -5,7 +5,7 @@
    Source line layer: source_store.js (verbatim he/en, Vilna-aligned).
    Learning layer:    assets/learning/bavakamma/<daf>.learning.json
    ============================================ */
-// Tractate Bava Kamma, partial module: 2a-67a, 68b, 69b-78a, 79a-112b, 113b-116b, 118a-118b, 119b
+// Tractate Bava Kamma, whole tractate: 2a-119b
 const DATA_VERSION = "1.0";        // module data-layer version, independent from platform VERSION
 const DATA_SCHEMA_VERSION = "1.0";   // sugya/line object shape version
 const LEARNING_DATA_VERSION = DATA_VERSION;
@@ -20,7 +20,7 @@ const TRACTATE_META = {
     first: "2a",
     last: "119b"
   },
-  totalDaf: 228,
+  totalDaf: 236,
   fullyStructured: [
     "2a",
     "2b",
@@ -153,7 +153,10 @@ const TRACTATE_META = {
     "66a",
     "66b",
     "67a",
+    "67b",
+    "68a",
     "68b",
+    "69a",
     "69b",
     "70a",
     "70b",
@@ -172,6 +175,7 @@ const TRACTATE_META = {
     "77a",
     "77b",
     "78a",
+    "78b",
     "79a",
     "79b",
     "80a",
@@ -240,6 +244,7 @@ const TRACTATE_META = {
     "111b",
     "112a",
     "112b",
+    "113a",
     "113b",
     "114a",
     "114b",
@@ -247,8 +252,11 @@ const TRACTATE_META = {
     "115b",
     "116a",
     "116b",
+    "117a",
+    "117b",
     "118a",
     "118b",
+    "119a",
     "119b"
   ]
 };
@@ -1658,6 +1666,66 @@ TRACTATE_META.enCorrections = {
     "sefariaEn": "§ Apropos the <i>halakhot</i> pertaining to weaving, the Gemara cites a <i>baraita</i> that discusses which items may be purchased from various craftsmen. <b>The Sages taught</b> in a <i>baraita</i> (<i>Tosefta</i> 11:11): <b>One may purchase from a weaver neither</b> woolen <b>wads [<i>irin</i>],</b> which are used to hold the bobbin in place on a shuttle, <b>nor heddles [<i>nirin</i>], nor threads of the bobbin [<i>punkalin</i>], nor remnants of</b> coils of thread that were left on the <b>spool,</b> as there is a concern that these items were taken from the customer without his consent.",
     "en": "§ Apropos the <i>halakhot</i> pertaining to weaving, the Gemara cites a <i>baraita</i> that discusses which items may be purchased from various craftsmen. <b>The Sages taught</b> in a <i>baraita</i> (<i>Tosefta</i> 11:11): <b>One may purchase from a weaver neither</b> woolen <b>wads [<i>irin</i>],</b> which are used to hold the bobbin in place on a shuttle, <b>nor heddles [<i>nirin</i>], nor weft threads for upright weaving [<i>punkalin</i>], nor remnants of</b> coils of thread that were left on the <b>spool,</b> as there is a concern that these items were taken from the customer without his consent.",
     "reason": "The old wording is a held reading, not a plain error; it clashes with the Rashi printed on this page. Rashi: these are trames (weft threads) for sheets woven upright, for which no reed is made as weavers usually do. The current 'threads of the bobbin' is a recognised rendering (Jastrow, Soncino, Goldschmidt, and near it Steinsaltz), based on the Greek and Latin word, but it conflicts with Rashi's remark that no reed is used. The proposed wording states Rashi correctly. One dictionary of Rashi's foreign words glosses trames here as warp threads, but the Meiri, the Arukh and Kollel Iyun Hadaf all explain weft, and Rashi's reed is the one he has just called the reed of the weft."
+  },
+  "bavakamma-068a-l10": {
+    "sefariaEn": "The Gemara rejects this proof: The explanation for this <i>baraita</i> is <b>as Rav Naḥman said</b> in reference to a different <i>baraita</i>. Rav Naḥman said that when that <i>baraita</i> speaks of a sale that cannot be undone, this <b>excludes one who transferred</b> ownership of the animal to another in a temporary manner, e.g., <b>for thirty days. Here too,</b> one can answer in the same way, that it <b>excludes one who transferred</b> ownership of the animal <b>for thirty days.</b> Accordingly, if one sold the animal permanently, even if the sale was performed before the owner despaired and is therefore not legally binding, he is nevertheless required to pay the fourfold or fivefold payment.",
+    "en": "The Gemara rejects this proof: The explanation for this <i>baraita</i> is <b>as Rav Naḥman said</b> further on in the discussion, in reference to this same exposition. Rav Naḥman said that when the exposition speaks of a sale that cannot be undone, this <b>excludes one who transferred</b> ownership of the animal to another in a temporary manner, e.g., <b>for thirty days. Here too,</b> one can answer in the same way, that it <b>excludes one who transferred</b> ownership of the animal <b>for thirty days.</b> Accordingly, if one sold the animal permanently, even if the sale was performed before the owner despaired and is therefore not legally binding, he is nevertheless required to pay the fourfold or fivefold payment.",
+    "reason": "Rav Nachman's words stand lower on this same page, where Rav Sheshet cites the same teaching ('just as slaughter cannot be reversed, so too the sale') and Rav Nachman explains it. The two citations differ only by 'or sold' against 'and sold'. Shita Mekubetzet asks why the Gemara says 'here too' when Rava and Rav Nachman spoke later about these very baraitot, and answers that it is a different discussion (rebutting support for Rav Sheshet, against answering a challenge to Rav), not a different baraita. So 'a different baraita' is false and the proposal is right."
+  },
+  "bavakamma-078b-l34": {
+    "sefariaEn": "<b>Rather, Rav Naḥman said</b> a different resolution of the contradiction: This is <b>not difficult.</b> Both <i>baraitot</i> are speaking of partners who together stole an animal from someone else. <b>Here,</b> where the <i>baraita</i> states that the thief is liable, it is referring <b>to a partner who slaughtered</b> the animal <b>with the knowledge</b> and consent <b>of another</b> partner. In such a case the one slaughtering is acting as the agent of the partner as well and is fully liable for the slaughter. <b>There,</b> where the <i>baraita</i> states that the thief is exempt, it is speaking <b>of a partner who slaughtered</b> the animal <b>without the knowledge of another</b> partner in the theft. Consequently, the one slaughtering is acting solely on his own and is not liable for the slaughter of his partner’s share, which is why he is exempt from any payment.",
+    "en": "<b>Rather, Rav Naḥman said</b> a different resolution of the contradiction: This is <b>not difficult.</b> Both <i>baraitot</i> are speaking of partners who together stole an animal from someone else. <b>Here,</b> where the <i>baraita</i> states that the thief is liable, it is referring <b>to a partner who slaughtered</b> the animal <b>with the knowledge</b> and consent <b>of another</b> partner. In such a case the one slaughtering is acting as the agent of the partner as well and is fully liable for the slaughter. <b>There,</b> where the <i>baraita</i> states that the thief is exempt, it is speaking <b>of a partner who slaughtered</b> the animal <b>without the knowledge of another</b> partner in the theft. Consequently, the one slaughtering is acting solely on his own and is not liable for the slaughter of his partner’s share, which is why he is exempt from the fourfold or fivefold payment.",
+    "reason": "The two baraitot and the verse 'and slaughters it' speak of the fourfold or fivefold payment only. Nothing here frees the thief from returning the animal's value or from the double payment."
+  },
+  "bavakamma-117a-l19": {
+    "sefariaEn": "Rava <b>said to</b> Rav Huna bar Yehuda: <b>Reverse</b> your decision in this <b>case</b> and return the money <b>to its owner,</b> i.e., the thug, <b>as it is taught</b> in a <i>baraita</i>: In the case of <b>a Jew whom gentiles coerced and,</b> as a result <b>he showed</b> them <b>property</b> belonging to <b>another</b> that the gentiles later seized, he is <b>exempt</b> from reimbursing the owner of the property. <b>But if he</b> actively <b>took</b> the property <b>and gave</b> it to the gentiles <b>by</b> his own <b>hand,</b> he is <b>liable</b> to compensate the owner.",
+    "en": "Rava <b>said to</b> Rav Huna bar Yehuda: <b>Reverse</b> your decision in this <b>case</b> and return the money <b>to its owner,</b> i.e., the man you made liable, <b>as it is taught</b> in a <i>baraita</i>: In the case of <b>a Jew whom gentiles coerced and,</b> as a result <b>he showed</b> them <b>property</b> belonging to <b>another</b> that the gentiles later seized, he is <b>exempt</b> from reimbursing the owner of the property. <b>But if he</b> actively <b>took</b> the property <b>and gave</b> it to the gentiles <b>by</b> his own <b>hand,</b> he is <b>liable</b> to compensate the owner.",
+    "reason": "Rav Huna bar Yehuda had made the coerced Jew pay. Rava tells him to reverse this, because the baraita exempts that man. The money collected therefore goes back to the one who paid it. There is no thug with a claim to money in this case, and no source opened says so. The proposed 'the man you made liable' is right."
+  },
+  "bavakamma-117a-l45": {
+    "sefariaEn": "Rav Kahana <b>said</b> to himself: <b>May it be</b> God’s <b>will that these seven rows</b> I have been moved <b>should replace the seven years that Rav told me</b> to wait before raising difficulties to the statements of Rabbi Yoḥanan. <b>He stood up on his feet and said to</b> Rabbi Yoḥanan: Let the <b>Master go back to the beginning</b> of the discourse and repeat what he said. Rabbi Yoḥanan <b>stated a <i>halakha</i> and</b> Rav Kahana <b>raised a difficulty.</b> Therefore, <b>they placed him in the first row,</b> and again, Rav Yoḥanan <b>stated a <i>halakha</i>, and he raised a difficulty.</b>",
+    "en": "Rav Kahana <b>said</b> to himself: <b>May it be</b> God’s <b>will that these seven rows</b> I have been moved <b>should replace the seven years that Rav told me</b> to wait before raising difficulties to the statements of Rabbi Yoḥanan. <b>He stood up on his feet and said to</b> Rabbi Yoḥanan: Let the <b>Master go back to the beginning</b> of the discourse and repeat what he said. Rabbi Yoḥanan <b>stated a <i>halakha</i> and</b> Rav Kahana <b>raised a difficulty.</b> Therefore, <b>they placed him in the first row,</b> and again, Rabbi Yoḥanan <b>stated a <i>halakha</i>, and he raised a difficulty.</b>",
+    "reason": "A slip in the title. The speaker is Rabbi Yochanan of the Land of Israel, called Rabbi Yochanan everywhere else in this same line and story. 'Rav' is a different title. A small error, but a plain one, and the correction is right."
+  },
+  "bavakamma-117a-l46": {
+    "sefariaEn": "<b>Rabbi Yoḥanan was sitting upon seven cushions [<i>bistarkei</i>]</b> so that he could be seen by all the students, <b>and</b> since he could not answer Rav Kahana’s questions, <b>he removed one cushion from under himself</b> to demonstrate that he was lowering himself out of respect for Rav Kahana. He then <b>stated</b> another <b><i>halakha</i> and</b> Rav Kahana <b>raised</b> another <b>difficulty.</b> This happened repeatedly <b>until</b> Rabbi Yoḥanan <b>removed all the cushions from underneath himself until he was sitting on the ground. Rabbi Yoḥanan was an old man and his eyebrows drooped</b> over his eyes. <b>He said to</b> his students: <b>Uncover my eyes for me and I will see</b> Rav Kahana, so <b>they uncovered</b> his eyes <b>for him with a silver eye brush.</b>",
+    "en": "<b>Rabbi Yoḥanan was sitting upon seven cushions [<i>bistarkei</i>]</b> so that he could be seen by all the students, <b>and</b> since he could not answer Rav Kahana’s questions, <b>they removed one cushion from under him</b> to demonstrate that he was lowering himself out of respect for Rav Kahana. He then <b>stated</b> another <b><i>halakha</i> and</b> Rav Kahana <b>raised</b> another <b>difficulty.</b> This happened repeatedly <b>until</b> Rabbi Yoḥanan <b>had all the cushions removed from underneath him until he was sitting on the ground. Rabbi Yoḥanan was an old man and his eyebrows drooped</b> over his eyes. <b>He said to</b> his students: <b>Uncover my eyes for me and I will see</b> Rav Kahana, so <b>they uncovered</b> his eyes <b>for him with a silver eye brush.</b>",
+    "reason": "The verb is plural with 'him' as its object (shalfi leih ... mitutei): they pulled a cushion out from under him. The current bold words make him do it himself, which is not what the Hebrew says. The commentators who credit Rabbi Yochanan mean that he ordered or accepted it: Ben Yehoyada says they did it by his decree and cites the Chida for the same. The proposed wording keeps the translator's explanation that he was humbling himself. In the second change 'had all the cushions removed' fits Ben Yehoyada; the closer literal wording would be 'they removed all the cushions from underneath him', but the proposal is not wrong."
+  },
+  "bavakamma-117b-l28": {
+    "sefariaEn": "The Gemara relates another incident: There was <b>a certain man with whom the purse</b> containing funds collected <b>for the redemption of captives was deposited. Thieves came upon him</b> and <b>he took</b> the purse and <b>gave it to them.</b> The case <b>came before Rabba,</b> and Rabba <b>exempted him</b> from payment. <b>Abaye said to him: But this</b> individual <b>is saving himself with another’s property,</b> and he should therefore be liable to pay. Rabba <b>said to him: You have no greater redemption of captives than this.</b> Since the man used the money to avoid being harmed by the thieves, Rabba considered the money to have been used for its intended purpose.",
+    "en": "The Gemara relates another incident: There was <b>a certain man with whom the purse</b> containing funds collected <b>for the redemption of captives was deposited. Thieves came upon him</b> and <b>he took</b> the purse and <b>gave it to them.</b> The case <b>came before Rava,</b> and Rava <b>exempted him</b> from payment. <b>Abaye said to him: But this</b> individual <b>is saving himself with another’s property,</b> and he should therefore be liable to pay. Rava <b>said to him: You have no greater redemption of captives than this.</b> Since the man used the money to avoid being harmed by the thieves, Rava considered the money to have been used for its intended purpose.",
+    "reason": "The Hebrew shown beside this English and the printed line name Rava. The old name follows a variant held by early authorities, so it is a held reading, not a plain error. The Hebrew beside this English, the ordinary printed text, the Rif, Steinsaltz, Soncino and Goldschmidt all have Rava in this case, so the proposed name is right for this text. It is not CONFIRMED because Rabbah is a real variant held by early authorities: the Rosh and the Or Zarua read רבה here, and Kollel Iyun Hadaf follows it. Rashi does not comment on the name; the conflict is with the printed Gemara itself. All three changes stand or fall together."
+  },
+  "bavakamma-117b-l39": {
+    "sefariaEn": "<b>And</b> with regard to <b>a pursuer who was chasing after</b> another <b>pursuer</b> in order <b>to save</b> the latter’s intended victim, <b>and</b> he <b>broke vessels</b> during the chase, <b>whether</b> they <b>belonged to the pursued</b> individual, i.e., the individual attempting murder, <b>or to anyone</b> else, he is <b>exempt</b> from payment. The Gemara notes: <b>And this is not</b> the <i>halakha</i> <b>by</b> Torah <b>law, but if you do not say so, you</b> will <b>not have</b> any <b>person that saves another from a pursuer.</b> In order to encourage people to attempt to save the lives of others, the Sages instituted that one who damages another’s property in the process of saving a life is exempt from payment.",
+    "en": "<b>And</b> with regard to <b>a pursuer who was chasing after</b> another <b>pursuer</b> in order <b>to save</b> the latter’s intended victim, <b>and</b> he <b>broke vessels</b> during the chase, <b>whether</b> they <b>belonged to the pursued</b> individual, i.e., the intended victim, <b>or to anyone</b> else, he is <b>exempt</b> from payment. The Gemara notes: <b>And this is not</b> the <i>halakha</i> <b>by</b> Torah <b>law, but if you do not say so, you</b> will <b>not have</b> any <b>person that saves another from a pursuer.</b> In order to encourage people to attempt to save the lives of others, the Sages instituted that one who damages another’s property in the process of saving a life is exempt from payment.",
+    "reason": "Throughout this passage the nirdaf is the person whose life is threatened and the rodef is the attacker. No source opened explains nirdaf here as the attacker. Some versions of the line add or substitute the attacker's vessels (Sanhedrin 74a, Rif, Meiri, Rambam), but they call him rodef, separately from the nirdaf. The current gloss reverses the word."
+  },
+  "bavakamma-117b-l04": {
+    "sefariaEn": "Rabbi Yoḥanan <b>said to</b> Rav Kahana: <b>Had I known that this was the Master’s manner</b> of appearance, <b>I would not have been offended. Now</b> let <b>the Master come with me</b> to the study hall. Rav Kahana <b>said to him: If you are able to request</b> divine <b>mercy</b> so <b>that I will not die again, I will go</b> with you, <b>and if not, I will not go</b> with you. The Gemara comments: <b>Since the time</b> decreed for his death <b>had passed, it had passed.</b>",
+    "en": "Rabbi Yoḥanan <b>said to</b> Rav Kahana: <b>Had I known that this was the Master’s manner</b> of appearance, <b>I would not have been offended. Now</b> let <b>the Master come with me</b> to the study hall. Rav Kahana <b>said to him: If you are able to request</b> divine <b>mercy</b> so <b>that I will not die again, I will go</b> with you, <b>and if not, I will not go</b> with you: <b>since the time has passed, it has passed.</b>",
+    "reason": "The old wording is a held reading, not a plain error; it clashes with the Rashi printed on this page. Rashi, in both explanations he gives, makes the clause Rav Kahana's own reason for not going; Soncino, Goldschmidt and Maharit agree, and the Hebrew text on the line itself closes the quotation after the clause. The narrator reading ('The Gemara comments') is held by the Steinsaltz Hebrew commentary, so it is not without any support, which is why this is IMPROVE and not CONFIRMED. The added words 'decreed for his death' were found in no source opened. The proposed wording is literal and states Rashi's speaker correctly without choosing between his two explanations."
+  },
+  "bavakamma-119a-l02": {
+    "sefariaEn": "§ The mishna teaches: <b>And</b> similarly, one may <b>not</b> purchase wood and produce <b>from produce watchmen.</b> The Gemara relates that <b>Rava purchased grapevine branches from a sharecropper. Abaye said to him: But didn’t we learn</b> in the mishna: <b>And</b> similarly, one may <b>not</b> purchase <b>wood and produce from produce watchmen?</b> The same <i>halakha</i> should apply with regard to a sharecropper, who, like a watchman, is not the owner of the produce. Rav <b>said to him: This statement applies</b> only <b>with regard to a watchman, as he has no</b> share <b>at all in the land itself. But</b> with regard to <b>a sharecropper, who does have</b> a share <b>in it, say: He is selling</b> merchandise <b>from his own</b> share of the land. Since it is plausible that the sharecropper is selling his own property, it is permitted to buy it from him.",
+    "en": "§ The mishna teaches: <b>And</b> similarly, one may <b>not</b> purchase wood and produce <b>from produce watchmen.</b> The Gemara relates that <b>Rava purchased grapevine branches from a sharecropper. Abaye said to him: But didn’t we learn</b> in the mishna: <b>And</b> similarly, one may <b>not</b> purchase <b>wood and produce from produce watchmen?</b> The same <i>halakha</i> should apply with regard to a sharecropper, who, like a watchman, is not the owner of the produce. Rava <b>said to him: This statement applies</b> only <b>with regard to a watchman, as he has no</b> share <b>at all in the land itself. But</b> with regard to <b>a sharecropper, who does have</b> a share <b>in it, say: He is selling</b> merchandise <b>from his own</b> share of the land. Since it is plausible that the sharecropper is selling his own property, it is permitted to buy it from him.",
+    "reason": "The current English itself says that Rava bought the branches and that Abaye objected to him, and then has 'Rav' answer. The one who answers is the buyer, so within this text it must be Rava. The common printed edition does read רב throughout, and the Rif, Rosh and Or Zarua read רבה, but no source has one person buy and another answer. Munich reads Rava, as does the Hebrew shown here."
+  },
+  "bavakamma-119a-l19": {
+    "sefariaEn": "The Gemara relates that <b>Rav Ḥisda had a certain sharecropper who would weigh</b> the field’s produce <b>and give</b> Rav Ḥisda his portion, and <b>weigh</b> the produce <b>and take</b> his own portion. Rav Ḥisda <b>dismissed him,</b> and <b>read</b> the following verse <b>about him:</b> “A good man leaves an inheritance to his children’s children; <b>and the wealth of the sinner is laid up for the righteous”</b> (Proverbs 13:22).",
+    "en": "The Gemara relates that <b>Rav Ḥisda had a certain sharecropper who would weigh</b> the field’s produce <b>and give</b> Rav Ḥisda his portion, and <b>weigh</b> the produce <b>and take</b> his own portion. Rav Ḥisda <b>dismissed him,</b> and <b>read</b> the following verse <b>about himself:</b> “A good man leaves an inheritance to his children’s children; <b>and the wealth of the sinner is laid up for the righteous”</b> (Proverbs 13:22).",
+    "reason": "Kera anafsheih means he recited it about himself, and Rashi identifies Rav Hisda as the righteous man of the verse. The verse mentions the sharecropper too, as the sinner, but the bold words translate anafsheih, and 'about him' following 'dismissed him' points to the sharecropper."
+  },
+  "bavakamma-119a-l13": {
+    "sefariaEn": "The Gemara notes that <b>Rav Yehuda instructed Adda,</b> his <b>attendant, in accordance with the statement of the one who says:</b> It is permitted to purchase items from a known robber <b>even</b> if only <b>a minority</b> of his possessions are from <b>his</b> own property, i.e., in accordance with the opinion of Shmuel.",
+    "en": "The Gemara notes that <b>Rav Yehuda instructed Adda the attendant</b> of the Sages, <b>in accordance with the statement of the one who says:</b> It is permitted to purchase items from a known robber <b>even</b> if only <b>a minority</b> of his possessions are from <b>his</b> own property, i.e., in accordance with the opinion of Shmuel.",
+    "reason": "Nothing in the line makes Adda Rav Yehuda's personal attendant. Dayala is Adda's title and Rashi defines it as attendant of the Sages. The proposal follows Rashi and correctly keeps 'of the Sages' outside the bold."
+  },
+  "bavakamma-119a-l45b": {
+    "sefariaEn": "<b>And</b> with regard to <b>olive pressers,</b> one <b>may purchase from them olives in</b> a substantial <b>measure, and oil in</b> a substantial <b>measure,</b> as there is no concern that they would steal such a large amount, <b>but not olives in a small</b> amount, <b>and</b> not <b>oil in a small</b> amount. <b>Rabban Shimon ben Gamliel says: One may purchase olives in small</b> amounts <b>from women in the Upper Galilee,</b> where olives are exceptionally expensive, <b>as at times, a person is embarrassed to sell</b> olives <b>at the entrance of his house, and</b> so <b>he gives</b> some olives <b>to his wife, and she sells</b> them. Since there is a reason to presume that the women have been given the right to sell the olives by their husbands, and it is unlikely that the women would sell them without permission, as even a small amount missing would be noticed due to their great value, it may be assumed that the olives are being sold with permission.",
+    "en": "<b>And</b> with regard to <b>olive pressers,</b> one <b>may purchase from them olives in</b> a substantial <b>measure, and oil in</b> a substantial <b>measure,</b> as there is no concern that they would steal such a large amount, <b>but not olives in a small</b> amount, <b>and</b> not <b>oil in a small</b> amount. <b>Rabban Shimon ben Gamliel says: One may purchase olives in small</b> amounts <b>from women in the Upper Galilee,</b> where oil is exceptionally expensive, <b>as at times, a person is embarrassed to sell</b> olives <b>at the entrance of his house, and</b> so <b>he gives</b> some olives <b>to his wife, and she sells</b> them. Since there is a reason to presume that the women have been given the right to sell the olives by their husbands, and it is unlikely that the women would sell them without permission, as even a small amount missing would be noticed due to their great value, it may be assumed that the olives are being sold with permission.",
+    "reason": "The explanation comes from Rashi, who says it is oil that is dear in the Upper Galilee, so the husband is particular even about a small amount. No source opened says that olives are what is dear. The later words 'due to their great value' (the olives) can stay: olives are valuable there because their oil is dear."
   }
 };  // owner-approved, see assets/en_corrections.json
 const PERAKIM = [
@@ -1805,7 +1873,10 @@ const DAF_INDEX = [
   { id: "66a", perek: 7, status: "rich", topic: "By which value a thief pays; a change in a robbed item acquires it; does the owner's giving up hope acquire it too?" },
   { id: "66b", perek: 7, status: "rich", topic: "An owner who gives up hope of a stolen item; a stolen offering; hides of a thief and a robber; a change of name" },
   { id: "67a", perek: 7, status: "rich", topic: "A beam that keeps its name; the duct and the mikveh; a thief's terumah; whether a change or giving up hope acquires a robbed item" },
+  { id: "67b", perek: 7, status: "rich", topic: "Whether a thief acquires once the owner gives up hope; why the verse says ox and sheep twice; stealing from a thief" },
+  { id: "68a", perek: 7, status: "rich", topic: "Does giving up hope make a stolen animal the thief's own; a baraita on stealing from a thief; a thief who sells before that" },
   { id: "68b", perek: 7, status: "rich", topic: "When the owner of a stolen animal gives up hope; a thief who sells after that; whether an owner can consecrate what a thief holds" },
+  { id: "69a", perek: 7, status: "rich", topic: "A thief told he must give it back; consecrating a stolen item; signs on a fourth-year vineyard; the pious ones and Rabbi Dosa" },
   { id: "69b", perek: 7, status: "rich", topic: "Wine from the Kutim and bereirah; one who steals after a thief; who agrees with the pious ones about stolen fourth-year grapes" },
   { id: "70a", perek: 7, status: "rich", topic: "A document of authorization for movable items; agent or partner; Mishnah: cases of fourfold or fivefold payment; half a matter" },
   { id: "70b", perek: 7, status: "rich", topic: "Separate pairs of witnesses and Rabbi Akiva; what half a matter excludes; a stolen item sold on Shabbat for a fig or by a throw" },
@@ -1824,6 +1895,7 @@ const DAF_INDEX = [
   { id: "77a", perek: 7, status: "rich", topic: "The heifer (Rashi: the red heifer) can receive food impurity; the reason: it had a time when it was fit" },
   { id: "77b", perek: 7, status: "rich", topic: "Why Reish Lakish links slaughter to sale; one who sells a stolen tereifa; when the word 'or' includes a hybrid animal" },
   { id: "78a", perek: 7, status: "rich", topic: "Kilayim and nidmeh excluded from offerings; what Rava's rule on seh is for; redeeming a firstborn donkey; non-kosher offspring" },
+  { id: "78b", perek: 7, status: "rich", topic: "Repaying a stolen bull set aside for a vow with a sheep; selling all but a part; partners who stole; keeping back the fetus" },
   { id: "79a", perek: 7, status: "rich", topic: "Consecrating or giving away a stolen animal; theft in the owner's domain; pulling for guardians; how a rental is acquired" },
   { id: "79b", perek: 7, status: "rich", topic: "Rental of land by deed; when a thief is not a robber; why the Torah was stricter with a thief; where animals may be raised" },
   { id: "80a", perek: 7, status: "rich", topic: "How long small animals may be kept; the pious man's goat; selling little by little; animals that clean the house; Babylonia" },
@@ -1892,6 +1964,7 @@ const DAF_INDEX = [
   { id: "111b", perek: 10, status: "rich", topic: "When a robber's children need not pay; whether the domain of an heir is like a buyer's; Rava explains the Mishnah like Rabbi Oshaya" },
   { id: "112a", perek: 10, status: "rich", topic: "Heirs and money of interest; whether adult and minor heirs pay for a stolen item; a borrowed cow left to heirs; Rabbi Yirmeya's claim" },
   { id: "112b", perek: 10, status: "rich", topic: "A child holding disputed property; hearing witnesses in a litigant's absence; confirming and collecting on a document; the court's agent" },
+  { id: "113a", perek: 10, status: "rich", topic: "Court summonses and the writ of ostracism; returning goods for a father's honor; customs and the kingdom's law; robbing a non-Jew" },
   { id: "113b", perek: 10, status: "rich", topic: "Robbing a non-Jew, his lost item, his mistake; the law of the kingdom; buying from those who pen animals; testifying in a non-Jewish court" },
   { id: "114a", perek: 10, status: "rich", topic: "Testifying alone, by the kind of court; land sold to a non-Jew beside a Jew; goods whose owners gave up hope; a thief and a robber" },
   { id: "114b", perek: 10, status: "rich", topic: "Which robber Rabbi meant; a swarm of bees and words spoken in passing; conditions of the court; recognizing one's vessels in another's hands" },
@@ -1899,8 +1972,11 @@ const DAF_INDEX = [
   { id: "115b", perek: 10, status: "rich", topic: "Saving another's goods at the cost of your own; a broken or uncovered barrel as terumat maaser; wine and oil for the priest" },
   { id: "116a", perek: 10, status: "rich", topic: "Pour out or sprinkle; calling a promised payment a joke; loss by hand or by itself; Rav Safra and the lion; one who failed to save" },
   { id: "116b", perek: 10, status: "rich", topic: "Pay for an errand that did not help; sharing losses in a caravan and on a ship; rescued goods; a stolen field seized; pointing out property" },
+  { id: "117a", perek: 10, status: "rich", topic: "Learning from a fine; forced to show another's property; a disputed net; Rav Kahana before Rabbi Yochanan" },
+  { id: "117b", perek: 10, status: "rich", topic: "Rav Kahana revived in the cave; showing another's silk; a pursuer, and saving oneself with another's property; a flooded stolen field" },
   { id: "118a", perek: 10, status: "rich", topic: "A cow lying in a stolen field; repaying in the wilderness; one who does not know whether he owes; returning a stolen lamb" },
   { id: "118b", perek: 10, status: "rich", topic: "Rav Chisda's reason; returning a theft without telling the owner; buying from shepherds; Rabbi Yehuda on home and wilderness animals" },
+  { id: "119a", perek: 10, status: "rich", topic: "Buying from a sharecropper, watchmen and robbers; robbery as taking a life; goods sold by women; leftovers a craftsman may keep" },
   { id: "119b", perek: 10, status: "rich", topic: "Stitching, carding and evening a garment; what may be bought from craftsmen; how much thread is enough to sew; leftovers and robbery" },
 ];
 
@@ -241527,6 +241603,3214 @@ const DAF_CONTENT = {
       sourceRefs: "ai_generated"
     }
   },
+  // BAVAKAMMA 67b
+  "67b": {
+    canonicalRef: "Bava Kamma 67b",
+    daf: "67b",
+    summary: "The amud opens in the middle of a proof that ye'ush (the owner gives up hope of getting it back) does not make a stolen item belong to the thief. Rava brings another proof, from the words \"his offering\", and the Gemara deals with another statement of Rava that does not fit with this one. The Gemara then turns to the fourfold or fivefold payment and asks why wild animals and birds are not included, as they are in the laws of Shabbat. Rava answers that the verse says \"ox\" and \"sheep\" twice, which means these and nothing else. The Gemara checks which of the words are extra, and settles on \"ox\" at the end of the verse and \"sheep\" at its beginning. Last comes one who steals from a thief: Rav says that after ye'ush the first thief has acquired the item, and the second thief pays him kefel (double payment). Rav Sheshet objects from a baraita of Rabbi Akiva, and his argument is cut off at the foot of the amud.",
+    sugyot: [
+      {
+        id: "bavakamma-067b-s01",
+        canonicalRef: "Bava Kamma 67b",
+        daf: "67b",
+        sugyaNumber: 1,
+        lineRange: {
+          startLineId: "bavakamma-067b-l01",
+          endLineId: "bavakamma-067b-l05",
+          startVilnaLine: 1,
+          endVilnaLine: 8
+        },
+        display: {
+          title: "\"His offering\", and not a stolen one: does the owner's despair give the thief ownership?",
+          whats: "The amud opens by completing a comparison: a stolen one, too, has no remedy, whether before ye'ush (the owner gives up hope of getting it back) or after it. Rava learns from a different source: \"his offering\", and not a stolen one. The Gemara asks when this is said. Before ye'ush it is obvious and needs no verse, so it must be after ye'ush, and this shows that ye'ush does not acquire. The Gemara then objects that it was Rava who spoke of a person who stole someone else's offering. It gives two answers: Rava took back what he had said, or one of the two statements was made by Rav Pappa.",
+          hint: "Once the owner has given up hope, is the stolen animal the thief's own, so that he can call it \"his offering\"?"
+        },
+        learning: {
+          learnerQuestion: "Does a stolen animal become the thief's own when the owner gives up hope of getting it back?",
+          coreTension: "The words \"his offering\" shut out a stolen animal. But if they speak of the time before ye'ush, they tell us something obvious.",
+          coreMove: "The Gemara asks when the verse is needed. Before ye'ush there is no need for a verse, so it speaks of the time after ye'ush, and even then the animal is not \"his\".",
+          resolution: "The Gemara concludes from Rava's source that ye'ush does not acquire. It explains the other statement in Rava's name in two ways: he took one back, or Rav Pappa said one of them.",
+          takeaway: {
+            type: "derivation_principle",
+            text: "A verse is not needed for what is obvious, so \"his offering, and not a stolen one\" is read as speaking of the time after ye'ush."
+          },
+          ahaMoment: "The proof comes from asking about time: the words \"his offering\" show that ye'ush does not acquire only once we see that they are not needed for the time before ye'ush.",
+          learningBlocker: "The two answers at the end are not about ye'ush itself. They explain how two statements that do not fit together were both reported in Rava's name.",
+          memoryAnchor: "\"His offering\", and not a stolen one."
+        },
+        lines: [
+          { id: "bavakamma-067b-l01", kind: "gemara", he: "אַף גָּזוּל דְּלֵית לֵיהּ תַּקַּנְתָּא; לָא שְׁנָא לִפְנֵי\nיֵאוּשׁ, וְלָא שְׁנָא אַחַר יֵאוּשׁ.",
+            vilna_line: 1, en: "<b>so too a stolen</b> animal <b>has no rectification</b> for its disqualification. There is <b>no difference whether</b> one is dealing with a stolen animal <b>before</b> the owner’s <b>despair</b> of recovering it, <b>and</b> there is <b>no difference</b> if it is <b>after</b> the owner’s <b>despair.</b> In either case, it is disqualified. This shows that the owner’s despair does not effect acquisition for the thief.", en_lit: "so too a stolen has no rectification no difference whether before despair and no difference after despair.",
+            sefaria_ref: "Bava_Kamma.67b.1", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l02", kind: "gemara", he: "רָבָא אָמַר מֵהָכָא:\n״קׇרְבָּנוֹ״ – וְלֹא הַגָּזוּל. אֵימַת? אִילֵּימָא לִפְנֵי יֵאוּשׁ –\nפְּשִׁיטָא, לְמָה לִי קְרָא?",
+            vilna_line: 2, en: "<b>Rava said:</b> This <i>halakha</i> may be derived <b>from here,</b> a <i>baraita</i>: The verse: “If his offering is a burnt-offering of the herd” (Leviticus 1:3), indicates that one’s offering must be <b>“his offering,” but not</b> an animal <b>stolen</b> from another. <b>When,</b> i.e., in which circumstances, is it necessary to teach this <i>halakha</i>? <b>If we say</b> it is dealing with a stolen animal that the robber consecrated and sacrificed <b>before</b> the owner’s <b>despair</b> of recovery, <b>why do I</b> need <b>a verse</b> to teach this? It <b>is obvious</b> that it is disqualified, as one cannot even consecrate an animal that does not belong to him.", en_lit: "Rava said: from here, “his offering,” but not stolen When, If we say before despair why do I a verse is obvious",
+            sefaria_ref: "Bava_Kamma.67b.2", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l04", kind: "gemara", he: "אֶלָּא לָאו לְאַחַר יֵאוּשׁ –\nוּשְׁמַע מִינַּהּ יֵאוּשׁ לָא קָנֵי? שְׁמַע מִינַּהּ.",
+            vilna_line: 4, en: "<b>Rather, is it not</b> referring to one who seeks to consecrate and sacrifice a stolen animal <b>after</b> the owner’s <b>despair?</b> And yet the <i>baraita</i> teaches that the animal cannot be consecrated by the thief. <b>Conclude from</b> the <i>baraita</i> that the owner’s <b>despair</b> of recovering a stolen item <b>does not</b> cause the thief to <b>acquire</b> it, as if it belonged to him he would be able to consecrate and sacrifice it. The Gemara affirms: <b>Conclude from</b> the <i>baraita</i> that it is so.", en_lit: "Rather, is it not after despair? Conclude from despair does not acquire Conclude from",
+            sefaria_ref: "Bava_Kamma.67b.3", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l05", kind: "gemara", he: "וְהָא רָבָא הוּא\nדְּאָמַר דִּגְזַל קׇרְבָּן דְּחַבְרֵיהּ! אִיבָּעֵית אֵימָא:\nהֲדַר בֵּיהּ, וְאִיבָּעֵית אֵימָא: חַד מִינַּיְיהוּ רַב\nפָּפָּא אַמְרַהּ.",
+            vilna_line: 5, en: "The Gemara asks: <b>But Rava was the one who said</b> that this proof can be refuted, as the <i>baraita</i> can be interpreted as dealing with one <b>who robbed another of an offering</b> that was already consecrated. Rava apparently contradicts himself. The Gemara answers: <b>If you wish, say</b> that Rava <b>retracted</b> one of these two statements. <b>And if you wish, say</b> instead that <b>Rav Pappa,</b> not Rava, <b>said one of these</b> two statements.", en_lit: "But Rava was the one who said who robbed another of an offering If you wish, say retracted And if you wish, say Rav Pappa, said one of these",
+            sefaria_ref: "Bava_Kamma.67b.4", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s01-step-01",
+            type: "proof",
+            label: "No remedy, before or after",
+            speaker: "Ulla (continued from 67a)",
+            text: "So too a stolen one has no remedy. It makes no difference whether it is before ye'ush or after ye'ush.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l01",
+                vilnaLine: 1,
+                note: "A stolen one has no remedy"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l01",
+                vilnaLine: 2,
+                note: "No difference after ye'ush"
+              }
+            ]
+          },
+          {
+            id: "s01-step-02",
+            type: "alternative",
+            label: "\"His offering\"",
+            speaker: "Rava",
+            text: "He learns it from here: \"his offering\", and not a stolen one.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l02",
+                vilnaLine: 2,
+                note: "Rava said: from here"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l02",
+                vilnaLine: 3,
+                note: "\"His offering\", not a stolen one"
+              }
+            ]
+          },
+          {
+            id: "s01-step-03",
+            type: "question",
+            label: "When is this said?",
+            speaker: "Gemara",
+            text: "When? If we say before ye'ush, it is obvious. Why do I need a verse?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l02",
+                vilnaLine: 3,
+                note: "When? If before ye'ush"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l02",
+                vilnaLine: 4,
+                note: "Obvious; why a verse?"
+              }
+            ]
+          },
+          {
+            id: "s01-step-04",
+            type: "inference",
+            label: "Ye'ush does not acquire",
+            speaker: "Gemara",
+            text: "Rather, it must be after ye'ush. Learn from it that ye'ush does not acquire. The Gemara agrees: learn from it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l04",
+                vilnaLine: 4,
+                note: "It is after ye'ush"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l04",
+                vilnaLine: 5,
+                note: "Ye'ush does not acquire"
+              }
+            ]
+          },
+          {
+            id: "s01-step-05",
+            type: "objection",
+            label: "Rava's other statement",
+            speaker: "Gemara",
+            text: "But it was Rava who said that it is where he stole another person's offering!",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l05",
+                vilnaLine: 5,
+                note: "But it was Rava"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l05",
+                vilnaLine: 6,
+                note: "He stole another's offering"
+              }
+            ]
+          },
+          {
+            id: "s01-step-06",
+            type: "answer",
+            label: "He took it back",
+            speaker: "Gemara",
+            text: "If you wish, say that Rava took back what he said.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l05",
+                vilnaLine: 6,
+                note: "If you wish, say"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l05",
+                vilnaLine: 7,
+                note: "He took it back"
+              }
+            ]
+          },
+          {
+            id: "s01-step-07",
+            type: "alternative",
+            label: "Rav Pappa said one of them",
+            speaker: "Gemara",
+            text: "And if you wish, say that Rav Pappa said one of the two statements.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l05",
+                vilnaLine: 7,
+                note: "One of them, Rav Pappa"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l05",
+                vilnaLine: 8,
+                note: "Pappa said it"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [
+          "Background from the previous amud (67a): Ulla asked from where we know that ye'ush does not acquire. He quoted a verse that names \"the stolen\" together with \"the lame\" and \"the sick\", and said that the stolen one is like the lame one: just as the lame one has no remedy at all, so too the stolen one."
+        ],
+        misconceptions: [
+          {
+            misconception: "The words \"his offering, and not a stolen one\" are needed to tell us about the time before the owner gives up hope.",
+            correction: "The Gemara says that this is obvious and needs no verse. The words speak of the time after ye'ush, and show that ye'ush does not acquire."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "67b",
+            sugyaId: "bavakamma-067b-s03",
+            reason: "There Rav says that after ye'ush the first thief has acquired the item."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "A person bringing an animal of their own as an offering, beside a person bringing a stolen animal"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "Why does the Gemara say that \"his offering, and not a stolen one\" must speak of the time after ye'ush?",
+            answer: "Because before ye'ush it is obvious, and no verse would be needed.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l02",
+                vilnaLine: 4,
+                note: "Obvious; why a verse?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l04",
+                vilnaLine: 4,
+                note: "It is after ye'ush"
+              }
+            ]
+          },
+          {
+            question: "What are the Gemara's two answers to the objection from Rava's other statement?",
+            answer: "Either Rava took back what he said, or one of the two statements was said by Rav Pappa.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l05",
+                vilnaLine: 7,
+                note: "He took it back; or Rav Pappa"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "yeush",
+          "stolen-offering",
+          "rava",
+          "rav-pappa",
+          "derivation-from-verses"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-067b-s02",
+        canonicalRef: "Bava Kamma 67b",
+        daf: "67b",
+        sugyaNumber: 2,
+        lineRange: {
+          startLineId: "bavakamma-067b-l08",
+          endLineId: "bavakamma-067b-l24",
+          startVilnaLine: 8,
+          endVilnaLine: 27
+        },
+        display: {
+          title: "An ox and a sheep, and nothing else: which words in the verse are extra?",
+          whats: "The Gemara asks why the fourfold or fivefold payment is not learned from \"ox\" in the laws of Shabbat, where wild animals and birds are treated the same way. Rava answers that the verse says \"ox\" and \"sheep\" twice: an ox and a sheep, yes; anything else, no. The Gemara then asks which mention is extra. It cannot be both words at the end of the verse, because without them we might think that the thief pays nine animals for each one. The Gemara next tries both words at the beginning, and asks whether we would then think that he is liable only if he steals two animals. Some versions of this idea are rejected from the wording of the verse, but the last version is not: he steals both and slaughters or sells one of them. The Gemara therefore settles on \"ox\" at the end and \"sheep\" at the beginning as the extra words.",
+          hint: "If the verse had said \"ox\" and \"sheep\" fewer times, what mistake could we have made?"
+        },
+        learning: {
+          learnerQuestion: "Why does the fourfold or fivefold payment not apply to wild animals and birds?",
+          coreTension: "In the laws of Shabbat the word \"ox\" does not leave out wild animals and birds. Here the same word \"ox\" is used, and yet the payment is not extended to them.",
+          coreMove: "Rava points to words that are said twice. To support him, the Gemara rewrites the verse in shorter forms and asks each time what we would have misunderstood.",
+          resolution: "\"Ox\" at the end and \"sheep\" at the beginning are the extra words, and they teach: an ox and a sheep, yes; anything else, no.",
+          takeaway: {
+            type: "derivation_principle",
+            text: "The verse could have been written without \"ox\" at its end and \"sheep\" at its beginning, so these words teach that the payment is for an ox and a sheep and not for anything else."
+          },
+          ahaMoment: "The extra words turn out to be one from each half of the verse, not a pair that stands together.",
+          learningBlocker: "The verses in this passage are mostly not quotations. They are shorter versions that the Gemara makes up, each beginning \"let the Torah write\", to see whether a word can be left out.",
+          memoryAnchor: "Ox at the end, sheep at the beginning."
+        },
+        lines: [
+          { id: "bavakamma-067b-l08", kind: "gemara", he: "וּמִדַּת תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה\nוְכוּ׳.",
+            vilna_line: 8, en: "§ The Gemara returns to the mishna, which teaches: <b>But the principle of fourfold or fivefold payment</b> applies only to the theft of an ox or a sheep, as it is stated: “If a man steal an ox or a sheep, and slaughter it or sell it, he shall pay five oxen for an ox and four sheep for a sheep” (Exodus 21:37).", en_lit: "But the principle of fourfold or fivefold payment",
+            sefaria_ref: "Bava_Kamma.67b.5", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l09", kind: "gemara", he: "וְאַמַּאי? נֵילַף ״שׁוֹר״–״שׁוֹר״ מִשַּׁבָּת – מָה\nלְהַלָּן חַיָּה וְעוֹף כַּיּוֹצֵא בָּהֶן, אַף כָּאן חַיָּה\nוָעוֹף כַּיּוֹצֵא בָּהֶן!",
+            vilna_line: 9, en: "The Gemara asks: <b>But why</b> is the fourfold and fivefold payment limited to oxen and sheep? <b>Let us derive</b> otherwise by a verbal analogy of the term <b>“ox”</b> in this verse and <b>“ox” from</b> a passage dealing with <b>Shabbat,</b> where it is stated: “And the seventh day is Sabbath to the Lord your God, you shall not perform any labor, you, your son, and your daughter, and your slave, and your maidservant, and your ox, and your donkey, and all your animals, and the gentile that is within your gates” (Deuteronomy 5:13). <b>Just as there,</b> with regard to Shabbat, the <i>halakha</i> stated with regard to an ox is not limited to oxen, as <b>undomesticated animals and fowl are similar to</b> oxen in that they too are included in this prohibition, as the verse states: “Nor any of your animals,” <b>so too here,</b> in the case of theft, one can say that <b>undomesticated animals and fowl are similar to</b> oxen in that the fourfold or fivefold payment is incurred for their theft.", en_lit: "But why Let us derive “ox” “ox” from Shabbat, Just as there, undomesticated animals and fowl are similar to so too here, undomesticated animals and fowl are similar to",
+            sefaria_ref: "Bava_Kamma.67b.6", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l11", kind: "gemara", he: "אָמַר רָבָא, אָמַר קְרָא: ״שׁוֹר\nוָשֶׂה״ ״שׁוֹר וָשֶׂה״ שְׁנֵי פְּעָמִים – שׁוֹר וָשֶׂה אִין,\nמִידֵּי אַחֲרִינָא לָא.",
+            vilna_line: 11, en: "<b>Rava said: The verse</b> dealing with theft <b>states “ox” and “sheep,” “ox” and “sheep” twice.</b> This repetition indicates that for <b>an ox and a sheep, yes,</b> there is a fourfold or fivefold payment, and <b>for other items, no,</b> there is no fourfold or fivefold payment.", en_lit: "Rava said: The verse states “ox” and “sheep,” “ox” and “sheep” twice. an ox and a sheep, yes, for other items, no,",
+            sefaria_ref: "Bava_Kamma.67b.7", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l13", kind: "gemara", he: "אָמְרִי: הֵי מְיַיתַּר? אִילֵימָא\n״שׁוֹר וָשֶׂה״ דְּסֵיפָא מְיַיתַּר, דְּנִיכְתּוֹב רַחֲמָנָא: ״כִּי\nיִגְנֹב שׁוֹר אוֹ שֶׂה וּטְבָחוֹ וּמְכָרוֹ, חֲמִשָּׁה בָקָר יְשַׁלֵּם תַּחְתָּיו וְאַרְבַּע צֹאן תַּחְתָּיו״;\nאִי כְּתַב רַחֲמָנָא הָכִי, הֲוָה אָמֵינָא בָּעֵי שַׁלּוֹמֵי תִּשְׁעָה לְכׇל אֶחָד וְאֶחָד!",
+            vilna_line: 13, en: "The Gemara <b>says,</b> with regard to Rava’s assertion that one of the instances of “ox” and “sheep” is superfluous: <b>Which</b> instance of the word “ox” or “sheep” <b>is</b> the <b>superfluous</b> one? <b>If we say</b> that the instance of <b>“ox” and “sheep” at the end</b> of the verse <b>is superfluous, due to</b> the following consideration: <b>Let the Merciful One write: If one steal an ox or a sheep, and slaughter it or sell it, he shall pay five oxen for it and four sheep for it,</b> without repeating the words “ox” and “sheep,” this is not possible. <b>If the Merciful One had written</b> the verse <b>like this, I would say</b> that the thief is <b>required to pay nine</b> animals, five oxen and four sheep, <b>for each and every</b> animal stolen.", en_lit: "says, Which is superfluous If we say “ox” and “sheep” at the end is superfluous, due to Let the Merciful One write: If one steal an ox or a sheep, and slaughter it or sell it, he shall pay five oxen for it and four sheep for it, If the Merciful One had written like this, I would say required to pay nine for each and every",
+            sefaria_ref: "Bava_Kamma.67b.8", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l16", kind: "gemara", he: "וְכִי\nתֵּימָא הָא כְּתִיב ״תַּחְתָּיו״ ״תַּחְתָּיו״ – חַד ״תַּחְתָּיו״ מְיַיתַּר;",
+            vilna_line: 16, en: "<b>And if you would say</b> that this interpretation is not possible, as the suggestion is that the verse would have <b>written: For it, for it,</b> twice, whereas if a payment of nine animals were required for each stolen animal the verse would have written: For it, only once; then <b>one</b> mention of: <b>For it, is superfluous,</b> to teach us that it is five for an ox and four for a sheep.", en_lit: "And if you would say written: For it, for it, one For it, is superfluous,",
+            sefaria_ref: "Bava_Kamma.67b.9", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l17", kind: "gemara", he: "הַהוּא מִיבְּעֵי לֵיהּ לִדְרָשָׁה\nאַחֲרִינָא – דְּתַנְיָא: יָכוֹל גָּנַב שׁוֹר שָׁוֶה מָנֶה, יְשַׁלֵּם תַּחְתָּיו [חֲמִשָּׁה] נְגִידִין? תַּלְמוּד לוֹמַר: ״תַּחְתָּיו״\n״תַּחְתָּיו״.",
+            vilna_line: 17, en: "The Gemara rejects this: <b>That</b> repetition of: For it, <b>is required for another interpretation,</b> and cannot teach that it is five for an ox and four for a sheep. <b>As it is taught</b> in a <i>baraita</i>: One <b>might</b> have thought that if one <b>stole</b> an expensive <b>ox worth one hundred dinars he may pay for it</b> with <b>lean,</b> inferior <b>animals [<i>negidin</i>].</b> To counter this, <b>the verse states: “For</b> the ox” and <b>“for</b> the sheep,” which indicates that the oxen and sheep used for payment must be similar to the stolen animal in quality. Since one might have erred and understood that the thief is required to pay nine animals, five oxen and four sheep, for each and every animal stolen, that suggested version of the verse is not a possibility. The words “ox” and “sheep” at the end of the verse could not have been omitted, so they are not superfluous.", en_lit: "That is required for another interpretation, As it is taught might stole ox worth one hundred dinars he may pay for it lean, animals [negidin]. the verse states: “For “for",
+            sefaria_ref: "Bava_Kamma.67b.10", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l19", kind: "gemara", he: "אֶלָּא ״שׁוֹר וָשֶׂה״ דְּרֵישָׁא מְיַיתַּר – דְּנִכְתּוֹב רַחֲמָנָא: ״כִּי יִגְנֹב אִישׁ וּטְבָחוֹ\nוּמְכָרוֹ, חֲמִשָּׁה בָקָר יְשַׁלֵּם תַּחַת הַשּׁוֹר, וְאַרְבַּע צֹאן תַּחַת הַשֶּׂה״.",
+            vilna_line: 19, en: "The Gemara suggests: <b>Rather,</b> the words <b>“ox” and “sheep” in the first</b> part of the verse <b>are superfluous, due to</b> the following consideration: <b>Let the Merciful One write: If a man steal, and slaughter it or sell it, he shall pay five oxen for the ox, and four sheep for the sheep,</b> without mentioning “ox” or “sheep” at the beginning of the verse.", en_lit: "Rather, “ox” and “sheep” in the first are superfluous, due to Let the Merciful One write: If a man steal, and slaughter it or sell it, he shall pay five oxen for the ox, and four sheep for the sheep,",
+            sefaria_ref: "Bava_Kamma.67b.11", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l20", kind: "gemara", he: "אִי כְּתַב רַחֲמָנָא\nהָכִי, הֲוָה אָמֵינָא: עַד דְּגָנֵיב תְּרֵי וְטָבַח לְהוּ! ״וּטְבָחוֹ״ כְּתִיב – לְחַד.",
+            vilna_line: 20, en: "The Gemara objects: It is not possible for the verse to have been written this way, as <b>if the Merciful One had written</b> it in <b>this</b> manner <b>I would say:</b> A thief is not required to pay the fourfold or fivefold payment <b>unless he steals two</b> animals, an ox and a sheep, <b>and slaughters them</b> both. The Gemara responds: One could not interpret the verse in this manner, as it <b>is written: “And slaughter it.”</b> The singular pronoun “it” is referring <b>to</b> the slaughter of only <b>one</b> animal.", en_lit: "if the Merciful One had written this I would say: unless he steals two and slaughters them is written: “And slaughter it.” to one",
+            sefaria_ref: "Bava_Kamma.67b.12", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l21", kind: "gemara", he: "וְאֵימָא:\nעַד דְּגָנֵיב תַּרְוַיְיהוּ וּמְזַבֵּין לְהוּ! ״וּמְכָרוֹ״ כְּתִיב – לְחַד.",
+            vilna_line: 21, en: "The Gemara asks: <b>But</b> one could <b>say</b> that a thief is not required to pay the fourfold or fivefold payment <b>unless he steals both</b> of these animals, an ox and a sheep, <b>and sells them</b> both. The Gemara rejects this suggestion in a similar manner: This interpretation is also not possible, as it is <b>written: “Or sell it,”</b> which is referring <b>to</b> the sale of only <b>one</b> animal.", en_lit: "But say unless he steals both and sells them written: “Or sell it,” to one",
+            sefaria_ref: "Bava_Kamma.67b.13", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l22", kind: "gemara", he: "וְאֵימָא: הָוֵה אָמֵינָא עַד\nדְּגָנֵיב תְּרֵי, וְטָבַח חַד וּמְזַבֵּין חַד! ״אוֹ מְכָרוֹ״ כְּתִיב.",
+            vilna_line: 22, en: "The Gemara further asks: <b>But</b> one could <b>say</b> a different interpretation: <b>I would say</b> that a thief is not required to pay the fourfold or fivefold payment <b>unless he steals two</b> animals, an ox and a sheep, <b>and slaughters one</b> of them <b>and sells</b> the other <b>one.</b> The Gemara rejects this suggestion as well: This interpretation is impossible, as it is <b>written:</b> “And slaughter it <b>or sell it.”</b> The term “or” indicates that only one of these two actions results in paying the penalty.", en_lit: "But say I would say unless he steals two and slaughters one and sells one. written: or sell it.”",
+            sefaria_ref: "Bava_Kamma.67b.14", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l23", kind: "gemara", he: "וְאַכַּתִּי הֲוָה אָמֵינָא עַד\nדְּגָנֵיב תַּרְוַיְיהוּ וְטָבַח חַד וּמְשַׁיַּיר חַד, אוֹ מְזַבֵּין חַד וּמְשַׁיַּיר חַד!",
+            vilna_line: 23, en: "The Gemara asks: <b>But still,</b> had the verse been worded without mentioning an ox or sheep at the start, <b>I would say:</b> A thief does not pay the fourfold or fivefold payment <b>unless he steals two</b> animals, an ox and a sheep, <b>and slaughters one</b> of them <b>and leaves</b> the other <b>one, or sells one and leaves</b> the other <b>one.</b> It is therefore impossible to omit the words “ox” and “sheep” in the beginning of the verse, which means that these words are not superfluous.", en_lit: "But still, I would say: unless he steals two and slaughters one and leaves one, or sells one and leaves one.",
+            sefaria_ref: "Bava_Kamma.67b.15", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l24", kind: "gemara", he: "אֶלָּא:\n״שׁוֹר״ דְּסֵיפָא וְ״שֶׂה״ דְּרֵישָׁא מְיַיתַּר, דְּנִיכְתּוֹב רַחֲמָנָא: ״כִּי יִגְנֹב אִישׁ שׁוֹר\nוּטְבָחוֹ וּמְכָרוֹ, חֲמִשָּׁה בָקָר יְשַׁלֵּם תַּחְתָּיו, וְאַרְבַּע צֹאן תַּחַת הַשֶּׂה״; ״שׁוֹר״\nדְּסֵיפָא וְ״שֶׂה״ דְּרֵישָׁא לְמָה לִי? שְׁמַע מִינַּהּ: שׁוֹר וָשֶׂה אִין, מִידֵּי אַחֲרִינָא לָא.",
+            vilna_line: 24, en: "The Gemara gives its final explanation of Rava’s statement: <b>Rather, “ox” at the end</b> of the verse <b>and “sheep” in the first</b> part of the verse <b>are superfluous, due to</b> the following consideration: <b>Let the Merciful One write: If a man steal an ox and slaughter it or sell it, he shall pay five oxen for it, and four sheep for a sheep. Why do I</b> need the word <b>“ox” at the end</b> of the verse <b>and</b> the word <b>“sheep” in the first</b> part of the verse? <b>Conclude from</b> these apparently superfluous words that for <b>an ox and a sheep, yes,</b> a thief is obligated to pay the fourfold or fivefold payment, but for stealing <b>other items, no,</b> he is not.", en_lit: "Rather, “ox” at the end and “sheep” in the first are superfluous, due to Let the Merciful One write: If a man steal an ox and slaughter it or sell it, he shall pay five oxen for it, and four sheep for a sheep. Why do I “ox” at the end and “sheep” in the first Conclude from an ox and a sheep, yes, other items, no,",
+            sefaria_ref: "Bava_Kamma.67b.16", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s02-step-01",
+            type: "quotation",
+            label: "The Mishnah's rule",
+            speaker: "Mishnah, quoted by the Gemara",
+            text: "The Gemara quotes the opening of the Mishnah's words about the rule of the fourfold or fivefold payment.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l08",
+                vilnaLine: 8,
+                note: "The fourfold or fivefold payment"
+              }
+            ]
+          },
+          {
+            id: "s02-step-02",
+            type: "question",
+            label: "Learn \"ox\" from Shabbat",
+            speaker: "Gemara",
+            text: "Why? Let us learn \"ox\" here from \"ox\" in the laws of Shabbat. Just as there wild animals and birds are like them, so here too wild animals and birds should be like them.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l09",
+                vilnaLine: 9,
+                note: "\"Ox\", \"ox\" from Shabbat"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l09",
+                vilnaLine: 10,
+                note: "Wild animals and birds like them"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l09",
+                vilnaLine: 11,
+                note: "And birds like them"
+              }
+            ]
+          },
+          {
+            id: "s02-step-03",
+            type: "answer",
+            label: "Said twice",
+            speaker: "Rava",
+            text: "The verse says \"ox\" and \"sheep\", \"ox\" and \"sheep\", two times. This teaches: an ox and a sheep, yes; anything else, no.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l11",
+                vilnaLine: 11,
+                note: "Rava: the verse says"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l11",
+                vilnaLine: 12,
+                note: "Two times"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l11",
+                vilnaLine: 13,
+                note: "Anything else, no"
+              }
+            ]
+          },
+          {
+            id: "s02-step-04",
+            type: "proposal",
+            label: "Are the words at the end extra?",
+            speaker: "Gemara",
+            text: "Which one is extra? If we say \"ox\" and \"sheep\" at the end, then let the Torah write: \"If he steals an ox or a sheep, and slaughters it and sells it, he shall pay five oxen in place of it and four sheep in place of it.\"",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l13",
+                vilnaLine: 13,
+                note: "Which is extra?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l13",
+                vilnaLine: 14,
+                note: "\"Ox\" and \"sheep\" at the end"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l13",
+                vilnaLine: 15,
+                note: "The shorter verse"
+              }
+            ]
+          },
+          {
+            id: "s02-step-05",
+            type: "rejection",
+            label: "He might pay nine",
+            speaker: "Gemara",
+            text: "If the Torah had written it like this, I would say that he must pay nine for each and every one.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l13",
+                vilnaLine: 16,
+                note: "Nine for each one"
+              }
+            ]
+          },
+          {
+            id: "s02-step-06",
+            type: "objection",
+            label: "\"In place of it\" twice",
+            speaker: "Gemara",
+            text: "And if you say that \"in place of it\" is written twice, so one of them is extra? Rashi explains the claim: the two mentions would mean one for the ox and one for the sheep.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l16",
+                vilnaLine: 17,
+                note: "\"In place of it\" twice"
+              }
+            ]
+          },
+          {
+            id: "s02-step-07",
+            type: "answer",
+            label: "Needed for another teaching",
+            speaker: "Gemara, citing a baraita",
+            text: "That one is needed for another teaching. A baraita says: One might think that if he stole an ox worth a maneh (a sum of money), he may pay weak animals in place of it. The verse therefore says \"in place of it\", \"in place of it\". Rashi explains that the weak animals are thin and close to death.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l17",
+                vilnaLine: 17,
+                note: "Needed for another teaching"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l17",
+                vilnaLine: 18,
+                note: "An ox worth a maneh"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l17",
+                vilnaLine: 19,
+                note: "\"In place of it\""
+              }
+            ]
+          },
+          {
+            id: "s02-step-08",
+            type: "proposal",
+            label: "Are the words at the beginning extra?",
+            speaker: "Gemara",
+            text: "Rather, \"ox\" and \"sheep\" at the beginning are extra. Let the Torah write: \"If a man steals, and slaughters it and sells it, he shall pay five oxen in place of the ox and four sheep in place of the sheep.\"",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l19",
+                vilnaLine: 19,
+                note: "\"Ox\" and \"sheep\" at the beginning"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l19",
+                vilnaLine: 20,
+                note: "The shorter verse"
+              }
+            ]
+          },
+          {
+            id: "s02-step-09",
+            type: "objection",
+            label: "Only if he slaughters both?",
+            speaker: "Gemara",
+            text: "If the Torah had written it like this, I would say that he is not liable until he steals two and slaughters them. The Gemara answers: \"and slaughters it\" is written, which means one.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l20",
+                vilnaLine: 21,
+                note: "\"And slaughters it\" means one"
+              }
+            ]
+          },
+          {
+            id: "s02-step-10",
+            type: "objection",
+            label: "Only if he sells both?",
+            speaker: "Gemara",
+            text: "Then say: not until he steals both and sells them. The Gemara answers: \"and sells it\" is written, which means one.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l21",
+                vilnaLine: 22,
+                note: "\"And sells it\" means one"
+              }
+            ]
+          },
+          {
+            id: "s02-step-11",
+            type: "objection",
+            label: "Only if he slaughters one and sells one?",
+            speaker: "Gemara",
+            text: "Then say: not until he steals two, and slaughters one and sells one. The Gemara answers: \"or sells it\" is written. Rashi explains that this means either slaughtering or selling.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l22",
+                vilnaLine: 22,
+                note: "Then say"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l22",
+                vilnaLine: 23,
+                note: "\"Or sells it\" is written"
+              }
+            ]
+          },
+          {
+            id: "s02-step-12",
+            type: "objection",
+            label: "Only if he steals both?",
+            speaker: "Gemara",
+            text: "I would still say: not until he steals both, and slaughters one and leaves one, or sells one and leaves one. Rashi explains that this is why \"ox or sheep\" at the beginning is needed.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l23",
+                vilnaLine: 23,
+                note: "I would still say"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l23",
+                vilnaLine: 24,
+                note: "Slaughters one and leaves one"
+              }
+            ]
+          },
+          {
+            id: "s02-step-13",
+            type: "resolution",
+            label: "One word from each half",
+            speaker: "Gemara",
+            text: "Rather, \"ox\" at the end and \"sheep\" at the beginning are extra. The Torah could have written: \"If a man steals an ox, and slaughters it and sells it, he shall pay five oxen in place of it and four sheep in place of the sheep.\" Why do I need the two extra words? Learn from this: an ox and a sheep, yes; anything else, no.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l24",
+                vilnaLine: 25,
+                note: "The two extra words"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l24",
+                vilnaLine: 26,
+                note: "The shorter verse"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l24",
+                vilnaLine: 27,
+                note: "Anything else, no"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [
+          "The verse discussed here says that a thief who slaughters or sells what he stole pays five oxen in place of the ox and four sheep in place of the sheep."
+        ],
+        misconceptions: [
+          {
+            misconception: "The words \"ox\" and \"sheep\" that stand together at the beginning of the verse are the extra ones.",
+            correction: "The Gemara tries this and leaves it, because we might then say that he is liable only if he steals both. The extra words are \"ox\" at the end and \"sheep\" at the beginning."
+          },
+          {
+            misconception: "The thief may pay with any five animals, however weak, for the ox he stole.",
+            correction: "The baraita rejects this from \"in place of it\", \"in place of it\": he may not pay weak animals for an ox worth a maneh."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "text",
+            item: "The verse in two halves, with \"sheep\" marked in the first half and \"ox\" marked in the second"
+          },
+          {
+            type: "contrast",
+            item: "An ox and a sheep on one side, wild animals and birds on the other"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "Which two words does the Gemara finally say are extra?",
+            answer: "\"Ox\" at the end of the verse and \"sheep\" at its beginning.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l24",
+                vilnaLine: 25,
+                note: "The two extra words"
+              }
+            ]
+          },
+          {
+            question: "What mistake could we have made if \"ox\" and \"sheep\" were left out at the end of the verse?",
+            answer: "We might have said that the thief must pay nine for each and every animal.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l13",
+                vilnaLine: 16,
+                note: "Nine for each one"
+              }
+            ]
+          }
+        ],
+        finalRuling: "Rava's rule, which the Gemara upholds from the extra words: the fourfold or fivefold payment is for an ox and a sheep, and not for anything else.",
+        difficulty: "advanced",
+        alternateAngles: [],
+        topicTags: [
+          "fourfold-or-fivefold-payment",
+          "ox-and-sheep",
+          "extra-words-in-a-verse",
+          "rava",
+          "wild-animals-and-birds"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-067b-s03",
+        canonicalRef: "Bava Kamma 67b",
+        daf: "67b",
+        sugyaNumber: 3,
+        lineRange: {
+          startLineId: "bavakamma-067b-l28",
+          endLineId: "bavakamma-067b-l33",
+          startVilnaLine: 28,
+          endVilnaLine: 33
+        },
+        display: {
+          title: "Stealing from a thief: Rav's ruling and Rav Sheshet's objection",
+          whats: "The Gemara quotes the Mishnah: one who steals after a thief does not pay kefel (double payment). Rav limits this to the time before ye'ush. After ye'ush the first thief has acquired the item, and the second thief pays kefel to the first thief. Rav Sheshet says that Rav must have said this while dozing and lying down. He quotes a baraita in which Rabbi Akiva explains why the Torah said that a thief who slaughters or sells pays the fourfold or fivefold payment: because he became rooted in sin. Rav Sheshet begins to ask when this is, and his argument is cut off at the foot of the amud.",
+          hint: "If someone steals an item from a thief, can the first thief ever be the one who is paid double?"
+        },
+        learning: {
+          learnerQuestion: "Does one who steals from a thief ever pay kefel?",
+          coreTension: "The Mishnah says that one who steals after a thief does not pay kefel. Rav says that this is not so in every case.",
+          coreMove: "Rav divides between the time before ye'ush and the time after it. After ye'ush, he says, the first thief has acquired the item, so the kefel goes to him.",
+          resolution: "The matter is still open at the foot of the amud. Rav Sheshet has begun an objection to Rav from the words of Rabbi Akiva, and it continues on the next amud.",
+          takeaway: {
+            type: "open_question",
+            text: "Rav says that after ye'ush the first thief has acquired the item and is paid the kefel. Rav Sheshet's objection to this is not finished on this amud."
+          },
+          ahaMoment: "According to Rav, a thief can himself be paid kefel, when another thief steals from him after ye'ush.",
+          learningBlocker: "Rabbi Akiva is not speaking about one who steals from a thief. He explains the fourfold or fivefold payment, and Rav Sheshet uses his words against Rav's statement about ye'ush.",
+          memoryAnchor: "Rav Sheshet: Rav said this while dozing and lying down."
+        },
+        lines: [
+          { id: "bavakamma-067b-l28", kind: "gemara", he: "אֵין הַגּוֹנֵב אַחַר הַגַּנָּב מְשַׁלֵּם תַּשְׁלוּמֵי כֶפֶל. אָמַר רַב: לֹא שָׁנוּ אֶלָּא לִפְנֵי\nיֵאוּשׁ, אֲבָל לְאַחַר יֵאוּשׁ – קְנָאוֹ גַּנָּב רִאשׁוֹן, וְגַנָּב שֵׁנִי מְשַׁלֵּם תַּשְׁלוּמֵי\nכֶפֶל לְגַנָּב רִאשׁוֹן.",
+            vilna_line: 28, en: "§ The mishna teaches: <b>One who steals</b> an item <b>after a thief</b> has already stolen it, i.e., one who steals a stolen item, <b>does not pay</b> the <b>double payment</b> to the thief or to the prior owner. Rather, he pays the principal amount alone. <b>Rav says: They taught</b> this <i>halakha</i> <b>only</b> in a case where the second thief stole from the first thief <b>before</b> the owner’s <b>despair</b> of recovering his item. <b>But</b> if the second thief stole it <b>after</b> the owner’s <b>despair, the first thief had acquired</b> the stolen item for himself as a result of the owner’s despair, <b>and the second thief pays</b> the <b>double payment to the first thief,</b> who at the time of the second theft was its legal owner.", en_lit: "One who steals after a thief does not pay double payment Rav says: They taught only before despair But after despair, the first thief had acquired and the second thief pays double payment to the first thief,",
+            sefaria_ref: "Bava_Kamma.67b.17", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l30", kind: "gemara", he: "אָמַר רַב שֵׁשֶׁת: אָמֵינָא כִּי נָיֵים וְשָׁכֵיב רַב אָמַר לְהָא\nשְׁמַעְתָּא. דְּתַנְיָא, אָמַר רַבִּי עֲקִיבָא: מִפְּנֵי מָה אָמְרָה תּוֹרָה טָבַח וּמָכַר מְשַׁלֵּם\nתַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה? מִפְּנֵי שֶׁנִּשְׁתָּרֵשׁ בַּחֵטְא. אֵימַת? אִילֵּימָא לִפְנֵי יֵאוּשׁ,",
+            vilna_line: 30, en: "<b>Rav Sheshet said: I say</b> that <b>when Rav was sleepy and lying down</b> to rest <b>he said this <i>halakha</i>,</b> i.e., he did not give it enough thought. This ruling is incorrect, <b>as it is taught</b> in a <i>baraita</i> that <b>Rabbi Akiva said: For what reason did the Torah say that</b> if a thief <b>slaughtered or sold</b> a stolen ox or sheep <b>he pays</b> the <b>fourfold or fivefold payment?</b> It is <b>because</b> by selling or slaughtering the animal the thief <b>becomes</b> more <b>deeply entrenched in sin.</b> Rav Sheshet analyzes Rabbi Akiva’s statement: <b>When</b> did this sale of the stolen animal take place? <b>If we say</b> it occurred <b>before</b> the owner’s <b>despair</b> of recovering his property,", en_lit: "Rav Sheshet said: I say when Rav was sleepy and lying down he said this halakha, as it is taught Rabbi Akiva said: For what reason did the Torah say that slaughtered or sold he pays fourfold or fivefold payment? because becomes deeply entrenched in sin. When If we say before despair",
+            sefaria_ref: "Bava_Kamma.67b.18", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-067b-l33", kind: "gemara", he: "מי",
+            vilna_line: 33, en: "",
+            sefaria_ref: "Bava_Kamma.67b.19", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s03-step-01",
+            type: "quotation",
+            label: "One who steals after a thief",
+            speaker: "Mishnah, quoted by the Gemara",
+            text: "One who steals after a thief does not pay kefel.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l28",
+                vilnaLine: 28,
+                note: "One who steals after a thief"
+              }
+            ]
+          },
+          {
+            id: "s03-step-02",
+            type: "qualification",
+            label: "Before and after ye'ush",
+            speaker: "Rav",
+            text: "They taught this only before ye'ush. But after ye'ush, the first thief has acquired it, and the second thief pays kefel to the first thief.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l28",
+                vilnaLine: 28,
+                note: "They taught this only before"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l28",
+                vilnaLine: 29,
+                note: "The first thief has acquired it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l28",
+                vilnaLine: 30,
+                note: "Kefel to the first thief"
+              }
+            ]
+          },
+          {
+            id: "s03-step-03",
+            type: "challenge",
+            label: "Rav was dozing",
+            speaker: "Rav Sheshet",
+            text: "I say that Rav said this teaching while he was dozing and lying down.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l30",
+                vilnaLine: 30,
+                note: "Dozing and lying down"
+              }
+            ]
+          },
+          {
+            id: "s03-step-04",
+            type: "proof",
+            label: "Rooted in sin",
+            speaker: "Rabbi Akiva, in a baraita cited against Rav",
+            text: "Why did the Torah say that one who slaughters or sells pays the fourfold or fivefold payment? Because he became rooted in sin. Rashi explains that he became stronger in sin, for he acquired it and his actions had an effect.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l30",
+                vilnaLine: 31,
+                note: "Rabbi Akiva's question"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l30",
+                vilnaLine: 32,
+                note: "He became rooted in sin"
+              }
+            ]
+          },
+          {
+            id: "s03-step-05",
+            type: "question",
+            label: "When is this?",
+            speaker: "Rav Sheshet",
+            text: "When? If we say before ye'ush: here the amud ends, and the sentence continues on the next one. Rashi explains \"before ye'ush\": that is when he sold it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l30",
+                vilnaLine: 32,
+                note: "When? If before ye'ush"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "According to Rav, one who steals from a thief never pays kefel.",
+            correction: "Rav says this only of the time before ye'ush. After ye'ush, the second thief pays kefel to the first thief."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "67b",
+            sugyaId: "bavakamma-067b-s01",
+            reason: "There the Gemara concludes from Rava's source that ye'ush does not acquire."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "sequence",
+            item: "An item goes from its owner to a first thief and then to a second thief, with the point where the owner gives up hope marked"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "According to Rav, to whom does the second thief pay kefel after ye'ush, and why?",
+            answer: "To the first thief, because the first thief has acquired the item.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l28",
+                vilnaLine: 29,
+                note: "The first thief has acquired it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l28",
+                vilnaLine: 30,
+                note: "Kefel to the first thief"
+              }
+            ]
+          },
+          {
+            question: "What reason does Rabbi Akiva give for the fourfold or fivefold payment?",
+            answer: "The thief became rooted in sin.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-067b-l30",
+                vilnaLine: 32,
+                note: "He became rooted in sin"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "stealing-from-a-thief",
+          "kefel",
+          "yeush",
+          "rav",
+          "rav-sheshet",
+          "rabbi-akiva"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      }
+    ],
+    glossary: [
+      {
+        he: "יאוש",
+        translit: "ye'ush",
+        en: "Despair: the owner gives up hope of getting the item back."
+      },
+      {
+        he: "תשלומי ארבעה וחמשה",
+        translit: "tashlumei arba'ah vachamishah",
+        en: "The fourfold or fivefold payment: five for an ox and four for a sheep that the thief slaughtered or sold."
+      },
+      {
+        he: "תשלומי כפל",
+        translit: "tashlumei kefel",
+        en: "Double payment."
+      },
+      {
+        he: "נגידין",
+        translit: "negidin",
+        en: "Weak animals. Rashi: thin and close to death."
+      },
+      {
+        he: "נשתרש בחטא",
+        translit: "nishtaresh bachet",
+        en: "He became rooted in sin. Rashi: he grew roots, meaning that he became stronger in sin."
+      }
+    ],
+    rashiLines: [
+      {
+        id: "rashi-bavakamma-067b-001",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 1,
+        he: "ה\"ג וכ\"ת הא כתיב תחתיו תחתיו חד תחתיו מייתר כו'. וכ\"ת",
+        en: "This is the reading: \"And if you say: it is written 'in place of it', 'in place of it', so one 'in place of it' is extra\" and so on. \"And if you say\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-002",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 2,
+        he: "הא כתיב תרי זימני תחתיו דמישתמעי חד אשור וחד אשה דאי",
+        en: "\"in place of it\" is written two times, which means one for the ox and one for the sheep, for if",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-003",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 3,
+        he: "תרוייהו אחד קיימי הכי איבעי ליה למיכתב ה' בקר וד' צאן",
+        en: "both of them stood for one [animal], it should have written this: \"five oxen and four sheep",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-004",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 4,
+        he: "ישלם תחתיו לאו מילתא היא דאיכא למימר חד תחתיו אייתר",
+        en: "he shall pay in place of it\". This is nothing, for one can say that one \"in place of it\" is extra",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-005",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 5,
+        he: "לדרשה אחרינא ואכתי תשעה",
+        en: "for another teaching, and still nine",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-006",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 6,
+        he: "משתמעי בין אשור בין אשה: נגידים.",
+        en: "would be meant both for the ox and for the sheep. \"Negidim\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l16",
+          "bavakamma-067b-l17"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-007",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 7,
+        he: "גויעים כדמתרגמינן ויגוע ואיתנגיד",
+        en: "dying ones, as we translate [into Aramaic] \"and he died\": \"ve'itnegid\"",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l17"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-008",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 8,
+        he: "(בראשית מט) כלומר כחושין וקרובין",
+        en: "(Genesis 49), that is to say, thin and close",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l17"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-009",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 9,
+        he: "למות: ה\"א עד דגנב תרתי וטבח",
+        en: "to death. \"I would say: not until he steals two and slaughters",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l17",
+          "bavakamma-067b-l22"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-010",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 10,
+        he: "לחד ומזבין לחד. להכי אצטריך שור",
+        en: "one and sells one\" - this is why \"ox",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l22"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-011",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 11,
+        he: "או שה דרישא למימר דאע\"ג דחד",
+        en: "or sheep\" at the beginning is needed, to say that even though it is one",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l22"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-012",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 12,
+        he: "הוא דגנב מחייב: או מכרו כתיב.",
+        en: "that he stole, he is liable. \"'Or sells it' is written\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l22"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-013",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 13,
+        he: "דמשמע או טביחה או מכירה דהא",
+        en: "which means either slaughtering or selling, for",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l22"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-014",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 14,
+        he: "כתיב או לחלק: ואימא עד דגנב",
+        en: "\"or\" is written, to separate them. \"And say: not until he steals",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l22",
+          "bavakamma-067b-l23"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-015",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 15,
+        he: "תרתי. כדכתיב בסיפא תחת השור",
+        en: "two\" - as it is written at the end, \"in place of the ox\",",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l23"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-016",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 16,
+        he: "תחת השה ולהכי אצטריך שור או",
+        en: "\"in place of the sheep\"; and this is why \"ox or",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l23"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-017",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 17,
+        he: "שה דרישא: שנשתרש. עשה שרשין",
+        en: "sheep\" at the beginning is needed. \"That he became rooted\" - he grew roots,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l23",
+          "bavakamma-067b-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-018",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 18,
+        he: "כלומר נתחזק בחטא שקנאו ומהנו",
+        en: "that is to say, he became stronger in sin, for he acquired it and his actions",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-019",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 19,
+        he: "מעשיו: אילימא לפני יאוש. מכרו:",
+        en: "had an effect. \"If we say before ye'ush\" - [that is when] he sold it.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-067b-020",
+        sourceType: "rashi",
+        daf: "67b",
+        vilnaLine: 20,
+        he: "מי",
+        en: "Is",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-067b-l33"
+        ]
+      }
+    ],
+    review: {
+      learning: "ai_generated",
+      argumentFlow: "ai_generated",
+      sourceRefs: "ai_generated"
+    }
+  },
+  // BAVAKAMMA 68a
+  "68a": {
+    canonicalRef: "Bava Kamma 68a",
+    daf: "68a",
+    summary: "The amud first asks whether ye'ush (the owner gives up hope of getting it back) makes a stolen animal the thief's own. If it does, why does he pay the fourfold or fivefold payment (for a stolen animal that he slaughtered or sold)? Two proofs that ye'ush does not acquire are answered, one as Rava said and one as Rav Nachman said. A baraita about a second thief, who in one case pays kefel (double payment) and in two cases only the principal, is then brought as a difficulty for Rav. Rava switches the rulings of two of its clauses, Rav Pappa says that the last clause is the view of Beit Shammai, and Rav Zevid explains that the owner gave up hope when the animal was with the buyer. In the last topic Rav Nachman and Rav Sheshet dispute whether a thief who sells before ye'ush is liable. Two proofs for Rav Sheshet's side are answered, and the Gemara adds that Rabbi Elazar too holds that the liability is after ye'ush.",
+    sugyot: [
+      {
+        id: "bavakamma-068a-s01",
+        canonicalRef: "Bava Kamma 68a",
+        daf: "68a",
+        sugyaNumber: 1,
+        lineRange: {
+          startLineId: "bavakamma-068a-l01",
+          endLineId: "bavakamma-068a-l10",
+          startVilnaLine: 1,
+          endVilnaLine: 12
+        },
+        display: {
+          title: "Does ye'ush make a stolen animal the thief's own? Two proofs and their answers",
+          whats: "The amud opens with a proof against the idea that ye'ush (the owner gives up hope of getting it back) makes the stolen animal the thief's own. The thief can be \"entrenched\" only after ye'ush, and if ye'ush acquires the animal for him, why does he pay the fourfold or fivefold payment (for a stolen animal that he slaughtered or sold)? He slaughters his own and sells his own. The answer follows what Rava said: he pays because he repeated the sin. A second proof comes from a teaching that compares the sale to the slaughter: neither can be undone. That too seems to fit only after ye'ush, and the same question is asked. The answer follows what Rav Nachman said: the teaching excludes one who transferred the animal for thirty days.",
+          hint: "If ye'ush already made the animal the thief's own, why would he pay for slaughtering or selling it?"
+        },
+        learning: {
+          learnerQuestion: "Can we show, from the fourfold or fivefold payment, that ye'ush does not make the animal the thief's own?",
+          coreTension: "The words \"entrenched\" and \"cannot be undone\" seem to fit only a sale after ye'ush. But if ye'ush makes the animal the thief's own, he slaughtered or sold his own animal, and there is no reason for him to pay.",
+          coreMove: "Each answer gives the words another meaning. \"Entrenched\" means that he repeated the sin, and \"cannot be undone\" excludes a transfer for thirty days. Rashi explains that on these answers the teachings can speak of a time before ye'ush.",
+          resolution: "Both proofs are answered: the first as Rava said, and the second as Rav Nachman said.",
+          takeaway: {
+            type: "conceptual",
+            text: "Here \"entrenched in sin\" is explained as repeating the sin, and \"cannot be undone\" as excluding a transfer for thirty days."
+          },
+          ahaMoment: "Both proofs use the same two steps: first that the sale must be after ye'ush, and then that a thief who already owns the animal is selling his own.",
+          learningBlocker: "The proof asks two different things. First it asks whether the sale works, which Rashi explains needs both ye'ush and the passing of the animal to the buyer. Then it asks whether ye'ush alone had already made the animal the thief's.",
+          memoryAnchor: "\"He slaughters his own, he sells his own.\""
+        },
+        lines: [
+          { id: "bavakamma-068a-l01", kind: "gemara", he: "מִי אִיכָּא נִשְׁתָּרֵשׁ? אֶלָּא לְאַחַר יֵאוּשׁ. וְאִי סָלְקָא דַעְתָּךְ\nיֵאוּשׁ קָנֵי, אַמַּאי מְשַׁלֵּם תַּשְׁלוּמֵי אַרְבָּעָה\nוַחֲמִשָּׁה? שֶׁלּוֹ הוּא טוֹבֵחַ, שֶׁלּוֹ הוּא מוֹכֵר!",
+            vilna_line: 1, en: "<b>is</b> it possible to say that <b>there</b> is any <b>entrenchment</b> in sin? The sale does not take effect, as it occurred before the owner despaired, which means that the thief did not in fact deepen his sin by selling the animal. <b>Rather,</b> it must be that the sale occurred <b>after</b> the owner’s <b>despair. And if it enters your mind</b> that the owner’s <b>despair</b> causes the thief to <b>acquire</b> the animal, <b>why does he pay</b> the <b>fourfold or fivefold payment?</b> Since the animal belongs to him after the owner’s despair, in effect <b>he slaughters his own</b> animal or <b>sells his own</b> animal.", en_lit: "is there entrenchment Rather, after despair. And if it enters your mind despair acquire why does he pay fourfold or fivefold payment? he slaughters his own sells his own",
+            sefaria_ref: "Bava_Kamma.68a.1", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l03", kind: "gemara", he: "אָמְרִי,\nכִּדְאָמַר רָבָא: מִפְּנֵי שֶׁשָּׁנָה בַּחֵטְא; הָכָא נָמֵי,\nמִפְּנֵי שֶׁשָּׁנָה בַּחֵטְא.",
+            vilna_line: 3, en: "The Sages <b>say:</b> It is possible to explain the term: Entrenched in sin, <b>in accordance with</b> what <b>Rava said:</b> The thief is liable <b>because he repeated</b> his <b>sin,</b> i.e., he sinned a second time by going through the motions of the sale, regardless of the fact the sale was not legally binding. <b>Here too,</b> one can say that the thief is liable <b>because he repeated</b> his <b>sin.</b>", en_lit: "say: in accordance with Rava said: because he repeated sin, Here too, because he repeated sin.",
+            sefaria_ref: "Bava_Kamma.68a.2", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l05", kind: "gemara", he: "תָּא שְׁמַע: ״וּטְבָחוֹ אוֹ מְכָרוֹ״;\nמַה טְבִיחָה – שֶׁאֵינָהּ חוֹזֶרֶת, אַף מְכִירָה – שֶׁאֵינָהּ\nחוֹזֶרֶת.",
+            vilna_line: 5, en: "The Gemara suggests: <b>Come</b> and <b>hear</b> a proof from a <i>baraita</i>: It is written: “If a man steal an ox or a sheep, <b>and slaughter it or sell it”</b> (Exodus 21:37). <b>Just as slaughter</b> is an act <b>that cannot be undone, so too</b> the <b>selling</b> referred to here is an act <b>that cannot be undone.</b>", en_lit: "Come hear and slaughter it or sell it” Just as slaughter that cannot be undone, so too selling that cannot be undone.",
+            sefaria_ref: "Bava_Kamma.68a.3", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l07", kind: "gemara", he: "אֵימַת? אִילֵּימָא לִפְנֵי יֵאוּשׁ, אַמַּאי אֵינָהּ\nחוֹזֶרֶת? אֶלָּא לְאַחַר יֵאוּשׁ. וְאִי סָלְקָא דַעְתָּךְ קַנְיֵיהּ, אַמַּאי\nמְשַׁלֵּם אַרְבָּעָה וַחֲמִשָּׁה? שֶׁלּוֹ הוּא טוֹבֵחַ, שֶׁלּוֹ הוּא\nמוֹכֵר!",
+            vilna_line: 7, en: "The Gemara analyzes the <i>baraita</i>: Now, <b>when</b> is a sale irreversible? <b>If we say</b> this sale occurred <b>before</b> the owner’s <b>despair</b> of recovering his stolen animal, <b>why can it not be undone?</b> Since the thief’s sale of the animal before the owner’s despair is ineffective, the sale is easily undone. <b>Rather,</b> the <i>baraita</i> must be speaking about a case where the thief sold the animal <b>after</b> the owner’s <b>despair. And if it enters your mind</b> that a thief <b>acquires</b> a stolen item after the owner’s despair, <b>why does he pay the fourfold or fivefold payment</b> for slaughtering or selling the animal at this point? <b>He slaughters his own</b> animal or <b>he sells his own</b> animal. Apparently, a thief does not acquire the stolen item after the owner’s despair.", en_lit: "when If we say before despair why can it not be undone? Rather, after despair. And if it enters your mind acquires why does he pay the fourfold or fivefold payment He slaughters his own he sells his own",
+            sefaria_ref: "Bava_Kamma.68a.4", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l10", kind: "gemara", he: "כִּדְאָמַר רַב נַחְמָן: פְּרָט לְשֶׁהִקְנָה\nלִשְׁלשִׁים יוֹם, הָכָא נָמֵי, פְּרָט לְשֶׁהִקְנָה\nלִשְׁלשִׁים יוֹם.",
+            vilna_line: 10, en: "The Gemara rejects this proof: The explanation for this <i>baraita</i> is <b>as Rav Naḥman said</b> in reference to a different <i>baraita</i>. Rav Naḥman said that when that <i>baraita</i> speaks of a sale that cannot be undone, this <b>excludes one who transferred</b> ownership of the animal to another in a temporary manner, e.g., <b>for thirty days. Here too,</b> one can answer in the same way, that it <b>excludes one who transferred</b> ownership of the animal <b>for thirty days.</b> Accordingly, if one sold the animal permanently, even if the sale was performed before the owner despaired and is therefore not legally binding, he is nevertheless required to pay the fourfold or fivefold payment.", en_lit: "as Rav Naḥman said excludes one who transferred for thirty days. Here too, excludes one who transferred for thirty days.",
+            sefaria_ref: "Bava_Kamma.68a.5", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s01-step-01",
+            type: "inference",
+            label: "\"Entrenched\" must be after ye'ush",
+            speaker: "Rav Sheshet (continued from 67b)",
+            text: "Is there any \"entrenched\" there? Rather, it is after ye'ush. Rashi explains that without ye'ush the thief's action had no effect, since no one says that a change of possession without ye'ush acquires. After ye'ush the buyer acquires it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l01",
+                vilnaLine: 1,
+                note: "Rather, after ye'ush"
+              }
+            ]
+          },
+          {
+            id: "s01-step-02",
+            type: "objection",
+            label: "He slaughters his own",
+            speaker: "Rav Sheshet (continued from 67b)",
+            text: "If you think that ye'ush acquires, why does he pay the fourfold or fivefold payment? He slaughters his own and sells his own. Rashi explains: if ye'ush alone makes it the thief's, the owner has only a claim to money from him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l01",
+                vilnaLine: 2,
+                note: "Ye'ush acquires: why does he pay?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l01",
+                vilnaLine: 3,
+                note: "His own he slaughters and sells"
+              }
+            ]
+          },
+          {
+            id: "s01-step-03",
+            type: "answer",
+            label: "He repeated the sin",
+            speaker: "Gemara, citing Rava",
+            text: "They say: it is as Rava said, because he repeated the sin. Here too, it is because he repeated the sin. Rashi explains that this is before ye'ush, and he is liable even though his action had no effect.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l03",
+                vilnaLine: 4,
+                note: "As Rava said"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l03",
+                vilnaLine: 5,
+                note: "Because he repeated the sin"
+              }
+            ]
+          },
+          {
+            id: "s01-step-04",
+            type: "proof",
+            label: "A sale that cannot be undone",
+            speaker: "Gemara, citing a teaching on the verse",
+            text: "Come and hear: \"and slaughters it or sells it\". Just as slaughter cannot be undone, so too the sale is one that cannot be undone.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l05",
+                vilnaLine: 5,
+                note: "\"And slaughters it or sells it\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l05",
+                vilnaLine: 6,
+                note: "Just as slaughter cannot be undone"
+              }
+            ]
+          },
+          {
+            id: "s01-step-05",
+            type: "inference",
+            label: "This too must be after ye'ush",
+            speaker: "Gemara",
+            text: "When is this? If we say before ye'ush, why can it not be undone? Rather, it is after ye'ush.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l07",
+                vilnaLine: 7,
+                note: "If before ye'ush"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l07",
+                vilnaLine: 8,
+                note: "Rather, after ye'ush"
+              }
+            ]
+          },
+          {
+            id: "s01-step-06",
+            type: "objection",
+            label: "He sells his own",
+            speaker: "Gemara",
+            text: "If you think that he acquired it, why does he pay the fourfold or fivefold payment? He slaughters his own and sells his own. Rashi explains: he, the thief, acquired it by ye'ush alone.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l07",
+                vilnaLine: 8,
+                note: "If you think he acquired it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l07",
+                vilnaLine: 9,
+                note: "His own he slaughters"
+              }
+            ]
+          },
+          {
+            id: "s01-step-07",
+            type: "answer",
+            label: "A transfer for thirty days",
+            speaker: "Gemara, citing Rav Nachman",
+            text: "It is as Rav Nachman said: it excludes one who transferred it for thirty days. Here too, it excludes one who transferred it for thirty days. Rashi explains that such a transfer, for doing work with the animal for thirty days, is like a mere rental.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l10",
+                vilnaLine: 10,
+                note: "As Rav Nachman said"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l10",
+                vilnaLine: 12,
+                note: "For thirty days"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [
+          "Background from the previous amud (67b): on the rule that one who steals from a thief does not pay kefel (double payment), Rav said that this was taught only before ye'ush, but after ye'ush the first thief has acquired the animal, and the second thief pays kefel to the first. Rav Sheshet questions this from a baraita, in which Rabbi Akiva says that one who slaughtered or sold pays the fourfold or fivefold payment because he became entrenched in sin, and asks when this is."
+        ],
+        misconceptions: [
+          {
+            misconception: "\"Cannot be undone\" must mean that the thief's sale really made the animal the buyer's.",
+            correction: "That is what the proof assumes. The answer is that these words exclude one who transferred the animal for thirty days. Rashi explains that they do not exclude a sale that had no effect."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "68a",
+            sugyaId: "bavakamma-068a-s03",
+            reason: "The same two teachings are brought there as proofs for Rav Sheshet, and Rava and Rav Nachman give these answers."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "A slaughtered animal, which cannot be undone, beside an animal handed over for thirty days"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "If ye'ush acquires the animal for the thief, why is it hard to understand that he pays the fourfold or fivefold payment?",
+            answer: "Because it would be his own animal that he slaughtered or sold.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l01",
+                vilnaLine: 3,
+                note: "His own he slaughters and sells"
+              }
+            ]
+          },
+          {
+            question: "According to what Rav Nachman said, which transfer do the words \"cannot be undone\" exclude?",
+            answer: "A transfer of the animal for thirty days.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l10",
+                vilnaLine: 10,
+                note: "It excludes one who transferred it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l10",
+                vilnaLine: 12,
+                note: "For thirty days"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "yeush",
+          "fourfold-fivefold-payment",
+          "sale-by-a-thief",
+          "repeated-sin",
+          "slaughter-and-sale"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-068a-s02",
+        canonicalRef: "Bava Kamma 68a",
+        daf: "68a",
+        sugyaNumber: 2,
+        lineRange: {
+          startLineId: "bavakamma-068a-l12",
+          endLineId: "bavakamma-068a-l34",
+          startVilnaLine: 12,
+          endVilnaLine: 35
+        },
+        display: {
+          title: "A thief who steals from a thief: a baraita with three clauses",
+          whats: "A baraita teaches three cases in which a second thief comes after the first. After a theft alone, and after a theft and slaughter, the second thief pays only the principal. After a theft and sale, he pays kefel (double payment). The Gemara argues that the middle clause must be after ye'ush, and that the baraita's first two clauses then show that ye'ush does not acquire, which is difficult for Rav. Rava answers that the baraita is not in order as it stands: all of it is before ye'ush, and the rulings of the middle and last clauses should be switched. Rav Pappa does not switch them, and says that the last clause is the view of Beit Shammai. That leaves the first two clauses difficult for Rav, so Rav Zevid explains that the owner gave up hope when the animal was with the buyer, and not when it was with the thief.",
+          hint: "In the baraita the second thief pays kefel only after a sale; what must have happened by then for that to fit Rav?"
+        },
+        learning: {
+          learnerQuestion: "Can this baraita fit Rav, for whom ye'ush acquires the stolen animal?",
+          coreTension: "In the middle clause the first thief pays the fourfold or fivefold payment and the second pays kefel. Before ye'ush the second thief's kefel is hard to explain, and after ye'ush, if ye'ush acquires, the first thief's payment is hard to explain.",
+          coreMove: "Rava switches the rulings of the middle and last clauses. Rav Zevid keeps the middle clause as it is and places the ye'ush when the animal was already with the buyer.",
+          resolution: "The Gemara gives two ways to read the baraita so that it is not difficult for Rav: Rava's, with the rulings switched, and Rav Zevid's, with the ye'ush coming when the animal is with the buyer. It does not choose between them.",
+          takeaway: {
+            type: "conceptual",
+            text: "For Rav Zevid, what matters in the middle clause is whose hands the animal was in when the owner gave up hope: the buyer's, and not the thief's."
+          },
+          ahaMoment: "Rav Zevid finds a case in which the first thief pays the fourfold or fivefold payment and the second pays kefel: the first thief sold before ye'ush, and the ye'ush came when the animal was with the buyer.",
+          learningBlocker: "Two different kinds of change appear here. A change of possession means that the animal passes to someone else, such as a buyer. A change made by an action means that something was done to the animal, such as slaughter. The Gemara says that no one holds that the first acquires without ye'ush, and Rava asks whether anyone holds that the second does not acquire.",
+          memoryAnchor: "The owner gave up hope \"with the buyer\", not \"with the thief\"."
+        },
+        lines: [
+          { id: "bavakamma-068a-l12", kind: "gemara", he: "מֵיתִיבִי: גָּנַב וּבָא אַחֵר וּגְנָבוֹ – הָרִאשׁוֹן מְשַׁלֵּם תַּשְׁלוּמֵי כֶפֶל, וְהַשֵּׁנִי\nאֵינוֹ מְשַׁלֵּם אֶלָּא קֶרֶן בִּלְבָד.",
+            vilna_line: 12, en: "The Gemara <b>raises an objection</b> from another <i>baraita</i>: If one <b>stole</b> an animal, <b>and another</b> person subsequently <b>came and stole it</b> from him, <b>the first</b> thief <b>pays double payment</b> to the owner, <b>and the second</b> thief <b>pays only the principal</b> to the first thief. This is because one who steals from a thief does not pay the double payment, as the mishna teaches.", en_lit: "raises an objection stole and another came and stole it the first pays double payment and the second pays only the principal",
+            sefaria_ref: "Bava_Kamma.68a.6", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l13", kind: "gemara", he: "גָּנַב וּמָכַר, וּבָא אַחֵר וּגְנָבוֹ – הָרִאשׁוֹן מְשַׁלֵּם תַּשְׁלוּמֵי\nאַרְבָּעָה וַחֲמִשָּׁה, וְהַשֵּׁנִי מְשַׁלֵּם תַּשְׁלוּמֵי כֶפֶל. גָּנַב וְטָבַח, וּבָא אַחֵר וּגְנָבוֹ –\nהָרִאשׁוֹן מְשַׁלֵּם תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה, וְהַשֵּׁנִי אֵינוֹ מְשַׁלֵּם תַּשְׁלוּמֵי כֶפֶל, אֶלָּא\nקֶרֶן בִּלְבָד.",
+            vilna_line: 13, en: "If one <b>stole</b> an animal <b>and sold</b> it, <b>and another</b> individual <b>came and stole it</b> from the purchaser, <b>the first</b> thief <b>pays the fourfold or fivefold payment</b> to the owner, <b>and the second</b> thief <b>pays</b> the <b>double payment</b> to the purchaser, who has become the new owner of the animal. If one <b>stole</b> an animal <b>and slaughtered it, and another</b> person <b>came and stole</b> the slaughtered animal, <b>the first</b> thief <b>pays the fourfold or fivefold payment</b> to the owner, <b>and the second</b> thief <b>does not pay</b> the <b>double payment but only the principal,</b> in accordance with the <i>halakha</i> that one who steals from a thief does not pay the double payment.", en_lit: "stole and sold and another came and stole it the first pays the fourfold or fivefold payment and the second pays double payment stole and slaughtered it, and another came and stole the first pays the fourfold or fivefold payment and the second does not pay double payment but only the principal,",
+            sefaria_ref: "Bava_Kamma.68a.7", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l16", kind: "gemara", he: "קָתָנֵי מִיהָא מְצִיעֲתָא: גָּנַב וּמָכַר, וּבָא אַחֵר וּגְנָבוֹ – הָרִאשׁוֹן מְשַׁלֵּם\nתַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה, וְהַשֵּׁנִי מְשַׁלֵּם תַּשְׁלוּמֵי כֶפֶל.",
+            vilna_line: 16, en: "The Gemara analyzes this <i>baraita</i>: <b>In any event,</b> the <i>baraita</i> <b>teaches</b> in <b>the middle clause:</b> If one <b>stole</b> an animal <b>and sold</b> it, <b>and another came and stole it</b> from the purchaser, <b>the first</b> thief <b>pays the fourfold or fivefold payment</b> to the owner, <b>and the second</b> thief <b>pays</b> the <b>double payment</b> to the purchaser.", en_lit: "In any event, teaches the middle clause: stole and sold and another came and stole it the first pays the fourfold or fivefold payment and the second pays double payment",
+            sefaria_ref: "Bava_Kamma.68a.8", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l17", kind: "gemara", he: "אֵימַת? אִילֵּימָא לִפְנֵי יֵאוּשׁ, שֵׁנִי\nאַמַּאי מְשַׁלֵּם תַּשְׁלוּמֵי כֶפֶל? שִׁינּוּי רְשׁוּת בְּלֹא יֵאוּשׁ מִי אִיכָּא לְמַאן דְּאָמַר דְּקָנֵי?",
+            vilna_line: 17, en: "<b>When</b> did this sale occur? <b>If we say</b> it happened <b>before</b> the owner’s <b>despair, why does</b> the second thief <b>pay</b> the <b>double payment</b> to the purchaser? <b>Is there anyone who says that a change in possession</b> of a stolen item, i.e., when it leaves the possession of the thief and enters the possession of another, <b>without</b> the additional factor of the owner’s <b>despair,</b> causes the one who has it to <b>acquire</b> the item? There is no such opinion. Therefore, the so-called purchaser of the animal does not become its owner, as the sale is invalid. This should be considered as a case of one who steals from a thief, and consequently there should be no double payment.", en_lit: "When If we say before despair, why does pay double payment Is there anyone who says that a change in possession without despair, acquire",
+            sefaria_ref: "Bava_Kamma.68a.9", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l18", kind: "gemara", he: "אֶלָּא\nפְּשִׁיטָא לְאַחַר יֵאוּשׁ. וְאִי סָלְקָא דַעְתָּךְ יֵאוּשׁ קוֹנֶה, אַמַּאי מְשַׁלֵּם תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה? דִּידֵיהּ\nהוּא דְּזַבֵּין!",
+            vilna_line: 18, en: "<b>Rather, it is obvious</b> that the sale occurred <b>after</b> the owner’s <b>despair. And if it enters your mind</b> that a thief <b>acquires</b> a stolen item after the owner’s <b>despair, why</b> should the first thief <b>pay</b> the <b>fourfold or fivefold payment?</b> After all, <b>it is his own</b> animal <b>that he sold,</b> having acquired it immediately upon the owner’s despair.", en_lit: "Rather, it is obvious after despair. And if it enters your mind acquires despair, why pay fourfold or fivefold payment? it is his own that he sold,",
+            sefaria_ref: "Bava_Kamma.68a.10", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l20", kind: "gemara", he: "וְתוּ, דְּקָתָנֵי רֵישָׁא: גָּנַב, וּבָא אַחֵר וּגְנָבוֹ – רִאשׁוֹן מְשַׁלֵּם תַּשְׁלוּמֵי כֶפֶל,\nוְהַשֵּׁנִי אֵין מְשַׁלֵּם אֶלָּא קֶרֶן.",
+            vilna_line: 20, en: "<b>And furthermore,</b> consider <b>that</b> which the <i>baraita</i> <b>teaches</b> in <b>the first clause:</b> If one <b>stole</b> an animal, <b>and another</b> subsequently <b>came and stole it</b> from him, <b>the first</b> thief <b>pays</b> the <b>double payment</b> to the owner, <b>and the second</b> thief <b>pays only the principal</b> to the first thief.", en_lit: "And furthermore, that teaches the first clause: stole and another came and stole it the first pays double payment and the second pays only the principal",
+            sefaria_ref: "Bava_Kamma.68a.11", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l21", kind: "gemara", he: "מִכְּדֵי לְאַחַר יֵאוּשׁ קָיְימִינַן; וְאִי סָלְקָא דַעְתָּךְ יֵאוּשׁ קוֹנֶה,\nשֵׁנִי אַמַּאי אֵינוֹ מְשַׁלֵּם אֶלָּא קֶרֶן? אֶלָּא לָאו שְׁמַע מִינַּהּ יֵאוּשׁ לָא קָנֵי, וְקַשְׁיָא לְרַב?",
+            vilna_line: 21, en: "<b>Now,</b> in this <i>baraita</i> <b>we are dealing with</b> a situation <b>after</b> the owner’s <b>despair,</b> as the Gemara just established. <b>And if it enters your mind</b> that the owner’s <b>despair</b> causes the thief to <b>acquire</b> the item, <b>why does</b> the <b>second</b> thief <b>pay only the principal?</b> After the owner has despaired of recovering his item, the thief becomes the owner of the item, and the second thief should have to pay him double payment for stealing his property. <b>Rather,</b> must one <b>not conclude from</b> the <i>baraita</i> that the owner’s <b>despair does not</b> cause the thief to <b>acquire</b> the item? <b>And</b> this presents <b>a difficulty to</b> the opinion of <b>Rav.</b>", en_lit: "Now, we are dealing with after despair, And if it enters your mind despair acquire why does second pay only the principal? Rather, not conclude from despair does not acquire And a difficulty to Rav.",
+            sefaria_ref: "Bava_Kamma.68a.12", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l23", kind: "gemara", he: "אָמַר רָבָא: וְתִסְבְּרָא הָא מְתָרַצְתָּא הִיא?! אֶלָּא דְּקָתָנֵי סֵיפָא: גָּנַב וְטָבַח, וּבָא אַחֵר\nוּגְנָבוֹ – רִאשׁוֹן מְשַׁלֵּם תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה, וְשֵׁנִי אֵינוֹ מְשַׁלֵּם אֶלָּא קֶרֶן;\nוּמִי אִיכָּא לְמַאן דְּאָמַר שִׁינּוּי מַעֲשֶׂה לָא קָנֵי?",
+            vilna_line: 23, en: "<b>Rava said: And</b> can <b>you understand</b> that the text of <b>this</b> <i>baraita</i> <b>is accurate? But</b> consider <b>that</b> which <b>it teaches</b> in <b>the last clause:</b> If one <b>stole</b> an animal <b>and slaughtered</b> it, <b>and another came and stole</b> the slaughtered animal, the <b>first</b> thief <b>pays</b> the <b>fourfold or fivefold payment</b> to the owner, <b>and the second</b> thief <b>pays only the principal</b> to the first thief. <b>And is there anyone who says that</b> a physical <b>change</b> brought about by <b>an action does not</b> cause the thief to <b>acquire</b> the item? There is no such opinion; the thief certainly becomes the owner of the animal after slaughtering it. Consequently, the second thief should have to pay the double payment to the thief for stealing his slaughtered animal. It must therefore be concluded that the text of the <i>baraita</i> has been corrupted and must be reformulated.", en_lit: "Rava said: And you understand this is accurate? But that it teaches the last clause: stole and slaughtered and another came and stole first pays fourfold or fivefold payment and the second pays only the principal And is there anyone who says that change an action does not acquire",
+            sefaria_ref: "Bava_Kamma.68a.13", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l25", kind: "gemara", he: "אֶלָּא לְעוֹלָם כּוּלַּהּ לִפְנֵי יֵאוּשׁ, וְאֵיפוֹךְ\nסֵיפָא לִמְצִיעֲתָא וּמְצִיעֲתָא לְסֵיפָא, וְאֵימָא הָכִי: גָּנַב וּמָכַר, וּבָא אַחֵר וּגְנָבוֹ –\nהָרִאשׁוֹן מְשַׁלֵּם תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה, וְהַשֵּׁנִי אֵינוֹ מְשַׁלֵּם אֶלָּא קֶרֶן –\nדְּשִׁינּוּי רְשׁוּת בְּלֹא יֵאוּשׁ לָא קָנֵי.",
+            vilna_line: 25, en: "<b>Rather, actually the entire</b> <i>baraita</i> is referring to the stage <b>before</b> the owner’s <b>despair. And</b> you must <b>reverse</b> the <i>halakha</i> stated in <b>the last clause with</b> that stated in <b>the middle clause, and</b> reverse the <i>halakha</i> stated in <b>the middle clause with</b> that stated in <b>the last clause, and say like this:</b> If one <b>stole</b> an animal <b>and sold</b> it, <b>and another came and stole it</b> from the purchaser, <b>the first</b> thief <b>pays</b> the <b>fourfold or fivefold payment</b> to the owner, <b>and the second</b> thief <b>pays only the principal</b> to the purchaser, <b>as a change in possession without</b> the additional factor of owner’s <b>despair does not</b> cause one to <b>acquire</b> the item.", en_lit: "Rather, actually the entire before despair. And reverse the last clause with the middle clause, and the middle clause with the last clause, and say like this: stole and sold and another came and stole it the first pays fourfold or fivefold payment and the second pays only the principal as a change in possession without despair does not acquire",
+            sefaria_ref: "Bava_Kamma.68a.14", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l28", kind: "gemara", he: "גָּנַב וְטָבַח, וּבָא אַחֵר וּגְנָבוֹ – הָרִאשׁוֹן מְשַׁלֵּם\nתַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה, וְהַשֵּׁנִי מְשַׁלֵּם תַּשְׁלוּמֵי כֶפֶל; דְּקַנְיֵיהּ בְּשִׁינּוּי מַעֲשֶׂה.",
+            vilna_line: 28, en: "If one <b>stole</b> an animal <b>and slaughtered</b> it, <b>and another came and stole</b> the slaughtered animal, <b>the first</b> thief <b>pays</b> the <b>fourfold or fivefold payment</b> to the owner, <b>and the second</b> thief <b>pays</b> the <b>double payment</b> to the first thief, <b>as</b> the first thief <b>acquired</b> it through the physical <b>change</b> brought about by <b>an action,</b> i.e., slaughter.", en_lit: "stole and slaughtered and another came and stole the first pays fourfold or fivefold payment and the second pays double payment as acquired change an action,",
+            sefaria_ref: "Bava_Kamma.68a.15", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l30", kind: "gemara", he: "רַב פָּפָּא אָמַר: לְעוֹלָם לָא תֵּיפוֹךְ; סֵיפָא בֵּית שַׁמַּאי הִיא, דְּאָמְרִי: שִׁינּוּי בִּמְקוֹמוֹ עוֹמֵד.",
+            vilna_line: 30, en: "<b>Rav Pappa said: Actually, do not reverse</b> the middle and last clauses of the <i>baraita</i>. With regard to the difficult <b>last clause, it is</b> in accordance with the opinion of <b>Beit Shammai, who say:</b> Even if an item has undergone a physical <b>change,</b> it <b>remains in its place,</b> i.e., a stolen item remains the property of the owner. A thief never attains ownership of it, even if it undergoes a physical change.", en_lit: "Rav Pappa said: Actually, do not reverse last clause, it is Beit Shammai, who say: change, remains in its place,",
+            sefaria_ref: "Bava_Kamma.68a.16", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l31a", kind: "gemara", he: "אִי הָכִי, קַשְׁיָא רֵישָׁא וּמְצִיעֲתָא לְרַב!",
+            vilna_line: 31, en: "The Gemara asks: <b>If so,</b> if the <i>baraita</i> is not reversed, and if it is referring to the stage after the owner’s despair, then <b>the first clause and the middle clause</b> of the <i>baraita</i> present <b>a difficulty to</b> the opinion of <b>Rav,</b> who maintains that after the owner’s despair the item belongs entirely to the thief.", en_lit: "If so, the first clause and the middle clause a difficulty to Rav,",
+            sefaria_ref: "Bava_Kamma.68a.17", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l31b", kind: "gemara", he: "אָמַר רַב זְבִיד: לְעוֹלָם כּוּלַּהּ לִפְנֵי יֵאוּשׁ,\nוְהָכָא בְּמַאי עָסְקִינַן – שֶׁנִּתְיָיאֲשׁוּ הַבְּעָלִים בְּלוֹקֵחַ וְלֹא נִתְיָיאֲשׁוּ בְּגַנָּב, דְּהָוֵה לֵיהּ יֵאוּשׁ וְשִׁינּוּי\nרְשׁוּת.",
+            vilna_line: 31, en: "<b>Rav Zevid said: Actually, the entire</b> <i>baraita</i> is dealing with the stage <b>before</b> the owner’s <b>despair. And with what are we dealing here,</b> in the middle clause of the <i>baraita</i>? We are dealing with a case <b>where the owners despaired</b> of recovering the item when it was already <b>in</b> the possession of the <b>purchaser, but they had not</b> yet <b>despaired</b> when the item was <b>in</b> the possession of the <b>thief.</b> The purchaser is considered the owner <b>because</b> after the despair occurred, <b>there were</b> two factors in play, both the owner’s <b>despair and a change in possession.</b> The combination of these two factors effects acquisition of the item on behalf of the purchaser.", en_lit: "Rav Zevid said: Actually, the entire before despair. And with what are we dealing here, where the owners despaired in purchaser, but they had not despaired in thief. because there were despair and a change in possession.",
+            sefaria_ref: "Bava_Kamma.68a.18", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l33", kind: "gemara", he: "וְלָא תֵּימָא מִשּׁוּם דְּבָעֵינַן יֵאוּשׁ וְשִׁינּוּי רְשׁוּת, אֶלָּא אֲפִילּוּ בְּיֵאוּשׁ\nלְחוֹדֵיהּ נָמֵי קָנֵי גַּבֵּי גַנָּב;",
+            vilna_line: 33, en: "Rav Zevid continues: <b>And do not say</b> that in the middle clause the reason the owner’s item is acquired by another is only <b>because we require</b> two factors, i.e., the owner’s <b>despair and change of possession. Rather, even</b> in a case <b>of</b> the owner’s <b>despair by itself,</b> the item <b>is acquired by the thief,</b> in accordance with Rav’s opinion that despair alone effects acquisition on behalf of the thief.", en_lit: "And do not say because we require despair and change of possession. Rather, even of despair by itself, is acquired by the thief,",
+            sefaria_ref: "Bava_Kamma.68a.19", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l34", kind: "gemara", he: "אֶלָּא דְּלָא מַשְׁכַּחַתְּ דִּמְשַׁלְּמִי תַּרְוַיְיהוּ גַּנָּב רִאשׁוֹן וְגַנָּב\nשֵׁנִי, אֶלָּא בְּהָכִי.",
+            vilna_line: 34, en: "<b>Nevertheless,</b> the <i>baraita</i> chose a case in which both of these factors are present <b>because you will not find a case in which both of them, the first thief and the second thief, pay</b> a penalty <b>except in such</b> a case. The first thief pays the fourfold or fivefold payment, and the second thief pays the double payment. Had the owner despaired before the sale, the first thief would have been considered the owner and would therefore be exempt from the additional payment.", en_lit: "Nevertheless, because you will not find a case in which both of them, the first thief and the second thief, pay except in such",
+            sefaria_ref: "Bava_Kamma.68a.20", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s02-step-01",
+            type: "quotation",
+            label: "First clause: stolen from the thief",
+            speaker: "Baraita",
+            text: "One stole, and another came and stole it: the first pays kefel, and the second pays only the principal. Rashi explains that the second pays the principal to the first thief.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l12",
+                vilnaLine: 12,
+                note: "The first pays kefel"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l12",
+                vilnaLine: 13,
+                note: "Only the principal"
+              }
+            ]
+          },
+          {
+            id: "s02-step-02",
+            type: "quotation",
+            label: "Middle clause: after a sale",
+            speaker: "Baraita",
+            text: "One stole and sold, and another came and stole it: the first pays the fourfold or fivefold payment, and the second pays kefel. Rashi explains that the second pays the kefel to the buyer.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l13",
+                vilnaLine: 13,
+                note: "Stole and sold"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l13",
+                vilnaLine: 14,
+                note: "The second pays kefel"
+              }
+            ]
+          },
+          {
+            id: "s02-step-03",
+            type: "quotation",
+            label: "Last clause: after a slaughter",
+            speaker: "Baraita",
+            text: "One stole and slaughtered, and another came and stole it: the first pays the fourfold or fivefold payment, and the second does not pay kefel but only the principal.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l13",
+                vilnaLine: 14,
+                note: "Stole and slaughtered"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l13",
+                vilnaLine: 15,
+                note: "The second does not pay kefel"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l13",
+                vilnaLine: 16,
+                note: "Only the principal"
+              }
+            ]
+          },
+          {
+            id: "s02-step-04",
+            type: "inference",
+            label: "The middle clause must be after ye'ush",
+            speaker: "Gemara",
+            text: "When is the middle clause? If before ye'ush, why does the second pay kefel? Is there anyone who says that a change of possession without ye'ush acquires? Rather, it is obviously after ye'ush.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l16",
+                vilnaLine: 16,
+                note: "The middle clause"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l17",
+                vilnaLine: 18,
+                note: "Change of possession without ye'ush"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l18",
+                vilnaLine: 19,
+                note: "Obviously after ye'ush"
+              }
+            ]
+          },
+          {
+            id: "s02-step-05",
+            type: "objection",
+            label: "The first thief sold his own",
+            speaker: "Gemara",
+            text: "If you think that ye'ush acquires, why does he pay the fourfold or fivefold payment? It was his own that he sold.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l18",
+                vilnaLine: 19,
+                note: "If you think ye'ush acquires"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l18",
+                vilnaLine: 20,
+                note: "It was his own that he sold"
+              }
+            ]
+          },
+          {
+            id: "s02-step-06",
+            type: "objection",
+            label: "The first clause is difficult for Rav too",
+            speaker: "Gemara",
+            text: "In the first clause the second pays only the principal. We are dealing with after ye'ush, and if ye'ush acquires, why does the second pay only the principal? Conclude from this that ye'ush does not acquire, and it is difficult for Rav.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l20",
+                vilnaLine: 20,
+                note: "The first clause"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l21",
+                vilnaLine: 21,
+                note: "We are dealing with after ye'ush"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l21",
+                vilnaLine: 22,
+                note: "Difficult for Rav"
+              }
+            ]
+          },
+          {
+            id: "s02-step-07",
+            type: "challenge",
+            label: "Is the baraita in order?",
+            speaker: "Rava",
+            text: "Do you think that this baraita is in order? In the last clause, after the slaughter, the second pays only the principal. Is there anyone who says that a change made by an action does not acquire?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l23",
+                vilnaLine: 23,
+                note: "Do you think it is in order?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l23",
+                vilnaLine: 24,
+                note: "The second pays only the principal"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l23",
+                vilnaLine: 25,
+                note: "A change made by an action"
+              }
+            ]
+          },
+          {
+            id: "s02-step-08",
+            type: "answer",
+            label: "Switch the middle and last clauses",
+            speaker: "Rava",
+            text: "All of it is before ye'ush, and the two rulings are switched. Stole and sold: the second pays only the principal, because a change of possession without ye'ush does not acquire.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l25",
+                vilnaLine: 25,
+                note: "All of it is before ye'ush"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l25",
+                vilnaLine: 26,
+                note: "The last to the middle"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l25",
+                vilnaLine: 28,
+                note: "Without ye'ush it does not acquire"
+              }
+            ]
+          },
+          {
+            id: "s02-step-09",
+            type: "explanation",
+            label: "After the slaughter, kefel",
+            speaker: "Rava",
+            text: "Stole and slaughtered: the first pays the fourfold or fivefold payment and the second pays kefel, because it was acquired through a change made by an action.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l28",
+                vilnaLine: 28,
+                note: "Stole and slaughtered"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l28",
+                vilnaLine: 29,
+                note: "Acquired by a change made by an action"
+              }
+            ]
+          },
+          {
+            id: "s02-step-10",
+            type: "alternative",
+            label: "The last clause is Beit Shammai",
+            speaker: "Rav Pappa",
+            text: "Do not switch. The last clause is the view of Beit Shammai, who say that with a change the item stays in its place (the change does not make it the thief's).",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l30",
+                vilnaLine: 30,
+                note: "The last clause is Beit Shammai"
+              }
+            ]
+          },
+          {
+            id: "s02-step-11",
+            type: "objection",
+            label: "Two clauses are still difficult",
+            speaker: "Gemara",
+            text: "If so, the first clause and the middle clause are difficult for Rav. Rashi explains: since the baraita is set after ye'ush.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l31a",
+                vilnaLine: 31,
+                note: "Difficult for Rav"
+              }
+            ]
+          },
+          {
+            id: "s02-step-12",
+            type: "answer",
+            label: "Ye'ush with the buyer, not with the thief",
+            speaker: "Rav Zevid",
+            text: "All of it is before ye'ush, and here the owner gave up hope when it was with the buyer and did not give up hope when it was with the thief. So there was ye'ush and a change of possession. Rashi explains that Rav Zevid also does not switch the clauses, and that he leaves the last clause as the view of Beit Shammai.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l31b",
+                vilnaLine: 31,
+                note: "Rav Zevid: all before ye'ush"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l31b",
+                vilnaLine: 32,
+                note: "With the buyer, not with the thief"
+              }
+            ]
+          },
+          {
+            id: "s02-step-13",
+            type: "clarification",
+            label: "Ye'ush alone also acquires",
+            speaker: "Rav Zevid",
+            text: "Do not say that this is because both ye'ush and a change of possession are needed. Even by ye'ush alone it is acquired in the case of the thief.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l33",
+                vilnaLine: 33,
+                note: "Do not say both are needed"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l33",
+                vilnaLine: 34,
+                note: "In the case of the thief"
+              }
+            ]
+          },
+          {
+            id: "s02-step-14",
+            type: "reason",
+            label: "The one case where both pay",
+            speaker: "Rav Zevid",
+            text: "But you do not find that both of them pay, the first thief and the second thief, except in this way. Rashi explains: the first the fourfold or fivefold payment, and the second kefel. If there had been ye'ush while it was with the thief, the first would not be liable to that payment for his sale.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l34",
+                vilnaLine: 34,
+                note: "You do not find that both pay"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l34",
+                vilnaLine: 35,
+                note: "Except in this way"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "Rav Zevid explains the case as ye'ush together with a sale because he holds that ye'ush alone does not acquire.",
+            correction: "He says the opposite: do not say that both are needed, for ye'ush alone also acquires in the case of the thief. The case is set this way because only so do both thieves pay: as Rashi explains, the first the fourfold or fivefold payment and the second kefel."
+          },
+          {
+            misconception: "Rava and Rav Pappa solve the last clause in the same way.",
+            correction: "Rava switches its ruling with that of the middle clause. Rav Pappa says not to switch, and that the last clause is the view of Beit Shammai."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "sequence",
+            item: "The animal passing from the owner to the thief, to the buyer, and to a second thief, with the owner giving up hope while it is with the buyer"
+          },
+          {
+            type: "table",
+            item: "The three clauses of the baraita: what the first and the second thief pay after a theft, after a sale and after a slaughter"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "After Rava's switch, what does the second thief pay when the first thief sold the animal, and why?",
+            answer: "Only the principal, because a change of possession without ye'ush does not acquire.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l25",
+                vilnaLine: 27,
+                note: "The second pays only the principal"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l25",
+                vilnaLine: 28,
+                note: "Without ye'ush it does not acquire"
+              }
+            ]
+          },
+          {
+            question: "In Rav Zevid's explanation, when did the owner give up hope?",
+            answer: "When the animal was with the buyer, and not when it was with the thief.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l31b",
+                vilnaLine: 32,
+                note: "With the buyer, not with the thief"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "advanced",
+        alternateAngles: [],
+        topicTags: [
+          "yeush",
+          "kefel",
+          "second-thief",
+          "change-of-possession",
+          "change-by-action",
+          "beit-shammai"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-068a-s03",
+        canonicalRef: "Bava Kamma 68a",
+        daf: "68a",
+        sugyaNumber: 3,
+        lineRange: {
+          startLineId: "bavakamma-068a-l35",
+          endLineId: "bavakamma-068a-l46",
+          startVilnaLine: 35,
+          endVilnaLine: 46
+        },
+        display: {
+          title: "A thief who sells before ye'ush: Rav Nachman and Rav Sheshet",
+          whats: "Rav Nachman and Rav Sheshet dispute the case of a thief who sells before ye'ush. Rav Nachman holds him liable, since the Torah said \"and sells it\", and he did sell. Rav Sheshet exempts him, since his action had no effect, and the sale must be like slaughter, where the action has an effect. Rav Sheshet brings a proof from Rabbi Akiva's words \"entrenched in sin\", and Rava answers that they mean he repeated the sin. A second proof, from a sale that \"cannot be undone\", is answered by Rav Nachman: it excludes one who transferred the animal for thirty days. The Gemara adds that Rabbi Elazar too holds that the liability is after ye'ush, and begins to quote his words.",
+          hint: "Does a thief pay for a sale that has no effect, just because he sold?"
+        },
+        learning: {
+          learnerQuestion: "Is a thief who sold the animal before ye'ush liable for selling it?",
+          coreTension: "The Torah says \"and sells it\", and this thief did sell. But before ye'ush his action had no effect, unlike a slaughter.",
+          coreMove: "Rav Nachman looks at the word \"sells\" and makes no difference between before and after ye'ush. Rav Sheshet compares the sale to the slaughter and requires an action that has an effect.",
+          resolution: "On this amud the dispute is not decided. The two proofs brought for Rav Sheshet's side are answered, and then Rabbi Elazar is added as one who holds that the liability is after ye'ush.",
+          takeaway: {
+            type: "legal_principle",
+            text: "Rav Nachman makes a thief who sold before ye'ush liable because he sold. Rav Sheshet exempts him because the sale must be like slaughter, an action that has an effect."
+          },
+          ahaMoment: "Both sides agree that a sale after ye'ush makes the thief liable. They differ about a sale before ye'ush.",
+          learningBlocker: "Both sides take it that a sale before ye'ush has no effect. The dispute is whether the thief is liable for a sale that has no effect. Rashi explains that both Rav Nachman and Rav Sheshet hold that ye'ush alone does not acquire, and that is why both make the thief liable after ye'ush.",
+          memoryAnchor: "Rav Nachman: \"and he did sell\". Rav Sheshet: \"like slaughter\"."
+        },
+        lines: [
+          { id: "bavakamma-068a-l35", kind: "gemara", he: "אִיתְּמַר: הַמּוֹכֵר לִפְנֵי יֵאוּשׁ – רַב נַחְמָן אָמַר: חַיָּיב, רַב שֵׁשֶׁת\nאָמַר: פָּטוּר.",
+            vilna_line: 35, en: "§ <b>It was stated:</b> With regard to a thief <b>who sells</b> a stolen animal <b>before</b> the owner’s <b>despair, Rav Naḥman says:</b> He is <b>liable</b> to pay the fourfold or fivefold payment, despite the fact that the sale is invalid. <b>Rav Sheshet says:</b> He is <b>exempt</b> from this payment.", en_lit: "It was stated: who sells before despair, Rav Naḥman says: liable Rav Sheshet says: exempt",
+            sefaria_ref: "Bava_Kamma.68a.21", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l36", kind: "gemara", he: "רַב נַחְמָן אָמַר חַיָּיב – ״וּמְכָרוֹ״ אָמַר רַחֲמָנָא, וְהָא זַבֵּין; לָא שְׁנָא לִפְנֵי\nיֵאוּשׁ, לָא שְׁנָא לְאַחַר יֵאוּשׁ. רַב שֵׁשֶׁת אָמַר פָּטוּר – חִיּוּבֵיהּ לְאַחַר יֵאוּשׁ הוּא,\nדְּאַהֲנוֹ מַעֲשָׂיו; אֲבָל לִפְנֵי יֵאוּשׁ דְּלָא אַהֲנוֹ מַעֲשָׂיו – לָא מִיחַיַּיב; דֻּומְיָא דִּטְבִיחָה\nבָּעֵינַן, דְּאַהֲנוֹ מַעֲשָׂיו.",
+            vilna_line: 36, en: "The two <i>amora’im</i> explain the reasons for their respective rulings. <b>Rav Naḥman says:</b> He is <b>liable,</b> because <b>the Merciful One states</b> with regard to the fourfold or fivefold payment: “And slaughter it <b>or sell it”</b> (Exodus 21:37), <b>and he has sold it.</b> There <b>is no difference</b> if the sale occurs <b>before despair,</b> and there <b>is no difference</b> if it takes place <b>after despair. Rav Sheshet says:</b> He is <b>exempt,</b> as <b>his liability is</b> in effect only if he sells the animal <b>after</b> the owner’s <b>despair, when his action,</b> i.e., the sale, <b>is effective. But</b> if he sells it <b>before</b> the owner’s <b>despair, when his action is not effective,</b> he <b>is not liable,</b> as <b>we require</b> that the sale be <b>similar to the slaughter,</b> as they are mentioned together, and <b>when</b> he slaughters the animal <b>his action is effective.</b>", en_lit: "Rav Naḥman says: liable, the Merciful One states or sell it” and he has sold it. is no difference before despair, is no difference after despair. Rav Sheshet says: exempt, his liability is after despair, when his action, is effective. But before despair, when his action is not effective, is not liable, we require similar to the slaughter, when his action is effective.",
+            sefaria_ref: "Bava_Kamma.68a.22", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l39", kind: "gemara", he: "אָמַר רַב שֵׁשֶׁת: מְנָא אָמֵינָא לָהּ? דְּתַנְיָא, אָמַר רַבִּי עֲקִיבָא: מִפְּנֵי מָה\nאָמְרָה תּוֹרָה טָבַח וּמָכַר מְשַׁלֵּם אַרְבָּעָה וַחֲמִשָּׁה? מִפְּנֵי שֶׁנִּשְׁתָּרֵשׁ בַּחֵטְא.",
+            vilna_line: 39, en: "<b>Rav Sheshet said: From where do I say</b> he is exempt? <b>As it is taught</b> in a <i>baraita</i> that <b>Rabbi Akiva said: For what</b> reason <b>did the Torah say that</b> a thief <b>who slaughtered or sold</b> a stolen animal <b>pays the fourfold or fivefold payment?</b> It is <b>because he has become entrenched in sin</b> by slaughtering or selling the animal he stole.", en_lit: "Rav Sheshet said: From where do I say As it is taught Rabbi Akiva said: For what did the Torah say that who slaughtered or sold pays the fourfold or fivefold payment? because he has become entrenched in sin",
+            sefaria_ref: "Bava_Kamma.68a.23", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l40", kind: "gemara", he: "אֵימַת?\nאִילֵּימָא לִפְנֵי יֵאוּשׁ, מִי אִיכָּא נִשְׁתָּרֵשׁ? אֶלָּא לָאו לְאַחַר יֵאוּשׁ הוּא? אָמַר רָבָא:\nמִפְּנֵי שֶׁשָּׁנָה בַּחֵטְא.",
+            vilna_line: 40, en: "Rav Sheshet analyzes the <i>baraita</i>: <b>When</b> did this sale, referred to by Rabbi Akiva, occur? <b>If we say</b> that it happened <b>before</b> the owner’s <b>despair, is</b> it possible that <b>there</b> is any <b>entrenchment</b> in sin here? A sale before the owner’s despair is invalid, which means there is no deepening of his earlier sin. <b>Rather, is it not</b> the case that this <b>is</b> referring to a sale <b>after</b> the owner’s <b>despair? Rava said:</b> This is not a proof, as one can explain that the thief is entrenched in sin <b>because he repeated</b> his <b>sin,</b> i.e. sinned a second time, by his act of sale, regardless of the fact that the sale is invalid.", en_lit: "When If we say before despair, is there entrenchment Rather, is it not is after despair? Rava said: because he repeated sin,",
+            sefaria_ref: "Bava_Kamma.68a.24", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l42", kind: "gemara", he: "תָּא שְׁמַע: ״וּטְבָחוֹ וּמְכָרוֹ״; מָה טְבִיחָה – שֶׁאֵינָהּ חוֹזֶרֶת, אַף מְכִירָה –\nשֶׁאֵינָהּ חוֹזֶרֶת. אֵימַת? אִילֵּימָא לִפְנֵי יֵאוּשׁ, אַמַּאי אֵינָהּ חוֹזֶרֶת? אֶלָּא לְאַחַר\nיֵאוּשׁ – וּשְׁמַע מִינַּהּ חִיּוּבָא לְאַחַר יֵאוּשׁ הוּא! תַּרְגְּמַהּ רַב נַחְמָן: פְּרָט לְשֶׁהִקְנָה לוֹ\nלִשְׁלשִׁים יוֹם.",
+            vilna_line: 42, en: "The Gemara suggests: <b>Come</b> and <b>hear</b> a proof for the opinion of Rav Sheshet from a different <i>baraita</i>: It is written: <b>“And slaughter it or sell it”</b> (Exodus 21:37). <b>Just as slaughter</b> is an act <b>that cannot be undone, so too</b> the <b>selling</b> referred to here is an act <b>that cannot be undone.</b> The Gemara analyzes this <i>baraita</i>: <b>When</b> did this sale take place? <b>If we say</b> that it happened <b>before</b> the owner’s <b>despair</b> of recovering his stolen item, <b>why can it not be undone?</b> The thief’s sale of the animal is invalid before the owner’s despair, and therefore the sale is easily undone. <b>Rather,</b> it must be referring to a sale that took place <b>after</b> the owner’s <b>despair. And</b> one can <b>conclude from</b> the <i>baraita</i> that there is <b>liability</b> to pay the fourfold or fivefold payment only if the animal is sold <b>after</b> the owner’s <b>despair. Rav Naḥman</b> rejected this proof, as he <b>interpreted</b> that <i>baraita</i> as serving to <b>exclude one who transferred</b> ownership of the animal temporarily, e.g., <b>for thirty days.</b>", en_lit: "Come hear “And slaughter it or sell it” Just as slaughter that cannot be undone, so too selling that cannot be undone. When If we say before despair why can it not be undone? Rather, after despair. And conclude from liability after despair. Rav Naḥman interpreted exclude one who transferred for thirty days.",
+            sefaria_ref: "Bava_Kamma.68a.25", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l45", kind: "gemara", he: "וְאַף רַבִּי אֶלְעָזָר סָבַר חִיּוּבֵיהּ לְאַחַר יֵאוּשׁ הוּא, דְּאָמַר רַבִּי אֶלְעָזָר:",
+            vilna_line: 45, en: "The Gemara adds: <b>And Rabbi Elazar also holds</b> that <b>the liability</b> of a thief to pay the fourfold or fivefold payment applies if he sells it <b>after</b> the owner’s <b>despair</b> of recovering his stolen animal, <b>as Rabbi Elazar says:</b>", en_lit: "And Rabbi Elazar also holds the liability after despair as Rabbi Elazar says:",
+            sefaria_ref: "Bava_Kamma.68a.26", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-068a-l46", kind: "gemara", he: "תדע",
+            vilna_line: 46, en: "",
+            sefaria_ref: "Bava_Kamma.68a.27", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s03-step-01",
+            type: "dispute",
+            label: "Selling before ye'ush",
+            speaker: "Rav Nachman and Rav Sheshet",
+            text: "It was stated: one who sells before ye'ush, Rav Nachman says that he is liable, and Rav Sheshet says that he is exempt.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l35",
+                vilnaLine: 35,
+                note: "Rav Nachman: liable"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l35",
+                vilnaLine: 36,
+                note: "Rav Sheshet: exempt"
+              }
+            ]
+          },
+          {
+            id: "s03-step-02",
+            type: "reason",
+            label: "\"And sells it\"",
+            speaker: "Gemara, for Rav Nachman",
+            text: "The Torah said \"and sells it\", and he did sell. There is no difference between before ye'ush and after ye'ush.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l36",
+                vilnaLine: 36,
+                note: "\"And sells it\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l36",
+                vilnaLine: 37,
+                note: "No difference after ye'ush"
+              }
+            ]
+          },
+          {
+            id: "s03-step-03",
+            type: "reason",
+            label: "Like slaughter",
+            speaker: "Gemara, for Rav Sheshet",
+            text: "His liability is after ye'ush, when his action has an effect. Before ye'ush, when his action has no effect, he is not liable. We need it to be like slaughter, where his action has an effect.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l36",
+                vilnaLine: 37,
+                note: "His liability is after ye'ush"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l36",
+                vilnaLine: 38,
+                note: "Like slaughter"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l36",
+                vilnaLine: 39,
+                note: "His action has an effect"
+              }
+            ]
+          },
+          {
+            id: "s03-step-04",
+            type: "proof",
+            label: "\"Entrenched in sin\"",
+            speaker: "Rav Sheshet, citing Rabbi Akiva in a baraita",
+            text: "From where do I say it? Rabbi Akiva said: why did the Torah say that one who slaughtered or sold pays the fourfold or fivefold payment? Because he became entrenched in sin.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l39",
+                vilnaLine: 39,
+                note: "From where do I say it?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l39",
+                vilnaLine: 40,
+                note: "Entrenched in sin"
+              }
+            ]
+          },
+          {
+            id: "s03-step-05",
+            type: "inference",
+            label: "\"Entrenched\" is after ye'ush",
+            speaker: "Rav Sheshet",
+            text: "When is this? If we say before ye'ush, is there any \"entrenched\" there? Is it not after ye'ush? Rashi explains that \"entrenched\" means that he put down roots, which implies that his action had an effect.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l40",
+                vilnaLine: 41,
+                note: "Is it not after ye'ush?"
+              }
+            ]
+          },
+          {
+            id: "s03-step-06",
+            type: "rejection",
+            label: "He repeated the sin",
+            speaker: "Rava",
+            text: "It is because he repeated the sin.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l40",
+                vilnaLine: 41,
+                note: "Rava said"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l40",
+                vilnaLine: 42,
+                note: "He repeated the sin"
+              }
+            ]
+          },
+          {
+            id: "s03-step-07",
+            type: "proof",
+            label: "A sale that cannot be undone",
+            speaker: "Gemara",
+            text: "Come and hear: just as slaughter cannot be undone, so too the sale is one that cannot be undone. If this is before ye'ush, why can it not be undone? Rather, it is after ye'ush, and conclude from this that the liability is after ye'ush.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l42",
+                vilnaLine: 42,
+                note: "Just as slaughter cannot be undone"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l42",
+                vilnaLine: 43,
+                note: "If before ye'ush"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l42",
+                vilnaLine: 44,
+                note: "The liability is after ye'ush"
+              }
+            ]
+          },
+          {
+            id: "s03-step-08",
+            type: "rejection",
+            label: "It excludes thirty days",
+            speaker: "Rav Nachman",
+            text: "Rav Nachman explained it: it excludes one who transferred it to him for thirty days.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l42",
+                vilnaLine: 44,
+                note: "Rav Nachman explained it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l42",
+                vilnaLine: 45,
+                note: "For thirty days"
+              }
+            ]
+          },
+          {
+            id: "s03-step-09",
+            type: "support",
+            label: "Rabbi Elazar also",
+            speaker: "Gemara, about Rabbi Elazar",
+            text: "Rabbi Elazar too holds that his liability is after ye'ush, as Rabbi Elazar said. His words are cut off at the foot of the amud and continue on the next.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l45",
+                vilnaLine: 45,
+                note: "Rabbi Elazar too holds"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "Rav Sheshet exempts a thief who sells the stolen animal in every case.",
+            correction: "He exempts him when he sells before ye'ush. After ye'ush, when his action has an effect, he is liable."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "68a",
+            sugyaId: "bavakamma-068a-s01",
+            reason: "The same teachings about \"entrenched\" and \"cannot be undone\" are used there to ask whether ye'ush acquires."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "A thief selling the animal before the owner gives up hope, beside a thief selling it after the owner gives up hope"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "Why does Rav Sheshet exempt a thief who sells before ye'ush?",
+            answer: "Because his action had no effect, and the sale must be like slaughter, where his action has an effect.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l36",
+                vilnaLine: 38,
+                note: "His action has no effect"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l36",
+                vilnaLine: 39,
+                note: "His action has an effect"
+              }
+            ]
+          },
+          {
+            question: "How does Rava explain that the thief became \"entrenched in sin\"?",
+            answer: "He repeated the sin.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-068a-l40",
+                vilnaLine: 42,
+                note: "He repeated the sin"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "sale-before-yeush",
+          "rav-nachman-and-rav-sheshet",
+          "fourfold-fivefold-payment",
+          "sale-by-a-thief",
+          "slaughter-and-sale"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      }
+    ],
+    glossary: [
+      {
+        he: "יאוש",
+        translit: "ye'ush",
+        en: "The owner gives up hope of getting the stolen item back."
+      },
+      {
+        he: "שינוי רשות",
+        translit: "shinui reshut",
+        en: "A change of possession: the stolen item passes from the thief to someone else, such as a buyer."
+      },
+      {
+        he: "שינוי מעשה",
+        translit: "shinui ma'aseh",
+        en: "A change in the item made by an action, such as slaughter."
+      },
+      {
+        he: "תשלומי כפל",
+        translit: "tashlumei khefel",
+        en: "Kefel, the double payment for a theft."
+      },
+      {
+        he: "קרן",
+        translit: "keren",
+        en: "The principal: here, the payment without kefel."
+      },
+      {
+        he: "נשתרש",
+        translit: "nishtaresh",
+        en: "He became entrenched. Rashi: he put down roots."
+      }
+    ],
+    rashiLines: [
+      {
+        id: "rashi-bavakamma-068a-001",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 1,
+        he: "מי איכא נשתרש. הא לא אהנו מעשיו דשינוי רשות ששינהו",
+        en: "\"Is there any 'entrenched' there?\" - for his action had no effect, since a change of possession, in that he moved it",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-002",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 2,
+        he: "מרשותו לרשות לוקח בלא יאוש ליכא למ\"ד דקני: לאחר יאוש.",
+        en: "from his possession to the buyer's possession, without ye'ush: there is no one who says that it acquires. \"After ye'ush\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-003",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 3,
+        he: "דאהנו מעשיו דהשתא קני לוקח בתרתי יאוש ושינוי רשות: ואי",
+        en: "for his action had an effect, since now the buyer acquires through two things, ye'ush and a change of possession. \"And if",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-004",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 4,
+        he: "ס\"ד יאוש. גרידא קניה גנב אמאי משלם ארבעה וחמשה הא",
+        en: "you think that ye'ush\" - alone makes the thief acquire it, why does he pay the fourfold and fivefold payment? It is",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-005",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 5,
+        he: "דמי בעלמא הוא דאית להו לבעלים",
+        en: "merely money that the owners have a claim to",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-006",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 6,
+        he: "גביה ושלו טבח ומכר: כדאמר",
+        en: "from him, and it was his own that he slaughtered and sold. \"As Rava",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l01",
+          "bavakamma-068a-l03"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-007",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 7,
+        he: "רבא. לקמן בשמעתין: ששנה בחטא.",
+        en: "said\" - further on in our discussion. \"That he repeated the sin\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l03"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-008",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 8,
+        he: "ולעולם לפני יאוש ואע\"פ דלא אהנו",
+        en: "and it is really before ye'ush, and even though his action had no effect",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l03"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-009",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 9,
+        he: "מעשיו מחייב: שאינה חוזרת. קס\"ד",
+        en: "he is liable. \"That cannot be undone\" - it now enters our mind",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l03",
+          "bavakamma-068a-l05"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-010",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 10,
+        he: "דה\"ק דלא מחייב אלא היכא דמכירתו",
+        en: "that this is what it says: that he is liable only where his sale",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l05"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-011",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 11,
+        he: "מכירה גמורה וקנייה לוקח: אמאי",
+        en: "is a complete sale and the buyer acquired it. \"Why",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l05",
+          "bavakamma-068a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-012",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 12,
+        he: "אינה חוזרת. שינוי רשות בלא יאוש",
+        en: "can it not be undone?\" - a change of possession without ye'ush,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-013",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 13,
+        he: "מי קני: לאחר יאוש. דכי מטא ביד",
+        en: "does it acquire? \"After ye'ush\" - for when it came into the hands of",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-014",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 14,
+        he: "לוקח איכא תרתי יאוש ושינוי רשות",
+        en: "the buyer, there were two things, ye'ush and a change of possession,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-015",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 15,
+        he: "וקנייה: ואי ס\"ד קנייה. גנב ביאוש",
+        en: "and he acquired it. \"And if you think that he acquired it\" - the thief, by ye'ush",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-016",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 16,
+        he: "גרידא אמאי משלם כו': כדאמר",
+        en: "alone, why does he pay, etc. \"As Rav Nachman",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l07",
+          "bavakamma-068a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-017",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 17,
+        he: "רב נחמן. לקמן בשמעתין: פרט",
+        en: "said\" - further on in our discussion. \"It excludes",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-018",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 18,
+        he: "לשהקנה לו לשלשים יום. כלומר",
+        en: "one who transferred it to him for thirty days\" - meaning,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-019",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 19,
+        he: "לעולם לפני יאוש והאי אינה חוזרת",
+        en: "it is really before ye'ush, and this \"cannot be undone\"",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-020",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 20,
+        he: "דקתני לא למעוטי היכא דלא אהנו",
+        en: "that is taught does not come to exclude a case where his action had no effect,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-021",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 21,
+        he: "מעשיו דאע\"ג דלא אהנו חייביה רחמנא",
+        en: "for even though it had no effect the Torah made him liable,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-022",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 22,
+        he: "הואיל ושנה בחטא אלא למעוטי היכא",
+        en: "since he repeated the sin; rather, it comes to exclude a case where",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-023",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 23,
+        he: "דלא מכר גנב ללוקח אלא לעשות בה",
+        en: "the thief sold it to the buyer only to do with it",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-024",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 24,
+        he: "מלאכה שלשים יום דהוא כשכירות",
+        en: "work for thirty days, which is like a mere",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-025",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 25,
+        he: "בעלמא: ושני אינו משלם אלא קרן.",
+        en: "rental. \"And the second pays only the principal\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l10",
+          "bavakamma-068a-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-026",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 26,
+        he: "לגנב ראשון דכתיב וגונב מבית האיש:",
+        en: "to the first thief, as it is written, \"and it is stolen from the man's house\" [Exodus 22:6].",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-027",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 27,
+        he: "גנב ומכר. קנייה לוקח בשינוי רשות",
+        en: "\"He stole and sold\" - the buyer acquired it through a change of possession;",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l13"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-028",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 28,
+        he: "הלכך (ראשון משלם ד' וה') שני",
+        en: "therefore (the first pays the fourfold and fivefold payment) the second",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l13"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-029",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 29,
+        he: "משלם כפל ללוקח: ושני אינו משלם",
+        en: "pays kefel to the buyer. \"And the second pays only",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l13"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-030",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 30,
+        he: "אלא קרן. ולקמן פריך אמאי לא משלם",
+        en: "the principal\" - and further on [the Gemara] asks why he does not pay",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l13"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-031",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 31,
+        he: "כפל הא קנייה גנב ראשון בשינוי",
+        en: "kefel, since the first thief acquired it through a change",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l13"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-032",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 32,
+        he: "מעשה: אימת. מכרה אילימא לפני",
+        en: "made by an action. \"When\" - did he sell it? \"If we say before",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l13",
+          "bavakamma-068a-l17"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-033",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 33,
+        he: "יאוש השני אמאי משלם כפל: אלא",
+        en: "ye'ush\", why does the second pay kefel? \"Rather,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l17",
+          "bavakamma-068a-l18"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-034",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 34,
+        he: "פשיטא לאחר יאוש. דאיכא תרתי",
+        en: "it is obviously after ye'ush\" - for there are two things",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l18"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-035",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 35,
+        he: "ביד לוקח: ואי ס\"ד כו'. ואי קשיא",
+        en: "in the buyer's hands. \"And if you think, etc.\" - and if you find it difficult:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l18"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-036",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 36,
+        he: "הא יכול לתרוצה כגון שנתייאשו",
+        en: "he could have answered it, such as where the owners gave up hope",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l18"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-037",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 37,
+        he: "בעלים לאחר מכירת גנב דקונה",
+        en: "after the thief's sale, so that the buyer",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l18"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-038",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 38,
+        he: "לוקח וביד גנב לא היה יאוש",
+        en: "acquires it, while in the thief's hands there was no ye'ush",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l18"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-039",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 39,
+        he: "לקנותה ה\"נ משני ליה לקמן: מכדי",
+        en: "to acquire it; indeed, [the Gemara] gives this answer further on. \"Now,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l18",
+          "bavakamma-068a-l21"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-040",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 40,
+        he: "לאחר יאוש קיימינן. דע\"כ הכי מוקמת",
+        en: "we are dealing with after ye'ush\" - for you must set it this way",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l21"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-041",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 41,
+        he: "לה משום מציעתא: אלא כולה לפני",
+        en: "because of the middle clause. \"Rather, all of it is before",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l21",
+          "bavakamma-068a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-042",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 42,
+        he: "יאוש. ומש\"ה רישא שני פטור",
+        en: "ye'ush\" - and because of this, in the first clause the second is exempt",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-043",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 43,
+        he: "מכפל: ואיפוך סיפא למציעתא כו'.",
+        en: "from kefel. \"And switch the last clause to the middle clause, etc.\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-044",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 44,
+        he: "ותני במציעתא שני אין משלם אלא",
+        en: "and teach in the middle clause that the second pays only",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-045",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 45,
+        he: "קרן דלא קנייה לוקח בשינוי רשות",
+        en: "the principal, since the buyer did not acquire it through a change of possession",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-046",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 46,
+        he: "בלא יאוש: א\"ה. דלאחר יאוש מוקמת",
+        en: "without ye'ush. \"If so\" - that you set it after ye'ush,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l25",
+          "bavakamma-068a-l31a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-047",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 47,
+        he: "לה קשיא רישא ומציעתא לרב:",
+        en: "the first clause and the middle clause are difficult for Rav.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l31a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-048",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 48,
+        he: "א\"ר זביד כולה לפני יאוש. ואפוכי",
+        en: "\"Rav Zevid said: all of it is before ye'ush\" - and also do not switch",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l31b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-049",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 49,
+        he: "נמי לא תפכה וסיפא כדאוקימנא",
+        en: "it; and the last clause is as we set it,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l31b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-050",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 50,
+        he: "כב\"ש ומציעתא דקתני שני משלם",
+        en: "as Beit Shammai; and the middle clause, which teaches that the second pays",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l31b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-051",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 51,
+        he: "כפל כגון שנתייאשו הבעלים לאחר",
+        en: "kefel, is such as where the owners gave up hope after",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l31b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-052",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 52,
+        he: "מכירה ולא נתייאשו ביד גנב ולהכי",
+        en: "the sale and did not give up hope while it was in the thief's hands; and therefore",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l31b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-053",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 53,
+        he: "ראשון משלם ד' וה' דלא הוי יאוש",
+        en: "the first pays the fourfold and fivefold payment, since there was no ye'ush",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l31b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-054",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 54,
+        he: "גבי' דליקנייה ורישא נמי לפיכך שני",
+        en: "while it was with him, for him to acquire it. And the first clause too [is before ye'ush]; therefore the second",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l31b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-055",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 55,
+        he: "פטור מכפל: ולא תימא. הא דנקט",
+        en: "is exempt from kefel. \"And do not say\" - that the reason",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l31b",
+          "bavakamma-068a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-056",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 56,
+        he: "מתני' חיובא דשני גבי לוקח ולא נקט",
+        en: "our teaching chose the second thief's liability in the case of the buyer, and did not choose",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-057",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 57,
+        he: "לה לחיוב דשני גבי ראשון ותוקמה",
+        en: "the second thief's liability in the case of the first thief, and set it",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-058",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 58,
+        he: "נמי בלאחר יאוש כדמשני בלוקח משום דבעי יאוש ושינוי רשות אלא ביאוש לחודיה נמי קני כרב ואם גנבה מראשון לאחר",
+        en: "too after ye'ush, as was answered about the buyer, is that it requires ye'ush and a change of possession; rather, by ye'ush alone he also acquires, as Rav says, and if one stole it from the first thief after",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-059",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 59,
+        he: "יאוש משלם לו כפל: אלא. להכי נקט תנא לכוליה מלתא בדליכא יאוש גבי גנב משום דלא משכחת לה דמשלמי תרוייהו",
+        en: "ye'ush, he pays him kefel. \"But\" - this is why the Tanna chose to set the whole matter where there is no ye'ush while it is with the thief: because you do not find that both of them pay,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l33",
+          "bavakamma-068a-l34"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-060",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 60,
+        he: "האי תשלומי ד' וה' והאי כפל: אלא בהכי. דאי הוי יאוש ביד גנב לא מיחייב קמא במכירתו ד' וה' וכיון דמציעתא לא",
+        en: "this one the fourfold and fivefold payment and that one kefel. \"Except in this way\" - for if there was ye'ush in the thief's hands, the first would not be liable to the fourfold and fivefold payment for his sale; and since the middle clause",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l34"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-061",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 61,
+        he: "סגי לה אלא לפני יאוש תנא נמי לרישא בלפני יאוש ופטרו מכפל: חיובא לאחר יאוש הוא דאהנו מעשיו. משקנאו",
+        en: "can be only before ye'ush, he taught the first clause too as before ye'ush, and exempted [the second thief] from kefel. \"The liability is after ye'ush, when his action has an effect\" - when it was acquired by",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l34",
+          "bavakamma-068a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-062",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 62,
+        he: "לוקח ותלתא אמוראי נינהו רב סבר יאוש קני הלכך לא מיחייב אלא בלפני יאוש דאי לאחר יאוש שלו הוא טובח",
+        en: "the buyer. And these are three Amoraim: Rav holds that ye'ush acquires; therefore he is liable only before ye'ush, for if it is after ye'ush, it is his own that he slaughters",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-063",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 63,
+        he: "ומוכר ורב נחמן ורב ששת סברי יאוש גרידא לא קני ומשום הכי לאחר יאוש מיחייב ומיהו בהא פליגי דרב נחמן לא בעי",
+        en: "and sells. And Rav Nachman and Rav Sheshet hold that ye'ush alone does not acquire, and because of this he is liable after ye'ush. But they differ in this: Rav Nachman does not require",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-064",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 64,
+        he: "אהנו מעשיו הלכך אפילו לפני יאוש גרידא נמי חייב ורב ששת בעי מכירה גמורה: נשתרש. עשה שרשין משמע דאהנו מעשיו:",
+        en: "that his action have an effect; therefore even before ye'ush alone he is also liable; and Rav Sheshet requires a complete sale. \"Entrenched\" - he put down roots; it implies that his action had an effect.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l36",
+          "bavakamma-068a-l39"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-068a-065",
+        sourceType: "rashi",
+        daf: "68a",
+        vilnaLine: 65,
+        he: "תדע",
+        en: "Know",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-068a-l46"
+        ]
+      }
+    ],
+    review: {
+      learning: "ai_generated",
+      argumentFlow: "ai_generated",
+      sourceRefs: "ai_generated"
+    }
+  },
   // BAVAKAMMA 68b
   "68b": {
     canonicalRef: "Bava Kamma 68b",
@@ -243218,6 +246502,1306 @@ const DAF_CONTENT = {
         confidence: "helper",
         linkedGemaraLineIds: [
           "bavakamma-068b-l42"
+        ]
+      }
+    ],
+    review: {
+      learning: "ai_generated",
+      argumentFlow: "ai_generated",
+      sourceRefs: "ai_generated"
+    }
+  },
+  // BAVAKAMMA 69a
+  "69a": {
+    canonicalRef: "Bava Kamma 69a",
+    daf: "69a",
+    summary: "The amud opens in the middle of a ruling: a thief who was told \"You are obligated to give it to him\" and then slaughtered or sold the animal pays the fourfold or fivefold payment (for a stolen sheep or ox that the thief slaughtered or sold), because he is still a thief. The Gemara then returns to the statement of Rabbi Yochanan that when the owner of a robbed item has not given up hope of getting it back, neither the robber nor the owner can make it hekdesh (Temple property). It raises a difficulty from an unattributed mishnah about marking a fourth-year vineyard, orla and graves, in which the pious ones redeem whatever has been gathered from the vineyard. The suggestion that this is only the view of Rabban Shimon ben Gamliel does not help, since Rabbi Yochanan said that the halacha follows him in our Mishnah, with three exceptions. The Gemara answers that the pious ones spoke of what will be gathered. This is challenged from another statement of Rabbi Yochanan, that the pious ones and Rabbi Dosa said the same thing, together with a baraita about produce gathered by the poor. The Gemara answers by reversing the names of Rabbi Yehuda and Rabbi Dosa in the baraita, and says that the baraita must be reversed because of the view of Rabbi Yehuda on bereira (clarifying afterward what was meant), and the mishnah it brings is cut off at the foot of the amud.",
+    sugyot: [
+      {
+        id: "bavakamma-069a-s01",
+        canonicalRef: "Bava Kamma 69a",
+        daf: "69a",
+        sugyaNumber: 1,
+        lineRange: {
+          startLineId: "bavakamma-069a-l01",
+          endLineId: "bavakamma-069a-l03",
+          startVilnaLine: 1,
+          endVilnaLine: 4
+        },
+        display: {
+          title: "\"You are obligated to give it to him\": still a thief",
+          whats: "The amud opens in the middle of a ruling. If the judges told the thief \"You are obligated to give it to him\", and he then slaughtered or sold the animal, he pays the fourfold or fivefold payment. The reason is that the matter has not been finally decided, so he is still a thief. The Gemara then says that the case needed is one where they said to him \"You are obligated to give it to him\".",
+          hint: "If the judges have told the thief \"You are obligated to give it to him\", is he still treated as a thief when he slaughters the animal?"
+        },
+        learning: {
+          learnerQuestion: "Does a thief still owe the fourfold or fivefold payment if he slaughters or sells the animal after being told \"You are obligated to give it to him\"?",
+          coreTension: "The judges have already spoken to him about returning the animal. Yet the fourfold or fivefold payment applies to him as a thief, so we need to know whether he still counts as one.",
+          coreMove: "The ruling looks at what these words did. They did not finally decide the matter, so his status has not changed.",
+          resolution: "He is still a thief and pays the fourfold or fivefold payment. The Gemara then says that the case needed is one where these words were said to him.",
+          takeaway: {
+            type: "legal_principle",
+            text: "When the judges said \"You are obligated to give it to him\", the matter was not finally decided. The man is still a thief, and he pays the fourfold or fivefold payment if he slaughters or sells."
+          },
+          ahaMoment: "The exact words said to the thief matter: \"You are obligated to give it to him\" leaves him a thief.",
+          learningBlocker: "\"You are obligated\" can sound like a final decision. The reason given here is that with these words the matter was not finally decided.",
+          memoryAnchor: "\"You are obligated to give it to him\": still a thief."
+        },
+        lines: [
+          { id: "bavakamma-069a-l01", kind: "gemara", he: "״חַיָּיב אַתָּה לִיתֵּן לוֹ״, טָבַח וּמָכַר – מְשַׁלֵּם\nתַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה. מַאי טַעְמָא? כֵּיוָן דְּלָא\nפְּסִקָה מִילְּתָא, אַכַּתִּי גַּנָּב הוּא!",
+            vilna_line: 1, en: "Rava continues: But if the court says to the thief only: <b>You are obligated to give</b> the stolen animal back <b>to</b> its owner, without actually ordering him to pay, and <b>he</b> subsequently <b>slaughtered or sold</b> the animal, <b>he pays the fourfold or fivefold payment. What is the reason</b> for this? <b>Since</b> the court <b>has not issued a definitive ruling in</b> this <b>matter, he is still</b> considered <b>a thief</b> rather than a robber.", en_lit: "You are obligated to give to he slaughtered or sold he pays the fourfold or fivefold payment. What is the reason Since has not issued a definitive ruling in matter, he is still a thief",
+            sefaria_ref: "Bava_Kamma.69a.1", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l03", kind: "gemara", he: "לָא צְרִיכָא,\nדְּאָמְרִי לֵיהּ: ״חַיָּיב אַתָּה לִיתֵּן לוֹ״.",
+            vilna_line: 3, en: "The Gemara answers: <b>No,</b> this is not a challenge to the ruling of Reish Lakish. It is <b>necessary</b> for the <i>baraita</i> to state the <i>halakha</i> in a case <b>where they say to him</b> only: <b>You are obligated to give</b> the stolen animal back <b>to</b> its owner. Consequently, he remains categorized as a thief.", en_lit: "No, necessary where they say to him You are obligated to give to",
+            sefaria_ref: "Bava_Kamma.69a.2", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s01-step-01",
+            type: "ruling",
+            label: "He pays the fourfold or fivefold payment",
+            speaker: "Rava (continued from 68b)",
+            text: "If they said \"You are obligated to give it to him\", and he slaughtered or sold the animal, he pays the fourfold or fivefold payment.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l01",
+                vilnaLine: 1,
+                note: "\"You are obligated to give it to him\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l01",
+                vilnaLine: 2,
+                note: "The fourfold or fivefold payment"
+              }
+            ]
+          },
+          {
+            id: "s01-step-02",
+            type: "reason",
+            label: "The matter was not decided",
+            speaker: "Rava (continued from 68b)",
+            text: "What is the reason? Since the matter was not finally decided, he is still a thief.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l01",
+                vilnaLine: 2,
+                note: "What is the reason?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l01",
+                vilnaLine: 3,
+                note: "He is still a thief"
+              }
+            ]
+          },
+          {
+            id: "s01-step-03",
+            type: "answer",
+            label: "That is the case",
+            speaker: "Gemara",
+            text: "No, it is needed for a case where they said to him \"You are obligated to give it to him\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l03",
+                vilnaLine: 3,
+                note: "No, it is needed"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l03",
+                vilnaLine: 4,
+                note: "They said \"You are obligated\""
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [
+          "Background from the previous amud (68b): a baraita says that one who stole an animal, consecrated it and then slaughtered it pays the double payment but not the fourfold or fivefold payment. It was explained as a case where the owner consecrated the animal while it was in the hands of the thief, after the thief had stood in judgment. The Gemara asked what the judges had said to him. If they said \"Go out, give it to him\", he would be exempt from the fourfold or fivefold payment even if the animal had not been consecrated, for Rava said that after those words he is a robber, and a robber does not pay it."
+        ],
+        misconceptions: [
+          {
+            misconception: "As soon as the judges tell the thief that he is obligated to give the animal back, he is no longer treated as a thief.",
+            correction: "The ruling here is that when they said \"You are obligated to give it to him\", the matter was not finally decided and he is still a thief."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "scene",
+            item: "Judges telling a thief \"You are obligated to give it to him\", and the thief then slaughtering or selling the animal"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "The judges said to the thief \"You are obligated to give it to him\", and he then sold the animal. What does he pay?",
+            answer: "The fourfold or fivefold payment.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l01",
+                vilnaLine: 1,
+                note: "\"You are obligated to give it to him\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l01",
+                vilnaLine: 2,
+                note: "The fourfold or fivefold payment"
+              }
+            ]
+          },
+          {
+            question: "Why is he still a thief after the judges said this to him?",
+            answer: "Because the matter was not finally decided.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l01",
+                vilnaLine: 3,
+                note: "The matter was not decided"
+              }
+            ]
+          }
+        ],
+        finalRuling: "The ruling at the top of the amud: if they said to him \"You are obligated to give it to him\", and he slaughtered or sold the animal, he pays the fourfold or fivefold payment.",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "fourfold-or-fivefold-payment",
+          "thief",
+          "wording-of-the-judges",
+          "slaughter-or-sale"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-069a-s02",
+        canonicalRef: "Bava Kamma 69a",
+        daf: "69a",
+        sugyaNumber: 2,
+        lineRange: {
+          startLineId: "bavakamma-069a-l04",
+          endLineId: "bavakamma-069a-l22",
+          startVilnaLine: 4,
+          endVilnaLine: 24
+        },
+        display: {
+          title: "Rabbi Yochanan on a stolen item, against the Mishnah of the pious ones",
+          whats: "The Gemara returns to the statement of Rabbi Yochanan: if someone robbed an item and the owner has not given up hope of getting it back, neither the robber nor the owner can consecrate it. The Gemara asks how he could say this, since he also said that the halacha follows an unattributed mishnah. It quotes a mishnah about marking a fourth-year vineyard with clods of earth, orla with crushed tiles and graves with lime, and explains why each mark fits. Rabban Shimon ben Gamliel limits the marking to the Sabbatical year. The pious ones would put down coins and say \"Whatever has been gathered from this is redeemed onto these coins\". Rashi explains the difficulty: this shows that a person can redeem the produce even though it is not in his possession. The Gemara suggests that the pious ones are the opinion of one Sage, Rabban Shimon ben Gamliel, and rejects this as a way out, because Rabbi Yochanan also said that the halacha follows him in our Mishnah, except in three places.",
+          hint: "If an owner cannot consecrate what is not in his possession, how could the pious ones redeem fruit that others had already gathered?"
+        },
+        learning: {
+          learnerQuestion: "Can an owner consecrate or redeem something that belongs to him but is not in his possession?",
+          coreTension: "Rabbi Yochanan says that an owner cannot consecrate a stolen item, because it is not in his possession. But he also says that the halacha follows an unattributed mishnah, and the pious ones in the Mishnah redeem what has already been gathered.",
+          coreMove: "The Gemara sets two statements of Rabbi Yochanan against each other. It then closes off one way out: even if the pious ones are Rabban Shimon ben Gamliel, Rabbi Yochanan said that the halacha follows him in our Mishnah.",
+          resolution: "In these lines the difficulty with Rabbi Yochanan is not answered. The suggestion that the pious ones are the view of one Sage does not remove it.",
+          takeaway: {
+            type: "conceptual",
+            text: "Rabbi Yochanan gives a different reason for each of them: the robber cannot consecrate the item because it is not his, and the owner cannot because it is not in his possession."
+          },
+          ahaMoment: "The question to Rabbi Yochanan comes from his own rules: that the halacha follows an unattributed mishnah, and that it follows Rabban Shimon ben Gamliel in our Mishnah.",
+          learningBlocker: "The mishnah and the explanations of the Gemara are woven together here. \"With clods of earth\" is the mishnah, and \"a sign, like earth\" is the explanation of the Gemara.",
+          memoryAnchor: "The robber: it is not his. The owner: it is not in his possession."
+        },
+        lines: [
+          { id: "bavakamma-069a-l04", kind: "gemara", he: "גּוּפָא, אָמַר\nרַבִּי יוֹחָנָן: גָּזַל וְלֹא נִתְיָיאֲשׁוּ הַבְּעָלִים – שְׁנֵיהֶם\nאֵינָן יְכוֹלִים לְהַקְדִּישׁ. זֶה לְפִי שֶׁאֵינוֹ שֶׁלּוֹ, וְזֶה\nלְפִי שֶׁאֵינוֹ בִּרְשׁוּתוֹ. וּמִי אָמַר רַבִּי יוֹחָנָן הָכִי?\nוְהָאָמַר רַבִּי יוֹחָנָן: הֲלָכָה כִּסְתַם מִשְׁנָה;",
+            vilna_line: 4, en: "§ The Gemara returns to <b>the</b> matter <b>itself. Rabbi Yoḥanan says:</b> If one <b>stole</b> an item <b>and the owner has not</b> yet <b>despaired</b> of recovering it, <b>neither of them is able to consecrate</b> it. <b>This</b> one, the thief, cannot consecrate it <b>because it does not belong to him, and that</b> one, the owner, cannot consecrate it <b>because it is not in his possession.</b> The Gemara asks: <b>And did Rabbi Yoḥanan</b> actually <b>say this? But doesn’t Rabbi Yoḥanan say:</b> The <b><i>halakha</i></b> is invariably in accordance with the ruling of <b>an unattributed mishna,</b> i.e., a mishna that states a <i>halakha</i> without citing it in the name of a particular Sage?", en_lit: "the itself. Rabbi Yoḥanan says: stole and the owner has not despaired neither of them is able to consecrate This because it does not belong to him, and that because it is not in his possession. And did Rabbi Yoḥanan say this? But doesn’t Rabbi Yoḥanan say: halakha an unattributed mishna,",
+            sefaria_ref: "Bava_Kamma.69a.3", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l08", kind: "gemara", he: "וּתְנַן:\nכֶּרֶם רְבָעִי הָיוּ מְצַיְּינִין אוֹתוֹ בִּקְזוּזוֹת אֲדָמָה –\nסִימָנָא כִּי אֲדָמָה, מָה אֲדָמָה – אִיכָּא הֲנָאָה מִינַּהּ,\nאַף הַאי נָמֵי כִּי מִפַּרְקָא – שְׁרֵי לְאִיתְהֲנוֹיֵי מִינַּהּ.",
+            vilna_line: 8, en: "<b>And</b> there is a mishna of this kind (<i>Ma’aser Sheni</i> 5:1) that contradicts Rabbi Yoḥanan’s statement, as <b>we learned</b> in a mishna: With regard to <b>a vineyard in its fourth year, they would demarcate it with clods of earth [<i>bikzozot</i>]</b> placed around it on the ground, to alert people that they may not eat or derive any benefit from its grapes without redeeming them. The Gemara interrupts its quotation of the mishna to explain: This particular <b>distinguishing mark</b> of earth is used because a vineyard in its fourth year is <b>like earth: Just as</b> with regard to <b>earth there is</b> permission to derive <b>benefit from it</b> through its cultivation, <b>so too,</b> with <b>this</b> fruit, <b>when it has been redeemed</b> by means of coins, it is likewise <b>permitted to benefit from it.</b>", en_lit: "And we learned a vineyard in its fourth year, they would demarcate it with clods of earth [bikzozot] distinguishing mark like earth: Just as earth there is benefit from it so too, this when it has been redeemed permitted to benefit from it.",
+            sefaria_ref: "Bava_Kamma.69a.4", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l12", kind: "gemara", he: "וְשֶׁל עׇרְלָה בְּחַרְסִית – סִימָנָא כְּחַרְסִית, מָה\nחַרְסִית שֶׁאֵין הֲנָאָה מִינַּהּ, אַף הַאי דְּלֵית (בֵּיהּ)\nהֲנָאָה מִינֵּיהּ.",
+            vilna_line: 12, en: "The Gemara resumes its citation from the mishna: <b>And</b> a grapevine <b>of <i>orla</i></b> is demarcated <b>with potsherds [<i>ḥarsit</i>]</b> placed around it, to alert people that its grapes may not be eaten nor may any benefit be derived from them at all (see Leviticus 19:23). The Gemara explains: This particular <b>distinguishing mark</b> is used because <i>orla</i> is <b>like potsherds: Just as no benefit</b> is derived <b>from potsherd, so too, no benefit</b> may be derived <b>from this</b> <i>orla</i>.", en_lit: "And of orla with potsherds [ḥarsit] distinguishing mark like potsherds: Just as no benefit from potsherd, so too, no benefit from this",
+            sefaria_ref: "Bava_Kamma.69a.5", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l14", kind: "gemara", he: "וְשֶׁל קְבָרוֹת בְּסִיד – סִימָנָא דְּחִיוָּר\nכַּעֲצָמוֹת. וּמְמַחֶה וְשׁוֹפֵךְ כִּי הֵיכִי דְּנִיחַוַּור\nטְפֵי.",
+            vilna_line: 14, en: "The mishna continues: <b>And</b> an area <b>of graves</b> is demarcated <b>with lime,</b> to notify people that the demarcated area is ritually impure and will impart impurity to those who pass over it. The Gemara explains: The reason this particular <b>distinguishing mark</b> is used is <b>that</b> lime is <b>white, like bones.</b> The mishna further states: <b>And</b> one <b>dissolves</b> the lime in water <b>and pours</b> it out around the gravesite. The Gemara explains: This is performed <b>in order that</b> the lime <b>should be whiter</b> than in its non-dissolved form.", en_lit: "And of graves with lime, distinguishing mark that white, like bones. And dissolves and pours in order that should be whiter",
+            sefaria_ref: "Bava_Kamma.69a.6", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l16", kind: "gemara", he: "אָמַר רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל: בַּמֶּה דְּבָרִים אֲמוּרִים –\nבִּשְׁבִיעִית, דְּהֶפְקֵר נִינְהוּ;",
+            vilna_line: 16, en: "The Gemara resumes the citation from the mishna. <b>Rabban Shimon ben Gamliel said: In what</b> case <b>is this statement,</b> that vineyards of the fourth year and of <i>orla</i> require demarcation, <b>said? During the Sabbatical</b> Year. The Gemara explains: The reason is <b>that</b> all fruit that grows during that year may be taken by anyone (see Leviticus 25:5–6), as in that year all fruit is considered to be <b>ownerless</b> property.", en_lit: "Rabban Shimon ben Gamliel said: In what is this statement, said? During the Sabbatical that ownerless",
+            sefaria_ref: "Bava_Kamma.69a.7", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l17", kind: "gemara", he: "אֲבָל בִּשְׁאָר שְׁנֵי\nשָׁבוּעַ – הַלְעִיטֵהוּ לָרָשָׁע וְיָמוּת.",
+            vilna_line: 17, en: "The mishna continues: <b>But during the other years of</b> the Sabbatical <b>cycle,</b> when anyone who takes the grapes of another is guilty of theft, there is no requirement to demarcate these vineyards. This is in accordance with the adage: <b>Feed it to the wicked man and let him die.</b> That is, one is not required to take precautions to protect the wicked from the consequences of their own sins. Here too, there is no obligation to warn a thief that the grapes he is stealing are prohibited.", en_lit: "But during the other years of cycle, Feed it to the wicked man and let him die.",
+            sefaria_ref: "Bava_Kamma.69a.8", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l18", kind: "gemara", he: "וְהַצְּנוּעִין\nמַנִּיחִין אֶת הַמָּעוֹת, וְאוֹמְרִים: ״כׇּל הַנִּלְקָט מִזֶּה,\nמְחוּלָּל עַל הַמָּעוֹת הַלָּלוּ״!",
+            vilna_line: 18, en: "The mishna continues: <b>But the pious ones would set aside</b> some <b>coins and say: Anything that was picked from this</b> vine by passersby <b>shall be desacralized onto these coins.</b> These pious ones maintain that the owner can desacralize the grapes despite the fact that they are no longer in his possession. Similarly, contrary to the opinion of Rabbi Yoḥanan, they would claim that an owner can consecrate a stolen item even though it is no longer in his possession. Since this opinion is cited in the mishna without being attributed to any particular Sage, Rabbi Yoḥanan should have accepted this ruling.", en_lit: "But the pious ones would set aside coins and say: Anything that was picked from this shall be desacralized onto these coins.",
+            sefaria_ref: "Bava_Kamma.69a.9", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l20", kind: "gemara", he: "וְכִי תֵּימָא: מַאן תְּנָא\nצְנוּעִין – רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל, וְרַבִּי יוֹחָנָן כִּסְתָם יְחִידָאָה לָא\nאָמַר;",
+            vilna_line: 20, en: "<b>And if you would say: Who</b> is the <i>tanna</i> that <b>taught</b> this practice of the <b>pious ones</b> in the mishna? It is <b>Rabban Shimon ben Gamliel, and Rabbi Yoḥanan did not say</b> his principle that the <i>halakha</i> is always in accordance with <b>an unattributed</b> mishna when it follows <b>an individual</b> opinion; this suggestion does not alleviate the difficulty.", en_lit: "And if you would say: Who taught pious ones Rabban Shimon ben Gamliel, and Rabbi Yoḥanan did not say an unattributed an individual",
+            sefaria_ref: "Bava_Kamma.69a.10", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l22", kind: "gemara", he: "וְהָאָמַר רַבָּה בַּר בַּר חָנָה אָמַר רַבִּי יוֹחָנָן:\nכׇּל מָקוֹם שֶׁשָּׁנָה רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל בְּמִשְׁנָתֵנוּ – הֲלָכָה כְּמוֹתוֹ, חוּץ מֵעָרֵב וְצַיְדָן וּרְאָיָה\nאַחֲרוֹנָה!",
+            vilna_line: 22, en: "The Gemara explains: <b>But doesn’t Rabba bar bar Ḥana say</b> that <b>Rabbi Yoḥanan says: Wherever Rabban Shimon ben Gamliel taught</b> a statement <b>in</b> the corpus of <b>our Mishna, the <i>halakha</i> is in accordance with his</b> opinion, <b>except for</b> the case of the responsibility of the <b>guarantor</b> (see <i>Bava Batra</i> 173b), <b>and</b> the incident that occurred in the city of <b>Tzaidan</b> (see <i>Gittin</i> 74a), <b>and</b> the dispute with regard to <b>evidence</b> in the <b>final</b> disagreement (see <i>Sanhedrin</i> 31a). Consequently, even if the opinion of the pious ones was cited by Rabban Shimon ben Gamliel, Rabbi Yoḥanan should have accepted it as authoritative.", en_lit: "But doesn’t Rabba bar bar Ḥana say Rabbi Yoḥanan says: Wherever Rabban Shimon ben Gamliel taught in our Mishna, the halakha is in accordance with his except for guarantor and Tzaidan and evidence final",
+            sefaria_ref: "Bava_Kamma.69a.11", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s02-step-01",
+            type: "quotation",
+            label: "Neither can consecrate",
+            speaker: "Rabbi Yochanan",
+            text: "If someone robbed an item and the owner has not given up hope of getting it back, neither of them can consecrate it: this one because it is not his, and that one because it is not in his possession.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l04",
+                vilnaLine: 5,
+                note: "The owner has not given up hope"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l04",
+                vilnaLine: 6,
+                note: "It is not his"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l04",
+                vilnaLine: 7,
+                note: "It is not in his possession"
+              }
+            ]
+          },
+          {
+            id: "s02-step-02",
+            type: "objection",
+            label: "He follows an unattributed mishnah",
+            speaker: "Gemara",
+            text: "Did Rabbi Yochanan really say this? But Rabbi Yochanan said that the halacha follows an unattributed mishnah. The Gemara now quotes such a mishnah.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l04",
+                vilnaLine: 7,
+                note: "Did Rabbi Yochanan say this?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l04",
+                vilnaLine: 8,
+                note: "The halacha follows an unattributed mishnah"
+              }
+            ]
+          },
+          {
+            id: "s02-step-03",
+            type: "quotation",
+            label: "A fourth-year vineyard",
+            speaker: "Mishnah, with the explanation of the Gemara",
+            text: "They would mark a fourth-year vineyard with clods of earth. The Gemara explains the sign: just as there is benefit from earth, so it is permitted to benefit from this when it is redeemed. Rashi explains that the clods tell people that the fruit is forbidden without redemption, and that the benefit of earth comes after time, through plowing, sowing and harvesting.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l08",
+                vilnaLine: 9,
+                note: "Marked with clods of earth"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l08",
+                vilnaLine: 10,
+                note: "There is benefit from earth"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l08",
+                vilnaLine: 11,
+                note: "Permitted when it is redeemed"
+              }
+            ]
+          },
+          {
+            id: "s02-step-04",
+            type: "quotation",
+            label: "Orla",
+            speaker: "Mishnah, with the explanation of the Gemara",
+            text: "And orla is marked with charsit, which Rashi explains as crushed tiles. The Gemara explains the sign: just as there is no benefit from crushed tiles, so there is no benefit from this.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l12",
+                vilnaLine: 12,
+                note: "Orla, marked with crushed tiles"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l12",
+                vilnaLine: 13,
+                note: "No benefit from crushed tiles"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l12",
+                vilnaLine: 14,
+                note: "No benefit from this"
+              }
+            ]
+          },
+          {
+            id: "s02-step-05",
+            type: "quotation",
+            label: "Graves",
+            speaker: "Mishnah, with the explanation of the Gemara",
+            text: "And graves are marked with lime. The Gemara explains that the sign is white, like bones. One dissolves the lime and pours it, so that it will be whiter. Rashi explains that he dissolves it in water and pours it around the grave.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l14",
+                vilnaLine: 14,
+                note: "Graves, marked with lime"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l14",
+                vilnaLine: 15,
+                note: "White like bones; dissolves and pours"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l14",
+                vilnaLine: 16,
+                note: "Whiter"
+              }
+            ]
+          },
+          {
+            id: "s02-step-06",
+            type: "qualification",
+            label: "In the Sabbatical year",
+            speaker: "Rabban Shimon ben Gamliel, with the explanation of the Gemara",
+            text: "When is this said? In the Sabbatical year, when the produce is ownerless. Rashi explains that people passing by then come to eat with permission.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l16",
+                vilnaLine: 16,
+                note: "When is this said?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l16",
+                vilnaLine: 17,
+                note: "The Sabbatical year; ownerless"
+              }
+            ]
+          },
+          {
+            id: "s02-step-07",
+            type: "distinction",
+            label: "In the other years",
+            speaker: "Rabban Shimon ben Gamliel",
+            text: "But in the other years of the seven, \"feed it to the wicked man and let him die\". Rashi explains that in those years people come to rob, so he leaves them alone and they eat the forbidden thing.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l17",
+                vilnaLine: 17,
+                note: "But in the other years"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l17",
+                vilnaLine: 18,
+                note: "\"Feed it to the wicked man\""
+              }
+            ]
+          },
+          {
+            id: "s02-step-08",
+            type: "proof",
+            label: "The pious ones",
+            speaker: "Mishnah",
+            text: "The pious ones put down the coins and say, \"Whatever has been gathered from this is redeemed onto these coins\". Rashi explains that this shows that a person can redeem the produce even though it is not in his possession.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l18",
+                vilnaLine: 18,
+                note: "The pious ones"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l18",
+                vilnaLine: 19,
+                note: "\"Whatever has been gathered from this\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l18",
+                vilnaLine: 20,
+                note: "\"Redeemed onto these coins\""
+              }
+            ]
+          },
+          {
+            id: "s02-step-09",
+            type: "proposal",
+            label: "The opinion of one Sage?",
+            speaker: "Gemara",
+            text: "Perhaps you will say: who is the tanna of the pious ones? Rabban Shimon ben Gamliel, and Rabbi Yochanan did not say his rule about an unattributed mishnah that is the opinion of an individual. Rashi explains that on this suggestion the words about the pious ones are not unattributed: Rabban Shimon ben Gamliel is completing his own statement.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l20",
+                vilnaLine: 20,
+                note: "Who is the tanna?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l20",
+                vilnaLine: 21,
+                note: "The opinion of an individual"
+              }
+            ]
+          },
+          {
+            id: "s02-step-10",
+            type: "rejection",
+            label: "The halacha follows him too",
+            speaker: "Rabbah bar bar Chana, in the name of Rabbi Yochanan, cited by the Gemara",
+            text: "Wherever Rabban Shimon ben Gamliel taught in our Mishnah, the halacha follows him, except for the guarantor, Tzaidan and the last case of evidence. The Gemara cites this to reject the suggestion.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l22",
+                vilnaLine: 22,
+                note: "Rabbah bar bar Chana"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l22",
+                vilnaLine: 23,
+                note: "The halacha follows him, with exceptions"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l22",
+                vilnaLine: 24,
+                note: "The last case"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [
+          "A fourth-year vineyard is a vineyard in its fourth year. Rashi says here that its fruit is forbidden without redemption.",
+          "Orla is the forbidden fruit of a tree in its first years. The Gemara says here that there is no benefit from it."
+        ],
+        misconceptions: [
+          {
+            misconception: "Rabbi Yochanan says that the owner cannot consecrate the stolen item because it no longer belongs to him.",
+            correction: "\"It is not his\" is said about the robber. About the owner Rabbi Yochanan says that the item is not in his possession."
+          },
+          {
+            misconception: "The Gemara answers the difficulty by saying that the pious ones are Rabban Shimon ben Gamliel.",
+            correction: "It raises this and rejects it: Rabbi Yochanan said that the halacha follows Rabban Shimon ben Gamliel wherever he taught in our Mishnah, apart from three exceptions."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "69a",
+            sugyaId: "bavakamma-069a-s03",
+            reason: "It answers the difficulty by changing the wording of the pious ones, and tests that answer."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "Three signs side by side: clods of earth for a fourth-year vineyard, crushed tiles for orla, and white lime for graves"
+          },
+          {
+            type: "contrast",
+            item: "The robber, who holds the item but does not own it, beside the owner, who owns it but does not hold it"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "According to Rabbi Yochanan, why can neither the robber nor the owner consecrate the item?",
+            answer: "The robber cannot because it is not his, and the owner cannot because it is not in his possession.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l04",
+                vilnaLine: 6,
+                note: "It is not his"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l04",
+                vilnaLine: 7,
+                note: "It is not in his possession"
+              }
+            ]
+          },
+          {
+            question: "Why does it not help to say that the pious ones are the opinion of Rabban Shimon ben Gamliel alone?",
+            answer: "Because Rabbi Yochanan said that wherever Rabban Shimon ben Gamliel taught in our Mishnah the halacha follows him, except in three places.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l22",
+                vilnaLine: 22,
+                note: "In the name of Rabbi Yochanan"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l22",
+                vilnaLine: 23,
+                note: "The halacha follows him"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "advanced",
+        alternateAngles: [],
+        topicTags: [
+          "consecrating-a-stolen-item",
+          "in-his-possession",
+          "fourth-year-vineyard",
+          "orla",
+          "the-pious-ones",
+          "rabbi-yochanan"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-069a-s03",
+        canonicalRef: "Bava Kamma 69a",
+        daf: "69a",
+        sugyaNumber: 3,
+        lineRange: {
+          startLineId: "bavakamma-069a-l24a",
+          endLineId: "bavakamma-069a-l32",
+          startVilnaLine: 24,
+          endVilnaLine: 32
+        },
+        display: {
+          title: "\"Has been gathered\" or \"will be gathered\"?",
+          whats: "The Gemara answers for Rabbi Yochanan by changing the wording of the pious ones from \"whatever has been gathered from this\" to \"whatever will be gathered from this\". It objects that Rabbi Yochanan said that the pious ones and Rabbi Dosa said the same thing, and Rabbi Dosa speaks of what has been gathered. A baraita shows this: Rabbi Yehuda has the owner of the field declare ownerless in the morning whatever the poor will gather that day, and Rabbi Dosa has him declare ownerless toward evening whatever the poor have gathered. The Gemara answers: reverse the names in the baraita. It asks why the baraita should be reversed and not the statement of Rabbi Yochanan. The answer is that the baraita must be reversed in any case, since as it stands Rabbi Yehuda accepts bereira (clarifying afterward what was meant), and elsewhere we hear that he does not. The mishnah brought to show this is cut off at the foot of the amud.",
+          hint: "Did the pious ones speak about fruit that had already been gathered, or about fruit that would be gathered later?"
+        },
+        learning: {
+          learnerQuestion: "When did the pious ones make their declaration: after the fruit was gathered, or before?",
+          coreTension: "Changing the words of the pious ones to \"will be gathered\" helps Rabbi Yochanan. But he compared them to Rabbi Dosa, and Rabbi Dosa in the baraita says \"have gathered\".",
+          coreMove: "The Gemara keeps the comparison to Rabbi Dosa and reverses the names in the baraita. It defends this by saying that the baraita has to be reversed in any case because of the view of Rabbi Yehuda on bereira.",
+          resolution: "The Gemara answers that the pious ones said \"will be gathered\" and that the names in the baraita are reversed. The mishnah it begins to quote about Rabbi Yehuda is cut off at the end of the amud.",
+          takeaway: {
+            type: "conceptual",
+            text: "The answer for Rabbi Yochanan turns on the time of the declaration: \"whatever will be gathered\" in place of \"whatever has been gathered\"."
+          },
+          ahaMoment: "The Gemara does not reverse the baraita only to help Rabbi Yochanan. It says that the baraita cannot stay as it is, because of what we hear elsewhere about Rabbi Yehuda.",
+          learningBlocker: "There are two changes here. First the words of the pious ones are changed, and then the names in the baraita are reversed so that Rabbi Dosa will still match the pious ones.",
+          memoryAnchor: "Morning: \"will gather\". Evening: \"have gathered\"."
+        },
+        lines: [
+          { id: "bavakamma-069a-l24a", kind: "gemara", he: "אָמְרִי: לָא תֵּימָא ״כׇּל הַנִּלְקָט מִזֶּה״, אֶלָּא אֵימָא ״כָּל הַמִּתְלַקֵּט מִזֶּה״.",
+            vilna_line: 24, en: "The Sages <b>say,</b> in explanation of the opinion of Rabbi Yoḥanan: When quoting the declaration of the pious ones, <b>do not say</b> in the past tense: <b>Anything that was picked from this</b> vine by passersby shall be desacralized onto these coins. <b>Rather, say: Anything that will be picked from this</b> vine shall be desacralized onto these coins. In other words, the desacralizing is performed before the fruit is picked, while it is still in the full possession of the owner of the vine.", en_lit: "say, do not say Anything that was picked from this Rather, say: Anything that will be picked from this",
+            sefaria_ref: "Bava_Kamma.69a.12", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l24b", kind: "gemara", he: "וּמִי אָמַר רַבִּי\nיוֹחָנָן הָכִי? וְהָאָמַר רַבִּי יוֹחָנָן: צְנוּעִין וְרַבִּי דּוֹסָא אָמְרוּ דָּבָר אֶחָד; וְרַבִּי דּוֹסָא ״נִלְקָט״\nקָאָמַר!",
+            vilna_line: 24, en: "The Gemara asks: <b>And did Rabbi Yoḥanan</b> actually <b>say such</b> a ruling? Could Rabbi Yoḥanan agree to this reformulation of the declaration of the pious ones? <b>But doesn’t Rabbi Yoḥanan say: The pious ones and Rabbi Dosa said the same thing,</b> i.e., their opinions are equivalent? <b>And Rabbi Dosa says</b> that this declaration is formulated in the past tense, as: Anything <b>that was picked.</b>", en_lit: "And did Rabbi Yoḥanan say such But doesn’t Rabbi Yoḥanan say: The pious ones and Rabbi Dosa said the same thing, And Rabbi Dosa says that was picked.",
+            sefaria_ref: "Bava_Kamma.69a.13", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l26", kind: "gemara", he: "דְּתַנְיָא, רַבִּי יְהוּדָה אוֹמֵר: שַׁחֲרִית – בַּעַל הַבַּיִת עוֹמֵד וְאוֹמֵר: ״כׇּל שֶׁיְּלַקְּטוּ\nעֲנִיִּים הַיּוֹם, יְהֵא הֶפְקֵר״.",
+            vilna_line: 26, en: "<b>As it is taught</b> in a <i>baraita</i> that <b>Rabbi Yehuda says:</b> In the <b>morning the homeowner,</b> i.e., the owner of a field, <b>stands and says: Anything that the poor will pick today</b> that is not rightfully theirs <b>shall</b> hereby <b>be</b> considered <b>ownerless</b> property. The poor are entitled to glean leftover grain from a field after it is harvested (Leviticus 23:22). Yet there are many <i>halakhot</i> involved in determining what produce they are entitled to take, and not all poor people are learned enough to know these <i>halakhot</i>. Consequently, there will inevitably be poor people who will take a certain amount of grain to which they are not entitled. For this reason, the owner of the field should relinquish, in advance, ownership over whatever the poor might unlawfully take.", en_lit: "As it is taught Rabbi Yehuda says: morning the homeowner, stands and says: Anything that the poor will pick today shall be ownerless",
+            sefaria_ref: "Bava_Kamma.69a.14", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l27", kind: "gemara", he: "רַבִּי דּוֹסָא אוֹמֵר, לְעִיתּוֹתֵי עֶרֶב אוֹמֵר: ״כׇּל שֶׁלָּקְטוּ\nעֲנִיִּים יְהֵא הֶפְקֵר״!",
+            vilna_line: 27, en: "<b>Rabbi Dosa says:</b> This is not the correct practice. Rather, <b>toward evening</b> the owner should <b>say: Anything that the poor picked</b> today that is not rightfully theirs <b>shall</b> hereby <b>be</b> considered <b>ownerless</b> property. Since Rabbi Yoḥanan stated that the opinions of the pious ones and Rabbi Dosa are the same, this indicates that the declaration of the pious ones was in the past tense, which means that they permitted redemption of fourth-year produce after it was already stolen. If so, the question remains: Why did Rabbi Yoḥanan not accept the ruling of the pious ones as authoritative?", en_lit: "Rabbi Dosa says: toward evening say: Anything that the poor picked shall be ownerless",
+            sefaria_ref: "Bava_Kamma.69a.15", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l28", kind: "gemara", he: "אֵיפוֹךְ דְּרַבִּי יְהוּדָה לְרַבִּי דּוֹסָא, וְרַבִּי דּוֹסָא לְרַבִּי יְהוּדָה. אַמַּאי\nאָפְכַתְּ מַתְנִיתָא? אִפְכַהּ לְרַבִּי יוֹחָנָן, וְאֵימָא: ״צְנוּעִין וְרַבִּי יְהוּדָה אָמְרוּ דָּבָר\nאֶחָד״!",
+            vilna_line: 28, en: "The Gemara answers: <b>Reverse</b> the opinion <b>of Rabbi Yehuda with</b> that of <b>Rabbi Dosa, and</b> that <b>of Rabbi Dosa with</b> that of <b>Rabbi Yehuda.</b> According to this new version of the <i>baraita</i>, Rabbi Dosa does not permit the owner of an item to exercise any control over it after it has been stolen from him. The Gemara asks: <b>Why do you reverse the <i>baraita</i></b> to avoid a contradiction between the statements of Rabbi Yoḥanan? It is better to <b>reverse</b> the statement of <b>Rabbi Yoḥanan</b> himself, <b>and say</b> that he actually stated: <b>The pious ones and Rabbi Yehuda said the same thing,</b> and leave the <i>baraita</i> intact.", en_lit: "Reverse of Rabbi Yehuda with Rabbi Dosa, and of Rabbi Dosa with Rabbi Yehuda. Why do you reverse the baraita reverse Rabbi Yoḥanan and say The pious ones and Rabbi Yehuda said the same thing,",
+            sefaria_ref: "Bava_Kamma.69a.16", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l30", kind: "gemara", he: "אָמְרִי: לָא סַגִּיא דְּלָא מִתְהַפְכָא מַתְנִיתָא; דִּבְהָא מַתְנִיתִין קָתָנֵי דְּאִית לֵיהּ\nלְרַבִּי יְהוּדָה בְּרֵירָה, וְשָׁמְעִינַן לֵיהּ לְרַבִּי יְהוּדָה בְּעָלְמָא דְּלֵית לֵיהּ בְּרֵירָה – דִּתְנַן:",
+            vilna_line: 30, en: "The Gemara <b>says: There is no alternative, as</b> one <b>cannot</b> do otherwise than <b>to reverse the <i>baraita</i>, as</b> that would mean <b>that in this <i>baraita</i> it teaches that Rabbi Yehuda holds</b> that there is a principle of retroactive <b>designation. And we have heard</b> elsewhere <b>that Rabbi Yehuda generally does not accept</b> the principle of retroactive <b>designation, as we learned</b> in a mishna (<i>Demai</i> 7:4):", en_lit: "says: There is no alternative, as cannot to reverse the baraita, as that in this baraita it teaches that Rabbi Yehuda holds designation. And we have heard that Rabbi Yehuda generally does not accept designation, as we learned",
+            sefaria_ref: "Bava_Kamma.69a.17", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-069a-l32", kind: "gemara", he: "הלוקח",
+            vilna_line: 32, en: "",
+            sefaria_ref: "Bava_Kamma.69a.18", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s03-step-01",
+            type: "answer",
+            label: "\"Will be gathered\"",
+            speaker: "Gemara",
+            text: "Do not say \"whatever has been gathered from this\". Rather, say \"whatever will be gathered from this\". Rashi explains: what they are going to gather.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l24a",
+                vilnaLine: 24,
+                note: "\"Will be gathered\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-02",
+            type: "objection",
+            label: "The same as Rabbi Dosa",
+            speaker: "Gemara",
+            text: "Did Rabbi Yochanan really say this? But Rabbi Yochanan said that the pious ones and Rabbi Dosa said the same thing, and Rabbi Dosa says \"has been gathered\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l24b",
+                vilnaLine: 24,
+                note: "Did Rabbi Yochanan say this?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l24b",
+                vilnaLine: 25,
+                note: "The pious ones and Rabbi Dosa"
+              }
+            ]
+          },
+          {
+            id: "s03-step-03",
+            type: "quotation",
+            label: "In the morning",
+            speaker: "Rabbi Yehuda, in a baraita",
+            text: "In the morning the owner of the field stands and says, \"Whatever the poor will gather today shall be ownerless\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l26",
+                vilnaLine: 26,
+                note: "In the morning"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l26",
+                vilnaLine: 27,
+                note: "\"Shall be ownerless\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-04",
+            type: "dispute",
+            label: "Toward evening",
+            speaker: "Rabbi Dosa, in a baraita",
+            text: "Toward evening he says, \"Whatever the poor have gathered shall be ownerless\". Rashi explains that this is about leket, the gleanings of the harvest that go to the poor. Two ears of grain are leket and three are not, and not all the poor know this halacha, so the owner needs to declare the produce ownerless.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l27",
+                vilnaLine: 27,
+                note: "Toward evening"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l27",
+                vilnaLine: 28,
+                note: "\"Shall be ownerless\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-05",
+            type: "answer",
+            label: "Reverse the names",
+            speaker: "Gemara",
+            text: "Reverse them: give the statement of Rabbi Yehuda to Rabbi Dosa, and the statement of Rabbi Dosa to Rabbi Yehuda.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l28",
+                vilnaLine: 28,
+                note: "Reverse the names"
+              }
+            ]
+          },
+          {
+            id: "s03-step-06",
+            type: "challenge",
+            label: "Why not change Rabbi Yochanan?",
+            speaker: "Gemara",
+            text: "Why do you reverse the baraita? Reverse the statement of Rabbi Yochanan, and say, \"The pious ones and Rabbi Yehuda said the same thing\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l28",
+                vilnaLine: 29,
+                note: "Reverse Rabbi Yochanan"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l28",
+                vilnaLine: 30,
+                note: "\"The same thing\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-07",
+            type: "answer",
+            label: "The baraita must be reversed",
+            speaker: "Gemara",
+            text: "It is impossible not to reverse the baraita, because in this baraita it is taught that Rabbi Yehuda accepts bereira. Rashi explains: he says \"whatever they will gather\", and when they gather we say that it has become clear that this is ownerless.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l30",
+                vilnaLine: 30,
+                note: "It must be reversed"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l30",
+                vilnaLine: 31,
+                note: "Rabbi Yehuda accepts bereira"
+              }
+            ]
+          },
+          {
+            id: "s03-step-08",
+            type: "support",
+            label: "Rabbi Yehuda elsewhere",
+            speaker: "Gemara",
+            text: "And we hear elsewhere that Rabbi Yehuda does not accept bereira, as we learned in a mishnah. The amud ends as the mishnah is about to be quoted.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l30",
+                vilnaLine: 31,
+                note: "Elsewhere he does not accept bereira"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [
+          "bavakamma-069a-s02"
+        ],
+        prerequisiteKnowledge: [
+          "Bereira: when something is clarified afterward, we say that it has become clear that this is what was meant. Rashi applies it here to what the poor gather later in the day."
+        ],
+        misconceptions: [
+          {
+            misconception: "In the baraita as it is first quoted, Rabbi Dosa has the owner speak before the poor gather.",
+            correction: "As first quoted, Rabbi Yehuda has him speak in the morning about what will be gathered, and Rabbi Dosa has him speak toward evening about what has been gathered. The Gemara then reverses the names."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "69a",
+            sugyaId: "bavakamma-069a-s02",
+            reason: "It raises the difficulty with Rabbi Yochanan from the pious ones that is answered here."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "The owner of a field in the morning, declaring ownerless what the poor will gather, beside the owner toward evening, declaring ownerless what they have gathered"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "How does the Gemara change the words of the pious ones to answer for Rabbi Yochanan?",
+            answer: "They did not say \"whatever has been gathered from this\" but \"whatever will be gathered from this\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l24a",
+                vilnaLine: 24,
+                note: "\"Will be gathered\""
+              }
+            ]
+          },
+          {
+            question: "Why does the Gemara reverse the names in the baraita and not change the statement of Rabbi Yochanan?",
+            answer: "Because the baraita must be reversed in any case: as it stands Rabbi Yehuda accepts bereira, and elsewhere we hear that he does not.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l30",
+                vilnaLine: 30,
+                note: "It must be reversed"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-069a-l30",
+                vilnaLine: 31,
+                note: "Rabbi Yehuda and bereira"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "advanced",
+        alternateAngles: [],
+        topicTags: [
+          "bereira",
+          "declaring-ownerless",
+          "gleanings-for-the-poor",
+          "rabbi-yehuda",
+          "rabbi-dosa",
+          "reversing-a-baraita"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      }
+    ],
+    glossary: [
+      {
+        he: "כרם רבעי",
+        translit: "kerem reva'i",
+        en: "A vineyard in its fourth year. Rashi: its fruit is forbidden without redemption."
+      },
+      {
+        he: "ערלה",
+        translit: "orlah",
+        en: "The forbidden fruit of a tree in its first years. The Gemara says that there is no benefit from it."
+      },
+      {
+        he: "צנועין",
+        translit: "tzenu'in",
+        en: "The pious ones, who put down coins to redeem the fruit gathered from the vineyard."
+      },
+      {
+        he: "הפקר",
+        translit: "hefker",
+        en: "Ownerless."
+      },
+      {
+        he: "ברירה",
+        translit: "bereirah",
+        en: "Clarification afterward. Rashi: when the poor gather, we say that it has become clear that this is ownerless."
+      }
+    ],
+    rashiLines: [
+      {
+        id: "rashi-bavakamma-069a-001",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 1,
+        he: "בקזוזות. מוט\"ש נותן פיסת רגבים סביבות הגבולים להודיע",
+        en: "\"With clods\" - \"motes\" in Old French. He places pieces of clods around the borders to let people know",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l08"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-002",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 2,
+        he: "שהוא כרם רבעי ואסור בלא פדיון: דאיכא הנאה מיניה. לאחר",
+        en: "that it is a fourth-year vineyard and is forbidden without redemption. \"There is benefit from it\" - after",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l08"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-003",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 3,
+        he: "זמן בחרישה וזריעה וקצירה: אף האי נמי איכא הנאה מיניה.",
+        en: "time, through plowing, sowing and harvesting. \"So too this, there is benefit from it\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l08"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-004",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 4,
+        he: "בפדיון: חרסית. כתותי רעפים טיבל\"ש בלע\"ז: וממחה ושופך.",
+        en: "through redemption. \"Charsit\" - crushed tiles, \"tiules\" in Old French. \"And he dissolves and pours\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l08",
+          "bavakamma-069a-l12",
+          "bavakamma-069a-l14"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-005",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 5,
+        he: "ממחה את הסיד במים ושופך",
+        en: "he dissolves the lime in water and pours it",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l14"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-006",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 6,
+        he: "סביבות הקבר: בד\"א. דעבדינן",
+        en: "around the grave. \"When is this said\" - that we make",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l14",
+          "bavakamma-069a-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-007",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 7,
+        he: "להו היכירא לעוברים ושבים:",
+        en: "a sign for people passing by:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-008",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 8,
+        he: "בשביעית. שהוא הפקר ובהיתר",
+        en: "\"In the Sabbatical year\" - when it is ownerless, and with permission",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-009",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 9,
+        he: "הן באין לאכול: אבל בשאר שני",
+        en: "they come to eat. \"But in the other years",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l16",
+          "bavakamma-069a-l17"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-010",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 10,
+        he: "שבוע. שהן באים לגזול יניחם",
+        en: "of the seven\" - when they come to rob, let him leave them alone",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l17"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-011",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 11,
+        he: "ויאכלו דבר האסור והלעיטהו",
+        en: "and they will eat the forbidden thing, and \"feed it",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l17"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-012",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 12,
+        he: "לרשע וימות: כל הנלקט כו'.",
+        en: "to the wicked man and let him die\". \"Whatever has been gathered\" etc. -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l17",
+          "bavakamma-069a-l18"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-013",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 13,
+        he: "אלמא אע\"ג דליתיה ברשותיה מפריק",
+        en: "evidently, even though it is not in his possession, he redeems it",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l18"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-014",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 14,
+        he: "ותופס פדיונו: וכי תימא צנועין.",
+        en: "and its redemption takes effect. \"And if you say: the pious ones\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l18",
+          "bavakamma-069a-l20"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-015",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 15,
+        he: "לאו סתמא היא אלא רשב\"ג מסיים",
+        en: "this is not an unattributed teaching; rather, Rabban Shimon ben Gamliel is going on to complete",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l20"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-016",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 16,
+        he: "ואזיל ליה למילתיה: ערב. בגט",
+        en: "his own statement. \"The guarantor\" - in [the chapter] \"A plain",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l20",
+          "bavakamma-069a-l22"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-017",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 17,
+        he: "פשוט: צידן. במי שאחזו קורדיקוס:",
+        en: "document\". \"Tzaidan\" - in [the chapter] \"One who was seized by kordiakos [an illness]\":",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l22"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-018",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 18,
+        he: "וראיה. בפרק שני דסנהדרין:",
+        en: "\"And evidence\" - in the second chapter of Sanhedrin:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l22"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-019",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 19,
+        he: "המתלקט. שעתידין ללקוט: רבי",
+        en: "\"Will be gathered\" - what they are going to gather. \"Rabbi",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l24a",
+          "bavakamma-069a-l24b",
+          "bavakamma-069a-l27"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-020",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 20,
+        he: "דוסא. לענין לקט קציר קמיירי",
+        en: "Dosa\" - he is dealing with leket [the gleanings for the poor] of the harvest,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l24b",
+          "bavakamma-069a-l27"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-021",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 21,
+        he: "דקיימא לן שני שבולין לקט שלש",
+        en: "for we hold that two ears of grain are leket, and three",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l24b",
+          "bavakamma-069a-l27"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-022",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 22,
+        he: "אינו לקט ואין כל העניים בקיאין",
+        en: "are not leket, and not all the poor are expert",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l24b",
+          "bavakamma-069a-l27"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-023",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 23,
+        he: "בהלכה לפיכך צריך בעל הבית",
+        en: "in the halacha. Therefore the owner of the field needs",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l24b",
+          "bavakamma-069a-l27"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-024",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 24,
+        he: "להפקיר: דאית ליה לר' יהודה",
+        en: "to declare it ownerless. \"That Rabbi Yehuda accepts",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l24b",
+          "bavakamma-069a-l27",
+          "bavakamma-069a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-025",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 25,
+        he: "ברירה. דקאמר כל שילקוט וכי",
+        en: "bereira\" - for he says \"whatever they will gather\", and when",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-026",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 26,
+        he: "לקיט אמרינן הוברר שזה הפקר",
+        en: "it is gathered we say: it has become clear that this is ownerless,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-027",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 27,
+        he: "ואע\"פ שאין בעל הבית יודע בשחרית",
+        en: "even though the owner of the field does not know [this] in the morning,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-028",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 28,
+        he: "דשמא לא ילקטו יותר על דינם:",
+        en: "for perhaps they will not gather more than their due:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-069a-029",
+        sourceType: "rashi",
+        daf: "69a",
+        vilnaLine: 29,
+        he: "הלוקח",
+        en: "One who buys",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-069a-l32"
         ]
       }
     ],
@@ -269979,6 +274563,2042 @@ const DAF_CONTENT = {
         confidence: "helper",
         linkedGemaraLineIds: [
           "bavakamma-078a-l27"
+        ]
+      }
+    ],
+    review: {
+      learning: "ai_generated",
+      argumentFlow: "ai_generated",
+      sourceRefs: "ai_generated"
+    }
+  },
+  // BAVAKAMMA 78b
+  "78b": {
+    canonicalRef: "Bava Kamma 78b",
+    daf: "78b",
+    summary: "The amud ends a sentence about an animal that conceived from a kalut, and then Rava asks whether a thief who stole a bull set aside for a vow can free himself with a different burnt offering. He resolves that he can: with a sheep according to the Rabbis, or a bird according to Rabbi Elazar ben Azarya. The Mishnah lists cases in which a thief pays the double payment but not the fourfold or fivefold payment, among them a sale of all but one hundredth of the animal. Rav and Levi differ about which part counts as held back, and the Gemara matches them with the opinions of tannaim in two baraitot. Rav Nachman then settles two baraitot about partners who stole. Rabbi Yirmeya asks about a sale that leaves out thirty days, the animal's work or its fetus, and Rav Pappa asks about a thief who cut off a part before selling; the discussions of the fetus and of the cut-off part end with teiku. A baraita about a thief who gave the animal to another person begins at the foot of the amud.",
+    sugyot: [
+      {
+        id: "bavakamma-078b-s01",
+        canonicalRef: "Bava Kamma 78b",
+        daf: "78b",
+        sugyaNumber: 1,
+        lineRange: {
+          startLineId: "bavakamma-078b-l01a",
+          endLineId: "bavakamma-078b-l08",
+          startVilnaLine: 1,
+          endVilnaLine: 10
+        },
+        display: {
+          title: "A stolen bull that was set aside for a vow",
+          whats: "The amud opens with the end of a sentence about an animal that conceived from a kalut, an animal whose hooves are not split, in accordance with Rabbi Shimon. Rava then asks about a person who said \"I take upon myself a burnt offering\" and set aside a bull, which someone else stole. Can the thief free himself with a sheep according to the Rabbis, or with a bird burnt offering according to Rabbi Elazar ben Azarya? A Mishnah is quoted in which these two opinions differ about what a person who made such a vow brings. Rava's question has two sides: perhaps the person accepted upon himself the name of a burnt offering, or perhaps the person can answer, \"I want to do the mitzvah in the best way\". Rava later resolved that the thief does free himself in this way. Rav Acha son of Rav Ika taught the ruling as a direct statement of Rava, without a question.",
+          hint: "If a thief stole a bull that was set aside for a vow, can he give back a sheep?"
+        },
+        learning: {
+          learnerQuestion: "What must a thief give back when the stolen bull was set aside to fulfil a vow to bring a burnt offering?",
+          coreTension: "The owner set aside a bull, but the words of the vow were only \"a burnt offering\", and by the Mishnah a sheep, or for Rabbi Elazar ben Azarya a bird, is enough for such a vow.",
+          coreMove: "The question weighs what the owner took upon himself, the name of a burnt offering, against the owner's claim that he wants to do the mitzvah in the best way.",
+          resolution: "Rava resolved that the thief frees himself with a sheep according to the Rabbis, and with a bird burnt offering according to Rabbi Elazar ben Azarya.",
+          takeaway: {
+            type: "legal_principle",
+            text: "Rava rules that a thief who stole a bull set aside for a vow of a burnt offering can free himself with the offering that is enough for that vow: a sheep for the Rabbis, a bird for Rabbi Elazar ben Azarya."
+          },
+          ahaMoment: "The owner can lose a bull and receive a sheep. Rashi explains the thief's claim: you owe a burnt offering, I am paying you a burnt offering, and with it you fulfil your vow.",
+          learningBlocker: "The sheep and the bird are not two choices offered by one opinion. The sheep is according to the Rabbis, and the bird is according to Rabbi Elazar ben Azarya.",
+          memoryAnchor: "He vowed \"a burnt offering\", he set aside a bull, and a sheep can pay for it."
+        },
+        lines: [
+          { id: "bavakamma-078b-l01a", kind: "gemara", he: "דְּאִיעַבַּר מִקָּלוּט, כְּרַבִּי שִׁמְעוֹן.",
+            vilna_line: 1, en: "<b>that</b> the mother animal <b>became impregnated from</b> an animal with <b>non-cloven</b> hooves that was born from a kosher mother and father. This is <b>in accordance with</b> the opinion of <b>Rabbi Shimon,</b> who maintains that the offspring resulting from this, which does not have cloven hooves, is not kosher. Since the animal’s father is not kosher according to the opinion of Rabbi Shimon, the offspring is also not kosher, in accordance with Rava’s principle.", en_lit: "that became impregnated from non-cloven in accordance with Rabbi Shimon,",
+            sefaria_ref: "Bava_Kamma.78b.1", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l01b", kind: "gemara", he: "בָּעֵי רָבָא: ״הֲרֵי\nעָלַי עוֹלָה״, וְהִפְרִישׁ שׁוֹר, וּבָא אַחֵר וְגָנַב; מִי\nפָּטַר גַּנָּב נַפְשֵׁיהּ בְּכֶבֶשׂ – לְרַבָּנַן, בְּעוֹלַת הָעוֹף –\nלְרַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה? דִּתְנַן: ״הֲרֵי עָלַי עוֹלָה״ –\nיָבִיא כֶּבֶשׂ. רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה אוֹמֵר: יָבִיא תּוֹר אוֹ בֶּן יוֹנָה.",
+            vilna_line: 1, en: "<b>Rava raises a dilemma:</b> With regard to one who says: <b>It is</b> incumbent <b>upon me</b> to bring <b>a burnt</b>-<b>offering, and he</b> subsequently <b>set aside a bull</b> for this purpose, <b>and another</b> person <b>came and stole</b> the bull, <b>can the thief exempt himself</b> from liability <b>by</b> repaying the owner with <b>a sheep, according to</b> the opinion of <b>the Rabbis, or by</b> repaying him with a bird to be used as <b>a bird burnt-offering, according to</b> the opinion of <b>Rabbi Elazar ben Azarya?</b> This is <b>as we learned</b> in a mishna (<i>Menaḥot</i> 107a): If one says: <b>It is</b> incumbent <b>upon me</b> to bring <b>a burnt</b>-<b>offering, he must bring</b> a bull or <b>a sheep</b> as a burnt-offering to fulfill his vow. <b>Rabbi Elazar ben Azarya says: He may</b> even <b>bring a turtledove or a young pigeon</b> as a burnt-offering.", en_lit: "Rava raises a dilemma: It is upon me a burnt offering, and he set aside a bull and another came and stole can the thief exempt himself by a sheep, according to the Rabbis, or by a bird burnt-offering, according to Rabbi Elazar ben Azarya? as we learned It is upon me a burnt offering, he must bring a sheep Rabbi Elazar ben Azarya says: He may bring a turtledove or a young pigeon",
+            sefaria_ref: "Bava_Kamma.78b.2", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l05", kind: "gemara", he: "מַאי? מִי אָמְרִינַן:\nשֵׁם עוֹלָה קַבֵּיל עִילָּוֵיהּ; אוֹ דִלְמָא, מָצֵי אֲמַר לֵיהּ: אֲנָא מִצְוָה מִן הַמּוּבְחָר בָּעֵינָא\nלְמֶיעְבַּד?",
+            vilna_line: 5, en: "Rava elaborates: <b>What</b> is the <i>halakha</i> in this case? <b>Do we say</b> that he <b>accepted upon himself</b> to sacrifice an animal with the <b>status of a burnt-offering,</b> in which case any animal that fulfills this requirement will suffice? If so, the thief may compensate the owner with a sheep or bird, as the owner can sacrifice that animal as a burnt-offering. <b>Or perhaps</b> the owner <b>can say to</b> the thief: <b>I want to perform</b> the <b>mitzva</b> in <b>the optimal manner,</b> which is by sacrificing a bull. Therefore, you must pay me back with a bull.", en_lit: "What Do we say accepted upon himself status of a burnt-offering, Or perhaps can say to I want to perform mitzva the optimal manner,",
+            sefaria_ref: "Bava_Kamma.78b.3", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l07", kind: "gemara", he: "בָּתַר דְּאִיבַּעְיָא, הֲדַר פַּשְׁטַהּ: גַּנָּב פֹּטֵר עַצְמוֹ בְּכֶבֶשׂ לְרַבָּנַן, בְּעוֹלַת\nהָעוֹף לְרַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה.",
+            vilna_line: 7, en: "<b>After he raised the dilemma,</b> Rava himself <b>subsequently resolved it:</b> The <b>thief can exempt himself</b> from liability by repaying the owner <b>with a sheep, according to</b> the opinion of <b>the Rabbis,</b> or <b>by</b> repaying him with a bird to be used as <b>a bird burnt-offering, according to</b> the opinion of <b>Rabbi Elazar ben Azarya.</b>", en_lit: "After he raised the dilemma, subsequently resolved it: thief can exempt himself with a sheep, according to the Rabbis, by a bird burnt-offering, according to Rabbi Elazar ben Azarya.",
+            sefaria_ref: "Bava_Kamma.78b.4", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l08", kind: "gemara", he: "רַב אַחָא בְּרֵיהּ דְּרַב אִיקָא מַתְנֵי לַהּ בְּהֶדְיָא – אָמַר\nרָבָא: ״הֲרֵי עָלַי עוֹלָה״ וְהִפְרִישׁ שׁוֹר, וּבָא אַחֵר וּגְנָבוֹ – פֹּטֵר עַצְמוֹ בְּכֶבֶשׂ\nלְרַבָּנַן, וּבְעוֹלַת הָעוֹף לְרַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה.",
+            vilna_line: 8, en: "<b>Rav Aḥa, son of Rav Ika, teaches</b> this <i>halakha</i> <b>explicitly,</b> i.e., without the question-and-answer format: <b>Rava says:</b> With regard to one who says: <b>It is</b> incumbent <b>upon me</b> to bring <b>a burnt</b>-<b>offering, and he</b> subsequently <b>set aside a bull</b> for this purpose, <b>and another</b> person <b>came and stole</b> the bull, the thief can <b>exempt himself</b> from liability <b>by</b> repaying the owner with <b>a sheep, according to</b> the opinion of <b>the Rabbis, or by</b> repaying him with a bird to be used as <b>a bird burnt-offering, according to</b> the opinion of <b>Rabbi Elazar ben Azarya.</b>", en_lit: "Rav Aḥa, son of Rav Ika, teaches explicitly, Rava says: It is upon me a burnt offering, and he set aside a bull and another came and stole exempt himself by a sheep, according to the Rabbis, or by a bird burnt-offering, according to Rabbi Elazar ben Azarya.",
+            sefaria_ref: "Bava_Kamma.78b.5", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s01-step-01",
+            type: "clarification",
+            label: "The end of the sentence about a kalut",
+            speaker: "Gemara (continued from 78a)",
+            text: "The sentence ends: \"that conceived from a kalut, in accordance with Rabbi Shimon\". Rashi explains that a kalut has hooves that are not split and was born from a kosher animal, and that Rabbi Shimon calls it non-kosher.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l01a",
+                vilnaLine: 1,
+                note: "Conceived from a kalut"
+              }
+            ]
+          },
+          {
+            id: "s01-step-02",
+            type: "question",
+            label: "A thief stole the bull",
+            speaker: "Rava",
+            text: "A person said \"I take upon myself a burnt offering\" and set aside a bull, and another came and stole it. Does the thief free himself with a sheep according to the Rabbis, or with a bird burnt offering according to Rabbi Elazar ben Azarya?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l01b",
+                vilnaLine: 2,
+                note: "He set aside a bull and another stole it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l01b",
+                vilnaLine: 3,
+                note: "A sheep, or a bird burnt offering"
+              }
+            ]
+          },
+          {
+            id: "s01-step-03",
+            type: "quotation",
+            label: "What the vow requires",
+            speaker: "Gemara, citing a Mishnah",
+            text: "If one says \"I take upon myself a burnt offering\", he brings a sheep. Rabbi Elazar ben Azarya says that he brings a turtledove or a young pigeon.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l01b",
+                vilnaLine: 4,
+                note: "\"I take upon myself a burnt offering\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l01b",
+                vilnaLine: 5,
+                note: "A sheep; a turtledove or a young pigeon"
+              }
+            ]
+          },
+          {
+            id: "s01-step-04",
+            type: "proposal",
+            label: "He accepted the name of a burnt offering",
+            speaker: "Gemara, explaining the question",
+            text: "Do we say that he accepted upon himself the name of a burnt offering?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l05",
+                vilnaLine: 6,
+                note: "The name of a burnt offering"
+              }
+            ]
+          },
+          {
+            id: "s01-step-05",
+            type: "alternative",
+            label: "The mitzvah in the best way",
+            speaker: "Gemara, explaining the question",
+            text: "Or perhaps the owner can say to the thief, \"I want to do the mitzvah in the best way\"?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l05",
+                vilnaLine: 6,
+                note: "The mitzvah in the best way"
+              }
+            ]
+          },
+          {
+            id: "s01-step-06",
+            type: "resolution",
+            label: "The thief frees himself",
+            speaker: "Rava",
+            text: "After he asked, he resolved it: the thief frees himself with a sheep according to the Rabbis, and with a bird burnt offering according to Rabbi Elazar ben Azarya. Rashi explains that the thief's liability is for payment to the owner, and he has enabled the owner to fulfil his vow. For the loss to consecrated property he is exempt.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l07",
+                vilnaLine: 7,
+                note: "He resolved it: a sheep for the Rabbis"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l07",
+                vilnaLine: 8,
+                note: "A bird for Rabbi Elazar ben Azarya"
+              }
+            ]
+          },
+          {
+            id: "s01-step-07",
+            type: "alternative",
+            label: "Taught as a direct statement",
+            speaker: "Rav Acha son of Rav Ika",
+            text: "He taught it explicitly as a statement of Rava: if one said \"I take upon myself a burnt offering\" and set aside a bull, and another came and stole it, the thief frees himself with a sheep according to the Rabbis, and with a bird burnt offering according to Rabbi Elazar ben Azarya.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l08",
+                vilnaLine: 8,
+                note: "Rav Acha son of Rav Ika"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l08",
+                vilnaLine: 9,
+                note: "He frees himself with a sheep"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [
+          "Background from the previous amud (78a): the Gemara connects a statement of Rava with a non-kosher animal that was born from a kosher one and conceived from a non-kosher one. It asks whether a kosher animal can conceive from a non-kosher one, and answers yes."
+        ],
+        misconceptions: [
+          {
+            misconception: "Since the owner set aside a bull, the thief must give a bull.",
+            correction: "The question weighs the owner's claim to do the mitzvah in the best way, but Rava resolves that the thief frees himself with a sheep according to the Rabbis, or with a bird burnt offering according to Rabbi Elazar ben Azarya."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "The bull that the owner set aside, beside the sheep or the bird that the thief gives in its place"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "What can the owner of the stolen bull argue, on the second side of Rava's question?",
+            answer: "\"I want to do the mitzvah in the best way.\"",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l05",
+                vilnaLine: 6,
+                note: "The mitzvah in the best way"
+              }
+            ]
+          },
+          {
+            question: "How does the version of Rav Acha son of Rav Ika differ from the first version?",
+            answer: "He teaches Rava's words as an explicit ruling, not as a question that Rava later resolved.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l07",
+                vilnaLine: 7,
+                note: "He asked and then resolved"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l08",
+                vilnaLine: 8,
+                note: "Taught explicitly"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "vow",
+          "burnt-offering",
+          "theft",
+          "consecrated-animals",
+          "rava",
+          "kalut"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-078b-s02",
+        canonicalRef: "Bava Kamma 78b",
+        daf: "78b",
+        sugyaNumber: 2,
+        lineRange: {
+          startLineId: "bavakamma-078b-l10",
+          endLineId: "bavakamma-078b-l28",
+          startVilnaLine: 10,
+          endVilnaLine: 30
+        },
+        display: {
+          title: "Selling a stolen animal but holding back a part",
+          whats: "The Mishnah lists cases in which a thief pays the double payment but not the fourfold or fivefold payment: he sold the animal except for one hundredth of it, he had a partnership in it, it became unfit in his hand as he slaughtered it, or he killed it by tearing it open or by tearing out the windpipe and gullet. The Gemara asks which part counts as the \"one hundredth\". Rav says a part that becomes permitted together with the animal through slaughter; Levi says even its fleece, and a baraita teaches the same. Another baraita, with three opinions, is raised as an objection, and it fits Levi but not Rav. The answer is that Rav follows a different baraita of Rabbi Shimon ben Elazar, in which holding back a leg exempts the thief from the fourfold or fivefold payment, but holding back horns or fleece does not. The Gemara explains the reasoning of each opinion. It then settles the contradiction between the two statements of Rabbi Shimon ben Elazar: two tannaim report his view differently.",
+          hint: "If a thief sells a stolen sheep but keeps its fleece, has he sold the animal?"
+        },
+        learning: {
+          learnerQuestion: "How much of the animal can a thief keep back and still count as having sold it?",
+          coreTension: "The first tanna requires a sale of all of it. The other opinions say that keeping back some parts still leaves the thief liable for the fourfold or fivefold payment.",
+          coreMove: "The Gemara lines up each opinion with its own test: all of it, a part that belongs to slaughter, a part that does not stand to be shorn, or a part that needs slaughter.",
+          resolution: "Levi agrees with the first tanna, and Rav agrees with one version of Rabbi Shimon ben Elazar. The contradiction between the two versions of Rabbi Shimon ben Elazar is explained by two tannaim who report his view. The Gemara does not decide here between Rav and Levi.",
+          takeaway: {
+            type: "conceptual",
+            text: "The opinions differ over which parts, when held back from the sale, exempt the thief from the fourfold or fivefold payment. For the first tanna \"and sells it\" requires all of it, and the other opinions each have a different test."
+          },
+          ahaMoment: "The horn and the fleece are treated alike in one version of Rabbi Shimon ben Elazar and differently in the other. The horn does not stand to be shorn, but neither one needs slaughter.",
+          learningBlocker: "Holding back a part helps the thief here: when it counts as holding back, he does not pay the fourfold or fivefold payment.",
+          memoryAnchor: "Leg, horn, fleece: ask of each one, does it count as holding back?"
+        },
+        lines: [
+          { id: "bavakamma-078b-l10", kind: "mishna", he: "מַתְנִי׳ מְכָרוֹ חוּץ מֵאֶחָד מִמֵּאָה\nשֶׁבּוֹ, אוֹ שֶׁהָיְתָה לוֹ בּוֹ שׁוּתָּפוּת; הַשּׁוֹחֵט וְנִתְנַבְּלָה בְּיָדוֹ, הַנּוֹחֵר, וְהַמְעַקֵּר –\nמְשַׁלֵּם תַּשְׁלוּמֵי כֶפֶל, וְאֵינוֹ מְשַׁלֵּם תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה.",
+            vilna_line: 10, en: "<strong>MISHNA:</strong> If a thief <b>sold</b> a stolen animal in a partial fashion, e.g., <b>except for</b> one <b>one-hundredth of it,</b> which he kept for himself; <b>or</b> if <b>he had a partnership in</b> owning the animal before stealing it; or in the case of a thief <b>who slaughtered</b> the stolen animal <b>and it became non-kosher</b> meat <b>in his hand</b> because he slaughtered it improperly; or in the case of a thief <b>who ripped open</b> the animal rather than slaughtering it halakhically; <b>or</b> in the case of a thief <b>who tore loose</b> the gullet or windpipe of the animal as he slaughtered it, rendering the slaughter invalid, in all these cases <b>he pays</b> the <b>double payment but does not pay</b> the <b>fourfold or fivefold payment.</b> The fourfold or fivefold payment applies only if the animal is entirely sold or if it is slaughtered in accordance with the halakhic definition of animal slaughter.", en_lit: "MISHNA: sold except for one-hundredth of it, or he had a partnership in who slaughtered and it became non-kosher in his hand who ripped open or who tore loose he pays double payment but does not pay fourfold or fivefold payment.",
+            sefaria_ref: "Bava_Kamma.78b.6", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l12", kind: "gemara", he: "גְּמָ׳ מַאי ״חוּץ\nמֵאֶחָד מִמֵּאָה שֶׁבּוֹ״? אָמַר רַב: חוּץ מִדָּבָר הַנִּיתָּר עִמּוֹ בִּשְׁחִיטָה. וְלֵוִי אָמַר: חוּץ\nמִגִּיזּוֹתֶיהָ. וְכֵן תַּנְיָא בְּמַתְנִיתָא: חוּץ מִגִּיזּוֹתֶיהָ.",
+            vilna_line: 12, en: "<strong>GEMARA:</strong> <b>What</b> does the mishna mean when it states that the thief sold the animal <b>except for</b> one <b>one-hundredth of it?</b> Which part of the animal must the thief keep for himself for him to be exempt from the fourfold or fivefold payment? <b>Rav says:</b> The mishna means that he sold it <b>except for some</b> part of the animal <b>that becomes permitted through</b> its <b>slaughter.</b> This does not apply to horns or a sheep’s fleece, which do not require slaughter in order to be used. <b>And Levi says:</b> The mishna’s statement applies even if the thief sold the entire animal <b>except for its fleece. And it is likewise taught in a <i>baraita</i>:</b> The thief is exempt even if he sells the whole animal <b>except for its fleece.</b>", en_lit: "GEMARA: What except for one-hundredth of it? Rav says: except for some that becomes permitted through slaughter. And Levi says: except for its fleece. And it is likewise taught in a baraita: except for its fleece.",
+            sefaria_ref: "Bava_Kamma.78b.7", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l14", kind: "gemara", he: "מֵיתִיבִי: מְכָרָהּ חוּץ מִיָּדָהּ, חוּץ מֵרַגְלָהּ,\nחוּץ מִקַּרְנָהּ, חוּץ מִגִּיזּוֹתֶיהָ – אֵינוֹ מְשַׁלֵּם תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה. רַבִּי אוֹמֵר:\nדָּבָר הַמְעַכֵּב בִּשְׁחִיטָה – אֵינוֹ מְשַׁלֵּם תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה,",
+            vilna_line: 14, en: "The Gemara <b>raises an objection</b> to the opinion of Rav from a <i>baraita</i>: If the thief <b>sold</b> the whole animal <b>except for its foreleg,</b> or <b>except for its hind leg,</b> or <b>except for its horn,</b> or <b>except for its fleece, he does not pay</b> the <b>fourfold or fivefold payment. Rabbi</b> Yehuda HaNasi <b>says:</b> If the thief sells the animal except for some <b>part</b> of it whose absence <b>invalidates</b> its <b>slaughter, he does not pay</b> the <b>fourfold or fivefold payment.</b>", en_lit: "raises an objection sold except for its foreleg, except for its hind leg, except for its horn, except for its fleece, he does not pay fourfold or fivefold payment. Rabbi says: part invalidates slaughter, he does not pay fourfold or fivefold payment.",
+            sefaria_ref: "Bava_Kamma.78b.8", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l16", kind: "gemara", he: "וְשֶׁאֵינוֹ\nמְעַכֵּב בִּשְׁחִיטָה – מְשַׁלֵּם תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה.",
+            vilna_line: 16, en: "Rabbi Yehuda HaNasi continues: <b>But</b> if he leaves out from the sale a part of the animal whose absence <b>does not invalidate the slaughter, he pays</b> the <b>fourfold or fivefold payment.</b> If an animal is missing one of its vital organs, e.g., its liver, one of its intestines, its gullet, or its windpipe, it is considered already dead and its slaughter at this stage would be invalid. For the thief to be exempt from the fourfold or fivefold payment on the grounds of an incomplete sale, he must retain one of these organs for himself.", en_lit: "But does not invalidate the slaughter, he pays fourfold or fivefold payment.",
+            sefaria_ref: "Bava_Kamma.78b.9", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l17", kind: "gemara", he: "רַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר: חוּץ\nמִקַּרְנָהּ – אֵינוֹ מְשַׁלֵּם תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה, חוּץ מִגִּיזּוֹתֶיהָ – מְשַׁלֵּם תַּשְׁלוּמֵי\nאַרְבָּעָה וַחֲמִשָּׁה.",
+            vilna_line: 17, en: "The <i>baraita</i> continues: <b>Rabbi Shimon ben Elazar says:</b> If the thief sells the whole animal <b>except for its horn, he does not pay</b> the <b>fourfold or fivefold payment.</b> If he sells the whole animal <b>except for its fleece, he does pay</b> the <b>fourfold or fivefold payment.</b>", en_lit: "Rabbi Shimon ben Elazar says: except for its horn, he does not pay fourfold or fivefold payment. except for its fleece, he does pay fourfold or fivefold payment.",
+            sefaria_ref: "Bava_Kamma.78b.10", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l19a", kind: "gemara", he: "בִּשְׁלָמָא לְלֵוִי – כְּתַנָּא קַמָּא; אֶלָּא לְרַב – כְּמַאן?",
+            vilna_line: 19, en: "The Gemara explains the objection from this <i>baraita</i>: <b>Granted, according to</b> the opinion of <b>Levi</b> this <i>baraita</i> does not present a difficulty, as his ruling is exactly <b>like</b> that of <b>the first <i>tanna</i>. But according to</b> the opinion of <b>Rav</b> it does present a difficulty, as in accordance with <b>whose</b> opinion does his ruling accord? None of the three opinions expressed in the <i>baraita</i> correlate with that of Rav.", en_lit: "Granted, according to Levi like the first tanna. But according to Rav whose",
+            sefaria_ref: "Bava_Kamma.78b.11", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l19b", kind: "gemara", he: "אָמְרִי: רַב דְּאָמַר –\nכִּי הַאי תַּנָּא, דְּתַנְיָא, רַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר: מְכָרָהּ חוּץ מִיָּדָהּ וְחוּץ מֵרַגְלָהּ – אֵינוֹ\nמְשַׁלֵּם תַּשְׁלוּמֵי אַרְבָּעָה וַחֲמִשָּׁה. חוּץ מִקַּרְנָהּ, חוּץ מִגִּיזּוֹתֶיהָ – מְשַׁלֵּם תַּשְׁלוּמֵי\nאַרְבָּעָה וַחֲמִשָּׁה.",
+            vilna_line: 19, en: "The Sages <b>say</b> in response: <b>Rav says</b> his opinion <b>in accordance with</b> the opinion of <b>this <i>tanna</i>, as it is taught</b> in another <i>baraita</i>: <b>Rabbi Shimon ben Elazar says:</b> If the thief <b>sold</b> the entire animal <b>except for its foreleg or except for its hind leg, he does not pay</b> the <b>fourfold or fivefold payment.</b> If he sold the entire animal <b>except for its horn</b> or <b>except for its fleece, he does pay</b> the <b>fourfold or fivefold payment.</b>", en_lit: "say Rav says in accordance with this tanna, as it is taught Rabbi Shimon ben Elazar says: sold except for its foreleg or except for its hind leg, he does not pay fourfold or fivefold payment. except for its horn except for its fleece, he does pay fourfold or fivefold payment.",
+            sefaria_ref: "Bava_Kamma.78b.12", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l22", kind: "gemara", he: "בְּמַאי קָמִיפַּלְגִי? תַּנָּא קַמָּא סָבַר: ״וּטְבָחוֹ״ כּוּלּוֹ בָּעֵינַן, ״וּמְכָרוֹ״\nכּוּלּוֹ בָּעֵינַן.",
+            vilna_line: 22, en: "The Gemara analyzes the four opinions of the <i>tanna’im</i> presented in these <i>baraitot</i>. <b>With regard to what</b> principle <b>do they disagree? The first <i>tanna</i> holds</b> that when the Torah states: “If a man steals an ox or a sheep, and slaughters it or sells it, he shall pay five oxen for an ox and four sheep for a sheep” (Exodus 21:37), the term <b>“and slaughters it”</b> indicates that <b>we require</b> him to slaughter <b>all of it</b> for him to incur liability to pay the fourfold or fivefold payment. Likewise, the term <b>“or sells it”</b> teaches that <b>we require</b> him to sell <b>all of it,</b> not leaving any portion at all for himself, even the fleece.", en_lit: "With regard to what do they disagree? The first tanna holds “and slaughters it” we require all of it “or sells it” we require all of it,",
+            sefaria_ref: "Bava_Kamma.78b.13", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l23", kind: "gemara", he: "וְרַבִּי סָבַר: ״וּטְבָחוֹ״ – מִידֵּי דְּהָוֵי בִּטְבִיחָה, לְאַפּוֹקֵי מִידֵּי דְּלָא הָוְיָא\nבִּטְבִיחָה; ״וּמְכָרוֹ״ – דֻּומְיָא דִּטְבִיחָה.",
+            vilna_line: 23, en: "<b>And Rabbi</b> Yehuda HaNasi <b>holds</b> that the term <b>“and slaughters it”</b> is referring to <b>parts</b> of the animal <b>that are</b> affected <b>by</b> its <b>slaughter,</b> which serves <b>to exclude parts</b> of the animal <b>that are not</b> affected <b>by</b> its <b>slaughter.</b> When the Torah immediately adds the term <b>“or sells it,”</b> this indicates that selling is <b>similar to slaughter.</b> Consequently, if the sale excludes the animal’s fleece or horns, i.e., those parts that are not affected by slaughter, there is still fourfold or fivefold payment.", en_lit: "And Rabbi holds “and slaughters it” parts that are by slaughter, to exclude parts that are not by slaughter. “or sells it,” similar to slaughter.",
+            sefaria_ref: "Bava_Kamma.78b.14", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l24", kind: "gemara", he: "וְרַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר סָבַר: קַרְנָא, דְּלָא לְמִגַּז\nקָיְימָא – הָוֵי שִׁיּוּר, וְאֵינוֹ מְשַׁלֵּם תַּשְׁלוּם אַרְבָּעָה וַחֲמִשָּׁה; גִּיזּוֹתֶיהָ, דִּלְמִיגַּז קָיְימִי – לָא\nהָוֵי שִׁיּוּר, וּמְשַׁלֵּם תַּשְׁלוּם אַרְבָּעָה וַחֲמִשָּׁה.",
+            vilna_line: 24, en: "<b>And Rabbi Shimon ben Elazar holds,</b> according to the first version of his opinion, that <b>the</b> animal’s <b>horn, which is not meant to be cut off</b> in the animal’s lifetime, <b>is</b> considered a significant <b>withholding</b> if the thief keeps that part for himself, <b>and he does not pay</b> the <b>fourfold or fivefold payment.</b> By contrast, <b>fleece, which is meant to be cut off</b> in the animal’s lifetime, <b>is not</b> considered a significant <b>withholding</b> if the thief keeps it for himself, <b>and</b> therefore <b>he must pay</b> the <b>fourfold or fivefold payment.</b>", en_lit: "And Rabbi Shimon ben Elazar holds, the horn, which is not meant to be cut off is withholding and he does not pay fourfold or fivefold payment. fleece, which is meant to be cut off is not withholding and he must pay fourfold or fivefold payment.",
+            sefaria_ref: "Bava_Kamma.78b.15", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l26", kind: "gemara", he: "וְאִידַּךְ תַּנָּא דְּבֵי רַבִּי שִׁמְעוֹן בֶּן\nאֶלְעָזָר סָבַר: יָדָיו וְרַגְלָיו, דִּצְרִיכִי טְבִיחָה – הָוֵי שִׁיּוּר, וְלָא מְשַׁלֵּם תַּשְׁלוּמֵי\nאַרְבָּעָה וַחֲמִשָּׁה; קַרְנֶיהָ וְגִיזּוֹתֶיהָ, דְּלָא צְרִיכִי טְבִיחָה – לָא הָוֵי שִׁיּוּר.",
+            vilna_line: 26, en: "<b>And the other <i>tanna</i> of the school of Rabbi Shimon ben Elazar holds</b> that the animal’s <b>forelegs and hind legs, which require slaughter</b> for them to be put to their usual use, i.e., for eating, <b>are</b> considered a significant <b>withholding</b> if the thief keeps one of them for himself, <b>and</b> consequently <b>he does not pay</b> the <b>fourfold or fivefold payment.</b> By contrast, <b>its horns and its fleece, which do not require slaughter</b> in order to be used, <b>are not</b> considered a significant <b>withholding</b> if the thief keeps them for himself.", en_lit: "And the other tanna of the school of Rabbi Shimon ben Elazar holds forelegs and hind legs, which require slaughter are withholding and he does not pay fourfold or fivefold payment. its horns and its fleece, which do not require slaughter are not withholding",
+            sefaria_ref: "Bava_Kamma.78b.16", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l28", kind: "gemara", he: "קַשְׁיָא\nדְּרַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אַדְּרַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר! תְּרֵי תַּנָּאֵי וְאַלִּיבָּא דְּרַבִּי שִׁמְעוֹן בֶּן\nאֶלְעָזָר.",
+            vilna_line: 28, en: "The Gemara asks: This presents <b>a difficulty,</b> as there is a contradiction between one statement <b>of Rabbi Shimon ben Elazar and</b> another opinion presented in the name <b>of Rabbi Shimon ben Elazar.</b> The Gemara answers: The two rulings represent the reports of <b>two <i>tanna’im</i>, and</b> they disagree <b>with regard to</b> the opinion <b>of Rabbi Shimon ben Elazar.</b>", en_lit: "a difficulty, of Rabbi Shimon ben Elazar and of Rabbi Shimon ben Elazar. two tanna’im, and with regard to of Rabbi Shimon ben Elazar.",
+            sefaria_ref: "Bava_Kamma.78b.17", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s02-step-01",
+            type: "ruling",
+            label: "Double payment only",
+            speaker: "Mishnah",
+            text: "If he sold it except for one hundredth of it, or he had a partnership in it, or he slaughtered it and it became unfit in his hand, or he tore it open or tore out its windpipe and gullet, he pays the double payment and does not pay the fourfold or fivefold payment. Rashi explains that the partnership was there before he stole it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l10",
+                vilnaLine: 10,
+                note: "Except for one hundredth of it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l10",
+                vilnaLine: 11,
+                note: "Partnership; unfit slaughter"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l10",
+                vilnaLine: 12,
+                note: "Double payment only"
+              }
+            ]
+          },
+          {
+            id: "s02-step-02",
+            type: "question",
+            label: "What is the one hundredth?",
+            speaker: "Gemara",
+            text: "What is meant by \"except for one hundredth of it\"? Rashi explains: about which part is it said that if he left it over, it counts as holding back?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l12",
+                vilnaLine: 12,
+                note: "What is \"except for one hundredth\"?"
+              }
+            ]
+          },
+          {
+            id: "s02-step-03",
+            type: "interpretation",
+            label: "A part permitted through slaughter",
+            speaker: "Rav",
+            text: "Except for something that becomes permitted together with it through slaughter. Rashi explains: such as some of its meat, but holding back its hide, horns or fleece does not count.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l12",
+                vilnaLine: 13,
+                note: "Permitted with it through slaughter"
+              }
+            ]
+          },
+          {
+            id: "s02-step-04",
+            type: "alternative",
+            label: "Even its fleece",
+            speaker: "Levi",
+            text: "Except for its fleece. It is also taught this way in a baraita. Rashi explains that for Levi even its fleece counts as holding back.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l12",
+                vilnaLine: 14,
+                note: "Except for its fleece"
+              }
+            ]
+          },
+          {
+            id: "s02-step-05",
+            type: "objection",
+            label: "A baraita with three opinions",
+            speaker: "Gemara, citing the first tanna of a baraita",
+            text: "If he sold it except for its foreleg, its hind leg, its horn or its fleece, he does not pay the fourfold or fivefold payment.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l14",
+                vilnaLine: 14,
+                note: "Except for its foreleg or hind leg"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l14",
+                vilnaLine: 15,
+                note: "Except for its horn or fleece"
+              }
+            ]
+          },
+          {
+            id: "s02-step-06",
+            type: "dispute",
+            label: "A part without which slaughter fails",
+            speaker: "Rabbi Yehuda HaNasi, in the baraita",
+            text: "If he kept a part that prevents slaughter, he does not pay the fourfold or fivefold payment; if he kept a part that does not prevent slaughter, he pays it. Rashi explains that this means a part whose removal makes the animal unfit while it is alive, such as the gullet, the windpipe or the liver.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l14",
+                vilnaLine: 16,
+                note: "A part that prevents slaughter"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l16",
+                vilnaLine: 17,
+                note: "A part that does not prevent slaughter"
+              }
+            ]
+          },
+          {
+            id: "s02-step-07",
+            type: "dispute",
+            label: "Horn and fleece",
+            speaker: "Rabbi Shimon ben Elazar, in the baraita",
+            text: "Except for its horn, he does not pay the fourfold or fivefold payment; except for its fleece, he pays it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l17",
+                vilnaLine: 18,
+                note: "Except for its horn; except for its fleece"
+              }
+            ]
+          },
+          {
+            id: "s02-step-08",
+            type: "challenge",
+            label: "Whom does Rav follow?",
+            speaker: "Gemara",
+            text: "Levi fits the first tanna, but whom does Rav follow? Rashi explains that for the first tanna even keeping the fleece exempts the thief, and for Rabbi Yehuda HaNasi even keeping the foreleg does not.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l19a",
+                vilnaLine: 19,
+                note: "Levi fits the first tanna; and Rav?"
+              }
+            ]
+          },
+          {
+            id: "s02-step-09",
+            type: "answer",
+            label: "Another baraita",
+            speaker: "Gemara, citing Rabbi Shimon ben Elazar",
+            text: "Rav follows this tanna: Rabbi Shimon ben Elazar says that if he sold it except for its foreleg or its hind leg, he does not pay the fourfold or fivefold payment, and if he sold it except for its horn or its fleece, he pays it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l19b",
+                vilnaLine: 20,
+                note: "Except for its foreleg or hind leg"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l19b",
+                vilnaLine: 21,
+                note: "Except for its horn or fleece"
+              }
+            ]
+          },
+          {
+            id: "s02-step-10",
+            type: "explanation",
+            label: "All of it",
+            speaker: "Gemara, for the first tanna",
+            text: "What do they disagree about? The first tanna holds that for \"and slaughters it\" we require all of it, and for \"and sells it\" we require all of it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l22",
+                vilnaLine: 22,
+                note: "\"And slaughters it\": all of it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l22",
+                vilnaLine: 23,
+                note: "\"And sells it\": all of it"
+              }
+            ]
+          },
+          {
+            id: "s02-step-11",
+            type: "explanation",
+            label: "Sale is like slaughter",
+            speaker: "Gemara, for Rabbi Yehuda HaNasi",
+            text: "He holds that \"and slaughters it\" means something that is part of slaughter, excluding something that is not part of slaughter, and \"and sells it\" is similar to slaughter.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l23",
+                vilnaLine: 23,
+                note: "Something that is part of slaughter"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l23",
+                vilnaLine: 24,
+                note: "Selling is similar to slaughter"
+              }
+            ]
+          },
+          {
+            id: "s02-step-12",
+            type: "explanation",
+            label: "Does it stand to be shorn?",
+            speaker: "Gemara, for Rabbi Shimon ben Elazar",
+            text: "A horn does not stand to be shorn, so it counts as holding back and he does not pay the fourfold or fivefold payment. Fleece stands to be shorn, so it does not count as holding back and he pays it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l24",
+                vilnaLine: 24,
+                note: "A horn does not stand to be shorn"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l24",
+                vilnaLine: 25,
+                note: "Fleece stands to be shorn"
+              }
+            ]
+          },
+          {
+            id: "s02-step-13",
+            type: "explanation",
+            label: "Does it need slaughter?",
+            speaker: "Gemara, for the other tanna of the school of Rabbi Shimon ben Elazar",
+            text: "Forelegs and hind legs need slaughter, so they count as holding back and he does not pay the fourfold or fivefold payment. Horns and fleece do not need slaughter, so they do not count as holding back.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l26",
+                vilnaLine: 27,
+                note: "Forelegs and hind legs need slaughter"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l26",
+                vilnaLine: 28,
+                note: "Horns and fleece do not"
+              }
+            ]
+          },
+          {
+            id: "s02-step-14",
+            type: "resolution",
+            label: "Two reports of his view",
+            speaker: "Gemara",
+            text: "Rabbi Shimon ben Elazar contradicts Rabbi Shimon ben Elazar! They are two tannaim, and each gives the view of Rabbi Shimon ben Elazar.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l28",
+                vilnaLine: 29,
+                note: "The contradiction; two tannaim"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "In all the cases of the Mishnah the thief pays nothing.",
+            correction: "The Mishnah says that he pays the double payment. What he does not pay is the fourfold or fivefold payment."
+          },
+          {
+            misconception: "When Rabbi Yehuda HaNasi speaks of a part that prevents slaughter, he means any part that is eaten, such as a leg.",
+            correction: "Rashi explains that he means a part whose removal makes the animal unfit while it is alive, such as the gullet or the windpipe, but not a leg from the knee down."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "A sheep with its leg, horn and fleece marked, showing for each opinion which of them count as holding back"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "A thief sold a stolen sheep but kept its fleece. Does he pay the fourfold or fivefold payment according to Levi, and according to Rav?",
+            answer: "According to Levi he does not pay it, because even the fleece counts as holding back. According to Rav he pays it, as in the baraita that Rav follows.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l12",
+                vilnaLine: 14,
+                note: "Levi: except for its fleece"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l19b",
+                vilnaLine: 21,
+                note: "Except for its fleece, he pays"
+              }
+            ]
+          },
+          {
+            question: "In the version of Rabbi Shimon ben Elazar that treats a horn and fleece differently, what is the difference between them?",
+            answer: "A horn does not stand to be shorn, so keeping it counts as holding back. Fleece stands to be shorn, so keeping it does not count.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l24",
+                vilnaLine: 24,
+                note: "A horn does not stand to be shorn"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l24",
+                vilnaLine: 25,
+                note: "Fleece stands to be shorn"
+              }
+            ]
+          }
+        ],
+        finalRuling: "The Mishnah rules that a thief who sold the animal except for one hundredth of it, who had a partnership in it, whose slaughter of it became unfit, or who tore it open or tore out its windpipe and gullet, pays the double payment but not the fourfold or fivefold payment.",
+        difficulty: "advanced",
+        alternateAngles: [],
+        topicTags: [
+          "fourfold-fivefold-payment",
+          "partial-sale",
+          "slaughter",
+          "double-payment",
+          "rav-and-levi",
+          "rabbi-shimon-ben-elazar"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-078b-s03",
+        canonicalRef: "Bava Kamma 78b",
+        daf: "78b",
+        sugyaNumber: 3,
+        lineRange: {
+          startLineId: "bavakamma-078b-l30",
+          endLineId: "bavakamma-078b-l34",
+          startVilnaLine: 30,
+          endVilnaLine: 35
+        },
+        display: {
+          title: "Partners and a stolen animal",
+          whats: "A baraita teaches that one who steals an animal that is missing a limb, lame or blind is liable, and so is one who steals an animal of partners, but partners who stole are exempt. Another baraita says that partners who stole are liable. Rav Nachman answers that one speaks of a partner who stole from his fellow partner, and the other of a partner who stole from someone else. Rava objects from a baraita that exempts both a partner who stole from his fellow and partners who stole, since \"and slaughters it\" requires all of it. Rav Nachman then gives another answer: one speaks of a partner who slaughtered with his fellow's knowledge, and the other of one who slaughtered without it. Rashi explains that with his fellow's knowledge they are liable, and without it he is exempt.",
+          hint: "When two partners steal an animal and one of them slaughters it, does it matter whether the other one knew?"
+        },
+        learning: {
+          learnerQuestion: "When are partners who stole liable for the fourfold or fivefold payment?",
+          coreTension: "One baraita says that partners who stole are exempt, and another says that they are liable.",
+          coreMove: "Rav Nachman first divides the cases by whom the partner stole from. After Rava's objection he divides them by whether the partner slaughtered with his fellow's knowledge.",
+          resolution: "Rav Nachman's second answer stands at the end of this discussion: one baraita speaks of a partner who slaughtered with his fellow's knowledge, and the other of a partner who slaughtered without it.",
+          takeaway: {
+            type: "legal_principle",
+            text: "Rav Nachman explains the two baraitot by whether the partner slaughtered with his fellow's knowledge or without it."
+          },
+          ahaMoment: "Rashi explains that with the fellow's knowledge the slaughterer is also his fellow's agent, so all of the animal was slaughtered in a way that brings liability.",
+          learningBlocker: "The baraita uses the word partners in two ways. In \"an animal of partners\" they are the owners who were robbed, and in \"partners who stole\" they are the thieves.",
+          memoryAnchor: "With his knowledge or without his knowledge."
+        },
+        lines: [
+          { id: "bavakamma-078b-l30", kind: "gemara", he: "תָּנוּ רַבָּנַן: הַגּוֹנֵב הַקִּיטַּעַת וְאֶת הַחִיגֶּרֶת וְאֶת הַסּוֹמָא, וְכֵן הַגּוֹנֵב בֶּהֱמַת\nהַשּׁוּתָּפִין – חַיָּיב. וְשׁוּתָּפִים שֶׁגָּנְבוּ – פְּטוּרִים. וְהָתַנְיָא: שׁוּתָּפִין שֶׁגָּנְבוּ – חַיָּיבִין!",
+            vilna_line: 30, en: "<b>The Sages taught</b> in a <i>baraita</i>: <b>One who steals</b> an animal that is <b>missing a limb, or</b> that is <b>lame, or</b> that is <b>blind,</b> and he subsequently sold it, <b>and similarly, one who steals an animal</b> belonging to several <b>partners</b> and he subsequently sold it, is <b>liable</b> to pay the fourfold or fivefold payment. <b>But</b> several <b>partners who stole</b> an animal together and sell it are <b>exempt</b> from the fourfold or fivefold payment. The Gemara asks: <b>But isn’t it taught</b> in another <i>baraita</i> to the contrary, that several <b>partners who stole</b> an animal together and sell it are <b>liable</b> to pay the fourfold or fivefold payment?", en_lit: "The Sages taught One who steals missing a limb, or lame, or blind, and similarly, one who steals an animal partners liable But partners who stole exempt But isn’t it taught partners who stole liable",
+            sefaria_ref: "Bava_Kamma.78b.18", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l31", kind: "gemara", he: "אָמַר\nרַב נַחְמָן: לָא קַשְׁיָא; כָּאן בְּשׁוּתָּף שֶׁגָּנַב מֵחֲבֵירוֹ, כָּאן בְּשׁוּתָּף שֶׁגָּנַב מֵעָלְמָא.",
+            vilna_line: 31, en: "The Gemara resolves the contradiction: <b>Rav Naḥman said</b> that this is <b>not difficult. Here,</b> where the <i>baraita</i> states that he is exempt, it is referring <b>to</b> one <b>partner who stole</b> an animal <b>from another</b> partner. <b>There,</b> where the <i>baraita</i> states that he is liable, it is dealing <b>with a partner, who,</b> together with other thieves, <b>stole</b> an animal <b>from</b> someone else <b>outside</b> their group.", en_lit: "Rav Naḥman said not difficult. Here, to partner who stole from another There, with a partner, who, stole from outside",
+            sefaria_ref: "Bava_Kamma.78b.19", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l33", kind: "gemara", he: "אֵיתִיבֵיהּ רָבָא לְרַב נַחְמָן: יָכוֹל שׁוּתָּף שֶׁגָּנַב מֵחֲבֵירוֹ, וְשׁוּתָּפִים שֶׁגָּנְבוּ, יְהוּ\nחַיָּיבִין; תַּלְמוּד לוֹמַר: ״וּטְבָחוֹ״ כּוּלּוֹ בָּעֵינַן – וְלֵיכָּא!",
+            vilna_line: 33, en: "<b>Rava raised an objection to Rav Naḥman</b> from another <i>baraita</i>: One <b>might</b> have thought that <b>a partner who stole</b> an animal <b>from another</b> partner and slaughtered it, <b>and</b> likewise <b>partners who</b> jointly <b>stole</b> an animal and one of them slaughtered it, <b>should be liable</b> to pay the fourfold or fivefold payment. To counter this, <b>the verse states: “And slaughters it,”</b> which indicates that <b>we require</b> liability for slaughtering <b>all of it, and</b> in these cases <b>it is not</b> so. One who steals an animal that he partly owns is not liable for slaughtering his own portion. Likewise, when several partners steal an animal, the one who slaughters it is not liable for slaughtering the portions of his fellow thieves.", en_lit: "Rava raised an objection to Rav Naḥman might a partner who stole from another and partners who stole should be liable the verse states: “And slaughters it,” we require all of it, and it is not",
+            sefaria_ref: "Bava_Kamma.78b.20", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l34", kind: "gemara", he: "אֶלָּא אָמַר רַב נַחְמָן: לָא קַשְׁיָא;\nכָּאן בְּשׁוּתָּף שֶׁטָּבַח לְדַעַת חֲבֵירוֹ, כָּאן בְּשׁוּתָּף שֶׁטָּבַח שֶׁלֹּא לְדַעַת חֲבֵירוֹ.",
+            vilna_line: 34, en: "<b>Rather, Rav Naḥman said</b> a different resolution of the contradiction: This is <b>not difficult.</b> Both <i>baraitot</i> are speaking of partners who together stole an animal from someone else. <b>Here,</b> where the <i>baraita</i> states that the thief is liable, it is referring <b>to a partner who slaughtered</b> the animal <b>with the knowledge</b> and consent <b>of another</b> partner. In such a case the one slaughtering is acting as the agent of the partner as well and is fully liable for the slaughter. <b>There,</b> where the <i>baraita</i> states that the thief is exempt, it is speaking <b>of a partner who slaughtered</b> the animal <b>without the knowledge of another</b> partner in the theft. Consequently, the one slaughtering is acting solely on his own and is not liable for the slaughter of his partner’s share, which is why he is exempt from any payment.", en_lit: "Rather, Rav Naḥman said not difficult. Here, to a partner who slaughtered with the knowledge of another There, of a partner who slaughtered without the knowledge of another",
+            sefaria_ref: "Bava_Kamma.78b.21", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s03-step-01",
+            type: "case",
+            label: "Damaged animals and animals of partners",
+            speaker: "Baraita",
+            text: "One who steals an animal that is missing a limb, lame or blind, and likewise one who steals an animal of partners, is liable. Rashi explains the animal missing a limb: although it is not whole, he sold all of what he stole.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l30",
+                vilnaLine: 30,
+                note: "Missing a limb, lame or blind"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l30",
+                vilnaLine: 31,
+                note: "An animal of partners: liable"
+              }
+            ]
+          },
+          {
+            id: "s03-step-02",
+            type: "ruling",
+            label: "Partners who stole",
+            speaker: "Baraita",
+            text: "Partners who stole are exempt.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l30",
+                vilnaLine: 31,
+                note: "Partners who stole are exempt"
+              }
+            ]
+          },
+          {
+            id: "s03-step-03",
+            type: "objection",
+            label: "A contradicting baraita",
+            speaker: "Gemara, citing another baraita",
+            text: "But it is taught that partners who stole are liable!",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l30",
+                vilnaLine: 31,
+                note: "Partners who stole are liable"
+              }
+            ]
+          },
+          {
+            id: "s03-step-04",
+            type: "answer",
+            label: "From whom did he steal?",
+            speaker: "Rav Nachman",
+            text: "It is not difficult: here it is a partner who stole from his fellow, and here it is a partner who stole from someone else. Rashi explains that a partner who stole from his fellow is exempt from the fourfold or fivefold payment even on his fellow's share.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l31",
+                vilnaLine: 32,
+                note: "From his fellow; from someone else"
+              }
+            ]
+          },
+          {
+            id: "s03-step-05",
+            type: "objection",
+            label: "Both are exempt",
+            speaker: "Rava, citing a baraita",
+            text: "One might have thought that a partner who stole from his fellow, and partners who stole, would be liable. The verse says \"and slaughters it\": we require all of it, and that is not so here.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l33",
+                vilnaLine: 33,
+                note: "From his fellow; partners who stole"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l33",
+                vilnaLine: 34,
+                note: "\"And slaughters it\": all of it"
+              }
+            ]
+          },
+          {
+            id: "s03-step-06",
+            type: "answer",
+            label: "With or without his fellow's knowledge",
+            speaker: "Rav Nachman",
+            text: "Rather, it is not difficult: here it is a partner who slaughtered with his fellow's knowledge, and here it is a partner who slaughtered without his fellow's knowledge. Rashi explains that in the first case they pay between the two of them, and in the second he is exempt.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l34",
+                vilnaLine: 35,
+                note: "With his knowledge; without it"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "One who steals an animal owned by partners is exempt, just like partners who steal.",
+            correction: "The baraita says that one who steals an animal of partners is liable. It is partners who stole that it calls exempt."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "Two partners with a stolen animal: in one scene the second partner knows of the slaughter, in the other he does not"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "Which case in the baraita that Rava quotes contradicts Rav Nachman's first answer?",
+            answer: "Partners who stole. Rav Nachman had said that a partner who stole from someone else is the case of liability, but this baraita exempts partners who stole as well as a partner who stole from his fellow.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l31",
+                vilnaLine: 32,
+                note: "Rav Nachman's first answer"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l33",
+                vilnaLine: 33,
+                note: "Rava's baraita names both cases"
+              }
+            ]
+          },
+          {
+            question: "According to Rashi, why is a partner who slaughtered without his fellow's knowledge exempt even on his own share?",
+            answer: "Because not all of it was slaughtered in a way that brings liability: for his fellow's half he was not made an agent.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l34",
+                vilnaLine: 35,
+                note: "Without his fellow's knowledge"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "partners",
+          "theft",
+          "fourfold-fivefold-payment",
+          "rav-nachman",
+          "rava",
+          "slaughter"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-078b-s04",
+        canonicalRef: "Bava Kamma 78b",
+        daf: "78b",
+        sugyaNumber: 4,
+        lineRange: {
+          startLineId: "bavakamma-078b-l35",
+          endLineId: "bavakamma-078b-l44",
+          startVilnaLine: 35,
+          endVilnaLine: 44
+        },
+        display: {
+          title: "What counts as holding back? Questions left open",
+          whats: "Rabbi Yirmeya asks about a thief who sold the animal except for thirty days, except for its work, or except for its fetus. The Gemara says that if a fetus is like its mother's thigh, meaning a part of her body, there is no question, since the thief held back a part of her. The question is according to the view that it is not. Is it holding back, since it is attached to her, or not, since it stands to separate from her? Another version also takes the view that a fetus is not a part of its mother, and weighs that against the need for the mother's slaughter to permit the fetus. This is left as teiku, unresolved. Rav Pappa asks about a thief who stole an animal, cut off a part and then sold it, and that too is left as teiku. At the foot of the amud a baraita begins about a thief who gave the animal to another person who slaughtered it or sold it, and it is cut off there.",
+          hint: "If a thief sells a pregnant animal but keeps the fetus for himself, has he held back a part of the animal?"
+        },
+        learning: {
+          learnerQuestion: "When a thief limits the sale or cuts off a part before selling, does that count as holding back?",
+          coreTension: "A fetus is attached to its mother, but it stands to separate from her. An animal with a part cut off is less than what was stolen, yet the thief kept back nothing of what he sold.",
+          coreMove: "The Gemara narrows Rabbi Yirmeya's question about the fetus to the view that a fetus is not a part of its mother, and then sets out both sides.",
+          resolution: "The discussions of the fetus and of the part that was cut off both end with teiku: they are left unresolved. The baraita at the foot of the amud is cut off.",
+          takeaway: {
+            type: "open_question",
+            text: "The page leaves open whether keeping the fetus counts as holding back, according to the view that it is not a part of its mother, and what the law is when a thief cut off a part before selling."
+          },
+          ahaMoment: "The two versions of the question use different reasons. In the first, the fetus is attached to its mother but stands to separate from her. In the second, it is not a part of her but needs her slaughter to be permitted.",
+          learningBlocker: "\"Its mother's thigh\" is not about a leg. It is a way to say that the fetus is a part of the mother's body.",
+          memoryAnchor: "Teiku for the fetus, and teiku for the part cut off."
+        },
+        lines: [
+          { id: "bavakamma-078b-l35", kind: "gemara", he: "בָּעֵי\nרַבִּי יִרְמְיָה: מְכָרָהּ חוּץ מִשְּׁלֹשִׁים יוֹם; חוּץ מִמְּלַאכְתָּהּ; חוּץ מֵעוּבָּרָהּ; מַהוּ?",
+            vilna_line: 35, en: "§ <b>Rabbi Yirmeya raises</b> several <b>dilemmas:</b> If the thief <b>sold</b> the animal <b>except for thirty days,</b> i.e., the thief reserved the right to use the animal himself for thirty days before the sale takes effect, what is the <i>halakha</i>? If he sold it <b>except for its work,</b> i.e., he stipulated with the buyer that any work the animal performs would be for the thief’s own benefit and profit, what is the <i>halakha</i>? If he stole a pregnant animal and sold it <b>except for its fetus, what is</b> the <i>halakha</i>?", en_lit: "Rabbi Yirmeya raises dilemmas: sold except for thirty days, except for its work, except for its fetus, what is",
+            sefaria_ref: "Bava_Kamma.78b.22", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l36", kind: "gemara", he: "אַלִּיבָּא\nדְּמַאן דְּאָמַר עוּבָּר יֶרֶךְ אִמּוֹ הוּא – לָא תִּבְּעֵי לָךְ, דְּהָא שַׁיַּיר בַּהּ; כִּי תִּבְּעֵי לָךְ –\nאַלִּיבָּא דְּמַאן דְּאָמַר דְּעוּבָּר לָאו יֶרֶךְ אִמּוֹ; מַאי? מֵימָר אָמְרִינַן: כֵּיוָן דִּמְחוּבָּר בַּהּ –\nהָוֵי שִׁיּוּר; אוֹ דִלְמָא, כֵּיוָן דִּלְמִפְרַשׁ מִינַּהּ קָאֵי, לָא הָוֵי שִׁיּוּר?",
+            vilna_line: 36, en: "The Gemara elaborates on the last dilemma: <b>According to the one who says that a fetus is</b> considered as <b>its mother’s thigh,</b> i.e., a part of its mother, <b>you should not raise the dilemma, as</b> it is clear that the thief, by retaining the fetus, <b>has withheld</b> part <b>of</b> the animal. <b>When you should raise the dilemma,</b> it is <b>according to</b> the opinion of <b>the one who says that a fetus is not</b> considered as <b>its mother’s thigh,</b> i.e., it has the status of an independent being. <b>What</b> is the <i>halakha</i> in this case? <b>Do we say that since it is</b> in fact <b>attached</b> to the mother, if the thief keeps the fetus for himself <b>it is</b> considered a significant <b>withholding? Or perhaps, since it stands to become detached from</b> the mother <b>it is not</b> considered a significant <b>withholding?</b>", en_lit: "According to the one who says that a fetus is its mother’s thigh, you should not raise the dilemma, as has withheld of When you should raise the dilemma, according to the one who says that a fetus is not its mother’s thigh, What Do we say that since it is attached it is withholding? Or perhaps, since it stands to become detached from it is not withholding?",
+            sefaria_ref: "Bava_Kamma.78b.23", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l39", kind: "gemara", he: "אִיכָּא דְּאָמְרִי: כֵּיוָן\nדְּלָאו יֶרֶךְ אִמּוֹ הוּא – לָא הָוֵי שִׁיּוּר; אוֹ דִלְמָא, כֵּיוָן דִּצְרִיךְ לְאִישְׁתְּרוֹיֵי בַּהֲדַהּ\nבִּשְׁחִיטָה – כְּמַאן דְּשַׁיַּיר בְּגוּפַהּ דָּמֵי? תֵּיקוּ.",
+            vilna_line: 39, en: "<b>There are</b> those <b>who state</b> a different analysis of this dilemma: <b>Since</b> a fetus is <b>not</b> considered as <b>its mother’s thigh, it is not</b> considered a significant <b>withholding, or perhaps, since</b> it needs its mother <b>to be rendered permitted</b> for consumption <b>through</b> the mother’s <b>slaughter, it is considered as though</b> the thief <b>has withheld a part of the</b> mother’s <b>body.</b> The Gemara concludes: All these dilemmas <b>shall stand</b> unresolved.", en_lit: "There are who state Since not its mother’s thigh, it is not withholding, or perhaps, since to be rendered permitted through slaughter, it is considered as though has withheld a part of the body. shall stand",
+            sefaria_ref: "Bava_Kamma.78b.24", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l41", kind: "gemara", he: "בָּעֵי רַב פָּפָּא: גְּנָבָהּ, קְטָעָהּ\nוּמְכָרָהּ, מַהוּ? מִי אָמְרִינַן: מַאי דִּגְנַב – הָא לָא זַבֵּין; אוֹ דִלְמָא, מָה דְּזַבֵּין – הָא\nלָא שַׁיַּיר? תֵּיקוּ.",
+            vilna_line: 41, en: "<b>Rav Pappa raises a dilemma:</b> If one <b>stole</b> an animal, <b>severed</b> one of its limbs, <b>and</b> then <b>sold it, what is</b> the <i>halakha</i>? <b>Do we say</b> that the essential factor is that part of <b>what he stole he has not sold,</b> as the missing limb was not sold, and therefore he is exempt from the fourfold or fivefold payment? <b>Or perhaps</b> the essential factor is that with regard to that <b>which he sold he has not withheld</b> any part for himself. Once again, the Gemara states that this dilemma <b>shall stand</b> unresolved.", en_lit: "Rav Pappa raises a dilemma: stole severed and sold it, what is Do we say what he stole he has not sold, Or perhaps which he sold he has not withheld shall stand",
+            sefaria_ref: "Bava_Kamma.78b.25", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l43", kind: "gemara", he: "תָּנוּ רַבָּנַן: גָּנַב, וְנָתַן לְאַחֵר וְטָבַח; גָּנַב, וְנָתַן לְאַחֵר וּמָכַר;",
+            vilna_line: 43, en: "§ <b>The Sages taught</b> in a <i>baraita</i>: If one <b>stole</b> an animal <b>and gave it to another and</b> that person <b>slaughtered it</b> for him, or if <b>he stole</b> an animal <b>and gave it to another and</b> that person <b>sold it</b> for him, the thief is liable to pay the fourfold or fivefold payment, as performing these actions through an agent is equivalent to performing them by oneself.", en_lit: "The Sages taught stole and gave it to another and slaughtered it he stole and gave it to another and sold it",
+            sefaria_ref: "Bava_Kamma.78b.26", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-078b-l44", kind: "gemara", he: "גנב",
+            vilna_line: 44, en: "",
+            sefaria_ref: "Bava_Kamma.78b.27", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s04-step-01",
+            type: "question",
+            label: "Thirty days, work, fetus",
+            speaker: "Rabbi Yirmeya",
+            text: "If he sold it except for thirty days, except for its work, or except for its fetus, what is the law? Rashi explains the thirty days as time in which the seller will do his work with the animal, and \"except for its work\" as a condition that any work done with it belongs to him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l35",
+                vilnaLine: 36,
+                note: "Thirty days, its work, its fetus"
+              }
+            ]
+          },
+          {
+            id: "s04-step-02",
+            type: "clarification",
+            label: "A part of its mother",
+            speaker: "Gemara",
+            text: "According to the one who says that a fetus is its mother's thigh, you need not ask, for he held back a part of her.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l36",
+                vilnaLine: 37,
+                note: "Its mother's thigh: he held back"
+              }
+            ]
+          },
+          {
+            id: "s04-step-03",
+            type: "question",
+            label: "Attached, or about to separate?",
+            speaker: "Gemara",
+            text: "The question is according to the one who says that a fetus is not its mother's thigh. Do we say that since it is attached to her, it is holding back? Or perhaps, since it stands to separate from her, it is not holding back?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l36",
+                vilnaLine: 38,
+                note: "Not its mother's thigh; attached to her"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l36",
+                vilnaLine: 39,
+                note: "It stands to separate from her"
+              }
+            ]
+          },
+          {
+            id: "s04-step-04",
+            type: "alternative",
+            label: "Another version of the question",
+            speaker: "Gemara (\"there are those who say\")",
+            text: "Since it is not its mother's thigh, it is not holding back. Or perhaps, since it needs to become permitted together with her through slaughter, it is as if he held back a part of her body. Teiku: the question is left unresolved.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l39",
+                vilnaLine: 40,
+                note: "Not her thigh; needs to be permitted"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l39",
+                vilnaLine: 41,
+                note: "As if he held back; teiku"
+              }
+            ]
+          },
+          {
+            id: "s04-step-05",
+            type: "question",
+            label: "He cut off a part and sold it",
+            speaker: "Rav Pappa",
+            text: "If he stole it, cut off a part of it and sold it, what is the law? Do we say that what he stole he did not sell? Or perhaps, of what he sold he did not hold back? Teiku: the question is left unresolved.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l41",
+                vilnaLine: 41,
+                note: "He stole it and cut off a part"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l41",
+                vilnaLine: 42,
+                note: "What he stole, he did not sell"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l41",
+                vilnaLine: 43,
+                note: "He did not hold back; teiku"
+              }
+            ]
+          },
+          {
+            id: "s04-step-06",
+            type: "case",
+            label: "He gave it to another",
+            speaker: "Baraita",
+            text: "If he stole and gave it to another person, who slaughtered it, or he stole and gave it to another person, who sold it. The baraita is cut off here. Rashi explains that he did not give it as a gift, but made the other his agent for the slaughter or the sale.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l43",
+                vilnaLine: 43,
+                note: "Gave to another, who slaughtered or sold"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "The Gemara decides that a fetus is not a part of its mother, so keeping it is not holding back.",
+            correction: "The Gemara does not decide between the two views of a fetus here. Even according to the view that it is not a part of its mother, the question is left as teiku."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "scene",
+            item: "A pregnant cow being sold while the seller points to its belly and says that the fetus stays his"
+          },
+          {
+            type: "contrast",
+            item: "A whole animal at the time of the theft, beside the same animal with a part cut off at the time of the sale"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "According to which view of a fetus does the Gemara say there is no question, and why?",
+            answer: "According to the one who says that a fetus is its mother's thigh, for then the thief held back a part of her.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l36",
+                vilnaLine: 37,
+                note: "Its mother's thigh: he held back"
+              }
+            ]
+          },
+          {
+            question: "What are the two sides of Rav Pappa's question about a thief who cut off a part and then sold the animal?",
+            answer: "On one side, he did not sell what he stole. On the other side, he held back nothing of what he sold.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l41",
+                vilnaLine: 42,
+                note: "What he stole, he did not sell"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-078b-l41",
+                vilnaLine: 43,
+                note: "He did not hold back"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "advanced",
+        alternateAngles: [],
+        topicTags: [
+          "partial-sale",
+          "fetus",
+          "teiku",
+          "rabbi-yirmeya",
+          "rav-pappa",
+          "fourfold-fivefold-payment"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      }
+    ],
+    glossary: [
+      {
+        he: "קלוט",
+        translit: "kalut",
+        en: "An animal whose hooves are not split. Rashi: here, one that was born from a kosher animal."
+      },
+      {
+        he: "מצוה מן המובחר",
+        translit: "mitzvah min hamuvchar",
+        en: "A mitzvah done in the best way."
+      },
+      {
+        he: "תשלומי כפל",
+        translit: "tashlumei kefel",
+        en: "The double payment of a thief."
+      },
+      {
+        he: "תשלומי ארבעה וחמשה",
+        translit: "tashlumei arba'ah vachamishah",
+        en: "The fourfold or fivefold payment of a thief who slaughtered or sold the stolen animal."
+      },
+      {
+        he: "שיור",
+        translit: "shiyur",
+        en: "Holding back: a part that the thief leaves out of the sale."
+      },
+      {
+        he: "תיקו",
+        translit: "teiku",
+        en: "The question is left unresolved."
+      }
+    ],
+    rashiLines: [
+      {
+        id: "rashi-bavakamma-078b-001",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 1,
+        he: "דאיעבר מקלוט כרבי שמעון. קלוט פרסותיו קלוטות ונולד מן הטהור ורבי שמעון קרי ליה טמא דתניא בכורות (דף ו:) רבי שמעון אומר",
+        en: "\"That conceived from a kalut, in accordance with Rabbi Shimon\" - a kalut is one whose hooves are not split and that was born from a kosher animal, and Rabbi Shimon calls it non-kosher, as it is taught in Bekhorot (6b): Rabbi Shimon says:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-002",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 2,
+        he: "גמל גמל שני פעמים אחד גמל הנולד מן הגמלה ואחד גמל הנולד מן הפרה ואפילו עברתו מן הטהור משור גמור קאסר ליה ר\"ש ופליג",
+        en: "\"A camel\", \"a camel\", two times: one is a camel that was born from a she-camel, and one is a camel that was born from a cow. And even when its conception was from a kosher animal, from a full ox, Rabbi Shimon forbids it. And there disagrees",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-003",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 3,
+        he: "עליה רבי יהושע היכא דעברתו מן הטהור משור שאינו קלוט ומתירו בסימן אחד של טהרה או מעלה גרה או מפריס פרסה ודורש את",
+        en: "with him Rabbi Yehoshua, where its conception was from a kosher animal, from an ox that is not a kalut, and he permits it with one sign of being kosher, either that it chews its cud or that it has split hooves. And he expounds",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-004",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 4,
+        he: "זה לא תאכלו את הגמל זה אי אתה אוכל בסימן אחד אבל יש אחר שאתה אוכל בסימן אחד ואי זה זה טמא הנולד מן הטהור",
+        en: "\"this you shall not eat\", \"the camel\": this one you may not eat with one sign, but there is another that you may eat with one sign. And which is it? This is a non-kosher animal that was born from a kosher one",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-005",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 5,
+        he: "ועיבורו מן הטהור יכול אף עיבורו",
+        en: "and whose conception was from a kosher one. One might think [that he permits it] even if its conception was",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-006",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 6,
+        he: "מן הטמא כלומר יכול כשם שאני",
+        en: "from a non-kosher one. That is to say: one might think that just as I",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-007",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 7,
+        he: "מכשיר בו כך אני מכשיר בבנו אם",
+        en: "declare this one fit, so I declare its offspring fit, if",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-008",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 8,
+        he: "נתעברה פרה הימנו ת\"ל שה כשבים",
+        en: "a cow conceived from it. The verse says \"a lamb of sheep",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-009",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 9,
+        he: "ושה עזים עד שיהא נולד משני",
+        en: "and a lamb of goats\": not until it is born from two",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-010",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 10,
+        he: "כבשים שיהו אביו ואמו כבשים וההיא",
+        en: "sheep, so that its father and its mother are sheep. And that",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-011",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 11,
+        he: "פסולא דבנו דנפקא ליה לר' יהושע",
+        en: "disqualification of its offspring, which Rabbi Yehoshua derives",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-012",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 12,
+        he: "מכבשים משמע ליה לרבא משה: מי",
+        en: "from \"sheep\", Rava understands from \"a lamb\". \"Does",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01a",
+          "bavakamma-078b-l01b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-013",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 13,
+        he: "פטר גנב נפשיה. גבי בעלים: בכבש.",
+        en: "the thief free himself\" - toward the owner. \"With a sheep\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-014",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 14,
+        he: "דאמר ליה עולה קא מחייבת ועולה",
+        en: "for he says to him: You owe a burnt offering, and a burnt offering",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-015",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 15,
+        he: "משלימנא לך ולא אפסדתך תו מידי",
+        en: "I am paying you, and I have not caused you any further loss,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-016",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 16,
+        he: "דהא יוצא בה אתה ידי נדרך: גנב",
+        en: "for with it you fulfil the obligation of your vow. \"The thief",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l01b",
+          "bavakamma-078b-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-017",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 17,
+        he: "פטר עצמו. דאתשלומין דבעלים",
+        en: "frees himself\" - for it is for the payments to the owner",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-018",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 18,
+        he: "מחייב והרי הוציאו ידי נדרו ואפסידא",
+        en: "that he is liable, and he has enabled him to fulfil his vow; and for the loss",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-019",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 19,
+        he: "דהקדש מיפטר דמבית האיש כתיב",
+        en: "to consecrated property he is exempt, for it is written \"from the house of the man\",",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-020",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 20,
+        he: "ולא הקדש ואליבא דר' שמעון נקט",
+        en: "and not of consecrated property. And it is according to Rabbi Shimon that he stated",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-021",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 21,
+        he: "לה דאמר קדשים שחייב באחריותן",
+        en: "it, who said that for consecrated animals that the owner is bound to replace",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-022",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 22,
+        he: "חייב פלוגתייהו דרבנן ור\"א וטעמייהו",
+        en: "one is liable. The dispute of the Rabbis and Rabbi Elazar [ben Azarya] and their reasons",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-023",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 23,
+        he: "בפרק בתרא דמנחות: מתני'",
+        en: "are in the last chapter of Menachot. Mishnah:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l07",
+          "bavakamma-078b-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-024",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 24,
+        he: "או שהיתה לו בו שותפות. קודם",
+        en: "\"Or he had a partnership in it\" - before",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-025",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 25,
+        he: "שגנבו לא קרינן ביה ומכרו כולו",
+        en: "he stole it. We do not read about it \"and sells it\", all of it",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-026",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 26,
+        he: "באיסורא: הנוחר.  קורעו מנחיריו",
+        en: "in a forbidden way. \"One who tears it open\" - he tears it from its nostrils",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-027",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 27,
+        he: "עד לבו: והמעקר. עוקר סימנין:",
+        en: "to its heart. \"And one who tears out\" - he uproots the windpipe and the gullet.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-028",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 28,
+        he: "פטור. ואפי' לרבנן דהא לאו שחיטה",
+        en: "\"Exempt\" - and even according to the Rabbis, for this is not slaughter",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-029",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 29,
+        he: "היא כלל: גמ' מאי חוץ מאחד",
+        en: "at all. Gemara: \"What is 'except for one",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l10",
+          "bavakamma-078b-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-030",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 30,
+        he: "ממאה. כלומר ממאי קאמרינן דאי",
+        en: "hundredth'?\" - that is to say: about what are we speaking, that if",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-031",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 31,
+        he: "שייריה הוי שיורא: הניתר עמו.",
+        en: "he left it over, it counts as holding back? \"That becomes permitted together with it\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-032",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 32,
+        he: "כגון מבשרו אבל שיורת עורה וקרניה",
+        en: "such as some of its meat; but holding back its hide, its horns",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-033",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 33,
+        he: "וגיזותיה לא הוי שיור: ולוי אמר.",
+        en: "or its fleece does not count as holding back. \"And Levi said\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-034",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 34,
+        he: "אפילו גיזותיה הוי שיור: המעכב",
+        en: "even its fleece counts as holding back. \"That [if it is missing] prevents",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l12",
+          "bavakamma-078b-l14"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-035",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 35,
+        he: "בשחיטה. דבר שאם ניטל הימנה",
+        en: "slaughter\" - a thing such that, if it was removed from the animal,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l14"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-036",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 36,
+        he: "נעשית בו נבילה מחיים כגון וושט או",
+        en: "it thereby becomes a neveilah [an unfit carcass] while alive, such as the gullet or",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l14"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-037",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 37,
+        he: "קנה או הירך וחלל שלה או כבד",
+        en: "the windpipe, or the thigh and its hollow, or the liver,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l14"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-038",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 38,
+        he: "או אחד מבני מעיים דלא מתיר",
+        en: "or one of the intestines, where slaughter does not make it",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l14"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-039",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 39,
+        he: "לה שחיטה אבל ידה ורגלה מן",
+        en: "permitted; but its foreleg and its hind leg from",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l14"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-040",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 40,
+        he: "הארכובה ולמטה לא וטעמא דכולהו",
+        en: "the knee and below, no. And the reason of all of them",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l14"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-041",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 41,
+        he: "מפרש לקמן: אלא לרב דאמר",
+        en: "is explained below. \"But for Rav, who said [his view],",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l14",
+          "bavakamma-078b-l19a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-042",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 42,
+        he: "כמאן. אי כת\"ק אפי' חוץ מגיזותיה",
+        en: "like whom?\" - if like the first tanna, even except for its fleece [he does not pay];",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l19a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-043",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 43,
+        he: "אי כרבי אפילו ידה נמי לא: מידי",
+        en: "if like Rabbi [Yehuda HaNasi], even its foreleg also does not [count]. \"Something",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l19a",
+          "bavakamma-078b-l23"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-044",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 44,
+        he: "דהוי בטביחה. הוי שיור במכירה:",
+        en: "that is part of slaughter\" - counts as holding back in a sale.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l23"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-045",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 45,
+        he: "ור\"ש בן אלעזר. לא דריש דומיא",
+        en: "\"And Rabbi Shimon ben Elazar\" - he does not expound \"similar",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l24"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-046",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 46,
+        he: "דטביחה ומיהו גיזותיה לא הוי שיור",
+        en: "to slaughter\", and nevertheless its fleece does not count as holding back,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l24"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-047",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 47,
+        he: "דלמיגז קיימי: את הקיטעת. אע\"ג",
+        en: "since it stands to be shorn. \"The one missing a limb\" - although",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l24",
+          "bavakamma-078b-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-048",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 48,
+        he: "דליכא כולה חייב דמאי דגנב הא זבין",
+        en: "it is not whole, he is liable, for what he stole he sold",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-049",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 49,
+        he: "כוליה: שותף שגנב מחבירו. פטור",
+        en: "all of it. \"A partner who stole from his fellow\" - is exempt",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l30",
+          "bavakamma-078b-l31"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-050",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 50,
+        he: "מארבעה וחמשה אפי' מחלק חבירו",
+        en: "from the fourfold or fivefold payment even on his fellow's share,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l31"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-051",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 51,
+        he: "דליכא וטבחו כולו באיסורא: שותף",
+        en: "since there is no \"and slaughters it\", all of it, in a forbidden way. \"A partner",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l31",
+          "bavakamma-078b-l34"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-052",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 52,
+        he: "שטבח לדעת חבירו. משלמין בין",
+        en: "who slaughtered with his fellow's knowledge\" - they pay between",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l34"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-053",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 53,
+        he: "שניהם דאיכא וטבחו כולה בחיובא",
+        en: "the two of them, since there is \"and slaughters it\", all of it, with liability,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l34"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-054",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 54,
+        he: "דהטובח חייב על חלקו וחבירו",
+        en: "for the one who slaughters is liable for his own share, and his fellow",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l34"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-055",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 55,
+        he: "נמי עשאו שליח והא רבינן לעיל",
+        en: "also made him an agent; and we included above",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l34"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-056",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 56,
+        he: "(דף עא.) דיש שליח לדבר עבירה הכא דאמרינן תחת לרבות את השליח: שותף שטבח שלא לדעת חבירו. פטור דליכא",
+        en: "(71a) that there is an agent for a matter of transgression here, as we say: \"in place of\" is to include the agent. \"A partner who slaughtered without his fellow's knowledge\" - is exempt, since there is no",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l34"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-057",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 57,
+        he: "וטבחו כולו בחיובא דבההוא פלגא דחבריה לא נעשה שליח והוה ליה כטובח ומוכר אחר הגנב דפטור ועל חלקו נמי פטור הואיל",
+        en: "\"and slaughters it\", all of it, with liability; for in that half of his fellow's he was not made an agent, and he is like one who slaughters or sells after the thief, who is exempt. And for his own share he is also exempt, since",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l34"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-058",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 58,
+        he: "וליכא וטבחו כולו בחיובא ואף על גב דאמרן לעיל חמשה בקר ואפי' חמשה חצאי בקר הני מילי היכא שגנב בהמת השותפין",
+        en: "there is no \"and slaughters it\", all of it, with liability. And although we said above \"five cattle\", and even five half cattle, those words apply where he stole an animal of partners",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l34"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-059",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 59,
+        he: "וטבחו ואחר כך הודה לאחד מהם על חלקו דבשעת טביחה הואי כוליה בחיובא והכי אמרינן בהגוזל (לקמן דף קו:) דשותף",
+        en: "and slaughtered it, and afterward admitted to one of them about his share, for at the time of the slaughter all of it was with liability. And so we say in the chapter HaGozel (below, 106b), that a partner",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l34"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-060",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 60,
+        he: "שטבח שלא לדעת חבירו פטור: חוץ משלשים יום. אעשה בה מלאכתי: חוץ ממלאכתה. אם תרצה לשוחטה שחוט מיד ואם",
+        en: "who slaughtered without his fellow's knowledge is exempt. \"Except for thirty days\" - in which I will do my work with it. \"Except for its work\" - if you want to slaughter it, slaughter it at once, and if",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l34",
+          "bavakamma-078b-l35"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-061",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 61,
+        he: "תעשה בה מלאכה המלאכה היא שלי מי הוי שיור או לא: עובר ירך אמו הוא. פלוגתא בתמורה (ל: לא.): גנב ונתן לאחר",
+        en: "you do work with it, the work is mine. Is that holding back or not? \"A fetus is its mother's thigh\" - this is a dispute in Temurah (30b, 31a). \"He stole and gave to another",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l35",
+          "bavakamma-078b-l36",
+          "bavakamma-078b-l43"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-062",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 62,
+        he: "וטבח. לא נתן במתנה דא\"כ אפילו לא טבח מחייב אנתינה משום מכירה כדקתני סיפא אלא עשאו שליח לטביחה או למכירה:",
+        en: "and he slaughtered\" - he did not give it as a gift, for if so, even if the other did not slaughter it he would be liable for the giving, on account of sale, as the latter clause teaches; rather, he made him an agent for slaughter or for sale.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l43"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-078b-063",
+        sourceType: "rashi",
+        daf: "78b",
+        vilnaLine: 63,
+        he: "והקיף",
+        en: "And sold on credit",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-078b-l44"
         ]
       }
     ],
@@ -393631,6 +400251,2367 @@ const DAF_CONTENT = {
       sourceRefs: "ai_generated"
     }
   },
+  // BAVAKAMMA 113a
+  "113a": {
+    canonicalRef: "Bava Kamma 113a",
+    daf: "113a",
+    summary: "The amud opens with cases in which a summons is not relied on, since the messengers may not have told the man, and with Rava's rules about when a writ of ostracism is torn up. Rav Chisda sets three court dates, Monday, Thursday and Monday, and Rav Kahana, Rav Yehuda and Rav Nachman speak about who is given a date and when. Rabbi teaches his son that children must return even a cow or a donkey because of the honor of their father, and Rav Kahana asks about a bed and a table. A Mishnah then forbids changing money from the box of customs collectors. The Gemara asks about this from Shmuel's words that the law of the kingdom is the law, and answers that the collector has no fixed limit or acts on his own. Rav Ashi says that it is about a non-Jewish customs collector, and a dispute between Rabbi Yishmael and Rabbi Akiva leads to the question whether robbing a non-Jew is permitted. A baraita that forbids it is cut off at the foot of the amud.",
+    sugyot: [
+      {
+        id: "bavakamma-113a-s01",
+        canonicalRef: "Bava Kamma 113a",
+        daf: "113a",
+        sugyaNumber: 1,
+        lineRange: {
+          startLineId: "bavakamma-113a-l01",
+          endLineId: "bavakamma-113a-l07",
+          startVilnaLine: 1,
+          endVilnaLine: 11
+        },
+        display: {
+          title: "When a court summons counts, and when the writ is torn up",
+          whats: "The amud opens with limits on a summons sent through other people (Rashi speaks of a woman and neighbors). If he is in town, no: the people who were to tell him may not have done so, thinking that the court's agent found him and told him. If his way passes the door of the court, no: they may think that the court found him and told him. If he does not come home that day, no: they may have forgotten. Rava then speaks about a man against whom a peticha (a writ of ostracism) was written. If it was written because he did not come to court, it is not torn up until he comes; if it was because he did not obey the ruling, it is not torn up until he obeys. The Gemara disagrees: once he says \"I will obey\", we tear it up for him. Rashi explains this about the man who did not obey the ruling, not about one who does not come to court.",
+          hint: "When a man says \"I will obey\", is that enough for the court to tear up the writ against him?"
+        },
+        learning: {
+          learnerQuestion: "When can the court be sure enough that a man was told to come, and what must he do to have the writ against him torn up?",
+          coreTension: "A message was sent, but the people who carried it may have left it to the court or forgotten it. And a man against whom a writ was written may give his word before he has acted.",
+          coreMove: "For the summons, the amud lists reasons why the messengers may not have told him. For the writ, Rava asks for the act itself, and the Gemara answers that for a man who did not obey the ruling, saying \"I will obey\" is enough.",
+          resolution: "The summons is not relied on if the man is in town, if he passes the door of the court, or if he does not come home that day. A writ for not coming to court is not torn up until he comes. Against Rava, the Gemara says that once a man who did not obey the ruling says \"I will obey\", the writ is torn up.",
+          ahaMoment: "Being near the court makes this summons weaker, not stronger: the messengers may think that the court has already told him.",
+          learningBlocker: "The Gemara's words \"it is not so\" come after both of Rava's statements. Rashi explains them about the man who did not obey the ruling: perhaps he has no money now. But for one who does not come to court, as long as he does not come it is contempt.",
+          memoryAnchor: "\"I will obey\": and the writ is torn up.",
+          takeaway: {
+            type: "legal_principle",
+            text: "Once a man who did not obey the ruling says \"I will obey\", the Gemara says that the writ against him is torn up. Rashi explains that perhaps he has no money now."
+          }
+        },
+        lines: [
+          { id: "bavakamma-113a-l01", kind: "gemara", he: "אֲבָל אִיתֵיהּ בְּמָתָא – לָא; דְּאָמְרִינַן: אֵימַר לָא\nאֲמַרוּ לֵיהּ, דְּאָמְרִי: (אַשְׁכְּחִינְהוּ) [אַשְׁכְּחֵיהּ] שְׁלִיחָא דְּבֵית דִּין,\nוַאֲמַר לֵיהּ.",
+            vilna_line: 1, en: "<b>But</b> if the defendant <b>is in the city,</b> the court does <b>not</b> ostracize him for failing to respond to a summons conveyed through a woman or a neighbor, <b>as we say:</b> Perhaps <b>they did not tell him</b> of the court’s summons, <b>as they said</b> to themselves: Since the defendant is in the city, <b>a court agent</b> has already <b>found him and told him.</b> As a result, these unofficial messengers will not deliver the court’s summons to the defendant at all.", en_lit: "But is in the city, not as we say: they did not tell him as they said a court agent found him and told him.",
+            sefaria_ref: "Bava_Kamma.113a.1", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l03", kind: "gemara", he: "וְלָא אֲמַרַן אֶלָּא דְּלָא חָלֵיף אַבָּבָא\nדְּבֵי דִּינָא, אֲבָל חָלֵיף אַבָּבָא דְּבֵי דִינָא – לָא;\nאָמְרִי: אַשְׁכְּחוּהּ בֵּי דִינָא, וְאָמְרִי לֵיהּ.",
+            vilna_line: 3, en: "<b>And</b> similarly, <b>we said</b> that the court will ostracize one who does not respond to a summons conveyed through a woman or a neighbor <b>only</b> in a case <b>where he does not pass by the court’s entrance</b> on his way home, <b>but</b> if he does <b>pass by the court’s entrance,</b> the court does <b>not</b> ostracize him. This is because it is possible that the unofficial messengers will <b>say</b> to themselves: Since he passes by the courthouse, <b>the court</b> has already <b>found him and told him.</b>", en_lit: "And we said only where he does not pass by the court’s entrance but pass by the court’s entrance, not say the court found him and told him.",
+            sefaria_ref: "Bava_Kamma.113a.2", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l05", kind: "gemara", he: "וְלָא\nאֲמַרַן אֶלָּא דְּאָתֵי בְּיוֹמֵיהּ, אֲבָל לָא אָתֵי בְּיוֹמֵיהּ –\nלָא; אֵימָא אִישְׁתְּלוֹיֵי אִשְׁתְּלִי.",
+            vilna_line: 5, en: "<b>And</b> furthermore, <b>we said</b> that the court will ostracize one who does not respond to a summons <b>only</b> in a case <b>where he comes</b> home <b>on the</b> same <b>day</b> that the woman or neighbor is sent to deliver the court summons. <b>But</b> if he does <b>not come</b> home <b>on the</b> same <b>day,</b> he is <b>not</b> ostracized, because it is possible to <b>say</b> that <b>they forgot</b> to notify him.", en_lit: "And we said only where he comes on the day But not come on the day, not say they forgot",
+            sefaria_ref: "Bava_Kamma.113a.3", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l07", kind: "gemara", he: "אָמַר רָבָא: הַאי\nמַאן דִּכְתִיב עֲלֵיהּ פְּתִיחָא עַל דְּלָא אָתֵי\nלְדִינָא – עַד דְּאָתֵי לְדִינָא, לָא מְקָרְעִינַן לֵיהּ. עַל\nדְּלָא צָיֵית לְדִינָא – עַד דְּצָיֵית, לָא מְקָרְעִינַן לֵיהּ.\nוְלָא הִיא, כֵּיוָן דְּאָמַר: ״צָיֵיתְנָא״ – קָרְעִינַן לֵיהּ.",
+            vilna_line: 7, en: "<b>Rava said:</b> With regard to <b>one</b> who had <b>a document of ostracism written about him due to</b> the fact that <b>he did not come to court, we do not tear up the document for him until he</b> actually <b>comes to court,</b> and it is not enough for him to simply commit to appearing. Similarly, if the document of ostracism was written <b>due to</b> the fact that <b>he did not obey</b> the ruling of <b>the court, we do not tear it up for him until he</b> actually <b>obeys</b> the ruling. The Gemara comments: This second statement <b>is not so.</b> Rather, <b>once he</b> has acquiesced and <b>said: I will obey, we</b> immediately <b>tear up the document for him.</b>", en_lit: "Rava said: one a document of ostracism written about him due to he did not come to court, we do not tear up the document for him until he comes to court, due to he did not obey the court, we do not tear it up for him until he obeys is not so. once he said: I will obey, we tear up the document for him.",
+            sefaria_ref: "Bava_Kamma.113a.4", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s01-step-01",
+            type: "qualification",
+            label: "If he is in town",
+            speaker: "Ravina (continued from 112b)",
+            text: "But if he is in town, no, for we say: perhaps they did not tell him, because they say that the court's agent found him and told him. Rashi explains: we do not ostracize him, for the woman and the neighbors do not carry out their errand. Rather, we send him another message after it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l01",
+                vilnaLine: 1,
+                note: "If he is in town, no"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l01",
+                vilnaLine: 2,
+                note: "The court's agent found him"
+              }
+            ]
+          },
+          {
+            id: "s01-step-02",
+            type: "qualification",
+            label: "If he passes the court's door",
+            speaker: "Ravina (continued from 112b)",
+            text: "This was said only if he does not pass the door of the court. If he does pass it, no, for they say that the court found him and told him. Rashi explains that when he comes to his house, his way is not by the door of the court.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l03",
+                vilnaLine: 3,
+                note: "Only if he does not pass the door"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l03",
+                vilnaLine: 5,
+                note: "The court found him"
+              }
+            ]
+          },
+          {
+            id: "s01-step-03",
+            type: "qualification",
+            label: "If he does not come home that day",
+            speaker: "Ravina (continued from 112b)",
+            text: "This was said only if he comes home that day. If he does not come home that day, no: say that they forgot. Rashi explains that they forgot their errand before that man returned home.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l05",
+                vilnaLine: 6,
+                note: "Only if he comes home that day"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l05",
+                vilnaLine: 7,
+                note: "Say that they forgot"
+              }
+            ]
+          },
+          {
+            id: "s01-step-04",
+            type: "ruling",
+            label: "A writ for not coming to court",
+            speaker: "Rava",
+            text: "If a writ was written against a man because he did not come to court, we do not tear it up for him until he comes to court. Rashi explains: even if he says, \"I am coming, I am coming\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l07",
+                vilnaLine: 8,
+                note: "A writ was written against him"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l07",
+                vilnaLine: 9,
+                note: "Until he comes to court"
+              }
+            ]
+          },
+          {
+            id: "s01-step-05",
+            type: "ruling",
+            label: "A writ for not obeying",
+            speaker: "Rava",
+            text: "If it was because he did not obey the ruling, we do not tear it up for him until he obeys. Rashi explains that he was told to go and pay, and did not do it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l07",
+                vilnaLine: 10,
+                note: "Until he obeys"
+              }
+            ]
+          },
+          {
+            id: "s01-step-06",
+            type: "rejection",
+            label: "\"I will obey\" is enough",
+            speaker: "Gemara",
+            text: "It is not so. Once he said \"I will obey\", we tear it up for him. Rashi explains: at once, for perhaps he has no money now. But about coming to court, as long as he does not come it is contempt.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l07",
+                vilnaLine: 11,
+                note: "Once he said \"I will obey\""
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [
+          "Background from the previous amud (112b): Ravina said that the court gives a man a date through a woman or through neighbors, and that this was said only when he is not in town."
+        ],
+        misconceptions: [
+          {
+            misconception: "If a man lives near and passes the court's door, a message left with his neighbors is surely good enough.",
+            correction: "The amud says the opposite: if he passes the door of the court, the neighbors may think that the court found him and told him."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "113a",
+            sugyaId: "bavakamma-113a-s02",
+            reason: "It continues with the dates the court sets before it writes the writ."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "place",
+            item: "A man walking home past the door of the court, while his neighbors assume that the court has already spoken to him"
+          },
+          {
+            type: "contrast",
+            item: "A man saying \"I will obey\" as the writ is torn up, beside a man who says \"I am coming\" and whose writ is kept"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "Why is the summons not relied on when the man is in town?",
+            answer: "Perhaps the messengers did not tell him, because they say that the court's agent found him and told him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l01",
+                vilnaLine: 2,
+                note: "The court's agent found him"
+              }
+            ]
+          },
+          {
+            question: "A writ was written against a man because he did not obey the ruling. When is it torn up, according to Rava and according to the Gemara?",
+            answer: "According to Rava, when he obeys. According to the Gemara, once he says \"I will obey\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l07",
+                vilnaLine: 10,
+                note: "Until he obeys"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l07",
+                vilnaLine: 11,
+                note: "Once he said \"I will obey\""
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "court-summons",
+          "writ-of-ostracism",
+          "messengers",
+          "obeying-the-court",
+          "rava"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-113a-s02",
+        canonicalRef: "Bava Kamma 113a",
+        daf: "113a",
+        sugyaNumber: 2,
+        lineRange: {
+          startLineId: "bavakamma-113a-l12",
+          endLineId: "bavakamma-113a-l25",
+          startVilnaLine: 12,
+          endVilnaLine: 27
+        },
+        display: {
+          title: "Setting court dates: Monday, Thursday and Monday",
+          whats: "Rav Chisda says that the court sets a date for Monday, Thursday and Monday, and writes the writ on the next day. Rav Asi visits Rav Kahana and sees that a woman was summoned in the evening and a writ was written against her in the morning. He asks whether Rav Kahana does not agree with Rav Chisda. Rav Kahana answers that the three dates are for a man, who may be held back and not be in town, but a woman who is in town and does not come is rebellious. Rav Yehuda lists times when no date is given: in Nisan, in Tishrei, on the eve of a Festival and on the eve of Shabbat. Rav Nachman adds that no date is given to those who come for the kallah (Rashi: to hear the lecture) or for the Festival gathering while it is on. The Gemara adds that now, when there are deceivers, we are concerned.",
+          hint: "How many chances does a person get to come to court before a writ is written, and does everyone get the same number?"
+        },
+        learning: {
+          learnerQuestion: "How does the court choose the dates on which it calls a person to come?",
+          coreTension: "The court wants the person to come, but he may be held back, busy with the work of Shabbat, or taking part in a gathering for learning.",
+          coreMove: "Each Sage names a limit: three dates before a writ, times when no date is given, and people who are not called while they are gathered to learn.",
+          resolution: "Rav Chisda's three dates stand for a man, and Rav Kahana explains why the woman was treated differently. In Nisan or Tishrei a date may be set for after the month, but on the eve of Shabbat no date is set even for after it. About those who come to learn, the Gemara says that now that there are deceivers, we are concerned.",
+          ahaMoment: "The eve of Shabbat is stricter than Nisan and Tishrei. During those months a date can be set for later, but on the eve of Shabbat it cannot.",
+          learningBlocker: "Rav Yehuda's list mixes two questions: for which days a date is given, and on which days a later date may be set.",
+          memoryAnchor: "Monday, Thursday, Monday, and the writ on the next day.",
+          takeaway: {
+            type: "legal_principle",
+            text: "For a man, the court sets three dates, Monday, Thursday and Monday, before it writes a writ. Rav Kahana explains that a man may be held back and not be in town."
+          }
+        },
+        lines: [
+          { id: "bavakamma-113a-l12", kind: "gemara", he: "אָמַר רַב חִסְדָּא: קוֹבְעִים זְמַן שֵׁנִי וַחֲמִישִׁי\nוְשֵׁנִי – זִמְנָא וְזִמְנָא בָּתַר זִמְנָא, וּלְמָחָר כָּתְבִינַן.",
+            vilna_line: 12, en: "<b>Rav Ḥisda said:</b> The court <b>sets a date</b> for an individual to appear in court on the upcoming <b>Monday. And</b> if he does not appear, they set a date for that <b>Thursday, and</b> if he does not appear, they set a date for the following <b>Monday,</b> so that he has a second <b>date and</b> then a third <b>date after</b> the first <b>date. And</b> if he does not appear in court by the third date, then <b>on the next day we write</b> a document of ostracism.", en_lit: "Rav Ḥisda said: sets a date Monday. And Thursday, and Monday, date and date after date. And on the next day we write",
+            sefaria_ref: "Bava_Kamma.113a.5", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l14", kind: "gemara", he: "רַב אַסִּי אִיקְּלַע בֵּי רַב כָּהֲנָא. חֲזָא הָהִיא\nאִיתְּתָא דְּאַזְמְנַהּ לְדִינָא בְּפַנְיָא, וּבְצַפְרָא כְּתֻיב\nעֲלַהּ פְּתִיחָא. אֲמַר לֵיהּ, לָא סָבַר לַהּ מָר לְהָא דְּאָמַר\nרַב חִסְדָּא: קוֹבְעִין זְמַן שֵׁנִי וַחֲמִישִׁי וְשֵׁנִי?",
+            vilna_line: 14, en: "The Gemara relates that <b>Rav Asi happened</b> to come to <b>the house of Rav Kahana. He saw</b> that there was <b>a certain woman whom</b> Rav Kahana had <b>summoned to</b> appear in <b>court in the evening,</b> but she did not appear, <b>and in the morning</b> Rav Kahana <b>wrote a document of ostracism concerning her.</b> Rav Asi said <b>to him:</b> Does <b>the Master not hold</b> in accordance with <b>that which Rav Ḥisda says,</b> that the court <b>sets a date</b> for the coming <b>Monday, and</b> then <b>Thursday, and</b> then the following <b>Monday</b> before it issues a document of ostracism?", en_lit: "Rav Asi happened the house of Rav Kahana. He saw a certain woman whom summoned to court in the evening, and in the morning wrote a document of ostracism concerning her. to him: the Master not hold that which Rav Ḥisda says, sets a date Monday, and Thursday, and Monday",
+            sefaria_ref: "Bava_Kamma.113a.6", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l17", kind: "gemara", he: "אֲמַר לֵיהּ:\nהָנֵי מִילֵּי גַּבְרָא, דַּאֲנִיס וְלֵיתֵיהּ בְּמָתָא; אֲבָל\nאִיתְּתָא, כֵּיוָן דְּאִיתַהּ בְּמָתָא וְלָא אָתְיָא – מוֹרֶדֶת\nהִיא.",
+            vilna_line: 17, en: "Rav Kahana <b>said to him: That matter</b> applies only with regard to <b>a man, as he is a victim of circumstance and is not</b> always <b>in the city</b> due to his vocational activities. <b>But</b> in the case of <b>a woman, since she is</b> always <b>in the city,</b> when <b>she does not come</b> to court the first time <b>she is</b> immediately considered <b>rebellious,</b> and the court may issue a document of ostracism right away.", en_lit: "said to him: That matter a man, as he is a victim of circumstance and is not in the city But a woman, since she is in the city, she does not come she is rebellious,",
+            sefaria_ref: "Bava_Kamma.113a.7", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l20", kind: "gemara", he: "אָמַר רַב יְהוּדָה: לָא (יָהֲבִינָא) [יָהֲבִינַן] זִמְנָא\nלָא בְּיוֹמֵי נִיסָן וְלָא בְּיוֹמֵי תִּשְׁרֵי, לָא בְּמַעֲלֵי\nיוֹמָא טָבָא וְלָא בְּמַעֲלֵי שַׁבְּתָא. אֲבָל מִנִּיסָן\nלְבָתַר יוֹמֵי נִיסָן, וּבְיוֹמֵי תִּשְׁרֵי לְבָתַר תִּשְׁרֵי –\nקָבְעִינַן. מִמַּעֲלֵי שַׁבְּתָא לְבָתַר מַעֲלֵי שַׁבְּתָא –\nלָא קָבְעִינַן. מַאי טַעְמָא? בַּעֲבִידְתֵּיהּ דְּשַׁבְּתָא טְרִיד.",
+            vilna_line: 20, en: "Continuing the discussion of court dates, <b>Rav Yehuda says:</b> The court <b>does not set a date for</b> legal proceedings <b>during the days of Nisan, nor during the days of Tishrei,</b> and also <b>not on the eve of a Festival nor the eve of Shabbat</b> because these are busy times. <b>But during Nisan we may set</b> a court date to take place <b>after Nisan, and</b> likewise, <b>during Tishrei</b> we may set a court date to take place <b>after Tishrei.</b> By contrast, <b>on the eve of Shabbat we do not</b> set a court date to take place <b>after the eve of Shabbat. What is the reason</b> for this? It is because <b>one is preoccupied with his work</b> in preparation <b>for Shabbat</b> and it is possible that he will forget about the court summons.", en_lit: "Rav Yehuda says: does not set a date for during the days of Nisan, nor during the days of Tishrei, not on the eve of a Festival nor the eve of Shabbat But during Nisan we may set after Nisan, and during Tishrei after Tishrei. on the eve of Shabbat we do not after the eve of Shabbat. What is the reason one is preoccupied with his work for Shabbat",
+            sefaria_ref: "Bava_Kamma.113a.8", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l25", kind: "gemara", he: "אָמַר רַב נַחְמָן: לָא יָהֲבִינַן\nזִמְנָא לָא לִבְנֵי כַלָּה בְּכַלָּה, וְלָא לִבְנֵי רִיגְלָא בְּרִיגְלָא. כִּי הֲווֹ אָתוּ לְקַמֵּיהּ דְּרַב\nנַחְמָן, אֲמַר לְהוּ: וְכִי לְדִידְכוּ כִּנּוּפַיְיכוּ?! וְהָאִידָּנָא דְּאִיכָּא רַמָּאֵי – חָיְישִׁינַן.",
+            vilna_line: 25, en: "<b>Rav Naḥman says: We do not set</b> a court <b>date for participants in the <i>kalla</i>,</b> the gatherings for Torah study during Elul and Adar, <b>during</b> the months of the <b><i>kalla</i>, nor for participants in</b> the public discourses prior to <b>the Festival during the</b> period leading up to <b>the Festival.</b> The Gemara relates: <b>When</b> people <b>would come before Rav Naḥman</b> during the <i>kalla</i> period in order to make legal claims against others, <b>he would say to them: Did I gather you</b> here <b>for your</b> own needs? No, I gathered you to participate in Torah study. The Gemara adds: <b>But now that there are scoundrels,</b> who do not come to study Torah but rather to avoid trial, <b>we are concerned</b> that they will continue to evade prosecution, and therefore we summon them to court even during these time periods.", en_lit: "Rav Naḥman says: We do not set date for participants in the kalla, during kalla, nor for participants in the Festival during the the Festival. When would come before Rav Naḥman he would say to them: Did I gather you for your But now that there are scoundrels, we are concerned",
+            sefaria_ref: "Bava_Kamma.113a.9", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s02-step-01",
+            type: "ruling",
+            label: "Three dates",
+            speaker: "Rav Chisda",
+            text: "We set a date for Monday, Thursday and Monday: a date, and a date after a date, and on the next day we write. Rashi explains that all that day the court waits in case he comes.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l12",
+                vilnaLine: 12,
+                note: "Monday and Thursday"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l12",
+                vilnaLine: 13,
+                note: "On the next day we write"
+              }
+            ]
+          },
+          {
+            id: "s02-step-02",
+            type: "case",
+            label: "A writ after one night",
+            speaker: "Gemara",
+            text: "Rav Asi came to the house of Rav Kahana. He saw a woman who was summoned to court in the evening, and in the morning a writ was written against her.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l14",
+                vilnaLine: 14,
+                note: "Rav Asi visits Rav Kahana"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l14",
+                vilnaLine: 15,
+                note: "Evening and morning"
+              }
+            ]
+          },
+          {
+            id: "s02-step-03",
+            type: "question",
+            label: "What about Rav Chisda's rule?",
+            speaker: "Rav Asi",
+            text: "Does the Master not agree with what Rav Chisda said, that we set a date for Monday, Thursday and Monday?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l14",
+                vilnaLine: 16,
+                note: "Does the Master not agree?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l14",
+                vilnaLine: 17,
+                note: "Monday, Thursday and Monday"
+              }
+            ]
+          },
+          {
+            id: "s02-step-04",
+            type: "distinction",
+            label: "A man and a woman",
+            speaker: "Rav Kahana",
+            text: "That is for a man, who is held back and is not in town. But a woman, since she is in town and did not come, is rebellious.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l17",
+                vilnaLine: 18,
+                note: "A man who is not in town"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l17",
+                vilnaLine: 19,
+                note: "A woman who is in town"
+              }
+            ]
+          },
+          {
+            id: "s02-step-05",
+            type: "ruling",
+            label: "Times when no date is given",
+            speaker: "Rav Yehuda",
+            text: "We do not give a date in the days of Nisan or in the days of Tishrei, on the eve of a Festival or on the eve of Shabbat. Rashi explains that Nisan and Tishrei are the times of the grain harvest and the grape harvest.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l20",
+                vilnaLine: 21,
+                note: "Nisan and Tishrei"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l20",
+                vilnaLine: 22,
+                note: "Eve of a Festival and of Shabbat"
+              }
+            ]
+          },
+          {
+            id: "s02-step-06",
+            type: "qualification",
+            label: "Setting a later date",
+            speaker: "Rav Yehuda; Gemara",
+            text: "But in Nisan we set a date for after Nisan, and in Tishrei for after Tishrei. On the eve of Shabbat we do not set a date for after the eve of Shabbat. The Gemara gives the reason: he is busy with the work of Shabbat.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l20",
+                vilnaLine: 23,
+                note: "After Nisan, after Tishrei"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l20",
+                vilnaLine: 24,
+                note: "After the eve of Shabbat"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l20",
+                vilnaLine: 25,
+                note: "Busy with the work of Shabbat"
+              }
+            ]
+          },
+          {
+            id: "s02-step-07",
+            type: "ruling",
+            label: "Those who come to learn",
+            speaker: "Rav Nachman",
+            text: "We do not give a date to those who come for the kallah during the kallah, or to those who come for the Festival gathering during that gathering. Rashi explains that they come to hear the lecture, or to hear the laws of the Festival during the thirty days before it, and that a man called to court would hold back and not come to the kallah.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l25",
+                vilnaLine: 26,
+                note: "The kallah and the Festival gathering"
+              }
+            ]
+          },
+          {
+            id: "s02-step-08",
+            type: "narrative",
+            label: "\"Did I gather you for yourselves?\"",
+            speaker: "Rav Nachman",
+            text: "When they came before him, he said to them, \"Did I gather you for yourselves?\" Rashi explains that claimants came on the day of the kallah to summon the other side to court, and he asked whether he had gathered them for the sake of their lawsuits.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l25",
+                vilnaLine: 27,
+                note: "Did I gather you for yourselves?"
+              }
+            ]
+          },
+          {
+            id: "s02-step-09",
+            type: "qualification",
+            label: "Now that there are deceivers",
+            speaker: "Gemara",
+            text: "And now that there are deceivers, we are concerned.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l25",
+                vilnaLine: 27,
+                note: "Now that there are deceivers"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "In Nisan and Tishrei the court cannot set any date at all.",
+            correction: "Rav Yehuda says that in Nisan we set a date for after Nisan, and in Tishrei for after Tishrei."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "113a",
+            sugyaId: "bavakamma-113a-s01",
+            reason: "It tells when a writ that was written is torn up."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "sequence",
+            item: "A calendar with Monday, Thursday and Monday marked as court dates, and the writ written on the next day"
+          },
+          {
+            type: "contrast",
+            item: "Nisan, when a date can be set for after the month, beside the eve of Shabbat, when a later date cannot be set"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "Why did Rav Kahana not wait for three dates in the case of the woman?",
+            answer: "She was in town and did not come, so she was rebellious. The three dates are for a man, who is held back and is not in town.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l17",
+                vilnaLine: 18,
+                note: "A man who is not in town"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l17",
+                vilnaLine: 19,
+                note: "A woman who is in town"
+              }
+            ]
+          },
+          {
+            question: "On which day may the court not set a date even for a later time, and why?",
+            answer: "On the eve of Shabbat, because the person is busy with the work of Shabbat.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l20",
+                vilnaLine: 24,
+                note: "After the eve of Shabbat"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l20",
+                vilnaLine: 25,
+                note: "Busy with the work of Shabbat"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "court-dates",
+          "monday-and-thursday",
+          "writ-of-ostracism",
+          "nisan-and-tishrei",
+          "eve-of-shabbat",
+          "kallah"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-113a-s03",
+        canonicalRef: "Bava Kamma 113a",
+        daf: "113a",
+        sugyaNumber: 3,
+        lineRange: {
+          startLineId: "bavakamma-113a-l27",
+          endLineId: "bavakamma-113a-l30",
+          startVilnaLine: 27,
+          endVilnaLine: 31
+        },
+        display: {
+          title: "Giving it back for their father's honor: a cow, a donkey, a bed, a table",
+          whats: "The Gemara quotes the words \"if it was something that has a guarantee, he is liable to pay\". Rabbi taught his son Rabbi Shimon that this does not mean something that has an actual guarantee. Even for a cow that one plows with, or a donkey that one drives from behind, the children must return it because of the honor of their father. Rav Kahana asks Rav about a bed that one lies on and a table that one eats at. Rav answers with a verse: \"Give to a wise man, and he will become wiser still\". Rashi explains the answer: as with a cow and a donkey, so with a bed and a table.",
+          hint: "If things that everyone sees must be returned for the father's honor, what about things that stay inside the house?"
+        },
+        learning: {
+          learnerQuestion: "Which things must the children return because of the honor of their father?",
+          coreTension: "Rashi explains the doubt about a bed and a table: they are not seen by everyone like a cow and a donkey, for they stand inside the house, but people go in and out and see them.",
+          coreMove: "Rabbi widens the words \"something that has a guarantee\" to a cow and a donkey, and gives the reason: the honor of their father. Rav answers the question about a bed and a table with a verse.",
+          resolution: "The children must return even a cow and a donkey. Rav answers Rav Kahana with a verse, and Rashi explains that a bed and a table are the same as a cow and a donkey.",
+          ahaMoment: "Rav does not say \"yes\" or \"no\". He answers with a verse about a wise man who becomes wiser.",
+          learningBlocker: "Rabbi's words \"not something that has an actual guarantee\" do not leave that case out. He means that the rule is wider and takes in even a cow and a donkey.",
+          memoryAnchor: "\"Give to a wise man, and he will become wiser still.\"",
+          takeaway: {
+            type: "legal_principle",
+            text: "Rabbi taught that the children must return even a cow that one plows with and a donkey that one drives, because of the honor of their father."
+          }
+        },
+        lines: [
+          { id: "bavakamma-113a-l27", kind: "gemara", he: "אִם\nהָיָה דְבַר שֶׁיֵּשׁ בּוֹ אַחְרָיוּת – חַיָּיב לְשַׁלֵּם. מַתְנֵי לֵיהּ רַבִּי לְרַבִּי שִׁמְעוֹן בְּרֵיהּ: לֹא\nדָּבָר שֶׁיֵּשׁ בּוֹ אַחְרָיוּת מַמָּשׁ, אֶלָּא אֲפִילּוּ פָּרָה וְחוֹרֵשׁ בָּהּ, חֲמוֹר וּמְחַמֵּר אַחֲרָיו –\nחַיָּיבִין לְהַחֲזִיר, מִפְּנֵי כְּבוֹד אֲבִיהֶן.",
+            vilna_line: 27, en: "§ The mishna teaches, with regard to one who left a stolen item to his children, <b>if</b> the item <b>was something that may serve</b> as a legal <b>guarantee</b> of a loan, the heirs <b>are obligated to pay</b> the owner. The Gemara states that <b>Rabbi</b> Yehuda HaNasi would <b>teach</b> this mishna to <b>Rabbi Shimon, his son,</b> and explain that it does <b>not</b> refer only to <b>something that can actually</b> serve as <b>a guarantee</b> for a loan, i.e., land. <b>Rather,</b> it refers <b>even</b> to <b>a cow</b> that <b>he plows with,</b> or <b>a donkey</b> that <b>he drives</b> by directing it from <b>behind,</b> which the heirs <b>are obligated to return because of the honor of their father,</b> so that people will not continually point out that the inheritance was stolen and thereby disgrace their deceased parent.", en_lit: "if was something that may serve guarantee are obligated to pay Rabbi teach Rabbi Shimon, his son, not something that can actually a guarantee Rather, even a cow he plows with, a donkey he drives behind, are obligated to return because of the honor of their father,",
+            sefaria_ref: "Bava_Kamma.113a.10", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l30", kind: "gemara", he: "בָּעֵי מִינֵּיהּ רַב כָּהֲנָא מֵרַב: מִטָּה וּמֵיסֵב עָלֶיהָ,\nשׁוּלְחָן וְאוֹכֵל עָלָיו, מַהוּ? אָמַר לוֹ: ״תֵּן לְחָכָם וְיֶחְכַּם עוֹד״.",
+            vilna_line: 30, en: "<b>Rav Kahana raises a dilemma before Rav:</b> If the robber left his heirs a stolen item that is used in relative privacy, such as <b>a bed that he lies on</b> or <b>a table upon which he eats,</b> rather than something as conspicuous as a large animal, <b>what is</b> the <i>halakha</i>? Are the heirs obligated to return it to its owner? Rav <b>said to him: “Give to a wise man, and he will be yet wiser”</b> (Proverbs 9:9), meaning that from the fact that the heirs must return a cow and a donkey, one can infer that they must also return a bed and a table.", en_lit: "Rav Kahana raises a dilemma before Rav: a bed that he lies on a table upon which he eats, what is said to him: “Give to a wise man, and he will be yet wiser”",
+            sefaria_ref: "Bava_Kamma.113a.11", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s03-step-01",
+            type: "quotation",
+            label: "Something with a guarantee",
+            speaker: "Gemara, quoting the Mishnah",
+            text: "If it was something that has a guarantee, he is liable to pay.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l27",
+                vilnaLine: 28,
+                note: "Something that has a guarantee"
+              }
+            ]
+          },
+          {
+            id: "s03-step-02",
+            type: "interpretation",
+            label: "Even a cow and a donkey",
+            speaker: "Rabbi, to his son Rabbi Shimon",
+            text: "It does not mean something that has an actual guarantee. Rather, even a cow that one plows with, or a donkey that one drives from behind, the children must return because of the honor of their father.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l27",
+                vilnaLine: 29,
+                note: "A cow and a donkey"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l27",
+                vilnaLine: 30,
+                note: "The honor of their father"
+              }
+            ]
+          },
+          {
+            id: "s03-step-03",
+            type: "question",
+            label: "A bed and a table",
+            speaker: "Rav Kahana, to Rav",
+            text: "What is the law for a bed that one lies on, or a table that one eats at? Rashi explains the two sides: they stand inside the house and are not seen by everyone like a cow and a donkey, so there is no disgrace to their father; or perhaps, since people go in and out of the house and see them, there is disgrace.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l30",
+                vilnaLine: 30,
+                note: "A bed that one lies on"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l30",
+                vilnaLine: 31,
+                note: "A table that one eats at"
+              }
+            ]
+          },
+          {
+            id: "s03-step-04",
+            type: "answer",
+            label: "\"Give to a wise man\"",
+            speaker: "Rav",
+            text: "\"Give to a wise man, and he will become wiser still\". Rashi explains: as with a cow and a donkey, so with a bed and a table.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l30",
+                vilnaLine: 31,
+                note: "Give to a wise man"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "A bed and a table need not be returned, since they are inside the house.",
+            correction: "That is one side of the question as Rashi explains it. Rashi explains Rav's answer to mean that a bed and a table are like a cow and a donkey."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "A cow plowing and a donkey being driven, beside a bed and a table inside the house"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "What reason does Rabbi give for returning even a cow or a donkey?",
+            answer: "The honor of their father.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l27",
+                vilnaLine: 30,
+                note: "The honor of their father"
+              }
+            ]
+          },
+          {
+            question: "How does Rashi explain Rav's answer about a bed and a table?",
+            answer: "They are like a cow and a donkey, so they too must be returned.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l30",
+                vilnaLine: 31,
+                note: "Give to a wise man"
+              }
+            ]
+          }
+        ],
+        finalRuling: "Rabbi taught that even a cow that one plows with, or a donkey that one drives from behind, the children must return because of the honor of their father.",
+        difficulty: "intro",
+        alternateAngles: [],
+        topicTags: [
+          "honor-of-a-father",
+          "returning-property",
+          "heirs",
+          "rabbi",
+          "rav-kahana"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-113a-s04",
+        canonicalRef: "Bava Kamma 113a",
+        daf: "113a",
+        sugyaNumber: 4,
+        lineRange: {
+          startLineId: "bavakamma-113a-l31",
+          endLineId: "bavakamma-113a-l45",
+          startVilnaLine: 31,
+          endVilnaLine: 46
+        },
+        display: {
+          title: "Money from customs collectors, and the law of the kingdom",
+          whats: "The Mishnah teaches that one may not change money from the box of customs collectors or from the purse of tax collectors, and may not take charity from them; but one may take it from the collector's house or from the market. A baraita adds that one may give the collector a dinar and receive the change. The Gemara asks: did Shmuel not say that the law of the kingdom is the law? Two answers are given: the collector has no fixed limit, or he acts on his own. Some teach this question and its answers about a Mishnah that forbids wearing kilayim (a forbidden mix of wool and linen) in order to evade customs; in a baraita, Rabbi Akiva permits evading customs. Others teach them about a rule that permits vowing to customs collectors that goods are terumah (the priests' share of the crop) or belong to the king's house when they do not.",
+          hint: "If the law of the kingdom is the law, why is the customs collector's money treated as something one may not use?"
+        },
+        learning: {
+          learnerQuestion: "How do the rules about customs collectors fit with Shmuel's words that the law of the kingdom is the law?",
+          coreTension: "Shmuel says that the law of the kingdom is the law. Yet the Mishnah forbids changing money from the collector's box, Rabbi Akiva permits evading customs, and another teaching permits a false vow to a collector.",
+          coreMove: "The Gemara keeps Shmuel's rule and limits the kind of collector: one who has no fixed limit, or one who acts on his own.",
+          resolution: "In each of the three versions the same two answers are given: a collector who has no fixed limit, or a collector who acts on his own. The Gemara does not choose between the two answers in these lines, and right after them Rav Ashi gives another one: a non-Jewish collector.",
+          ahaMoment: "The first answer to the question from Shmuel's rule is given in the name of Shmuel himself.",
+          learningBlocker: "It is easy to lose track of the three versions. The question and the two answers are the same each time; what changes is the teaching they are attached to: changing money, evading customs, or vowing.",
+          memoryAnchor: "No fixed limit, or acting on his own.",
+          takeaway: {
+            type: "legal_principle",
+            text: "The Gemara explains these teachings about a customs collector who has no fixed limit, or one who acts on his own, and so they do not contradict Shmuel's words that the law of the kingdom is the law."
+          }
+        },
+        lines: [
+          { id: "bavakamma-113a-l31", kind: "mishna", he: "מַתְנִי׳ אֵין פּוֹרְטִין\nלֹא מִתֵּיבַת הַמּוֹכְסִין, וְלֹא מִכִּיס שֶׁל גַּבָּאִין, וְאֵין נוֹטְלִין מֵהֶם צְדָקָה. אֲבָל נוֹטֵל\nהוּא מִתּוֹךְ בֵּיתוֹ אוֹ מִן הַשּׁוּק.",
+            vilna_line: 31, en: "<strong>MISHNA:</strong> <b>One may not exchange</b> larger coins for smaller ones <b>from the trunk of customs collectors nor from the purse of tax collectors, and one may not take charity from them,</b> as they are assumed to have obtained their funds illegally. <b>But one may take</b> money <b>from</b> the collector’s <b>house or from</b> money he has with him in <b>the market</b> that he did not take from his collection trunk or purse.", en_lit: "MISHNA: One may not exchange from the trunk of customs collectors nor from the purse of tax collectors, and one may not take charity from them, But one may take from house or from the market",
+            sefaria_ref: "Bava_Kamma.113a.12", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l33", kind: "gemara", he: "גְּמָ׳ תָּנָא: אֲבָל נוֹתֵן לוֹ דִּינָר, וְנוֹתֵן לוֹ אֶת\nהַשְּׁאָר.",
+            vilna_line: 33, en: "<strong>GEMARA:</strong> It was <b>taught</b> in a <i>baraita</i> with regard to the prohibition against exchanging money from the trunk of a customs collector: <b>But one may give</b> the customs collector <b>a dinar</b> as payment for a debt that amounts to less than a dinar, <b>and</b> when the collector <b>gives him change,</b> he may accept it.", en_lit: "GEMARA: taught But one may give a dinar and gives him change,",
+            sefaria_ref: "Bava_Kamma.113a.13", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l34a", kind: "gemara", he: "וּמוֹכְסִין. וְהָאָמַר שְׁמוּאֵל: דִּינָא דְמַלְכוּתָא דִּינָא!",
+            vilna_line: 34, en: "It was taught in the mishna that one may not exchange money from the trunks of <b>customs collectors,</b> which are assumed to include stolen funds. The Gemara questions this ruling: <b>But doesn’t Shmuel say</b> that <b>the law of the kingdom is the law,</b> i.e., <i>halakha</i> requires Jews to obey the laws of the state in which they live. Accordingly, the customs are collected legally and it should be permitted to make use of the funds.", en_lit: "customs collectors, But doesn’t Shmuel say the law of the kingdom is the law,",
+            sefaria_ref: "Bava_Kamma.113a.14", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l34b", kind: "gemara", he: "אָמַר רַבִּי חֲנִינָא בַּר\nכָּהֲנָא אָמַר שְׁמוּאֵל: בְּמוֹכֵס שֶׁאֵין לוֹ קִצְבָה. דְּבֵי רַבִּי יַנַּאי אָמְרִי: בְּמוֹכֵס\nהָעוֹמֵד מֵאֵלָיו.",
+            vilna_line: 34, en: "The Gemara answers: <b>Rabbi Ḥanina bar Kahana said</b> that <b>Shmuel says:</b> The mishna is discussing <b>a customs collector who does not have a limitation</b> placed by the governor on the amount he may collect, and he collects as he pleases. Alternatively, the Sages of <b>the school of Rabbi Yannai said:</b> The mishna is discussing <b>a customs collector who stands on his own,</b> i.e., he was not appointed by the government but, on his own, he forces people to give him money.", en_lit: "Rabbi Ḥanina bar Kahana said Shmuel says: a customs collector who does not have a limitation the school of Rabbi Yannai said: a customs collector who stands on his own,",
+            sefaria_ref: "Bava_Kamma.113a.15", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l36", kind: "gemara", he: "אִיכָּא דְּמַתְנֵי לַהּ אַהָא: לֹא יִלְבַּשׁ אָדָם כִּלְאַיִם אֲפִילּוּ עַל גַּבֵּי\nעֲשָׂרָה בְּגָדִים, לְהַבְרִיחַ בּוֹ אֶת הַמֶּכֶס. מַתְנִיתִין דְּלָא כְּרַבִּי עֲקִיבָא. דְּתַנְיָא: אָסוּר לְהַבְרִיחַ\nאֶת הַמֶּכֶס. רַבִּי שִׁמְעוֹן אוֹמֵר מִשּׁוּם רַבִּי עֲקִיבָא: מוּתָּר לְהַבְרִיחַ אֶת הַמֶּכֶס.",
+            vilna_line: 36, en: "The Gemara notes: <b>There are</b> those <b>who teach</b> the statements of Rabbi Ḥanina bar Kahana and the Sages of the school of Rabbi Yannai <b>with regard to this</b> following mishna (<i>Kilayim</i> 9:2) and its attendant discussion. The customs collectors would not levy a duty for the garments one was wearing. In light of this, the mishna teaches: <b>A person may not wear</b> a garment made of <b>diverse kinds,</b> i.e., a combination of wool and linen, <b>even</b> if he wears it <b>on top of ten garments,</b> in order <b>to avoid</b> paying <b>customs.</b> It was noted that this <b>mishna is not in accordance with</b> the opinion of <b>Rabbi Akiva, as it is taught</b> in a <i>baraita</i>: <b>It is prohibited to avoid</b> paying <b>customs</b> by wearing a garment of diverse kinds. <b>Rabbi Shimon says in the name of Rabbi Akiva: It is permitted to avoid</b> paying <b>customs</b> in this manner.", en_lit: "There are who teach with regard to this A person may not wear diverse kinds, even on top of ten garments, to avoid customs. mishna is not in accordance with Rabbi Akiva, as it is taught It is prohibited to avoid customs Rabbi Shimon says in the name of Rabbi Akiva: It is permitted to avoid customs",
+            sefaria_ref: "Bava_Kamma.113a.16", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l38", kind: "gemara", he: "בִּשְׁלָמָא לְעִנְיַן\nכִּלְאַיִם, בְּהָא קָמִיפַּלְגִי – דְּמָר סָבַר: דָּבָר שֶׁאֵין מִתְכַּוֵּין מוּתָּר, וּמָר סָבַר: דָּבָר\nשֶׁאֵין מִתְכַּוֵּין אָסוּר. אֶלָּא לְהַבְרִיחַ בּוֹ אֶת הַמֶּכֶס – מִי שְׁרֵי? וְהָאָמַר שְׁמוּאֵל: דִּינָא\nדְמַלְכוּתָא דִּינָא!",
+            vilna_line: 38, en: "The Gemara comments: <b>Granted, with regard to</b> the prohibition of <b>diverse kinds, they disagree about this:</b> One <b>Sage,</b> i.e., Rabbi Akiva, <b>holds</b> that <b>an unintentional act is permitted.</b> In this case, the prohibition is to benefit from wearing the garment, and that is not his intent, as his intention is merely to avoid paying the customs duties. Therefore, it is permitted. <b>And</b> one <b>Sage,</b> i.e., the first <i>tanna</i> in the <i>baraita</i>, <b>holds</b> that <b>an unintentional act is prohibited. But is</b> it ever <b>permitted to avoid customs? Doesn’t Shmuel say: The law of the kingdom is the law?</b>", en_lit: "Granted, with regard to diverse kinds, they disagree about this: Sage, holds an unintentional act is permitted. And Sage, holds an unintentional act is prohibited. But is permitted to avoid customs? Doesn’t Shmuel say: The law of the kingdom is the law?",
+            sefaria_ref: "Bava_Kamma.113a.17", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l41", kind: "gemara", he: "אָמַר רַבִּי חֲנִינָא בַּר כָּהֲנָא אָמַר שְׁמוּאֵל: בְּמוֹכֵס שֶׁאֵין לוֹ קִצְבָה. דְּבֵי\nרַבִּי יַנַּאי אָמְרִי: בְּמוֹכֵס הָעוֹמֵד מֵאֵלָיו.",
+            vilna_line: 41, en: "In answer to this question, <b>Rabbi Ḥanina bar Kahana said</b> that <b>Shmuel says:</b> The dispute in the <i>baraita</i> is <b>with regard to a customs collector who does not have a limitation</b> placed on the amount he may collect. Alternatively, Sages of <b>the school of Rabbi Yannai said:</b> The dispute is <b>with regard to a customs collector who stands on his own,</b> i.e., who is self-appointed.", en_lit: "Rabbi Ḥanina bar Kahana said Shmuel says: with regard to a customs collector who does not have a limitation the school of Rabbi Yannai said: with regard to a customs collector who stands on his own,",
+            sefaria_ref: "Bava_Kamma.113a.18", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l42", kind: "gemara", he: "וְאִיכָּא דְּמַתְנֵי אַהָא: נוֹדְרִין לֶהָרָגִין\nוְלֶחָרָמִין וְלַמּוֹכְסִין – שֶׁהִיא שֶׁל תְּרוּמָה, שֶׁהִיא שֶׁל בֵּית מֶלֶךְ; אַף עַל פִּי שֶׁאֵינָהּ\nשֶׁל תְּרוּמָה, אַף עַל פִּי שֶׁאֵינָהּ שֶׁל מֶלֶךְ: וְלַמּוֹכְסִין?! וְהָאָמַר שְׁמוּאֵל: דִּינָא דְמַלְכוּתָא\nדִּינָא!",
+            vilna_line: 42, en: "The Gemara notes: <b>And there are</b> those <b>who teach</b> the statements of Rabbi Ḥanina bar Kahana and the Sages of the school of Rabbi Yannai <b>with regard to this</b> mishna (<i>Nedarim</i> 27b): One <b>may vow before murderers, plunderers, and customs collectors</b> in order to reinforce the claim <b>that</b> a certain item that is being commandeered <b>is <i>teruma</i>,</b> or that <b>it belongs to the king’s house,</b> and thereby avoid its seizure, <b>despite</b> the fact <b>that it is not <i>teruma</i></b> or <b>that it does not belong to the king’s house.</b> It was asked: Can it be that it is permitted to pronounce such a vow <b>before customs collectors? But doesn’t Shmuel say: The law of the kingdom is the law?</b> It should therefore be prohibited to state such a vow before the customs collectors.", en_lit: "And there are who teach with regard to this may vow before murderers, plunderers, and customs collectors that is teruma, it belongs to the king’s house, despite that it is not teruma that it does not belong to the king’s house. before customs collectors? But doesn’t Shmuel say: The law of the kingdom is the law?",
+            sefaria_ref: "Bava_Kamma.113a.19", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l45", kind: "gemara", he: "אָמַר רַבִּי חֲנִינָא בַּר כָּהֲנָא אָמַר שְׁמוּאֵל: בְּמוֹכֵס שֶׁאֵין לוֹ קִצְבָה. דְּבֵי רַבִּי\nיַנַּאי אָמְרִי: בְּמוֹכֵס הָעוֹמֵד מֵאֵלָיו.",
+            vilna_line: 45, en: "<b>Rabbi Ḥanina bar Kahana said</b> that <b>Shmuel says:</b> The mishna in <i>Nedarim</i> issues its ruling <b>with regard to a customs collector who does not have a limitation</b> placed on the amount he may collect. Alternatively, the Sages of <b>the school of Rabbi Yannai say:</b> The mishna issues its ruling <b>with regard to a customs collector who stands on his own.</b>", en_lit: "Rabbi Ḥanina bar Kahana said Shmuel says: with regard to a customs collector who does not have a limitation the school of Rabbi Yannai say: with regard to a customs collector who stands on his own.",
+            sefaria_ref: "Bava_Kamma.113a.20", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s04-step-01",
+            type: "ruling",
+            label: "Do not change money from their box",
+            speaker: "Mishnah",
+            text: "One may not change money from the box of customs collectors or from the purse of tax collectors, and one may not take charity from them. Rashi explains that the money is stolen.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l31",
+                vilnaLine: 32,
+                note: "The box and the purse"
+              }
+            ]
+          },
+          {
+            id: "s04-step-02",
+            type: "qualification",
+            label: "From his house or the market",
+            speaker: "Mishnah",
+            text: "But one may take it from his house or from the market. Rashi explains: from the collector's own money at home, or from money he has in the market that does not come from the customs box.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l31",
+                vilnaLine: 33,
+                note: "From his house or the market"
+              }
+            ]
+          },
+          {
+            id: "s04-step-03",
+            type: "qualification",
+            label: "Giving a dinar and taking change",
+            speaker: "Baraita",
+            text: "But one may give him a dinar, and he gives him the rest. Rashi explains that the man owes customs worth half a dinar and has no small coins. He may take the change, since he is like one who rescues it from the collector's hand.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l33",
+                vilnaLine: 33,
+                note: "Give him a dinar"
+              }
+            ]
+          },
+          {
+            id: "s04-step-04",
+            type: "challenge",
+            label: "The law of the kingdom",
+            speaker: "Gemara",
+            text: "About customs collectors: did Shmuel not say that the law of the kingdom is the law? Rashi explains that a collector who received the customs from the king for a fixed yearly sum is not a robber.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l34a",
+                vilnaLine: 34,
+                note: "The law of the kingdom is the law"
+              }
+            ]
+          },
+          {
+            id: "s04-step-05",
+            type: "answer",
+            label: "No fixed limit",
+            speaker: "Rabbi Chanina bar Kahana, in the name of Shmuel",
+            text: "It is about a customs collector who has no fixed limit. Rashi explains that he takes as much as he wishes.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l34b",
+                vilnaLine: 35,
+                note: "A collector with no fixed limit"
+              }
+            ]
+          },
+          {
+            id: "s04-step-06",
+            type: "alternative",
+            label: "Acting on his own",
+            speaker: "The school of Rabbi Yannai",
+            text: "It is about a customs collector who acts on his own. Rashi explains: not from the king, even if he has a fixed limit.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l34b",
+                vilnaLine: 36,
+                note: "A collector who acts on his own"
+              }
+            ]
+          },
+          {
+            id: "s04-step-07",
+            type: "alternative",
+            label: "A second version: kilayim",
+            speaker: "Gemara",
+            text: "Some teach it about this: a person may not wear kilayim, even over ten garments, to evade customs with it. This Mishnah is not like Rabbi Akiva.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l36",
+                vilnaLine: 36,
+                note: "Some teach it about this"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l36",
+                vilnaLine: 37,
+                note: "To evade customs"
+              }
+            ]
+          },
+          {
+            id: "s04-step-08",
+            type: "dispute",
+            label: "Is it permitted to evade customs?",
+            speaker: "Baraita: first opinion; Rabbi Shimon, in the name of Rabbi Akiva",
+            text: "The first opinion says that it is forbidden to evade customs. Rabbi Shimon says in the name of Rabbi Akiva that it is permitted.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l36",
+                vilnaLine: 37,
+                note: "Forbidden to evade customs"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l36",
+                vilnaLine: 38,
+                note: "Rabbi Akiva permits"
+              }
+            ]
+          },
+          {
+            id: "s04-step-09",
+            type: "explanation",
+            label: "The kilayim side is understood",
+            speaker: "Gemara",
+            text: "As for kilayim, they disagree about this: one holds that an act done without intending it is permitted, and the other holds that it is forbidden. Rashi explains that the man does not intend the enjoyment of wearing the garment, but to evade customs with it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l38",
+                vilnaLine: 39,
+                note: "Without intending it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l38",
+                vilnaLine: 40,
+                note: "The other forbids it"
+              }
+            ]
+          },
+          {
+            id: "s04-step-10",
+            type: "challenge",
+            label: "But evading customs?",
+            speaker: "Gemara",
+            text: "But is it permitted to evade customs? Did Shmuel not say that the law of the kingdom is the law? Rashi explains that one would be robbing the Jewish collector, who received the customs lawfully from the king.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l38",
+                vilnaLine: 40,
+                note: "Is it permitted?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l38",
+                vilnaLine: 41,
+                note: "The law of the kingdom"
+              }
+            ]
+          },
+          {
+            id: "s04-step-11",
+            type: "answer",
+            label: "The same two answers",
+            speaker: "Rabbi Chanina bar Kahana, in the name of Shmuel; the school of Rabbi Yannai",
+            text: "It is about a customs collector who has no fixed limit; or, about a customs collector who acts on his own.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l41",
+                vilnaLine: 41,
+                note: "No fixed limit"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l41",
+                vilnaLine: 42,
+                note: "Acts on his own"
+              }
+            ]
+          },
+          {
+            id: "s04-step-12",
+            type: "alternative",
+            label: "A third version: vows",
+            speaker: "Gemara",
+            text: "And some teach it about this: one may vow to murderers, to robbers and to customs collectors that the goods are terumah or belong to the king's house, even though they are not terumah and not the king's.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l42",
+                vilnaLine: 42,
+                note: "Some teach it about this"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l42",
+                vilnaLine: 43,
+                note: "Terumah, or the king's house"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l42",
+                vilnaLine: 44,
+                note: "Even though it is not"
+              }
+            ]
+          },
+          {
+            id: "s04-step-13",
+            type: "challenge",
+            label: "Vowing to customs collectors",
+            speaker: "Gemara",
+            text: "To customs collectors? Did Shmuel not say that the law of the kingdom is the law?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l42",
+                vilnaLine: 44,
+                note: "And to customs collectors?"
+              }
+            ]
+          },
+          {
+            id: "s04-step-14",
+            type: "answer",
+            label: "The same two answers again",
+            speaker: "Rabbi Chanina bar Kahana, in the name of Shmuel; the school of Rabbi Yannai",
+            text: "It is about a customs collector who has no fixed limit; or, about a customs collector who acts on his own.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l45",
+                vilnaLine: 45,
+                note: "No fixed limit"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l45",
+                vilnaLine: 46,
+                note: "Acts on his own"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "The Mishnah forbids taking any money at all from a customs collector.",
+            correction: "The Mishnah permits taking from his house or from the market, and a baraita permits giving him a dinar and receiving the change."
+          },
+          {
+            misconception: "Shmuel's rule that the law of the kingdom is the law is rejected here.",
+            correction: "The Gemara keeps the rule and explains that the teachings are about a collector who has no fixed limit or who acts on his own."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "113a",
+            sugyaId: "bavakamma-113a-s05",
+            reason: "Rav Ashi says that it is about a non-Jewish customs collector."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "The collector's customs box, from which one may not change money, beside his house and the market, from which one may take"
+          },
+          {
+            type: "contrast",
+            item: "A collector with a fixed limit from the king, beside one who takes as much as he wishes"
+          },
+          {
+            type: "scene",
+            item: "A man wearing a kilayim garment over his other clothes to evade customs"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "How does Rabbi Chanina bar Kahana, in the name of Shmuel, explain which customs collector is meant?",
+            answer: "One who has no fixed limit. Rashi explains that he takes as much as he wishes.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l34b",
+                vilnaLine: 35,
+                note: "A collector with no fixed limit"
+              }
+            ]
+          },
+          {
+            question: "In the version about kilayim, what does the Gemara understand easily, and what does it find difficult?",
+            answer: "It understands the dispute about kilayim, over an act done without intending it. It finds it difficult that evading customs is permitted, since the law of the kingdom is the law.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l38",
+                vilnaLine: 39,
+                note: "Without intending it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l38",
+                vilnaLine: 40,
+                note: "Is it permitted?"
+              }
+            ]
+          }
+        ],
+        finalRuling: "The Mishnah rules that one may not change money from the box of customs collectors or from the purse of tax collectors, and may not take charity from them, but may take it from the collector's house or from the market.",
+        difficulty: "advanced",
+        alternateAngles: [],
+        topicTags: [
+          "customs-collectors",
+          "law-of-the-kingdom",
+          "shmuel",
+          "kilayim",
+          "unintended-act",
+          "vows"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-113a-s05",
+        canonicalRef: "Bava Kamma 113a",
+        daf: "113a",
+        sugyaNumber: 5,
+        lineRange: {
+          startLineId: "bavakamma-113a-l46",
+          endLineId: "bavakamma-113a-l53",
+          startVilnaLine: 46,
+          endVilnaLine: 53
+        },
+        display: {
+          title: "Rav Ashi: a non-Jewish customs collector, and the sanctification of God's name",
+          whats: "Rav Ashi says that the customs collector under discussion is a non-Jew, and brings a baraita about a Jew and a non-Jew who come to judgment. The printed page says there: a non-Jew who takes by force. Rabbi Yishmael says: if you can rule in the Jew's favor by Jewish law or by the law of the non-Jews, do so and tell the other that this is the law; if not, one comes at him in a roundabout way. Rabbi Akiva says that one does not, because of the sanctification of God's name. The Gemara infers that where God's name is not involved, Rabbi Akiva too would allow it. It then asks: is robbing a non-Jew permitted? In a baraita, Rabbi Shimon reports that Rabbi Akiva taught that it is forbidden, from the verse \"after he is sold, he shall have redemption\". The amud ends in the middle of this teaching.",
+          hint: "If Rabbi Akiva taught that robbing a non-Jew is forbidden, how can roundabout ways against a non-Jew ever be allowed?"
+        },
+        learning: {
+          learnerQuestion: "Does Rabbi Akiva object to roundabout ways against a non-Jew only because of the sanctification of God's name, or is robbing a non-Jew forbidden in itself?",
+          coreTension: "In one baraita Rabbi Akiva's stated reason is the sanctification of God's name. In another he derives from a verse that robbing a non-Jew is forbidden.",
+          coreMove: "The Gemara draws an inference from Rabbi Akiva's reason and then sets it against his own teaching about robbery.",
+          resolution: "The question is still open at the foot of the amud, where Rabbi Akiva's teaching from the verse is cut off.",
+          ahaMoment: "Rabbi Akiva stands on both sides of the difficulty: the inference comes from his words, and so does the teaching brought against it.",
+          learningBlocker: "The permission where God's name is not involved is the Gemara's inference from Rabbi Akiva's reason. He does not say it himself in the baraita.",
+          memoryAnchor: "Rabbi Akiva: not in a roundabout way, because of the sanctification of God's name.",
+          takeaway: {
+            type: "open_question",
+            text: "If Rabbi Akiva objects because of the sanctification of God's name, is it permitted where that is not involved? His teaching that robbing a non-Jew is forbidden is brought against this."
+          }
+        },
+        lines: [
+          { id: "bavakamma-113a-l46", kind: "gemara", he: "רַב אָשֵׁי אָמַר: בְּמוֹכֵס גּוֹי. דְּתַנְיָא:\nיִשְׂרָאֵל וְגוֹי שֶׁבָּאוּ לַדִּין, אִם אַתָּה יָכוֹל לְזַכּוֹתוֹ בְּדִינֵי יִשְׂרָאֵל – זַכֵּהוּ,\nוֶאֱמוֹר לוֹ: כָּךְ דִּינֵינוּ. בְּדִינֵי גּוֹיִם – זַכֵּהוּ וֶאֱמוֹר לוֹ: כָּךְ דִּינְכֶם. וְאִם לָאו, בָּאִין\nעָלָיו בַּעֲקִיפִין; דִּבְרֵי רַבִּי יִשְׁמָעֵאל. רַבִּי עֲקִיבָא אוֹמֵר: אֵין בָּאִין עָלָיו בַּעֲקִיפִין,\nמִפְּנֵי קִידּוּשׁ הַשֵּׁם.",
+            vilna_line: 46, en: "<b>Rav Ashi said:</b> The mishna issues its ruling <b>with regard to a gentile customs collector,</b> whom one may deceive, <b>as it is taught</b> in a <i>baraita</i>: In the case of <b>a Jew and a gentile who approach</b> the court <b>for judgment</b> in a legal dispute, <b>if you can vindicate</b> the Jew <b>under Jewish law, vindicate him, and say to</b> the gentile: <b>This is our law.</b> If he can be vindicated <b>under gentile law, vindicate him, and say to</b> the gentile: <b>This is your law. And if</b> it is <b>not</b> possible to vindicate him under either system of law, <b>one approaches</b> the case <b>circuitously,</b> seeking a justification to vindicate the Jew. This is <b>the statement of Rabbi Yishmael. Rabbi Akiva</b> disagrees and <b>says: One does not approach</b> the case <b>circuitously</b> in order to vindicate the Jew <b>due to the sanctification of God’s name,</b> as God’s name will be desecrated if the Jewish judge employs dishonest means.", en_lit: "Rav Ashi said: with regard to a gentile customs collector, as it is taught a Jew and a gentile who approach for judgment if you can vindicate under Jewish law, vindicate him, and say to This is our law. under gentile law, vindicate him, and say to This is your law. And if not one approaches circuitously, the statement of Rabbi Yishmael. Rabbi Akiva says: One does not approach circuitously due to the sanctification of God’s name,",
+            sefaria_ref: "Bava_Kamma.113a.21", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l50", kind: "gemara", he: "וְרַבִּי עֲקִיבָא – טַעְמָא דְּאִיכָּא קִידּוּשׁ הַשֵּׁם, הָא לֵיכָּא קִידּוּשׁ הַשֵּׁם –\nבָּאִין;",
+            vilna_line: 50, en: "The Gemara infers from this <i>baraita</i>: <b>And</b> even according to <b>Rabbi Akiva, the reason</b> that the court does not employ trickery in order to vindicate the Jew is only <b>because there is</b> the consideration of <b>the sanctification of God’s name. Consequently,</b> if there <b>is no</b> consideration of <b>the sanctification of God’s name,</b> the court does <b>approach</b> the case circuitously. Apparently, it is permitted to deceive a gentile.", en_lit: "And Rabbi Akiva, the reason because there is the sanctification of God’s name. Consequently, is no the sanctification of God’s name, approach",
+            sefaria_ref: "Bava_Kamma.113a.22", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l51", kind: "gemara", he: "וְגֶזֶל גּוֹי מִי שְׁרֵי? וְהָתַנְיָא: אָמַר רַבִּי שִׁמְעוֹן, דְּבַר זֶה דָּרַשׁ רַבִּי עֲקִיבָא כְּשֶׁבָּא\nמִזְּפִירִין: מִנַּיִן לְגֶזֶל גּוֹי שֶׁהוּא אָסוּר? תַּלְמוּד לוֹמַר: ״אַחֲרֵי נִמְכַּר, גְּאֻלָּה תִּהְיֶה לּוֹ״ –",
+            vilna_line: 51, en: "The Gemara challenges this assertion: <b>But is robbery</b> from <b>a gentile permitted? Isn’t it taught</b> in a <i>baraita</i>: <b>Rabbi Shimon said</b> that <b>Rabbi Akiva taught this matter when he came from Zephirin: From where</b> is it derived that it is <b>prohibited</b> to <b>rob a gentile?</b> It is from the fact that <b>the verse states</b> with regard to a Jew who has been sold as a slave to a gentile: <b>“After he is sold he may be redeemed”</b> (Leviticus 25:48),", en_lit: "But is robbery a gentile permitted? Isn’t it taught Rabbi Shimon said Rabbi Akiva taught this matter when he came from Zephirin: From where prohibited rob a gentile? the verse states “After he is sold he may be redeemed”",
+            sefaria_ref: "Bava_Kamma.113a.23", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-113a-l53", kind: "gemara", he: "שלא",
+            vilna_line: 53, en: "",
+            sefaria_ref: "Bava_Kamma.113a.24", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s05-step-01",
+            type: "identification",
+            label: "A non-Jewish customs collector",
+            speaker: "Rav Ashi",
+            text: "It is about a non-Jewish customs collector. Rashi explains that there is no concern about robbing him where God's name is not desecrated, since he does not understand that the man is lying.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l46",
+                vilnaLine: 46,
+                note: "A non-Jewish customs collector"
+              }
+            ]
+          },
+          {
+            id: "s05-step-02",
+            type: "proof",
+            label: "A Jew and a non-Jew in court",
+            speaker: "Rabbi Yishmael, in a baraita",
+            text: "When a Jew and a non-Jew come to judgment (the printed page says: a non-Jew who takes by force), if you can rule in the Jew's favor by the laws of the Jews, rule in his favor, and say to the other, \"This is our law\". If by the laws of the non-Jews, rule in his favor, and say to the other, \"This is your law\". And if not, one comes at him in a roundabout way. Rashi explains: with cleverness, until the Jew is cleared.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l46",
+                vilnaLine: 47,
+                note: "By the laws of the Jews"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l46",
+                vilnaLine: 48,
+                note: "By the laws of the non-Jews"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l46",
+                vilnaLine: 49,
+                note: "Rabbi Yishmael"
+              }
+            ]
+          },
+          {
+            id: "s05-step-03",
+            type: "dispute",
+            label: "Not in a roundabout way",
+            speaker: "Rabbi Akiva, in a baraita",
+            text: "One does not come at him in a roundabout way, because of the sanctification of God's name.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l46",
+                vilnaLine: 49,
+                note: "Rabbi Akiva"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l46",
+                vilnaLine: 50,
+                note: "The sanctification of God's name"
+              }
+            ]
+          },
+          {
+            id: "s05-step-04",
+            type: "inference",
+            label: "Where God's name is not involved",
+            speaker: "Gemara",
+            text: "And for Rabbi Akiva, the reason is that there is sanctification of God's name. So where there is no sanctification of God's name, one does come at him in that way.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l50",
+                vilnaLine: 50,
+                note: "Rabbi Akiva's reason"
+              }
+            ]
+          },
+          {
+            id: "s05-step-05",
+            type: "challenge",
+            label: "Is robbing a non-Jew permitted?",
+            speaker: "Gemara",
+            text: "And is robbing a non-Jew permitted? But it is taught in a baraita that it is forbidden.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l51",
+                vilnaLine: 51,
+                note: "Is robbing a non-Jew permitted?"
+              }
+            ]
+          },
+          {
+            id: "s05-step-06",
+            type: "derivation",
+            label: "\"After he is sold\"",
+            speaker: "Rabbi Shimon, reporting Rabbi Akiva, in a baraita",
+            text: "Rabbi Akiva taught this when he came from Zefirin: from where do we know that robbing a non-Jew is forbidden? The verse says, \"after he is sold, he shall have redemption\". Rashi explains that the verse speaks of a Hebrew slave who is sold to a non-Jew. The teaching is cut off at the foot of the amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l51",
+                vilnaLine: 51,
+                note: "What Rabbi Akiva taught"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l51",
+                vilnaLine: 52,
+                note: "After he is sold"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [
+          "bavakamma-113a-s04"
+        ],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "Rabbi Akiva says outright that roundabout ways are allowed where God's name is not involved.",
+            correction: "The Gemara infers this from the reason he gives, and at once challenges it with his teaching that robbing a non-Jew is forbidden."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "113a",
+            sugyaId: "bavakamma-113a-s04",
+            reason: "It gives the other answers about which customs collector is meant."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "scene",
+            item: "A Jew and a non-Jew who takes by force, standing before a judge, who says \"This is our law\" or \"This is your law\""
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "Why does Rabbi Akiva say that one does not come at the non-Jew in a roundabout way?",
+            answer: "Because of the sanctification of God's name.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l46",
+                vilnaLine: 50,
+                note: "The sanctification of God's name"
+              }
+            ]
+          },
+          {
+            question: "What does the Gemara bring against its inference from Rabbi Akiva's reason?",
+            answer: "A baraita in which Rabbi Shimon reports that Rabbi Akiva taught that robbing a non-Jew is forbidden, from the verse \"after he is sold, he shall have redemption\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-113a-l51",
+                vilnaLine: 52,
+                note: "Robbing a non-Jew is forbidden"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "advanced",
+        alternateAngles: [],
+        topicTags: [
+          "rav-ashi",
+          "rabbi-akiva",
+          "rabbi-yishmael",
+          "sanctification-of-gods-name",
+          "robbing-a-non-jew",
+          "customs-collectors"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      }
+    ],
+    glossary: [
+      {
+        he: "פתיחא",
+        translit: "peticha",
+        en: "A writ of ostracism, written against a person who did not come to court or did not obey its ruling."
+      },
+      {
+        he: "זמנא",
+        translit: "zimna",
+        en: "A date set for a person to come to court."
+      },
+      {
+        he: "בני כלה",
+        translit: "bnei kallah",
+        en: "Those who come for the kallah, a gathering to learn. Rashi: they come to hear the lecture."
+      },
+      {
+        he: "דינא דמלכותא דינא",
+        translit: "dina demalchuta dina",
+        en: "The law of the kingdom is the law: Shmuel's rule."
+      },
+      {
+        he: "מוכס שאין לו קצבה",
+        translit: "moches she'ein lo kitzvah",
+        en: "A customs collector who has no fixed limit. Rashi: he takes as much as he wishes."
+      },
+      {
+        he: "קידוש השם",
+        translit: "kiddush Hashem",
+        en: "The sanctification of God's name."
+      }
+    ],
+    rashiLines: [
+      {
+        id: "rashi-bavakamma-113a-001",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 1,
+        he: "אבל איתיה במתא לא. משמתינן ליה דהנהו איתתא ושיבבי",
+        en: "\"But if he is in town, no\" - we do [not] ostracize him, for that woman and the neighbors",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-002",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 2,
+        he: "לא עבדי שליחותם: דאמרי שליחא דבי דינא אשכחיה ואמר ליה.",
+        en: "do not carry out their errand: \"for they say that the court's agent found him and told him\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-003",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 3,
+        he: "אלא משדרינן ליה עוד שליחות אחרינא בתריה: ולא אמרן אלא",
+        en: "rather, we send him yet another message after it: \"And this was said only",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l01",
+          "bavakamma-113a-l03"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-004",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 4,
+        he: "דלא חליף אבבא דבי דינא. כי אתי ההוא פלוני לביתיה לית ליה",
+        en: "if he does not pass the door of the court\" - when that man comes to his house he has no",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l03"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-005",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 5,
+        he: "אורחא לבבא דבי דינא אבל חליף",
+        en: "way by the door of the court; but if he passes",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l03"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-006",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 6,
+        he: "אבבא דבי דינא לא סמכינן אשיבבי",
+        en: "the door of the court, we do not rely on the neighbors,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l03"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-007",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 7,
+        he: "דאמרי בי דינא אמרי ליה: אישתלי.",
+        en: "for they say that the court told him: \"Forgot\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l03",
+          "bavakamma-113a-l05"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-008",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 8,
+        he: "שכחו שליחותם קודם ששב אותו",
+        en: "they forgot their errand before that",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l05"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-009",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 9,
+        he: "פלוני לביתו: עד דאתא לבי דינא",
+        en: "man returned to his house: \"Until he comes to court",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l05",
+          "bavakamma-113a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-010",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 10,
+        he: "לא קרעינא ליה. ואע\"ג דאמר",
+        en: "we do not tear it up for him\" - and even though he says,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-011",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 11,
+        he: "אתינא אתינא: על דלא ציית לבי",
+        en: "\"I am coming, I am coming\": \"Because he did not obey the",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-012",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 12,
+        he: "דינא. שאמרו [לו] צא תן לו ולא",
+        en: "court\" - that they said [to him], \"Go, give him\", and he did not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-013",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 13,
+        he: "קיים: עד דציית דינא. ויפרע לו:",
+        en: "carry it out: \"Until he obeys the ruling\" - and pays him:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-014",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 14,
+        he: "לא מקרעינן ליה. ואע\"ג דאמר",
+        en: "\"We do not tear it up for him\" - and even though he says,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-015",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 15,
+        he: "פרענא: ולא היא כיון דאמר",
+        en: "\"I will pay\": \"And it is not so, once he says",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-016",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 16,
+        he: "דצייתנא קרענא. לאלתר דדלמא",
+        en: "'I will obey' we tear it up\" - at once, for perhaps",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-017",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 17,
+        he: "לית ליה זוזי השתא וטרח אבל",
+        en: "he has no money now and is making an effort [to get it]; but",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-018",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 18,
+        he: "באתא לדינא כל כמה דלא אתי",
+        en: "about coming to court, as long as he does not come",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-019",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 19,
+        he: "אפקרותא הוא: קובעין זמן. ליום",
+        en: "it is contempt: \"We set a date\" - for",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l07",
+          "bavakamma-113a-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-020",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 20,
+        he: "שני בשבת ואם לא יבא מזמנין אותו",
+        en: "Monday, and if he does not come we summon him",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-021",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 21,
+        he: "ליום חמישי ואם לא יבא מזמנין אותו",
+        en: "for Thursday, and if he does not come we summon him",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-022",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 22,
+        he: "ליום שני ועד למחר לא כתבינן",
+        en: "for Monday, and until the next day we do not write",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-023",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 23,
+        he: "פתיחא שכל היום ממתינין שמא",
+        en: "a writ of ostracism, for all that day we wait, perhaps",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l12"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-024",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 24,
+        he: "יבא: לא יהבינן זימנא ביומי ניסן.",
+        en: "he will come: \"We do not give a date in the days of Nisan\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l12",
+          "bavakamma-113a-l20"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-025",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 25,
+        he: "אין מזמנין אדם לדין בניסן ובתשרי",
+        en: "we do not summon a person to court in Nisan or in Tishrei,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l20"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-026",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 26,
+        he: "שהן זמן קציר ובציר: אבל לבתר",
+        en: "which are the time of the grain harvest and the grape harvest: \"But for after",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l20"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-027",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 27,
+        he: "ניסן. שולחים שיבא ביום פלוני",
+        en: "Nisan\" - we send word that he should come on such and such a day",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l20"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-028",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 28,
+        he: "באייר: לבני כלה בכלה. באין",
+        en: "in Iyar: \"To those who come for the kallah during the kallah\" - who come",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l20",
+          "bavakamma-113a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-029",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 29,
+        he: "לשמוע הדרשה בכל שבת אין אומרים",
+        en: "to hear the lecture. All that week we do not tell",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-030",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 30,
+        he: "לו בא ביום שני לדין דממנע ולא",
+        en: "him, \"Come to court on Monday\", for he will hold back and not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-031",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 31,
+        he: "אתי לכלה: בריגלא. באין לשמוע",
+        en: "come to the kallah: \"During the Festival gathering\" - who come to hear",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-032",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 32,
+        he: "הלכות הרגל קודם הרגל ל' יום:",
+        en: "the laws of the Festival, thirty days before the Festival:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-033",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 33,
+        he: "כי אתו. תובעין לקמיה דרב נחמן",
+        en: "\"When they came\" - claimants, before Rav Nachman",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-034",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 34,
+        he: "ביום כלה להזמין בעלי דינין לדין:",
+        en: "on the day of the kallah, to summon the other parties to court:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-035",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 35,
+        he: "אמר להו וכי לדידכו כנופייכו.",
+        en: "\"He said to them, 'Did I gather you for yourselves?'\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-036",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 36,
+        he: "לצורך דינכם הקהלתי אתכם: מטה",
+        en: "[was it] for the sake of your lawsuit that I gathered you? \"A bed",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l25",
+          "bavakamma-113a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-037",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 37,
+        he: "ושלחן מהו. כיון דמידי דקאי בגו",
+        en: "and a table, what is the law?\" - since it is a thing that stands inside",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-038",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 38,
+        he: "בית' הוא ולא מתחזי לעלמא כי פרה",
+        en: "the house and is not seen by everyone like a cow",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-039",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 39,
+        he: "וחמור וליכא זילותא דאבוהון או",
+        en: "and a donkey, and there is no disgrace to their father; or",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-040",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 40,
+        he: "דלמא כיון דנפקי ועיילי אינשי",
+        en: "perhaps, since people go out and come in",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-041",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 41,
+        he: "לביתייהו וחזו להו איכא זילותא:",
+        en: "to their house and see them, there is disgrace:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-042",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 42,
+        he: "ויחכם עוד. כפרה וחמור כן מטה",
+        en: "\"And he will become wiser still\" - as with a cow and a donkey, so with a bed",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l30"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-043",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 43,
+        he: "ושלחן: מתני' אין פורטין. להחליף",
+        en: "and a table: Mishnah. \"One may not change money\" - to exchange",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l30",
+          "bavakamma-113a-l31"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-044",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 44,
+        he: "סלעים בפרוטות מיד מוכסים ליטול",
+        en: "selas (large coins) for perutot (small coins) with customs collectors, to take",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l31"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-045",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 45,
+        he: "הפרוטות מתיבתן שנותנין בה מעות",
+        en: "the perutot from their box, in which they put the money",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l31"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-046",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 46,
+        he: "המכס וכן מכיס של גבאי המכס",
+        en: "of the customs; and so too from the purse of the tax collector,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l31"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-047",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 47,
+        he: "שגובה כסף גולגולת וארנונא לפי",
+        en: "who collects the head tax and the arnona [another tax], since",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l31"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-048",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 48,
+        he: "שהן של גזל: מתוך ביתו. של מוכס",
+        en: "they are stolen: \"From his house\" - of the customs collector,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l31"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-049",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 49,
+        he: "ממעות שלו: או מן השוק. אם יש",
+        en: "from his own money: \"Or from the market\" - if he has",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l31"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-050",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 50,
+        he: "לו מעות בשוק שאין לוקח מתיבת",
+        en: "money in the market that he does not take from the box",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l31"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-051",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 51,
+        he: "המכס: גמ' אבל נותן לו דינר.",
+        en: "of the customs: Gemara. \"But one may give him a dinar\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l31",
+          "bavakamma-113a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-052",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 52,
+        he: "היה חייב לו פרוטות למוכס מן",
+        en: "he owed the customs collector perutot for",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-053",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 53,
+        he: "המכס בשוה חצי דינר ואין לו",
+        en: "the customs, worth half a dinar, and he does not have",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-054",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 54,
+        he: "הפרוטות נותן לו דינר כסף ומקבל",
+        en: "the perutot; he gives him a silver dinar and receives",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-055",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 55,
+        he: "הימנו פרוטות בשוה חציו מפני",
+        en: "from him perutot worth half of it, since",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-056",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 56,
+        he: "שהוא כמציל מידו: דינא דמלכותא",
+        en: "he is like one who rescues [it] from his hand: \"The law of the kingdom",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l33",
+          "bavakamma-113a-l34a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-057",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 57,
+        he: "דינא. וזה שקיבל את המכס מן",
+        en: "is the law\" - and this one, who received the customs from",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l34a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-058",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 58,
+        he: "המלך בדבר קצוב כך וכך לשנה",
+        en: "the king for a fixed sum, so and so much a year,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l34a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-059",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 59,
+        he: "אין גזלן: שאין לו קצבה. אלא נוטל",
+        en: "is not a robber: \"Who has no fixed limit\" - but takes",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l34a",
+          "bavakamma-113a-l34b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-060",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 60,
+        he: "ככל חפצו: מאליו. שלא מאת המלך",
+        en: "as much as he wishes: \"On his own\" - not from the king,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l34b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-061",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 61,
+        he: "אפי' יש לו קצבה: כדי להבריח את",
+        en: "even if he has a fixed limit: \"In order to evade",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l34b",
+          "bavakamma-113a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-062",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 62,
+        he: "המכס. ואע\"פ שאין כוונתו להנאת",
+        en: "customs\" - and even though his intention is not for the enjoyment",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-063",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 63,
+        he: "לבישה אלא להבריח בו בלבישת",
+        en: "of wearing, but to evade [customs] with it by wearing",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-064",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 64,
+        he: "כלאים: דינא דמלכותא דינא.",
+        en: "kilayim: \"The law of the kingdom is the law\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l36",
+          "bavakamma-113a-l38"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-065",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 65,
+        he: "ונמצא שגוזל את המוכס ישראל",
+        en: "and it turns out that he robs the Jewish customs collector,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l38"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-066",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 66,
+        he: "זה שקיבל את המכס מיד המלך נכרי בהיתר: נודרין. קונם כל פירות עלי אם אין תבואה זו של בית המלך: הורגים.",
+        en: "this one who received the customs from the non-Jewish king lawfully: \"One may vow\" - \"Konam [forbidden by vow] be all fruits to me if this grain does not belong to the king's house\": \"Murderers\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l38",
+          "bavakamma-113a-l42"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-067",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 67,
+        he: "רוצחים: חרמים. בעלי תיגרה ומריבה וגוזלי ממון: במוכס שהוא כנעני אנס. ואין לחוש אם גוזלו היכא דליכא חילול השם שאין",
+        en: "killers: \"Robbers\" - people of strife and quarrel, and robbers of money: \"About a customs collector who is a non-Jew who takes by force\" - and there is no concern if one robs him where there is no desecration of God's name, since he does not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l42",
+          "bavakamma-113a-l46"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-068",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 68,
+        he: "מבין שזה מכזב: באין עליו בעקיפין. בחכמה עד שפוטרין את הישראל: אחרי נמכר. בעבד עברי הנמכר לנכרי בשוק משתעי:",
+        en: "understand that this one is lying: \"One comes at him in a roundabout way\" - with cleverness, until they clear the Jew: \"After he is sold\" - it speaks of a Hebrew slave who is sold to a non-Jew in the market:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l46",
+          "bavakamma-113a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-113a-069",
+        sourceType: "rashi",
+        daf: "113a",
+        vilnaLine: 69,
+        he: "שלא",
+        en: "that not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-113a-l53"
+        ]
+      }
+    ],
+    review: {
+      learning: "ai_generated",
+      argumentFlow: "ai_generated",
+      sourceRefs: "ai_generated"
+    }
+  },
   // BAVAKAMMA 113b
   "113b": {
     canonicalRef: "Bava Kamma 113b",
@@ -408972,6 +417953,4570 @@ const DAF_CONTENT = {
       sourceRefs: "ai_generated"
     }
   },
+  // BAVAKAMMA 117a
+  "117a": {
+    canonicalRef: "Bava Kamma 117a",
+    daf: "117a",
+    summary: "The amud opens with the difference between law and fine: from the law other cases are learned, and from a fine they are not. The Gemara looks for the source of this in a baraita about damage by making food impure, pouring wine as an idol libation and mixing in terumah, and rejects the proof from each of its two versions. It then discusses a Jew who was forced by non-Jews and showed another person's property: he is exempt, but if he gave it by hand he is liable, and Rav Ashi limits this. Abaye and Rava disagree about a man who gave a disputed net to the king's officer. A man insists before Rav that he will show another person's straw, and Rav Kahana dislodges his neck; Rashi explains that he broke it. Rav sends Rav Kahana to the Land of Israel, where he first keeps silent before Rabbi Yochanan and then raises difficulties. Rabbi Yochanan thinks that Rav Kahana is laughing at him, Rav Kahana dies, and the story is cut off as Rabbi Yochanan comes to the cave.",
+    sugyot: [
+      {
+        id: "bavakamma-117a-s01",
+        canonicalRef: "Bava Kamma 117a",
+        daf: "117a",
+        sugyaNumber: 1,
+        lineRange: {
+          startLineId: "bavakamma-117a-l01",
+          endLineId: "bavakamma-117a-l16",
+          startVilnaLine: 1,
+          endVilnaLine: 17
+        },
+        display: {
+          title: "Can one case be learned from a fine?",
+          whats: "Whether a payment is the law or a fine matters: from the law other cases are learned, and from a fine they are not. The Gemara asks for the source that a fine is not learned from. It brings a baraita whose list first had one who makes food impure and one who pours wine as an idol libation, and to which one who mixes terumah was later added. It suggests that the addition was needed since a fine is not learned from, and rejects this: the Sages may first have been concerned about a large loss and later about a small loss too. The father of Rabbi Avin taught the list in another order, with the one who pours added last, and the same suggestion is made. It too is rejected: at first the Sages held like Rabbi Avin, and in the end like Rabbi Yirmeya.",
+          hint: "When the Sages add a case to a list of payments, does that show that they could not have learned it from the cases already there?"
+        },
+        learning: {
+          learnerQuestion: "How could we know that a payment imposed as a fine is not a source for other cases?",
+          coreTension: "Each baraita shows a case being added later. That could mean that a fine is not learned from, or it could mean that the Sages came to hold differently about the added case itself.",
+          coreMove: "The Gemara offers each baraita as a source and then gives another way to understand why the case was added later.",
+          resolution: "Rav Huna bar Chiyya's distinction between law and fine stands as he said it, but both sources suggested for it here are turned aside. The lines of this topic bring no third source.",
+          takeaway: {
+            type: "conceptual",
+            text: "A case added later to the list may show that the Sages changed what they held about that case, and not that a fine is not learned from."
+          },
+          ahaMoment: "The two versions of the baraita need two different answers. Rashi explains that in the second version the case added last, pouring, is the one with the large loss.",
+          learningBlocker: "The words \"they went back, yes; they did not go back, no\" mean: the last case is included since they went back and added it, and without that it would not be.",
+          memoryAnchor: "Law: we learn from it. Fine: we do not learn from it."
+        },
+        lines: [
+          { id: "bavakamma-117a-l01", kind: "gemara", he: "אִי דִּינָא אִי קְנָסָא? אֲמַר לֵיהּ: אִי דִּינָא – גָּמְרִינַן מִינֵּיהּ,\nאִי קְנָסָא – לָא גָּמְרִינַן מִינֵּיהּ.",
+            vilna_line: 1, en: "<b>if</b> it is <b>the <i>halakha</i></b> or <b>if</b> it is <b>a fine?</b> Rav Huna bar Ḥiyya <b>said to him: If</b> it is <b>the <i>halakha</i>, we learn from it</b> and apply this ruling to other cases, but <b>if</b> it is <b>a fine, we do not learn from it,</b> as it is possible that Rav Naḥman had a specific reason to impose a fine in this case.", en_lit: "if the halakha if a fine? said to him: If the halakha, we learn from it if a fine, we do not learn from it,",
+            sefaria_ref: "Bava_Kamma.117a.1", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l02", kind: "gemara", he: "וּמְנָא תֵּימְרָא\nדְּמִקְּנָסָא לָא גָּמְרִינַן? דְּתַנְיָא, בָּרִאשׁוֹנָה הָיוּ\nאוֹמְרִים: הַמְטַמֵּא וְהַמְנַסֵּךְ; חָזְרוּ לוֹמַר: אַף\nהַמְדַמֵּעַ.",
+            vilna_line: 2, en: "The Gemara asks: <b>And from where do you say that we do not learn from</b> the imposition of <b>a fine</b> in one case and apply the ruling in other cases? The Gemara answers that the source is <b>as it is taught</b> in a <i>baraita</i>: <b>Initially,</b> the Sages <b>would say</b> that <b>one who renders</b> another’s food <b>ritually impure,</b> thereby rendering it unfit for him to consume, <b>and one who pours</b> another’s wine as <b>a libation</b> for idol worship, thereby rendering it an item from which deriving benefit is prohibited, are liable to pay the owner for the financial loss they caused despite the fact that damage is not evident. <b>Subsequently,</b> they added to this list, <b>to say</b> that <b>even one who intermingles</b> <i>teruma</i>, the portion of the produce designated for the priest, with another’s non-sacred produce, thereby rendering the non-sacred food forbidden to non-priests, is liable to compensate the owner for the loss of value of the produce, as fewer people will be willing to buy it from him.", en_lit: "And from where do you say that we do not learn from a fine as it is taught Initially, would say one who renders ritually impure, and one who pours a libation Subsequently, to say even one who intermingles",
+            sefaria_ref: "Bava_Kamma.117a.2", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l05", kind: "gemara", he: "חָזְרוּ – אִין, לֹא חָזְרוּ – לָא; מַאי טַעְמָא? לָאו\nמִשּׁוּם דִּקְנָסָא הוּא, וּקְנָסָא לָא גָּמְרִינַן מִינֵּיהּ?",
+            vilna_line: 5, en: "The Gemara comments: It may be inferred from the <i>baraita</i> that it is only because the Sages <b>subsequently</b> added to the list that <b>yes,</b> one who intermingles <i>teruma</i> with another’s non-sacred produce must compensate him. But if <b>they had not subsequently</b> added to the list, he would <b>not</b> be liable. <b>What is the reason</b> that we do not learn that he is liable from the cases of one who renders another’s food impure or pours wine as a libation for idol worship, as this is also a case in which one causes damage that is not evident? <b>Is it not due to</b> the fact that his payment <b>is a fine, and</b> with regard to <b>a fine, we do not learn from</b> one case that it may be imposed in other circumstances?", en_lit: "subsequently yes, they had not subsequently not What is the reason Is it not due to is a fine, and a fine, we do not learn from",
+            sefaria_ref: "Bava_Kamma.117a.3", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l07", kind: "gemara", he: "לָא; מֵעִיקָּרָא סָבְרִי: לְהֶפְסֵד מְרוּבֶּה חָשְׁשׁוּ,\nלְהֶפְסֵד מוּעָט לֹא חָשְׁשׁוּ; וּלְבַסּוֹף סָבְרִי:\nלְהֶפְסֵד מוּעָט נָמֵי חָשְׁשׁוּ.",
+            vilna_line: 7, en: "The Gemara answers: <b>No,</b> this is not the reason. Rather, <b>initially</b> the Sages <b>maintained</b> that they <b>were concerned</b> with regard <b>to a large</b> financial <b>loss,</b> e.g., the cases of one who renders another’s food impure or pours his wine as a libation for idol worship, but with regard <b>to a small</b> financial <b>loss,</b> e.g., one who intermingles <i>teruma</i> with another’s non-sacred produce, <b>they were not concerned. And ultimately</b> the Sages <b>maintained</b> that they <b>were concerned</b> with regard <b>to a small loss as well</b> and imposed liability.", en_lit: "No, initially maintained were concerned to a large loss, to a small loss, they were not concerned. And ultimately maintained were concerned to a small loss as well",
+            sefaria_ref: "Bava_Kamma.117a.4", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l09", kind: "gemara", he: "אִינִי?! וְהָא תָּנֵי אֲבוּהּ\nדְּרַבִּי אָבִין, בָּרִאשׁוֹנָה הָיוּ אוֹמְרִים: הַמְטַמֵּא\nוְהַמְדַמֵּעַ; חָזְרוּ לוֹמַר: אַף הַמְנַסֵּךְ. חָזְרוּ – אִין, לֹא\nחָזְרוּ – לָא!",
+            vilna_line: 9, en: "The Gemara asks: <b>Is that so? But didn’t the father of Rabbi Avin teach</b> the <i>baraita</i> as follows: <b>Initially they would say</b> that <b>one who renders</b> another’s produce <b>impure and one who intermingles</b> <i>teruma</i> with another’s non-sacred produce are both liable to pay for the financial loss that they caused, despite the fact that the damage is not evident. <b>Subsequently,</b> they added to this list, <b>to say</b> that <b>even one who pours</b> another’s wine as <b>a libation</b> for idol worship is <b>also</b> liable to pay a fine for the loss that he caused. It may be inferred that it is only because the Sages <b>subsequently</b> added to the list, that <b>yes,</b> one who pours the libation is liable. But if <b>they had not subsequently</b> added to the list, he would <b>not</b> be liable.", en_lit: "Is that so? But didn’t the father of Rabbi Avin teach Initially they would say one who renders impure and one who intermingles Subsequently, to say even one who pours a libation also subsequently yes, they had not subsequently not",
+            sefaria_ref: "Bava_Kamma.117a.5", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l12", kind: "gemara", he: "מַאי טַעְמָא? לָאו מִשּׁוּם דְּלָא גָּמְרִינַן\nמִקְּנָסָא?",
+            vilna_line: 12, en: "The Gemara comments: Since one who offers libations for idol worship causes a large financial loss, the rationale offered previously cannot apply to this version of the <i>baraita</i>. Accordingly, <b>what is the reason</b> that the liability for pouring another’s wine as a libation could not be extrapolated from the fine imposed for rendering another’s food impure or intermingling it with <i>teruma</i>? Is it <b>not due to</b> the fact that <b>we do not learn from</b> the imposition of <b>a fine</b> in one case that a fine may be imposed in other cases?", en_lit: "what is the reason not due to we do not learn from a fine",
+            sefaria_ref: "Bava_Kamma.117a.6", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l13a", kind: "gemara", he: "לָא; מֵעִיקָּרָא סָבְרִי כְּרַבִּי אָבִין, וּלְבַסּוֹף סָבְרִי כְּרַבִּי יִרְמְיָה.",
+            vilna_line: 13, en: "The Gemara answers: <b>No,</b> this is not the reason. Rather, the reason is that <b>initially</b> the Sages <b>held in accordance with</b> the opinion of <b>Rabbi Avin, and ultimately they held in accordance with</b> the opinion of <b>Rabbi Yirmeya.</b>", en_lit: "No, initially held in accordance with Rabbi Avin, and ultimately they held in accordance with Rabbi Yirmeya.",
+            sefaria_ref: "Bava_Kamma.117a.7", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l13b", kind: "gemara", he: "מֵעִיקָּרָא סָבְרִי\nכְּרַבִּי אָבִין – דְּאָמַר רַבִּי אָבִין: זָרַק חֵץ מִתְּחִילַּת אַרְבַּע לְסוֹף אַרְבַּע, וְקָרַע\nשִׁירָאִין בַּהֲלִיכָתוֹ – פָּטוּר; שֶׁהֲרֵי עֲקִירָה צוֹרֶךְ הַנָּחָה הִיא, וּמִתְחַיֵּיב בְּנַפְשׁוֹ.",
+            vilna_line: 13, en: "The Gemara elaborates: <b>Initially they held in accordance with</b> the opinion of <b>Rabbi Avin, as Rabbi Avin says:</b> If one stood in the public domain on Shabbat and <b>shot an arrow from the beginning of</b> an area measuring <b>four</b> cubits <b>to the end of</b> an area measuring <b>four</b> cubits, <b>and</b> the arrow <b>tore</b> another’s <b>silks [<i>shira’in</i>] in</b> the course of <b>its travel</b> through the air, the one who threw it is <b>exempt</b> from paying for the cloth. The reason for this is <b>that lifting</b> an item <b>is a necessity for placing</b> it elsewhere, and therefore the entire process, from when one shoots the arrow until it comes to a rest, is considered to be a single act. The one performing it is <b>liable to</b> receive the <b>death</b> penalty for violating Shabbat. One who performs a single act for which he is liable to receive the death penalty and is also liable to pay money receives only the death penalty. Similarly, one who pours another’s wine as a libation for idol worship incurs the death penalty, and is therefore exempt from paying for the wine.", en_lit: "Initially they held in accordance with Rabbi Avin, as Rabbi Avin says: shot an arrow from the beginning of four to the end of four and tore silks [shira’in] in its travel exempt that lifting is a necessity for placing liable to death",
+            sefaria_ref: "Bava_Kamma.117a.8", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l16", kind: "gemara", he: "וּלְבַסּוֹף סָבְרִי כְּרַבִּי יִרְמְיָה – דְּאָמַר רַבִּי יִרְמְיָה: מִשְּׁעַת הַגְבָּהָה קַנְיֵיהּ, אִיחַיַּיב לֵיהּ מָמוֹן;\nמִתְחַיֵּיב בְּנַפְשׁוֹ לָא הָוֵי עַד שְׁעַת נִיסּוּךְ.",
+            vilna_line: 16, en: "<b>And ultimately they held</b> that the liabilities are not incurred simultaneously, <b>in accordance with</b> the opinion of <b>Rabbi Yirmeya, as Rabbi Yirmeya says: From the time of the lifting,</b> the thief <b>acquires</b> the wine and is therefore immediately <b>liable</b> to pay <b>money to</b> the owner. But <b>he is not liable to</b> receive the <b>death</b> penalty <b>until the time</b> that he pours the <b>libation.</b> Once the Sages concluded that the liabilities are not incurred simultaneously, they ruled that one who pours another’s wine as a libation for idol worship is liable to reimburse him.", en_lit: "And ultimately they held in accordance with Rabbi Yirmeya, as Rabbi Yirmeya says: From the time of the lifting, acquires liable money to he is not liable to death until the time libation.",
+            sefaria_ref: "Bava_Kamma.117a.9", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s01-step-01",
+            type: "question",
+            label: "Law or fine?",
+            speaker: "Rav Yosef (continued from 116b)",
+            text: "Whether it is the law or a fine. Rashi explains the two sides: it is the law that an informer pays, or Rav Nachman fined that man since he was used to doing this.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l01",
+                vilnaLine: 1,
+                note: "Law or fine"
+              }
+            ]
+          },
+          {
+            id: "s01-step-02",
+            type: "answer",
+            label: "What depends on it",
+            speaker: "Rav Huna bar Chiyya",
+            text: "If it is the law, we learn from it. If it is a fine, we do not learn from it. Rashi explains that the learning would be to other cases of indirectly caused damage.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l01",
+                vilnaLine: 1,
+                note: "If it is the law"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l01",
+                vilnaLine: 2,
+                note: "If it is a fine"
+              }
+            ]
+          },
+          {
+            id: "s01-step-03",
+            type: "question",
+            label: "What is the source?",
+            speaker: "Gemara",
+            text: "From where do you say that we do not learn from a fine?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l02",
+                vilnaLine: 2,
+                note: "From where do you say"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l02",
+                vilnaLine: 3,
+                note: "That we do not learn from a fine"
+              }
+            ]
+          },
+          {
+            id: "s01-step-04",
+            type: "proof",
+            label: "The first baraita",
+            speaker: "Gemara, citing a baraita",
+            text: "At first they would say: one who makes impure and one who pours a libation. They went back and said: also one who mixes terumah. Rashi explains that these are done to another person's pure food, wine or ordinary food, and that the first two pay even though the damage cannot be seen.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l02",
+                vilnaLine: 4,
+                note: "Makes impure and pours"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l02",
+                vilnaLine: 5,
+                note: "Also one who mixes"
+              }
+            ]
+          },
+          {
+            id: "s01-step-05",
+            type: "inference",
+            label: "Why did they need to add it?",
+            speaker: "Gemara",
+            text: "They went back, so yes; had they not gone back, no. What is the reason? Is it not that it is a fine, and we do not learn from a fine?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l05",
+                vilnaLine: 5,
+                note: "They went back, yes"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l05",
+                vilnaLine: 6,
+                note: "It is a fine"
+              }
+            ]
+          },
+          {
+            id: "s01-step-06",
+            type: "rejection",
+            label: "A large loss and a small loss",
+            speaker: "Gemara",
+            text: "No. At first they held that they were concerned about a large loss and not about a small loss, and in the end they held that they were concerned about a small loss too. Rashi explains that terumah made impure can no longer be eaten, while the mixture can be sold to priests at the price of terumah.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l07",
+                vilnaLine: 7,
+                note: "Concerned about a large loss"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l07",
+                vilnaLine: 8,
+                note: "Not about a small loss"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l07",
+                vilnaLine: 9,
+                note: "About a small loss too"
+              }
+            ]
+          },
+          {
+            id: "s01-step-07",
+            type: "objection",
+            label: "The baraita in another order",
+            speaker: "Gemara, citing the father of Rabbi Avin",
+            text: "Is that so? The father of Rabbi Avin taught: at first they would say one who makes impure and one who mixes terumah; they went back and said: also one who pours a libation. They went back, so yes; had they not gone back, no. Rashi explains that here the case added last has a large loss compared with the others.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l09",
+                vilnaLine: 10,
+                note: "The father of Rabbi Avin"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l09",
+                vilnaLine: 11,
+                note: "Also one who pours"
+              }
+            ]
+          },
+          {
+            id: "s01-step-08",
+            type: "inference",
+            label: "The same suggestion again",
+            speaker: "Gemara",
+            text: "What is the reason? Is it not that we do not learn from a fine?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l12",
+                vilnaLine: 12,
+                note: "What is the reason"
+              }
+            ]
+          },
+          {
+            id: "s01-step-09",
+            type: "rejection",
+            label: "From Rabbi Avin to Rabbi Yirmeya",
+            speaker: "Gemara",
+            text: "No. At first they held like Rabbi Avin, and in the end they held like Rabbi Yirmeya.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l13a",
+                vilnaLine: 13,
+                note: "Like Rabbi Avin, like Rabbi Yirmeya"
+              }
+            ]
+          },
+          {
+            id: "s01-step-10",
+            type: "explanation",
+            label: "Rabbi Avin: one act",
+            speaker: "Rabbi Avin",
+            text: "If one shot an arrow from the beginning of four cubits to the end of four, and it tore silks as it went, he is exempt, since the lifting is needed for the setting down, and he is liable with his life. Rashi explains that this is on Shabbat, and that here too lifting the wine is needed for pouring it, so the payment and the death penalty come together.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l13b",
+                vilnaLine: 14,
+                note: "He shot an arrow"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l13b",
+                vilnaLine: 15,
+                note: "Lifting is needed for setting down"
+              }
+            ]
+          },
+          {
+            id: "s01-step-11",
+            type: "explanation",
+            label: "Rabbi Yirmeya: two moments",
+            speaker: "Rabbi Yirmeya",
+            text: "From the time he lifted it he acquired it and became liable to pay him. He is not liable with his life until the time of the pouring.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l16",
+                vilnaLine: 16,
+                note: "From the time of lifting"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l16",
+                vilnaLine: 17,
+                note: "Until the time of the pouring"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [
+          "Background from the previous amud (116b): a man showed a heap of wheat belonging to the Exilarch's house, and Rav Nachman made him pay. Rav Huna bar Chiyya asked Rav Nachman whether this was the law or a fine, and Rav Nachman pointed to the Mishnah. Rav Yosef then asked Rav Huna bar Chiyya what difference it made to him."
+        ],
+        misconceptions: [
+          {
+            misconception: "The baraita about the three kinds of damage settles that we do not learn from a fine.",
+            correction: "The Gemara rejects that reading of both versions. In each one, the later addition can come from a change in what the Sages held."
+          },
+          {
+            misconception: "Rabbi Avin exempts the one who shot the arrow since tearing the silks was a small loss.",
+            correction: "Rabbi Avin's reason is that the lifting is needed for the setting down, and he is liable with his life."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "Impure food, wine poured as a libation, and terumah mixed into ordinary food, in the two orders of the list"
+          },
+          {
+            type: "scene",
+            item: "An arrow tearing silks on its way across four cubits"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "Why does Rav Huna bar Chiyya care whether a payment is the law or a fine?",
+            answer: "If it is the law we learn from it, and if it is a fine we do not.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l01",
+                vilnaLine: 1,
+                note: "If it is the law"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l01",
+                vilnaLine: 2,
+                note: "If it is a fine"
+              }
+            ]
+          },
+          {
+            question: "According to Rabbi Yirmeya, when does one who pours another's wine become liable to pay, and when is he liable with his life?",
+            answer: "He is liable to pay from the time he lifts the wine, and liable with his life when he pours it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l16",
+                vilnaLine: 16,
+                note: "From the time of lifting"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l16",
+                vilnaLine: 17,
+                note: "Until the time of the pouring"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "advanced",
+        alternateAngles: [],
+        topicTags: [
+          "fines",
+          "indirect-damage",
+          "terumah-mixture",
+          "idol-libation",
+          "damage-that-cannot-be-seen",
+          "death-penalty-and-payment"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-117a-s02",
+        canonicalRef: "Bava Kamma 117a",
+        daf: "117a",
+        sugyaNumber: 2,
+        lineRange: {
+          startLineId: "bavakamma-117a-l17",
+          endLineId: "bavakamma-117a-l27",
+          startVilnaLine: 17,
+          endVilnaLine: 28
+        },
+        display: {
+          title: "Forced to show another person's property",
+          whats: "Rav Huna bar Yehuda tells Rava that he made a Jew pay who was forced by non-Jews and showed them another person's property. Rava tells him to reverse this, for a baraita says that such a man is exempt, and that he is liable if he took it and gave it by hand. Rabbah says that showing it of one's own accord is like giving it by hand. In another case a man was forced, showed Rav Mari's wine and then carried it with the non-Jews, and Rav Ashi exempted him. Rav Ashi explains to the Rabbis that once he had set them over the wine at the outset, it was already as good as burned. Rabbi Abbahu objects from a teaching about handing over a bundle or a cluster of grapes, and the answer is that the two stood on opposite sides of a river.",
+          hint: "If a man was forced to point out someone's wine and was then told to carry it, does the carrying make him liable?"
+        },
+        learning: {
+          learnerQuestion: "When a person is forced to help take another person's property, when must he pay for it?",
+          coreTension: "The baraita exempts one who was forced and showed the property, but makes him liable if he gave it by hand. The man in Rav Ashi's case did both.",
+          coreMove: "Rav Ashi asks what came first. If the man had already set them over the property, it was as good as burned before he carried it.",
+          resolution: "One who was forced and showed is exempt, and one who gave by hand is liable. Rav Ashi limits the second ruling to a case where he had not set them over the property at the outset, and the teaching raised against him is explained as a case with a river between them.",
+          takeaway: {
+            type: "legal_principle",
+            text: "Rav Ashi holds that the ruling \"if he took it and gave it by hand, he is liable\" is said where he had not set them over the property at the outset."
+          },
+          ahaMoment: "The word \"hand me\" is used to support the answer about the river, since the teaching does not say \"give\".",
+          learningBlocker: "Rav Ashi does not disagree with the baraita. He says which case it is speaking about.",
+          memoryAnchor: "Already set over it: as good as burned."
+        },
+        lines: [
+          { id: "bavakamma-117a-l17", kind: "gemara", he: "רַב הוּנָא בַּר יְהוּדָה אִיקְּלַע לְבֵי אֶבְיוֹנֵי.\nאֲתָא לְקַמֵּיהּ דְּרָבָא, אֲמַר לֵיהּ: כְּלוּם מַעֲשֶׂה בָּא לִידָךְ? אֲמַר לֵיהּ: יִשְׂרָאֵל שֶׁאֲנָסוּהוּ גּוֹיִם\nוְהֶרְאָה מָמוֹן חֲבֵירוֹ בָּא לְיָדִי, וְחִיַּיבְתִּיו.",
+            vilna_line: 17, en: "§ The Gemara returns to the matter of one who showed another’s field to thugs. <b>Rav Huna bar Yehuda happened</b> to come <b>to</b> the town of <b>Bei Abiyonei</b> and <b>came before Rava,</b> who <b>said to him: Did any</b> legal <b>incident come to you</b> for judgment recently? Rav Huna bar Yehuda <b>said to him:</b> There was a case of <b>a Jew whom gentiles coerced and,</b> as a result <b>he showed</b> them <b>property</b> belonging to <b>another,</b> which the gentiles later seized. He <b>came to me</b> for judgment, <b>and I deemed</b> him <b>liable</b> to compensate the owner for the loss.", en_lit: "Rav Huna bar Yehuda happened to Bei Abiyonei came before Rava, said to him: Did any incident come to you said to him: a Jew whom gentiles coerced and, he showed property another, came to me and I deemed liable",
+            sefaria_ref: "Bava_Kamma.117a.10", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l19", kind: "gemara", he: "אֲמַר לֵיהּ: אַהְדַּר עוֹבָדָא לְמָרֵיהּ, דְּתַנְיָא:\nיִשְׂרָאֵל שֶׁאֲנָסוּהוּ גּוֹיִם וְהֶרְאָה מָמוֹן חֲבֵירוֹ – פָּטוּר, וְאִם נָטַל וְנָתַן בַּיָּד – חַיָּיב!",
+            vilna_line: 19, en: "Rava <b>said to</b> Rav Huna bar Yehuda: <b>Reverse</b> your decision in this <b>case</b> and return the money <b>to its owner,</b> i.e., the thug, <b>as it is taught</b> in a <i>baraita</i>: In the case of <b>a Jew whom gentiles coerced and,</b> as a result <b>he showed</b> them <b>property</b> belonging to <b>another</b> that the gentiles later seized, he is <b>exempt</b> from reimbursing the owner of the property. <b>But if he</b> actively <b>took</b> the property <b>and gave</b> it to the gentiles <b>by</b> his own <b>hand,</b> he is <b>liable</b> to compensate the owner.", en_lit: "said to Reverse case to its owner, as it is taught a Jew whom gentiles coerced and, he showed property another exempt But if he took and gave by hand, liable",
+            sefaria_ref: "Bava_Kamma.117a.11", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l21a", kind: "gemara", he: "אָמַר רַבָּה: אִם הֶרְאָה מֵעַצְמוֹ, כְּנָשָׂא וְנָתַן בַּיָּד דָּמֵי.",
+            vilna_line: 21, en: "The Gemara adds that <b>Rabba says: If he showed</b> the gentiles the property <b>of his own</b> volition, it is <b>as though he</b> actively <b>took</b> the property <b>and gave</b> it to the gentiles <b>by</b> his own <b>hand,</b> and he is liable to compensate the owner.", en_lit: "Rabba says: If he showed of his own as though he took and gave by hand,",
+            sefaria_ref: "Bava_Kamma.117a.12", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l21b", kind: "gemara", he: "הָהוּא גַּבְרָא דַּאֲנָסוּהוּ גּוֹיִם,\nוְאַחְוִי אַחַמְרָא דְּרַב מָרִי בְּרֵיהּ דְּרַב פִּנְחָס בְּרֵיהּ דְּרַב חִסְדָּא. אֲמַרוּ לֵיהּ: ״דְּרִי\nוְאַמְטִי בַּהֲדַן״, דְּרָא וְאַמְטִי בַּהֲדַיְיהוּ. אֲתָא לְקַמֵּיהּ דְּרַב אָשֵׁי, פַּטְרִינֵּיהּ.",
+            vilna_line: 21, en: "The Gemara recounts another incident: There was <b>a certain man that gentiles</b> had <b>coerced and</b> so <b>he showed them the wine of Rav Mari, son of Rav Pineḥas, son of Rav Ḥisda, and</b> the gentiles <b>said to him: Carry</b> the wine <b>and bring it with us.</b> Complying with the gentiles, <b>he carried and brought</b> it <b>with them.</b> The case <b>came before Rav Ashi,</b> and he <b>exempted</b> the man from compensating Rav Mari for the wine.", en_lit: "a certain man that gentiles coerced and he showed them the wine of Rav Mari, son of Rav Pineḥas, son of Rav Ḥisda, and said to him: Carry and bring it with us. he carried and brought with them. came before Rav Ashi, exempted",
+            sefaria_ref: "Bava_Kamma.117a.13", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l23", kind: "gemara", he: "אֲמַרוּ לֵיהּ רַבָּנַן\nלְרַב אָשֵׁי, וְהָתַנְיָא: אִם נָשָׂא וְנָתַן בַּיָּד – חַיָּיב! אֲמַר לְהוּ: הָנֵי מִילֵּי הֵיכָא דְּלָא אוֹקְמֵיהּ\nעִילָּוֵיהּ מֵעִיקָּרָא, אֲבָל הֵיכָא דְּאוֹקְמֵיהּ עִילָּוֵיהּ מֵעִיקָּרָא – מִיקְלֵי קַלְיֵיהּ.",
+            vilna_line: 23, en: "<b>The Rabbis said to Rav Ashi: But isn’t it taught</b> in a <i>baraita</i>: <b>If</b> he <b>took</b> the property <b>and manually transferred</b> it to the gentiles, he is <b>liable</b> to compensate the owner? Rav Ashi <b>said to them: That statement applies</b> only in a case <b>where</b> the Jew <b>did not bring</b> the gentiles <b>to</b> the property <b>at the outset; but if he brought</b> the gentiles <b>to</b> the property <b>at the outset,</b> it is as though <b>he</b> already <b>burned</b> it, as the gentiles then had access to the property. Since the damage inflicted by the Jew was committed by merely showing the wine to the gentiles, he is exempt from payment even though he later actively carried the wine with his hands.", en_lit: "The Rabbis said to Rav Ashi: But isn’t it taught If took and manually transferred liable said to them: That statement applies where did not bring to at the outset; but if he brought to at the outset, he burned",
+            sefaria_ref: "Bava_Kamma.117a.14", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l25", kind: "gemara", he: "אֵיתִיבֵיהּ\nרַבִּי אֲבָהוּ לְרַב אָשֵׁי: אָמַר לוֹ אַנָּס ״הוֹשֵׁיט לִי פְּקִיעַ עָמִיר זֶה, אוֹ אֶשְׁכּוֹל עֲנָבִים\nזֶה״, וְהוֹשִׁיט לוֹ – חַיָּיב! הָכָא בְּמַאי עָסְקִינַן – כְּגוֹן דְּקָאֵי בִּתְרֵי עֶבְרֵי נַהֲרָא.",
+            vilna_line: 25, en: "<b>Rabbi Abbahu raised an objection to</b> the opinion of <b>Rav Ashi</b> from a <i>baraita</i>: In a case where <b>a ruffian said to</b> a Jew: <b>Pass me this bundle of grain, or this cluster of grapes, and</b> the Jew <b>passed it to him,</b> the Jew is <b>liable</b> to pay the owner of the grain or the grapes. Since the ruffian was already present, it is evident from this <i>baraita</i> that one who hands over another’s property to a third party is liable despite the fact that the latter already had access to it. Rav Ashi answered: <b>With what are we dealing here?</b> We are dealing with a case <b>where</b> the Jew and the ruffian were <b>standing on two</b> different <b>sides of a river,</b> so that the ruffian did not have access to the item when the Jew passed it to him.", en_lit: "Rabbi Abbahu raised an objection to Rav Ashi a ruffian said to Pass me this bundle of grain, or this cluster of grapes, and passed it to him, liable With what are we dealing here? where standing on two sides of a river,",
+            sefaria_ref: "Bava_Kamma.117a.15", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l27", kind: "gemara", he: "דַּיְקָא\nנָמֵי, דְּקָתָנֵי ״הוֹשֵׁיט״ וְלָא תָּנֵי ״תֵּן״, שְׁמַע מִינַּהּ.",
+            vilna_line: 27, en: "The Gemara points out that the language of the <i>baraita</i> <b>is also precise</b> according to this explanation, <b>as it teaches</b> its ruling using the term: <b>Pass,</b> which indicates that the ruffian could not have reached the item himself, <b>and</b> it <b>did not teach</b> using the term: <b>Give,</b> which would indicate that the ruffian was standing next to the other individual. The Gemara concludes: <b>Learn from</b> the language of the <i>baraita</i> that Rav Ashi’s interpretation is correct.", en_lit: "is also precise as it teaches Pass, and did not teach Give, Learn from",
+            sefaria_ref: "Bava_Kamma.117a.16", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s02-step-01",
+            type: "case",
+            label: "A case from Bei Abiyonei",
+            speaker: "Rava; Rav Huna bar Yehuda",
+            text: "Rav Huna bar Yehuda happened to be in Bei Abiyonei and came before Rava, who asked him whether any case had come to him. He said: a Jew whom non-Jews forced, and who showed another person's property, came to me and I made him liable.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l17",
+                vilnaLine: 17,
+                note: "Rav Huna bar Yehuda"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l17",
+                vilnaLine: 18,
+                note: "Did any case come to you"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l17",
+                vilnaLine: 19,
+                note: "I made him liable"
+              }
+            ]
+          },
+          {
+            id: "s02-step-02",
+            type: "ruling",
+            label: "Reverse the ruling",
+            speaker: "Rava, citing a baraita",
+            text: "Return the matter to its owner, that is, undo the ruling against that man, for it was taught: a Jew whom non-Jews forced, and who showed another person's property, is exempt. If he took it and gave it by hand, he is liable. Rashi explains why he is liable: he saved himself with another person's property.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l19",
+                vilnaLine: 19,
+                note: "Return the matter"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l19",
+                vilnaLine: 20,
+                note: "Exempt; by hand, liable"
+              }
+            ]
+          },
+          {
+            id: "s02-step-03",
+            type: "qualification",
+            label: "He showed it of his own accord",
+            speaker: "Rabbah",
+            text: "If he showed it of his own accord, he is like one who took it and gave it by hand. Rashi explains: without being forced.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l21a",
+                vilnaLine: 21,
+                note: "Of his own accord"
+              }
+            ]
+          },
+          {
+            id: "s02-step-04",
+            type: "case",
+            label: "Rav Mari's wine",
+            speaker: "Gemara; Rav Ashi",
+            text: "Non-Jews forced a man, and he showed them the wine of Rav Mari, son of Rav Pinchas, son of Rav Chisda. They told him to lift it and bring it with them, and he did. He came before Rav Ashi, who exempted him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l21b",
+                vilnaLine: 22,
+                note: "Rav Mari's wine"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l21b",
+                vilnaLine: 23,
+                note: "Rav Ashi exempted him"
+              }
+            ]
+          },
+          {
+            id: "s02-step-05",
+            type: "objection",
+            label: "But he gave it by hand",
+            speaker: "The Rabbis, to Rav Ashi",
+            text: "Was it not taught that if he took it and gave it by hand he is liable?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l23",
+                vilnaLine: 24,
+                note: "By hand, liable"
+              }
+            ]
+          },
+          {
+            id: "s02-step-06",
+            type: "answer",
+            label: "It was already as good as burned",
+            speaker: "Rav Ashi",
+            text: "That is said where he did not set them over it at the outset. Where he set them over it at the outset, he has already burned it. Rashi explains that the man, being forced, set the non-Jews over the wine. At that moment he was exempt, and what he then carried was already theirs.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l23",
+                vilnaLine: 24,
+                note: "Where he did not set him"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l23",
+                vilnaLine: 25,
+                note: "He has already burned it"
+              }
+            ]
+          },
+          {
+            id: "s02-step-07",
+            type: "objection",
+            label: "\"Hand me this bundle\"",
+            speaker: "Rabbi Abbahu, to Rav Ashi",
+            text: "If an oppressor said to him, \"Hand me this bundle of sheaves\" or \"this cluster of grapes\", and he handed it to him, he is liable. Rashi explains the objection: he is liable for giving it by hand even though the non-Jew is standing over the property.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l25",
+                vilnaLine: 26,
+                note: "\"Hand me this bundle\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l25",
+                vilnaLine: 27,
+                note: "He is liable"
+              }
+            ]
+          },
+          {
+            id: "s02-step-08",
+            type: "answer",
+            label: "Two sides of a river",
+            speaker: "Gemara",
+            text: "Here we are dealing with a case where they stand on two sides of a river. Rashi explains that the non-Jew is on one side and the sheaves are on the other, so he could not take them if this man did not hand them over.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l25",
+                vilnaLine: 27,
+                note: "Two sides of a river"
+              }
+            ]
+          },
+          {
+            id: "s02-step-09",
+            type: "support",
+            label: "\"Hand me\", not \"give\"",
+            speaker: "Gemara",
+            text: "This is also precise, for it teaches \"hand me\" and does not teach \"give\". Learn from this.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l27",
+                vilnaLine: 28,
+                note: "\"Hand me\" and not \"give\""
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "Whoever carries another person's property to those who forced him is always liable.",
+            correction: "Rav Ashi exempted a man who carried the wine, since he had set them over it at the outset."
+          },
+          {
+            misconception: "Rabbah's ruling about one who shows property speaks of a man who was forced.",
+            correction: "Rabbah speaks of one who showed it of his own accord, and Rashi explains: without being forced."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "117a",
+            sugyaId: "bavakamma-117a-s03",
+            reason: "It is about a man who gave a disputed net to the king's officer."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "A man pointing at wine, beside a man handing the wine over"
+          },
+          {
+            type: "scene",
+            item: "A man handing a bundle of sheaves across a river"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "What does the baraita rule about a Jew who was forced and showed another person's property, and what if he gave it by hand?",
+            answer: "If he showed it he is exempt, and if he took it and gave it by hand he is liable.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l19",
+                vilnaLine: 20,
+                note: "Exempt; by hand, liable"
+              }
+            ]
+          },
+          {
+            question: "The man in Rav Ashi's case carried the wine himself. Why was he exempt?",
+            answer: "He had set the non-Jews over the wine at the outset, so it was already as good as burned.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l23",
+                vilnaLine: 25,
+                note: "He has already burned it"
+              }
+            ]
+          }
+        ],
+        finalRuling: "A baraita rules that a Jew who was forced by non-Jews and showed another person's property is exempt, and that if he took it and gave it by hand he is liable. Rav Ashi applies the second part where he had not set them over it at the outset.",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "forced-to-show-property",
+          "giving-by-hand",
+          "rav-ashi",
+          "rabbah",
+          "non-jews",
+          "saving-oneself-with-anothers-property"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-117a-s03",
+        canonicalRef: "Bava Kamma 117a",
+        daf: "117a",
+        sugyaNumber: 3,
+        lineRange: {
+          startLineId: "bavakamma-117a-l28",
+          endLineId: "bavakamma-117a-l28",
+          startVilnaLine: 28,
+          endVilnaLine: 31
+        },
+        display: {
+          title: "The disputed net given to the king's officer",
+          whats: "Two people were quarreling over a net, and each said that it was his. One of them went and gave it to the king's officer. Abaye says that he can say: when I gave it over, I gave what was mine. Rava answers him: is that in his power? Instead, Rava says, he is put under a ban until he brings the net and stands in court.",
+          hint: "Can a person hand over something in dispute and defend himself by saying that it was his own?"
+        },
+        learning: {
+          learnerQuestion: "What happens to someone who gives away a disputed thing before the court has judged it?",
+          coreTension: "The man says that the net is his, so he gave away his own. But the other man says the same about the net.",
+          coreMove: "Abaye accepts the man's claim as his defense. Rava does not leave it in his power, and requires him to bring the net and be judged.",
+          resolution: "Abaye and Rava disagree, and the Gemara adds nothing after Rava's words.",
+          takeaway: {
+            type: "legal_principle",
+            text: "Rava holds that the man who gave the disputed net to the king's officer is under a ban until he brings it and stands in court."
+          },
+          ahaMoment: "Rava does not say whose net it is. He says that the man must bring it and stand in court.",
+          learningBlocker: "Abaye's words are what the man can say for himself. They are not a finding that the net was really his.",
+          memoryAnchor: "\"It is mine\", said both of them."
+        },
+        lines: [
+          { id: "bavakamma-117a-l28", kind: "gemara", he: "הָהוּא שׁוּתָא דַּהֲווֹ מִנְּצוּ עֲלַהּ בֵּי תְרֵי. הַאי\nאָמַר: דִּידִי הוּא, וְהַאי אָמַר: דִּידִי הוּא. אֲזַל חַד מִנַּיְיהוּ וּמַסְרַהּ לְפַרְהַגְ[בָּ]נָא דְמַלְכָּא.\nאָמַר אַבָּיֵי, יָכוֹל לוֹמַר: אֲנָא כִּי מְסַרִי – דִּידִי מְסַרִי. אֲמַר לֵיהּ רָבָא: וְכׇל כְּמִינֵּיהּ?! אֶלָּא אָמַר\nרָבָא: מְשַׁמְּתִינַן לֵיהּ עַד דְּמַיְיתֵי לֵיהּ וְקָאֵי בְּדִינָא.",
+            vilna_line: 28, en: "The Gemara relates another incident: There was <b>a certain</b> fishing <b>net over which two</b> people <b>were quarreling. This one said: It is mine, and that one said: It is mine. One of them went and gave it to an officer [<i>lefarhagna</i>] of the king. Abaye said:</b> He is exempt from payment because <b>he can say</b> to the court: <b>When I gave</b> it to the official, <b>I gave</b> what is <b>mine. Rava said to</b> Abaye: <b>And is it in his</b> power to do so when the ownership of the net is the subject of dispute? <b>Rather, Rava said: We excommunicate him until he brings</b> the net back <b>and stands in court</b> for adjudication.", en_lit: "a certain net over which two were quarreling. This one said: It is mine, and that one said: It is mine. One of them went and gave it to an officer [lefarhagna] of the king. Abaye said: he can say When I gave I gave mine. Rava said to And is it in his Rather, Rava said: We excommunicate him until he brings and stands in court",
+            sefaria_ref: "Bava_Kamma.117a.17", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s03-step-01",
+            type: "case",
+            label: "Two people and one net",
+            speaker: "Gemara",
+            text: "Two people were quarreling over a net (shuta). This one said \"It is mine\" and that one said \"It is mine\". One of them went and gave it to the king's officer. Rashi explains that it is a net for fish or for animals.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l28",
+                vilnaLine: 28,
+                note: "The net they quarreled over"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l28",
+                vilnaLine: 29,
+                note: "One gave it to the officer"
+              }
+            ]
+          },
+          {
+            id: "s03-step-02",
+            type: "position",
+            label: "\"I gave what is mine\"",
+            speaker: "Abaye",
+            text: "He can say: when I gave it over, I gave over what is mine.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l28",
+                vilnaLine: 30,
+                note: "\"I gave what is mine\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-03",
+            type: "objection",
+            label: "Is it in his power?",
+            speaker: "Rava, to Abaye",
+            text: "And is that entirely in his power?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l28",
+                vilnaLine: 30,
+                note: "Is it in his power"
+              }
+            ]
+          },
+          {
+            id: "s03-step-04",
+            type: "ruling",
+            label: "A ban until he comes to court",
+            speaker: "Rava",
+            text: "Rather, we put him under a ban until he brings it and stands in court.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l28",
+                vilnaLine: 31,
+                note: "A ban until he brings it"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "Rava decides that the net belongs to the other man.",
+            correction: "Rava does not decide who owns it. He requires the man to bring the net and stand in court."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "117a",
+            sugyaId: "bavakamma-117a-s02",
+            reason: "It is about people who were forced to show another person's property or hand it over."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "scene",
+            item: "Two people quarreling over one net, and one of them giving it to the king's officer"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "What defense does Abaye say that the man has?",
+            answer: "He can say that when he gave the net over, he gave over what was his.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l28",
+                vilnaLine: 30,
+                note: "\"I gave what is mine\""
+              }
+            ]
+          },
+          {
+            question: "Until when does Rava keep the man under a ban?",
+            answer: "Until he brings the net and stands in court.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l28",
+                vilnaLine: 31,
+                note: "A ban until he brings it"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intro",
+        alternateAngles: [],
+        topicTags: [
+          "disputed-ownership",
+          "net",
+          "ban",
+          "abaye",
+          "rava",
+          "kings-officer"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-117a-s04",
+        canonicalRef: "Bava Kamma 117a",
+        daf: "117a",
+        sugyaNumber: 4,
+        lineRange: {
+          startLineId: "bavakamma-117a-l31",
+          endLineId: "bavakamma-117a-l36",
+          startVilnaLine: 31,
+          endVilnaLine: 38
+        },
+        display: {
+          title: "\"I will show it\": Rav, Rav Kahana and the straw",
+          whats: "A man wanted to show another person's straw. He came before Rav, who told him, \"Do not show it, do not show it\", and he answered, \"I will show it, I will show it\". Rav Kahana, who was sitting before Rav, dislodged the man's neck; Rashi explains that he broke it. Rav read a verse over him, about sons lying in the streets like a to'o in a net, and compared a Jew's property in the hands of non-Jews to an animal caught in a net. Then Rav told Rav Kahana that the Greeks, unlike the Persians before them, are particular about bloodshed. He told him to go up to the Land of Israel and to accept on himself not to raise difficulties to Rabbi Yochanan for seven years.",
+          hint: "If Rav brings a verse that speaks to what Rav Kahana did, why does he still tell him to leave?"
+        },
+        learning: {
+          learnerQuestion: "How does Rav respond when Rav Kahana dislodges the neck of a man who insisted on showing another person's straw?",
+          coreTension: "Rav reads a verse about property that falls into the hands of non-Jews, and Rashi explains that he is telling Rav Kahana he did well. Yet Rav also tells him to go away.",
+          coreMove: "Rav speaks about two things: first a Jew's property that falls into the hands of non-Jews, and then the Greeks, who are particular about bloodshed.",
+          resolution: "Rav sends Rav Kahana to the Land of Israel, with the condition that he not raise difficulties to Rabbi Yochanan for seven years.",
+          takeaway: {
+            type: "conceptual",
+            text: "Rav compares a Jew's property that has fallen into the hands of non-Jews to a to'o that has fallen into a net: no mercy is shown."
+          },
+          ahaMoment: "Rav's reason for sending Rav Kahana away is about the Greeks. It is not a criticism of what he did.",
+          learningBlocker: "The verse speaks of \"your sons\" and an animal in a net. Rav explains the comparison himself: the animal is like a Jew's property, and the net is like the hands of non-Jews.",
+          memoryAnchor: "Like a to'o in a net."
+        },
+        lines: [
+          { id: "bavakamma-117a-l31", kind: "gemara", he: "הָהוּא גַּבְרָא דַּהֲוָה בָּעֵי\nאַחְווֹיֵי אַתִּיבְנָא דְחַבְרֵיהּ. אֲתָא לְקַמֵּיהּ דְּרַב, אֲמַר לֵיהּ: ״לָא תַּחְוֵי וְלָא תַּחְוֵי!״ אֲמַר לֵיהּ: ״מַחְוֵינָא\nוּמַחְוֵינָא!״ יָתֵיב רַב כָּהֲנָא קַמֵּיהּ דְּרַב, שַׁמְטֵיהּ לְקוֹעֵיהּ מִינֵּיהּ.",
+            vilna_line: 31, en: "The Gemara relates another incident: There was <b>a certain man who desired to show another</b> individual’s <b>straw</b> to the gentile authorities, who would seize it. <b>He came before Rav,</b> who <b>said to him: Do not show</b> it <b>and do not show</b> it, i.e., you are absolutely prohibited from showing it. The man <b>said to him: I will show</b> it <b>and I will show</b> it, i.e., I will certainly show it. <b>Rav Kahana was sitting before Rav,</b> and, hearing the man’s disrespectful response, <b>he dislodged</b> the man’s <b>neck from him,</b> i.e., he broke his neck and killed him.", en_lit: "a certain man who desired to show another straw He came before Rav, said to him: Do not show and do not show said to him: I will show and I will show Rav Kahana was sitting before Rav, he dislodged neck from him,",
+            sefaria_ref: "Bava_Kamma.117a.18", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l33", kind: "gemara", he: "קָרֵי רַב עִילָּוֵיהּ:\n״בָּנַיִךְ עֻלְּפוּ שָׁכְבוּ בְּרֹאשׁ כׇּל חוּצוֹת כְּתוֹא מִכְמָר״; מָה תּוֹא זֶה, כֵּיוָן שֶׁנָּפַל\nבְּמִכְמָר – אֵין מְרַחֲמִין עָלָיו; אַף מָמוֹן שֶׁל יִשְׂרָאֵל, כֵּיוָן שֶׁנָּפַל בְּיַד גּוֹיִם – אֵין\nמְרַחֲמִין עָלָיו.",
+            vilna_line: 33, en: "Seeing Rav Kahana’s action, <b>Rav read</b> the following verse <b>about him: “Your sons have fainted, they lie at the head of all the streets, as an antelope in a net”</b> (Isaiah 51:20). <b>Just as</b> with regard to <b>this antelope, once it falls into the net,</b> the hunter <b>does not have mercy upon it, so too</b> with regard to <b>the money of a Jew, once it falls into the hand of gentiles, they do not have mercy upon him,</b> i.e., the Jew. Since gentiles who seek a Jew’s money will kill him in order to seize the property, Rav Kahana acted appropriately when he broke the miscreant’s neck, as he protected the Jew’s property and, by extension, the Jew himself.", en_lit: "Rav read about him: “Your sons have fainted, they lie at the head of all the streets, as an antelope in a net” Just as this antelope, once it falls into the net, does not have mercy upon it, so too the money of a Jew, once it falls into the hand of gentiles, they do not have mercy upon him,",
+            sefaria_ref: "Bava_Kamma.117a.19", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l36", kind: "gemara", he: "אֲמַר לֵיהּ רַב: ״כָּהֲנָא, עַד הָאִידָּנָא הֲווֹ פָּרְסָאֵי – דְּלָא קָפְדִי אַשְּׁפִיכוּת דָּמִים,\nוְהַשְׁתָּא אִיכָּא יַוְונָאֵי – דְּקָפְדוּ אַשְּׁפִיכוּת דָּמִים, וְאָמְרִי ׳מַרְדִּין, מַרְדִּין׳. קוּם סַק לְאַרְעָא\nדְיִשְׂרָאֵל, וְקַבֵּיל עֲלָךְ דְּלָא תַּקְשֵׁי לְרַבִּי יוֹחָנָן שֶׁבַע שְׁנִין״.",
+            vilna_line: 36, en: "<b>Rav</b> then <b>said to</b> Rav Kahana: <b>Kahana, until now there were Persian</b> rulers <b>who were not particular about bloodshed. But now there are Greeks who are particular about bloodshed, and they</b> will <b>say: Murder [<i>meradin</i>], murder,</b> and they will press charges against you. Therefore, <b>get up</b> and <b>ascend to Eretz Yisrael</b> to study there under Rabbi Yoḥanan, <b>and accept upon yourself that you will not raise</b> any <b>difficulties to</b> the statements of <b>Rabbi Yoḥanan</b> for <b>seven years.</b>", en_lit: "Rav said to Kahana, until now there were Persian who were not particular about bloodshed. But now there are Greeks who are particular about bloodshed, and they say: Murder [meradin], murder, get up ascend to Eretz Yisrael and accept upon yourself that you will not raise difficulties to Rabbi Yoḥanan seven years.",
+            sefaria_ref: "Bava_Kamma.117a.20", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s04-step-01",
+            type: "narrative",
+            label: "\"Do not show it\"",
+            speaker: "Gemara; Rav",
+            text: "A man wanted to show another person's straw. He came before Rav, who said to him: do not show it, do not show it. He said to him: I will show it, I will show it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l31",
+                vilnaLine: 32,
+                note: "\"Do not show it\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l31",
+                vilnaLine: 33,
+                note: "\"I will show it\""
+              }
+            ]
+          },
+          {
+            id: "s04-step-02",
+            type: "narrative",
+            label: "Rav Kahana acts",
+            speaker: "Gemara",
+            text: "Rav Kahana was sitting before Rav, and he dislodged the man's neck. Rashi explains that he broke his neck.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l31",
+                vilnaLine: 33,
+                note: "Rav Kahana dislodged his neck"
+              }
+            ]
+          },
+          {
+            id: "s04-step-03",
+            type: "quotation",
+            label: "The verse",
+            speaker: "Rav",
+            text: "Rav read over him: \"Your sons have fainted, they lie at the head of all the streets, like a to'o in a net.\" Rashi explains that a to'o is an animal, the wild ox.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l33",
+                vilnaLine: 34,
+                note: "\"Your sons have fainted\""
+              }
+            ]
+          },
+          {
+            id: "s04-step-04",
+            type: "interpretation",
+            label: "The animal and the property",
+            speaker: "Rav",
+            text: "Just as with this to'o, once it falls into a net no mercy is shown to it, so with a Jew's property, once it falls into the hands of non-Jews no mercy is shown. Rashi adds: and you did well to kill him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l33",
+                vilnaLine: 35,
+                note: "Once it falls into the net"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l33",
+                vilnaLine: 36,
+                note: "No mercy"
+              }
+            ]
+          },
+          {
+            id: "s04-step-05",
+            type: "reason",
+            label: "Persians and Greeks",
+            speaker: "Rav, to Rav Kahana",
+            text: "Until now there were Persians, who were not particular about bloodshed. Now there are Greeks, who are particular about bloodshed and say \"mardin, mardin\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l36",
+                vilnaLine: 36,
+                note: "Persians"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l36",
+                vilnaLine: 37,
+                note: "Greeks"
+              }
+            ]
+          },
+          {
+            id: "s04-step-06",
+            type: "narrative",
+            label: "Go up to the Land of Israel",
+            speaker: "Rav, to Rav Kahana",
+            text: "Get up, go up to the Land of Israel, and accept on yourself not to raise difficulties to Rabbi Yochanan for seven years.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l36",
+                vilnaLine: 37,
+                note: "Get up, go up"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l36",
+                vilnaLine: 38,
+                note: "Seven years"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "Rav sent Rav Kahana away since he thought that he had done wrong.",
+            correction: "The reason Rav gives is that there are now Greeks, who are particular about bloodshed. Rashi explains Rav's words about the verse as telling him that he did well."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "117a",
+            sugyaId: "bavakamma-117a-s05",
+            reason: "It tells what happened when Rav Kahana went."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "scene",
+            item: "A man before Rav insisting \"I will show it\", with Rav Kahana sitting there"
+          },
+          {
+            type: "contrast",
+            item: "A wild ox caught in a net, beside a Jew's property in the hands of non-Jews"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "In Rav's comparison, what is like the animal in the net?",
+            answer: "A Jew's property that has fallen into the hands of non-Jews.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l33",
+                vilnaLine: 35,
+                note: "A Jew's property"
+              }
+            ]
+          },
+          {
+            question: "What difference between the Persians and the Greeks does Rav point to?",
+            answer: "The Persians were not particular about bloodshed, and the Greeks are.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l36",
+                vilnaLine: 36,
+                note: "Persians"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l36",
+                vilnaLine: 37,
+                note: "Greeks"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "rav",
+          "rav-kahana",
+          "showing-anothers-property",
+          "bloodshed",
+          "persians-and-greeks",
+          "land-of-israel"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-117a-s05",
+        canonicalRef: "Bava Kamma 117a",
+        daf: "117a",
+        sugyaNumber: 5,
+        lineRange: {
+          startLineId: "bavakamma-117a-l38",
+          endLineId: "bavakamma-117a-l51",
+          startVilnaLine: 38,
+          endVilnaLine: 51
+        },
+        display: {
+          title: "The lion from Babylonia: Rav Kahana before Rabbi Yochanan",
+          whats: "Rav Kahana finds Reish Lakish going over the day's lesson with the rabbis, and tells them of his difficulties and answers. Reish Lakish tells Rabbi Yochanan that a lion has come up from Babylonia. The next day Rav Kahana is seated in the first row, but he raises no difficulty and is moved back seven rows, and Rabbi Yochanan says that the lion has become a fox. Rav Kahana asks that the seven rows take the place of the seven years Rav told him, and begins to raise difficulties. He is put back in the first row, and one by one the seven cushions are pulled from under Rabbi Yochanan. Rabbi Yochanan then sees Rav Kahana's split lips, thinks that he is laughing at him and is hurt, and Rav Kahana dies. The next day the rabbis tell Rabbi Yochanan that this is Rav Kahana's way. Rabbi Yochanan goes to the cave, and the sentence is cut off at the foot of the amud.",
+          hint: "Why does the scholar whom Reish Lakish called a lion sit so silently that Rabbi Yochanan calls him a fox?"
+        },
+        learning: {
+          learnerQuestion: "What happens when Rav Kahana sits before Rabbi Yochanan and first keeps silent, then speaks?",
+          coreTension: "Reish Lakish calls Rav Kahana a lion, but at first he raises no difficulty at all. His own words show that he has the seven years that Rav told him in mind.",
+          coreMove: "Rav Kahana asks that the seven rows he was moved back count in exchange for the seven years, and then asks Rabbi Yochanan to start again.",
+          resolution: "Rav Kahana's difficulties bring him back to the first row and leave Rabbi Yochanan sitting on the ground. Rabbi Yochanan's mistake about his lips is explained to him only on the day after Rav Kahana died. What he sees at the cave is cut off at the foot of the amud.",
+          takeaway: {
+            type: "conceptual",
+            text: "Rabbi Yochanan thought that Rav Kahana was laughing at him, and the rabbis told him the next day that this was his way."
+          },
+          ahaMoment: "The number seven runs through the story: seven years, seven rows and seven cushions.",
+          learningBlocker: "The lines often say \"he said\" without a name. Rabbi Yochanan is the one who states each teaching, and Rav Kahana is the one who raises, or does not raise, a difficulty.",
+          memoryAnchor: "Seven rows for seven years."
+        },
+        lines: [
+          { id: "bavakamma-117a-l38", kind: "gemara", he: "אֲזַיל, אַשְׁכְּחֵיהּ\nלְרֵישׁ לָקִישׁ דְּיָתֵיב וְקָא מְסַיֵּים מְתִיבְתָּא דְיוֹמָא לְרַבָּנַן. אֲמַר לְהוּ: רֵישׁ לָקִישׁ\nהֵיכָא? אֲמַרוּ לֵיהּ: אַמַּאי? אֲמַר לְהוּ: הַאי קוּשְׁיָא וְהַאי קוּשְׁיָא, וְהַאי פֵּירוּקָא וְהַאי\nפֵּירוּקָא. אֲמַרוּ לֵיהּ לְרֵישׁ לָקִישׁ. אֲזַל רֵישׁ לָקִישׁ אֲמַר לֵיהּ לְרַבִּי יוֹחָנָן: ״אֲרִי עָלָה מִבָּבֶל,\nלְעַיֵּין מָר בִּמְתִיבְתָּא דְּלִמְחַר״.",
+            vilna_line: 38, en: "Rav Kahana <b>went</b> to Eretz Yisrael and <b>found Reish Lakish, who was sitting and reviewing</b> Rabbi Yoḥanan’s <b>daily</b> lecture in the <b>academy for the Rabbis,</b> i.e., the students in the academy. When he finished, Rav Kahana <b>said to</b> the students: <b>Where is Reish Lakish? They said to him: Why</b> do you wish to see him? Rav Kahana <b>said to them:</b> I have <b>this difficulty and that difficulty</b> with his review of Rabbi Yoḥanan’s lecture, <b>and this resolution and that resolution</b> to the questions he raised. <b>They told</b> this to <b>Reish Lakish. Reish Lakish</b> then <b>went and said to Rabbi Yoḥanan: A lion has ascended from Babylonia,</b> and <b>the Master</b> ought <b>to examine</b> the discourse he will deliver <b>in the academy tomorrow,</b> as Rav Kahana may raise difficult questions about the material.", en_lit: "went found Reish Lakish, who was sitting and reviewing daily academy for the Rabbis, said to Where is Reish Lakish? They said to him: Why said to them: this difficulty and that difficulty and this resolution and that resolution They told Reish Lakish. Reish Lakish went and said to Rabbi Yoḥanan: A lion has ascended from Babylonia, the Master to examine in the academy tomorrow,",
+            sefaria_ref: "Bava_Kamma.117a.21", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l42", kind: "gemara", he: "לִמְחַר אוֹתְבוּהּ בְּדָרָא קַמָּא קַמֵּיהּ דְּרַבִּי יוֹחָנָן. אָמַר\nשְׁמַעְתְּתָא – וְלָא אַקְשִׁי, שְׁמַעְתְּתָא – וְלָא אַקְשִׁי; אַנְחֲתֵיהּ אֲחוֹרֵי שְׁבַע דָּרֵי, עַד\nדְּאוֹתְבֵיהּ בְּדָרָא בָּתְרָא. אֲמַר לֵיהּ רַבִּי יוֹחָנָן לְרַבִּי שִׁמְעוֹן בֶּן לָקִישׁ: ״אֲרִי שֶׁאָמַרְתָּ – נַעֲשָׂה\nשׁוּעָל!״",
+            vilna_line: 42, en: "<b>The next day, they seated</b> Rav Kahana <b>in the first row, in front of Rabbi Yoḥanan.</b> Rabbi Yoḥanan <b>stated a <i>halakha</i> and</b> Rav Kahana <b>did not raise a difficulty,</b> in accordance with Rav’s instruction. Rabbi Yoḥanan stated another <b><i>halakha</i> and</b> again, Rav Kahana <b>did not raise a difficulty.</b> As a result, <b>they placed</b> Rav Kahana further <b>back</b> by one row. This occurred until he had been moved back <b>seven rows, until he was seated in the last row. Rabbi Yoḥanan said to Rabbi Shimon ben Lakish: The lion you mentioned has become a fox,</b> i.e., he is not knowledgeable.", en_lit: "The next day, they seated in the first row, in front of Rabbi Yoḥanan. stated a halakha and did not raise a difficulty, halakha and did not raise a difficulty. they placed back seven rows, until he was seated in the last row. Rabbi Yoḥanan said to Rabbi Shimon ben Lakish: The lion you mentioned has become a fox,",
+            sefaria_ref: "Bava_Kamma.117a.22", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l45", kind: "gemara", he: "אָמַר: יְהֵא רַעֲוָא דְּהָנֵי שְׁבַע דָּרֵי לִהְווֹ חִילּוּף שְׁבַע שְׁנִין דַּאֲמַר לִי רַב. קָם אַכַּרְעֵיהּ, אֲמַר לֵיהּ: ״נֶהְדַּר מָר בְּרֵישָׁא״.\nאֲמַר שְׁמַעְתְּתָא, וְאַקְשִׁי. אוֹקְמֵיהּ בְּדָרָא קַמָּא. אָמַר שְׁמַעְתְּתָא, וְאַקְשִׁי.",
+            vilna_line: 45, en: "Rav Kahana <b>said</b> to himself: <b>May it be</b> God’s <b>will that these seven rows</b> I have been moved <b>should replace the seven years that Rav told me</b> to wait before raising difficulties to the statements of Rabbi Yoḥanan. <b>He stood up on his feet and said to</b> Rabbi Yoḥanan: Let the <b>Master go back to the beginning</b> of the discourse and repeat what he said. Rabbi Yoḥanan <b>stated a <i>halakha</i> and</b> Rav Kahana <b>raised a difficulty.</b> Therefore, <b>they placed him in the first row,</b> and again, Rav Yoḥanan <b>stated a <i>halakha</i>, and he raised a difficulty.</b>", en_lit: "said May it be will that these seven rows should replace the seven years that Rav told me He stood up on his feet and said to Master go back to the beginning stated a halakha and raised a difficulty. they placed him in the first row, stated a halakha, and he raised a difficulty.",
+            sefaria_ref: "Bava_Kamma.117a.23", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l46", kind: "gemara", he: "רַבִּי יוֹחָנָן הֲוָה יָתֵיב אַשְּׁבַע בִּסְתַּרְקֵי,\nשָׁלְפִי לֵיהּ חֲדָא בִּסְתַּרְקָא מִתּוּתֵיהּ. אֲמַר שְׁמַעְתְּתָא – וְאַקְשִׁי לֵיהּ, עַד דְּשָׁלְפִי לֵיהּ כּוּלְּהוּ בִּסְתַּרְקֵי מִתּוּתֵיהּ, עַד\nדְּיָתֵיב עַל אַרְעָא. רַבִּי יוֹחָנָן גַּבְרָא סָבָא הֲוָה וּמְסָרְחִי גְּבִינֵיהּ, אֲמַר לְהוּ: דַּלּוֹ לִי עֵינַי וְאֶחְזְיֵיהּ. דַּלּוֹ לֵיהּ\nבְּמַכְחַלְתָּא דְכַסְפָּא.",
+            vilna_line: 46, en: "<b>Rabbi Yoḥanan was sitting upon seven cushions [<i>bistarkei</i>]</b> so that he could be seen by all the students, <b>and</b> since he could not answer Rav Kahana’s questions, <b>he removed one cushion from under himself</b> to demonstrate that he was lowering himself out of respect for Rav Kahana. He then <b>stated</b> another <b><i>halakha</i> and</b> Rav Kahana <b>raised</b> another <b>difficulty.</b> This happened repeatedly <b>until</b> Rabbi Yoḥanan <b>removed all the cushions from underneath himself until he was sitting on the ground. Rabbi Yoḥanan was an old man and his eyebrows drooped</b> over his eyes. <b>He said to</b> his students: <b>Uncover my eyes for me and I will see</b> Rav Kahana, so <b>they uncovered</b> his eyes <b>for him with a silver eye brush.</b>", en_lit: "Rabbi Yoḥanan was sitting upon seven cushions [bistarkei] and he removed one cushion from under himself stated halakha and raised difficulty. until removed all the cushions from underneath himself until he was sitting on the ground. Rabbi Yoḥanan was an old man and his eyebrows drooped He said to Uncover my eyes for me and I will see they uncovered for him with a silver eye brush.",
+            sefaria_ref: "Bava_Kamma.117a.24", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l49", kind: "gemara", he: "חֲזָא דִּפְרִיטָה שִׂפְווֹתֵיהּ, סְבַר אַחוֹכֵי קָמְחַיֵּיךְ בֵּיהּ. חֲלַשׁ דַּעְתֵּיהּ, וְנָח נַפְשֵׁיהּ. לִמְחַר אֲמַר\nלְהוּ רַבִּי יוֹחָנָן לְרַבָּנַן: חָזֵיתוּ לְבַבְלָאָה הֵיכִי עָבֵיד? אֲמַרוּ לֵיהּ: דַּרְכֵּיהּ הָכִי. עָל לְגַבֵּי מְעָרְתָּא, חֲזָא דַּהֲוָה",
+            vilna_line: 49, en: "Once his eyes were uncovered, Rabbi Yoḥanan <b>saw that</b> Rav Kahana’s <b>lips were split</b> and <b>thought</b> that Rav Kahana <b>was smirking at him.</b> As a result, Rabbi Yoḥanan <b>was offended, and</b> Rav Kahana <b>died</b> as punishment for the fact that he offended Rabbi Yoḥanan. <b>The next day, Rabbi Yoḥanan said to the Rabbis,</b> his students: <b>Did you see how that Babylonian,</b> Rav Kahana, <b>behaved</b> in such a disrespectful manner? <b>They said to him: His</b> usual <b>manner</b> of appearance <b>is such,</b> and he was not mocking you. Hearing this, Rabbi Yoḥanan <b>went up to</b> Rav Kahana’s burial <b>cave</b> and <b>saw</b> that <b>it was</b>", en_lit: "saw that lips were split thought was smirking at him. was offended, and died The next day, Rabbi Yoḥanan said to the Rabbis, Did you see how that Babylonian, behaved They said to him: His manner is such, went up to cave saw it was",
+            sefaria_ref: "Bava_Kamma.117a.25", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117a-l51", kind: "gemara", he: "הדרא",
+            vilna_line: 51, en: "",
+            sefaria_ref: "Bava_Kamma.117a.26", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s05-step-01",
+            type: "narrative",
+            label: "Reish Lakish goes over the lesson",
+            speaker: "Gemara",
+            text: "He went and found Reish Lakish sitting and going over the day's lesson for the rabbis. Rashi explains that he was reviewing for them what Rabbi Yochanan had taught that day.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l38",
+                vilnaLine: 38,
+                note: "He went and found"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l38",
+                vilnaLine: 39,
+                note: "Going over the day's lesson"
+              }
+            ]
+          },
+          {
+            id: "s05-step-02",
+            type: "narrative",
+            label: "\"Where is Reish Lakish?\"",
+            speaker: "Rav Kahana; the rabbis",
+            text: "He asked them where Reish Lakish was, and they asked him why. He said: this difficulty and that difficulty, this answer and that answer. They told Reish Lakish.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l38",
+                vilnaLine: 40,
+                note: "This difficulty, that difficulty"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l38",
+                vilnaLine: 41,
+                note: "They told Reish Lakish"
+              }
+            ]
+          },
+          {
+            id: "s05-step-03",
+            type: "narrative",
+            label: "A lion from Babylonia",
+            speaker: "Reish Lakish, to Rabbi Yochanan",
+            text: "A lion has come up from Babylonia. Let the master look into tomorrow's lesson.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l38",
+                vilnaLine: 41,
+                note: "A lion has come up"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l38",
+                vilnaLine: 42,
+                note: "Tomorrow's lesson"
+              }
+            ]
+          },
+          {
+            id: "s05-step-04",
+            type: "narrative",
+            label: "Seven rows back",
+            speaker: "Gemara",
+            text: "The next day they seated him in the first row before Rabbi Yochanan. Rabbi Yochanan stated a teaching and he raised no difficulty, and another and he raised no difficulty. He was moved back seven rows, until he was seated in the last row.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l42",
+                vilnaLine: 42,
+                note: "In the first row"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l42",
+                vilnaLine: 43,
+                note: "He raised no difficulty"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l42",
+                vilnaLine: 44,
+                note: "In the last row"
+              }
+            ]
+          },
+          {
+            id: "s05-step-05",
+            type: "narrative",
+            label: "The lion has become a fox",
+            speaker: "Rabbi Yochanan, to Reish Lakish",
+            text: "The lion you spoke of has become a fox.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l42",
+                vilnaLine: 44,
+                note: "The lion you spoke of"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l42",
+                vilnaLine: 45,
+                note: "A fox"
+              }
+            ]
+          },
+          {
+            id: "s05-step-06",
+            type: "narrative",
+            label: "Seven rows for seven years",
+            speaker: "Rav Kahana",
+            text: "May it be the will that these seven rows be in exchange for the seven years that Rav told me. He stood up on his feet and said to Rabbi Yochanan: let the master go back to the beginning.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l45",
+                vilnaLine: 45,
+                note: "Seven rows for seven years"
+              }
+            ]
+          },
+          {
+            id: "s05-step-07",
+            type: "narrative",
+            label: "Back to the first row",
+            speaker: "Gemara",
+            text: "Rabbi Yochanan stated a teaching and Rav Kahana raised a difficulty. They placed him in the first row. He stated a teaching and Rav Kahana raised a difficulty.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l45",
+                vilnaLine: 46,
+                note: "He raised a difficulty"
+              }
+            ]
+          },
+          {
+            id: "s05-step-08",
+            type: "narrative",
+            label: "The seven cushions",
+            speaker: "Gemara",
+            text: "Rabbi Yochanan was sitting on seven cushions, and they pulled one cushion from under him. He stated a teaching and Rav Kahana raised a difficulty, until they had pulled all the cushions from under him and he was sitting on the ground.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l46",
+                vilnaLine: 46,
+                note: "On seven cushions"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l46",
+                vilnaLine: 47,
+                note: "One cushion pulled out"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l46",
+                vilnaLine: 48,
+                note: "On the ground"
+              }
+            ]
+          },
+          {
+            id: "s05-step-09",
+            type: "narrative",
+            label: "\"Lift my eyes for me\"",
+            speaker: "Gemara; Rabbi Yochanan",
+            text: "Rabbi Yochanan was an old man and his eyebrows drooped. He said: lift my eyes for me and I will see him. They lifted them for him with a silver eye brush. Rashi explains that his eyebrows were large and covered his eyes.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l46",
+                vilnaLine: 48,
+                note: "His eyebrows drooped"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l46",
+                vilnaLine: 49,
+                note: "A silver eye brush"
+              }
+            ]
+          },
+          {
+            id: "s05-step-10",
+            type: "narrative",
+            label: "The split lips",
+            speaker: "Gemara",
+            text: "He saw that Rav Kahana's lips were split and thought that he was laughing at him. Rabbi Yochanan was hurt, and Rav Kahana died. Rashi explains that his lip had been torn by a blow.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l49",
+                vilnaLine: 49,
+                note: "His lips were split"
+              }
+            ]
+          },
+          {
+            id: "s05-step-11",
+            type: "clarification",
+            label: "\"That is his way\"",
+            speaker: "Rabbi Yochanan; the rabbis",
+            text: "The next day Rabbi Yochanan said to the rabbis: did you see how the Babylonian behaved? They said to him: that is his way.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l49",
+                vilnaLine: 50,
+                note: "\"That is his way\""
+              }
+            ]
+          },
+          {
+            id: "s05-step-12",
+            type: "narrative",
+            label: "At the cave",
+            speaker: "Gemara",
+            text: "Rabbi Yochanan went to the cave and saw that it was; here the sentence is cut off at the foot of the amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l49",
+                vilnaLine: 50,
+                note: "He went to the cave"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [
+          "bavakamma-117a-s04"
+        ],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "Rav Kahana was laughing at Rabbi Yochanan.",
+            correction: "His lips were split, and the rabbis told Rabbi Yochanan that this was his way. Rashi explains that his lip had been torn by a blow."
+          },
+          {
+            misconception: "It was Reish Lakish who said that the lion had become a fox.",
+            correction: "Reish Lakish called him a lion. Rabbi Yochanan said to Reish Lakish that the lion had become a fox."
+          }
+        ],
+        relatedSugyot: [
+          {
+            daf: "117a",
+            sugyaId: "bavakamma-117a-s04",
+            reason: "It tells why Rav Kahana came, and what Rav told him about seven years."
+          }
+        ],
+        visualizableElements: [
+          {
+            type: "scene",
+            item: "Seven rows of students before Rabbi Yochanan, with Rav Kahana moved from the first row to the last"
+          },
+          {
+            type: "contrast",
+            item: "Rabbi Yochanan on seven cushions, and then sitting on the ground"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "What did Rav Kahana ask that the seven rows be in exchange for?",
+            answer: "The seven years that Rav told him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l45",
+                vilnaLine: 45,
+                note: "Seven rows for seven years"
+              }
+            ]
+          },
+          {
+            question: "Why was Rabbi Yochanan hurt when he saw Rav Kahana's face?",
+            answer: "He saw that his lips were split and thought that he was laughing at him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117a-l49",
+                vilnaLine: 49,
+                note: "His lips were split"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intro",
+        alternateAngles: [],
+        topicTags: [
+          "rav-kahana",
+          "rabbi-yochanan",
+          "reish-lakish",
+          "lion-and-fox",
+          "seven-rows",
+          "seven-cushions"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      }
+    ],
+    glossary: [
+      {
+        he: "קנסא",
+        translit: "kenasa",
+        en: "A fine. Other cases are not learned from it."
+      },
+      {
+        he: "המנסך",
+        translit: "hamenasech",
+        en: "One who pours a libation. Rashi: he pours another person's wine as a libation to an idol."
+      },
+      {
+        he: "המדמע",
+        translit: "hamedame'a",
+        en: "One who mixes terumah (produce given to the priests) into ordinary food. Rashi: the mixture is then fit only to be sold to priests."
+      },
+      {
+        he: "נשא ונתן ביד",
+        translit: "nasa venatan bayad",
+        en: "He took it and gave it by hand."
+      },
+      {
+        he: "שותא",
+        translit: "shuta",
+        en: "A net. Rashi: for fish or for animals."
+      },
+      {
+        he: "בסתרקי",
+        translit: "bistarkei",
+        en: "The cushions on which Rabbi Yochanan sat."
+      }
+    ],
+    rashiLines: [
+      {
+        id: "rashi-bavakamma-117a-001",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 1,
+        he: "אי דינא. הוא שמסור ישלם: גמרינן. מהאי מעשה דרב נחמן",
+        en: "\"If it is the law\" - that an informer should pay. \"We learn\" - from this act of Rav Nachman",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-002",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 2,
+        he: "לשאר גרמי דנזקין דעלמא: ואי קנסא. הוא דקנסיה רב נחמן",
+        en: "to other cases of indirectly caused damage in general. \"And if it is a fine\" - that Rav Nachman fined him",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-003",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 3,
+        he: "משום דרגיל היה בכך לא גמרינן מיניה: המטמא. טהרותיו של",
+        en: "because he was used to doing this, we do not learn from it. \"One who makes impure\" - the pure food of",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l01",
+          "bavakamma-117a-l02"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-004",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 4,
+        he: "חבירו או מנסך יינו של חבירו לע\"ז דאע\"ג דקמיה מנח ואין",
+        en: "his fellow, or pours his fellow's wine as a libation to an idol; for even though it lies before him and",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l02"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-005",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 5,
+        he: "הזיקו ניכר משלם: לא חזרו. לא",
+        en: "the damage to it cannot be seen, he pays. \"Had they not gone back\" - we would not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l02",
+          "bavakamma-117a-l05"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-006",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 6,
+        he: "היינו גמרי' מדמע ממנסך: המדמע.",
+        en: "have learned the one who mixes from the one who pours. \"One who mixes\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l05",
+          "bavakamma-117a-l02"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-007",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 7,
+        he: "ערב חולין בתרומה דהפחית דמי",
+        en: "who mixes ordinary food with terumah, for he has lowered the value of",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l02"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-008",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 8,
+        he: "החולין דלא חזו מהשתא אלא",
+        en: "the ordinary food, which from now on is fit only",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l02"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-009",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 9,
+        he: "להמכר לכהנים: להפסד מרובה. מטמא",
+        en: "to be sold to priests. \"A large loss\" - making",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l02",
+          "bavakamma-117a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-010",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 10,
+        he: "תרומה הפסד מרובה הוא דתו לא",
+        en: "terumah impure is a large loss, for it is no longer",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-011",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 11,
+        he: "חזיא לאכילה מדמע הפסד מועט",
+        en: "fit to eat. Mixing is a small loss,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-012",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 12,
+        he: "הוא דהא מזדבן לכהנים בדמי",
+        en: "for it can be sold to priests at the price of",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-013",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 13,
+        he: "תרומה: אף המנסך [כו'] לא חזרו",
+        en: "terumah. \"Also one who pours\" [etc.] - had they not gone back,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l07",
+          "bavakamma-117a-l09"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-014",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 14,
+        he: "לא גמרינן מנסך אע\"ג דהפסידו",
+        en: "we would not learn the one who pours, even though the loss he causes is",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l09"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-015",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 15,
+        he: "מרובה ממדמע ומטמא דהפסידן",
+        en: "large, from the one who mixes and the one who makes impure, whose loss is",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l09"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-016",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 16,
+        he: "מועט לגבי מנסך: זרק חץ. בשבת:",
+        en: "small compared with the one who pours. \"He shot an arrow\" - on Shabbat.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l09",
+          "bavakamma-117a-l13b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-017",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 17,
+        he: "עקירה צורך הנחה. דכיון דבין עקירה",
+        en: "\"The lifting is needed for the setting down\" - since between the lifting",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l13b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-018",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 18,
+        he: "להנחה קרע נמצא מעשה שבת",
+        en: "and the setting down it tore [the silks], it turns out that the act of Shabbat",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l13b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-019",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 19,
+        he: "ומעשה עקירה באין כאחד ולא",
+        en: "and the act of lifting come as one, and we do not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l13b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-020",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 20,
+        he: "אמרינן משעת עקירה חייב ממון",
+        en: "say that from the time of the lifting he is liable to pay money",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l13b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-021",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 21,
+        he: "ומתחייב בנפשו לא הוי עד שעת",
+        en: "and that he is not liable with his life until the time",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l13b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-022",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 22,
+        he: "הנחת חץ והכא נמי הגבהת יין",
+        en: "the arrow comes to rest. Here too, lifting the wine",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l13b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-023",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 23,
+        he: "צורך ניסוך הוא ותשלומין וחיוב",
+        en: "is needed for the pouring, and the payment and the liability",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l13b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-024",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 24,
+        he: "מיתה דע\"ז באין כאחד: לבי אביוני.",
+        en: "to death for idol worship come as one. \"To Bei Abiyonei\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l13b",
+          "bavakamma-117a-l17"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-025",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 25,
+        he: "מקום: נשא ונתן ביד חייב. דהציל",
+        en: "a place. \"He took and gave by hand, he is liable\" - for he saved",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l17",
+          "bavakamma-117a-l19"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-026",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 26,
+        he: "עצמו בממון חברו: מעצמו. בלא",
+        en: "himself with his fellow's property. \"Of his own accord\" - without",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l19",
+          "bavakamma-117a-l21a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-027",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 27,
+        he: "אונס: דרי ואמטי. שאי והולך עמנו",
+        en: "being forced. \"Lift and bring\" - carry it and walk with us",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l21a",
+          "bavakamma-117a-l21b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-028",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 28,
+        he: "לבית המלך: ה\"מ. דאם נשא ונתן",
+        en: "to the king's house. \"That is said\" - that if he took and gave",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l21b",
+          "bavakamma-117a-l23"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-029",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 29,
+        he: "ביד חייב: היכא דלא אוקמינהו.",
+        en: "by hand he is liable. \"Where he did not set them\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l23"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-030",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 30,
+        he: "העובדי כוכבים על הממון מעיקרא",
+        en: "the non-Jews, over the property at the outset",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l23"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-031",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 31,
+        he: "ע\"י האונס אלא הלך ונטל ונתנו להם",
+        en: "through being forced, but went and took it and gave it to them.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l23"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-032",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 32,
+        he: "אבל הכא דאוקמינהו על היין קלייה",
+        en: "But here, where he set them over the wine, he has [already] burned it,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l23"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-033",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 33,
+        he: "ואההיא שעתא פטור כי אמטי תו",
+        en: "and at that moment he is exempt. When he then brought it,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l23"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-034",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 34,
+        he: "דידהו אמטי: פקיע. קשר: חייב.",
+        en: "it was theirs that he brought. \"Bundle\" - a tied bunch. \"He is liable\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l23",
+          "bavakamma-117a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-035",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 35,
+        he: "ואע\"ג דקאי עכו\"ם ע\"ג הממון הואיל",
+        en: "and even though the non-Jew is standing over the property, since",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-036",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 36,
+        he: "ונשא ונתן ביד חייב: בתרי עיברי",
+        en: "he took and gave by hand he is liable. \"On two sides",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-037",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 37,
+        he: "נהרא. עכו\"ם מצד זה והעמיר מצד",
+        en: "of a river\" - the non-Jew on this side and the sheaf on that",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-038",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 38,
+        he: "זה דאי לא יהביה נהליה לא מצי",
+        en: "side, so that if he does not give it to him it is not possible",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l25"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-039",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 39,
+        he: "אנס למשקליה: שותא. מכמורת",
+        en: "for the oppressor to take it. \"Shuta\" - a net",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l25",
+          "bavakamma-117a-l28"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-040",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 40,
+        he: "לדגים או לחיות: לקועיה. לצואריה",
+        en: "for fish or for animals. \"Lekoei\" - his neck;",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l28",
+          "bavakamma-117a-l31"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-041",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 41,
+        he: "שבר מפרקתו: תוא. חיה והוא שור",
+        en: "he broke his neck. \"To'o\" - an animal, and it is the wild",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l31",
+          "bavakamma-117a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-042",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 42,
+        he: "הבר כדמתרגם (דברים יד) תוא וזמר",
+        en: "ox, as it is translated [in the Targum] (Deuteronomy 14), \"to'o and zamer\":",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-043",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 43,
+        he: "תורבלא תור שור בלא יער: אין",
+        en: "\"torbala\"; \"tor\" is an ox, \"bala\" is a forest. \"No",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-044",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 44,
+        he: "מרחמין עליו. ושפיר עבדת דקטלתיה:",
+        en: "mercy is shown to him\" - and you did well to kill him.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-045",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 45,
+        he: "מסיים מתיבתא דיומא לרבנן. היה",
+        en: "\"Going over the day's lesson for the rabbis\" - he was",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l38"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-046",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 46,
+        he: "מחזר ושונה להם מה שדרש רבי",
+        en: "reviewing and teaching them what Rabbi",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l38"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-047",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 47,
+        he: "יוחנן אותו היום לפי שר\"ל חכם",
+        en: "Yochanan had taught that day, for Reish Lakish was a great",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l38"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-048",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 48,
+        he: "גדול היה ולאחר ששמעו כולן מפי",
+        en: "sage, and after all of them had heard it from the mouth of",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l38"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-049",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 49,
+        he: "הרב חוזר ומכוונה בידם: בדרא",
+        en: "the master, he would go over it again and set it straight for them. \"In the first",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l38",
+          "bavakamma-117a-l42"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-050",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 50,
+        he: "קמא. שבע שורות תלמידים יושבים",
+        en: "row\" - seven rows of students would sit",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l42"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-051",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 51,
+        he: "לפניו זו לפנים מזו: ביסתרקי.",
+        en: "before him, one in front of the other. \"Cushions\" (bistarkei) -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l42",
+          "bavakamma-117a-l46"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-052",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 52,
+        he: "תפי\"ד בלעז: מסרחי גביניה. גבות",
+        en: "\"tapid\" in the foreign tongue [Old French, a carpet]. \"His eyebrows drooped\" - his eyebrows",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l46"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-053",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 53,
+        he: "עיניו גדולים ומכסין עיניו: פריטא",
+        en: "were large and covered his eyes. \"Split were",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l46",
+          "bavakamma-117a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-054",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 54,
+        he: "שפתיה. נקרעה שפתו על ידי מכה:",
+        en: "his lips\" - his lip was torn by a blow.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117a-055",
+        sourceType: "rashi",
+        daf: "117a",
+        vilnaLine: 55,
+        he: "הדרא",
+        en: "Coiled",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117a-l51"
+        ]
+      }
+    ],
+    review: {
+      learning: "ai_generated",
+      argumentFlow: "ai_generated",
+      sourceRefs: "ai_generated"
+    }
+  },
+  // BAVAKAMMA 117b
+  "117b": {
+    canonicalRef: "Bava Kamma 117b",
+    daf: "117b",
+    summary: "At the opening of the amud a snake blocks the cave until Rabbi Yochanan asks to enter as a disciple coming to the teacher, and he then raises Rav Kahana, who resolves all his doubts. A man who showed others Rabbi Abba's silk is held liable by two judges who rule on indirect damage. Next come a silver cup and a purse for redeeming captives, each given to thieves, and a donkey pushed off a ferry; in each case it is asked whether a person saved himself with another's property. Rabbah's rules about a pursuer, the person he pursues and the one who comes to save set out who pays for broken vessels. A new Mishnah rules that if a river flooded a stolen field, the robber may say \"here is yours before you\". The Gemara cites a dispute on this between Rabbi Elazar and the Sages and explains it by the way each reads the verses. The amud ends as Rav Pappa begins to explain their dispute about a stolen cow.",
+    sugyot: [
+      {
+        id: "bavakamma-117b-s01",
+        canonicalRef: "Bava Kamma 117b",
+        daf: "117b",
+        sugyaNumber: 1,
+        lineRange: {
+          startLineId: "bavakamma-117b-l01",
+          endLineId: "bavakamma-117b-l08",
+          startVilnaLine: 1,
+          endVilnaLine: 11
+        },
+        display: {
+          title: "The snake at the cave: Rabbi Yochanan and Rav Kahana",
+          whats: "A snake is coiled around the cave, and Rashi explains that it circled the opening so that nobody could go in. Rabbi Yochanan asks it to open for a teacher coming to a disciple, and then for a colleague coming to a colleague, and it does not open. When he asks it to let a disciple come to the teacher, it opens. He prays and raises Rav Kahana, and tells him that he would not have been hurt had he known that this was his way. Rav Kahana will go with him only if Rabbi Yochanan can pray that he not die again. Rabbi Yochanan asks him about every doubt he had, and Rav Kahana resolves them. This is what Rabbi Yochanan meant when he said: \"I said it was yours; it is theirs.\"",
+          hint: "Which words made the snake open the way into the cave?"
+        },
+        learning: {
+          learnerQuestion: "What does Rabbi Yochanan have to say before he can enter, and what does he learn afterward?",
+          coreTension: "Rabbi Yochanan first asks to enter as a teacher, and then as a colleague, but the way stays closed.",
+          coreMove: "He asks to enter as a disciple coming to the teacher, and then the snake opens. Afterward he brings his doubts to Rav Kahana, who resolves them.",
+          resolution: "The snake opens, Rav Kahana is raised, and all of Rabbi Yochanan's doubts are resolved. On whether Rav Kahana went with him, the Gemara quotes only his condition; Rashi explains that he would otherwise go home alive, and shows from other places that he was alive after this.",
+          takeaway: {
+            type: "conceptual",
+            text: "Rabbi Yochanan entered the cave when he called himself the disciple and Rav Kahana the teacher, and Rabbi Yochanan said, \"it is theirs\", which Rashi explains as the Torah."
+          },
+          ahaMoment: "The words \"a disciple to the teacher\" are borne out afterward: Rabbi Yochanan asks, and Rav Kahana answers every doubt.",
+          learningBlocker: "\"Since the time has passed, it has passed\" is a short and difficult phrase. Rashi explains it as part of Rav Kahana's own words: a miracle happened to him and the moment has passed, so unless Rabbi Yochanan can pray for this, he will not go with him again, in case he angers him and dies once more. Rashi also brings another explanation: he has already accepted the pain of death and will not accept it another time.",
+          memoryAnchor: "\"Let a disciple come in to the teacher\", and the snake opened."
+        },
+        lines: [
+          { id: "bavakamma-117b-l01", kind: "gemara", he: "הָדְרָא לֵיהּ עַכְנָא. אֲמַר לֵיהּ: ״עַכְנָא, עַכְנָא, פְּתַח פּוּמָּיךְ\nוְיִכָּנֵס הָרַב אֵצֶל תַּלְמִיד״, וְלָא פְּתַח. ״יִכָּנֵס חָבֵר\nאֵצֶל חָבֵר״, וְלָא פְּתַח. ״יִכָּנֵס תַּלְמִיד אֵצֶל הָרַב״,\nפְּתַח לֵיהּ. בְּעָא רַחֲמֵי וְאוֹקְמֵיהּ.",
+            vilna_line: 1, en: "<b>encircled by a serpent [<i>akhna</i>],</b> which had placed its tail in its mouth, completely encircling the cave and blocking the entrance. Rabbi Yoḥanan <b>said to it: Serpent, serpent, open your mouth and</b> allow <b>the teacher</b> to <b>enter</b> and be <b>near the disciple, but</b> the serpent <b>did not open</b> its mouth to allow him entry. He then said: Allow <b>a colleague</b> to <b>enter</b> and be <b>near</b> his <b>colleague, but</b> still the serpent <b>did not open</b> its mouth. Rabbi Yoḥanan said: Allow the <b>disciple</b> to <b>enter</b> and be <b>near the teacher,</b> referring to Rav Kahana as his own teacher. The snake then <b>opened</b> its mouth <b>for him</b> to allow him entry. Rabbi Yoḥanan <b>requested</b> divine <b>mercy</b> from God and <b>raised</b> Rav Kahana from the dead.", en_lit: "encircled by a serpent [akhna], said to it: Serpent, serpent, open your mouth and the teacher enter near the disciple, but did not open a colleague enter near colleague, but did not open disciple enter near the teacher, opened for him requested mercy raised",
+            sefaria_ref: "Bava_Kamma.117b.1", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l04", kind: "gemara", he: "אֲמַר לֵיהּ: ״אִי הֲוָה\nיָדַעְנָא דְּדַרְכֵּיהּ דְּמָר הָכִי, לָא חָלְשָׁא דַּעְתִּי;\nהַשְׁתָּא לֵיתֵי מָר בַּהֲדַן״. אֲמַר לֵיהּ: ״אִי מָצֵית לְמִיבְעֵי\nרַחֲמֵי דְּתוּ לָא שָׁכֵיבְנָא – אָזֵילְנָא, וְאִי לָא – לָא\nאָזֵילְנָא, הוֹאִיל וַחֲלֵיף שַׁעְתָּא, חֲלֵיף״.",
+            vilna_line: 4, en: "Rabbi Yoḥanan <b>said to</b> Rav Kahana: <b>Had I known that this was the Master’s manner</b> of appearance, <b>I would not have been offended. Now</b> let <b>the Master come with me</b> to the study hall. Rav Kahana <b>said to him: If you are able to request</b> divine <b>mercy</b> so <b>that I will not die again, I will go</b> with you, <b>and if not, I will not go</b> with you. The Gemara comments: <b>Since the time</b> decreed for his death <b>had passed, it had passed.</b>", en_lit: "said to Had I known that this was the Master’s manner I would not have been offended. Now the Master come with me said to him: If you are able to request mercy that I will not die again, I will go and if not, I will not go Since the time had passed, it had passed.",
+            sefaria_ref: "Bava_Kamma.117b.2", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l08", kind: "gemara", he: "תַּיְּירֵיהּ\nאוֹקְמֵיהּ. שַׁיְילֵיהּ כֹּל סְפֵיקָא דַּהֲוָה לֵיהּ,\nוּפַשְׁטִינְהוּ נִיהֲלֵיהּ. הַיְינוּ דְּאָמַר רַבִּי יוֹחָנָן: ״דִּילְכוֹן\nאֲמַרִי; דִּילְהוֹן הִיא״.",
+            vilna_line: 8, en: "Rabbi Yoḥanan then completely <b>awakened him</b> and <b>stood him up.</b> Thereafter, <b>he asked him</b> about <b>every uncertainty that he had, and</b> Rav Kahana <b>resolved</b> each of <b>them for him. And this is</b> the background to <b>that which Rabbi Yoḥanan says</b> to his students on several occasions: What <b>I said was yours is</b> in fact <b>theirs,</b> i.e., I thought that the Torah scholars in Eretz Yisrael were the most advanced, but in fact the scholars of Babylonia are the most advanced, as evidenced by Rav Kahana’s knowledge.", en_lit: "awakened him stood him up. he asked him every uncertainty that he had, and resolved them for him. And this is that which Rabbi Yoḥanan says I said was yours is theirs,",
+            sefaria_ref: "Bava_Kamma.117b.3", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s01-step-01",
+            type: "narrative",
+            label: "The snake does not open",
+            speaker: "Gemara (continued from 117a)",
+            text: "A snake was coiled around the cave. Rabbi Yochanan said to it: \"Snake, snake, open your mouth and let the teacher come in to the disciple\", and it did not open. \"Let a colleague come in to a colleague\", and it did not open.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l01",
+                vilnaLine: 1,
+                note: "The snake"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l01",
+                vilnaLine: 2,
+                note: "The teacher to the disciple"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l01",
+                vilnaLine: 3,
+                note: "A colleague to a colleague"
+              }
+            ]
+          },
+          {
+            id: "s01-step-02",
+            type: "narrative",
+            label: "A disciple to the teacher",
+            speaker: "Gemara",
+            text: "\"Let a disciple come in to the teacher\": it opened for him. He prayed for mercy and raised him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l01",
+                vilnaLine: 3,
+                note: "A disciple to the teacher"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l01",
+                vilnaLine: 4,
+                note: "It opened; he prayed and raised him"
+              }
+            ]
+          },
+          {
+            id: "s01-step-03",
+            type: "narrative",
+            label: "\"Had I known\"",
+            speaker: "Rabbi Yochanan",
+            text: "He said to him: \"Had I known that this is the Master's way, I would not have been hurt. Now let the Master come with us.\"",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l04",
+                vilnaLine: 5,
+                note: "\"This is the Master's way\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l04",
+                vilnaLine: 6,
+                note: "\"Come with us\""
+              }
+            ]
+          },
+          {
+            id: "s01-step-04",
+            type: "qualification",
+            label: "Rav Kahana's condition",
+            speaker: "Rav Kahana",
+            text: "\"If you can pray for mercy that I not die again, I will go. If not, I will not go. Since the time has passed, it has passed.\" Rashi explains that he feared Rabbi Yochanan would be angry with him and he would die again.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l04",
+                vilnaLine: 6,
+                note: "\"If you can pray\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l04",
+                vilnaLine: 7,
+                note: "\"That I not die again\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l04",
+                vilnaLine: 8,
+                note: "\"Since the time has passed\""
+              }
+            ]
+          },
+          {
+            id: "s01-step-05",
+            type: "narrative",
+            label: "Every doubt resolved",
+            speaker: "Gemara",
+            text: "He woke him and stood him up. He asked him about every doubt that he had, and Rav Kahana resolved them for him. Rashi explains the first word as waking him from his sleep.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l08",
+                vilnaLine: 8,
+                note: "He woke him"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l08",
+                vilnaLine: 9,
+                note: "Every doubt he had"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l08",
+                vilnaLine: 10,
+                note: "He resolved them"
+              }
+            ]
+          },
+          {
+            id: "s01-step-06",
+            type: "quotation",
+            label: "\"It is theirs\"",
+            speaker: "Rabbi Yochanan",
+            text: "This is what Rabbi Yochanan said: \"I said it was yours; it is theirs.\" Rashi explains: I used to say that the Torah belonged to you, the people of the Land of Israel, but it belongs to the people of Babylonia.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l08",
+                vilnaLine: 10,
+                note: "This is what Rabbi Yochanan said"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l08",
+                vilnaLine: 11,
+                note: "\"It is theirs\""
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [
+          "Background from the previous amud (117a): Rabbi Yochanan saw that the lips of Rav Kahana, the newcomer from Babylonia, were parted, and thought that he was laughing at him. He was hurt, and Rav Kahana died. The next day the Rabbis told him that this was simply Rav Kahana's way, and he went to the cave."
+        ],
+        misconceptions: [
+          {
+            misconception: "Rav Kahana agreed without any condition to go back with Rabbi Yochanan.",
+            correction: "He said that he would go only if Rabbi Yochanan could pray that he not die again; if not, he would not go."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "scene",
+            item: "A great snake coiled like a wheel around the opening of a cave, its tail in its mouth, as Rashi describes it"
+          },
+          {
+            type: "contrast",
+            item: "Three requests to the snake: teacher to disciple, colleague to colleague, disciple to teacher; it opens at the third"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "Which request made the snake open?",
+            answer: "\"Let a disciple come in to the teacher.\" It did not open for \"a teacher to a disciple\" or \"a colleague to a colleague\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l01",
+                vilnaLine: 3,
+                note: "A disciple to the teacher"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l01",
+                vilnaLine: 4,
+                note: "It opened for him"
+              }
+            ]
+          },
+          {
+            question: "How does Rashi explain \"I said it was yours; it is theirs\"?",
+            answer: "Rabbi Yochanan used to say that the Torah belonged to the people of the Land of Israel, but it belongs to the people of Babylonia.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l08",
+                vilnaLine: 11,
+                note: "\"It is theirs\""
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "rabbi-yochanan",
+          "rav-kahana",
+          "snake-at-the-cave",
+          "teacher-and-disciple",
+          "torah-of-babylonia"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-117b-s02",
+        canonicalRef: "Bava Kamma 117b",
+        daf: "117b",
+        sugyaNumber: 2,
+        lineRange: {
+          startLineId: "bavakamma-117b-l11",
+          endLineId: "bavakamma-117b-l20",
+          startVilnaLine: 11,
+          endVilnaLine: 22
+        },
+        display: {
+          title: "The man who showed others Rabbi Abba's silk",
+          whats: "A man showed others Rabbi Abba's silk. Rabbi Abbahu, Rabbi Chanina bar Pappi and Rabbi Yitzchak Nappacha sat, with Rabbi Ile'a beside them, and thought to make him pay. They relied on the Mishnah about a judge who ruled wrongly and must pay from his own house. Rabbi Ile'a answered with the words of Rav: that is only when the judge took and gave with his own hand. They said to go to Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat, who judge cases of indirect damage. Those two held the man liable from a different Mishnah, about a field lost on account of the robber, which had been explained as a case where he showed it.",
+          hint: "If someone showed others another person's property, which Mishnah can make him pay?"
+        },
+        learning: {
+          learnerQuestion: "Does a person have to pay when all he did was show someone else's property?",
+          coreTension: "The man is said to have shown the silk, not to have taken it. The judges look for a source that makes a person pay even so.",
+          coreMove: "The first source, the judge who ruled wrongly, is set aside by Rav's limit: he took and gave by hand. The second source, the field lost on account of the robber, was explained as a case of someone who showed.",
+          resolution: "Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat held the man liable, from the Mishnah about the robber's field.",
+          takeaway: {
+            type: "legal_principle",
+            text: "The man who showed Rabbi Abba's silk was held liable from a Mishnah that was itself explained as a case of showing."
+          },
+          ahaMoment: "Both groups of judges looked to a Mishnah. The first Mishnah was limited to an act of the hand, while the second was explained as a case of showing.",
+          learningBlocker: "The Mishnah about the judge can look like a case of words alone, and Rashi explains that this was the first thought: he is liable for mere speech. Rav's statement changes that, for he says that the judge took and gave with his own hand.",
+          memoryAnchor: "He showed it, and he had to pay."
+        },
+        lines: [
+          { id: "bavakamma-117b-l11", kind: "gemara", he: "הָהוּא דְּאַחְוִי אַמְּטַכְסָא\nדְּרַבִּי אַבָּא. יְתֵיב רַבִּי אֲבָהוּ וְרַבִּי חֲנִינָא בַּר פַּפִּי\nוְרַבִּי יִצְחָק נַפָּחָא, וְיָתֵיב רַבִּי אִילְעָא גַּבַּיְיהוּ.",
+            vilna_line: 11, en: "§ The Gemara relates another incident pertaining to one who informed gentiles of the whereabouts of another Jew’s property. There was <b>a certain</b> individual <b>who showed Rabbi Abba’s silk [<i>ametakesa</i>]</b> to gentiles, who later seized it. <b>Rabbi Abbahu and Rabbi Ḥanina bar Pappi and Rabbi Yitzḥak Nappaḥa sat</b> together to determine whether Rabbi Abba was entitled to compensation from the informer, <b>and Rabbi Ile’a sat next to them.</b>", en_lit: "a certain who showed Rabbi Abba’s silk [ametakesa] Rabbi Abbahu and Rabbi Ḥanina bar Pappi and Rabbi Yitzḥak Nappaḥa sat and Rabbi Ile’a sat next to them.",
+            sefaria_ref: "Bava_Kamma.117b.4", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l13", kind: "gemara", he: "סְבוּר\nלְחַיּוֹבֵיהּ מֵהָא דִּתְנַן: דָּן אֶת הַדִּין – זִיכָּה אֶת\nהַחַיָּיב וְחִיֵּיב אֶת הַזַּכַּאי, טִימֵּא אֶת הַטָּהוֹר\nוְטִיהֵר אֶת הַטָּמֵא – מַה שֶּׁעָשָׂה עָשׂוּי, וִישַׁלֵּם\nמִבֵּיתוֹ.",
+            vilna_line: 13, en: "The judges <b>thought to deem</b> the informer <b>liable</b> to reimburse Rabbi Abba <b>based upon that which we learned</b> in a mishna (<i>Bekhorot</i> 28b): If a judge <b>issued a judgment</b> and erred, and he <b>acquitted</b> one who was in fact <b>liable,</b> or <b>deemed liable</b> one who should have in fact been <b>acquitted,</b> or if he <b>ruled</b> that <b>a pure</b> item is <b>impure,</b> or <b>ruled</b> that <b>an impure</b> item is <b>pure,</b> and by doing so he caused a litigant a monetary loss, <b>what he did is done,</b> i.e., the judgment stands, <b>and</b> the judge <b>must pay</b> damages <b>from his home,</b> i.e., from his personal funds. This indicates that one is liable to pay for a financial loss that he causes even if his involvement was only through speech.", en_lit: "thought to deem liable based upon that which we learned issued a judgment acquitted liable, deemed liable acquitted, ruled a pure impure, ruled an impure pure, what he did is done, and must pay from his home,",
+            sefaria_ref: "Bava_Kamma.117b.5", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l17", kind: "gemara", he: "אֲמַר לְהוּ רַבִּי אִילְעָא, הָכִי אָמַר רַב: וְהוּא\nשֶׁנָּשָׂא וְנָתַן בַּיָּד. אָמְרִי לֵיהּ: זִיל לְגַבֵּי דְּרַבִּי שִׁמְעוֹן בֶּן\nאֶלְיָקִים וְרַבִּי אֶלְעָזָר בֶּן פְּדָת, דְּדָיְינִי דִּינָא\nדִגְרָמֵי.",
+            vilna_line: 17, en: "<b>Rabbi Ile’a said to them: This is</b> what <b>Rav says: And that</b> mishna is discussing a case <b>where</b> the judge not only issued a ruling, but actively <b>took</b> the money from the one whom he found liable, <b>and gave</b> it to the other party <b>by</b> his own <b>hand.</b> Consequently, it cannot serve as a precedent to render the informer liable in this case. The Sages serving as judges <b>said to</b> Rabbi Abba: <b>Go to Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat, who rule</b> that there is <b>liability</b> for damage caused by <b>indirect</b> action.", en_lit: "Rabbi Ile’a said to them: This is Rav says: And that where took and gave by hand. said to Go to Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat, who rule liability indirect",
+            sefaria_ref: "Bava_Kamma.117b.6", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l20", kind: "gemara", he: "אֲזַל לְגַבַּיְיהוּ, חַיְּיבֵיהּ מִמַּתְנִיתִין – אִם מֵחֲמַת\nהַגַּזְלָן, חַיָּיב לְהַעֲמִיד לוֹ שָׂדֶה אַחֵר; וְאוֹקִימְנָא\nדְּאַחְוִי אַחְווֹיֵי.",
+            vilna_line: 20, en: "Rabbi Abba <b>went to them,</b> and <b>they deemed</b> the informer <b>liable</b> to reimburse Rabbi Abba, as it is taught <b>in the mishna: If</b> the thugs seized the field <b>due to the robber, he is liable to provide</b> the owner with <b>a different field. And it was established that</b> the mishna is referring to a case <b>where</b> an individual <b>showed</b> the field to thugs who later seized it. The <i>halakha</i> stated in the mishna would apply to this case as well.", en_lit: "went to them, they deemed liable in the mishna: If due to the robber, he is liable to provide a different field. And it was established that where showed",
+            sefaria_ref: "Bava_Kamma.117b.7", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s02-step-01",
+            type: "case",
+            label: "Rabbi Abba's silk",
+            speaker: "Gemara",
+            text: "A certain man showed Rabbi Abba's silk. Rabbi Abbahu, Rabbi Chanina bar Pappi and Rabbi Yitzchak Nappacha sat, and Rabbi Ile'a sat beside them.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l11",
+                vilnaLine: 11,
+                note: "He showed the silk"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l11",
+                vilnaLine: 12,
+                note: "The Sages who sat"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l11",
+                vilnaLine: 13,
+                note: "Rabbi Ile'a beside them"
+              }
+            ]
+          },
+          {
+            id: "s02-step-02",
+            type: "proposal",
+            label: "From the judge who ruled wrongly",
+            speaker: "The Sages who sat",
+            text: "They thought to make him liable from what we learned: if one judged a case and acquitted the liable or made the innocent liable, or declared the pure impure or the impure pure, what he did is done, and he pays from his own house. Rashi explains that he is liable for mere speech.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l13",
+                vilnaLine: 14,
+                note: "One who judged a case"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l13",
+                vilnaLine: 16,
+                note: "What he did is done"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l13",
+                vilnaLine: 17,
+                note: "From his own house"
+              }
+            ]
+          },
+          {
+            id: "s02-step-03",
+            type: "rejection",
+            label: "Only when he took and gave by hand",
+            speaker: "Rabbi Ile'a, in the name of Rav",
+            text: "Rabbi Ile'a said to them that Rav said: that is when he took and gave with his own hand.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l17",
+                vilnaLine: 17,
+                note: "Rabbi Ile'a quotes Rav"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l17",
+                vilnaLine: 18,
+                note: "Took and gave by hand"
+              }
+            ]
+          },
+          {
+            id: "s02-step-04",
+            type: "transition",
+            label: "Go to judges of indirect damage",
+            speaker: "The Sages who sat",
+            text: "They said: go to Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat, who judge cases of indirect damage.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l17",
+                vilnaLine: 18,
+                note: "\"Go to\" the other judges"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l17",
+                vilnaLine: 19,
+                note: "The two judges"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l17",
+                vilnaLine: 20,
+                note: "Indirect damage"
+              }
+            ]
+          },
+          {
+            id: "s02-step-05",
+            type: "ruling",
+            label: "Liable, from our Mishnah",
+            speaker: "Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat",
+            text: "They held the man liable from the Mishnah: if it was on account of the robber, he must provide him with another field. And we established it as a case where he showed it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l20",
+                vilnaLine: 20,
+                note: "Liable from the Mishnah"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l20",
+                vilnaLine: 21,
+                note: "He must provide another field"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l20",
+                vilnaLine: 22,
+                note: "He showed it"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "The man was held liable from the Mishnah about a judge who ruled wrongly.",
+            correction: "That was the first thought, and Rabbi Ile'a set it aside with Rav's limit. He was held liable from the Mishnah about the robber who must provide another field."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "A judge who hands over property with his own hand, beside a man who shows others a silk ornament"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "According to Rav, when does the judge who ruled wrongly pay from his own house?",
+            answer: "When he took and gave with his own hand.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l17",
+                vilnaLine: 18,
+                note: "Took and gave by hand"
+              }
+            ]
+          },
+          {
+            question: "From which case did the two judges make the man who showed the silk liable?",
+            answer: "From the Mishnah about a robber who must provide another field when the loss was on account of him, which was explained as a case where he showed it.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l20",
+                vilnaLine: 21,
+                note: "He must provide another field"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l20",
+                vilnaLine: 22,
+                note: "He showed it"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "showing-anothers-property",
+          "indirect-damage",
+          "judge-who-ruled-wrongly",
+          "rabbi-abba",
+          "rabbi-ilea"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-117b-s03",
+        canonicalRef: "Bava Kamma 117b",
+        daf: "117b",
+        sugyaNumber: 3,
+        lineRange: {
+          startLineId: "bavakamma-117b-l22",
+          endLineId: "bavakamma-117b-l28",
+          startVilnaLine: 22,
+          endVilnaLine: 32
+        },
+        display: {
+          title: "Handing thieves the silver cup or the purse for captives",
+          whats: "A silver cup was deposited with a man. Thieves came upon him, and he took the cup and gave it to them. Rabbah exempted him, and Abaye objected that this is a person who saves himself with another's property. Rav Ashi said instead that we look at the man: if he is reputed to be wealthy, the thieves came for what is his, and if not, they came for the silver. In a second case, the deposit was a purse of money for redeeming captives. Rava exempted the man, and when Abaye raised the same objection, Rava answered that there is no greater redemption of captives than this.",
+          hint: "When a man hands thieves something that was left in his care, for whose property did they come?"
+        },
+        learning: {
+          learnerQuestion: "Is a guardian exempt when thieves come upon him and he gives them what was deposited with him?",
+          coreTension: "The guardian was faced by thieves, but what he gave them was not his. Abaye calls this saving himself with another's property.",
+          coreMove: "In the case of the cup, Rav Ashi asks what the thieves came for. In the case of the purse, Rava says that the money went to a redemption of captives than which there is none greater.",
+          resolution: "For the cup, Rav Ashi makes it depend on the man: if he is reputed to be wealthy, the thieves came for what is his, and if not, for the silver. For the purse, Rava exempted the man and answered Abaye's objection.",
+          takeaway: {
+            type: "legal_principle",
+            text: "For the silver cup, Rav Ashi looks at whether the man is reputed to be wealthy. For the purse, Rava says that handing it over was itself a redemption of captives."
+          },
+          ahaMoment: "Abaye raises the same objection in both cases, but the answers are different: one looks at the man, and the other looks at what the money was for.",
+          learningBlocker: "Rav Ashi does not spell out who is exempt and who is liable. He says only what the thieves came for, in answer to the objection that the man saved himself with another's property.",
+          memoryAnchor: "\"There is no greater redemption of captives than this.\""
+        },
+        lines: [
+          { id: "bavakamma-117b-l22", kind: "gemara", he: "הָהוּא גַּבְרָא דַּהֲוָה מִפְּקִיד לֵיהּ\nכָּסָא דְכַסְפָּא. סְלִיקוּ גַּנָּבֵי עִילָּוֵיהּ, שַׁקְלַהּ יַהֲבַהּ\nלְהוּ. אֲתָא לְקַמֵּיהּ דְּרַבָּה, פַּטְרֵיהּ. אֲמַר לֵיהּ אַבָּיֵי: הַאי\nמַצִּיל עַצְמוֹ בְּמָמוֹן חֲבֵירוֹ הוּא! אֶלָּא אָמַר רַב\nאָשֵׁי: חָזֵינַן; אִי אִינִישׁ אֲמִיד הוּא – אַדַּעְתָּא\nדִידֵיהּ אֲתוֹ, וְאִי לָא – אַדַּעְתָּא דְכַסְפָּא אֲתוֹ.",
+            vilna_line: 22, en: "The Gemara relates another incident: There was <b>a certain man</b> with <b>whom a silver cup was deposited. Thieves came upon him</b> in his home and <b>he took</b> the cup and <b>gave it to them.</b> The case <b>came before Rabba,</b> and Rabba <b>exempted him</b> from payment. <b>Abaye said to him: This</b> individual is <b>saving himself with another’s property,</b> and he should therefore be liable. <b>Rather, Rav Ashi said,</b> in explanation of Rabba’s ruling: <b>We look</b> at his financial status: <b>If</b> the bailee <b>is a wealthy man,</b> the thieves <b>came with the intent</b> to steal <b>his</b> property, and he is therefore liable to pay, as he saved himself from financial loss by handing over another’s property. <b>And if</b> he is <b>not</b> wealthy, the thieves presumably <b>came with the intent</b> to steal <b>the silver</b> cup, and he is therefore exempt from liability.", en_lit: "a certain man whom a silver cup was deposited. Thieves came upon him he took gave it to them. came before Rabba, exempted him Abaye said to him: This saving himself with another’s property, Rather, Rav Ashi said, We look If is a wealthy man, came with the intent his And if not came with the intent the silver",
+            sefaria_ref: "Bava_Kamma.117b.8", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l28", kind: "gemara", he: "הָהוּא גַּבְרָא דַּהֲוָה מִפְּקִיד גַּבֵּיהּ אַרְנְקָא דְּפִדְיוֹן\nשְׁבוּיִים. סְלִיקוּ גַּנָּבֵי עִילָּוֵיהּ, שַׁקְלַהּ יַהֲבַהּ\nנִיהֲלַיְיהוּ. אֲתָא לְקַמֵּיהּ דְּרָבָא, פַּטְרֵיהּ. אֲמַר לֵיהּ\nאַבָּיֵי: וְהָא מַצִּיל עַצְמוֹ בְּמָמוֹן חֲבֵירוֹ הוּא! אֲמַר לֵיהּ:\nאֵין לְךָ פִּדְיוֹן שְׁבוּיִים גָּדוֹל מִזֶּה.",
+            vilna_line: 28, en: "The Gemara relates another incident: There was <b>a certain man with whom the purse</b> containing funds collected <b>for the redemption of captives was deposited. Thieves came upon him</b> and <b>he took</b> the purse and <b>gave it to them.</b> The case <b>came before Rabba,</b> and Rabba <b>exempted him</b> from payment. <b>Abaye said to him: But this</b> individual <b>is saving himself with another’s property,</b> and he should therefore be liable to pay. Rabba <b>said to him: You have no greater redemption of captives than this.</b> Since the man used the money to avoid being harmed by the thieves, Rabba considered the money to have been used for its intended purpose.", en_lit: "a certain man with whom the purse for the redemption of captives was deposited. Thieves came upon him he took gave it to them. came before Rabba, exempted him Abaye said to him: But this is saving himself with another’s property, said to him: You have no greater redemption of captives than this.",
+            sefaria_ref: "Bava_Kamma.117b.9", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s03-step-01",
+            type: "case",
+            label: "The silver cup",
+            speaker: "Gemara",
+            text: "A silver cup was deposited with a certain man. Thieves came upon him, and he took it and gave it to them.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l22",
+                vilnaLine: 22,
+                note: "A deposit"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l22",
+                vilnaLine: 23,
+                note: "The silver cup; he gave it"
+              }
+            ]
+          },
+          {
+            id: "s03-step-02",
+            type: "ruling",
+            label: "Exempt",
+            speaker: "Rabbah",
+            text: "He came before Rabbah, who exempted him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l22",
+                vilnaLine: 24,
+                note: "Rabbah exempted him"
+              }
+            ]
+          },
+          {
+            id: "s03-step-03",
+            type: "objection",
+            label: "Saving himself with another's property",
+            speaker: "Abaye",
+            text: "Abaye said to him: this is one who saves himself with another's property!",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l22",
+                vilnaLine: 25,
+                note: "Another's property"
+              }
+            ]
+          },
+          {
+            id: "s03-step-04",
+            type: "distinction",
+            label: "Look at the man",
+            speaker: "Rav Ashi",
+            text: "Rather, we look: if he is a man reputed to be wealthy, they came with what is his in mind, and if not, they came with the silver in mind.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l22",
+                vilnaLine: 26,
+                note: "If he is reputed wealthy"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l22",
+                vilnaLine: 27,
+                note: "They came for the silver"
+              }
+            ]
+          },
+          {
+            id: "s03-step-05",
+            type: "case",
+            label: "The purse for captives",
+            speaker: "Gemara",
+            text: "A purse for the redemption of captives was deposited with a certain man. Thieves came upon him, and he took it and gave it to them.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l28",
+                vilnaLine: 28,
+                note: "The purse"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l28",
+                vilnaLine: 29,
+                note: "Captives; thieves came"
+              }
+            ]
+          },
+          {
+            id: "s03-step-06",
+            type: "ruling",
+            label: "Exempt",
+            speaker: "Rava",
+            text: "He came before Rava, who exempted him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l28",
+                vilnaLine: 30,
+                note: "Rava exempted him"
+              }
+            ]
+          },
+          {
+            id: "s03-step-07",
+            type: "objection",
+            label: "The same objection",
+            speaker: "Abaye",
+            text: "Abaye said to him: but this is one who saves himself with another's property!",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l28",
+                vilnaLine: 31,
+                note: "Another's property"
+              }
+            ]
+          },
+          {
+            id: "s03-step-08",
+            type: "answer",
+            label: "No greater redemption",
+            speaker: "Rava",
+            text: "He said to him: there is no greater redemption of captives than this.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l28",
+                vilnaLine: 32,
+                note: "No greater redemption"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "Rava exempted the man with the purse by checking whether he was wealthy.",
+            correction: "The question of wealth is Rav Ashi's, about the silver cup. About the purse, Rava said that there is no greater redemption of captives than this."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "object",
+            item: "A silver cup and a purse of money for redeeming captives, each handed over to thieves"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "According to Rav Ashi, for what did the thieves come if the man was not reputed to be wealthy?",
+            answer: "For the silver.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l22",
+                vilnaLine: 27,
+                note: "They came for the silver"
+              }
+            ]
+          },
+          {
+            question: "How did Rava answer Abaye about the purse?",
+            answer: "He said that there is no greater redemption of captives than this.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l28",
+                vilnaLine: 32,
+                note: "No greater redemption"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "saving-oneself-with-anothers-property",
+          "silver-cup",
+          "redemption-of-captives",
+          "deposit",
+          "abaye"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-117b-s04",
+        canonicalRef: "Bava Kamma 117b",
+        daf: "117b",
+        sugyaNumber: 4,
+        lineRange: {
+          startLineId: "bavakamma-117b-l32",
+          endLineId: "bavakamma-117b-l39",
+          startVilnaLine: 32,
+          endVilnaLine: 42
+        },
+        display: {
+          title: "The donkey on the ferry and Rabbah's rules about a pursuer",
+          whats: "A man went ahead and brought his donkey up onto a ferry before the people went up. The donkey was about to sink it, as Rashi explains, and another man pushed the donkey into the river, where it drowned. Rabbah exempted the one who pushed it, and to Abaye's objection he answered that this one was a pursuer from the start; Rashi explains that he means the owner of the donkey. The Gemara says that Rabbah follows his own view about a pursuer. A pursuer who broke vessels is exempt, whoever owned them. The pursued person is exempt for the pursuer's vessels but liable for those of anyone else. One who chases a pursuer to save the victim is exempt for any vessels, not by strict law, but so that people will save others.",
+          hint: "Who has to pay for vessels broken in a chase: the pursuer, the person he pursues, or the one who comes to save?"
+        },
+        learning: {
+          learnerQuestion: "When someone breaks property while a life is in danger, who is exempt and who pays?",
+          coreTension: "Abaye objects that this man saved himself with another's property, and Rabbah himself says that this is forbidden. Yet Rabbah exempts the man who pushed the donkey.",
+          coreMove: "Rabbah says that the donkey's owner was a pursuer from the start. A pursued person who broke the pursuer's vessels is exempt.",
+          resolution: "Rabbah exempts the man who pushed the donkey. In a chase, the pursuer is exempt, the pursued person is exempt only for the pursuer's vessels, and the one who comes to save is exempt for the vessels of the pursued person and of anyone else.",
+          takeaway: {
+            type: "legal_principle",
+            text: "Rabbah rules that a pursued person is exempt for breaking the pursuer's vessels, but liable for breaking those of anyone else."
+          },
+          ahaMoment: "The one who comes to save is treated more leniently than the one who saves himself. Rashi points out that by strict law he should all the more so be liable, since he saves others with someone else's property.",
+          learningBlocker: "The pursuer is exempt too, but for a different reason: he is liable with his life. Rashi explains that he is liable with his life through this very pursuit, so payment and liability to death come together.",
+          memoryAnchor: "\"This one was a pursuer from the start.\""
+        },
+        lines: [
+          { id: "bavakamma-117b-l32", kind: "gemara", he: "הָהוּא גַּבְרָא דְּאַקְדֵּים וְאַסֵּיק חֲמָרָא לְמַבָּרָא,\nקַמֵּי דִּסְלִיקוּ אִינָשֵׁי בְּמַבָּרָא. בָּעֵי לְאַטְבּוֹעֵי, אֲתָא הָהוּא גַּבְרָא, מְלַח לֵיהּ\nלַחֲמָרָא דְּהָהוּא גַּבְרָא וְשַׁדְיֵיהּ לְנַהֲרָא, וּטְבַע. אֲתָא לְקַמֵּיהּ דְּרַבָּה, פַּטְרֵיהּ.\nאֲמַר לֵיהּ אַבָּיֵי: וְהָא מַצִּיל עַצְמוֹ בְּמָמוֹן חֲבֵירוֹ הוּא! אֲמַר לֵיהּ: הַאי – מֵעִיקָּרָא רוֹדֵף\nהֲוָה.",
+            vilna_line: 32, en: "The Gemara relates another incident: There was <b>a certain man who hastened and brought his donkey</b> onboard <b>a ferry [<i>lemavra</i>] before</b> other <b>people boarded the ferry.</b> The donkey began to move around and <b>was about</b> to cause the boat <b>to sink. A certain</b> other <b>man came</b> and <b>pushed the donkey of that</b> first <b>man into the river, and it drowned.</b> The case <b>came before Rabba,</b> and Rabba <b>exempted him</b> from payment. <b>Abaye said to him: But this</b> individual <b>is saving himself with another’s property,</b> and he should therefore be liable to pay. Rabba <b>said to him: This</b> owner of the donkey <b>was</b> considered <b>a pursuer from the outset,</b> as he endangered the other travelers. It is permitted to stop a pursuer by any means necessary, including by destroying his property.", en_lit: "a certain man who hastened and brought his donkey a ferry [lemavra] before people boarded the ferry. was about to sink. A certain man came pushed the donkey of that man into the river, and it drowned. came before Rabba, exempted him Abaye said to him: But this is saving himself with another’s property, said to him: This was a pursuer from the outset,",
+            sefaria_ref: "Bava_Kamma.117b.10", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l36", kind: "gemara", he: "רַבָּה לְטַעְמֵיהּ, דְּאָמַר רַבָּה: רוֹדֵף שֶׁהָיָה רוֹדֵף אַחַר חֲבֵירוֹ לְהוֹרְגוֹ, וְשִׁיבֵּר\nאֶת הַכֵּלִים, בֵּין שֶׁל נִרְדׇּף בֵּין שֶׁל כׇּל אָדָם – פָּטוּר, שֶׁהֲרֵי מִתְחַיֵּיב בְּנַפְשׁוֹ.",
+            vilna_line: 36, en: "The Gemara notes that <b>Rabba</b> conforms <b>to his</b> standard line of <b>reasoning, as Rabba says:</b> In the case of <b>a pursuer who was chasing after another</b> in order <b>to kill him and</b> the pursuer <b>broke vessels</b> during the chase, <b>whether</b> they <b>belonged to the pursued</b> party <b>or to anyone</b> else, he is <b>exempt</b> from reimbursing the owner of the vessels. This is <b>because he is liable to</b> receive the <b>death</b> penalty for attempted murder and is consequently exempt from any monetary liability he incurs simultaneously.", en_lit: "Rabba to his reasoning, as Rabba says: a pursuer who was chasing after another to kill him and broke vessels whether belonged to the pursued or to anyone exempt because he is liable to death",
+            sefaria_ref: "Bava_Kamma.117b.11", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l37", kind: "gemara", he: "וְנִרְדׇּף\nשֶׁשִּׁיבֵּר אֶת הַכֵּלִים שֶׁל רוֹדֵף – פָּטוּר, שֶׁלֹּא יְהֵא מָמוֹנוֹ חָבִיב עָלָיו מִגּוּפוֹ. אֲבָל\nשֶׁל כׇּל אָדָם – חַיָּיב, דְּאָסוּר לְהַצִּיל עַצְמוֹ בְּמָמוֹן חֲבֵירוֹ.",
+            vilna_line: 37, en: "<b>And a pursued</b> individual <b>who broke the vessels of the pursuer</b> is also <b>exempt</b> from payment, <b>as the pursuer’s property shall not be cherished more than his body,</b> i.e., his life. Since it is permitted to kill the pursuer in order to save his intended victim, it is permitted to destroy his property for that purpose. <b>But</b> if he destroyed property <b>belonging to anyone</b> else, he is <b>liable</b> to reimburse them, <b>as it is prohibited</b> for him <b>to save himself with another’s property.</b>", en_lit: "And a pursued who broke the vessels of the pursuer exempt as the pursuer’s property shall not be cherished more than his body, But belonging to anyone liable as it is prohibited to save himself with another’s property.",
+            sefaria_ref: "Bava_Kamma.117b.12", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l39", kind: "gemara", he: "וְרוֹדֵף שֶׁהָיָה רוֹדֵף\nאַחַר רוֹדֵף לְהַצִּיל, וְשִׁבֵּר כֵּלִים, בֵּין שֶׁל נִרְדׇּף בֵּין שֶׁל כׇּל אָדָם – פָּטוּר. וְלֹא מִן\nהַדִּין, אֶלָּא שֶׁאִם אִי אַתָּה אוֹמֵר כֵּן – אֵין לְךָ אָדָם שֶׁמַּצִּיל אֶת חֲבֵירוֹ מִן\nהָרוֹדֵף.",
+            vilna_line: 39, en: "<b>And</b> with regard to <b>a pursuer who was chasing after</b> another <b>pursuer</b> in order <b>to save</b> the latter’s intended victim, <b>and</b> he <b>broke vessels</b> during the chase, <b>whether</b> they <b>belonged to the pursued</b> individual, i.e., the individual attempting murder, <b>or to anyone</b> else, he is <b>exempt</b> from payment. The Gemara notes: <b>And this is not</b> the <i>halakha</i> <b>by</b> Torah <b>law, but if you do not say so, you</b> will <b>not have</b> any <b>person that saves another from a pursuer.</b> In order to encourage people to attempt to save the lives of others, the Sages instituted that one who damages another’s property in the process of saving a life is exempt from payment.", en_lit: "And a pursuer who was chasing after pursuer to save and broke vessels whether belonged to the pursued or to anyone exempt And this is not by law, but if you do not say so, you not have person that saves another from a pursuer.",
+            sefaria_ref: "Bava_Kamma.117b.13", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s04-step-01",
+            type: "case",
+            label: "The donkey on the ferry",
+            speaker: "Gemara",
+            text: "A certain man went ahead and brought his donkey up onto a ferry before the people went up on the ferry. It was about to sink it. Another man came, pushed that man's donkey and threw it into the river, and it drowned. Rashi explains that the donkey was about to sink the ferry.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l32",
+                vilnaLine: 32,
+                note: "He brought up his donkey"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l32",
+                vilnaLine: 33,
+                note: "It was about to sink"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l32",
+                vilnaLine: 34,
+                note: "Into the river; it drowned"
+              }
+            ]
+          },
+          {
+            id: "s04-step-02",
+            type: "ruling",
+            label: "Exempt",
+            speaker: "Rabbah",
+            text: "He came before Rabbah, who exempted him.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l32",
+                vilnaLine: 34,
+                note: "Rabbah exempted him"
+              }
+            ]
+          },
+          {
+            id: "s04-step-03",
+            type: "objection",
+            label: "Saving himself with another's property",
+            speaker: "Abaye",
+            text: "Abaye said to him: but this is one who saves himself with another's property!",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l32",
+                vilnaLine: 35,
+                note: "Another's property"
+              }
+            ]
+          },
+          {
+            id: "s04-step-04",
+            type: "answer",
+            label: "A pursuer from the start",
+            speaker: "Rabbah",
+            text: "He said to him: this one was a pursuer from the start. Rashi explains that the donkey's owner is the pursuer, as one who would kill people.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l32",
+                vilnaLine: 35,
+                note: "\"From the start\""
+              }
+            ]
+          },
+          {
+            id: "s04-step-05",
+            type: "support",
+            label: "The pursuer broke vessels",
+            speaker: "Gemara, citing Rabbah",
+            text: "Rabbah follows his own view, for Rabbah said: a pursuer who was chasing his fellow to kill him and broke vessels, whether of the pursued person or of anyone else, is exempt, for he is liable with his life.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l36",
+                vilnaLine: 36,
+                note: "Rabbah follows his own view"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l36",
+                vilnaLine: 37,
+                note: "Exempt, liable with his life"
+              }
+            ]
+          },
+          {
+            id: "s04-step-06",
+            type: "ruling",
+            label: "The pursued person broke the pursuer's vessels",
+            speaker: "Rabbah",
+            text: "A pursued person who broke the pursuer's vessels is exempt, so that the pursuer's property should not be dearer to him than his body. Rashi explains that the pursued person is permitted to kill his pursuer.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l37",
+                vilnaLine: 37,
+                note: "The pursued person"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l37",
+                vilnaLine: 38,
+                note: "Not dearer than his body"
+              }
+            ]
+          },
+          {
+            id: "s04-step-07",
+            type: "distinction",
+            label: "Vessels of anyone else",
+            speaker: "Rabbah",
+            text: "But for vessels of anyone else he is liable, for it is forbidden to save oneself with another's property.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l37",
+                vilnaLine: 39,
+                note: "Forbidden to save oneself so"
+              }
+            ]
+          },
+          {
+            id: "s04-step-08",
+            type: "ruling",
+            label: "The one who comes to save",
+            speaker: "Rabbah",
+            text: "One who was chasing a pursuer to save, and broke vessels, whether of the pursued person or of anyone else, is exempt.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l39",
+                vilnaLine: 39,
+                note: "One who was chasing"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l39",
+                vilnaLine: 40,
+                note: "Chasing to save; exempt"
+              }
+            ]
+          },
+          {
+            id: "s04-step-09",
+            type: "reason",
+            label: "Not by strict law",
+            speaker: "Rabbah",
+            text: "This is not by strict law, but if you do not say so, you will have no one who saves his fellow from the pursuer.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l39",
+                vilnaLine: 41,
+                note: "\"If you do not say so\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l39",
+                vilnaLine: 42,
+                note: "\"The pursuer\""
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "A pursued person may break anyone's vessels to save himself and never has to pay.",
+            correction: "Rabbah says that he is exempt only for the pursuer's vessels. For those of anyone else he is liable, since it is forbidden to save oneself with another's property."
+          },
+          {
+            misconception: "The one who chases a pursuer to save the victim is exempt by strict law.",
+            correction: "The page says that it is not by strict law, but so that there will be people who save others from a pursuer."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "scene",
+            item: "A donkey being pushed into the river from a ferry with people in it, as Rashi describes the ferry"
+          },
+          {
+            type: "contrast",
+            item: "Three people in a chase: the pursuer, the pursued person, and the one who comes to save, each with broken vessels"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "A pursued person broke vessels. When does he pay?",
+            answer: "When they belong to anyone other than the pursuer. For the pursuer's vessels he is exempt.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l37",
+                vilnaLine: 38,
+                note: "The pursuer's vessels"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l37",
+                vilnaLine: 39,
+                note: "Liable for anyone else's"
+              }
+            ]
+          },
+          {
+            question: "Why is one who breaks vessels while chasing a pursuer to save someone exempt?",
+            answer: "Not by strict law, but because otherwise there would be no one who saves his fellow from a pursuer.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l39",
+                vilnaLine: 41,
+                note: "\"If you do not say so\""
+              }
+            ]
+          }
+        ],
+        finalRuling: "Rabbah's ruling: a pursuer who breaks vessels is exempt; a pursued person is exempt for the pursuer's vessels and liable for those of anyone else; one who chases a pursuer to save is exempt.",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "pursuer",
+          "saving-oneself-with-anothers-property",
+          "saving-a-life",
+          "broken-vessels",
+          "ferry",
+          "rabbah"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-117b-s05",
+        canonicalRef: "Bava Kamma 117b",
+        daf: "117b",
+        sugyaNumber: 5,
+        lineRange: {
+          startLineId: "bavakamma-117b-l42a",
+          endLineId: "bavakamma-117b-l54",
+          startVilnaLine: 42,
+          endVilnaLine: 54
+        },
+        display: {
+          title: "A river flooded the stolen field: may the robber say \"here is yours\"?",
+          whats: "The Mishnah rules that if a river flooded the stolen field, the robber says to the owner, \"Here is yours before you\". A baraita shows a dispute: Rabbi Elazar says that he must provide another field, and the Sages say the same as the Mishnah. The Gemara traces this to how each side reads the verses. Rabbi Elazar reads them as including, limiting and including again, so everything is included apart from documents. The Sages read them as a general statement, a detail and a general statement, so they cover only what is like a deposit: movable, with value in the thing itself. That leaves out land, slaves and documents. The Gemara then asks about a second baraita, in which they also disagree about a stolen cow, and Rav Pappa's answer is cut off at the foot of the amud.",
+          hint: "When a river floods a stolen field, can the robber return it by saying \"here is yours\"?"
+        },
+        learning: {
+          learnerQuestion: "Must a person who stole a field replace it when a river floods it?",
+          coreTension: "Rabbi Elazar requires another field, while the Sages let the robber point to the flooded one. The Gemara looks for what lies behind the dispute.",
+          coreMove: "The Gemara shows that the two sides read the same verses by two different methods. By one method land is included, and by the other it is excluded.",
+          resolution: "The dispute about the field is explained by the two ways of reading the verses, and the Gemara does not decide between them here. The question about the stolen cow is still being answered when the amud ends.",
+          takeaway: {
+            type: "derivation_principle",
+            text: "Rabbi Elazar reads the verses by including and limiting, and the Sages read them by general statement and detail; that is how the Gemara explains their dispute about the field."
+          },
+          ahaMoment: "Both ways of reading leave out documents. The difference that matters for the field is that the Sages also leave out land.",
+          learningBlocker: "In the Sages' reading, an item must pass two tests: it is movable, and it has value in itself. Land fails the first. Documents pass the first and fail the second.",
+          memoryAnchor: "\"Here is yours before you.\""
+        },
+        lines: [
+          { id: "bavakamma-117b-l42a", kind: "mishna", he: "מַתְנִי׳ שְׁטָפָהּ נָהָר, אוֹמֵר לוֹ: ״הֲרֵי שֶׁלְּךָ לְפָנֶיךָ״.",
+            vilna_line: 42, en: "<strong>MISHNA:</strong> If <b>a river flooded</b> a misappropriated field, the robber <b>may say to</b> its owner: <b>That which is yours is before you,</b> and no compensation is required. Since the field would have been flooded in any case, the robber has not caused the damage to the field, and is therefore exempt.", en_lit: "MISHNA: a river flooded may say to That which is yours is before you,",
+            sefaria_ref: "Bava_Kamma.117b.14", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l42b", kind: "gemara", he: "גְּמָ׳ תָּנוּ רַבָּנַן: הַגּוֹזֵל\nשָׂדֶה מֵחֲבֵירוֹ וּשְׁטָפָהּ נָהָר – חַיָּיב לְהַעֲמִיד לוֹ שָׂדֶה אַחֵר, דִּבְרֵי רַבִּי אֶלְעָזָר. וַחֲכָמִים אוֹמְרִים,\nאוֹמֵר לוֹ: ״הֲרֵי שֶׁלְּךָ לְפָנֶיךָ״.",
+            vilna_line: 42, en: "<strong>GEMARA:</strong> <b>The Sages taught:</b> In the case of <b>one who robbed a field from another and a river</b> then <b>flooded it,</b> the robber is <b>liable to provide</b> the field’s owner with <b>a different field.</b> This is <b>the statement of Rabbi Elazar. And the Rabbis say:</b> He is exempt from doing so, as <b>he</b> can <b>say to</b> the owner: <b>That which is yours is before you.</b>", en_lit: "GEMARA: The Sages taught: one who robbed a field from another and a river flooded it, liable to provide a different field. the statement of Rabbi Elazar. And the Rabbis say: he say to That which is yours is before you.",
+            sefaria_ref: "Bava_Kamma.117b.15", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l44", kind: "gemara", he: "בְּמַאי קָא מִיפַּלְגִי? רַבִּי אֶלְעָזָר דָּרֵשׁ רִיבּוּיֵי וּמִיעוּטֵי;\n״וְכִחֵשׁ בַּעֲמִיתוֹ״ – (רִיבּוּי) [רִיבָּה], ״בְּפִקָּדוֹן״ – מִיעֵט, ״כֹּל אֲשֶׁר יִשָּׁבַע עָלָיו לַשֶּׁקֶר״ – חָזַר וְרִיבָּה.",
+            vilna_line: 44, en: "The Gemara analyzes this dispute: <b>With regard to what do they disagree?</b> The Gemara explains: <b>Rabbi Elazar interpreted</b> the verses: “If any one sin, and commit a trespass against the Lord, and deal falsely with his neighbor in a matter of deposit…or anything about which he has sworn falsely, he shall restore it in full” (Leviticus 5:21–24), according to the hermeneutical principle of <b>amplifications and restrictions.</b> The phrase: “If any one sin, and commit a trespass against the Lord, <b>and deal falsely with his neighbor,”</b> is <b>an amplification.</b> When the verse states: <b>“In a matter of deposit,”</b> it has <b>restricted</b> the <i>halakha</i> to the case of a deposit. When the verse then states: <b>“Or anything about which he has sworn falsely,</b> he shall restore it in full,” <b>it</b> has <b>then amplified</b> the <i>halakha</i> again.", en_lit: "With regard to what do they disagree? Rabbi Elazar interpreted amplifications and restrictions. and deal falsely with his neighbor,” an amplification. “In a matter of deposit,” restricted “Or anything about which he has sworn falsely, it then amplified",
+            sefaria_ref: "Bava_Kamma.117b.16", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l46a", kind: "gemara", he: "רִיבָּה וּמִיעֵט וְרִיבָּה – רִיבָּה הַכֹּל; וּמַאי רַבִּי? רַבִּי כֹּל מִילֵּי.",
+            vilna_line: 46, en: "Accordingly, as the Torah <b>amplified and</b> then <b>restricted and</b> then <b>amplified</b> again, it has <b>amplified</b> the <i>halakha</i> to include <b>everything,</b> with only a single exception. <b>And what</b> is included due to the fact that the verse <b>has amplified</b> the <i>halakha</i>? The verse <b>has amplified</b> the <i>halakha</i> to include <b>everything</b> that one steals.", en_lit: "amplified and restricted and amplified amplified everything, And what has amplified has amplified everything",
+            sefaria_ref: "Bava_Kamma.117b.17", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l46b", kind: "gemara", he: "וּמַאי מִיעֵט? מִיעֵט\nשְׁטָרוֹת.",
+            vilna_line: 46, en: "<b>And what</b> is excluded due to the fact that the verse <b>restricted</b> the <i>halakha</i>? <b>It restricted</b> the <i>halakha</i> in order to exclude financial <b>documents,</b> which are dissimilar to a deposit in that their value is not intrinsic, but rather due to their function. Consequently, according to Rabbi Elazar, land that was stolen is included in the <i>halakhot</i> stated in these verses, and one who steals land must reimburse the field’s owner.", en_lit: "And what restricted It restricted documents,",
+            sefaria_ref: "Bava_Kamma.117b.18", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l47", kind: "gemara", he: "וְרַבָּנַן דָּרְשִׁי כְּלָלֵי וּפְרָטֵי; ״וְכִחֵשׁ״ – כָּלַל, ״בְּפִקָּדוֹן״ – פָּרַט, ״אוֹ מִכֹּל״ – חָזַר וְכָלַל. כְּלָל\nוּפְרָט וּכְלָל – אִי אַתָּה דָן אֶלָּא כְעֵין הַפְּרָט;",
+            vilna_line: 47, en: "<b>And the Rabbis interpreted</b> these verses according to the hermeneutical principle of <b>generalizations and details.</b> The phrase: <b>“And deal falsely</b> with his neighbor,” is <b>a generalization,</b> while the subsequent phrase: <b>“In a matter of deposit,”</b> is <b>a detail.</b> When the verse then states: <b>“Or anything</b> about which he has sworn falsely, he shall restore it in full,” <b>it</b> has <b>then generalized</b> again. In a case of <b>a generalization, and a detail, and a generalization, you may deduce</b> that the verse is referring <b>only</b> to items <b>similar to the detail.</b>", en_lit: "And the Rabbis interpreted generalizations and details. “And deal falsely a generalization, “In a matter of deposit,” a detail. “Or anything it then generalized a generalization, and a detail, and a generalization, you may deduce only similar to the detail.",
+            sefaria_ref: "Bava_Kamma.117b.19", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l48", kind: "gemara", he: "מָה הַפְּרָט – דָּבָר הַמִּיטַּלְטֵל וְגוּפוֹ\nמָמוֹן, אַף כֹּל דָּבָר הַמִּיטַּלְטֵל וְגוּפוֹ מָמוֹן. יָצְאוּ קַרְקָעוֹת – שֶׁאֵין מִטַּלְטְלִין;\nיָצְאוּ עֲבָדִים – שֶׁהוּקְּשׁוּ לְקַרְקָעוֹת; יָצְאוּ שְׁטָרוֹת – שֶׁאַף עַל פִּי שֶׁמִּטַּלְטְלִין, אֵין\nגּוּפָן מָמוֹן.",
+            vilna_line: 48, en: "Accordingly, <b>just as the detail,</b> i.e., a deposit, <b>is movable property and</b> has <b>intrinsic monetary</b> value, <b>so too,</b> the verse includes <b>anything that is movable property and</b> has <b>intrinsic monetary</b> value. Consequently, <b>land has been excluded, as it is not movable property. Slaves have been excluded, as they are compared to land</b> with regard to many areas of <i>halakha</i>. Financial <b>documents have been excluded because, although they</b> are <b>movable property, they do not</b> have <b>intrinsic monetary</b> value.", en_lit: "just as the detail, is movable property and intrinsic monetary so too, anything that is movable property and intrinsic monetary land has been excluded, as it is not movable property. Slaves have been excluded, as they are compared to land documents have been excluded because, although they movable property, they do not intrinsic monetary",
+            sefaria_ref: "Bava_Kamma.117b.20", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l51", kind: "gemara", he: "וְהָדְתַנְיָא: הַגּוֹזֵל אֶת הַפָּרָה וּשְׁטָפָהּ נָהָר – חַיָּיב לְהַעֲמִיד לוֹ\nפָּרָה, דִּבְרֵי רַבִּי אֶלְעָזָר. וַחֲכָמִים אוֹמְרִים, אוֹמֵר לוֹ: ״הֲרֵי שֶׁלְּךָ לְפָנֶיךָ״. הָתָם בְּמַאי\nקָמִיפַּלְגִי?",
+            vilna_line: 51, en: "The Gemara asks: <b>And</b> there is <b>that which is taught</b> in a <i>baraita</i>: In the case of <b>one who robbed</b> another of <b>a cow and a river washed it away,</b> the robber is <b>liable to provide</b> the owner with another <b>cow;</b> this is <b>the statement of Rabbi Elazar. And the Rabbis say:</b> The robber can <b>say to</b> the owner: <b>That which is yours is before you,</b> and he would consequently be exempt. The Gemara asks: <b>There,</b> in the <i>baraita</i>, <b>with regard to what do they disagree?</b> The rationale offered previously cannot apply, as a cow is movable property and has intrinsic value, and yet Rabbi Elazar and the Rabbis still disagree.", en_lit: "And that which is taught one who robbed a cow and a river washed it away, liable to provide cow; the statement of Rabbi Elazar. And the Rabbis say: say to That which is yours is before you, There, with regard to what do they disagree?",
+            sefaria_ref: "Bava_Kamma.117b.21", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l53", kind: "gemara", he: "אָמַר רַב פָּפָּא: הָתָם בְּמַאי עָסְקִינַן – כְּגוֹן שֶׁגָּזַל שָׂדֶה מֵחֲבֵירוֹ וְהָיְתָה",
+            vilna_line: 53, en: "<b>Rav Pappa said: There, with what are we dealing?</b> We are dealing with a case <b>where he</b> had <b>robbed another of a field, and there was</b>", en_lit: "Rav Pappa said: There, with what are we dealing? where he robbed another of a field, and there was",
+            sefaria_ref: "Bava_Kamma.117b.22", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-117b-l54", kind: "gemara", he: "פרה",
+            vilna_line: 54, en: "",
+            sefaria_ref: "Bava_Kamma.117b.23", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s05-step-01",
+            type: "ruling",
+            label: "A river flooded it",
+            speaker: "Mishnah",
+            text: "If a river flooded it, he says to him: \"Here is yours before you.\" Rashi explains that the field was on the bank of the river, and the water dug in under the bank and spread into the field.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l42a",
+                vilnaLine: 42,
+                note: "A river flooded it"
+              }
+            ]
+          },
+          {
+            id: "s05-step-02",
+            type: "dispute",
+            label: "Another field, or \"here is yours\"",
+            speaker: "Baraita: Rabbi Elazar; the Sages",
+            text: "If one robs his fellow of a field and a river flooded it, he must provide him with another field. These are the words of Rabbi Elazar. The Sages say that he says to him: \"Here is yours before you.\"",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l42b",
+                vilnaLine: 43,
+                note: "Rabbi Elazar: another field"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l42b",
+                vilnaLine: 44,
+                note: "The Sages: \"here is yours\""
+              }
+            ]
+          },
+          {
+            id: "s05-step-03",
+            type: "question",
+            label: "What do they disagree about?",
+            speaker: "Gemara",
+            text: "About what do they disagree?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l44",
+                vilnaLine: 44,
+                note: "What is the dispute?"
+              }
+            ]
+          },
+          {
+            id: "s05-step-04",
+            type: "derivation",
+            label: "Including and limiting",
+            speaker: "Gemara, explaining Rabbi Elazar",
+            text: "Rabbi Elazar expounds by including and limiting. \"And he denies to his fellow\" includes, \"concerning a deposit\" limits, and \"anything about which he swears falsely\" includes again.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l44",
+                vilnaLine: 44,
+                note: "Including and limiting"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l44",
+                vilnaLine: 45,
+                note: "The three phrases"
+              }
+            ]
+          },
+          {
+            id: "s05-step-05",
+            type: "explanation",
+            label: "Everything is included, except documents",
+            speaker: "Gemara, explaining Rabbi Elazar",
+            text: "When a verse includes, limits and includes, it includes everything. What did it include? All things. What did it limit? It excluded documents. Rashi explains that even land is included, and that documents have no value in themselves, being mere paper.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l46a",
+                vilnaLine: 46,
+                note: "It includes everything"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l46b",
+                vilnaLine: 47,
+                note: "Documents"
+              }
+            ]
+          },
+          {
+            id: "s05-step-06",
+            type: "derivation",
+            label: "General statement and detail",
+            speaker: "Gemara, explaining the Sages",
+            text: "The Sages expound by general statements and details. \"And he denies\" is general, \"concerning a deposit\" is a detail, and \"or of anything\" is general again. With a general statement, a detail and a general statement, you apply it only to what is like the detail.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l47",
+                vilnaLine: 47,
+                note: "General statements and details"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l47",
+                vilnaLine: 48,
+                note: "Only what is like the detail"
+              }
+            ]
+          },
+          {
+            id: "s05-step-07",
+            type: "inference",
+            label: "What is left out",
+            speaker: "Gemara, explaining the Sages",
+            text: "The detail is something movable that has value in itself, so too anything movable that has value in itself. Land is left out, for it is not movable. Slaves are left out, for they are compared to land. Documents are left out, for although they are movable, they have no value in themselves.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l48",
+                vilnaLine: 49,
+                note: "Movable, with its own value"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l48",
+                vilnaLine: 50,
+                note: "Slaves; documents"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l48",
+                vilnaLine: 51,
+                note: "No value in themselves"
+              }
+            ]
+          },
+          {
+            id: "s05-step-08",
+            type: "challenge",
+            label: "The stolen cow",
+            speaker: "Gemara, citing a baraita",
+            text: "But it was taught: if one robs a cow and a river swept it away, he must provide him with a cow. These are the words of Rabbi Elazar. The Sages say that he says to him: \"Here is yours before you.\" There, about what do they disagree?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l51",
+                vilnaLine: 51,
+                note: "He robbed a cow"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l51",
+                vilnaLine: 52,
+                note: "The two opinions; the question"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l51",
+                vilnaLine: 53,
+                note: "About what do they disagree?"
+              }
+            ]
+          },
+          {
+            id: "s05-step-09",
+            type: "answer",
+            label: "He robbed a field",
+            speaker: "Rav Pappa",
+            text: "There, what are we dealing with? A case where he robbed his fellow of a field, and there was... The sentence is cut off at the foot of the amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l53",
+                vilnaLine: 53,
+                note: "Rav Pappa's case"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "Rabbi Elazar includes everything, with no exception at all.",
+            correction: "The Gemara says that \"concerning a deposit\" limits, and that what it excludes is documents."
+          },
+          {
+            misconception: "The Sages leave out documents because they are not movable.",
+            correction: "The Gemara says that documents are movable, but they have no value in themselves. It is land that is left out for not being movable."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "scene",
+            item: "A river spreading over a stolen field on its bank while the robber says to the owner, \"Here is yours before you\""
+          },
+          {
+            type: "contrast",
+            item: "A chart of what each reading leaves out: documents for Rabbi Elazar; land, slaves and documents for the Sages"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "According to the Sages' reading, why are documents left out?",
+            answer: "Because although they are movable, they have no value in themselves.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l48",
+                vilnaLine: 50,
+                note: "Documents are movable"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l48",
+                vilnaLine: 51,
+                note: "No value in themselves"
+              }
+            ]
+          },
+          {
+            question: "In Rabbi Elazar's reading, what does \"concerning a deposit\" exclude?",
+            answer: "Documents. Everything else is included.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l46a",
+                vilnaLine: 46,
+                note: "All things are included"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-117b-l46b",
+                vilnaLine: 47,
+                note: "Documents"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "advanced",
+        alternateAngles: [],
+        topicTags: [
+          "stolen-field",
+          "flooded-field",
+          "including-and-limiting",
+          "general-and-detail",
+          "land-slaves-and-documents",
+          "rabbi-elazar"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      }
+    ],
+    glossary: [
+      {
+        he: "עכנא",
+        translit: "akhna",
+        en: "A snake. Rashi: a great snake that made itself like a wheel around the opening of the cave."
+      },
+      {
+        he: "דינא דגרמי",
+        translit: "dina digramei",
+        en: "The law of indirect damage, for which some judges hold a person liable."
+      },
+      {
+        he: "רודף",
+        translit: "rodef",
+        en: "A pursuer: one who chases another person to kill him. The page also uses the word for one who chases a pursuer to save."
+      },
+      {
+        he: "פדיון שבויים",
+        translit: "pidyon shevuyim",
+        en: "The redemption of captives."
+      },
+      {
+        he: "ריבויי ומיעוטי",
+        translit: "ribuyei umi'utei",
+        en: "Inclusions and limitations: the way Rabbi Elazar expounds the verses here."
+      },
+      {
+        he: "כללי ופרטי",
+        translit: "kelalei uferatei",
+        en: "General statements and details: the way the Sages expound the verses here."
+      }
+    ],
+    rashiLines: [
+      {
+        id: "rashi-bavakamma-117b-001",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 1,
+        he: "הדרא ליה עכנא. נחש גדול עשה עצמו כגלגל ומקיף את פי",
+        en: "\"A snake was coiled around it\" - a great snake made itself like a wheel and circled the opening of",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-002",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 2,
+        he: "המערה ונותן זנבו לתוך פיו ואין אדם יכול ליכנס: פתח פיך.",
+        en: "the cave, and put its tail into its mouth, and no one could go in. \"Open your mouth\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-003",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 3,
+        he: "הרחיבי פתחיך להסיר זנביך מפיך ועשה פתח ליכנס: אי מצית",
+        en: "widen your opening, to take your tail out of your mouth, and make an opening to go in. \"If you can",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l01",
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-004",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 4,
+        he: "למבעי רחמי דתו לא שכיבנא. אי אקשינא לך אזלינא בהדך",
+        en: "pray for mercy that I not die again\" - [so that] if I raise difficulties to you [I will not die], I will go with you",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-005",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 5,
+        he: "ואעמוד אצלך בבית המדרש: ואי",
+        en: "and stand with you in the study hall. \"And if",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-006",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 6,
+        he: "לא הואיל וחליף שעתא. ואתרחיש",
+        en: "not, since the time has passed\" - and a miracle happened",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-007",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 7,
+        he: "ניסא חליף ולא אלך עוד עמך שמא",
+        en: "to me, it has passed, and I will not go with you any more, lest",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-008",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 8,
+        he: "תכעוס עלי ואמות עוד פעם אחרת",
+        en: "you be angry with me and I die yet another time;",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-009",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 9,
+        he: "אלא אלך לביתי חי ולא אעמוד",
+        en: "rather, I will go to my home alive, and I will not stand",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-010",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 10,
+        he: "עוד אצלך פן אמות פעם אחרת",
+        en: "with you any more, lest I die another time.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-011",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 11,
+        he: "ואית דמפרש הואיל וחליף שעתא",
+        en: "And some explain: \"since the time has passed\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-012",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 12,
+        he: "וקבלתי צער מיתה לא אקבל עוד",
+        en: "and I accepted the pain of death, I will not accept [it] again",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-013",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 13,
+        he: "פעם אחרת לילך מכאן ובפסחים",
+        en: "another time, to go from here. And in Pesachim",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-014",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 14,
+        he: "(דף מט.) מוכח שהלך לביתו דאמר",
+        en: "(page 49a) it is evident that he went to his home, for",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-015",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 15,
+        he: "רב כהנא אי לאו דנסיבנא כהנתא",
+        en: "Rav Kahana said: Had I not married a priest's daughter,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-016",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 16,
+        he: "לאו אנא גלאי אמרי ליה והא",
+        en: "I would not have gone into exile. They said to him: But",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-017",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 17,
+        he: "למקום תורה גלית א\"ל לאו אנא",
+        en: "you went into exile to a place of Torah! He said [to them]: I did not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-018",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 18,
+        he: "גלאי כדגלו שאר אינשי שהרי לא",
+        en: "go into exile the way other people go into exile, for it was not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-019",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 19,
+        he: "בעבור מקום תורה גליתי אלא",
+        en: "for the sake of a place of Torah that I went into exile; rather,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-020",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 20,
+        he: "מאימת מלכות ברחתי אלמא בתר",
+        en: "I fled from fear of the government. So we see that after",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-021",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 21,
+        he: "הכי חי הוה ועוד אמרי' בברכות",
+        en: "this he was alive. And we also say in Berakhot",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-022",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 22,
+        he: "ירושלמי א] דפגע ביה ההוא גברא",
+        en: "of the Jerusalem Talmud that a certain man met him",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-023",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 23,
+        he: "אמר ליה מאי עביד בשמיא כלומר",
+        en: "and said to him, \"What is being done in heaven?\", that is to say,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-024",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 24,
+        he: "שליעג עליו שהיה מת וחיה א\"ל גזר",
+        en: "he mocked him for having been dead and come back to life. He said to him: The",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-025",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 25,
+        he: "דיניה דההוא גברא מחתם ומת",
+        en: "decree against that man [meaning you] is sealed. And that man",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-026",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 26,
+        he: "ההוא גברא פגע ביה אחרינא אמר",
+        en: "died. Another man met him and said",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-027",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 27,
+        he: "ליה הכי נמי ומית אתי לקמיה דר'",
+        en: "the same to him, and he died. He came before Rabbi",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-028",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 28,
+        he: "יוחנן אמר ליה בר איניש דאמיה",
+        en: "Yochanan. He said to him: A person whose mother",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-029",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 29,
+        he: "מבסרא ליה ואנתתיה דאבוה מיקרא",
+        en: "despises him, and whose father's wife honors him,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-030",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 30,
+        he: "כו': תייריה. הקיצו משנתו: א\"ל",
+        en: "and so on. \"He woke him\" - he roused him from his sleep. He said to him:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l04",
+          "bavakamma-117b-l08"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-031",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 31,
+        he: "דילכון אמרי. שלכם הייתי אומר",
+        en: "\"I said it was yours\" - I used to say that the Torah was yours, [that]",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l08"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-032",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 32,
+        he: "תורה של בני א\"י היא: דילהון היא.",
+        en: "it belonged to the people of the Land of Israel. \"It is theirs\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l08"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-033",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 33,
+        he: "של בני בבל: מטכסא. תכשיט משי:",
+        en: "it belongs to the people of Babylonia. \"Silk\" - a silk ornament.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l08",
+          "bavakamma-117b-l11"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-034",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 34,
+        he: "וישלם מביתו. דאדבורא בעלמא",
+        en: "\"And he pays from his own house\" - for mere speech",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l13"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-035",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 35,
+        he: "חייב: שנשא ונתן ביד. ובכולם",
+        en: "he is liable. \"When he took and gave with his own hand\" - and for all of them",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l13",
+          "bavakamma-117b-l17"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-036",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 36,
+        he: "מפרש שנשא ונתן ביד באחד דיני",
+        en: "it is explained that he took and gave with his own hand, in [the chapter] \"Both monetary",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l17"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-037",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 37,
+        he: "ממונות בסנהדרין : אמיד. עשיר:",
+        en: "cases\" in Sanhedrin. \"Reputed\" - wealthy.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l17",
+          "bavakamma-117b-l22"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-038",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 38,
+        he: "אסיק חמריה למברא. מכניס חמורו",
+        en: "\"He brought his donkey up onto the ferry\" - he brings his donkey",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l32"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-039",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 39,
+        he: "לספינה מעבר הנהר והיו בה",
+        en: "into the boat that crosses the river, and there were people",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l32"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-040",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 40,
+        he: "אנשים: בעא. חמרא לטבועי מעברא:",
+        en: "in it. \"It was about\" - the donkey, to sink the ferry.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l32"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-041",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 41,
+        he: "מלח ליה. דחפו לחמור והשליכו למים",
+        en: "\"He pushed it\" - he shoved the donkey and threw it into the water.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l32"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-042",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 42,
+        he: "לשון אחר מלח ליה כמו המלחים",
+        en: "Another explanation: \"malach leih\" is like [the word for] the sailors",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l32"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-043",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 43,
+        he: "(יונה א) התחיל המלח להציל",
+        en: "(Jonah 1): the sailor began to save",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l32"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-044",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 44,
+        he: "הספינה ודחפו והשליכו: [האי].",
+        en: "the ship, and pushed it and threw [it]. [\"This one\"] -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l32"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-045",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 45,
+        he: "בעל החמור רודף הוא להרוג נפשות:",
+        en: "the owner of the donkey is a pursuer who would kill people.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l32"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-046",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 46,
+        he: "ושיבר את הכלים. בין של נרדף",
+        en: "\"And he broke the vessels\" - whether of the pursued person",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-047",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 47,
+        he: "בין של כל אדם פטור מלשלם שהרי",
+        en: "or of anyone else, he is exempt from paying, for",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-048",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 48,
+        he: "מתחייב בנפשו הוא ברדיפה זו",
+        en: "he is liable with his life through this pursuit,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-049",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 49,
+        he: "ואפילו אין הורגו דתנן בפרק בן",
+        en: "and even if no one kills him; for we learned in the chapter \"A stubborn",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-050",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 50,
+        he: "סורר ומורה ואלו ניתנו להציל בנפשו",
+        en: "and rebellious son\": And these are the ones who may be stopped even at the cost of their lives:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-051",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 51,
+        he: "הרודף אחר חבירו להרגו ונמצא",
+        en: "one who chases his fellow to kill him. So it turns out",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-052",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 52,
+        he: "תשלומין וחיוב מיתה באין כאחד:",
+        en: "that payment and liability to death come together.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-053",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 53,
+        he: "מגופו. שהרי נרדף זה רשאי להרוג",
+        en: "\"Than his body\" - for this pursued person is permitted to kill",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l37"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-054",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 54,
+        he: "את רודפו שנאמר (שמות כב) אם",
+        en: "his pursuer, as it is said (Exodus 22): \"If",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l37"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-055",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 55,
+        he: "במחתרת ימצא הגנב התורה אמרה",
+        en: "the thief is found while breaking in\". The Torah said:",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l37"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-056",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 56,
+        he: "אם בא להרגך השכם להרגו: ולא",
+        en: "If someone comes to kill you, rise early to kill him. \"And not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l37",
+          "bavakamma-117b-l39"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-057",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 57,
+        he: "מן הדין. שהרי המציל עצמו בממון",
+        en: "by strict law\" - for one who saves himself with his fellow's property",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l39"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-058",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 58,
+        he: "חבירו חייב כ\"ש מציל אחרים בממון",
+        en: "is liable, and all the more so one who saves others with his fellow's",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l39"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-059",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 59,
+        he: "חבירו: שטפה נהר. שהיתה על שפת",
+        en: "property. \"A river flooded it\" - [the field] was on the bank of",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l39",
+          "bavakamma-117b-l42a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-060",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 60,
+        he: "הנהר והגביה שפתו והמים שוחקים",
+        en: "the river, and its bank was raised, and the waters wear away",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l42a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-061",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 61,
+        he: "וכורין תחת השפה ומתפשט בתוך",
+        en: "and dig under the bank, and it spreads into",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l42a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-062",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 62,
+        he: "השדה: רבי כל מילי. ואפילו",
+        en: "the field. \"It included all things\" - and even",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l42a",
+          "bavakamma-117b-l46a"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-063",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 63,
+        he: "קרקעות לשבועה ולהשבון: מיעט",
+        en: "land, for the oath and for paying back. \"It excluded",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l46a",
+          "bavakamma-117b-l46b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-064",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 64,
+        he: "שטרות. שאין גופן ממון",
+        en: "documents\" - for they have no value in themselves,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l46b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-065",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 65,
+        he: "דיהיב ליה ניירא בעלמא:",
+        en: "since he gave him mere paper.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l46b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-117b-066",
+        sourceType: "rashi",
+        daf: "117b",
+        vilnaLine: 66,
+        he: "פרה",
+        en: "A cow",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-117b-l54"
+        ]
+      }
+    ],
+    review: {
+      learning: "ai_generated",
+      argumentFlow: "ai_generated",
+      sourceRefs: "ai_generated"
+    }
+  },
   // BAVAKAMMA 118a
   "118a": {
     canonicalRef: "Bava Kamma 118a",
@@ -413221,6 +426766,2874 @@ const DAF_CONTENT = {
         confidence: "helper",
         linkedGemaraLineIds: [
           "bavakamma-118b-l47"
+        ]
+      }
+    ],
+    review: {
+      learning: "ai_generated",
+      argumentFlow: "ai_generated",
+      sourceRefs: "ai_generated"
+    }
+  },
+  // BAVAKAMMA 119a
+  "119a": {
+    canonicalRef: "Bava Kamma 119a",
+    daf: "119a",
+    summary: "The amud concludes from the words \"in any place\" that the statement under discussion is lenient, and then explains why Rava bought vine branches from a sharecropper although the Mishnah says not to buy from produce watchmen. Rav and Shmuel dispute from when one may buy from a robber, and Rav Huna and Rav Yehuda dispute whether an informer's property may be destroyed by hand. Rav Huna and Rav Chisda dispute whose life the verse \"when God casts off his life\" speaks of. Rabbi Yochanan says that whoever robs another of the worth of a perutah is as if he takes his soul, and the Gemara explains what each further verse adds. A baraita lists what one may buy from women and from olive pressers, and Ravina explains why he accepted chains and bracelets for charity in Machoza. A new Mishnah teaches which leftovers belong to the launderer, the carder, the tailor or the carpenter and which belong to the customer, and the Gemara on it begins at the foot of the amud.",
+    sugyot: [
+      {
+        id: "bavakamma-119a-s01",
+        canonicalRef: "Bava Kamma 119a",
+        daf: "119a",
+        sugyaNumber: 1,
+        lineRange: {
+          startLineId: "bavakamma-119a-l01",
+          endLineId: "bavakamma-119a-l07",
+          startVilnaLine: 1,
+          endVilnaLine: 10
+        },
+        display: {
+          title: "Buying from a sharecropper and from produce watchmen",
+          whats: "The amud opens with a conclusion from the words \"in any place\": the statement under discussion refers to the latter clause, and it is lenient. Next, the Mishnah's words \"and not from produce watchmen\" are quoted. Rava bought bundles of vine branches from a sharecropper, and Abaye objected from the Mishnah, which says not to buy wood and produce from produce watchmen. Rava answered that the Mishnah speaks of a watchman, who has nothing in the land itself, but a sharecropper has a share in it, so one can say that he is selling his own. A baraita then says when one may buy even from produce watchmen: when they sit and sell with the baskets and the scales before them. If they said \"hide it\", it is forbidden, and one may buy at the entrance of the garden but not behind it.",
+          hint: "Why did Rava buy vine branches from a sharecropper when the Mishnah says not to buy from produce watchmen?"
+        },
+        learning: {
+          learnerQuestion: "When may one buy produce from someone who works with another person's field?",
+          coreTension: "The Mishnah says not to buy wood and produce from produce watchmen, yet Rava bought vine branches from a sharecropper.",
+          coreMove: "Rava separates the two: a watchman has nothing in the land itself, while a sharecropper has a share, so one can say that he is selling his own.",
+          resolution: "Rava's answer to Abaye is that the Mishnah's rule is about a watchman, not a sharecropper. The baraita permits buying from produce watchmen when they sit and sell with the baskets and scales before them, and forbids it when they say \"hide it\".",
+          takeaway: {
+            type: "legal_principle",
+            text: "A sharecropper has a share in the land, so one can say that he is selling his own; a watchman has nothing in the land itself."
+          },
+          ahaMoment: "The same watchmen from whom the Mishnah says not to buy may sell when they sit with baskets and scales before them. Rashi explains that since they sell in public, they did not steal the produce.",
+          learningBlocker: "The baraita about watchmen can look like a contradiction of the Mishnah. It describes watchmen who sit and sell with the baskets and the scales before them.",
+          memoryAnchor: "Baskets and scales in front: buy. \"Hide it\": forbidden."
+        },
+        lines: [
+          { id: "bavakamma-119a-l01", kind: "gemara", he: "מִדְּאָמַר ״בְּכׇל מָקוֹם״, שְׁמַע מִינַּהּ אַסֵּיפָא קָאֵי, וּלְקוּלָּא!\nשְׁמַע מִינַּהּ.",
+            vilna_line: 1, en: "<b>From</b> the fact <b>that he stated</b> that four or five animals may <b>always</b> be purchased, <b>conclude from it</b> that Rabbi Yehuda’s statement <b>is referring to the latter clause, and</b> his statement is a <b>leniency.</b> The Gemara affirms: <b>Conclude from it</b> that Rabbi Yehuda intended his statement as a leniency.", en_lit: "From that he stated always conclude from it is referring to the latter clause, and leniency. Conclude from it",
+            sefaria_ref: "Bava_Kamma.119a.1", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l02", kind: "gemara", he: "וְלֹא מִשּׁוֹמְרֵי פֵירוֹת כּוּ׳. רָבָא זָבֵין\nשְׁבִישָׁתָא מֵאֲרִיסָא. אֲמַר לֵיהּ אַבָּיֵי, וְהָא תְּנַן: וְלֹא\nמִשּׁוֹמְרֵי פֵירוֹת – עֵצִים וּפֵירוֹת! אֲמַר לֵיהּ: הָנֵי מִילֵּי בְּשׁוֹמֵר,\nדְּלֵית לֵיהּ בְּגוּפָא דְאַרְעָא מִידֵּי; אֲבָל אָרִיס,\nדְּאִית לֵיהּ בְּגַוֵּויהּ – אֵימָא מִדְּנַפְשֵׁיהּ קָא מְזַבֵּין.",
+            vilna_line: 2, en: "§ The mishna teaches: <b>And</b> similarly, one may <b>not</b> purchase wood and produce <b>from produce watchmen.</b> The Gemara relates that <b>Rava purchased grapevine branches from a sharecropper. Abaye said to him: But didn’t we learn</b> in the mishna: <b>And</b> similarly, one may <b>not</b> purchase <b>wood and produce from produce watchmen?</b> The same <i>halakha</i> should apply with regard to a sharecropper, who, like a watchman, is not the owner of the produce. Rav <b>said to him: This statement applies</b> only <b>with regard to a watchman, as he has no</b> share <b>at all in the land itself. But</b> with regard to <b>a sharecropper, who does have</b> a share <b>in it, say: He is selling</b> merchandise <b>from his own</b> share of the land. Since it is plausible that the sharecropper is selling his own property, it is permitted to buy it from him.", en_lit: "And not from produce watchmen. Rava purchased grapevine branches from a sharecropper. Abaye said to him: But didn’t we learn And not wood and produce from produce watchmen? said to him: This statement applies with regard to a watchman, as he has no at all in the land itself. But a sharecropper, who does have in it, say: He is selling from his own",
+            sefaria_ref: "Bava_Kamma.119a.2", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l07", kind: "gemara", he: "תָּנוּ רַבָּנַן: שׁוֹמְרֵי פֵירוֹת – לוֹקְחִין מֵהֶן כְּשֶׁהֵן יוֹשְׁבִין\nוּמוֹכְרִין, וְהַסַּלִּין לִפְנֵיהֶם, וְטוּרְטָנֵי לִפְנֵיהֶם. וְכוּלָּן\nשֶׁאָמְרוּ: ״הַטְמֵן״ – אָסוּר. לוֹקְחִין מֵהֶן מִפֶּתַח\nהַגִּינָּה, אֲבָל לֹא מֵאֲחוֹרֵי הַגִּינָּה.",
+            vilna_line: 7, en: "The Gemara cites a <i>baraita</i> which discusses purchasing items from watchmen: <b>The Sages taught</b> (<i>Tosefta</i> 11:8): With regard to <b>produce watchmen, one may purchase</b> produce <b>from them when they are sitting and selling</b> the produce, <b>and the baskets are before them and the scales [<i>veturtanei</i>] are before them,</b> as in these circumstances it is reasonable to assume that they are not selling stolen merchandise. <b>But</b> in <b>all</b> cases <b>where they said</b> to the buyer: <b>Conceal</b> your purchase, it is <b>prohibited</b> to purchase from them, as there is good reason to suspect that the merchandise is stolen. The <i>baraita</i> adds: <b>One may purchase from</b> a watchman <b>from the entrance of the garden, but not from the back of the garden,</b> because if the produce is being sold inconspicuously, there is a concern that it might have been stolen.", en_lit: "The Sages taught produce watchmen, one may purchase from them when they are sitting and selling and the baskets are before them and the scales [veturtanei] are before them, But all where they said Conceal prohibited One may purchase from from the entrance of the garden, but not from the back of the garden,",
+            sefaria_ref: "Bava_Kamma.119a.3", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s01-step-01",
+            type: "resolution",
+            label: "The statement is lenient",
+            speaker: "Gemara (continued from 118b)",
+            text: "From the fact that he said \"in any place\", learn from it that he refers to the latter clause, and for leniency. The Gemara agrees: learn from it. Rashi explains that the difference he makes between house animals and pasture animals is about buying two sheep.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l01",
+                vilnaLine: 1,
+                note: "\"In any place\": the latter clause"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l01",
+                vilnaLine: 2,
+                note: "Learn from it"
+              }
+            ]
+          },
+          {
+            id: "s01-step-02",
+            type: "quotation",
+            label: "\"And not from produce watchmen\"",
+            speaker: "Gemara, quoting the Mishnah",
+            text: "The Mishnah's words \"and not from produce watchmen\" are quoted for discussion.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l02",
+                vilnaLine: 2,
+                note: "\"And not from produce watchmen\""
+              }
+            ]
+          },
+          {
+            id: "s01-step-03",
+            type: "case",
+            label: "Rava's purchase",
+            speaker: "Gemara",
+            text: "Rava bought vine branches from a sharecropper. Rashi explains that these were bundles of vine branches.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l02",
+                vilnaLine: 2,
+                note: "Rava bought"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l02",
+                vilnaLine: 3,
+                note: "Vine branches from a sharecropper"
+              }
+            ]
+          },
+          {
+            id: "s01-step-04",
+            type: "objection",
+            label: "The Mishnah forbids it",
+            speaker: "Abaye",
+            text: "But we learned: \"and not from produce watchmen, wood and produce\"!",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l02",
+                vilnaLine: 3,
+                note: "Abaye: but we learned"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l02",
+                vilnaLine: 4,
+                note: "\"Wood and produce\""
+              }
+            ]
+          },
+          {
+            id: "s01-step-05",
+            type: "distinction",
+            label: "A sharecropper has a share",
+            speaker: "Rava",
+            text: "This applies to a watchman, who has nothing in the land itself. But a sharecropper has a share in it, so say that he is selling his own. Rashi explains that a watchman takes his wage in money, while a sharecropper takes a share of the branches, the wood and the wine.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l02",
+                vilnaLine: 5,
+                note: "A watchman has nothing in the land"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l02",
+                vilnaLine: 6,
+                note: "A sharecropper sells his own"
+              }
+            ]
+          },
+          {
+            id: "s01-step-06",
+            type: "ruling",
+            label: "When one may buy from watchmen",
+            speaker: "Baraita",
+            text: "One may buy from produce watchmen when they sit and sell, with the baskets before them and the scales before them. Rashi explains that since they sell in public, they did not steal the produce.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l07",
+                vilnaLine: 7,
+                note: "When they sit"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l07",
+                vilnaLine: 8,
+                note: "Baskets and scales before them"
+              }
+            ]
+          },
+          {
+            id: "s01-step-07",
+            type: "qualification",
+            label: "\"Hide it\"",
+            speaker: "Baraita",
+            text: "In all these cases, if they said \"hide it\", it is forbidden.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l07",
+                vilnaLine: 9,
+                note: "\"Hide it\": forbidden"
+              }
+            ]
+          },
+          {
+            id: "s01-step-08",
+            type: "ruling",
+            label: "The entrance, not the back",
+            speaker: "Baraita",
+            text: "One may buy from them at the entrance of the garden, but not behind the garden.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l07",
+                vilnaLine: 9,
+                note: "At the entrance"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l07",
+                vilnaLine: 10,
+                note: "Not behind the garden"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [
+          "Background from the previous amud (118b): Rabbi Yehuda says that one may buy house animals from the shepherds, but not pasture animals. The Gemara asked whether he refers to the first clause, to be stringent about buying four or five sheep, or to the latter clause, to be lenient about buying two. It then cited a baraita in which he adds that in any place one may buy four or five sheep from them."
+        ],
+        misconceptions: [
+          {
+            misconception: "One may never buy produce from produce watchmen.",
+            correction: "The baraita permits it when they sit and sell with the baskets and scales before them, unless they said \"hide it\"."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "A watchman sitting and selling with baskets and large scales before him, beside a watchman telling the buyer \"hide it\""
+          },
+          {
+            type: "place",
+            item: "The entrance of a garden, where one may buy, and the area behind the garden, where one may not"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "What difference does Rava make between a watchman and a sharecropper?",
+            answer: "A watchman has nothing in the land itself. A sharecropper has a share in it, so one can say that he is selling his own.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l02",
+                vilnaLine: 5,
+                note: "A watchman has nothing in the land"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l02",
+                vilnaLine: 6,
+                note: "A sharecropper sells his own"
+              }
+            ]
+          },
+          {
+            question: "Watchmen sit and sell with baskets and scales before them, but tell the buyer \"hide it\". May one buy?",
+            answer: "No. The baraita says that wherever they said \"hide it\", it is forbidden.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l07",
+                vilnaLine: 9,
+                note: "\"Hide it\": forbidden"
+              }
+            ]
+          }
+        ],
+        finalRuling: "The baraita's ruling: one may buy from produce watchmen when they sit and sell with the baskets and the scales before them, but if they said \"hide it\", it is forbidden.",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "buying-suspected-stolen-goods",
+          "sharecropper",
+          "produce-watchmen",
+          "rava",
+          "abaye",
+          "rabbi-yehuda"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-119a-s02",
+        canonicalRef: "Bava Kamma 119a",
+        daf: "119a",
+        sugyaNumber: 2,
+        lineRange: {
+          startLineId: "bavakamma-119a-l10",
+          endLineId: "bavakamma-119a-l19",
+          startVilnaLine: 10,
+          endVilnaLine: 22
+        },
+        display: {
+          title: "Buying from a robber, and the property of an informer",
+          whats: "Rav and Shmuel dispute from when one may buy from a robber: Rav says when most of what he has is his own, and Shmuel says even when a minority is his own. Rav Yehuda instructed Adda the attendant like the one who says even a minority. The Gemara then brings a dispute between Rav Huna and Rav Yehuda, without saying who held which view: one permits destroying an informer's property by hand and one forbids it. The one who permits says that his property should not be treated more strictly than his body. The one who forbids says that perhaps he will have good children, and it is written, \"the wicked man will prepare, and the righteous man will wear it\". Finally, Rav Chisda had a sharecropper who would weigh and give, weigh and take, and he removed him and applied to himself the verse \"and the wealth of the sinner is laid up for the righteous\".",
+          hint: "Should an informer's property be treated more strictly than his own body?"
+        },
+        learning: {
+          learnerQuestion: "How do we treat the property of a robber or of an informer?",
+          coreTension: "One view says that an informer's property should not be treated more strictly than his body. The other looks to children he may have, who may be good.",
+          coreMove: "For a robber the dispute is about how much of what he has must be his own. For an informer the dispute is whether his property may be destroyed by hand.",
+          resolution: "Rav Yehuda instructed Adda like the one who says that even a minority is enough. In the dispute about an informer's property, the Gemara gives a reason for each view and does not choose between them.",
+          takeaway: {
+            type: "conceptual",
+            text: "The one who forbids destroying an informer's property thinks of the good children he may have: \"the wicked man will prepare, and the righteous man will wear it\"."
+          },
+          ahaMoment: "The one who forbids destroying the informer's property does not speak of the informer's own merit. He speaks of good children the informer may have.",
+          learningBlocker: "The Gemara names Rav Huna and Rav Yehuda but says \"one says\" and \"one says\", so these lines do not show who held which view.",
+          memoryAnchor: "\"The wicked man will prepare, and the righteous man will wear it.\""
+        },
+        lines: [
+          { id: "bavakamma-119a-l10", kind: "gemara", he: "אִיתְּמַר: גַּזְלָן,\nמֵאֵימַת מוּתָּר לִקְנוֹת הֵימֶנּוּ? רַב אָמַר: עַד\nשֶׁתְּהֵא רוֹב מִשֶּׁלּוֹ, וּשְׁמוּאֵל אָמַר: אֲפִילּוּ מִיעוּט\nשֶׁלּוֹ.",
+            vilna_line: 10, en: "§ Having discussed the <i>halakha</i> pertaining to suspected theft, the Gemara proceeds to examine the <i>halakha</i> pertaining to purchasing items from a known robber. <b>It was stated:</b> With regard to <b>a robber, from when is it permitted to purchase</b> items <b>from him? Rav says:</b> It is prohibited <b>until the majority</b> of his possessions are <b>from his</b> own property, i.e., property that he obtained legally. <b>And Shmuel says:</b> It is permitted to purchase items from a known robber <b>even</b> if only <b>a minority</b> of his possessions are from <b>his</b> own property.", en_lit: "It was stated: a robber, from when is it permitted to purchase from him? Rav says: until the majority from his And Shmuel says: even a minority his",
+            sefaria_ref: "Bava_Kamma.119a.4", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l13", kind: "gemara", he: "אוֹרִי לֵיהּ רַב יְהוּדָה לְאַדָּא דַּיָּילָא כְּדִבְרֵי\nהָאוֹמֵר אֲפִילּוּ מִיעוּט שֶׁלּוֹ.",
+            vilna_line: 13, en: "The Gemara notes that <b>Rav Yehuda instructed Adda,</b> his <b>attendant, in accordance with the statement of the one who says:</b> It is permitted to purchase items from a known robber <b>even</b> if only <b>a minority</b> of his possessions are from <b>his</b> own property, i.e., in accordance with the opinion of Shmuel.", en_lit: "Rav Yehuda instructed Adda, attendant, in accordance with the statement of the one who says: even a minority his",
+            sefaria_ref: "Bava_Kamma.119a.5", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l14", kind: "gemara", he: "מָמוֹן מָסוֹר – רַב\nהוּנָא וְרַב יְהוּדָה; חַד אָמַר: מוּתָּר לְאַבְּדוֹ בַּיָּד,\nוְחַד אָמַר: אָסוּר לְאַבְּדוֹ בַּיָּד.",
+            vilna_line: 14, en: "With regard to the <b>property</b> of <b>an informer,</b> i.e., one who informs gentiles of the whereabouts of another’s property, facilitating its theft or misuse, there is a dispute between <b>Rav Huna and Rav Yehuda. One says:</b> It is <b>permitted to physically destroy it, and one says:</b> It is <b>prohibited to physically destroy it.</b>", en_lit: "property an informer, Rav Huna and Rav Yehuda. One says: permitted to physically destroy it, and one says: prohibited to physically destroy it.",
+            sefaria_ref: "Bava_Kamma.119a.6", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l16", kind: "gemara", he: "מַאן דְּאָמַר מוּתָּר לְאַבְּדוֹ בַּיָּד –\nלֹא יְהֵא מָמוֹנוֹ חָמוּר מִגּוּפוֹ. וּמַאן דְּאָמַר אָסוּר\nלְאַבְּדוֹ – דִּלְמָא הָוֵה לֵיהּ זַרְעָא מְעַלְּיָא, וּכְתִיב:\n״יָכִין רָשָׁע וְצַדִּיק יִלְבַּשׁ״.",
+            vilna_line: 16, en: "The Gemara elaborates: The rationale of <b>the one who says</b> that it is <b>permitted to physically destroy it</b> is that an informer’s <b>property should not be</b> subject to a more <b>stringent</b> <i>halakha</i> <b>than his body.</b> Since it is permitted to physically harm or even kill an informer, it would be unreasonable to prohibit the destruction of his property. <b>And</b> the rationale of <b>the one who says</b> that it is <b>prohibited to</b> physically <b>destroy it</b> is that <b>perhaps he will have good children, and it is written: The wicked may prepare it, but the just shall put it on</b> (see Job 27:17).", en_lit: "the one who says permitted to physically destroy it property should not be stringent than his body. And the one who says prohibited to destroy it perhaps he will have good children, and it is written: The wicked may prepare it, but the just shall put it on",
+            sefaria_ref: "Bava_Kamma.119a.7", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l19", kind: "gemara", he: "רַב חִסְדָּא הֲוָה\nלֵיהּ הָהוּא אֲרִיסָא, דַּהֲוָה תָּקֵיל וְיָהֵיב תָּקֵיל\nוְשָׁקֵיל. סַלְּקֵיהּ, קְרָא אַנַּפְשֵׁיהּ: ״וְצָפוּן לַצַּדִּיק\nחֵיל חוֹטֵא״.",
+            vilna_line: 19, en: "The Gemara relates that <b>Rav Ḥisda had a certain sharecropper who would weigh</b> the field’s produce <b>and give</b> Rav Ḥisda his portion, and <b>weigh</b> the produce <b>and take</b> his own portion. Rav Ḥisda <b>dismissed him,</b> and <b>read</b> the following verse <b>about him:</b> “A good man leaves an inheritance to his children’s children; <b>and the wealth of the sinner is laid up for the righteous”</b> (Proverbs 13:22).", en_lit: "Rav Ḥisda had a certain sharecropper who would weigh and give weigh and take dismissed him, read about him: and the wealth of the sinner is laid up for the righteous”",
+            sefaria_ref: "Bava_Kamma.119a.8", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s02-step-01",
+            type: "question",
+            label: "From when may one buy?",
+            speaker: "Gemara",
+            text: "A robber: from when is it permitted to buy from him?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l10",
+                vilnaLine: 10,
+                note: "A robber"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l10",
+                vilnaLine: 11,
+                note: "From when may one buy?"
+              }
+            ]
+          },
+          {
+            id: "s02-step-02",
+            type: "position",
+            label: "When most is his own",
+            speaker: "Rav",
+            text: "Not until most of it is his own. Rashi explains that when most of his property is his own, without robbery, we follow the majority.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l10",
+                vilnaLine: 11,
+                note: "Rav said"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l10",
+                vilnaLine: 12,
+                note: "Most is his own"
+              }
+            ]
+          },
+          {
+            id: "s02-step-03",
+            type: "dispute",
+            label: "Even a minority",
+            speaker: "Shmuel",
+            text: "Even if a minority is his own. Rashi explains that we assume that this item is from what is his own.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l10",
+                vilnaLine: 12,
+                note: "Shmuel: even a minority"
+              }
+            ]
+          },
+          {
+            id: "s02-step-04",
+            type: "application",
+            label: "The instruction to Adda",
+            speaker: "Rav Yehuda",
+            text: "Rav Yehuda instructed Adda the attendant like the words of the one who says even a minority is his own. Rashi explains that he was an attendant of the Sages.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l13",
+                vilnaLine: 13,
+                note: "Rav Yehuda instructed Adda"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l13",
+                vilnaLine: 14,
+                note: "Even a minority is his own"
+              }
+            ]
+          },
+          {
+            id: "s02-step-05",
+            type: "dispute",
+            label: "An informer's property",
+            speaker: "Rav Huna and Rav Yehuda",
+            text: "One said that it is permitted to destroy it by hand, and one said that it is forbidden to destroy it by hand. Rashi explains that this is one who hands over another person's property to violent men.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l14",
+                vilnaLine: 14,
+                note: "An informer's property"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l14",
+                vilnaLine: 15,
+                note: "Permitted to destroy it by hand"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l14",
+                vilnaLine: 16,
+                note: "Forbidden to destroy it by hand"
+              }
+            ]
+          },
+          {
+            id: "s02-step-06",
+            type: "reason",
+            label: "No stricter than his body",
+            speaker: "Gemara, for the one who permits",
+            text: "His property should not be treated more strictly than his body. Rashi explains that we hold that it is permitted to destroy his body by hand.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l16",
+                vilnaLine: 17,
+                note: "No stricter than his body"
+              }
+            ]
+          },
+          {
+            id: "s02-step-07",
+            type: "reason",
+            label: "Perhaps he will have good children",
+            speaker: "Gemara, for the one who forbids",
+            text: "Perhaps he will have good children, and it is written, \"the wicked man will prepare, and the righteous man will wear it\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l16",
+                vilnaLine: 18,
+                note: "Perhaps good children"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l16",
+                vilnaLine: 19,
+                note: "\"The righteous man will wear it\""
+              }
+            ]
+          },
+          {
+            id: "s02-step-08",
+            type: "narrative",
+            label: "Rav Chisda's sharecropper",
+            speaker: "Gemara",
+            text: "Rav Chisda had a sharecropper who would weigh and give, weigh and take. He removed him. Rashi explains that he was exact in the division and gave up nothing of his share; or, in another explanation, that he took half when other sharecroppers take a third.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l19",
+                vilnaLine: 20,
+                note: "Weigh and give, weigh and take"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l19",
+                vilnaLine: 21,
+                note: "He removed him"
+              }
+            ]
+          },
+          {
+            id: "s02-step-09",
+            type: "quotation",
+            label: "The verse he applied to himself",
+            speaker: "Rav Chisda",
+            text: "He applied to himself the verse \"and the wealth of the sinner is laid up for the righteous\". Rashi explains that Rav Chisda is the righteous one and the sharecropper is the sinner, and his wealth was laid up for Rav Chisda.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l19",
+                vilnaLine: 21,
+                note: "\"Laid up for the righteous\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l19",
+                vilnaLine: 22,
+                note: "\"The wealth of the sinner\""
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "Rav Yehuda instructed Adda like Rav, that most of what the robber has must be his own.",
+            correction: "He instructed him like the one who says that even a minority is his own, which is what Shmuel says."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "A robber's goods with most of them his own, beside a robber's goods with a small part his own"
+          },
+          {
+            type: "object",
+            item: "Scales on which a sharecropper weighs out Rav Chisda's share and then his own"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "According to Rav, when may one buy from a robber, and what does Shmuel say?",
+            answer: "Rav says not until most of it is his own. Shmuel says even if a minority is his own.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l10",
+                vilnaLine: 12,
+                note: "Rav's majority, Shmuel's minority"
+              }
+            ]
+          },
+          {
+            question: "Why does one view forbid destroying an informer's property by hand?",
+            answer: "Perhaps he will have good children, as it is written, \"the wicked man will prepare, and the righteous man will wear it\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l16",
+                vilnaLine: 18,
+                note: "Perhaps good children"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "buying-from-a-robber",
+          "rav",
+          "shmuel",
+          "informer",
+          "rav-chisda",
+          "sharecropper"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-119a-s03",
+        canonicalRef: "Bava Kamma 119a",
+        daf: "119a",
+        sugyaNumber: 3,
+        lineRange: {
+          startLineId: "bavakamma-119a-l22",
+          endLineId: "bavakamma-119a-l40",
+          startVilnaLine: 22,
+          endVilnaLine: 42
+        },
+        display: {
+          title: "Whoever robs another is as if he takes his life",
+          whats: "Rav Huna and Rav Chisda dispute the verse \"when God casts off his life\": one says it is the life of the one who was robbed, and one says it is the life of the robber. The Gemara brings a verse for each view and then explains how each one reads the other's verse. Rabbi Yochanan says that whoever robs another of the worth of a perutah is as if he takes his soul from him, and he cites four verses. The Gemara asks why the later verses are needed. They answer three thoughts: that the robber takes the life of the victim but not of his sons and daughters, that this does not apply when he paid money, and that it does not apply when he caused it without doing it by hand. The last is shown from Saul, who is called the killer of the Gibeonites because he killed Nob, the city of priests, who supplied them with water and food.",
+          hint: "Why does Rabbi Yochanan need four verses to say that robbing someone is like taking their life?"
+        },
+        learning: {
+          learnerQuestion: "Whose life is at stake in a robbery, the victim's or the robber's?",
+          coreTension: "One verse says that robbery takes \"the life of its owner\". Another says that God will rob of life those who rob the poor.",
+          coreMove: "Each side rereads the other's verse. \"Its owner\" can mean the owner of now, who Rashi says is the robber, and the punishment of the robbers can be explained by their having robbed a life.",
+          resolution: "The dispute about \"his life\" is left undecided. For Rabbi Yochanan's statement, the Gemara explains what each further verse adds: the victim's sons and daughters, a robber who paid money, and one who caused it indirectly.",
+          takeaway: {
+            type: "conceptual",
+            text: "Rabbi Yochanan says that whoever robs another of the worth of a perutah is as if he takes his soul from him."
+          },
+          ahaMoment: "Saul did not kill the Gibeonites. The verse counts it as if he did, because he killed the priests of Nob, who supplied them with water and food.",
+          learningBlocker: "The words \"and the other?\" come twice. The first time the Gemara asks about the view that it is the robber's life, and the second time about the view that it is the victim's life.",
+          memoryAnchor: "The worth of a perutah, and it is as if he took his soul."
+        },
+        lines: [
+          { id: "bavakamma-119a-l22", kind: "gemara", he: "״כִּי מַה תִּקְוַת חָנֵף כִּי יִבְצָע, כִּי יֵשֶׁל\nאֱלוֹהַּ נַפְשׁוֹ״ – רַב הוּנָא וְרַב חִסְדָּא; חַד אָמַר:\nנַפְשׁוֹ דְּנִגְזָל, וְחַד אָמַר: נַפְשׁוֹ שֶׁל גַּזְלָן.",
+            vilna_line: 22, en: "§ The Gemara examines various verses pertaining to robbers. <b>“For what is the hope of the godless, though he profits, when God takes away his soul?”</b> (Job 27:8). This verse is the subject of a dispute between <b>Rav Huna and Rav Ḥisda. One says</b> that the phrase “God takes away his soul” is referring to <b>the soul of the robbed, and one says</b> that it is referring to the <b>soul of the robber.</b>", en_lit: "“For what is the hope of the godless, though he profits, when God takes away his soul?” Rav Huna and Rav Ḥisda. One says the soul of the robbed, and one says soul of the robber.",
+            sefaria_ref: "Bava_Kamma.119a.9", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l24", kind: "gemara", he: "מַאן דְּאָמַר נַפְשׁוֹ\nשֶׁל נִגְזָל – דִּכְתִיב: ״כֵּן אׇרְחוֹת כׇּל בֹּצֵעַ בָּצַע,\nאֶת נֶפֶשׁ בְּעָלָיו יִקָּח״. מַאן דְּאָמַר נַפְשׁוֹ שֶׁל גַּזְלָן –\nדִּכְתִיב: ״אַל תִּגְזׇל דַּל כִּי דַּל הוּא, וְאַל תְּדַכֵּא\nעָנִי בַשָּׁעַר. כִּי ה׳ יָרִיב רִיבָם, וְקָבַע אֶת\nקֹבְעֵיהֶם נָפֶשׁ״.",
+            vilna_line: 24, en: "The Gemara elaborates: The rationale of <b>the one who says</b> that the verse is referring to <b>the soul of the robbed</b> is <b>as it is written: “So are the ways of every one that is greedy for profit; it takes away the life of the owner thereof”</b> (Proverbs 1:19), which teaches that one who robs another of his property is considered as one who robbed him of his soul. And the rationale of <b>the one who says</b> that it is referring to <b>the soul of the robber</b> is <b>as it is written: “Rob not the weak, because he is weak, neither crush the poor in the gate; for the Lord will plead their cause, and despoil of life those that despoil them”</b> (Proverbs 22:22–23).", en_lit: "the one who says the soul of the robbed as it is written: “So are the ways of every one that is greedy for profit; it takes away the life of the owner thereof” the one who says the soul of the robber as it is written: “Rob not the weak, because he is weak, neither crush the poor in the gate; for the Lord will plead their cause, and despoil of life those that despoil them”",
+            sefaria_ref: "Bava_Kamma.119a.10", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l29", kind: "gemara", he: "וְאִידַּךְ נָמֵי, הָכְתִיב: ״נֶפֶשׁ בְּעָלָיו\nיִקָּח״! מַאי ״בְּעָלָיו״ – בְּעָלָיו דְּהַשְׁתָּא.",
+            vilna_line: 29, en: "The Gemara questions each opinion: <b>And</b> according to <b>the other</b> opinion, i.e., the latter one, <b>isn’t it also written: “It takes away the life of the owner thereof,”</b> which indicates that the soul of the robbed is taken? The Gemara answers: <b>What</b> is the meaning of the phrase <b>“the owner thereof”?</b> It is referring to <b>its current owner,</b> i.e., the robber, who has acquired the stolen item.", en_lit: "And the other isn’t it also written: “It takes away the life of the owner thereof,” What “the owner thereof”? its current owner,",
+            sefaria_ref: "Bava_Kamma.119a.11", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l30", kind: "gemara", he: "וְאִידַּךְ נָמֵי,\nהָכְתִיב: ״וְקָבַע אֶת קֹבְעֵיהֶם נָפֶשׁ״! ״מָה טַעַם״\nקָאָמַר – מָה טַעַם ״וְקָבַע אֶת קֹבְעֵיהֶם״? מִשּׁוּם\nדְּקָבְעִי נֶפֶשׁ.",
+            vilna_line: 30, en: "<b>And</b> according to <b>the other</b> opinion, who said that the life of the robbed is taken, <b>isn’t it also written: “And despoil of life those that despoil them,”</b> which indicates that the soul of the robber is taken? The Gemara answers that the verse <b>is saying: What is the reason.</b> The verse teaches: <b>What is the reason</b> that God <b>will despoil</b> the life of <b>those who despoil them?</b> It is <b>because they despoiled the soul</b> of their victims.", en_lit: "And the other isn’t it also written: “And despoil of life those that despoil them,” is saying: What is the reason. What is the reason will despoil those who despoil them? because they despoiled the soul",
+            sefaria_ref: "Bava_Kamma.119a.12", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l33", kind: "gemara", he: "אָמַר רַבִּי יוֹחָנָן: כׇּל הַגּוֹזֵל אֶת חֲבֵירוֹ\nשָׁוֶה פְּרוּטָה – כְּאִילּוּ נוֹטֵל נִשְׁמָתוֹ מִמֶּנּוּ, שֶׁנֶּאֱמַר:\n״כֵּן אׇרְחוֹת כׇּל בּוֹצֵעַ בָּצַע, אֶת נֶפֶשׁ בְּעָלָיו יִקָּח״; וְאוֹמֵר: ״וְאָכַל קְצִירְךָ וְלַחְמֶךָ,\nבָּנֶיךָ וּבְנוֹתֶיךָ״.",
+            vilna_line: 33, en: "<b>Rabbi Yoḥanan says: Anyone who robs another</b> of an item <b>worth one <i>peruta</i></b> is considered <b>as though he takes his soul from him, as it is stated: “So are the ways of every one that is greedy for profit; it takes away the life of the owner thereof”</b> (Proverbs 1:19). <b>And it states: “And they shall consume your harvest, and your bread,</b> they shall consume <b>your sons and your daughters”</b> (Jeremiah 5:17). Since they will consume the harvest and bread, it is as though they consume one’s children as well because there will be no food to feed them.", en_lit: "Rabbi Yoḥanan says: Anyone who robs another worth one peruta as though he takes his soul from him, as it is stated: “So are the ways of every one that is greedy for profit; it takes away the life of the owner thereof” And it states: “And they shall consume your harvest, and your bread, your sons and your daughters”",
+            sefaria_ref: "Bava_Kamma.119a.13", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l36", kind: "gemara", he: "וְאוֹמֵר: ״מֵחֲמַס בְּנֵי יְהוּדָה, אֲשֶׁר שָׁפְכוּ דָם נָקִי בְּאַרְצָם״;\nוְאוֹמֵר: ״אֶל שָׁאוּל וְאֶל בֵּית הַדָּמִים, עַל אֲשֶׁר הֵמִית אֶת הַגִּבְעֹנִים״.",
+            vilna_line: 36, en: "<b>And it states:</b> “Egypt shall be a desolation, and Edom shall be a desolate wilderness, <b>for the extortion of the children of Judah, because they have shed innocent blood in their land”</b> (Joel 4:19). The verse here considers extortion like the shedding of innocent blood. <b>And it states</b> with regard to a famine: “And the Lord said: <b>It is for Saul, and for his bloody house, because he put to death the Gibeonites”</b> (II Samuel 21:1).", en_lit: "And it states: for the extortion of the children of Judah, because they have shed innocent blood in their land” And it states It is for Saul, and for his bloody house, because he put to death the Gibeonites”",
+            sefaria_ref: "Bava_Kamma.119a.14", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l37", kind: "gemara", he: "מַאי ״וְאוֹמֵר״?\nוְכִי תֵּימָא נֶפֶשׁ דִּידֵיהּ, אֲבָל נֶפֶשׁ בָּנָיו וּבְנוֹתָיו לָא – תָּא שְׁמַע: ״בְּשַׂר בָּנָיו וּבְנוֹתָיו״.",
+            vilna_line: 37, en: "The Gemara asks: Since Rabbi Yoḥanan’s point was proven by the first verse, <b>what</b> was the purpose of adding each subsequent verse by saying: <b>And it states?</b> The Gemara answers: <b>And if you would say</b> that the robber takes only <b>his,</b> i.e., the victim’s, <b>life, but the lives of his sons and daughters</b> are <b>not</b> taken, <b>come</b> and <b>hear</b> the second verse, which mentions <b>the flesh of his sons and daughters.</b>", en_lit: "what And it states? And if you would say his, life, but the lives of his sons and daughters not come hear the flesh of his sons and daughters.",
+            sefaria_ref: "Bava_Kamma.119a.15", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l38", kind: "gemara", he: "וְכִי תֵּימָא,\nהָנֵי מִילֵּי הֵיכָא דְּלָא יָהֵיב דְּמֵי, אֲבָל הֵיכָא דְּיָהֵיב דְּמֵי לָא – תָּא שְׁמַע: ״מֵחֲמַס בְּנֵי\nיְהוּדָה, אֲשֶׁר שָׁפְכוּ דָם נָקִי (בְּאַרְצְכֶם) [בְּאַרְצָם]״.",
+            vilna_line: 38, en: "<b>And if you would say: This matter applies</b> only <b>where</b> the robber <b>does not give</b> his victim <b>compensation</b> for the stolen item, <b>but where he gave compensation</b> for the stolen item, it is <b>not</b> comparable to murder, <b>come</b> and <b>hear</b> the verse: <b>“For the extortion of the children of Judah, because they have shed innocent blood in their land.”</b> Extortion is referring to coercing someone to sell an item that he does not want to sell. It is a form of robbery, and the verse equates it with murder.", en_lit: "And if you would say: This matter applies where does not give compensation but where he gave compensation not come hear “For the extortion of the children of Judah, because they have shed innocent blood in their land.”",
+            sefaria_ref: "Bava_Kamma.119a.16", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l40", kind: "gemara", he: "וְכִי תֵּימָא, הָנֵי מִילֵּי הֵיכָא דְּקָעָבֵיד בְּיָדַיִם, אֲבָל גְּרָמָא לָא – תָּא שְׁמַע: ״אֶל\nשָׁאוּל וְאֶל בֵּית הַדָּמִים, [עַל] אֲשֶׁר הֵמִית אֶת הַגִּבְעֹנִים״; וְכִי הֵיכָן מָצִינוּ שֶׁהָרַג שָׁאוּל אֶת הַגִּבְעוֹנִים? אֶלָּא מִתּוֹךְ\nשֶׁהָרַג נוֹב עִיר הַכֹּהֲנִים שֶׁהָיוּ מַסְפִּיקִין לָהֶן מַיִם וּמָזוֹן, מַעֲלֶה עָלָיו הַכָּתוּב כְּאִילּוּ הֲרָגָן.",
+            vilna_line: 40, en: "<b>And if you would say: This matter applies</b> only <b>where he committed</b> the robbery <b>by</b> direct <b>action, but</b> if he committed it through <b>indirect</b> action, the transgression is <b>not</b> as severe, <b>come</b> and <b>hear</b> the verse: <b>“It is for Saul, and for his bloody house, because he put to death the Gibeonites.” And where did we</b> ever <b>find that Saul killed the Gibeonites?</b> He did not do so. <b>Rather, due to</b> the fact that <b>he killed</b> the residents of <b>Nob, the city of the priests, who would provide</b> the Gibeonites with <b>water</b> (see I Samuel, chapter 22) <b>and food, the verse ascribes him</b> blame for their death <b>as though he</b> had <b>killed</b> the Gibeonites himself.", en_lit: "And if you would say: This matter applies where he committed by action, but indirect not come hear “It is for Saul, and for his bloody house, because he put to death the Gibeonites.” And where did we find that Saul killed the Gibeonites? Rather, due to he killed Nob, the city of the priests, who would provide water and food, the verse ascribes him as though he killed",
+            sefaria_ref: "Bava_Kamma.119a.17", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s03-step-01",
+            type: "dispute",
+            label: "Whose life?",
+            speaker: "Rav Huna and Rav Chisda",
+            text: "About the verse \"for what is the hope of the godless when he profits, when God casts off his life\", one said: the life of the one who was robbed. And one said: the life of the robber.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l22",
+                vilnaLine: 22,
+                note: "\"What is the hope of the godless\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l22",
+                vilnaLine: 23,
+                note: "Rav Huna and Rav Chisda"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l22",
+                vilnaLine: 24,
+                note: "The robbed or the robber"
+              }
+            ]
+          },
+          {
+            id: "s03-step-02",
+            type: "support",
+            label: "A verse for the victim's life",
+            speaker: "Gemara",
+            text: "The one who says it is the life of the robbed: it is written, \"so are the ways of everyone who takes unjust profit; it takes the life of its owner\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l24",
+                vilnaLine: 25,
+                note: "\"So are the ways\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l24",
+                vilnaLine: 26,
+                note: "\"Takes the life of its owner\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-03",
+            type: "support",
+            label: "A verse for the robber's life",
+            speaker: "Gemara",
+            text: "The one who says it is the life of the robber: it is written, \"do not rob the poor because he is poor, and do not crush the needy in the gate, for the Lord will plead their cause, and rob of life those who rob them\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l24",
+                vilnaLine: 27,
+                note: "\"Do not rob the poor\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l24",
+                vilnaLine: 28,
+                note: "\"The Lord will plead their cause\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l24",
+                vilnaLine: 29,
+                note: "\"Rob of life\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-04",
+            type: "challenge",
+            label: "And the view that it is the robber?",
+            speaker: "Gemara",
+            text: "And the other, is it not also written, \"it takes the life of its owner\"?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l29",
+                vilnaLine: 29,
+                note: "And the other?"
+              }
+            ]
+          },
+          {
+            id: "s03-step-05",
+            type: "answer",
+            label: "The owner of now",
+            speaker: "Gemara",
+            text: "What is \"its owner\"? Its owner of now. Rashi explains that this is the robber, who has now become the owner of the money.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l29",
+                vilnaLine: 30,
+                note: "Its owner of now"
+              }
+            ]
+          },
+          {
+            id: "s03-step-06",
+            type: "challenge",
+            label: "And the view that it is the robbed?",
+            speaker: "Gemara",
+            text: "And the other, is it not also written, \"and rob of life those who rob them\"?",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l30",
+                vilnaLine: 30,
+                note: "And the other?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l30",
+                vilnaLine: 31,
+                note: "\"Rob of life those who rob them\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-07",
+            type: "answer",
+            label: "The verse gives the reason",
+            speaker: "Gemara",
+            text: "The verse says what the reason is: what is the reason that He will rob those who rob them? Because they robbed a life.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l30",
+                vilnaLine: 32,
+                note: "What is the reason?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l30",
+                vilnaLine: 33,
+                note: "Because they robbed a life"
+              }
+            ]
+          },
+          {
+            id: "s03-step-08",
+            type: "position",
+            label: "The worth of a perutah",
+            speaker: "Rabbi Yochanan",
+            text: "Whoever robs another of the worth of a perutah is as if he takes his soul from him, as it says, \"so are the ways of everyone who takes unjust profit; it takes the life of its owner\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l33",
+                vilnaLine: 33,
+                note: "Rabbi Yochanan: whoever robs"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l33",
+                vilnaLine: 34,
+                note: "As if he takes his soul"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l33",
+                vilnaLine: 35,
+                note: "\"So are the ways\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-09",
+            type: "quotation",
+            label: "Your harvest, your sons and daughters",
+            speaker: "Rabbi Yochanan",
+            text: "And it says, \"and he shall eat your harvest and your bread, your sons and your daughters\". Rashi explains that it is as if he eats your children, since you no longer have the means to support them.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l33",
+                vilnaLine: 35,
+                note: "\"Your harvest and your bread\""
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l33",
+                vilnaLine: 36,
+                note: "\"Your sons and your daughters\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-10",
+            type: "quotation",
+            label: "Two more verses",
+            speaker: "Rabbi Yochanan",
+            text: "And it says, \"for the violence done to the children of Judah, because they shed innocent blood in their land\". Rashi explains that for the robbery that they did, it is counted against them as if they shed innocent blood. And it says, \"for Saul and for the house of blood, because he put the Gibeonites to death\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l36",
+                vilnaLine: 36,
+                note: "The children of Judah"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l36",
+                vilnaLine: 37,
+                note: "Saul and the Gibeonites"
+              }
+            ]
+          },
+          {
+            id: "s03-step-11",
+            type: "clarification",
+            label: "His sons and daughters too",
+            speaker: "Gemara",
+            text: "Why \"and it says\"? If you would say that it is his own life but not the life of his sons and daughters, come and hear: \"the flesh of his sons and his daughters\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l37",
+                vilnaLine: 37,
+                note: "Why \"and it says\"?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l37",
+                vilnaLine: 38,
+                note: "\"The flesh of his sons\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-12",
+            type: "clarification",
+            label: "Even where he paid",
+            speaker: "Gemara",
+            text: "If you would say that this is where he did not give money, but not where he gave money, come and hear: \"for the violence done to the children of Judah, because they shed innocent blood in their land\". Rashi explains that a person who takes by force gives money, but the other did not want to sell.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l38",
+                vilnaLine: 39,
+                note: "Where he gave money"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l38",
+                vilnaLine: 40,
+                note: "\"Who shed innocent blood\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-13",
+            type: "clarification",
+            label: "Even where he caused it",
+            speaker: "Gemara",
+            text: "If you would say that this is where he did it by hand, but not where he caused it, come and hear: \"for Saul and for the house of blood, because he put the Gibeonites to death\".",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l40",
+                vilnaLine: 40,
+                note: "By hand or by causing it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l40",
+                vilnaLine: 41,
+                note: "\"For Saul\""
+              }
+            ]
+          },
+          {
+            id: "s03-step-14",
+            type: "explanation",
+            label: "Nob, the city of priests",
+            speaker: "Gemara",
+            text: "Where do we find that Saul killed the Gibeonites? Rather, since he killed Nob, the city of priests, who supplied them with water and food, the verse counts it as if he killed them.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l40",
+                vilnaLine: 41,
+                note: "Where do we find it?"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l40",
+                vilnaLine: 42,
+                note: "He killed Nob, the city of priests"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "If the robber paid for what he took, Rabbi Yochanan's comparison to taking a life does not apply.",
+            correction: "The Gemara raises this thought and answers it with the verse \"for the violence done to the children of Judah, because they shed innocent blood in their land\"."
+          },
+          {
+            misconception: "Saul killed the Gibeonites himself.",
+            correction: "The Gemara asks where we find that he did so. He killed Nob, the city of priests, who supplied them with water and food, and the verse counts it as if he killed them."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "A single perutah taken by a robber, beside the words \"as if he takes his soul from him\""
+          },
+          {
+            type: "narrative",
+            item: "The priests of Nob bringing water and food to the Gibeonites"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "How does the one who says it is the robber's life explain \"it takes the life of its owner\"?",
+            answer: "\"Its owner\" means its owner of now. Rashi explains that this is the robber, who has now become the owner of the money.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l29",
+                vilnaLine: 30,
+                note: "Its owner of now"
+              }
+            ]
+          },
+          {
+            question: "What does the verse about Saul and the Gibeonites add?",
+            answer: "That it applies also where he caused it and did not do it by hand. Saul killed Nob, the city of priests, who supplied the Gibeonites with water and food, and the verse counts it as if he killed them.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l40",
+                vilnaLine: 40,
+                note: "By hand or by causing it"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l40",
+                vilnaLine: 42,
+                note: "As if he killed them"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "robbery",
+          "rabbi-yochanan",
+          "rav-huna",
+          "rav-chisda",
+          "saul-and-the-gibeonites",
+          "nob-city-of-priests"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-119a-s04",
+        canonicalRef: "Bava Kamma 119a",
+        daf: "119a",
+        sugyaNumber: 4,
+        lineRange: {
+          startLineId: "bavakamma-119a-l42",
+          endLineId: "bavakamma-119a-l47",
+          startVilnaLine: 42,
+          endVilnaLine: 49
+        },
+        display: {
+          title: "Buying from women, olive pressers, and charity in Machoza",
+          whats: "The Mishnah's words \"but one may buy from the women\" are quoted, and a baraita gives details. One may buy woolen goods from women in Judea and linen goods in the Galilee, but not wines, oils and flours, and not from slaves or from children. Abba Shaul says that a woman may sell for four or five dinars to make a covering for her head. In all these cases, if they said to hide it, it is forbidden. Charity collectors may take a small thing from them but not a large one, and from olive pressers one may buy olives and oil by measure but not in a small amount. Rabban Shimon ben Gamliel permits buying a small amount of olives from women in the Upper Galilee. The Gemara then tells how Ravina accepted chains and bracelets from the women of Machoza, and answered Rabbah Tosfa'ah that for the people of Machoza these are a small thing.",
+          hint: "How could Ravina accept chains and bracelets for charity if collectors may take only a small thing?"
+        },
+        learning: {
+          learnerQuestion: "What may a buyer or a charity collector accept from women?",
+          coreTension: "The baraita says that charity collectors may take a small thing but not a large one. Ravina accepted chains and bracelets from the women of Machoza.",
+          coreMove: "Ravina answers that for the people of Machoza, chains and bracelets are a small thing.",
+          resolution: "Ravina keeps the baraita's rule and explains that for the people of Machoza these gifts are a small thing. The baraita's views about what one may buy from women are stated without a decision between them.",
+          takeaway: {
+            type: "legal_principle",
+            text: "Charity collectors may take a small thing and not a large one, and for the people of Machoza chains and bracelets are a small thing."
+          },
+          ahaMoment: "For charity collectors the small amount is permitted, but from olive pressers it is the small amount that one may not buy. Rashi explains that a small amount can be stolen in secret without the husband noticing.",
+          learningBlocker: "Rashi explains that the baraita about olive pressers speaks of buying from their wives. The worry is that the wife took the goods from her husband.",
+          memoryAnchor: "Chains and bracelets: in Machoza, a small thing."
+        },
+        lines: [
+          { id: "bavakamma-119a-l42", kind: "gemara", he: "אֲבָל לוֹקְחִין מִן הַנָּשִׁים.\nתָּנוּ רַבָּנַן: לוֹקְחִין מִן הַנָּשִׁים כְּלֵי צֶמֶר בִּיהוּדָה וּכְלֵי פִשְׁתָּן בַּגָּלִיל, אֲבָל לֹא יֵינוֹת וּשְׁמָנִים וּסְלָתוֹת. וְלֹא מִן הָעֲבָדִים, וְלֹא\nמִן הַתִּינוֹקוֹת. אַבָּא שָׁאוּל אוֹמֵר: מוֹכֶרֶת אִשָּׁה בְּאַרְבָּעָה וַחֲמִשָּׁה דִּינָרִ[ין], כְּדֵי לַעֲשׂוֹת כִּפָּה לְרֹאשָׁהּ. וְכוּלָּן שֶׁאָמְרוּ\nלְהַטְמִין – אָסוּר.",
+            vilna_line: 42, en: "§ The mishna teaches: <b>But one may purchase</b> specific goods <b>from women</b> in certain places. <b>The Sages taught</b> in a <i>baraita</i> (<i>Tosefta</i> 11:5): <b>One may purchase from women woolen goods in Judea, and linen goods in the Galilee, but not wines, oils, and flours,</b> as these are not usually sold by women and there is a concern that perhaps the women stole them from their husbands. <b>And no</b> items may be purchased <b>from slaves, or from children. Abba Shaul says: A woman may sell</b> items <b>for</b> up to <b>four and five dinars in order to make a cap [<i>kippa</i>] for her head,</b> as it is assumed that her husband allows her to sell these items in order to purchase additional articles of clothing. <b>And</b> with regard to <b>all</b> of <b>those</b> cases, <b>where they told</b> the buyer <b>to conceal</b> his purchase, it is <b>prohibited</b> to enter into the transaction.", en_lit: "But one may purchase from women The Sages taught One may purchase from women woolen goods in Judea, and linen goods in the Galilee, but not wines, oils, and flours, And no from slaves, or from children. Abba Shaul says: A woman may sell for four and five dinars in order to make a cap [kippa] for her head, And all those where they told to conceal prohibited",
+            sefaria_ref: "Bava_Kamma.119a.18", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l45a", kind: "gemara", he: "גַּבָּאֵי צְדָקָה לוֹקְחִין מֵהֶן דָּבָר מוּעָט, אֲבָל לֹא דָּבָר מְרוּבֶּה.",
+            vilna_line: 45, en: "<b>Charity collectors may take something</b> worth <b>a small</b> amount <b>from</b> women, <b>but not something</b> worth <b>a large</b> amount, as it is possible that they do not have permission to give away expensive items.", en_lit: "Charity collectors may take something a small from but not something a large",
+            sefaria_ref: "Bava_Kamma.119a.19", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l45b", kind: "gemara", he: "וְהַבַּדָּדִין – לוֹקְחִין מֵהֶן זֵתִים בְּמִידָּה, וְשֶׁמֶן\nבְּמִידָּה. אֲבָל לֹא זֵיתִים בְּמוּעָט וְשֶׁמֶן בְּמוּעָט. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר: לוֹקְחִין מִנָּשִׁים זֵיתִים בְּמוּעָט בַּגָּלִיל הָעֶלְיוֹן, שֶׁפְּעָמִים\nאָדָם בּוֹשׁ לִמְכּוֹר עַל פֶּתַח בֵּיתוֹ, וְנוֹתֵן לְאִשְׁתּוֹ וּמוֹכֶרֶת.",
+            vilna_line: 45, en: "<b>And</b> with regard to <b>olive pressers,</b> one <b>may purchase from them olives in</b> a substantial <b>measure, and oil in</b> a substantial <b>measure,</b> as there is no concern that they would steal such a large amount, <b>but not olives in a small</b> amount, <b>and</b> not <b>oil in a small</b> amount. <b>Rabban Shimon ben Gamliel says: One may purchase olives in small</b> amounts <b>from women in the Upper Galilee,</b> where olives are exceptionally expensive, <b>as at times, a person is embarrassed to sell</b> olives <b>at the entrance of his house, and</b> so <b>he gives</b> some olives <b>to his wife, and she sells</b> them. Since there is a reason to presume that the women have been given the right to sell the olives by their husbands, and it is unlikely that the women would sell them without permission, as even a small amount missing would be noticed due to their great value, it may be assumed that the olives are being sold with permission.", en_lit: "And olive pressers, may purchase from them olives in measure, and oil in measure, but not olives in a small and oil in a small Rabban Shimon ben Gamliel says: One may purchase olives in small from women in the Upper Galilee, as at times, a person is embarrassed to sell at the entrance of his house, and he gives to his wife, and she sells",
+            sefaria_ref: "Bava_Kamma.119a.20", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l47", kind: "gemara", he: "רָבִינָא אִיקְּלַע לְבֵי מָחוֹזָא, אֲתוֹ נְשֵׁי דְּבֵי מָחוֹזָא רְמוֹ\nקַמֵּיהּ כַּבְלֵי וְשֵׁירֵי, קַבֵּיל מִינַּיְיהוּ. אֲמַר לֵיהּ רַבָּה תּוֹסְפָאָה לְרָבִינָא, וְהָתַנְיָא: גַּבָּאֵי צְדָקָה מְקַבְּלִין מֵהֶן דָּבָר מוּעָט, אֲבָל\nלֹא דָּבָר מְרוּבֶּה! אֲמַר לֵיהּ: הָנֵי, לִבְנֵי מָחוֹזָא דָּבָר מוּעָט נִינְהוּ.",
+            vilna_line: 47, en: "The Gemara relates: When <b>Ravina arrived at Bei Meḥoza, the women of Bei Meḥoza came and tossed chains and bracelets before him</b> so that he could distribute the jewelry as charity, and <b>he accepted</b> it <b>from them. Rabba Tosfa’a said to Ravina: But isn’t it taught</b> in the <i>baraita</i>: <b>Charity collectors may accept something</b> worth <b>a small</b> amount <b>from</b> women, <b>but not something</b> worth <b>a large</b> amount? How can you accept jewelry, which is worth a significant sum? Ravina <b>said to him: For the residents of Meḥoza, these</b> chains and bracelets <b>are</b> considered <b>something small,</b> and it is therefore permitted for me to accept them.", en_lit: "Ravina arrived at Bei Meḥoza, the women of Bei Meḥoza came and tossed chains and bracelets before him he accepted from them. Rabba Tosfa’a said to Ravina: But isn’t it taught Charity collectors may accept something a small from but not something a large said to him: For the residents of Meḥoza, these are something small,",
+            sefaria_ref: "Bava_Kamma.119a.21", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s04-step-01",
+            type: "quotation",
+            label: "\"But one may buy from the women\"",
+            speaker: "Gemara, quoting the Mishnah",
+            text: "The Mishnah's words \"but one may buy from the women\" are quoted for discussion.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l42",
+                vilnaLine: 42,
+                note: "\"But one may buy from the women\""
+              }
+            ]
+          },
+          {
+            id: "s04-step-02",
+            type: "ruling",
+            label: "What one may buy",
+            speaker: "Baraita",
+            text: "One may buy from women woolen goods in Judea and linen goods in the Galilee, but not wines, oils and flours, and not from slaves or from children. Rashi explains that a man usually sells wines, oils and flours himself and does not make his wife his agent for this, so perhaps she stole them from her husband.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l42",
+                vilnaLine: 43,
+                note: "Wool in Judea, linen in the Galilee"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l42",
+                vilnaLine: 44,
+                note: "Nor from children"
+              }
+            ]
+          },
+          {
+            id: "s04-step-03",
+            type: "position",
+            label: "Four or five dinars",
+            speaker: "Abba Shaul",
+            text: "A woman may sell for four or five dinars, in order to make a covering for her head. Rashi explains that the husband does not mind.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l42",
+                vilnaLine: 44,
+                note: "Abba Shaul"
+              }
+            ]
+          },
+          {
+            id: "s04-step-04",
+            type: "qualification",
+            label: "If they said to hide it",
+            speaker: "Baraita",
+            text: "In all these cases, if they said to hide it, it is forbidden.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l42",
+                vilnaLine: 44,
+                note: "All who said"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l42",
+                vilnaLine: 45,
+                note: "To hide it: forbidden"
+              }
+            ]
+          },
+          {
+            id: "s04-step-05",
+            type: "ruling",
+            label: "Charity collectors",
+            speaker: "Baraita",
+            text: "Charity collectors may take from them a small thing, but not a large thing.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l45a",
+                vilnaLine: 45,
+                note: "A small thing, not a large one"
+              }
+            ]
+          },
+          {
+            id: "s04-step-06",
+            type: "ruling",
+            label: "Olive pressers",
+            speaker: "Baraita",
+            text: "From olive pressers one may buy olives by measure and oil by measure, but not olives in a small amount or oil in a small amount. Rashi explains that this means buying from their wives: she could not steal a large amount and do it in secret, but a small amount she could.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l45b",
+                vilnaLine: 45,
+                note: "Olives by measure"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l45b",
+                vilnaLine: 46,
+                note: "Not in a small amount"
+              }
+            ]
+          },
+          {
+            id: "s04-step-07",
+            type: "dispute",
+            label: "The Upper Galilee",
+            speaker: "Rabban Shimon ben Gamliel",
+            text: "One may buy a small amount of olives from women in the Upper Galilee, for sometimes a man is embarrassed to sell at the entrance of his house, and he gives them to his wife and she sells. Rashi explains that oil is expensive there and he is particular even about a small thing.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l45b",
+                vilnaLine: 46,
+                note: "Women in the Upper Galilee"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l45b",
+                vilnaLine: 47,
+                note: "He is embarrassed to sell"
+              }
+            ]
+          },
+          {
+            id: "s04-step-08",
+            type: "case",
+            label: "Ravina in Machoza",
+            speaker: "Gemara",
+            text: "Ravina came to Machoza. The women of Machoza came and threw chains and bracelets before him, and he accepted them. Rashi explains that Ravina was a charity collector and that the chains were of gold.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l47",
+                vilnaLine: 47,
+                note: "Ravina came to Machoza"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l47",
+                vilnaLine: 48,
+                note: "Chains and bracelets"
+              }
+            ]
+          },
+          {
+            id: "s04-step-09",
+            type: "objection",
+            label: "Is this not a large thing?",
+            speaker: "Rabbah Tosfa'ah",
+            text: "But it was taught: charity collectors accept from them a small thing, but not a large thing!",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l47",
+                vilnaLine: 48,
+                note: "Rabbah Tosfa'ah to Ravina"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l47",
+                vilnaLine: 49,
+                note: "Not a large thing"
+              }
+            ]
+          },
+          {
+            id: "s04-step-10",
+            type: "answer",
+            label: "Small for Machoza",
+            speaker: "Ravina",
+            text: "These, for the people of Machoza, are a small thing. Rashi explains that they are rich.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l47",
+                vilnaLine: 49,
+                note: "For Machoza, a small thing"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "Ravina accepted the jewelry because he rejected the baraita's limit on charity collectors.",
+            correction: "He answers within the limit: for the people of Machoza, chains and bracelets are a small thing."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "scene",
+            item: "The women of Machoza throwing gold chains and bracelets before Ravina"
+          },
+          {
+            type: "contrast",
+            item: "Olives sold by full measure, beside a small handful of olives"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "From olive pressers, may one buy a small amount of olives, according to the first view in the baraita?",
+            answer: "No. One may buy olives and oil by measure, but not in a small amount.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l45b",
+                vilnaLine: 45,
+                note: "Olives by measure"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l45b",
+                vilnaLine: 46,
+                note: "Not in a small amount"
+              }
+            ]
+          },
+          {
+            question: "Why did Ravina accept chains and bracelets from the women of Machoza?",
+            answer: "For the people of Machoza these are a small thing, and charity collectors may accept a small thing.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l47",
+                vilnaLine: 49,
+                note: "For Machoza, a small thing"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intermediate",
+        alternateAngles: [],
+        topicTags: [
+          "buying-from-women",
+          "charity-collectors",
+          "olive-pressers",
+          "ravina",
+          "machoza",
+          "rabban-shimon-ben-gamliel"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      },
+      {
+        id: "bavakamma-119a-s05",
+        canonicalRef: "Bava Kamma 119a",
+        daf: "119a",
+        sugyaNumber: 5,
+        lineRange: {
+          startLineId: "bavakamma-119a-l49",
+          endLineId: "bavakamma-119a-l54",
+          startVilnaLine: 49,
+          endVilnaLine: 54
+        },
+        display: {
+          title: "Leftovers of the launderer, the tailor and the carpenter",
+          whats: "The Mishnah teaches which leftovers a craftsman may keep and which belong to the customer. Fluff that the launderer takes out is his, but what the carder takes out belongs to the customer. The launderer takes three threads and they are his, more than that belongs to the customer, and if there was black on white he takes it all. Thread left over by the tailor that is enough to sew with, and a patch of three by three, belong to the customer. What a carpenter takes off with an adze is his, but with an axe it belongs to the customer, and if he works at the customer's place, even the sawdust belongs to the customer. The Gemara opens with a baraita: one may buy fluff from the launderer because it is his, and he takes the two upper threads and they are his.",
+          hint: "Why does the fluff a launderer takes out belong to him, while what a carder takes out belongs to the customer?"
+        },
+        learning: {
+          learnerQuestion: "When a craftsman works on someone else's material, who owns what comes off it?",
+          coreTension: "The material belongs to the customer, but some of what comes off in the work is counted as the craftsman's.",
+          coreMove: "The Mishnah goes craft by craft and separates by what comes off, by its amount, by the tool used and by where the work is done.",
+          resolution: "The Mishnah gives a rule for each craft. The baraita adds that one may buy fluff from the launderer because it is his. The baraita is cut off at the foot of the amud.",
+          takeaway: {
+            type: "legal_principle",
+            text: "In this Mishnah the fluff of the launderer and what the adze takes off belong to the craftsman, while what the carder takes out and what the axe takes off belong to the customer."
+          },
+          ahaMoment: "The place and terms of work matter. Rashi explains that the carpenter keeps his shavings when he took on the job for a fixed price, and that one who works at the customer's place is a day laborer.",
+          learningBlocker: "The three threads can be hard to picture. Rashi explains that weavers of woolen garments wove three threads of another kind at the end of the garment, and the launderer takes them off to even out the garment and improve it.",
+          memoryAnchor: "Adze, his; axe, the customer's."
+        },
+        lines: [
+          { id: "bavakamma-119a-l49", kind: "mishna", he: "מַתְנִי׳ מוֹכִין שֶׁהַכּוֹבֵס מוֹצִיא – הֲרֵי אֵלּוּ שֶׁלּוֹ,\nוְהַסּוֹרֵק מוֹצִיא – הֲרֵי אֵלּוּ שֶׁל בַּעַל הַבַּיִת. כּוֹבֵס נוֹטֵל שְׁלֹשָׁה חוּטִין – וְהֵן שֶׁלּוֹ, יָתֵר מִכֵּן – הֲרֵי אֵלּוּ שֶׁל בַּעַל הַבַּיִת. אִם הָיָה שָׁחוֹר\nעַל גַּבֵּי הַלָּבָן – נוֹטֵל אֶת הַכֹּל וְהֵן שֶׁלּוֹ.",
+            vilna_line: 49, en: "<strong>MISHNA:</strong> <b>Strands</b> of wool <b>that the launderer removes</b> from the garment <b>belong to him,</b> as it can be assumed that the customer is uninterested in them, <b>but</b> strands that <b>the carder,</b> i.e., one who prepares wool for use as a textile, <b>removes belong to the customer,</b> as it is assumed that the customer would want them, since the carder often removes a significant number of strands. <b>A launderer takes three threads</b> that were inserted at the edge of a garment, <b>and they are his,</b> but with regard to <b>more</b> threads <b>than this, these</b> additional threads <b>belong to the customer. If</b> these <b>were black</b> threads <b>on a white</b> garment, <b>he takes all of them and they are his.</b> As the removal of the threads improves the appearance of the garment, the customer does not want them.", en_lit: "MISHNA: Strands that the launderer removes belong to him, but the carder, removes belong to the customer, A launderer takes three threads and they are his, more than this, these belong to the customer. If were black on a white he takes all of them and they are his.",
+            sefaria_ref: "Bava_Kamma.119a.22", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l51", kind: "mishna", he: "הַחַיָּיט שֶׁשִּׁיֵּיר אֶת הַחוּט כְּדֵי לִתְפּוֹר בּוֹ, וּמַטְלֵית שֶׁהִיא שָׁלֹשׁ עַל שָׁלֹשׁ – הֲרֵי אֵלּוּ\nשֶׁל בַּעַל הַבַּיִת. מָה שֶׁהֶחָרָשׁ מוֹצִיא בְּמַעֲצָד – הֲרֵי אֵלּוּ שֶׁלּוֹ, וּבְכַשִּׁיל – שֶׁל בַּעַל הַבַּיִת. וְאִם הָיָה עוֹשֶׂה אֵצֶל בַּעַל הַבַּיִת – אַף\nהַנְּסָרִים שֶׁל בַּעַל הַבַּיִת.",
+            vilna_line: 51, en: "In the case of <b>a tailor who left</b> enough <b>thread</b> attached to the cloth that it could be used <b>in order to sew with it, or</b> if there was <b>a patch</b> of cloth <b>that is three</b> fingerbreadths <b>by three</b> fingerbreadths left from the cloth given to the tailor by the customer, <b>these</b> items <b>belong to the customer. That which a carpenter removes with an adze belongs to him,</b> because an adze removes only small shavings of wood, which the customer is uninterested in; <b>but</b> what he removes <b>with an ax [<i>uvakashil</i>] belongs to the customer. And if he was doing</b> his work <b>in</b> the domain of <b>the customer,</b> then <b>even the sawdust belongs to the customer.</b>", en_lit: "a tailor who left thread in order to sew with it, or a patch that is three by three these belong to the customer. That which a carpenter removes with an adze belongs to him, but with an ax [uvakashil] belongs to the customer. And if he was doing in the customer, even the sawdust belongs to the customer.",
+            sefaria_ref: "Bava_Kamma.119a.23", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l53", kind: "gemara", he: "גְּמָ׳ תָּנוּ רַבָּנַן: לוֹקְחִין מוֹכִין מִן הַכּוֹבֵס, מִפְּנֵי שֶׁהֵן שֶׁלּוֹ. הַכּוֹבֵס נוֹטֵל שְׁנֵי חוּטִין הָעֶלְיוֹנִים – וְהֵן שֶׁלּוֹ.",
+            vilna_line: 53, en: "<strong>GEMARA:</strong> <b>The Sages taught</b> in a <i>baraita</i> (<i>Tosefta</i> 11:13): <b>One may purchase strands</b> of wool <b>from a launderer, because they are</b> assumed to be <b>his. A launderer may take the two upper threads</b> of a garment, <b>and they are his.</b>", en_lit: "GEMARA: The Sages taught One may purchase strands from a launderer, because they are his. A launderer may take the two upper threads and they are his.",
+            sefaria_ref: "Bava_Kamma.119a.24", commentaries: { rashi: [], tosafot: [] } },
+          { id: "bavakamma-119a-l54", kind: "gemara", he: "ולא",
+            vilna_line: 54, en: "",
+            sefaria_ref: "Bava_Kamma.119a.25", commentaries: { rashi: [], tosafot: [] } }
+        ],
+        argumentFlow: [
+          {
+            id: "s05-step-01",
+            type: "ruling",
+            label: "The launderer and the carder",
+            speaker: "Mishnah",
+            text: "Fluff that the launderer takes out is his, and what the carder takes out belongs to the customer. Rashi explains that the launderer takes out a small thing and the owner does not mind, but what the carder takes out is of value and the owner does not give it up.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l49",
+                vilnaLine: 49,
+                note: "The launderer's fluff is his"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l49",
+                vilnaLine: 50,
+                note: "The carder's is the customer's"
+              }
+            ]
+          },
+          {
+            id: "s05-step-02",
+            type: "ruling",
+            label: "Three threads",
+            speaker: "Mishnah",
+            text: "The launderer takes three threads and they are his. More than this belongs to the customer.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l49",
+                vilnaLine: 50,
+                note: "Three threads, and no more"
+              }
+            ]
+          },
+          {
+            id: "s05-step-03",
+            type: "qualification",
+            label: "Black on white",
+            speaker: "Mishnah",
+            text: "If there was black on white, he takes it all and it is his. Rashi explains that the black spoils the look of the white.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l49",
+                vilnaLine: 50,
+                note: "If it was black"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l49",
+                vilnaLine: 51,
+                note: "On white: he takes it all"
+              }
+            ]
+          },
+          {
+            id: "s05-step-04",
+            type: "ruling",
+            label: "The tailor",
+            speaker: "Mishnah",
+            text: "If a tailor left over enough thread to sew with, or a patch that is three by three, these belong to the customer. Rashi explains that the patch is three fingers by three fingers.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l51",
+                vilnaLine: 51,
+                note: "Thread and a three by three patch"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l51",
+                vilnaLine: 52,
+                note: "Belong to the customer"
+              }
+            ]
+          },
+          {
+            id: "s05-step-05",
+            type: "distinction",
+            label: "Adze and axe",
+            speaker: "Mishnah",
+            text: "What the carpenter takes off with an adze is his, and with an axe it belongs to the customer. Rashi explains that the adze takes off thin shavings and the axe takes off thick chips.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l51",
+                vilnaLine: 52,
+                note: "Adze and axe"
+              }
+            ]
+          },
+          {
+            id: "s05-step-06",
+            type: "qualification",
+            label: "Working at the customer's place",
+            speaker: "Mishnah",
+            text: "If he was working at the customer's place, even the sawdust belongs to the customer. Rashi explains that this is a day laborer, that the sawdust includes even the very fine dust from under the drill, and that the earlier rule is about a contractor who took on the work for a fixed price.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l51",
+                vilnaLine: 52,
+                note: "Working at the customer's place"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l51",
+                vilnaLine: 53,
+                note: "Even the sawdust"
+              }
+            ]
+          },
+          {
+            id: "s05-step-07",
+            type: "quotation",
+            label: "Buying from the launderer",
+            speaker: "Baraita",
+            text: "One may buy fluff from the launderer because it is his. The launderer takes the two upper threads and they are his. The baraita is cut off here at the foot of the amud.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l53",
+                vilnaLine: 53,
+                note: "One may buy fluff from the launderer"
+              }
+            ]
+          }
+        ],
+        conceptRefs: [],
+        requiresUnderstanding: [],
+        prerequisiteKnowledge: [],
+        misconceptions: [
+          {
+            misconception: "What a carpenter takes off with an adze is his wherever he works.",
+            correction: "If he works at the customer's place, even the sawdust belongs to the customer."
+          }
+        ],
+        relatedSugyot: [],
+        visualizableElements: [
+          {
+            type: "contrast",
+            item: "Thin shavings from an adze, beside thick chips from an axe"
+          },
+          {
+            type: "object",
+            item: "A white garment with black threads woven into it"
+          }
+        ],
+        quizSeeds: [
+          {
+            question: "A carpenter works on a customer's wood, but not at the customer's place. Who owns what he takes off with an adze, and who owns what he takes off with an axe?",
+            answer: "What he takes off with an adze is his. What he takes off with an axe belongs to the customer.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l51",
+                vilnaLine: 52,
+                note: "Adze and axe"
+              }
+            ]
+          },
+          {
+            question: "When may the launderer take more than three threads for himself?",
+            answer: "When there was black on white: then he takes it all and it is his.",
+            sourceRefs: [
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l49",
+                vilnaLine: 50,
+                note: "If it was black"
+              },
+              {
+                sourceType: "gemara",
+                lineId: "bavakamma-119a-l49",
+                vilnaLine: 51,
+                note: "On white: he takes it all"
+              }
+            ]
+          }
+        ],
+        finalRuling: "",
+        difficulty: "intro",
+        alternateAngles: [],
+        topicTags: [
+          "craftsmen-leftovers",
+          "launderer",
+          "carder",
+          "tailor",
+          "carpenter",
+          "mishnah"
+        ],
+        review: {
+          content: "ai_generated",
+          sourceRefs: "ai_generated"
+        }
+      }
+    ],
+    glossary: [
+      {
+        he: "אריס",
+        translit: "aris",
+        en: "A sharecropper. The Gemara says that he has a share in the land."
+      },
+      {
+        he: "טורטני",
+        translit: "turtanei",
+        en: "Scales. Rashi: large scales."
+      },
+      {
+        he: "מסור",
+        translit: "masor",
+        en: "An informer. Rashi: one who hands over another person's property to violent men."
+      },
+      {
+        he: "גרמא",
+        translit: "gerama",
+        en: "Causing something without doing it by hand."
+      },
+      {
+        he: "גבאי צדקה",
+        translit: "gabba'ei tzedakah",
+        en: "Charity collectors."
+      },
+      {
+        he: "מעצד",
+        translit: "ma'atzad",
+        en: "An adze, a tool for smoothing wood. Rashi: it is small and takes off thin shavings."
+      }
+    ],
+    rashiLines: [
+      {
+        id: "rashi-bavakamma-119a-001",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 1,
+        he: "מדקאמר בכל מקום. לוקחין ארבעה וחמשה אלמא האי דקמפליג",
+        en: "\"From the fact that he says 'in any place'\" - one may buy four or five; so it follows that this difference he makes",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l01"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-002",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 2,
+        he: "בין בייתות למדבריות אשתי צאן פליג ולקולא קאי: שבישתא. חבילי",
+        en: "between house animals and pasture animals is made about two sheep, and it is for leniency. \"Shevishata\" - bundles of",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l01",
+          "bavakamma-119a-l02"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-003",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 3,
+        he: "זמורות: שומר שכרו הוא נוטל במעות ואין לו חלק בעצים אבל",
+        en: "vine branches. \"A watchman\" - he takes his wage in money and has no share in the wood, but",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l02"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-004",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 4,
+        he: "אריס חולק בזמורות ובעצים וביין: והטורטני. מאזנים גדולים",
+        en: "a sharecropper takes a share of the vine branches, the wood and the wine. \"And the turtanei\" - large scales,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l02",
+          "bavakamma-119a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-005",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 5,
+        he: "ומוכרין פירות במשקל כדרך התגרים",
+        en: "and they sell produce by weight in the way of merchants,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-006",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 6,
+        he: "דכיון דמוכרין בפרהסיא לא גנבום:",
+        en: "for since they sell in public, they did not steal it.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l07"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-007",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 7,
+        he: "רוב. ממונו משלו בלא גזילה הולכין",
+        en: "\"Most\" - of his property is his own, without robbery: we follow",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-008",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 8,
+        he: "אחר הרוב ונהנין ממנו: אפילו",
+        en: "the majority and may have benefit from him. \"Even",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-009",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 9,
+        he: "מיעוט משלו. תלינן ואמרינן האי",
+        en: "a minority is his own\" - we assume and say that this",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-010",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 10,
+        he: "מידי דיהיב ליה מדידיה הוא:",
+        en: "thing that he gives him is from his own.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l10"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-011",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 11,
+        he: "אדא. שם האיש: דיילא. שמש",
+        en: "\"Adda\" - the name of a man. \"Dayala\" - an attendant",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l13"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-012",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 12,
+        he: "דרבנן: חמיר מגופו. דקיימא לן",
+        en: "of the Sages. \"Stricter than his body\" - for we hold",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l13",
+          "bavakamma-119a-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-013",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 13,
+        he: "בפרק שני דע\"ז (דף כו:) דמותר",
+        en: "in the second chapter of Avodah Zarah (26b) that it is permitted",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-014",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 14,
+        he: "לאבד גופו בידים דקתני המינין",
+        en: "to destroy his body by hand, for it teaches: the heretics",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-015",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 15,
+        he: "והמסורות מורידין אותן לבור ולא",
+        en: "and the informers, one lowers them into a pit and does not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l16"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-016",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 16,
+        he: "מעלין: מסור. מלשין המוסר ממון",
+        en: "raise them. \"Masor\" - an informer, who hands over the property",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l16",
+          "bavakamma-119a-l14"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-017",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 17,
+        he: "חבירו לאנסים: תקיל ויהיב. לרב",
+        en: "of another person to violent men. \"Weigh and give\" - to Rav",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l14",
+          "bavakamma-119a-l19"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-018",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 18,
+        he: "חסדא: תקיל ושקיל. לנפשיה מדקדק",
+        en: "Chisda. \"Weigh and take\" - for himself; he is exact",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l19"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-019",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 19,
+        he: "בחלוקה ואינו מוותר מחלקו כלום לשון",
+        en: "in the division and does not give up any of his share. Another",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l19"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-020",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 20,
+        he: "אחר מחצה היה נוטל ודרך שאר",
+        en: "explanation: he would take half, while the way of other",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l19"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-021",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 21,
+        he: "האריסין ליטול שליש: [קרא אנפשיה].",
+        en: "sharecroppers is to take a third. [\"He read about himself\"] -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l19"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-022",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 22,
+        he: "רב חסדא צדיק והאריס חוטא",
+        en: "Rav Chisda is the righteous one and the sharecropper is the sinner,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l19"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-023",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 23,
+        he: "ונצפן חילו לרב חסדא דסלקו ונטל",
+        en: "and his wealth was laid up for Rav Chisda, who removed him and took",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l19"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-024",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 24,
+        he: "חלקו: כי ישל אלוה נפשו. משליך",
+        en: "his share. \"When God casts off his life\" - the Holy One, blessed be He, casts away",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l19",
+          "bavakamma-119a-l22"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-025",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 25,
+        he: "הקב\"ה נשמתו ומאבד ממנו נשמה",
+        en: "his soul, and causes one soul to be lost",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l22"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-026",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 26,
+        he: "אחת: אל תגזל דל כי דל הוא.",
+        en: "from him. \"Do not rob the poor because he is poor\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l22",
+          "bavakamma-119a-l24"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-027",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 27,
+        he: "אע\"פ שדל הוא ואין לו מה לגוזלו:",
+        en: "even though he is poor and has nothing of which to rob him.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l24"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-028",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 28,
+        he: "אל תדכא עני בשער. מעשר עני",
+        en: "\"Do not crush the needy in the gate\" - the tithe for the poor,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l24"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-029",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 29,
+        he: "ולקט שכחה ופאה המתחלקין",
+        en: "and the gleanings, forgotten sheaves and corner of the field, which are distributed",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l24"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-030",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 30,
+        he: "בשעריך אל תדכאהו בם: וקבע את",
+        en: "in your gates: do not crush him over them. \"And rob",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l24"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-031",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 31,
+        he: "קובעיהם נפש. גוזל נפש גוזליהם:",
+        en: "of life those who rob them\" - He robs the life of those who rob them.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l24"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-032",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 32,
+        he: "בעלים דהשתא. גזלן שנעשה עכשיו",
+        en: "\"Its owner of now\" - the robber, who has now become",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l29"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-033",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 33,
+        he: "בעלים לממון: ואכל קצירך ולחמך.",
+        en: "the owner of the money. \"And he shall eat your harvest and your bread\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l29",
+          "bavakamma-119a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-034",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 34,
+        he: "ודומה לך כאוכל בניך ובנותיך לפי",
+        en: "and it is to you as if he eats your sons and your daughters, since",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l33"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-035",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 35,
+        he: "שאין לך שוב במה לפרנסם: מחמס",
+        en: "you no longer have the means to support them. \"For the violence",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l33",
+          "bavakamma-119a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-036",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 36,
+        he: "בני יהודה. מגזל שעשו מעלה אני",
+        en: "of the children of Judah\" - for the robbery that they did, I count it",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-037",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 37,
+        he: "עליהם כאילו שפכו דם נקי: המית",
+        en: "against them as if they shed innocent blood. \"He put to death",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-038",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 38,
+        he: "הגבעונים. כדמפרש לקמיה שהמית",
+        en: "the Gibeonites\" - as is explained further on, that he put to death",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-039",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 39,
+        he: "כהני נוב שהיו מספקים מים ומזון",
+        en: "the priests of Nob, who supplied water and food",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-040",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 40,
+        he: "לגבעונים שהגבעונים היו משמשין",
+        en: "to the Gibeonites, for the Gibeonites served",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-041",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 41,
+        he: "למזבח חוטבי עצים ושואבי מים",
+        en: "the altar as woodcutters and water drawers,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-042",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 42,
+        he: "ומעלה עליו כאילו המית הגבעוני':",
+        en: "and it counts it against him as if he put the Gibeonites to death.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l36"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-043",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 43,
+        he: "[אבל נפש בניו ובנותיו לא]. הא",
+        en: "[\"But the life of his sons and daughters, no\"] - for",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l37"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-044",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 44,
+        he: "מאת נפש בעליו יקח לא נפקא לן",
+        en: "from \"it takes the life of its owner\" we derive only",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l37"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-045",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 45,
+        he: "אלא נפש הגוזל אבל בניו ובנותיו",
+        en: "the life of the one who robs [so the print; the sense seems to be: the one who was robbed]; but as for his sons and daughters,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l37"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-046",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 46,
+        he: "לא נענש גזלן אנפש בני הנגזל:",
+        en: "the robber is not punished for the life of the children of the one who was robbed.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l37"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-047",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 47,
+        he: "[דלא יהיב דמי]. חמסן יהיב דמי וזה",
+        en: "[\"Where he did not give money\"] - a person who takes by force gives money, and this one",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l38"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-048",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 48,
+        he: "לא היה רוצה למכור: אבל לא יינות",
+        en: "did not want to sell. \"But not wines,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l38",
+          "bavakamma-119a-l42"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-049",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 49,
+        he: "ושמנים וסלתות. שדרך האיש למוכרן ואין עושה את אשתו שליח",
+        en: "oils and flours\" - for it is the man's way to sell them, and he does not make his wife an agent",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l42"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-050",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 50,
+        he: "לכך ושמא גנבתו מבעלה: כפה. צעיף ואין הבעל מקפיד:",
+        en: "for this, and perhaps she stole it from her husband. \"Kippah\" - a head scarf, and the husband does not mind.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l42"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-051",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 51,
+        he: "והבדדין. בעלי בית הבד שתגרין הן בשמן לוקחין מן נשיהם זיתים",
+        en: "\"And the olive pressers\" - owners of the olive press, who trade in oil: one may buy from their wives olives",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l45b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-052",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 52,
+        he: "ושמן במדה כלומר דרך מכירה בפרהסיא ודבר מרובה דאין",
+        en: "and oil by measure, meaning in the way of a public sale and in a large amount, for she is not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l45b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-053",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 53,
+        he: "יכולה לגנוב כל זאת ולעשות בצינעא",
+        en: "able to steal all this and do it in secret,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l45b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-054",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 54,
+        he: "אבל לא במועט דגנבתו ויכולה לעשות",
+        en: "but not in a small amount, for she stole it, and she can do it",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l45b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-055",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 55,
+        he: "בצינעא ולא ירגיש בעלה ל\"א במועט",
+        en: "in secret and her husband will not notice. Another version: \"bemu'at\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l45b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-056",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 56,
+        he: "במעטן שנטלתן מן המעטן ואין",
+        en: "in the vat (ma'atan), for she took them from the vat, and it is not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l45b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-057",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 57,
+        he: "דרך למוכרן כך: בגליל העליון.",
+        en: "the way to sell them like this. \"In the Upper Galilee\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l45b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-058",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 58,
+        he: "שהשמן שם ביוקר ומקפיד על דבר",
+        en: "for the oil there is expensive, and he is particular about a small",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l45b"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-059",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 59,
+        he: "מועט: רבינא. גבאי צדקה היה:",
+        en: "thing. \"Ravina\" - he was a charity collector.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l45b",
+          "bavakamma-119a-l47"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-060",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 60,
+        he: "כבלי. שרשרות זהב: ושירי. צמידין:",
+        en: "\"Kavlei\" - chains of gold. \"And sheirei\" - bracelets.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l47"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-061",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 61,
+        he: "לבני מחוזא. עשירים הם:",
+        en: "\"For the people of Machoza\" - they are rich.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l47"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-062",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 62,
+        he: "מתני' הכובס מוציא. מבגד צמר",
+        en: "Mishnah. \"The launderer takes out\" - from a woolen garment,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-063",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 63,
+        he: "דבר מועט על ידי שטיפה ואין הבע\"ה",
+        en: "a small thing, by rinsing, and the owner does not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-064",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 64,
+        he: "מקפיד ומן הדין הן שלו והמקפיד לא",
+        en: "mind; and by law it is [the launderer's], and if someone does mind, this is not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-065",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 65,
+        he: "הוי קפידא: שהסורק מוציא. ע\"י",
+        en: "counted as minding. \"That the carder takes out\" - by means of",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-066",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 66,
+        he: "הקוצים שקורין קרדונ\"ש: סורק.",
+        en: "the thorns that are called kardonsh. \"A carder\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-067",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 67,
+        he: "פילונ\"ש כך שם האומנות על שם שהוא",
+        en: "pilonsh; this is the name of the craft, because he",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-068",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 68,
+        he: "סורקו בקוצים כעין מסרק: של",
+        en: "combs it with thorns, like a kind of comb. \"Belongs",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-069",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 69,
+        he: "בעל הבית. שדבר חשוב הוא ולא",
+        en: "to the customer\" - for it is a thing of value, and he does not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-070",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 70,
+        he: "מחיל: הכובס נוטל ג' חוטין. דרך",
+        en: "give it up. \"The launderer takes three threads\" - it is the way",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-071",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 71,
+        he: "אורגי בגדי צמר לארוג שלשה חוטין",
+        en: "of weavers of woolen garments to weave three threads",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-072",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 72,
+        he: "ממין אחר בסוף הבגד והכובס נוטלן",
+        en: "of another kind at the end of the garment, and the launderer takes them",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-073",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 73,
+        he: "ומשוה הבגד ומייפהו: ואם היה",
+        en: "and evens out the garment and improves it. \"And if",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-074",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 74,
+        he: "החוט שחור. שארגו בבגד לבן רשאי",
+        en: "the thread was black\" - that he wove it into a white garment: he is allowed",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-075",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 75,
+        he: "ליטול הכל לפי שהשחור מגנה את",
+        en: "to take it all, since the black spoils the look of",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-076",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 76,
+        he: "הלבן: החייט ששייר מן החוט כדי",
+        en: "the white. \"A tailor who left over some of the thread, enough",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l49",
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-077",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 77,
+        he: "לתפור בו. ובגמרא מפרש שיעור",
+        en: "to sew with\" - and in the Gemara it explains the measure",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-078",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 78,
+        he: "תפירה: ה\"ג ומטלית שהוא ג' על",
+        en: "for sewing. This is the reading: \"And a patch that is three by",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-079",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 79,
+        he: "ג'. חייט שהשוה את תפירתו וקיצע",
+        en: "three\" - a tailor who evened out his sewing and cut",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-080",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 80,
+        he: "הימנה מטלית קטנה שלש אצבעות",
+        en: "a small patch off it, three fingers",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-081",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 81,
+        he: "על שלש אצבעות הרי אלו של בעה\"ב:",
+        en: "by three fingers: this belongs to the customer.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-082",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 82,
+        he: "מעצד. דילדיי\"ר בלע\"ז קטנה",
+        en: "\"Adze\" - doladire in the foreign language [Old French]; it is small,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-083",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 83,
+        he: "ומחליק בה את הנסרים ושפאין",
+        en: "and he smooths the boards with it, and the shavings",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-084",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 84,
+        he: "שהוא משוה דקין הן טנב\"ש",
+        en: "that he evens off are thin, tanvesh",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-085",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 85,
+        he: "בלע\"ז: בכשיל. קרדום ומפיל",
+        en: "in the foreign language. \"With an axe\" - a hatchet, and it takes off",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-086",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 86,
+        he: "שפאין גסין: אצל בעל הבית.",
+        en: "thick chips. \"At the customer's place\" -",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-087",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 87,
+        he: "שכיר יום: נסורת. אפי' דק דק",
+        en: "a day laborer. \"Sawdust\" - even the very fine dust",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-088",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 88,
+        he: "היוצא מתחת המקדח שהיא דק מאד",
+        en: "that comes out from under the drill, which is very fine,",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-089",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 89,
+        he: "של בעל הבית ורישא בקבלן שקיבל",
+        en: "belongs to the customer; and the first part is about a contractor, who took on",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-090",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 90,
+        he: "לבנות הבית בדמים קצובים: גמ'",
+        en: "to build the house for a fixed sum. Gemara.",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l51",
+          "bavakamma-119a-l53"
+        ]
+      },
+      {
+        id: "rashi-bavakamma-119a-091",
+        sourceType: "rashi",
+        daf: "119a",
+        vilnaLine: 91,
+        he: "ולא",
+        en: "And not",
+        enSource: "ai_helper_translation",
+        source: "talmud.dev",
+        confidence: "helper",
+        linkedGemaraLineIds: [
+          "bavakamma-119a-l54"
         ]
       }
     ],

@@ -1,0 +1,107 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "117a",
+ "candidateFingerprint": "04a98765df794448798151d7b6e111488b316540a08df23ba9870d8c370d1618",
+ "layerFingerprints": {
+  "writeup": "05bcc43996a980c4dbf7edd92ebece20b00fedac627c6e330747cb1c4eb01886",
+  "rashiEn": "f8e6d97a12844580014081084472ac52a263c08cafb43362176f295229a3ad70",
+  "rashiLink": "bb1e48f740bceb5016f59ddff431e7ca08656ec305cc4ee8f66d52e41d6e8b85",
+  "segmentEn": "eb4a41f7b25e840b72cc82d68908528b877d28568d5582446bac05789dbf3eaf",
+  "layout": "2bb5eda7ab75a6aa81b593cdaa1829bd127b3e44fcd9f16d08eebadc36c5a336",
+  "rashiHe": "30c29c2efbc78d12b94b30441a4f467de48429c4f213b74985db082641e7e53d"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-117a-c1",
+   "contextId": "aba3ed3b6c929b6ae",
+   "role": "confirmation",
+   "candidateFingerprint": "04a98765df794448798151d7b6e111488b316540a08df23ba9870d8c370d1618",
+   "reviewerModel": "opus",
+   "agentId": "aba3ed3b6c929b6ae",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "16eddc6ac689c7a88ee2a13930be5413f19c29f985874b53b57521726853a2af",
+    "handback": "398d63f97ad1e883a8df009d13271219891c939900dea31c7dc77b7f51b7312f",
+    "key": "df56712ba07f0fd8283980bca543be1f39c771dd9a7d4bb4c5147225f554ee4c"
+   }
+  },
+  {
+   "reviewId": "mc1-117a-c3",
+   "contextId": "ac5d8406079aac1f1",
+   "role": "confirmation",
+   "candidateFingerprint": "04a98765df794448798151d7b6e111488b316540a08df23ba9870d8c370d1618",
+   "reviewerModel": "sonnet",
+   "agentId": "ac5d8406079aac1f1",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "939974ccc8fa90e2dbdcaa327411e09f8b56dbe1fa58ff54c62de5877c65264e",
+    "handback": "3cff604c8dee7ccbe688cc22f12de7270540e9870c461e35683cdacfa6065e45",
+    "key": "44de26b311bb7082bf13f40c36a979df8f543e8a5e5da383ff42377ae70c38c9"
+   }
+  },
+  {
+   "reviewId": "mc1-117a-l2",
+   "contextId": "a74f1e64bed4290ef",
+   "role": "ledger",
+   "candidateFingerprint": "04a98765df794448798151d7b6e111488b316540a08df23ba9870d8c370d1618",
+   "reviewerModel": "sonnet",
+   "agentId": "a74f1e64bed4290ef",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "ledger": "2bc14604fd8cf645cd659b37f4a9c7cfef08115fb8a9bea87bf691102f8e6e02",
+    "handback": "760a4d2eff776a57e90d16f620d946c7d3ee305769ec57a0f6e573af9763f1c0"
+   },
+   "ledgerEntries": 396,
+   "ledgerClaims": 540,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "af61eb6ee7c80c239df72855d1fa0d4e2c9332f160cb4c4787decca7a03d6460",
+ "independentRulingsSha256": "393e42244536ddf8539b1d7df0e25a2a8d8b7d2abecce36c579244c95a8eed2d",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 6
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person, and not with a second scan.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Before any blind review a first claim check (l1) covered an earlier text that no reviewer read; its defects were corrected, so it is not part of this record.",
+  "A second review (c2) was cut off by a usage limit before it finished. It was not used, and a new one (c3) with fresh planted errors took its place.",
+  "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator."
+ ]
+}
