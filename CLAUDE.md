@@ -53,6 +53,8 @@ MySugya/
   fonts/                        Self-hosted Hebrew typefaces (Frank Ruhl Libre, Noto Rashi Hebrew; OFL)
   manifest.js                   Module registry
   daf.html                      Legacy redirect shim
+  about.html                    Credits and privacy policy, for the website and the Android app
+  android-app/                  The Android app: the same reader with every page stored in it (android-app/README.md)
   VERSION                       Canonical repository version
   package.json                  npm scripts and dependencies
   package-lock.json             Locked npm dependency graph
@@ -62,6 +64,7 @@ MySugya/
   SOURCES.md                    Sources and technology attribution
   .github/workflows/
     deploy-pages.yml            Build, verify, test, and deploy dist to Pages
+    android.yml                 Builds the Android app and runs it on an emulator with no network
   scripts/
     build.mjs                   Production esbuild pipeline (--module/--out/--search-root aware)
     build-entry.jsx             Build entry ordering
@@ -481,6 +484,12 @@ Page geometry: `vilnaPageGeometry` in `app.jsx` places every printed line of the
 ## Raw data view
 
 `?view=data` (`shared/raw_data_view.jsx`) shows everything stored in a module's `learning_data.js`: by page, by field (every value a field holds, and where it is empty), and by search. The owner asked for it on 2026-12-22 as a view for themselves, so its only entry is the version number in the landing page footer. It is out of sight, not protected: the site and the data file are public, so never add anything to it that is not already public. It is read only and shows values as stored, without the reader's English corrections or ruling holds. Test: `tests/browser/raw-data-view.spec.js`.
+
+---
+
+## Android app
+
+`android-app/` packages the website's reader as an Android app (`com.mysugya.app`), aimed at Google Play by owner decision 2026-12-24. Read `android-app/README.md` before touching it. It has no reader code of its own: `build-www.mjs` runs the website's build and copies only named files, so a new file the reader loads at run time must be added to `SHELL` or `PER_MODULE` there. Task type: `docs-tooling`. The repository is public: never commit a signing key.
 
 ---
 

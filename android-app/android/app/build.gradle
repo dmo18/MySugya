@@ -1,0 +1,68 @@
+apply plugin: 'com.android.application'
+
+def androidxAppCompatVersion = rootProject.ext.androidxAppCompatVersion
+def androidxCoordinatorLayoutVersion = rootProject.ext.androidxCoordinatorLayoutVersion
+def coreSplashScreenVersion = rootProject.ext.coreSplashScreenVersion
+def junitVersion = rootProject.ext.junitVersion
+def androidxJunitVersion = rootProject.ext.androidxJunitVersion
+def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
+
+// The platform version (VERSION at the repository root) is the app version.
+// Google Play wants a number that only grows: 15.975 becomes 1500975.
+def platformVersion = file('../../../VERSION').text.trim()
+def versionParts = platformVersion.tokenize('.')*.toInteger()
+if (versionParts.size() != 2 || versionParts[1] > 99999) {
+    throw new GradleException("VERSION must be <major>.<minor>, got ${platformVersion}")
+}
+
+// The upload key is never in the repository, which is public. Without it a
+// release build is unsigned.
+def uploadKey = System.getenv('MYSUGYA_KEYSTORE')
+
+android {
+    namespace = "com.mysugya.app"
+    compileSdk = rootProject.ext.compileSdkVersion
+    defaultConfig {
+        applicationId "com.mysugya.app"
+        minSdkVersion rootProject.ext.minSdkVersion
+        versionCode versionParts[0] * 100000 + versionParts[1]
+        versionName platformVersion
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        aaptOptions {
+             // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
+             // Default: https://android.googlesource.com/platform/frameworks/base/+/282e181b58cf72b6ca770dc7ca5f91f135444502/tools/aapt/AaptAssets.cpp#61
+            ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
+        }
+    }
+    signingConfigs {
+        if (uploadKey) {
+            upload {
+                storeFile = file(uploadKey)
+                storePassword = System.getenv('MYSUGYA_KEYSTORE_PASSWORD')
+                keyAlias = 'upload'
+                keyPassword = System.getenv('MYSUGYA_KEYSTORE_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            if (uploadKey) signingConfig = signingConfigs.upload
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation "androidx.appcompat:appcompat:$androidxAppCompatVersion"
+    implementation "androidx.coordinatorlayout:coordinatorlayout:$androidxCoordinatorLayoutVersion"
+    implementation "androidx.core:core-splashscreen:$coreSplashScreenVersion"
+    implementation project(':capacitor-android')
+    testImplementation "junit:junit:$junitVersion"
+    androidTestImplementation "androidx.test:core:1.7.0"
+    androidTestImplementation "androidx.test.ext:junit:$androidxJunitVersion"
+    androidTestImplementation "androidx.test.espresso:espresso-core:$androidxEspressoCoreVersion"
+}
+
+apply from: 'capacitor.build.gradle'

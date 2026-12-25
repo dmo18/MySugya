@@ -1,0 +1,101 @@
+name: Android app
+
+# Builds the Android app and runs it on an emulator with the network off.
+# Nothing is published from here, and no signing key is used.
+on:
+  pull_request:
+    paths:
+      - 'android-app/**'
+      - 'app.jsx'
+      - 'about.html'
+      - 'index.html'
+      - 'shared/**'
+      - 'scripts/build.mjs'
+      - 'scripts/split_module_data.mjs'
+      - '.github/workflows/android.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # the build reads the certification history
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            android-app/package-lock.json
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+
+      - name: Build the reader for the app
+        run: |
+          npm ci
+          cd android-app
+          npm ci
+          npm run sync
+          npm run test:www
+
+      - name: Build the app
+        run: |
+          cd android-app/android
+          # Fetches Gradle itself; that download times out now and then.
+          for attempt in 1 2 3; do ./gradlew --version && break; sleep 15; done
+          ./gradlew --no-daemon --init-script ../maven-mirror.gradle assembleDebug assembleDebugAndroidTest bundleRelease
+
+      - name: Let the emulator use hardware speed
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Run it on an emulator with no network
+        run: |
+          # avdmanager and the emulator do not agree on a default folder here.
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          trap 'tail -40 "$RUNNER_TEMP/emulator.log"' ERR
+          export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager emulator "system-images;android-36;google_apis;x86_64" > /dev/null
+          echo no | avdmanager create avd -n phone -k "system-images;android-36;google_apis;x86_64" -d pixel_7
+          emulator -avd phone -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect > "$RUNNER_TEMP/emulator.log" 2>&1 &
+          timeout 120 adb wait-for-device
+          timeout 300 adb shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          adb shell input keyevent 82
+          cd android-app/android/app/build/outputs/apk
+          adb install -r debug/app-debug.apk
+          adb install -r androidTest/debug/app-debug-androidTest.apk
+          adb shell cmd connectivity airplane-mode enable
+          sleep 5
+          adb shell am instrument -w com.mysugya.app.test/androidx.test.runner.AndroidJUnitRunner | tee "$RUNNER_TEMP/tests.txt"
+          adb pull /sdcard/Android/data/com.mysugya.app/files "$RUNNER_TEMP/screens" || true
+          # `am instrument` ends with success even when a test fails.
+          grep -q '^OK (4 tests)' "$RUNNER_TEMP/tests.txt"
+
+      - name: Keep the app and the screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-app
+          path: |
+            android-app/android/app/build/outputs/apk/debug/app-debug.apk
+            ${{ runner.temp }}/screens
+          if-no-files-found: ignore

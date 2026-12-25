@@ -2027,6 +2027,8 @@ body::before {
 
 .app-footer { text-align:center; font-family: var(--ff-mono); font-size: 10px; color: var(--ink-faint); padding: 18px 0 8px; display:flex; flex-direction:column; gap:4px; }
 .footer-dedication { font-family: var(--ff-hebrew); font-size: 11px; letter-spacing: 0; }
+.footer-about { color: var(--ink-mute); font-family: var(--ff-sans); font-size: 0.8rem; padding: 10px 12px; }
+.app-footer .footer-about { align-self: center; }
 
 .modal-search > span:first-child { color: var(--ink-mute); flex-shrink: 0; }
 

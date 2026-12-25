@@ -1,0 +1,5 @@
+// Maven Central turns away shared build machines when it is busy (HTTP 429).
+// Google's mirror of it does not. Used by CI: gradlew --init-script.
+def M='https://maven-central.storage-download.googleapis.com/maven2/'
+def fix={ repos -> repos.configureEach { r -> if (r instanceof MavenArtifactRepository && r.url.toString().contains('repo.maven.apache.org')) r.setUrl(M) } }
+allprojects { fix(buildscript.repositories); fix(repositories) }
