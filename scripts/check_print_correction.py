@@ -27,6 +27,10 @@ may change, but only as a page that is MEASURED here, and its certificates are
 the only ones that may change. Its Hebrew and its Rashi rows stay under the
 rules above.
 
+A partial tractate stores the print of pages that readers do not have yet.
+Such a page has no write-up and no inventory rows, so only its print files
+change; it may not be added to the reader here.
+
 Every listed correction must be made. Any other file is left to the task
 type's file list. That learning_data.js was built from these files is proved
 by check:generated:<module>.
@@ -151,6 +155,7 @@ def check(module: str, changed: list, base, head, doc: dict, measured) -> list:
     root = f"modules/{module}/assets"
     pages = sorted({c["daf"] for c in doc["corrections"]})
     must = set()
+    stored_only = set()  # stored pages that readers do not have yet
     certified = doc.get("certifiedHere") or []
 
     def compare(path, want):
@@ -172,6 +177,16 @@ def check(module: str, changed: list, base, head, doc: dict, measured) -> list:
                 t = f"{root}/daftexts/{daf}.txt"
                 compare(t, expected_daftext(base(t), daf, old, new))
             lj = f"{root}/learning/{module}/{daf}.learning.json"
+            if base(lj) is None and base(f"{root}/pages/{daf}.json") is None:
+                # A stored page that is not in the reader yet has no write-up
+                # to follow; it is measured on the corrected text later.
+                if daf in certified or of(doc.get("follow"), daf):
+                    errors.append(f"{daf}: is not in the reader, so it has nothing to certify or follow here")
+                for q in (lj, f"{root}/pages/{daf}.json"):
+                    if head(q) is not None:
+                        errors.append(f"{q}: a page may not be added in a print correction")
+                stored_only.add(daf)
+                continue
             page = json.loads(base(lj))
             page["rashiTranslations"] = expected_rows(page["rashiTranslations"], daf, doc, he_required=False)
             if daf in certified:
@@ -186,6 +201,8 @@ def check(module: str, changed: list, base, head, doc: dict, measured) -> list:
     try:
         inv = json.loads(base(INVENTORY))
         for daf in pages:
+            if daf in stored_only:
+                continue
             at = [i for i, e in enumerate(inv["entries"]) if e["daf"] == daf]
             for i, row in zip(at, expected_rows([inv["entries"][i] for i in at], daf, doc, he_required=True)):
                 inv["entries"][i] = row

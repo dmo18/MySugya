@@ -10,6 +10,7 @@ from __future__ import annotations
 import copy
 import importlib.util
 import json
+import re
 import sys
 import tempfile
 from pathlib import Path
@@ -367,6 +368,22 @@ def main() -> int:
                   "the other new pages are placed, certified and recorded again without it", again)
             done, out = run(("2a", "2b", "3a"))
             check(done == [] and len(out) == 3, "when every new page is refused nothing is added", (done, out))
+            builds: list = []
+
+            def broken(*cmd):
+                """A build that fails while 2b is placed."""
+                if cmd[:1] == ("npm",):
+                    placed = [x[1] for x in steps[max((i for i, x in enumerate(steps) if x[0] == "clean"), default=-1) + 1:] if x[0] == "place"]
+                    builds.append(list(placed))
+                    if "2b" in placed:
+                        raise SystemExit("build failed")
+                return "start\n"
+
+            measured_pr.sh = broken
+            done, out = run(())
+            check(done == ["2a", "3a"] and [x[0] for x in out] == ["2b"], "a page that breaks the build is found, named and taken out", (done, out))
+            check(builds[0] == ["2a", "2b", "3a"] and builds[1] == ["2a"], "the build runs once for all pages, and after each only when that fails", builds)
+            measured_pr.sh = lambda *a: "start\n"
             try:
                 run((), works + works[:1])
                 check(False, "a new page named twice is refused")
@@ -375,6 +392,32 @@ def main() -> int:
         finally:
             for k, v in saved.items():
                 setattr(measured_pr, k, v)
+
+    # A page's negation check keeps the independent rulings that close a report.
+    print("negation check in a work folder")
+    with tempfile.TemporaryDirectory() as tmp:
+        saved = {k: getattr(measured_pr, k) for k in ("ROOT", "sh")}
+        work = Path(tmp) / "work"
+        work.mkdir()
+        ruling = {"key": "9a:1-2", "verdict": "REJECTED"}
+        (work / "negation-check.json").write_text(json.dumps({"checks": [{"agentId": "a"}], "rulings": [ruling]}), encoding="utf-8")
+        try:
+            measured_pr.ROOT, measured_pr.sh = Path(tmp), lambda *cmd: ""
+            (Path(tmp) / "docs/reports/data/semantic-assurance/demo").mkdir(parents=True)
+            for _ in range(2):
+                dest = measured_pr.file_negation_check(work, "demo", "9a")
+            filed = json.loads(dest[0].read_text(encoding="utf-8"))
+            check(filed.get("rulings") == [ruling] and len(filed["checks"]) == 1, "its rulings are filed with it, once", filed)
+        finally:
+            for k, v in saved.items():
+                setattr(measured_pr, k, v)
+
+    # Line ids may carry any letter (Bava Kamma 15a l47c).
+    print("line ids in the Rashi link check")
+    for mod in ("bavakamma", "yoma"):
+        f = ROOT / "modules" / mod / "scripts" / "validate_rashi_links.py"
+        rx = re.search(r"GEMARA_ID_RE = re\.compile\(r'(.*)'\)", f.read_text(encoding="utf-8"))
+        check(rx and re.search(rx.group(1), f'id: "{mod}-015a-l47c"'), f"{mod}: a line id with the letter c is read")
 
     print("measured batch tests: " + ("FAILED" if failures else "OK"))
     return 1 if failures else 0

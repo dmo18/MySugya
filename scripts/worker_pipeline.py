@@ -895,7 +895,7 @@ def _daf_sort_key(d):
     return (int(mm.group(1)), mm.group(2))
 
 
-def all_daf_ids():
+def all_daf_ids(stored=False):
     """The EXACT full daf set for the currently active module, derived from
     its talmuddev source directory -- the descriptor's ground truth for
     which daf exist. A module that is still being added page by page stores
@@ -903,14 +903,16 @@ def all_daf_ids():
     assets/pages, so there that folder is the ground truth. Never hardcoded, never guessed, always module-scoped
     (YROOT is rebound per invocation by set_active_module). Used both by
     expand_range's open-ended ranges and by the corpus-wide
-    legacy-concepts-purge manifest's target derivation."""
+    legacy-concepts-purge manifest's target derivation. With stored=True it
+    is every page whose print is stored, in the reader or not: a print
+    correction may reach a page before readers have it."""
     td = YROOT / "assets" / "pages"
-    if not td.is_dir():
+    if stored or not td.is_dir():
         td = YROOT / "assets" / "talmuddev"
     return sorted((p.name.replace(".json", "") for p in td.glob("*.json")), key=_daf_sort_key)
 
 
-def expand_range(spec):
+def expand_range(spec, stored=False):
     if not spec:
         return []
     m = re.match(r"^(\d+[ab])(?:-(\d+[ab]))?$", spec)
@@ -918,7 +920,7 @@ def expand_range(spec):
         sys.exit(f"ERROR: malformed range {spec!r}")
     if not m.group(2):
         return [m.group(1)]
-    all_daf = all_daf_ids()
+    all_daf = all_daf_ids(stored)
     lo, hi = _daf_sort_key(m.group(1)), _daf_sort_key(m.group(2))
     out = [d for d in all_daf if lo <= _daf_sort_key(d) <= hi]
     if not out:
@@ -1323,7 +1325,7 @@ def cmd_manifest(opts):
     # An unknown/malformed module fails clearly here; the manifest is
     # never written with a module value that couldn't actually resolve.
     set_active_module(resolve_active_module(opts.module))
-    targets = expand_range(opts.range) if opts.range else []
+    targets = expand_range(opts.range, stored=opts.type == "print-correction") if opts.range else []
     corpus_wide_mechanical = (
         opts.type in {"legacy-concepts-purge", "enrichment-schema-migration"}
         and not opts.range

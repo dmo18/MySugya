@@ -141,11 +141,47 @@ ok(cedit(REG, lambda x: x.__setitem__("policy", {})), "a registry policy change 
 ok(run(dict(good(), **{REG: j({"records": {"demo-2a-s01": {"daf": "2a"}}})})), "a certificate without certifiedHere is refused")
 ok(cp.list_problems(dict(CDOC, certifiedHere=["9a"])), "certifiedHere without a corrected Gemara word is refused")
 
+# A stored page that is not in the reader yet: only its print files change.
+UDOC = dict(DOC, measuredAgain=[], follow=[])
+UINV = {"entries": [e for e in INV["entries"] if e["daf"] != "2a"]}
+UBASE = {k: v for k, v in dict(BASE, **{LIST: j(UDOC), cp.INVENTORY: j(UINV)}).items() if k not in (LJ, REC)}
+
+
+def ugood():
+    return dict(UBASE, **{k: good()[k] for k in (TD, TXT, DIFF)})
+
+
+ok(run(ugood(), base=UBASE) == [], f"a stored page not in the reader changes only its print files {run(ugood(), base=UBASE)}")
+ok(run(dict(ugood(), **{TD: UBASE[TD]}), base=UBASE), "its approved correction left out is refused")
+ok(run(dict(ugood(), **{TXT: ugood()[TXT] + "עוד\n"}), base=UBASE), "an extra line in its page text is refused")
+ok(run(dict(ugood(), **{LJ: j(PAGE)}), base=UBASE), "adding its write-up in the same pull request is refused")
+ok(run(dict(ugood(), **{f"{A}/pages/2a.json": "{}"}), base=UBASE), "adding the page to the reader is refused")
+UF = dict(UBASE, **{LIST: j(dict(UDOC, follow=DOC["follow"]))})
+ok(run(dict(ugood(), **{LIST: UF[LIST]}), base=UF), "a follow-up edit on a page with no write-up is refused")
+ok(run(ugood(), base=dict(UBASE, **{f"{A}/pages/2a.json": "{}"})), "a reader page whose write-up is missing is refused")
+
 try:
     cp.replace_word("טהורים עהורים עהורים", "עהורים", "טהורים")
     ok(False, "a word that occurs twice on its line is refused")
 except ValueError:
     ok(True, "a word that occurs twice on its line is refused")
+
+# The manifest of a print correction names stored pages that readers do not have yet.
+import tempfile  # noqa: E402
+
+import worker_pipeline as wp  # noqa: E402
+
+with tempfile.TemporaryDirectory() as tmp:
+    for folder, names in (("talmuddev", ("2a", "2b", "3a")), ("pages", ("2b",))):
+        (Path(tmp) / "assets" / folder).mkdir(parents=True)
+        for n in names:
+            (Path(tmp) / "assets" / folder / f"{n}.json").write_text("{}", encoding="utf-8")
+    keep, wp.YROOT = wp.YROOT, Path(tmp)
+    try:
+        ok(wp.expand_range("2a-3a", stored=True) == ["2a", "2b", "3a"], "a print correction's range covers stored pages")
+        ok(wp.expand_range("2a-3a") == ["2b"], "every other range covers only the pages in the reader")
+    finally:
+        wp.YROOT = keep
 
 # The committed lists are well formed.
 for p in sorted((cp.ROOT / "verification").glob("*/print_corrections.json")):
