@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-52b-c2",
+ "daf": "52b",
+ "pageReading": "L1-6: (mid-discussion) cover good for oxen not camels: common camels = negligent, uncommon = beyond control, so camels that come at times, and 'exempt' would show he is exempt. L6-8: rejected: good for both, rotted from inside (R. Yitzchak bar bar Chana). L8-13: proof from 'did not cover properly: liable' for camels at times. L14-16: rejected: camels common; wording follows first clause. L16-17: some say that case was never asked: negligent. L17-20: the question is common camels and rot: do we say 'since'? L20-26: proof from 'exempt' that we do not. L26-28: rejected: good for both; teaches no need to knock on it. L28-33: proof from 'liable' that we do. L33-36: rejected: camels weakened it. L36-39: teaching on deaf etc. ox vs sound ox by day: we do not say 'since'; concluded. L39-40: Rav: forward literally, backward literally; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement; P7",
+   "quote": "but the camels did weaken it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ומיהו גמלים לא ארעוה"
+   },
+   "problem": "Rashi says the camels did NOT weaken the cover; the English says they did.",
+   "fix": "but the camels did not weaken it. Rather, it rotted from the inside,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "walking at night: even if it has sound senses, he is liable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ועבר עליו שור ונפחת"
+   },
+   "problem": "The English under this line translates a different Rashi line (entry 7); this line says an ox passed over it and it broke, and 'you should have gone regularly and knocked on it'.",
+   "fix": "and an ox passed over it and it broke. \"You should have gone\" - regularly, and knocked on it"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "and an ox passed over it and it broke. \"You should have gone\" - regularly, and knocked on it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "מהלך בלילה אפילו הוא פקח חייב"
+   },
+   "problem": "The English under this line translates entry 3; this line says that walking at night, even a sound ox, he is liable.",
+   "fix": "walking at night: even if it has sound senses, he is liable."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling (exempt/liable)",
+   "quote": "and it fell into it by day, he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ונפל לתוכו ביום פטור"
+   },
+   "problem": "Rashi says exempt (פטור); the English says liable.",
+   "fix": "and it fell into it by day, he is exempt (this"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "איידי דנסיב רישא"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three clauses are used to prove opposite things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "לא כסהו כראוי"
+   },
+   "problem": "Only two clauses are used (he covered it properly; he did not cover it properly), as the same sentence's 'the first ... the second' shows.",
+   "fix": "The two clauses are used to prove opposite things about the very same case"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "לעולם כראוי לשוורים"
+   },
+   "problem": "No ruling is stated; the question is left open, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling (obligated/exempt)",
+   "quote": "and obligated for an ox with sound senses that walks by day",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "פקח ומהלך ביום פטור"
+   },
+   "problem": "The teaching says he is exempt for a sound ox walking by day.",
+   "fix": "and exempt for an ox with sound senses that walks by day"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi put in the Gemara's mouth)",
+   "quote": "The Gemara states the first side: if they came and weakened it, it is obvious that he is negligent.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ואי דשכיחי גמלים פושע הוא"
+   },
+   "problem": "The Gemara says only that if camels are common he is negligent. 'They came and weakened it, it is obvious' is Rashi's gloss (entries 4-5), not the Gemara's words.",
+   "fix": "Delete the sentence, or attribute the gloss to Rashi."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states \"literally forward\" to mean that it fell on its face and died from the bad air.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "על פניו נפל ומת"
+   },
+   "problem": "The explanation that it fell on its face and died from the bad air is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains \"literally forward\" to mean that it fell on its face and died from the bad air."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אמר רב לפניו לפניו"
+   },
+   "problem": "'Backward means literally backward' is part of Rav's statement, not a Gemara quotation of the Mishnah.",
+   "fix": "Rav"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 11,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Vilna letters against a printed scan",
+  "Verse or outside-source checks; none cited on this amud"
+ ]
+}

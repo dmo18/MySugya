@@ -1,0 +1,330 @@
+{
+ "reviewId": "mc1-53b-c2",
+ "daf": "53b",
+ "pageReading": "L1-3 (sentence begun on 53a): an ordinary ox and a disqualified consecrated ox (a firstborn) gored; Abaye says half, Ravina a quarter. L4-6: both tam, Rabbis v. Rabbi Natan; or both Rabbis, tam v. mu'ad. L6-9: another version, half v. whole; both mu'ad, Rabbis v. Natan; or both Natan, mu'ad v. tam. L9-15: Rava, an ox and a man who pushed into a pit: damage all liable; four things and offspring the man; kofer and thirty of a slave the ox; vessels and a disqualified consecrated ox man and ox, pit exempt. L15-17: from והמת יהיה לו. L17-23: was it obvious to Rava, who asked it? He asked and then resolved. L23-28: the owner deals with the carcass is from the ox verse; why not reverse? L28-31: exemption fits the pit (vessels); ox exempts half but never the whole. L31-33: the Mishnah on ox and gear is not like Rabbi Yehuda (baraita). L34-36: Rabbis: ox not man, donkey not vessels; Rabbi Yehuda: or includes vessels; And the Rabbis, cut off; L37 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "When three oxen gore together",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "בין שניהם שור"
+   },
+   "problem": "Only two oxen gored (an ordinary ox and the consecrated one); the ox they gored is the victim.",
+   "fix": "When two oxen gore another ox together and one of them is a firstborn ox, how much does the owner of the ordinary ox pay?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three gored an ox between them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "בין שניהם שור"
+   },
+   "problem": "Rashi says the two of them gored an ox, not three.",
+   "fix": "Rashi explains that the first is an ordinary ox, and that the two of them gored an ox between them."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Gemara again gives three explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "איבעית אימא הא והא כרבי"
+   },
+   "problem": "The second version gets only two explanations (both mu'ad, Rabbis or Rabbi Natan; or both Rabbi Natan, mu'ad or tam).",
+   "fix": "and the Gemara again gives two explanations."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions of what Abaye and Ravina said, and three explanations of each version",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "איכא דאמרי אביי אמר"
+   },
+   "problem": "There are two versions (the second introduced by איכא דאמרי) and two explanations of each.",
+   "fix": "The Gemara gives two versions of what Abaye and Ravina said, and two explanations of each version. It does not choose between them."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "by three questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "איבעית אימא הא והא כרבנן"
+   },
+   "problem": "Only two questions are used (and listed): Rabbis or Rabbi Natan, tam or mu'ad.",
+   "fix": "by two questions"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the amount depends on three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "איבעית אימא הא והא כרבנן"
+   },
+   "problem": "Only two things are involved, and only two are listed.",
+   "fix": "the amount depends on two things"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three ways to reach that amount",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הא כרבנן והא כר' נתן"
+   },
+   "problem": "The sentence itself lists two ways (tam by Rabbi Natan, mu'ad by the Rabbis), and the page gives no third.",
+   "fix": "there are two ways to reach that amount"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אמר רבא שור"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The pit is exempt for damage to a person",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "לענין נזקין כולן חייבין"
+   },
+   "problem": "Rava says all, including the pit, are liable for damage, and Rashi's example is a person who was hurt.",
+   "fix": "The pit is liable for damage to a person, though a verse about a pit is read \"an ox and not a man\"."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "where vessels are liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "הואיל ופטר בו את הכלים"
+   },
+   "problem": "A pit is exempt for vessels, not liable.",
+   "fix": "where vessels are exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לרבא והא מיבעיא בעי ליה לרבא"
+   },
+   "problem": "The Gemara asks this about Rava; Rava does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "for a Mishnah teaches that Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דתניא ר\"י מחייב"
+   },
+   "problem": "Rabbi Yehuda's view is brought from a baraita (דתניא), not a Mishnah.",
+   "fix": "for a baraita teaches that Rabbi Yehuda"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "לרבות את הכלים ורבנן"
+   },
+   "problem": "The page states no ruling; the discussion is cut off and the topic's resolution says it is unsettled.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "about disqualified consecrated animals that were redeemed, in tractate Bekhorot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "לשתלם מהאי והוי כמי שאין לו"
+   },
+   "problem": "This English belongs to another Rashi line (51); the Hebrew says let him be paid from that one and he is like one who has no (partner).",
+   "fix": "let him be paid from that one. And he is like one who has no"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "let him be paid from that one. And he is like one who has no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "במס' בכורות בפ' שני"
+   },
+   "problem": "This English belongs to line 18; the Hebrew speaks of redeemed disqualified consecrated animals in Bekhorot chapter 2.",
+   "fix": "about disqualified consecrated animals that were redeemed, in tractate Bekhorot, in the second chapter (page 15a): \"you may slaughter\","
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed statement",
+   "quote": "and you make him exempt when his ox gores disqualified consecrated animals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ומחייבת ליה אנגיחת פסולי המוקדשין"
+   },
+   "problem": "ומחייבת means you make him liable, not exempt.",
+   "fix": "and you make him liable when his ox gores disqualified consecrated animals?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse chapter numbers were checked from memory, not against a text.",
+  "The Talmud page references inside Rashi (26a, 35a, 10b, 15a) were only checked against the Hebrew abbreviations."
+ ]
+}

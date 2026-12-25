@@ -1,0 +1,350 @@
+{
+ "reviewId": "mc1-49a-c1",
+ "daf": "49a",
+ "pageReading": "Lines 1-4: end of the Mishnah begun on 48b. Rabban Shimon ben Gamliel objects: if so, once she gives birth a woman gains value; rather the offspring are appraised and given to the husband, or his heirs. Freed maidservant or convert: exempt. Lines 4-8: Gemara infers that an ox that meant the woman pays, a possible refutation of Rav Adda bar Ahavah, who exempts. Lines 8-14: answer for him: exempt there too; the ox clause is worded to match the clause about a person, which follows the verse. Lines 14-18: Rav Pappa: an ox that gored a maidservant pays for offspring, it injured a pregnant donkey. Lines 18-21: payment for offspring means that and the gain. Lines 21-24: Rabbah: she is worth more after birth than before; 24-26 a baraita agrees. Lines 26-28: Rava: she too has a share in the gain, offspring to the husband and the gain divided; 28-30 a baraita of Rabban Shimon ben Gamliel agrees. Lines 30-31: the two contradict; first birth against not first birth. Lines 31-33: the Rabbis learn from the extra word pregnant that the gain is the husband's. Lines 34-35: Rabban Shimon ben Gamliel uses it for Rabbi Eliezer ben Yaakov: liable only if struck opposite the womb. Lines 35-37: Rav Pappa: not literally, but any place from which the warmth reaches the child, not hand or foot. Lines 37-40: Rabbah limits the convert exemption to injury in the convert's lifetime; after his death she acquires it. Lines 40-41: Rav Chisda objects: are offspring bundles? The Torah granted it to a husband only. Lines 42-44: a baraita objects to Rabbah: he acquires. Lines 44-45: answer, as in the Mishnah, in the convert's lifetime; or after his death, and the sentence is cut off at the catchword (46).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "that she loses value! \"Surely a woman is worth more\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "דמשמע עתה מקרוב"
+   },
+   "problem": "The English belongs to Rashi line 43. This line says: and was freed, which implies now, recently.",
+   "fix": "and was freed\", which implies: now, recently,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of a different line",
+   "quote": "and was freed\", which implies: now, recently,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "והלא אשה משבחת"
+   },
+   "problem": "The English belongs to Rashi line 10. This line ends the first tanna's view (she loses value) and opens the comment on 'surely a woman is worth more'.",
+   "fix": "that she loses value! \"Surely a woman is worth more\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "that he is obligated, since the payment for the offspring is the husband's",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דפטור דהא דמי ולדות לבעל"
+   },
+   "problem": "Rashi says he is exempt (patur), not obligated.",
+   "fix": "that he is exempt, since the payment for the offspring is the husband's. And the reason it"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "And the woman's damage is included in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ונזקה של אשה אינו בכלל"
+   },
+   "problem": "Rashi says the woman's own damage is NOT included in this appraisal; the English drops the negative and says the opposite.",
+   "fix": "to the husband. And the woman's damage is not included in"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "He says that oxen that meant to gore a woman are obligated from payment for the offspring.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "שנתכוונו לאשה פטורים מדמי ולדות"
+   },
+   "problem": "Rav Adda bar Ahavah says they are exempt, not obligated.",
+   "fix": "He says that oxen that meant to gore a woman are exempt from payment for the offspring."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three baraitot then seem to give opposite views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "קשיא דרשב\"ג אדרשב\"ג"
+   },
+   "problem": "There are two baraitot (lines 24 and 28), one against the other, not three.",
+   "fix": "The two baraitot then seem to give opposite views"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara assigns the three baraitot to three different women",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "כאן במבכרת כאן בשאינה מבכרת"
+   },
+   "problem": "Two baraitot are assigned to two women; the sentence itself then lists only two.",
+   "fix": "The Gemara assigns the two baraitot to two different women: one giving birth for the first time, and one who is not."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three statements do not contradict each other.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "כאן במבכרת כאן בשאינה מבכרת"
+   },
+   "problem": "The contradiction is between two statements, not three.",
+   "fix": "The two statements do not contradict each other."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three amounts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אלא שמין את הולדות ונותנין לבעל ושבח ולדות חולקין"
+   },
+   "problem": "Only two amounts are named: the value of the offspring and the gain. The learning blocker and the diagram item say two.",
+   "fix": "are two amounts"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the contradiction between the three statements of Rabban Shimon ben Gamliel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "קשיא דרשב\"ג אדרשב\"ג"
+   },
+   "problem": "The contradiction is between two statements.",
+   "fix": "the contradiction between the two statements of Rabban Shimon ben Gamliel"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "רבא אמר הכי קתני"
+   },
+   "problem": "The page gives no ruling here. Rava explains one side of an open dispute between Rabban Shimon ben Gamliel and the Rabbis; no line says the halacha follows it.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (wrong speaker)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "תניא נמי הכי אמר רשב\"ג"
+   },
+   "problem": "The words of this step are Rabban Shimon ben Gamliel's in a baraita, not the Gemara's. The parallel step 5 is labelled Baraita.",
+   "fix": "Rabban Shimon ben Gamliel, in a baraita"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].display.whats",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rav Pappa ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "לכדתניא ר\"א בן יעקב אומר"
+   },
+   "problem": "The baraita's speaker is Rabbi Eliezer ben Yaakov. There is no Rav Pappa ben Yaakov on the page.",
+   "fix": "Rabbi Eliezer ben Yaakov"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רב פפא לא תימא"
+   },
+   "problem": "The clarification 'do not say exactly opposite the womb' is Rav Pappa's, not Rabbi Eliezer's.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ורשב\"ג האי הרה מאי דריש ביה"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the topic's own resolution says the Gemara does not decide between the sides.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the offspring were the husband's property.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "דהא ולדות נכסי בעליהן"
+   },
+   "problem": "This explanation, with her taking hold of them before anyone else, is Rashi's (entries 62 and 63), not the Gemara's.",
+   "fix": "Rashi explains that the offspring were the husband's property."
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-049a-l31b].en"
+   ],
+   "severity": "S3",
+   "rule": "P19 (layer of a passage quoted with tnan)",
+   "quote": "as we learned</b> in a <i>baraita</i>: The verse states:",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-049a-l31b",
+    "quote": "כְּדִתְנַן, מִמַּשְׁמַע שֶׁנֶּאֱמַר"
+   },
+   "problem": "The Hebrew opens the quotation with the formula for a Mishnah (kiditnan), while the gloss calls it a baraita. The page alone cannot decide which is right; P19 sends such a line to the outside check. S2 if the gloss proves wrong.",
+   "fix": "Send to the outside check; keep 'baraita' only if the passage is in no Mishnah.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 615,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Whether the passage quoted with kiditnan at lines 32-33 is in a Mishnah or a baraita (needs an outside source).",
+  "Hebrew letters against a printed Vilna page.",
+  "Rashi's cross references (42a, 43a, Ketubot 65b) against those pages."
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-45b-c1",
+ "daf": "45b",
+ "pageReading": "Lines 1 to 10: continuing 45a, the Gemara objects that if a renter is like an unpaid watchman the baraita should except him too, and if it follows Rabbi Yehuda it should say all are exempt from kofer for a mu'ad. Rav Huna bar Chinnana: it is Rabbi Eliezer (only a knife), agreeing with Rabbi Yehuda on a renter. Abaye: it is Rabbi Meir by Rabbah bar Avuh's reversed version. Lines 11 to 19: Rabbi Elazar, unpaid watchman liable if the ox did damage, exempt if it was injured; the Gemara objects both ways; Rava: he accepted, and knew it was a gorer, so he thought of harm to others only. Lines 20 to 24, Mishnah: tied or locked in properly and it got out; Rabbi Meir liable for both, Rabbi Yehuda liable for a tam and exempt for a mu'ad from the verse, Rabbi Eliezer only a knife. Lines 25 to 38: reasons. Rabbi Meir: oxen not presumed guarded, tam reduced, mu'ad superior, tam learned from mu'ad by goring. Rabbi Yehuda: presumed guarded, tam superior, the mu'ad verse is amplification after amplification and limits; \"it\" excludes the tam. Rabbi Eliezer ben Yaakov: reduced guarding exempts for both. Lines 38 to 45: Rav Adda bar Ahava, Rabbi Yehuda exempted only the mu'ad part, the tam part stays. Rav: mu'ad for the right horn is not mu'ad for the left. Not Rabbi Meir, who needs superior guarding for both; it follows Rabbi Yehuda without Rav Adda bar Ahava, and only in such a case are there both parts. Catchword at line 45.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided analytical discussion",
+   "quote": "The halacha follows this conclusion: The baraita can be explained as Rabbi Eliezer's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אביי אמר לעולם כר' מאיר"
+   },
+   "problem": "The lines only offer two attributions of a baraita (Rav Huna bar Chinnana and Abaye) and state no halacha. The topic's own resolution says the lines do not choose between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule not on the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דאתי אחריני ומזקי ליה לדידיה לא אסיק אדעתיה"
+   },
+   "problem": "Nothing in Rabbi Elazar's or Rava's words speaks of a doubt or of a general rule of stringency; Rava only explains what the watchman had in mind, and the result is an exemption.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can be heard in three directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אפילו הזיק נמי ליפטר"
+   },
+   "problem": "The Gemara has two directions only, damage the ox does and injury it suffers, and the sentence itself lists only two.",
+   "fix": "can be heard in two directions"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer in a Rashi citation",
+   "quote": "Rashi explains that the Mishnah is written about a mu'ad.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ולא ישמרנו בעליו במועד כתיב"
+   },
+   "problem": "Rashi says that the verse \"and its owner does not guard it\" is written about a mu'ad. The Mishnah itself deals with both a tam and a mu'ad.",
+   "fix": "Rashi explains that the verse is written about a mu'ad."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "if he guarded it with reduced guarding, he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ששמרו שמירה פחותה פטור"
+   },
+   "problem": "Rabbi Eliezer ben Yaakov exempts the owner in both cases. The step's own label and note say exempt.",
+   "fix": "if he guarded it with reduced guarding, he is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[3].label",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[5].label",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].visualizableElements[1].item",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Meir limits Rabbi Yehuda's exemption",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר רב אדא בר אהבה לא פטר ר\"י אלא צד העדאה שבו"
+   },
+   "problem": "Rav Adda bar Ahava and Rabbi Meir are exchanged through the whole topic. Rav Adda bar Ahava says that the tam part stays in place, and it is he with whom Rav does not agree (lines 43 to 44); it is Rabbi Meir who requires superior guarding for both a tam and a mu'ad (line 41).",
+   "fix": "Put Rav Adda bar Ahava wherever the topic has Rabbi Meir, and Rabbi Meir where it says that both kinds of ox need superior guarding (display.whats and argumentFlow[3])."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אי אליבא דרבי יהודה מאי אריא קרן שמאל"
+   },
+   "problem": "This is the Gemara's objection to Rav's statement (it opens with אמרי on line 40), not Rav speaking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English of another line",
+   "quote": "for a tam; so it needs superior guarding. Then again",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ונתני חוץ משומר חנם והשוכר"
+   },
+   "problem": "The English of Rashi 2 and Rashi 39 is exchanged. Rashi 2 says \"And let it teach: except an unpaid watchman and a renter. And if it follows Rabbi Yehuda, where he guarded it with\"; Rashi 39 says \"for a tam; so it needs superior guarding. Then again\".",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "And [he] does guard it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ולא ישמרנו"
+   },
+   "problem": "The Hebrew quotes the verse \"and he does NOT guard it\"; the English drops the negative and says the opposite.",
+   "fix": "\"And [he] does not guard it,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed ruling",
+   "quote": "for which it was warned, he is liable,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "בקרן ימין שהועד לה פטור"
+   },
+   "problem": "Rashi says that after reduced guarding he is exempt for damage by the right horn; the next line gives the reason, that reduced guarding is enough for a mu'ad.",
+   "fix": "for which it was warned, he is exempt,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 547,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page",
+  "Rashi's cross references (Bava Metzia 95b, Bava Kamma 55b) and the rest of 45a and 46a beyond the context lines"
+ ]
+}

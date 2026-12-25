@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-59b-c2",
+ "daf": "59b",
+ "pageReading": "Lines 1-15: (sentence from 59a, Eliezer Ze'eira) in black shoes in the Neharde'a market says he mourns Jerusalem; the Exilarch's household jail him; he offers a test and asks what one who cuts kufra pays; they say its value, he objects they would be dates; they say value of dates, he objects he did not take dates; he says by sixty, cites Shmuel, who approves; released. Lines 15-23: R. Shimon on ripe produce: verse teaches appraisal with the field only for what needs the field; R. Huna bar Chiyya in R. Yirmeya bar Abba's name: Rav judged like R. Meir (baraita on the unsigned first sale and signed second; R. Yehuda disagrees) and ruled like R. Shimon (mishnah, se'ah for se'ah). Lines 23-25: Mishnah on a stack in another's field without and with permission. Lines 25-27: Gemara: not like Rabbi? Rav Pappa: guard of threshing floors, 'bring in and stack' includes guarding. Lines 28-31: Mishnah on sending fire with deaf-mute etc., two bringing fire and wood, fanning, wind. Lines 32-35: Reish Lakish in Chizkiyah's name: exemption only for a coal; flame liable. R. Yochanan: exempt even with flame, the deaf-mute's tongs; liable only if he gives gavza [silta, continues on 60a].",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of their three answers",
+   "problem": "They give only two answers (value of the kufra, value of dates); the sentence itself names only two.",
+   "fix": "He objects to each of their two answers, the value of the kufra and the value of dates.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "משלם דמי תמרי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The household of the Exilarch",
+   "problem": "The objection 'But he did not take dates' is said by the man to them (אמר להו), not by the household.",
+   "fix": "The man in black shoes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר להו והא לאו תמרי שקל מיניה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.display.whats",
+    "sugyot[2].authored.learning.coreMove",
+    "sugyot[2].authored.learning.resolution",
+    "sugyot[2].authored.learning.ahaMoment",
+    "sugyot[2].authored.learning.learningBlocker",
+    "sugyot[2].authored.learning.takeaway.text",
+    "sugyot[2].authored.argumentFlow[4].speaker",
+    "sugyot[2].authored.misconceptions[0].misconception",
+    "sugyot[2].authored.misconceptions[0].correction",
+    "sugyot[2].authored.quizSeeds[1].question",
+    "sugyot[2].authored.finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "problem": "The answer about the guard of the threshing floors is Rav Pappa's; no Rabbi Yehuda speaks in this unit.",
+   "fix": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רב פפא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.display.whats",
+    "sugyot[2].authored.argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name / P8",
+   "quote": "Rav Pappa HaNasi",
+   "problem": "'Rabbi' is Rabbi Yehuda HaNasi; there is no 'Rav Pappa HaNasi'.",
+   "fix": "Rabbi (Rabbi Yehuda HaNasi)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "תנן דלא כרבי"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "ate from it, he is liable",
+   "problem": "The Mishnah says the field owner is exempt when his animal ate the stack.",
+   "fix": "ate from it, he is exempt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "בעל השדה פטור"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].authored.argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the people of a valley",
+   "problem": "The valley with one threshing floor and an appointed guard, and that even Rabbi agrees, is Rashi (entries 11-15), not the Gemara.",
+   "fix": "Rashi explains that the people of a valley made their stacks in one threshing floor and appointed a guard, and there even Rabbi agrees.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "אפי' רבי מודה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].authored.learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice, and the sentence contradicts 'these lines do not decide'.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ולא מחייב עד שימסור לו גווזא"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The dispute is undecided on this amud, so finalRuling must be empty; it claims a halachic conclusion.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ורבי יוחנן אמר אפילו מסר לו"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "The value of the kufra\" - it is worth nothing to sell now.",
+   "problem": "The English of entries 2 and 17 is exchanged: each shows the other line's text.",
+   "fix": "rashi[2].en gets the 'value of the kufra ... But they would be dates - after' text; rashi[17].en gets 'the first one did nothing. Gemara: \"Tongs\" -'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "קמא לא עביד מידי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "She did sign for him",
+   "problem": "Rashi's lemma is 'she did NOT sign for him'.",
+   "fix": "\"She did not sign for him\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "לא חתמה לו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "even Rabbi disagrees",
+   "problem": "מודה means agrees/concedes.",
+   "fix": "even Rabbi agrees.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "אפי' רבי מודה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-059b-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "unless he conveys branches",
+   "problem": "Rashi on the page explains gavza as thorns (קוצים), not branches.",
+   "fix": "unless he conveys thorns [gavza]",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-059b-l33",
+    "quote": "שֶׁיִּמְסוֹר לוֹ גְּווֹזָא"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 657,
+  "rashiLinesChecked": 19,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Pointed Hebrew letters against a printed Vilna edition",
+  "Whether Exodus verse numbering differs between editions beyond the standard 22:4"
+ ]
+}

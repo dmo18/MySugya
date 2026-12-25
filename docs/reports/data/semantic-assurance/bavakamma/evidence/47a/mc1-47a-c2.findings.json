@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-47a-c2",
+ "daf": "47a",
+ "pageReading": "Lines 1-4: end of Rava's statement (from 46b): if the cow is not here a quarter of the damage is paid from the offspring; the Gemara infers this is because of doubt whether the offspring was with her when she gored, otherwise the full half. Lines 4-8: Rava follows his reasoning: a cow that damaged is collected from her offspring (her body), a hen is not collected from her egg (a secretion). Lines 8-13: Rava: the offspring is assessed together with the cow, else the damager is weakened; likewise a slave's hand and a field. Lines 13-16: Rav Acha son of Rava asks Rav Ashi; answer: I damaged a pregnant cow. Lines 16-19: different owners: fat to the cow's owner; bulk: Rav Pappa says cow's owner, Rav Acha son of Rav Ika says divide; halacha: divide. Lines 19-25: Mishnah: pots and produce in a courtyard with and without permission; lines 25-26 begin the ox case, cut off (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (continued from 46b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אבל אי פשיטא לן"
+   },
+   "problem": "The inference 'but if it is obvious to us' is the Gemara's deduction from Rava's words, part of the same 'ta'ama' sentence that step 2 gives to the Gemara; Rava's statement ended at 'from the offspring'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an ox that has not gored four times",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ותם אין משלם אלא מגופו"
+   },
+   "problem": "A tam is an ox that has not yet gored three times; 'four times' is the wrong number and contradicts the Rashi helper English on the same screen.",
+   "fix": "an ox that has not gored three times"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דאמר רבא פרה שהזיקה גובה"
+   },
+   "problem": "The page states no halachic ruling on Rava's view about offspring and egg; the write-up derives one.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "causes a loss. And further on [the Gemara] objects",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שנגח את הפרה והפילה"
+   },
+   "problem": "The English belongs to another line; this line says 'that gored the cow and made her miscarry; we do not assess each'.",
+   "fix": "that gored the cow and made her miscarry. We do not assess each"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "that gored the cow and made her miscarry",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "מפסיד ולקמיה פריך"
+   },
+   "problem": "The English belongs to another line; this line says 'causes a loss, and further on it objects: if it is the law'.",
+   "fix": "causes a loss. And further on [the Gemara] objects: if it is the law,"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "this garden bed. \"Fat\" - the amount at which they assess",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אדם רוצה ליטול לקטוע"
+   },
+   "problem": "The English belongs to another line; this line speaks of how much a person would want to take for cutting off a slave's hand.",
+   "fix": "a person would want to take for cutting off the hand of a slave like this,"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a person would want to take for cutting off the hand of a slave like this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ערוגה זו: פטומא"
+   },
+   "problem": "The English belongs to another line; this line says 'this garden bed. Fat: what they assess'.",
+   "fix": "this garden bed. \"Fat\" - the amount at which they assess"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "we do assess it alone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "אין שמין אותה לבדה"
+   },
+   "problem": "Rashi says we do NOT assess the bed alone.",
+   "fix": "we do not assess it alone; rather, we assess"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this means causing him a loss",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "מפסיד ולקמיה פריך"
+   },
+   "problem": "The explanation that 'weaken' means causing a loss (and that separate assessment makes the damage come to a lot) is Rashi's, not stated by the Gemara.",
+   "fix": "Rashi explains that this means causing him a loss, and that when each is assessed by itself the value of the damage comes to a lot."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names",
+   "quote": "Rav Acha son of Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "פפא אמר לבעל פרה רב אחא בריה דרב"
+   },
+   "problem": "The names are exchanged: Rav Pappa says it goes to the owner of the cow, and Rav Acha son of Rav Ika says they divide it. 'Rav Ika' and 'Rav Acha son of Rav Pappa' are wrong.",
+   "fix": "Rav Pappa: to the owner of the cow. Rav Acha son of Rav Ika: they divide it."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the homeowner is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "בהמתו של בעל הבית פטור"
+   },
+   "problem": "The Mishnah says the homeowner is exempt when his animal ate produce brought in without permission.",
+   "fix": "the homeowner is exempt"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ושברה בהמתו של בעל הבית"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 30,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The printed Vilna page letters against a scan"
+ ]
+}

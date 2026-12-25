@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-59a-c1",
+ "daf": "59a",
+ "pageReading": "Lines 1-7: the baraita begun on 58b continues. Budding grapes: Rabbi Yehoshua views them as grapes ready for picking; the Sages compare value before and after (Rashi: of the land, a lenient view). Rabbi Shimon ben Yehuda in the name of Rabbi Shimon: that applies to vine branches and fig shoots, but unripe figs or grapes are viewed as ready for picking. Lines 7-10: Abaye: the Sages say before and after without 'by sixty', yet it must mean by sixty, so here too. Lines 10-23: Abaye: Rabbi Yosei HaGelili and Rabbi Yishmael agree. Rabbi Yishmael: best of the injured party's field; Rabbi Akiva: the verse only lets injured parties collect from the best land, and all the more so consecrated property. Do not explain Rabbi Yishmael like Rav Idi bar Avin (unknown bed, pay for a rich one), since the burden of proof is on the claimant; rather the best that comes up later. Lines 24-33: the two clauses of Rabbi Shimon ben Yehuda conflict about budding grapes; Ravina adds them to the second clause. Lines 33-39: then he equals Rabbi Yehoshua; they differ on the weakening of the vine, not specified who; Abaye: it is specified, Rabbi Shimon ben Yehuda, from his baraita on a rapist's payment for pain, and the reply to him. Lines 39-42: Abaye compares Rabbi Yosei (less the midwife, and all the more so food) and Ben Azzai (less food, not midwife: my wife is capable). Lines 42-46: Rav Pappa and Rav Huna son of Rav Yehoshua acted like Rav Nachman by sixty; another version, they valued the palm along with the patch of land. Halakha: like them for an Aramean palm, like the Exilarch for a Persian palm (Rashi: valued on its own). Lines 46-47: a sentence on Eliezer Ze'eira is cut off; last word is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Idi bar Avin HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ר' יוסי הגלילי ור' ישמעאל"
+   },
+   "problem": "The Sage whom Abaye pairs with Rabbi Yishmael is Rabbi Yosei HaGelili. There is no 'Rav Idi bar Avin HaGelili'.",
+   "fix": "Rabbi Yosei HaGelili"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ולא תימא כרב אידי בר אבין"
+   },
+   "problem": "The rejected explanation (one unknown bed among several, pay for a rich one) is Rav Idi bar Avin's, not Rabbi Yosei's.",
+   "fix": "Rav Idi bar Avin"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ר\"ע אומר לא בא הכתוב אלא לגבות לניזקין מן העידית"
+   },
+   "problem": "The view that the verse comes only to let injured parties collect from the best land is Rabbi Akiva's, against Rabbi Yishmael.",
+   "fix": "Rabbi Akiva, in the baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is at harvest time",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דסליק. בימות הקציר"
+   },
+   "problem": "Harvest time, and paying by how the bed was fit to improve, are Rashi's explanation. The Gemara says only 'like the one that comes up'.",
+   "fix": "Rashi explains that this is at harvest time"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the Sages come to be stringent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ולהקל באו"
+   },
+   "problem": "Rashi says the Sages come to be lenient, not stringent.",
+   "fix": "the Sages come to be lenient"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "they come to be stringent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ולהקל באו"
+   },
+   "problem": "The Hebrew says they come to be lenient.",
+   "fix": "and they come to be lenient"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "\"And do say\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ולא תימא"
+   },
+   "problem": "The negative is missing: the Gemara words are 'and do not say'.",
+   "fix": "\"And do not say\""
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to improve and to become better later on. \"Like the one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דניזק דקאמר ר' ישמעאל לאו"
+   },
+   "problem": "This is the English of Rashi line 20. Line 17 says 'of the injured party that Rabbi Yishmael states? It is not'. The 'not' that rejects the doubt case is lost here.",
+   "fix": "of the injured party that Rabbi Yishmael states? It is not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of the injured party that Rabbi Yishmael states? It is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "להטיב ולהשביח לקמיה"
+   },
+   "problem": "This is the English of Rashi line 17. Line 20 says 'to improve and to become better later on. \"Like the one'.",
+   "fix": "to improve and to become better later on. \"Like the one"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "איכא בינייהו כחש גופנא"
+   },
+   "problem": "The topic's lines state no halakha. This is the takeaway presented as a ruling, in an undecided dispute.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אתתא דידי פקיחא היא ולא מבעיא חיה"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the topic's own resolution says the Gemara does not decide.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "עבוד עובדא כוותיה דר\"נ בששים לישנא אחרינא"
+   },
+   "problem": "There are two versions: they acted like Rav Nachman by sixty, or they valued the palm along with the patch of land.",
+   "fix": "two versions"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 554,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Rashi's reference to the first chapter: that passage is not in the packet"
+ ]
+}

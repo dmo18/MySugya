@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-58a-c2",
+ "daf": "58a",
+ "pageReading": "Lines 1-4: continuation from 57b; 'it is not necessary': if it ate it pays for benefit, but if struck one might think the garden owner is like one who chases a lion away, so it teaches otherwise. Line 4 asks why not say so; lines 5-7 two answers (own will; loss). Line 7-9: how did it fall? Rav Kahana: slipped on its urine; Rava: another animal pushed it. Lines 9-13: pushed view includes slipping a fortiori; slipped view holds a push is negligence (lead them one by one). Lines 14-18: Rav Kahana limits to the same bed; Rabbi Yochanan: even bed to bed, all day, until it goes out and returns with knowledge. Lines 18-20: Rav Pappa: going out with knowledge suffices; it has learned. Lines 20-21: Mishnah lemma, usual way pays for damage. Lines 21-25: Rabbi Yirmeya asks about birth fluid; question only for the view exempting negligence then accident; exempt, or all negligence since he saw it was near birth. Line 26 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan limits the rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "אמר רב כהנא לא שנו אלא באותה ערוגה"
+   },
+   "problem": "Rav Kahana and Rabbi Yochanan are exchanged throughout this topic: Rav Kahana limits the rule to the same bed, and Rabbi Yochanan applies it even from bed to bed and all day. This also contradicts the page summary and the shown English.",
+   "fix": "Exchange the two names in every listed field (Rav Kahana: only the same bed; Rabbi Yochanan: even bed to bed; Rav Pappa explains Rabbi Yochanan)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact not on the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לא תימא עד שתצא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "לית ליה פסידא האי אית ליה פסידא"
+   },
+   "problem": "The topic states no ruling in these words; it gives two analytical distinctions, and the field asserts a halachic conclusion the page does not state.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "how the three relate",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "רבא אמר שדחפתה חברתה"
+   },
+   "problem": "There are only two answers to how it fell (slipped, Rav Kahana; pushed, Rava), not three.",
+   "fix": "how the two relate / The two answers ... more than two descriptions."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker label (the question is a named amora's)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "בעי רבי ירמיה ירדה כדרכה"
+   },
+   "problem": "The question about the fluid of giving birth is Rabbi Yirmeya's, as the Hebrew names and the other fields say.",
+   "fix": "Rabbi Yirmeya"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states the accident: he did not know that it would give birth.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "לא היה יודע שתלד"
+   },
+   "problem": "The explanation that he did not know it would give birth is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains the accident: he did not know that it would give birth."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "First side: liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "וסופו באונס פטור או דלמא הכא"
+   },
+   "problem": "The first side of the question is that he is exempt, not liable; the step's own text says exempt.",
+   "fix": "First side: exempt"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "It is necessary [to say that if] it ate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לא מבעיא אכלה דמשלמת"
+   },
+   "problem": "The Hebrew says it is not necessary; the English drops the negative.",
+   "fix": "\"It is not necessary [to say that if] it ate, it pays\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: another line's English",
+   "quote": "the owner knew that it went out.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "בשמירתה דהא נהנית"
+   },
+   "problem": "This English belongs to another printed line (Rashi 16); it does not translate this line.",
+   "fix": "in guarding it, since it benefited. \"But if it was struck\" - for even in that damage, forced"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: another line's English",
+   "quote": "in guarding it, since it benefited.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "הבעלים שיצאת: ותחזור לדעת"
+   },
+   "problem": "This English belongs to Rashi 2; it does not translate this line.",
+   "fix": "the owner knew that it went out. \"And returns with knowledge\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: another line's English",
+   "quote": "to guard it so that it would not go in and eat.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "שלא נעל בפניה כראוי"
+   },
+   "problem": "This English belongs to Rashi 23; this line says he did not lock up before it properly.",
+   "fix": "that he did not lock up before it properly. \"Rather, once"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: another line's English",
+   "quote": "that he did not lock up before it properly.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "לו לשומרה שלא תכנס ותאכל"
+   },
+   "problem": "This English belongs to Rashi 17; this line says he had to guard it so that it would not go in and eat.",
+   "fix": "to guard it so that it would not go in and eat."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 25,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rambam's ruling: not verifiable from the page",
+  "Hebrew letters against a printed scan"
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-52b-c1",
+ "daf": "52b",
+ "pageReading": "Lines 1-6: continuing the proof from 'he covered it properly ... exempt' (52a): if good for oxen but not camels, then with common camels he is negligent, with uncommon ones it is obviously beyond his control; so camels come at times, weakened it, oxen fell in, and he is exempt: beyond his control since they are not there now. 6-8: rejected; good for both, and R. Yitzchak bar bar Chana says it rotted from inside. 8-13: opposite proof from 'he did not cover it properly ... liable': since they come at times he is negligent. 14-16: rejected; camels are common there, and the last clause is only worded to match the first. The question is left open. 16-20: some say that case was never asked, he is negligent; the question is a cover good for oxen only, camels common, and it rotted: do we say migo? Rashi: the camels did not weaken it, it rotted and an ox broke through. 20-26: proof from 'covered ... exempt' that we do not say migo. 26-28: rejected; good for both, and it teaches he need not go and knock on it. 28-33: proof from 'did not cover ... liable' that we do say migo. 33-36: rejected; common camels weakened it, and the clause only matches the first. 36-39: a teaching: liable for a deaf, witless, young, blind or night-walking ox, exempt for one with sound senses by day; so we do not say migo, and this is concluded. 39: the Mishnah's 'it fell forward'; Rav: forward and backward are literal. Rashi: on its face, and it died from the bad air. 40: catchword 'and this'; Rav's statement is unfinished.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, undecided question given as a ruling",
+   "quote": "The halacha follows this conclusion: When camels come from time to time and weaken the cover",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "לעולם כראוי לשוורים ולא כראוי לגמלים ושכיחי גמלים"
+   },
+   "problem": "Both proofs are turned aside and the topic's own resolution says the question is not decided. No line states a ruling, so a bottom line announcing halacha is unsupported and contradicts itself.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "שמע מיניה לא אמרינן מגו"
+   },
+   "problem": "Nothing on the page speaks of a rule about doubts. The conclusion is only that we do not say 'since', which here is a lenient result.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "make a person exempt when the harm came in a different way?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מגו דהוי פושע אצל גמלים הוי פושע נמי לענין התלעה"
+   },
+   "problem": "The question is whether negligence about camels makes him negligent, so liable, for the rot. Negligence is never raised as a reason to exempt him.",
+   "fix": "Can negligence about one danger make a person liable when the harm came in a different way?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three clauses about the cover can be explained in other ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לא כסהו כראוי ונפל לתוכו שור או חמור ומת"
+   },
+   "problem": "Only two clauses about the cover are brought and turned aside: 'he covered it properly' (line 21) and 'he did not cover it properly' (line 28). The page summary also says two.",
+   "fix": "The two clauses about the cover can be explained in other ways"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the words \"it fell forward\" from the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "נפל לפניו כו'"
+   },
+   "problem": "The words are a heading quoted from the Mishnah (52a lines 18-19), as this topic's first step and learningBlocker and the shown English say. They are not from a baraita.",
+   "fix": "The Gemara quotes the words \"it fell forward\" from the Mishnah."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אמר רב לפניו לפניו ממש"
+   },
+   "problem": "'Forward means literally forward' is Rav's explanation, not a quotation of the Mishnah.",
+   "fix": "Rav"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, explanation given as a ruling",
+   "quote": "The halacha follows this conclusion: Rav reads \"forward\" as literally forward",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אמר רב לפניו לפניו ממש לאחריו אחריו ממש"
+   },
+   "problem": "Rav explains the Mishnah's words, and his statement is cut off at the foot of the amud. No line says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation lost",
+   "quote": "but the camels did weaken it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ומיהו גמלים לא ארעוה אלא מתוכו התליע"
+   },
+   "problem": "Rashi says the camels did NOT weaken it. The English says the opposite.",
+   "fix": "but the camels did not weaken it. Rather, it rotted from the inside,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"One with sound senses\" - and it fell into it by day, he is exempt (this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ברגליך בכח ולבדוק שלא התליע"
+   },
+   "problem": "This is the English of Rashi line 8. Line 4 speaks of stamping hard with your feet to check for rot, and then opens the comment 'And if camels are common'.",
+   "fix": "with your feet, hard, and checked that it had not rotted. \"And if camels are common\" - and they came"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed ruling",
+   "quote": "even if it has sound senses, he is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "מהלך בלילה אפילו הוא פקח חייב"
+   },
+   "problem": "The Hebrew says he is liable at night even if the ox has sound senses.",
+   "fix": "walking at night: even if it has sound senses, he is liable."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "with your feet, hard, and checked that it had not rotted.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "פקח. ונפל לתוכו ביום פטור"
+   },
+   "problem": "This is the English of Rashi line 4. Line 8 says that if an ox with sound senses fell in by day, he is exempt.",
+   "fix": "\"One with sound senses\" - and it fell into it by day, he is exempt (this"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-052b-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "did not cover it appropriately, he is liable.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-052b-l14",
+    "quote": "נְסֵיב סֵיפָא נָמֵי ״לֹא כִּסָּהוּ"
+   },
+   "problem": "The bold 'he is liable' has no Hebrew word in this segment, which quotes only 'he did not cover it properly'. The addition is correct in content, so only the bold is wrong.",
+   "fix": "Take 'he is liable' out of the bold.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 449,
+  "rashiLinesChecked": 11,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the teaching at lines 36-37 is a baraita (as the shown English says) cannot be shown from this page alone.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

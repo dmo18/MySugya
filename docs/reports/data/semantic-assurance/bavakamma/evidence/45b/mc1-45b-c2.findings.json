@@ -1,0 +1,223 @@
+{
+ "reviewId": "mc1-45b-c2",
+ "daf": "45b",
+ "pageReading": "Lines 1-10: the Gemara continues from 45a, testing the baraita of four watchmen: if a renter is like an unpaid watchman it should except both (1-2); if Rabbi Yehuda (renter like paid watchman) it should add that for a mu'ad all are exempt from kofer (2-4). Rav Huna bar Chinnana: Rabbi Eliezer, with Rabbi Yehuda on the renter (4-7). Abaye: Rabbi Meir, per Rabbah bar Avuh's reversed version (7-10). Lines 11-19: Rabbi Elazar rules an unpaid watchman liable if the ox damaged, exempt if injured; Gemara asks the case; Rava: he accepted its damages and knew it gored, but did not think of others injuring it. Lines 20-24 Mishnah: tied or locked properly, Rabbi Meir liable for tam and mu'ad, Rabbi Yehuda liable tam, exempt mu'ad (verse), Rabbi Eliezer only a knife. Lines 25-38: reasons of Rabbi Meir (oxen not presumed guarded, derive tam from mu'ad by goring) and Rabbi Yehuda (presumed guarded, amplification after amplification limits; 'it' excludes the tam); baraita of Rabbi Eliezer ben Yaakov, reduced guarding exempts both. Lines 38-45: Rav Adda bar Ahava: tam part remains; Rav: mu'ad for right horn not left; Gemara asks whose view; answers Rabbi Yehuda without Rav Adda; explanation cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "all of them are liable from kofer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "וכולן במועדין פטורין לענין כופר"
+   },
+   "problem": "The baraita the Gemara expects would say that all of them are exempt from kofer; the text says liable.",
+   "fix": "it should have added that with a mu'ad all of them are exempt from kofer"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "לעולם כר' מאיר וכדמחליף רבה בר"
+   },
+   "problem": "Nothing on the page is about doubt or a general rule of stringency; the sentence is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rava says that if someone handed his ox to an unpaid watchman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "א\"ר אלעזר מסר שורו לשומר חנם"
+   },
+   "problem": "Throughout the topic the two sages are exchanged: Rabbi Elazar states the ruling and Rava (line 15) gives the explanation that the watchman recognized the gorer.",
+   "fix": "Rabbi Elazar states the ruling; Rava answers the Gemara's question. Swap the names in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer ben Yaakov (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "וכי תימא"
+   },
+   "problem": "The step 'And if you say' is the Gemara's own suggestion; Rabbi Eliezer ben Yaakov's baraita only begins at line 36.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Eliezer ben Yaakov (Mishnah)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "תניא ר\"א בן יעקב אומר"
+   },
+   "problem": "The statement is a baraita (introduced by תניא), not a Mishnah.",
+   "fix": "Rabbi Eliezer ben Yaakov (baraita)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in for an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אחד תם ואחד מועד ששמרו"
+   },
+   "problem": "The page rules for no one; it explains Rabbi Yehuda as one of several views, and the topic's own resolution says it does not decide between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].misconception"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "Rav's statement about the three horns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "מועד לקרן ימין אינו מועד לקרן שמאל"
+   },
+   "problem": "Rav speaks of two horns, right and left; there are no three horns.",
+   "fix": "Rav's statement about the two horns"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something other than its Hebrew line",
+   "quote": "by a verbal comparison, that a tam too should need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "מגזירה שוה דלבעי נמי תם שמירה"
+   },
+   "problem": "The English of entries 15 and 35 is exchanged: entry 15 (וסתמא דמילתא. שור נגחן כי מקבל) shows the verbal-comparison line and entry 35 shows the normal-way-of-things line.",
+   "fix": "rashi[15]: \"And the normal way of things\" - a goring ox: when a person accepts. rashi[35]: by a verbal comparison, that a tam too should need"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "superior guarding he should be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "מעולה ליחייב ודרשינן ביה ריבוי"
+   },
+   "problem": "ליחייב means he should be liable, not exempt.",
+   "fix": "superior guarding he should be liable; and we expound in it an amplification"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (dropped not)",
+   "quote": "We do read: \"If it follows Rabbi Meir, it is obvious\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "לא גרסינן אי אליבא דר\"מ פשיטא"
+   },
+   "problem": "Rashi says this reading is not to be read; the English says it is read.",
+   "fix": "We do not read: \"If it follows Rabbi Meir, it is obvious\"."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna scan (not in packet)",
+  "Rashi's cross-reference page numbers (95b, 55b) and verse citation beyond what the page shows"
+ ]
+}

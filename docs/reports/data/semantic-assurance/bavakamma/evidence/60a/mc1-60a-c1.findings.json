@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-60a-c1",
+ "daf": "60a",
+ "pageReading": "Line 1: end of Rabbi Yochanan's list from 59b (silta, sheraga): there it is certainly his act that caused it. Lines 2-6: the Mishnah's clause on the competent person is quoted; Rav Nachman bar Yitzchak says neither libba nor nibba is a mistake, with a verse for each. Lines 7-9: the Mishnah's clause on the wind; a baraita: he and the wind fanned it, liable if his fanning was enough, otherwise exempt; the Gemara objects from one who winnows with the wind's help (Rashi: liable on Shabbat). Lines 10-17: Abaye (two sides), Rava (ordinary against unusual wind), Rabbi Zeira (only warmed it), Rav Ashi (Shabbat is planned work; in damages this is indirect causation, exempt). No choice is made. Lines 17-21: Mishnah: fire that consumes wood, stones or earth, liable, from the verse. Lines 21-28: Rava asks why four items; thorns and a stack are each needed. Lines 28-32: standing grain teaches in the open; for Rabbi Yehuda, liable for hidden things, it includes all with height; the Rabbis take that from 'or the standing grain'; Rabbi Yehuda uses that 'or' to separate; the Rabbis separate from 'or the field'; for Rabbi Yehuda 'or the field' only follows the style. Lines 32-35: field includes plowed land and scorched stones; field alone would mean only what is in the field. Lines 35-39: Rabbi Shmuel bar Nachmani in the name of Rabbi Yonatan: punishment comes only when there are wicked, and begins with the righteous. Lines 39-42: Rav Yosef on the destroyer. Lines 42-43: Rav Yosef cries; Abaye: a benefit for them (Rashi: so they do not see the coming evil). Lines 43-44: a statement of Rav Yehuda in the name of Rav opens and is cut off; line 44 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Mishnah credited to a baraita)",
+   "quote": "The Gemara then quotes the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "שלח ביד פקח הפקח חייב"
+   },
+   "problem": "The quoted words are the Mishnah of 59b, line 29, not a baraita. Step 2 and the learningBlocker of the same topic call it the Mishnah, so the screen also contradicts itself.",
+   "fix": "The Gemara then quotes the Mishnah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ומאן דתני ניבה לא משתבש"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, mentions the Rambam or a later ruling. The Gemara only supports two versions of a word.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan (continued from 59b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר ר\"נ בר יצחק מאן דתני ליבה לא משתבש"
+   },
+   "problem": "The statement that neither version is mistaken is introduced by the name Rav Nachman bar Yitzchak. Rabbi Yochanan's continued statement ended on line 1.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לא משתבש ומאן דתני ניבה לא משתבש"
+   },
+   "problem": "The topic is about the wording of the Mishnah and states no halachic ruling. The page does not say that the halacha follows anything here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for liable)",
+   "quote": "Yet one who winnows is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דחייב משום מלאכה בשבת"
+   },
+   "problem": "Rashi says that one who winnows with the help of the wind is liable for work on Shabbat. The reversed word also removes the question, which rests on the contrast between liable and exempt.",
+   "fix": "Yet one who winnows is liable, Rashi explains, for work on Shabbat even though the wind helps him."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "From three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "שליבה מצד אחד ולבתו הרוח מצד אחר"
+   },
+   "problem": "Abaye describes two sides: the person fans from one side and the wind from the other.",
+   "fix": "From two sides"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר רבא למה לי דכתב רחמנא קוצים גדיש קמה"
+   },
+   "problem": "Rava, not Rabbi Yehuda, asks why the verse lists thorns, a stack, standing grain and a field, and answers that they are needed. The page summary correctly names Rava.",
+   "fix": "Rava in each of these places"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].argumentFlow[9].label",
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ולר' יהודה דמחייב אנזקי טמון באש"
+   },
+   "problem": "The one who holds a person liable for hidden things damaged by fire, and who differs from the Rabbis over \"or the standing grain\" and \"or the field\", is Rabbi Yehuda (lines 29 to 32), not Rava. The source link notes and the glossary say Rabbi Yehuda.",
+   "fix": "Rabbi Yehuda in each of these places"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "who is exempt for work on Shabbat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דחייב משום מלאכה בשבת"
+   },
+   "problem": "Rashi says that the winnower is liable (dechayav), the opposite of exempt.",
+   "fix": "who is liable for work on Shabbat even though the wind"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi line, P7",
+   "quote": "\"Fire is often found near them\" - there are no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מסייעתו כשהוא מגביה התבואה ברחת"
+   },
+   "problem": "This is the English of Rashi line 17 (thorns), not of this line, which finishes the winnowing comment and opens \"from the other side\".",
+   "fix": "helps him when he lifts the grain with the shovel that they call \"pelie\" [in Old French]. \"From the other side\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi line, P7",
+   "quote": "helps him when he lifts the grain with the shovel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "דשכיח אש גבייהו"
+   },
+   "problem": "This is the English of Rashi line 3 (winnowing). Line 17 opens the comment on fire being common near thorns.",
+   "fix": "Gemara. \"Fire is often found near them\" - there are no"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped, P7",
+   "quote": "so that they will see",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "שלא יראו ברעה העתידה לבא"
+   },
+   "problem": "Rashi says the benefit is that the righteous will not see the coming evil. The English drops the \"not\" and says the opposite.",
+   "fix": "for punishment. \"It is a benefit\" - so that they will not see"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 522,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Verse numbers in the shown English and the Shabbat 67a reference in Rashi were checked from memory only, since no outside source was allowed"
+ ]
+}

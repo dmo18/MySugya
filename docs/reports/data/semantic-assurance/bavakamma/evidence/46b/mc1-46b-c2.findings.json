@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-46b-c2",
+ "daf": "46b",
+ "pageReading": "L1-3: Gemara continues: if the seller has nothing to repay from, let the buyer take the ox for the money; answer: the case is where he can repay. L4-9: Rav: mistaken sale, majority buy for plowing; Shmuel: can say sold for slaughter; majority is followed in prohibitions, not money, where the burden is on the claimant. L10-14: baraita: ox gored a cow, fetus at side: Sumakhos half for cow, quarter for calf; Sages: burden on the claimant. L14-17: R. Shmuel bar Nachmani derives the burden rule from Ex 24:14. L17-23: Rav Ashi: common sense; verse is for Rav Nachman in the name of Rabba bar Avuh: attend to claimant first. L23-25: Nehardeans: sometimes defendant first, when his assets are losing value. L25-27: Mishnah's cow that gored an ox: how half and quarter? L27-28: Abaye: one in four, one in eight. L28-34: if one owner, he can claim half; so two owners; case where claimed calf owner first; others: even cow owner first can put him off. L34-36: Rava: Mishnah says half and quarter; one owner: if the cow is present, half from the cow. L37: catchword, continues next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "That the cow is of one person and the calf is of another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "בעל דברים. תובע"
+   },
+   "problem": "The English belongs to another Rashi line (26). This line reads: 'one who has a cause' means a claimant; the court attends first only to the claimant, for example Reuven.",
+   "fix": "\"One who has a cause\" - a claimant. \"That they attend first only to the claimant\" - for example, Reuven"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"One who has a cause\" - a claimant.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "דפרה דחד וולד דחד"
+   },
+   "problem": "The English belongs to Rashi line 1. This line is about the cow being of one person and the calf of another.",
+   "fix": "\"The cow and the calf\", etc. - \"That the cow is of one person and the calf is of another\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "to pay, what is it doing here?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "דקא זילי נכסיה"
+   },
+   "problem": "The English belongs to Rashi line 17. This line reads: 'and the pledge. Where his property is losing value - for there are'.",
+   "fix": "and the pledge. \"Where his property is losing its value\" - for there are"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and the pledge. \"Where his property is losing its value\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לשלומי מאי עבידתיה"
+   },
+   "problem": "The English belongs to Rashi line 7. This line reads: 'to pay, what is it doing here? Abaye said: Half'.",
+   "fix": "to pay, what is it doing here? \"Abaye said: Half"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "exempt for if it alone had gored",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "חייב אם הוא לבדו נגח"
+   },
+   "problem": "Rashi says the calf would have been liable (chayav) if it alone had gored; the English says exempt.",
+   "fix": "liable for if it alone had gored, which is one"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "It then gives the three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ושמואל אמר"
+   },
+   "problem": "There are two sides, Rav and Shmuel, and the sentence itself names only two.",
+   "fix": "It then gives the two sides"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אבל בממונא לא אזלינן"
+   },
+   "problem": "Nothing on the amud or in its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah is brought about an ox that gored a cow",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תניא נמי הכי"
+   },
+   "problem": "The passage is introduced by 'it is also taught', so it is a baraita, not a Mishnah.",
+   "fix": "A baraita is brought about an ox that gored a cow"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, the Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "שמואל בר נחמני מניין"
+   },
+   "problem": "The derivation from the verse is said by Rabbi Shmuel bar Nachmani, an amora, not by the Sages of the baraita.",
+   "fix": "Rabbi Shmuel bar Nachmani"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "סברא הוא דכאיב"
+   },
+   "problem": "The amud states no halachic ruling; this bottom line is derived by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "Rava accepts Abaye's reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אמר רבא אטו אחד מארבעה"
+   },
+   "problem": "Rava objects to Abaye's reading and rejects it; he does not accept it.",
+   "fix": "Rava rejects Abaye's reading and offers his own."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "לעולם בפרה וולד דחד"
+   },
+   "problem": "Nothing on the amud says this became accepted practice; the discussion is cut off.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Exodus 24:14 context was checked from memory only, no outside lookup",
+  "Hebrew letters were not compared with a printed scan"
+ ]
+}

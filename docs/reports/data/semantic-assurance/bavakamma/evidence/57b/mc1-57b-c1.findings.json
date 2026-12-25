@@ -1,0 +1,295 @@
+{
+ "reviewId": "mc1-57b-c1",
+ "daf": "57b",
+ "pageReading": "Lines 1-5: Abaye's objection to Rav Yosef, begun on 57a: a teaching contrasts an unpaid guardian, who pays double, with a paid guardian, who does not; if an armed bandit is a thief, a paid guardian does pay double when he claims one. Lines 5-9: Rav Yosef answers that the unpaid guardian pays double for all his claims, the paid guardian only for the armed bandit claim. Lines 9-15: second objection from a teaching on \"and it is broken or dies\": a paid guardian is exempt for broken and dead yet liable for theft and loss, so a borrower, liable for broken and dead, is surely liable for theft and loss, and this has no refutation. Lines 15-18: if an armed bandit is a thief there is a refutation, the paid guardian's double payment. Lines 18-20: answer, this tanna holds that the principal without an oath is stricter than double with an oath. Lines 20-23: proposed support from a renter who paid for a stolen cow and did not swear; the thief pays double to the renter. Lines 23-29: assumed to follow Rabbi Yehuda (renter like a paid guardian); he could have sworn and been exempt, so he claimed an armed bandit, and double is paid. Lines 29-32: rejected, perhaps it follows Rabbi Meir (renter like an unpaid guardian). Lines 32-34: or it follows the switched version of Rabbah bar Avuh, Rabbi Meir like a paid guardian and Rabbi Yehuda like an unpaid one. Lines 34-36: Rabbi Zeira: he claimed an armed bandit and the bandit was found unarmed. Lines 36-38: it fell into a garden and benefited, it pays for the benefit; Rav: when it was struck. Lines 38-40: the Gemara objects, and if it ate it does not pay even the benefit? Shall we say Rav follows his own words, it should not have eaten? Lines 40-44: rejected, he said that where the animal was hurt, not to exempt one that harms others. Line 44: \"Rather\", cut off; line 45 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three objections",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "איתיביה"
+   },
+   "problem": "Topic 1 has two objections: the one from the unpaid and paid guardian (lines 1-9) and the one introduced by איתיביה on line 9 (lines 9-20). The same topic speaks of \"a second objection\" and \"both objections\".",
+   "fix": "If an armed bandit counts as a thief: two objections"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: an added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "קרנא בלא שבועה עדיפא מכפילא בשבועה"
+   },
+   "problem": "Nothing on the page speaks of a doubt or derives such a rule. The line only compares the principal without an oath with double with an oath.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A paid guardian is obligated for broken and dead",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "שפטר בו שבורה ומתה"
+   },
+   "problem": "The Hebrew says that the paid guardian is exempt for broken and dead. The kal vachomer depends on that exemption, and the step's own source note says \"Exempt for broken and dead\".",
+   "fix": "A paid guardian is exempt for broken and dead"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "follows Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דלמא כר\"מ ס\"ל"
+   },
+   "problem": "The opinion that a renter is like an unpaid guardian is Rabbi Meir's, not Rabbi Zeira's. The page summary names Rabbi Meir correctly.",
+   "fix": "follows Rabbi Meir"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "by Rabbi Zeira's opinion, by Rabbah bar Avuh's switched version, or by Rabbi Meir's case of a bandit found to be unarmed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "רבי זירא אמר הכא במאי עסקינן"
+   },
+   "problem": "The two names are exchanged: the opinion about the renter is Rabbi Meir's, and the case of the unarmed bandit is Rabbi Zeira's.",
+   "fix": "by Rabbi Meir's opinion, by Rabbah bar Avuh's switched version, or by Rabbi Zeira's case of a bandit found to be unarmed"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Zeira says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ר\"מ אומר כשומר שכר"
+   },
+   "problem": "In the switched version it is Rabbi Meir who says that a renter pays like a paid guardian.",
+   "fix": "Rabbi Meir says"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "רבי זירא אמר הכא במאי עסקינן"
+   },
+   "problem": "The explanation that the renter claimed an armed bandit and the bandit was found unarmed is said by Rabbi Zeira, not Rabbi Meir.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that it landed on the produce, and its benefit is that it was not hurt by the ground.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     58
+    ],
+    "quote": "כשחבטה על התבואה שיקעתן בקרקע"
+   },
+   "problem": "The Gemara has only Rav's word בנחבטה. That it hit the produce and was not hurt by the ground is Rashi's explanation.",
+   "fix": "Rashi explains that it landed on the produce, and its benefit is that it was not hurt by the ground."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "לימא רב לטעמיה דאמר רב"
+   },
+   "problem": "The proposal \"Shall we say that Rav follows his own reasoning\" is made by the Gemara about Rav. Rav does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "מי אמר אלא"
+   },
+   "problem": "The lines state no halachic ruling, the exchange is a rejection inside an analysis, and the discussion is cut off at \"Rather\", as the topic's own resolution says. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English belongs to another line",
+   "quote": "With one who claims an armed bandit; therefore,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "הלכך קנסא משום שבועה הוא"
+   },
+   "problem": "The line says that the double payment is a fine because of the oath. The English is that of Rashi line 54, so the reason is lost and an armed bandit claim is put in.",
+   "fix": "63b); therefore it is a fine because of the oath"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; English belongs to another line",
+   "quote": "63b); therefore it is a fine because of the oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "בטוען טענת לסטים מזויין הלכך"
+   },
+   "problem": "The line says \"with one who claims an armed bandit; therefore\". The English is that of Rashi line 29; nothing here speaks of a fine or an oath.",
+   "fix": "With one who claims an armed bandit; therefore,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; reversed meaning",
+   "quote": "he would be liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "כדקטעין הוה מפטר"
+   },
+   "problem": "הוה מפטר means that he would be exempt by swearing. The English says the opposite, and the next line asks in which case he would be exempt.",
+   "fix": "as he claimed, he would be exempt. And what is the case"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; dropped negative",
+   "quote": "a bandit who is armed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "כפל בלסטים שאינו מזויין"
+   },
+   "problem": "The Hebrew says a bandit who is not armed. The English reverses Rabbi Zeira's whole explanation and contradicts Rashi lines 55-56.",
+   "fix": "double payment that it teaches, it says about a bandit who is not armed;"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 364,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Rashi's references to other pages (Bava Metzia 93a, 47b, 63b) and the content of 57a beyond the context lines in the packet."
+ ]
+}

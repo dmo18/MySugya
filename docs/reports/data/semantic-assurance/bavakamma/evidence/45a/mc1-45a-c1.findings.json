@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-45a-c1",
+ "daf": "45a",
+ "pageReading": "Lines 1-2: continuing the baraita from 44b, before the ox's verdict it is sold, consecrated, its meat permitted, and a watchman's return counts. Lines 2-5: after the verdict the first opinion says the opposite of all four. Lines 5-6: Rabbi Yaakov says the return counts even then. Lines 6-9: the Gemara suggests they dispute whether one says yours is before you about things forbidden for benefit. Lines 9-11: Rabbah says all agree that one does, or they should have disputed chametz on Pesach. Lines 11-17: rather, they dispute completing an ox's verdict in its absence; for the Rabbis only in its presence, so the owner can say he would have smuggled it to the marsh. Lines 17-19: Rabbi Yaakov says it is completed in its absence, so they would have completed it anyway. Lines 19-22: the Rabbis' reason is the verse comparing the ox's death to its owner's. Lines 22-23: for Rabbi Yaakov, owners can make claims and an ox cannot. Lines 23-29: Mishnah lemma, then a baraita on four who stand in place of the owner: for tam oxen exempt from kofer, for mu'ad they pay it, and all but the unpaid watchman return the ox's value. Lines 29-31: if guarded all should be exempt; if not, even the unpaid one liable. Lines 32-35: there was a lesser guarding, enough for the unpaid watchman and not for the others. Lines 35-36: whose view is it, if Rabbi Meir; cut off, with a catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     5
+    ],
+    "quote": "משנגמר דינו מכרו אינו מכור"
+   },
+   "problem": "The rulings after the verdict (not sold, not consecrated, forbidden, not returned) are the baraita's first opinion. Rabbi Yaakov speaks only afterwards, on lines 5 to 6, and disagrees with the last of them.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אלא שור בר טענתא הוא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any ruling. The Gemara leaves the dispute undecided, and the topic's own resolution says so.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Gemara for Rashi)",
+   "quote": "The Gemara states the case as one who robbed another of chametz and returned it after Pesach had passed over it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "לגזל חמץ ועבר עליו הפסח והחזירו"
+   },
+   "problem": "The Gemara says only chametz on Pesach. The case of one who robbed another of chametz and returned it after Pesach is Rashi's.",
+   "fix": "Rashi states the case as one who robbed another of chametz and returned it after Pesach had passed over it."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, wrong side of the argument",
+   "quote": "Rabbah, for Rabbi Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "מאי טעמא דרבנן השור יסקל"
+   },
+   "problem": "The verse is the Gemara's answer to what the reason of the Rabbis is. Rabbi Yaakov is the side that has to answer it on line 22.",
+   "fix": "Gemara, for the Rabbis"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If he guarded it, all of them should be liable too.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "אפילו כולהו נמי ליפטרו"
+   },
+   "problem": "The Hebrew says that all of them should be exempt. The same step then says exempt in Rashi's name, so it also contradicts itself.",
+   "fix": "If he guarded it, all of them should be exempt too."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The answer depends on there being three levels of guarding.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דנטריה שמירה פחותה ולא נטריה שמירה מעולה"
+   },
+   "problem": "The page names two levels of guarding, lesser and superior. The first sentence likewise says three possibilities and then lists two.",
+   "fix": "The Gemara's first question sounds as if there are two possibilities, that he guarded it or that he did not. The answer depends on there being two levels of guarding."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The same lesser guarding completes the duty of an unpaid watchman and does not complete the duty of the others.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אמרי כמאן אי כרבי מאיר"
+   },
+   "problem": "The lines give an explanation of the baraita, not a halachic ruling, and the next question is cut off at the foot of the amud. The field must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 opposite of the Hebrew",
+   "quote": "the watchman is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "הוי שומר פטור"
+   },
+   "problem": "Rashi says that the watchman is exempt, since the ox was a good ox when he returned it.",
+   "fix": "from it, he has committed misuse of consecrated property. \"It is returned\" - and even though the court takes it, the watchman is exempt,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 dropped negative",
+   "quote": "Rather, for not having returned it he is made liable by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לא מחייבי ליה רבנן"
+   },
+   "problem": "The word for not is missing. Rashi says that the Rabbis do not make him liable for not having returned it; his liability is for bringing it to the court.",
+   "fix": "Rather, for not having returned it he is not made liable by"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "the owners [are judged] in their presence\" - as it is written, \"until he stands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "באיסורי הנאה הרי שלך לפניך אלא"
+   },
+   "problem": "This English belongs to Rashi line 40. Line 33 says that one says yours is before you about things forbidden for benefit.",
+   "fix": "\"yours is before you\" about things from which benefit is forbidden. Rather,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "\"yours is before you\" about things from which benefit is forbidden. Rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "בעלים בפניהם כדכתיב עד עמדו"
+   },
+   "problem": "This English belongs to Rashi line 33. Line 40 explains that owners are judged in their presence and begins the verse from Numbers 35.",
+   "fix": "the owners [are judged] in their presence\" - as it is written, \"until he stands"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P7",
+   "quote": "for it is from them that we heard it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "לרבנן הוא דשמיעא להו"
+   },
+   "problem": "Literally, it is the Rabbis who hold this. The Hebrew does not say that we heard it from them; the point, that the view is that of the Rabbis, is still right.",
+   "fix": "And that reasoning is that of the Rabbis, for they are the ones who hold it,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 379,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "The printed Hebrew against a scan of the Vilna page.",
+  "Rashi's cross reference to 98b and the Mishnah view of Rabbi Meir, which are not in the packet."
+ ]
+}

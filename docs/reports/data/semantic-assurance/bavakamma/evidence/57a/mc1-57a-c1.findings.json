@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-57a-c1",
+ "daf": "57a",
+ "pageReading": "1-2: the baraita begun by Rav Yosef against Rabbah: returned to a place where the owner will see it, he need not deal with it; stolen or lost, he is responsible. 2-4 Rav Yosef: stolen from the finder's house? 4 Rabbah: no, from where he returned it. 4-5 Rav Yosef: but it says he need not deal with it. 5-11 Rabbah: returned at midday; two cases are taught, morning (owner in and out, sees it) and midday (does not). 11-13 Rav Yosef: 'always liable until he returns it to his property' includes theft from the finder's house, so like a paid guardian. 14-15 Rabbah: I agree about animals, which took to going out and need extra guarding; Rashi: even an unpaid guardian is liable, since it is negligence, while movables are exempt. 16-18 Rabbah to Rav Yosef: hashev gives his house, teshivem gives garden and ruin. 18-22: guarded is the same as his house, so unguarded, so like an unpaid guardian. 22-25 Rav Yosef: guarded, and it teaches that the owner's knowledge is not needed, like Rabbi Elazar. 25-28 Rabbi Elazar: all need the owner's knowledge except returning a lost item, since the Torah gave many returns. 28-33 Abaye to Rav Yosef: Rabbi Chiyya bar Abba in Rabbi Yochanan's name: one who claims a thief took a lost item pays double; if a paid guardian, he owes the principal anyway. 34-35 Rav Yosef: the claim is an armed bandit. 35 Abaye: that is a robber. 36 Rav Yosef: he hides from people, so a thief. 36 an objection opens; 37 is the catchword. The question is open at the end.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ותרתי קתני"
+   },
+   "problem": "The Gemara says the baraita teaches two cases (tartei), morning and midday; the text says three, and its own label and list give two.",
+   "fix": "two cases",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "מודינא לך בבעלי חיים"
+   },
+   "problem": "Rav Yosef raised the objection on line 11; the one who answers him 'I agree with you about animals' is Rabbah.",
+   "fix": "Rabbah",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the finder is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "בעי נטירותא יתירתא"
+   },
+   "problem": "Rabbah agrees that for animals the finder is liable, since they need extra guarding (Rashi 6: the finder is liable). The question says exempt.",
+   "fix": "For which lost property does Rabbah agree with Rav Yosef that the finder is liable, and why?",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "א\"ל מודינא לך בבעלי חיים"
+   },
+   "problem": "The page states no halachic ruling here. Rabbah only concedes a point inside an undecided dispute with Rav Yosef.",
+   "fix": "Leave finalRuling empty.",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "איתיביה רבה לרב יוסף"
+   },
+   "problem": "Rav Yosef and Rabbi Elazar are exchanged through the whole topic. Rabbah objects to Rav Yosef, Rav Yosef answers (line 22), and he relies on Rabbi Elazar, who says all need the owner's knowledge except for a lost item (lines 25-28).",
+   "fix": "Exchange the two names in every listed field: Rabbah objects to Rav Yosef; Rav Yosef answers, in accordance with Rabbi Elazar; the rule is Rabbi Elazar's.",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "כדרבי אלעזר דא\"ר אלעזר הכל צריכין דעת בעלים"
+   },
+   "problem": "The rule that all need the owner's knowledge except for returning a lost item is stated by Rabbi Elazar, not Rav Yosef.",
+   "fix": "Rabbi Elazar",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that \"hashev\" implies a proper return",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "השב. השבה מעלייתא משמע"
+   },
+   "problem": "This explanation, and the one that follows about what is enough for the finder, is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that \"hashev\" implies a proper return, ...",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "גנב הוא איתיביה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a ruling; the amud ends with a fresh objection to Rav Yosef, so the matter is open.",
+   "fix": "Delete the sentence.",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line",
+   "quote": "to the owner's garden. \"All need the knowledge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "הן לצאת בעי נטירותא יתירתא ואפי'"
+   },
+   "problem": "The English belongs to Rashi line 17. This line says the animals are used to going out, need extra guarding, and even if.",
+   "fix": "to going out, they need extra guarding, and even if",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1/P7 English of another line",
+   "quote": "to going out, they need extra guarding, and even if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לגינתן דבעלים: הכל צריכין דעת"
+   },
+   "problem": "The English belongs to Rashi line 11. This line speaks of the owners' garden and opens the comment on 'all need the knowledge'.",
+   "fix": "to the owner's garden. \"All need the knowledge",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "to obligated himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "לפטור עצמו"
+   },
+   "problem": "The Hebrew says the claim of a thief is made to exempt himself; the English says the opposite.",
+   "fix": "to exempt himself",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "a paid guardian is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לא מיחייב שומר שכר עליה אם אמת אתו דהא אניס"
+   },
+   "problem": "Rashi says a paid guardian is not liable if bandits really came, since it was beyond his control. The English drops the 'not'.",
+   "fix": "and as for liability, a paid guardian is not liable",
+   "id": "F12"
+  },
+  {
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-057a-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "S2 or S3, added gloss against Rashi",
+   "quote": "corresponding to that required of a paid bailee",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-057a-l14",
+    "quote": "בָּעֵי נְטִירוּתָא יַתִּירְתָּא"
+   },
+   "problem": "The added gloss sets the extra guarding at a paid guardian's level. Rashi 7-12 says the liability is not because of reward but because theft or loss of animals is negligence, so even an unpaid guardian is liable.",
+   "fix": "they require extra safeguarding, and failing to provide it is negligence, for which even an unpaid bailee is liable.",
+   "doubt": true,
+   "id": "F13"
+  },
+  {
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-057a-l36a].en"
+   ],
+   "severity": "S3",
+   "rule": "S2 or S3, added gloss",
+   "quote": "Although he in fact does steal openly",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-057a-l36a",
+    "quote": "כֵּיוָן דְּמִיטַּמַּר מֵאִינָשֵׁי"
+   },
+   "problem": "Rav Yosef's reason is that the armed bandit hides from people. The added gloss says he in fact steals openly and that using a weapon shows the fear of people, which the Hebrew does not say.",
+   "fix": "since he hides from people, he is a thief (without the added sentence).",
+   "doubt": true,
+   "id": "F14"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 437,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Sources cited but not in the packet (the baraita, Bava Metzia 94b, Bava Kamma 63b, the Rambam)"
+ ]
+}

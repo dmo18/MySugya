@@ -1,0 +1,214 @@
+{
+ "reviewId": "mc1-60b-c2",
+ "daf": "60b",
+ "pageReading": "Lines 1-3: end of Rav's statement: enter and leave 'ki tov', from Exodus 12:22. 3-14: baraita, plague in the city, stay in (three verses); Gemara: applies by day too, and even with terror inside. 14-15: Rava closed windows. 15-21: baraita, famine, leave (Abram; II Kings 7:4), even with possible danger to life. 22-30: baraitot: Angel of Death in middle of road in plague, at sides in peace; not alone into synagogue (unless children learn / ten pray); crying dogs vs playing dogs (if no female). 30-38: Rav Ami and Rav Asi before R. Yitzchak Nappacha; parable of two wives; Exodus 22:5 read as aggada (God pays for fire in Zion) and halacha (his fire is like his arrows). 38-50: David's longing for water; Rava citing Rav Nachman: hidden items in fire (R. Yehuda or Rabbis); Rav Huna: saving oneself with another's property, forbidden but a king may breach; Rabbis / Rabba bar Mari: exchange barley for lentils; robber who repays is wicked but a king may; verses tested per 'to burn' and 'to exchange'. 50-51: 'granted these two, two verses' then catchword 'ela', left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "it brings four verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואומר מחוץ תשכל חרב"
+   },
+   "problem": "The baraita brings three verses (Exodus 12:22, Isaiah 26:20, Deuteronomy 32:25), not four.",
+   "fix": "it brings three verses"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "rejects it from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ת\"ש מחוץ תשכל חרב"
+   },
+   "problem": "The proof is a verse (Deuteronomy 32:25) quoted in the baraita, not a Mishnah.",
+   "fix": "rejects it from the verse"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning; P7",
+   "quote": "he should get up early to leave until it is light",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לא ישכים לצאת"
+   },
+   "problem": "Rashi says he should NOT get up early to leave until it is light; the English drops the negative.",
+   "fix": "and in the morning he should not get up early to leave until it is light."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אל יהלך בצדי דרכים"
+   },
+   "problem": "Nothing on the page says anything about later generations' practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "מפני שמלאך המות מהלך באמצע"
+   },
+   "problem": "The baraita states advice and a reason; no halachic ruling following a conclusion is stated. The bottom line was derived by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; names exchanged",
+   "quote": "Rava in the name of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר רבא אמר ר\"נ"
+   },
+   "problem": "Rava speaks in the name of Rav Nachman, and the dilemma is whether the halacha follows Rabbi Yehuda or the Rabbis. The write-up exchanges Rav Nachman and Rabbi Yehuda (also 'is the halacha like Rav Nachman', 'as Rav Nachman holds').",
+   "fix": "Rava in the name of Rav Nachman; is the halacha like Rabbi Yehuda or like the Rabbis; pay as Rabbi Yehuda holds, or exempt as the Rabbis hold."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "It is permitted to save oneself with another person's property.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אסור להציל עצמו בממון חבירו"
+   },
+   "problem": "The reply says it is forbidden, not permitted.",
+   "fix": "It is forbidden to save oneself with another person's property."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "הואיל ואסור"
+   },
+   "problem": "Rashi says 'since it is forbidden' to save oneself with another's property.",
+   "fix": "\"And he saved it\" - so that they would not burn it, since it is forbidden"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: English of two lines exchanged",
+   "quote": "He had lit it. \"The verse opened with damage by [his property]\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "הוא הבעירה: פתח הכתוב בנזקי"
+   },
+   "problem": "The helper English of Rashi lines 17 and 21 is exchanged: each shows the other's translation.",
+   "fix": "Swap the English of rashi[17] and rashi[21]."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker: the parable is Rabbi Yitzchak Nappacha's own words",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר להם אמשול לכם משל"
+   },
+   "problem": "The parable is spoken by Rabbi Yitzchak Nappacha, but the step is labelled Gemara.",
+   "fix": "Rabbi Yitzchak Nappacha",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "The verse references in the Sefaria English were checked from memory only; no outside text was opened."
+ ]
+}

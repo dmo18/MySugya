@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-46a-c1",
+ "daf": "46a",
+ "pageReading": "Line 1: end of the 45b discussion of Rav's statement: an entirely mu'ad ox has no tam side at all (Rashi: that would make him liable for half damage). Lines 2-4: Rabbi Eliezer's Mishnah view, no safeguarding but a knife; Rabbah: from 'and he does not guard it', it can no longer be guarded. Lines 5-8: Abaye objects from 'and he does not cover it' of the pit, and the Mishnah that one who covered it properly is exempt. Lines 8-12: Abaye instead bases the reason on Rabbi Natan's baraita: no vicious dog or rickety ladder in the house, from 'do not put blood in your house' (Rashi: 'does not guard it' means 'shall not keep it'). Line 13: end of the chapter. Lines 14-18: Mishnah: an ox gored a cow and her fetus is found beside her, unknown whether born before or after the goring: half damage for the cow, a quarter for the offspring; likewise a cow that gored an ox: half from the cow, a quarter from the offspring. Lines 18-20: Rav Yehuda in the name of Shmuel: this is Sumakhos, who divides doubtful money; the Sages say the claimant must bring proof, a great rule. Lines 20-21: why 'great rule'? Even for certain against perhaps. Lines 21-23: or for the sold ox found to be a gorer: Rav says mistaken purchase, Shmuel says the seller can say it was sold for slaughter (Rashi: the majority buy for plowing, but the seller holds the money and the other must prove). Lines 24-26: see what the buyer usually buys: he buys for both; see the price: meat had gone up to the price of plowing oxen. Lines 26-27: 'They say', and the next amud's catchword; the point is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English does not translate this line",
+   "quote": "the seller is holding the money, the other one is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דליחייב חצי נזק"
+   },
+   "problem": "This is the English of Rashi line 15. Rashi line 1 says that in an entirely mu'ad ox no tam side is found that would make him liable for half the damage.",
+   "fix": "\"But in an ox that is entirely mu'ad you do not find a tam side at all\" - that would make him liable for half the damage."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English does not translate this line",
+   "quote": "But in an ox that is entirely mu'ad you do not find a tam side at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ונקיט מוכר דמי הוה ליה אידך"
+   },
+   "problem": "This is the English of Rashi line 1. Rashi line 15 is about the seller holding the money in the sale dispute.",
+   "fix": "the seller is holding the money, the other one is"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English does not translate this line",
+   "quote": "the one who seeks to take from his fellow, and the proof is on him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ולא מת מחמת הנגיחה"
+   },
+   "problem": "This is the English of Rashi line 16. Rashi line 6 says the fetus did not die on account of the goring and opens the next lemma.",
+   "fix": "and it did not die on account of the goring. \"Or whether after the goring\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English does not translate this line",
+   "quote": "and it did not die on account of the goring",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "מוציא מחבירו ועליו הראיה"
+   },
+   "problem": "This is the English of Rashi line 6. Rashi line 16 ends the comment on the sale: the other party is the one taking from his fellow.",
+   "fix": "the one who seeks to take from his fellow, and the proof is on him."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: negative dropped",
+   "quote": "And it is known",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ואין ידוע"
+   },
+   "problem": "The Hebrew says it is NOT known; the English says the opposite.",
+   "fix": "\"And it is not known"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a side that would make the owner exempt for half the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דליחייב חצי נזק"
+   },
+   "problem": "Rashi speaks of a tam side that would make him liable for half the damage, not exempt.",
+   "fix": "a side that would make the owner liable for half the damage."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; also contradicts the summary, the glossary and topic 2 on the same screen",
+   "quote": "an ox that has not gored four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אבל מועד לגמרי לא משכחת ביה צד תמות"
+   },
+   "problem": "A tam is an ox that has not gored three times, as the summary, the glossary entry for tzad tamut and topic 2's background say. The Hebrew here gives no number, so the proof is the contradiction on the same screen and the standard definition.",
+   "fix": "an ox that has not gored three times",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Natan, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+   },
+   "problem": "The step's words, \"Rather, this is Rabbi Eliezer's reason\", are said by Abaye, who cites the baraita. Rabbi Natan does not explain Rabbi Eliezer.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: As Abaye explains it, Rabbi Eliezer's reason is like Rabbi Natan's teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+   },
+   "problem": "The page gives only Abaye's explanation of Rabbi Eliezer's reason. No line says that the halacha follows it, and Rabbi Eliezer's view is one side of a dispute.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "A new chapter opens with a baraita about two cases of doubt",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-046a-l14",
+    "quote": "מַתְנִי׳ שׁוֹר שֶׁנָּגַח אֶת הַפָּרָה"
+   },
+   "problem": "The chapter opens with a Mishnah (the heading is matnitin), not a baraita; the topic's own title and steps also say Mishnah.",
+   "fix": "A new chapter opens with a Mishnah about two cases of doubt"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel says in the name of Rav Yehuda ... Shmuel in the name of Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר רב יהודה אמר שמואל זו דברי סומכוס"
+   },
+   "problem": "The transmission is reversed: Rav Yehuda reports in the name of Shmuel.",
+   "fix": "Rav Yehuda says in the name of Shmuel; speaker: Rav Yehuda in the name of Shmuel"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda says the seller can say ... The dispute between Rav and Rav Yehuda about the sale ... Rashi, explaining Rav Yehuda's side ... Rav and Rav Yehuda disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ושמואל אמר יכול שיאמר לו לשחיטה מכרתיו לך"
+   },
+   "problem": "The one who disagrees with Rav about the sold ox is Shmuel, not Rav Yehuda.",
+   "fix": "Replace Rav Yehuda with Shmuel in the sale dispute in every listed field."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אבל חכמים אומרים זה כלל גדול בדין המוציא מחבירו עליו הראיה"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence about the Rambam."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 352,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Statements outside the packet (for example the 52a citation in the shown English) were checked only from general knowledge, since no outside source was opened."
+ ]
+}

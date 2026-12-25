@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-49a-c2",
+ "daf": "49a",
+ "pageReading": "Lines 1-4: end of the Mishnah: Rabban Shimon ben Gamliel (begun on 48b) says appraise the offspring and give to the husband, or his heirs; a freed maidservant or convert: exempt. Lines 4-14: Gemara infers that meaning the woman would make him pay; challenge to Rav Adda bar Ahavah, answered: exempt even then, wording matches the later clause. Lines 14-18: Rav Pappa: ox that gored a maidservant pays for offspring, like a pregnant donkey. Lines 18-21: how he pays: both offspring and gain. Lines 21-28: Rabbah explains Rabban Shimon ben Gamliel (value higher after birth) with a baraita; Rava (gain is divided) lines 26-28, with a baraita lines 28-30. Lines 30-31: the two statements contradict; first birth versus not. Lines 31-37: Rabbis learn from 'pregnant' that the gain is the husband's; Rabban Shimon ben Gamliel uses it for Rabbi Eliezer ben Yaakov (baraita), Rav Pappa qualifies. Lines 37-41: Rabbah limits the exemption to injury in the convert's lifetime; Rav Chisda objects. Lines 42-46: objection from a baraita, answered as in the Mishnah; a second answer (after death) is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "refutes Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "דאמר רב אדא בר אהבה שוורים שנתכוונו לאשה פטורים"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Adda bar Ahavah exempts oxen that meant to gore a woman (lines 6-10); Rav Pappa rules on the ox that gored a maidservant and gives the donkey reason (lines 14-18).",
+   "fix": "Exchange the names: Rav Adda bar Ahavah for the oxen ruling, the challenge and its answer; Rav Pappa for the maidservant ruling and its reason."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: the Gemara's challenge credited to a sage",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "לימא תיהוי תיובתא"
+   },
+   "problem": "The step is the Gemara's question whether the Mishnah refutes an amora; the sage named in the speaker field is the one being challenged, not the speaker. Separate from the name exchange: this field stays wrong with either name.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "for what is taught in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "מבעי ליה לכדתניא"
+   },
+   "problem": "The Gemara cites Rabbi Eliezer ben Yaakov with כדתניא, a baraita, not a Mishnah.",
+   "fix": "He needs it for what is taught in a baraita."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rav Chisda accepts the idea that she can acquire it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אטו ולדות צררי נינהו וזכיא בהו"
+   },
+   "problem": "Rav Chisda rejects that she can acquire the payment for the offspring.",
+   "fix": "Rav Chisda rejects the idea that she can acquire it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אלא איתיה לבעל זכה ליה רחמנא ליתיה לבעל לא"
+   },
+   "problem": "The amud states no halachic conclusion; it is an undecided dispute between Rabbah and Rav Chisda and ends mid-answer.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "ואיבעית אימא לאחר מיתת הגר ותני"
+   },
+   "problem": "Nothing on the amud speaks of doubts or of any rule about stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (P7)",
+   "quote": "He is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "ואין לה בעל שמת פטור"
+   },
+   "problem": "Rashi says he is exempt (פטור), the opposite of 'obligated'.",
+   "fix": "and she has no husband, for he died. He is exempt, for one who takes hold of the property of a convert who died and has no heirs"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (P7)",
+   "quote": "the woman's damage is included in",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "ונזקה של אשה אינו בכלל"
+   },
+   "problem": "Rashi says the woman's damage is not included in this appraisal.",
+   "fix": "to the husband. And the woman's damage is not included in"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "and her value is less than if she were empty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "נמי לישראלית הנשואה לגר ומת הגר"
+   },
+   "problem": "The English belongs to another line (entry 57); this line says the same applies also to an Israelite woman married to a convert, when the convert died.",
+   "fix": "also to an Israelite woman married to a convert, when the convert died,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "also to an Israelite woman married to a convert, when the convert died",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "ודמיה פחותים משהיתה ריקנית"
+   },
+   "problem": "The English belongs to entry 12; this line says her value is less than when she was empty.",
+   "fix": "and her value is less than when she was empty"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-049a-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss beyond the Hebrew",
+   "quote": "Abraham addressed Eliezer, who was a Canaanite",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-049a-l14",
+    "quote": "שְׁבוּ לָכֶם פֹּה עִם הַחֲמוֹר"
+   },
+   "problem": "The shown English says the verse states that Abraham addressed Eliezer; the quoted verse (Genesis 22:5) addresses his young men and names no Eliezer. Rashi on this page does not say it.",
+   "fix": "the verse states that Abraham said to his young men",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 645,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the passage introduced by kidtanan on lines 32-33 is a Mishnah or a baraita (shown English says baraita)",
+  "Ketubot 65b and Bava Kamma 42a/43a references in Rashi, not on the page"
+ ]
+}

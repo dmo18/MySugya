@@ -1,0 +1,211 @@
+{
+ "reviewId": "mc1-45a-c2",
+ "daf": "45a",
+ "pageReading": "Lines 1-6: a baraita continued from 44b. Before the ox's verdict is completed, sale, consecration, slaughter (meat permitted) and a watchman's return to the owner all take effect; after it none do and the meat is forbidden; Rabbi Yaakov says a return is still valid. 6-9: the Gemara proposes the dispute is whether one says 'yours is before you' of things forbidden for benefit. 9-11: Rabbah says all agree one says it, else they would dispute chametz on Pesach. 11-19: rather the dispute is whether an ox's verdict is completed in its absence; Rabbis: no, so the owner could have smuggled it to the marsh; Rabbi Yaakov: yes, so it would have been completed anyway. 19-22: the Rabbis' reason from 'the ox shall be stoned and also its owner shall be put to death'. 22-23: for Rabbi Yaakov an owner can make claims, an ox cannot. 23-29: Mishnah lemma, then a baraita on four who stand in place of the owner; tam oxen die and no kofer, mu'ad die and kofer; value of the ox returned to the owner except by an unpaid watchman. 29-35: how was it guarded; lesser guarding, not superior, enough only for the unpaid watchman. 35-36: whom does it follow, if Rabbi Meir, who said... (cut off).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אף משנגמר דינו החזירו שומר לבעליו מוחזר"
+   },
+   "problem": "Nothing on the page or in its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "Rashi explains that the watchman is liable even though the court takes it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הוי שומר פטור"
+   },
+   "problem": "Rashi says the watchman is exempt, the opposite of liable.",
+   "fix": "Rashi explains that the watchman is exempt even though the court takes it"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that reverses the sense",
+   "quote": "\"It is consecrated\" - for it is not in the possession",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אינו מוקדש"
+   },
+   "problem": "The Rashi lemma is 'it is not consecrated'; the English drops the 'not'.",
+   "fix": "\"It is not consecrated\" - for it is not in the possession"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "that for a mu'ad [ox], a lesser guarding is not enough for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "באיסורי הנאה הרי שלך לפניך"
+   },
+   "problem": "This printed line says 'about things from which benefit is forbidden, yours is before you, rather'; the English given is that of entry 51.",
+   "fix": "\"yours is before you\" about things from which benefit is forbidden. Rather,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "\"yours is before you\" about things from which benefit is forbidden. Rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "מועד לא סגי ליה בשמירה פחותה"
+   },
+   "problem": "This line says a lesser guarding is not enough for a mu'ad and so they pay kofer; the English is that of entry 33.",
+   "fix": "that for a mu'ad [ox], a lesser guarding is not enough for it; and for this reason too it teaches that they pay kofer."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "Therefore, toward the owner he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "לגבי בעלים פטור"
+   },
+   "problem": "Rashi says that toward the owner he is exempt, not obligated.",
+   "fix": "Therefore, toward the owner he is exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "שומר חנם כלתה לו שמירתו"
+   },
+   "problem": "The distinction that the unpaid watchman's duty is complete is the Gemara's own answer to its question, not part of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמרי כמאן אי כרבי מאיר"
+   },
+   "problem": "The page states no halachic ruling, and the discussion is still open and cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "דנטריה שמירה פחותה ולא נטריה שמירה מעולה"
+   },
+   "problem": "Nothing in these lines or their Rashi speaks of doubt or of any rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "sounds as if there are three possibilities",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אי דנטריה אפילו כולהו נמי ליפטרו"
+   },
+   "problem": "The Gemara's first question offers only two possibilities (he guarded it or he did not), and the sentence itself lists two.",
+   "fix": "The Gemara's first question sounds as if there are only two possibilities, that he guarded it or that he did not."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 208,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Rashi's citations (Bava Kamma 98b) were not looked up outside the packet.",
+  "Vilna line fidelity against a printed scan."
+ ]
+}

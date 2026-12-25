@@ -1,0 +1,227 @@
+{
+ "reviewId": "mc1-56a-c2",
+ "daf": "56a",
+ "pageReading": "Lines 1: end of the answer 'an unstable wall' on the breached fence. 1-5: the Gemara asks what 'bending a fellow's grain before a fire' means; not a common wind (liable in human law too) but an uncommon wind. 5-6: Rav Ashi: it was said about a concealed item, because he made it concealed in a fire. 6-9: false witnesses: not for himself (would pay money) but for his fellow. 9-12: withholding testimony: not two witnesses (obvious from Lev 5:1) but one. 12-24: are there no more? mnemonic; work with purification water/cow; poison before an animal; fire sent with deaf-mute, imbecile, minor; frightening; broken jug and fallen camel (R. Meir liable, Sages exempt in human law, liable in Heaven). 24-26: there are many, but these were needed lest one say not liable even in Heaven. 26-40: the fence, bent grain, (Rav Ashi) covering it, false witnesses (teacher/student), withheld testimony (perhaps he would have sworn falsely). 41-54: Mishnah breach at night/robbers; Rabbah: provided it tunneled; if not tunneled with sound wall why liable, unstable wall is negligence then accident; so the Mishnah is a sound wall even without tunneling, and Rabbah spoke on the later clause: even if it tunneled, all negligence since left in the sun it uses any means; robbers who took it out are liable. Line 54: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "he should be exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ניחייב: ברוח שאינה מצויה"
+   },
+   "problem": "The line's ניחייב completes 'in human law he should be liable'; the English says exempt, the opposite.",
+   "fix": "he should be liable."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "\"Rabbi Meir holds him liable for their damage\" - their dispute is explained",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "טמון איתמר. שכיסה קמת חבירו בסדינין"
+   },
+   "problem": "The English belongs to a different Rashi line; this line is about the concealed item: he covered his fellow's grain with sheets.",
+   "fix": "\"It was stated about a concealed item\" - that he covered his fellow's standing grain with sheets when he saw a fire near it,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "\"It was stated about a concealed item\" - that he covered his fellow's standing grain with sheets when he saw a fire near it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ר\"מ מחייב בהזיקן. פלוגתייהו מיפרשא"
+   },
+   "problem": "The English belongs to a different Rashi line; this line is the lemma about Rabbi Meir holding him liable and says their dispute is explained elsewhere.",
+   "fix": "\"Rabbi Meir holds him liable for their damage\" - their dispute is explained"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (dropped 'not')",
+   "quote": "liable to an oath, and perhaps he would have sworn",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ודלמא לא הוי משתבע"
+   },
+   "problem": "Rashi says perhaps he would NOT have sworn (falsely, and would have paid); the 'not' is dropped, reversing the sense.",
+   "fix": "liable to an oath, and perhaps he would not have sworn"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since the one who lit the fire is liable for what is concealed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ולפטור את המבעיר דפטור על טמון"
+   },
+   "problem": "Rashi says the one who lit the fire is exempt for what is concealed, not liable; that is why covering the grain caused the loss.",
+   "fix": "since the one who lit the fire is exempt for what is concealed."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ואינו מעיד לו במאי עסקינן"
+   },
+   "problem": "The question about withheld testimony is the anonymous Gemara's; Rav Ashi speaks only about the concealed item on lines 5-6.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "במאי עסקינן אילימא בבי תרי פשיטא"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of any rule about treating doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אלא בחד ותו ליכא"
+   },
+   "problem": "The topic states no ruling; it only identifies the circumstances of the cases, and the page gives no halachic conclusion in these words.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one might have said that he is not exempt even in the law of Heaven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "בדיני שמים נמי לא ליחייב"
+   },
+   "problem": "The Gemara's supposition is that he would not be liable even in the law of Heaven; the answer says 'not exempt'.",
+   "fix": "one might have said that he is not liable even in the law of Heaven."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbah's statement appears in three forms.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אמר רבה ואפי' חתרה"
+   },
+   "problem": "The page has two forms of Rabbah's statement ('provided that it tunneled' and 'even if it tunneled'), and the field itself lists only two.",
+   "fix": "Rabbah's statement appears in two forms."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: the wall fell by itself.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "אלא מעצמה נפלה"
+   },
+   "problem": "That the wall fell by itself is Rashi's explanation; the Gemara only asks what the law is if the animal did not tunnel.",
+   "fix": "Rashi explains: the wall fell by itself."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Cross-references outside the page (Sotah 2b, Gittin 53a, Bava Metzia 42a, Bava Kamma 29a) were not verified against their sources."
+ ]
+}

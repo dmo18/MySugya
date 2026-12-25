@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-47b-c1",
+ "daf": "47b",
+ "pageReading": "Lines 1-7: end of the Mishnah on an ox brought in without permission: homeowner's ox gored it or dog bit it, exempt; it gored his ox, or fell in his pit and fouled the water, liable; father or son in the pit, kofer; brought in with permission, courtyard owner liable. Rabbi: in all of them not liable until he accepts to guard. Lines 7-17: Gemara infers that with permission the potter did not accept to guard the animal, which is Rabbi; next clause is the Rabbis; last clause Rabbi again. Lines 17-20: Rabbi Zeira, two teachers; Rava, all the Rabbis, courtyard owner guards the pots even from wind. Lines 20-22: Rav limits the produce case to slipping; if it ate, exempt, since it should not have eaten. Lines 22-28: Rav Sheshet objects from the poison baraita; two answers (same for produce, or afrazta). Lines 28-33: objection from the baraita of the woman grinding wheat; answered as slipping; by them / no by them. Lines 33-36: baraita of the ox that ate wheat and died; Rava: with permission he accepted to guard even if it strangled itself. Lines 36-42: does one who accepts to guard accept only from his own or from the world at large; Rav Yehuda bar Simon's teaching from the school of Karna; courtyard owner or ox owner; a question on the second reading is cut off at the foot, with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Mishnah leaves three opinions side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רבי אומר בכולן אינו חייב עד שיקבל עליו לשמור"
+   },
+   "problem": "The page has two opinions, the first tanna and Rabbi, and the sentence itself lists only two.",
+   "fix": "The Mishnah leaves two opinions side by side"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "In the first cases the homeowner is liable even though it was his own ox that gored or his own dog that bit.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שנשכו כלבו של בעל הבית פטור"
+   },
+   "problem": "The Mishnah says that the homeowner is exempt when his ox gored or his dog bit the ox brought in without permission.",
+   "fix": "In the first cases the homeowner is exempt even though it was his own ox that gored or his own dog that bit."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "רבא אמר כולה רבנן היא"
+   },
+   "problem": "Nothing in the Gemara or Rashi here says what later practice was; the page gives two answers and does not decide.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for the questioner",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב לא שנו אלא שהוחלקה בהן"
+   },
+   "problem": "The limitation is stated by Rav by name; no questioner is speaking.",
+   "fix": "Rav"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אמר רב ששת אמינא כי ניים ושכיב רב"
+   },
+   "problem": "The one who says that Rav spoke while dozing, cites the poison baraita and infers from it is Rav Sheshet, not Rava. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Rav Sheshet in each of these places"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[11].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רבא ברשות אשלא ברשות קרמית"
+   },
+   "problem": "The answer that separates a case with permission from a case without is Rava's, not Rav Sheshet's.",
+   "fix": "Rava in each of these places"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah about the woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "מיתיבי האשה שנכנסה לטחון חטים"
+   },
+   "problem": "The text about the woman is a baraita raised as an objection and contrasted with our Mishnah (lines 30 to 32), not a Mishnah. Step 7 and the overview call it a baraita.",
+   "fix": "the baraita about the woman"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Does one who accepts to guard accept only guarding from his own, or also guarding from the world at large?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "איבעיא להו היכא דקביל עליה נטירותא מהו"
+   },
+   "problem": "This is an open question, unresolved on this amud; no ruling or conclusion is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "by the wind\" - \"Come in and I will guard it for you\" is what he says to him,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "בנזקי בעל הבית דבסתמא כי יהיב"
+   },
+   "problem": "The English is that of Rashi line 16. This line speaks of damage to the homeowner and of permission given without specification.",
+   "fix": "for damage to the homeowner, since when nothing is specified, when"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "for damage to the homeowner, since when nothing is specified, when",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ברוח. דעול ואנטריה לך קאמר ליה"
+   },
+   "problem": "The English is that of Rashi line 8. This line finishes the lemma about the wind and gives the owner's words of invitation.",
+   "fix": "by the wind\" - \"Come in and I will guard it for you\" is what he says to him,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "[he] rejects",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "קביל עליה קדר נטירותא"
+   },
+   "problem": "Rashi says that the potter accepts the guarding upon himself; the English says the opposite.",
+   "fix": "the homeowner gives him permission to come in, [he] accepts"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "that his ox will gore it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "שלא יגחנו שורו ולא ישכנו כלבו"
+   },
+   "problem": "The negative is dropped: Rashi says that his ox will not gore it.",
+   "fix": "that his ox will not gore it and his dog will not bite it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 547,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The printed Hebrew against a scan of the Vilna page",
+  "Parallel passages and the source of the baraitot outside this packet",
+  "The meaning of Rashi's Old French word anforda beyond its use as a gloss for having diarrhea"
+ ]
+}

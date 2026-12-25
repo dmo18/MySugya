@@ -1,0 +1,113 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "49b",
+ "candidateFingerprint": "679e8b6f7c55f221bacce6115cb6fb4ca393470cc17c69fc7196160c4ef6365d",
+ "layerFingerprints": {
+  "writeup": "3a3480797a2314a26f1f8f55a2813b4c53468e78277cb90b3a16750a6b374dc0",
+  "rashiEn": "9a5d32b00fc5ddff9d0fb094d086e6917ea7dede08a13b5bda11aacf5dc05f11",
+  "rashiLink": "6e84b718d87990005e9851fb7af9b3fc18206b044fc57f94f59a5d8610d203bd",
+  "segmentEn": "03c52ea76a9df0390061aa227f1d6996b8f7c1bf2b075a2d5b574f0aa858692c",
+  "layout": "174c99972d4e400063a49a865e70322e8bd2274720aa9c3f99e65f211ccfbf36",
+  "rashiHe": "79b5291d9c3f7d5f93dab30bbe972b291d4a4bd51e50228fc9d247a3b09f78b7"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-49b-c1",
+   "contextId": "af1c5758aa665f94f",
+   "role": "confirmation",
+   "candidateFingerprint": "679e8b6f7c55f221bacce6115cb6fb4ca393470cc17c69fc7196160c4ef6365d",
+   "reviewerModel": "opus",
+   "agentId": "af1c5758aa665f94f",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F12"
+    ]
+   },
+   "evidence": {
+    "findings": "7e83cf4c9a2faf65650d28412996c33cdce54f5ede95e7e3f5b8463a563e9d69",
+    "handback": "1dc9966ba8a8ce7a2fa76b62678c13e1157553e64468635b1227f32fc5987811",
+    "key": "c72fb2629e03a900d95f868621b86cceda61023ddf24f065d0c5193683fc6a00"
+   }
+  },
+  {
+   "reviewId": "mc1-49b-c2",
+   "contextId": "aebf5108cb8f9329b",
+   "role": "confirmation",
+   "candidateFingerprint": "679e8b6f7c55f221bacce6115cb6fb4ca393470cc17c69fc7196160c4ef6365d",
+   "reviewerModel": "sonnet",
+   "agentId": "aebf5108cb8f9329b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "c0e111bb324bb4be39a48e44c29f7c7418955a5396c9cc6683fe2037eb07f202",
+    "handback": "7fe022ae08c2051b9c93ebbb8fc8e7175263f8c3790ceb508ae1fa40e8d295a7",
+    "key": "07a52c630ff607cdb9b2b101d3b51567109c6e78f91bdd543075515caa87069a"
+   }
+  },
+  {
+   "reviewId": "mc1-49b-l1",
+   "contextId": "a7b0133fa7c75df07",
+   "role": "ledger",
+   "candidateFingerprint": "679e8b6f7c55f221bacce6115cb6fb4ca393470cc17c69fc7196160c4ef6365d",
+   "reviewerModel": "opus",
+   "agentId": "a7b0133fa7c75df07",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "ca0af5d9044028912b77572038cc09162d501371db1ce8777811b993ed1ac833",
+    "handback": "66dcf154defe69837c76e0c322db554c46ee3e8ecdd55e9826cd6a834c786e2f"
+   },
+   "ledgerEntries": 345,
+   "ledgerClaims": 578,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "5033c9ea6a82bec28ddf7dc523c9dfb697956a7b5c429600e95e42586593363b",
+ "independentRulingsSha256": "ed60f3b68a06b6d642cb78c70dbf856b3aec4ea031cde19259f726e5c9c514d4",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerFlaggedFindings": [
+  "mc1-49b-c1 F12"
+ ],
+ "ownerLayerFlags": [
+  "mc1-49b-c1 F12: segments[bavakamma-049b-l11].en: Rashi (entries 29 to 33) explains the second inference differently: from Rabban Shimon ben Gamliel, that she acquired his share, learn for the Rabbis that she acquires all of it, because the Rabbis disagree only about the husband's lifetime and not about acquisition at his death. The gloss gives another reason, about the payment for the offspring. (left as Sefaria has it: the two blind outside checkers split, and Steinsaltz holds the reading shown)"
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with scans of two Vilna copies by a reader and by program, with every flagged spot looked at; this is not a letter by letter proofreading by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "One finding on the shown Sefaria English was first set aside by the lead and then accepted as confirmed after the independent adjudicator upheld it. It is flagged and Sefaria's words stand, because the outside checkers did not both support a change."
+ ]
+}

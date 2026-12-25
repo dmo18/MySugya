@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-47b-c2",
+ "daf": "47b",
+ "pageReading": "L1-7 end of Mishnah: ox brought in without permission; homeowner exempt for his ox or dog harming it; ox owner liable for goring, fouling the pit, kofer; with permission the courtyard owner is liable; Rabbi: not until he accepts to guard. L7-20 Gemara: potter inference; first and last clauses fit Rabbi, middle fits the Rabbis; R. Zeira: tavra; Rava: all the Rabbis, courtyard owner accepts to guard the pots even against wind. L20-36: Rav: only when it slipped, if it ate he is exempt; R. Sheshet objects from the poison baraita (two answers); objection from the woman grinding wheat (answered by slipping; 'by them' exchange); objection from the ox that ate wheat (Rava: with permission he accepted to guard it). L36-41: does accepting cover only his own or the world at large; proof from Rav Yehuda bar Simon; rejected, owner of the ox; question cut off; L42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "It is Rabbi Zeira HaNasi, who says that whenever nothing is specified",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "מני רבי היא"
+   },
+   "problem": "The opinion that without specification one does not accept to guard, and that closes the Mishnah, is Rabbi's (Rabbi Yehuda HaNasi), not Rabbi Zeira's. The topic calls him 'Rabbi Zeira HaNasi' throughout.",
+   "fix": "Replace 'Rabbi Zeira HaNasi' with 'Rabbi Yehuda HaNasi' in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that the one who taught one clause did not teach the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אמר ר' זירא תברא"
+   },
+   "problem": "The answer 'the one who taught this did not teach that' is Rabbi Zeira's. The topic gives it to 'Rabbi Yehuda'.",
+   "fix": "Rabbi Zeira says that the one who taught one clause did not teach the other. Use 'Rabbi Zeira' in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker; only step 1 continues from 47a",
+   "quote": "Mishnah (continued from 47a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רבי אומר בכולן"
+   },
+   "problem": "This step is Rabbi's own dissent, introduced on this amud by 'Rabbi says'. It is labelled as the anonymous Mishnah continued from 47a.",
+   "fix": "Rabbi Yehuda HaNasi (in the Mishnah)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that the owner of the pots did not accept anything upon himself.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לא קביל עליה מידי"
+   },
+   "problem": "Rava's words on the page say only that the courtyard owner accepted to guard the pots. That the potter accepted nothing is Rashi's statement, not the Gemara's.",
+   "fix": "Rashi adds that the owner of the pots did not accept anything upon himself."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three answers to this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ואיבעית אימא סם המות נמי באפרזתא"
+   },
+   "problem": "The objection from the poison baraita gets two answers: the same applies to produce, and, 'if you wish', the poison is afrazta.",
+   "fix": "The Gemara gives two answers to this."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "לא שנו אלא שהוחלקה בהן"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "and then accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמרי לא פטור בעל השור"
+   },
+   "problem": "The Gemara rejects the suggested reading ('No'); it does not accept it. The words are reread as speaking of the owner of the ox.",
+   "fix": "It suggests this reading of the teaching and then rejects it: the words may speak of the owner of the ox."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "היכא דקביל עליה נטירותא מהו"
+   },
+   "problem": "The question is left open on this amud and no line states a ruling; the field also presents a question as a 'conclusion'.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "he is not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בכולן אינו חייב"
+   },
+   "problem": "Rashi quotes Rabbi as saying he is not liable; the English says the opposite.",
+   "fix": "\"in all of them he is not liable\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: helper English of another line",
+   "quote": "of the Rabbis: one master holds that the Rabbis disagree with",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "בנזקי קדירות דבסתמא קביל עליה"
+   },
+   "problem": "The English of Rashi lines 6 and 14 is exchanged: line 6 is about damage to the pots and accepting by default, line 14 about the two tannaim's views of the Rabbis.",
+   "fix": "rashi[6]: 'for damage to the pots, since when nothing is specified he accepts upon himself'; rashi[14]: 'of the Rabbis: one master holds that the Rabbis disagree with'."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation (P7)",
+   "quote": "did accept upon himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לא קביל עליה"
+   },
+   "problem": "The Hebrew says the owner of the pots did NOT accept upon himself; the English drops the 'not'.",
+   "fix": "but the owner of the pots did not accept upon himself"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 567,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Rashi 22 Old French gloss (anforda) checked only for transliteration, not meaning",
+  "Hebrew letters against a printed scan"
+ ]
+}

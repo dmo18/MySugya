@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-46b-c1",
+ "daf": "46b",
+ "pageReading": "Lines 1-3: end of the objection from 46a (if the seller cannot repay, let the buyer keep the ox, as people say take even bran from a debtor) and the answer that the seller can repay. 4-9: Rav follows the majority, who buy for plowing; Shmuel lets the seller say he sold for slaughter, since the majority is followed in prohibitions and not in money. 10-14: baraita, ox that gored a cow with the fetus at her side, Sumakhos half and a quarter, the Sages put the burden of proof on the claimant. 14-17: Rabbi Shmuel bar Nachmani derives the rule from the verse. 17-19: Rav Ashi objects that it is common sense. 19-23: the verse is for Rav Nachman in the name of Rabbah bar Avuh, the claimant is attended to first. 23-25: the Nehardeans say sometimes the defendant is first, when his property is losing value; Rashi gives two explanations. 25-27: the Mishnah's cow that gored an ox, how can half and a quarter be due. 27-28: Abaye, one in four and one in eight. 28-32: this needs two owners, and a claim made from the calf's owner first. 32-34: some say the cow's owner can put him off even if claimed from first. 34-36: Rava objects from the Mishnah's wording and explains it with one owner: if the cow is here, half is paid from the cow. Line 37 is the catchword and the explanation is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shmuel bar Nachmani",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מתקיף לה רב אשי"
+   },
+   "problem": "The objection that no verse is needed is Rav Ashi's, raised against Rabbi Shmuel bar Nachmani.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Baraita, Sumakhos",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמרי נהרדעי פעמים שנזקקין לנתבע תחלה"
+   },
+   "problem": "The statement that the defendant is sometimes attended to first is by the Nehardeans, not by Sumakhos in a baraita.",
+   "fix": "The Nehardeans"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, a general rule not on the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "מניין שאין נזקקין אלא לתובע תחלה"
+   },
+   "problem": "Nothing on the page speaks of treating doubts stringently. The verse teaches only that the claimant is attended to first.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "read in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     23
+    ],
+    "quote": "אליהם יגיש דבריו אליהם"
+   },
+   "problem": "The page gives two readings of the verse, bring proof (line 17) and bring his words (line 23). The field itself lists only two.",
+   "fix": "read in two ways"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for three different rules",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אליהם יגיש ראיה אליהם"
+   },
+   "problem": "The verse is explained for two rules, the burden of proof and attending to the claimant first. The field contradicts itself by listing two.",
+   "fix": "for two different rules"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "Rava accepts Abaye's reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אמר רבא אטו אחד מארבעה בנזק ואחד משמנה בנזק קתני"
+   },
+   "problem": "Rava objects to Abaye's reading: the Mishnah says half and a quarter, not one in four and one in eight.",
+   "fix": "Rava rejects Abaye's reading"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אלא אמר רבא לעולם בפרה וולד דחד"
+   },
+   "problem": "No ruling is stated here, the dispute is undecided and Rava's explanation is cut off at the foot of the amud. The field must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is a tam",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ואמאי הא תם הוא"
+   },
+   "problem": "The Gemara's lines say only that half the damage is what he must pay. It is Rashi who says that this is a tam.",
+   "fix": "Rashi explains that this is a tam"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "pays half the damage; now he pays a quarter, because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "משכונו ימכרם וישלם לו מהן"
+   },
+   "problem": "The English is that of Rashi line 20. This line says he will sell his pledge and pay from the proceeds, and opens the next comment.",
+   "fix": "his pledge, he will sell them and pay him from them. \"Half"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "his pledge, he will sell them and pay him from them. \"Half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "השתא משלם רבעא משום"
+   },
+   "problem": "The English is that of Rashi line 12. This line says the cow pays half the damage and now he pays a quarter.",
+   "fix": "pays half the damage; now he pays a quarter, because"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "he has a partnership, and as it goes on to explain,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לשלומי מאי עבידתיה"
+   },
+   "problem": "The English is that of Rashi line 21. This line ends the question and opens the comment on Abaye.",
+   "fix": "to pay, what is it doing here? \"Abaye said: Half"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "to pay, what is it doing here? \"Abaye said: Half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דאית ליה שותפות וכדמפרש ואזיל"
+   },
+   "problem": "The English is that of Rashi line 17. This line says that he has a partnership, as it goes on to explain.",
+   "fix": "he has a partnership, and as it goes on to explain,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "exempt for if it alone had gored",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "חייב אם הוא לבדו נגח"
+   },
+   "problem": "The Hebrew says liable, not exempt: the calf would have been liable for half the damage had it gored alone.",
+   "fix": "liable for if it alone had gored, which is one"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 125,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The Exodus verse was checked from memory only, since no outside source was allowed",
+  "The writeupFieldsChecked count is approximate; all authored fields were read"
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-59a-c2",
+ "daf": "59a",
+ "pageReading": "L1-10: baraita (continued from 58b): budding grapes, R. Yehoshua views them as ready to pick, Sages before/after; R. Shimon b. Yehuda limits to vine branches and fig shoots, unripe figs/grapes viewed as ready; Abaye: no 'by sixty' stated yet it is meant, so here too. L10-23: Abaye: R. Yosei HaGelili and R. Yishmael agree; baraita on meitav (R. Yishmael injured party's; R. Akiva collect from best); not as Rav Idi bar Avin (burden of proof), rather the best later on. L24-39: difficulty in R. Shimon b. Yehuda, Ravina adds semadar to second clause; differs from R. Yehoshua in weakening of vine; Abaye: R. Shimon b. Yehuda, from rape baraita. L39-42: Abaye: tannaim R. Yosei (midwife) and Ben Azzai (food). L42-47: Rav Pappa and Rav Huna b. R. Yehoshua acted like Rav Nachman by sixty / with patch of land; halakha for Aramean and Persian palms; Eliezer Ze'eira begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[0].label",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[0].answer",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / names (P8)",
+   "quote": "Rav Nachman and Rav Huna, son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "עבוד עובדא כוותיה דר\"נ"
+   },
+   "problem": "Rav Nachman and Rav Pappa are exchanged: the page says Rav Pappa and Rav Huna son of Rav Yehoshua acted like Rav Nachman, and the halakha for the Aramean palm follows Rav Pappa and Rav Huna.",
+   "fix": "Rav Pappa and Rav Huna, son of Rav Yehoshua, acted like Rav Nachman; the Aramean palm follows Rav Pappa and Rav Huna (label: They acted like Rav Nachman)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of argument",
+   "quote": "the Gemara accepts the first",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "במיטב דלקמיה"
+   },
+   "problem": "The first explanation (Rav Idi bar Avin's) is the one the Gemara rejects; it accepts the second, the best that comes later.",
+   "fix": "the Gemara rejects the first and accepts the second."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אמרו לו אינו דומה"
+   },
+   "problem": "The reply 'They said to him' is by the Sages in the baraita answering Rabbi Shimon ben Menasya's view, not by Abaye.",
+   "fix": "The Sages, in the baraita cited by Abaye"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer; disputed point shown as decided",
+   "quote": "The Gemara states that it is what the grapes themselves would have done",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "איכא בינייהו"
+   },
+   "problem": "The Gemara says only that they differ about the weakening of the vine. The explanation about the grapes drawing moisture is Rashi's, and the Gemara does not state that it is deducted.",
+   "fix": "Rashi explains that it is what the grapes would have weakened the vine; Abaye holds that Rabbi Shimon ben Yehuda deducts it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "כחש גופנא ולא מסיימי"
+   },
+   "problem": "The page states no ruling in this topic; the bottom line is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אתתא דידי פקיחא היא"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of a doubt or states any such rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רבי יוסי אומר נכי חיה"
+   },
+   "problem": "The baraita has two opinions, Rabbi Yosei and Ben Azzai.",
+   "fix": "two opinions"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "they come to be stringent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ולהקל באו"
+   },
+   "problem": "The Hebrew says they come to be lenient.",
+   "fix": "and they come to be lenient."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "but it has yet blossomed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ועדיין לא פרח"
+   },
+   "problem": "The negative is lost: the Hebrew says it has not yet blossomed.",
+   "fix": "but it has not yet blossomed"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "said: It certainly is specified. And who is the tanna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דסליק. בימות הקציר"
+   },
+   "problem": "The English belongs to Rashi line 28; this line reads 'that comes up - in the days of the harvest. Budding grapes - after'.",
+   "fix": "that comes up\" - in the days of the harvest. \"Budding grapes\" - right after"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "that comes up\" - in the days of the harvest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "אמר מסיימי ומסיימי"
+   },
+   "problem": "The English belongs to Rashi line 21; this line reads 'said: They are specified and specified, and who is the tanna'.",
+   "fix": "said: It certainly is specified. And who is the tanna"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear referent",
+   "quote": "here too",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ה\"נ בששים"
+   },
+   "problem": "'Here too' is Abaye's application to the baraita about a person who himself damages (begun on 58b); these fields do not say so, and a learner may take it to mean this baraita about the animal.",
+   "fix": "Say that the same is true for the baraita about a person who damages (placing it only).",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi's source in the first chapter cited at Rashi 13 (not on this page)",
+  "Vilna page layout"
+ ]
+}

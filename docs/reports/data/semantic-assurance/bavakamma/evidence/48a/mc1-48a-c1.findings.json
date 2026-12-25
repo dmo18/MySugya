@@ -1,0 +1,263 @@
+{
+ "reviewId": "mc1-48a-c1",
+ "daf": "48a",
+ "pageReading": "Lines 1-4: the amud finishes a question begun earlier: what do permission and no permission change? Answer: with permission it is shen in the injured party's domain (liable), without it is shen in the public domain (exempt).\nLines 4-14: a teaching: he brought his ox in without permission and an ox from elsewhere gored it, exempt; with permission, liable. Suggested: this is the courtyard owner. Rejected: it is the owner of the goring ox. Then what does permission change? It is Rabbi Tarfon, for whom keren in the injured party's courtyard pays full; with permission full, without only half.\nLines 15-29: a woman came to bake, the homeowner's goat ate the dough and died, and Rava held her liable. The Gemara asks from Rav (it should not have eaten): there without permission, here with permission. The Gemara objects from the woman who came to grind; answer: grinding needs no privacy, the owners stay and he guards; baking needs privacy, they withdraw and she guards.\nLines 30-36: Rava: an ox brought in without permission that dug pits: its owner pays for the courtyard, the courtyard owner for the pit's damage, since he should have filled it.\nLines 37-45: Rava: it injured the homeowner or he was injured by it, liable; ravatz, exempt. Rav Pappa: it dropped dung and soiled utensils; dung is a pit, and a pit is not liable for utensils. Fits Shmuel; for Rav, ordinary dung is renounced.\nLines 45-49: Rava: a person who entered without permission is liable for the homeowner's injury, and the homeowner is exempt for his. Rav Pappa: only if he did not know of him; if he knew he is liable, for he may remove but not injure. They follow their reasoning: Rava, or some say Rav Pappa, said (cut off). Line 50 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what difference there is between the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מאי ברשות ומאי שלא ברשות"
+   },
+   "problem": "The Hebrew names two cases, with permission and without permission. There is no third case.",
+   "fix": "The Gemara asks what difference there is between the two."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: With permission, the courtyard counts as the injured party's domain.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "הא מני ר' טרפון היא"
+   },
+   "problem": "No line of this topic rules halacha. The Gemara only explains two teachings, and the goring case is explained as the view of one sage, Rabbi Tarfon.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "הלכך עלה דידה רמיא נטירותא"
+   },
+   "problem": "The page ends the unit with the Gemara's answer about baking. Neither the Gemara nor Rashi here says anything about the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ומאי שנא מהאשה שנכנסה לטחון"
+   },
+   "problem": "The objection from the woman who came to grind is raised by the Gemara against Rava's verdict. Rashi says so: וגמרא דאותביה מהאשה שנכנסה לטחון. Rava is the one being challenged.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa speaks of someone who brought his ox into a homeowner's courtyard without permission.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רבא הכניס שורו לחצר בעל הבית שלא ברשות"
+   },
+   "problem": "Rava and Rav Pappa are exchanged through the whole topic. Both rulings are Rava's (lines 30 and 37, ואמר רבא), and the explanation of \"ravatz\" is Rav Pappa's (line 40, אמר רב פפא מאי רבץ). The page summary has them the right way round.",
+   "fix": "Exchange the names back: Rava states the two rulings (pits; injury and \"ravatz\"), and Rav Pappa explains \"ravatz\" as dropping dung and gives the reason that dung is a pit."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If it \"ravatz\", obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "חייב רבץ פטור"
+   },
+   "problem": "The Hebrew says that for \"ravatz\" he is exempt. The label says the opposite and contradicts the step's own text.",
+   "fix": "If it \"ravatz\", exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that \"injured\" means with his hands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     52
+    ],
+    "quote": "מתכוין בין שאין מתכוין ומיהו בידים הזיקו"
+   },
+   "problem": "This explanation of \"injured\" and \"was injured\" is Rashi's. The Gemara lines give only the ruling.",
+   "fix": "Rashi explains that \"injured\" means with his hands, whether on purpose or not, ..."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "that one is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "וחצר השותפין דפטור בה על השן"
+   },
+   "problem": "דפטור means that one is exempt. In a courtyard of partners one is exempt for shen and regel; Rashi then limits that exemption to one partner toward the other.",
+   "fix": "And [as for] a courtyard of partners, that one is exempt"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "if he dug it, even though he renounces ownership",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "כלומר לאו בשדה אחר דניזק קרינא"
+   },
+   "problem": "The English has nothing to do with this line. It belongs to Rashi line 45, and the two lines' English is exchanged.",
+   "fix": "that is to say, it is not \"another's field\", of the injured party, that we apply"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that is to say, it is not \"another's field\", of the injured party, that we apply",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "דכרייה איהו דמי ואף על גב דמפקר"
+   },
+   "problem": "The English has nothing to do with this line. It belongs to Rashi line 6, and the two lines' English is exchanged.",
+   "fix": "if he dug it, even though he renounces ownership"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "is his, nor like a string that became tied",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "דחפירה לאו דידיה היא"
+   },
+   "problem": "The Hebrew says the digging is not his. Read with line 47, the English says \"the digging is his\", which removes the difference Rashi draws from dung.",
+   "fix": "is not his, nor like a string that became tied"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-048a-l39].en"
+   ],
+   "severity": "S3",
+   "rule": "P10 same-screen agreement",
+   "quote": "the clothes of the homeowner were soiled",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-048a-l39",
+    "quote": "וְנִטְנְפוּ כֵּלָיו שֶׁל בַּעַל הַבַּיִת"
+   },
+   "problem": "The shown English translates כליו as clothes, while the next sentence translates הכלים as utensils and our write-up says utensils. The reason given (a pit is not liable for kelim) rests on both being the same word. Clothes are included in kelim, so the sense is not false.",
+   "fix": "the utensils of the homeowner were soiled",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 589,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a scan of the printed page: only the packet was available.",
+  "Attributions in the shown English to other pages (2a, 2b) could not be looked up."
+ ]
+}

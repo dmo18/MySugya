@@ -1,0 +1,429 @@
+{
+ "reviewId": "mc1-50b-c1",
+ "daf": "50b",
+ "pageReading": "L1-2: end of the statement opened on 50a: 'erekh appayim', not 'erekh af', long-suffering to the righteous and the wicked. L2-10: baraita, do not clear stones from one's domain to the public domain; story of the pious man, the mockery, the need to sell the field, the stumbling and the admission. L11-18: Mishnah, digger liable for pit, ditch, cave, trenches, channels; ten handbreadths is enough to kill; under ten exempt for death, liable for injury. L18-28: Rav, liability for fumes and not impact; Shmuel, fumes and all the more so impact, with the wool sponges; the difference is a height in the public domain; each reads 'and falls'. L28-34: the Gemara asks what 'so too any' includes; Shmuel, a height; Rav, trenches and channels, taught and then explained. L34-47: why each excavation is needed. L47-51: death under ten, for lack of impact? No, lack of fumes; no fumes for death but fumes for damage. L51-53: Rav Nachman declares the ox that fell into a channel treifah and speaks of the kav of flour, so he holds there is an impact under ten. L53-55: Rava objects to Rav Nachman from the Mishnah; open at the foot, with the catchword 'no'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three dispositions, one of good and one of bad",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שני רצונים אחת של טובה ואחת של רעה"
+   },
+   "problem": "Rashi says two dispositions, and the sentence itself then lists only two.",
+   "fix": "two dispositions, one of good and one of bad"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "covering three groups: the righteous and the wicked",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ארך אפים לצדיקים ולרשעים"
+   },
+   "problem": "The Gemara names two groups, the righteous and the wicked, not three.",
+   "fix": "The wording is explained as covering two groups: the righteous and the wicked."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ארך אפים לצדיקים ולרשעים"
+   },
+   "problem": "This topic is an aggadic reading of a verse. No line states a halacha or a ruling, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ומת פטור ואם הוזק בו חייב"
+   },
+   "problem": "Nothing on the page mentions the Rambam or later rulings.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that an ordinary pit is ten handbreadths.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "סתם בור עשרה טפחים"
+   },
+   "problem": "This is Rashi's comment on the Mishnah, not a statement of the Gemara.",
+   "fix": "Rashi explains that an ordinary pit is ten handbreadths."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "חריצין ונעיצין בהדיא קתני להו"
+   },
+   "problem": "The objection is the anonymous Gemara's, raised against the answer it gave on Rav's behalf. Rav does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Why is the digger obligated when an animal dies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ומת פטור"
+   },
+   "problem": "The Mishnah exempts the digger when the animal dies in a pit of less than ten handbreadths. The question says the opposite.",
+   "fix": "Why is the digger exempt when an animal dies in a pit of less than ten handbreadths?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rava's ox",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "טרפיה רב נחמן"
+   },
+   "problem": "The ruling about the ox is Rav Nachman's; Rava is the one who objects. The two names are exchanged throughout this topic.",
+   "fix": "Rav Nachman's ox"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rava declared",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "טרפיה רב נחמן"
+   },
+   "problem": "The page says that Rav Nachman declared the ox treifah and spoke about the kav of flour. The write-up gives this ruling to Rava, against the page summary and the source note.",
+   "fix": "Rav Nachman declared it treifah (in every field listed)."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[5].speaker",
+    "sugyot[5].misconceptions[0].misconception",
+    "sugyot[5].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אמר רב נחמן אי"
+   },
+   "problem": "The page says that Rav Nachman declared the ox treifah and spoke about the kav of flour. These fields give the statement to Rava.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rava apparently holds that there is an impact at less than ten handbreadths",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "אלמא קסבר ר\"נ יש חבטה בפחות מעשרה"
+   },
+   "problem": "The Gemara infers this view about Rav Nachman, not Rava.",
+   "fix": "Rav Nachman apparently holds that there is an impact at less than ten handbreadths."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[6].text",
+    "sugyot[5].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "אלמא קסבר ר\"נ יש חבטה בפחות מעשרה"
+   },
+   "problem": "The inference that there is an impact at less than ten is about Rav Nachman, not Rava.",
+   "fix": "Apparently Rav Nachman holds that there is an impact at less than ten handbreadths."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman, to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "איתיביה רבא לרב נחמן"
+   },
+   "problem": "Rava raises the objection to Rav Nachman, not the other way round.",
+   "fix": "Rava, to Rav Nachman"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman's objection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "איתיביה רבא לרב נחמן"
+   },
+   "problem": "The objection from the Mishnah is Rava's, against Rav Nachman. The same reversal stands in the display text and the aha moment.",
+   "fix": "Rava's objection to Rav Nachman"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "then by Rav Nachman against Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "איתיביה רבא לרב נחמן"
+   },
+   "problem": "Rava raises the line against Rav Nachman.",
+   "fix": "then by Rava against Rav Nachman"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman objects from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "איתיביה רבא לרב נחמן"
+   },
+   "problem": "Rava objects from the Mishnah to Rav Nachman.",
+   "fix": "Rava objects from the Mishnah"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that if it survived a full day and he slaughtered it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "רשות הרבים כל ימיו הוא"
+   },
+   "problem": "This is the English of entry 59. The Hebrew here explains that the public domain is his all his days.",
+   "fix": "that is yours\" - the public domain is, all his days,"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that is yours\" - the public domain is, all his days,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "אם שהתה מעת לעת ושחטה"
+   },
+   "problem": "This is the English of entry 5. The Hebrew here speaks of the animal surviving a full day and then being slaughtered.",
+   "fix": "that if it survived a full day and he slaughtered it,"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "he did understand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "לא היה מכיר טעמו של דבר"
+   },
+   "problem": "Rashi says that he did not understand the reason. The English drops the negative and reverses the comment.",
+   "fix": "his. \"He mocked him\" - he did not understand"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "Rav too holds him exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "מחייב נמי רב דאיכא למימר הבלא"
+   },
+   "problem": "The Hebrew says that Rav too holds him liable, since the fumes can be said to have killed it as well.",
+   "fix": "Rav too holds him liable, for one can say that the fumes"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the verse that begins with the word \"long\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ארך אפים ולא כתיב ארך אף"
+   },
+   "problem": "The quoted words begin with \"long\"; that does not make it the verse's first word. A loose description of the quotation.",
+   "fix": "asks what is meant by the words of the verse that open with \"long\"",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 692,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page",
+  "Rashi's citations of Chullin 42a and 51b against Chullin itself, since only this packet was open"
+ ]
+}

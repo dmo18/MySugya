@@ -1,0 +1,9 @@
+Ledger audit of Bava Kamma 55b, review id mc1-55b-l1. File: /tmp/w/r/mc1-55b-l1/ledger.json
+Entries filled: 307 of 307 in four topics (s01 to s04), plus dafEndState and the 16-category sweep for each topic. s01 to s03 end COMPLETE; s04 ends MID_SENTENCE.
+Claims quoted: 455, each with Hebrew from the Gemara lines or from Rashi. No sweep category was set to found, and no field imports a conclusion from 56a.
+Defects recorded: S1 0, S2 0, S3 1.
+S3: bavakamma-055b-s03 prerequisiteKnowledge[0]. "Rashi calls eating and trampling mu'ad from the outset" rests on Rashi 25-26, which show only under topic s02 (line l18), not under this topic's lines. The claim is true on this amud, and Gemara lines 44-45 in this topic say only that eating and trampling are mu'ad.
+Remark, not recorded as a defect: bavakamma-055b-s03 argumentFlow[s03-step-08].speaker is "Gemara". No new speaker formula stands between Rabbah on line 39 and lines 42-45, so the words could also be read as Rabbah's; the closing "learn from this" fits the Gemara.
+Remark, not recorded as a defect: the definitions "has not gored three times" (glossary and s02 prerequisite) and "a se'ah is a measure of volume" (s01 prerequisite) are plain background that this page uses but does not define.
+Checker result: FAIL, only because of the one recorded S3, which needs a repair or a lead ruling. The checker reported no problem with any quote, line or note.
+Review id: mc1-55b-l1

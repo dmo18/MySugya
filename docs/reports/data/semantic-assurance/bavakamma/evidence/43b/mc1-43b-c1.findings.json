@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-43b-c1",
+ "daf": "43b",
+ "pageReading": "Lines 1-5: Rabbah (continuing from 43a): for a free person kofer is paid on the owner's own admission (witnesses saw the killing, he adds that the ox was mu'ad), so with no witnesses he pays the value. Lines 5-8: for a slave the fine is not paid on his admission, so with no witnesses he does not pay the value. Lines 9-10: Rav Shmuel bar Rav Yitzchak objects from a baraita equating free person and slave for kofer and death; kofer for a slave must mean the value. Lines 10-13: he himself, or Rabbah, answers that it speaks of witnesses: kofer matches the fine with intent, value matches value without intent. Lines 13-14: Rava: then his fire without intent should pay the value. Lines 14-20: two sources for Rava's exemption are tried (Mishnah of goat and slave, baraita on fire and pit) and turned away. Lines 20-25: Rava himself was in doubt; two sides; teiku. Lines 25-29: Rav Dimi in the name of Rabbi Yochanan: \"if a kofer\" includes kofer without intent; Abaye objects from \"if a slave\" and Reish Lakish's exemption; Rav Dimi: you set one man against another. Lines 30-31: Ravin in the name of Rabbi Yochanan: \"if a slave\" includes a slave killed without intent. Lines 31-34: Reish Lakish learns from \"if a kofer\", written in the place of payment, not from \"if a slave\". Lines 34-39: Mishnah lemma; baraita: \"or it gores a son or a daughter\" makes liable for minors as adults; is it not logical, by comparison and then by kal vachomer; cut off, with the catchword on line 39.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbah (continued from 43a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "מתיב רב שמואל בר רב יצחק"
+   },
+   "problem": "The objection from the baraita is raised by Rav Shmuel bar Rav Yitzchak against Rabbah. Rabbah does not object to himself, and this is a new speaker formula, not a continued statement.",
+   "fix": "Rav Shmuel bar Rav Yitzchak, citing a baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In these lines, an owner who admits without witnesses that his ox killed a free person pays the value, but if it killed a slave he does not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "היכא דליכא עדים לא משלם דמים"
+   },
+   "problem": "The lines give Rabbah's distinction inside a give and take. Nothing on the page says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Does one pay the value for a death caused by his fire without intent? The Gemara leaves the question standing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "ולא ידעינן תיקו"
+   },
+   "problem": "The question is left as teiku and there is no conclusion or halacha to follow. The field must be empty for an unresolved topic.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Rava did not bring this up as a refutation but in the form of a question.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     56
+    ],
+    "quote": "דלא משלם ובתיובתא מייתי לה אלא בלשון בעיא אייתי לה"
+   },
+   "problem": "This contrast between a refutation and the form of a question is Rashi's explanation. The Gemara says only that Rava himself was in doubt.",
+   "fix": "Rashi explains that Rava did not bring this up as a refutation but in the form of a question."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three phrases are built the same way.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מדעבד אם עבד לא דריש כופר אם כופר נמי לא דריש"
+   },
+   "problem": "Only two phrases are compared, \"if a kofer\" and \"if a slave\". There is no third.",
+   "fix": "The two phrases are built the same way."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "The owner is liable from thirty shekels.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "שור שהמית את העבד שלא בכוונה פטור משלשים שקלים"
+   },
+   "problem": "Reish Lakish says that the owner is exempt, the opposite of the answer given.",
+   "fix": "The owner is exempt from thirty shekels."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "לחייב על הקטנים כגדולים"
+   },
+   "problem": "The baraita speaks only about liability when minors are killed. Nothing here speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "over the fine, for in both cases he is exempt; therefore, as for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "הכי פירושא דברייתא"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 40; the two translations are exchanged.",
+   "fix": "\"whoever is liable\", etc. - this is the explanation of the baraita:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"whoever is liable\", etc. - this is the explanation of the baraita:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "מבקנס דהכא והכא פטור הלכך לגבי"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 22; the two translations are exchanged.",
+   "fix": "over the fine, for in both cases he is exempt; therefore, as for"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed ruling",
+   "quote": "and liable for the slave,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "ופטור על העבד דהיה לו לברוח"
+   },
+   "problem": "Rashi says that he is exempt for the slave, since the slave should have fled. The English says liable.",
+   "fix": "\"Liable\" - for the goat and for the stack, and exempt for the slave,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negation",
+   "quote": "But he does exempt him on the grounds that he receives the greater penalty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "אבל משום דקם ליה בדרבה מיניה לא פטר ליה"
+   },
+   "problem": "Rashi says that Rava does not exempt him on the ground of the greater penalty, since fire is liable as his property and there is no liability to death here. The English drops the not.",
+   "fix": "But he does not exempt him on the grounds that he receives the greater penalty"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 571,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Whether the Mishnah and baraita cross references in the shown English (61b, 10a) are the right pages: the packet does not contain those pages.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}
