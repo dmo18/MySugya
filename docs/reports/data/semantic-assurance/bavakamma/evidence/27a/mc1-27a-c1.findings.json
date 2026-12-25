@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-27a-c1",
+ "daf": "27a",
+ "pageReading": "Lines 1-2: the end of a baraita begun on 26b: they are exempt; Rabbi Yehuda ben Beteira says that when they struck one after another the last is liable, since he brought the death closer. Lines 2-6: an ox that caught him on its horns is the dispute of Rabbi Yishmael son of Rabbi Yochanan ben Beroka (value of the damager) and the Rabbis (value of the damaged); Rashi: about kofer, a mu'ad ox. Lines 6-10: Rabbah: one who fell from a roof and was joined to a woman is liable for four things and does not acquire his yevama; the four are damage, pain, healing, loss of work, not shame, as a Mishnah requires intent. Lines 11-15: Rabbah: uncommon wind, liable for damage and exempt from four; common wind, liable for four and exempt for shame; if he turned over, liable for shame too. Lines 15-18: baraita on \"and she seized\": intent to damage is enough without intent to shame. Lines 18-20: Rabbah: coal on his heart and he died, exempt; on his garment, liable. Lines 20-25: Rava finds both in Mishnahs (held down or pushed into fire or water; tear my garment, break my jug). Lines 25-28: Rabbah asks about his slave and his ox and resolves: slave like his body (Rashi: exempt), ox like his property (Rashi: liable). Line 29: end of the chapter. Lines 30-32: Mishnah: one who leaves a jug in the public domain; one who trips and breaks it is exempt, and if he is hurt the owner of the barrel is liable. Lines 32-39: Gemara: the wording moves from jug to barrel, and two more Mishnahs also change the word. Lines 39-43: Rav Pappa: they are the same; it matters for buying and selling, in a place where most keep the names apart and some exchange them; you might have said follow the majority. The page ends with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, wrong layer",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דתניא ונתן פדיון נפשו דמי ניזק"
+   },
+   "problem": "The reading \"the value of the one who was damaged\" is the first opinion of the baraita (introduced by \"it was taught\"), not a comment of Rashi.",
+   "fix": "Baraita, first opinion"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "hold the last one exempt?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "זה האחרון חייב מפני שקירב מיתתו"
+   },
+   "problem": "Rabbi Yehuda ben Beteira holds the last one liable. The question says exempt, which also contradicts its own answer.",
+   "fix": "Why does Rabbi Yehuda ben Beteira hold the last one liable?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, a claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "כיון שנתכוין להזיק אע\"פ שלא נתכוין לבייש"
+   },
+   "problem": "The lines end with the baraita. Nothing on the page, in the Gemara or in Rashi, speaks of accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, wrong layer",
+   "quote": "Mishnah, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "ואמר רבה נפל מראש הגג ברוח שאינה מצויה והזיק ובייש חייב על הנזק ופטור בד' דברים ברוח מצויה"
+   },
+   "problem": "The common wind case is the second half of Rabbah's own ruling. No Mishnah is quoted on these lines.",
+   "fix": "Rabbah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A burning coal in five places",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "גחלת על לב עבדו"
+   },
+   "problem": "The page has four cases: heart, garment, slave's heart and ox. The item says five and then lists four.",
+   "fix": "A burning coal in four places"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "this happens in three baraitas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     36
+    ],
+    "quote": "פתח בחבית וסיים בכד ותנן נמי"
+   },
+   "problem": "The three texts are Mishnahs: the one that opens the chapter and two introduced by \"we learned\" (tenan). The topic's other fields also call them Mishnahs.",
+   "fix": "this happens in three Mishnahs"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, and S2 beyond the page",
+   "quote": "The halacha follows this conclusion: Rav Pappa says that a jug and a barrel are the same",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אמר רב פפא היינו כד היינו חבית"
+   },
+   "problem": "The page never says that the halacha follows this. Rav Pappa explains wording, and the topic's own resolution says that the buying and selling discussion is cut off on this amud, so the field must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 dropped negative",
+   "quote": "although he did intend it for the sake of shame",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אע\"פ שלא נתכוין לשם בשת"
+   },
+   "problem": "Rashi says that he did not intend it for the sake of shame. The English says that he did.",
+   "fix": "although he did not intend it for the sake of shame. \"On"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "the heart of his slave, he is exempt, because the slave should have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "אתבעיניה ליה בדינא ויפרע לי"
+   },
+   "problem": "This is the English of Rashi line 27. Line 22 is the garment owner's thought that he will claim payment in court, so the comment now gives no such reason and speaks of a slave.",
+   "fix": "I will claim it from him in court and he will pay me."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 English of another line",
+   "quote": "I will claim it from him in court and he will pay me.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "לב עבדו פטור שהיה לו לעבד"
+   },
+   "problem": "This is the English of Rashi line 22. Line 27 says that for a coal on the heart of his slave he is exempt, because the slave should have removed it.",
+   "fix": "the heart of his slave, he is exempt, because the slave should have"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed term",
+   "quote": "is exempt\" - this is explained in the Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "בעל החבית חייב מפרש בגמ'"
+   },
+   "problem": "The Hebrew says that the owner of the barrel is liable. The English says exempt.",
+   "fix": "is liable\" - this is explained in the Gemara. Gemara: \"Was broken"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15, by analogy",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "בא שור וקבלו בקרניו פלוגתא"
+   },
+   "problem": "The ox case has no new speaker formula and matches the form of Rabbah's ruling at the foot of 26b, and the next ruling opens \"and Rabbah said\", so it reads as his ruling continued. A baraita stands between, so this is not certain from the page.",
+   "fix": "Rabbah (continued from 26b)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 99,
+  "rashiLinesChecked": 48,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Mishnah page references in the shown English (86a, Sanhedrin 76b, 92a, 31b, 115a) and Rashi's Yevamot reference: the packet does not hold those pages.",
+  "Whether the ox case on lines 2-4 is Rabbah's ruling continued: the page does not name its speaker (F12)."
+ ]
+}

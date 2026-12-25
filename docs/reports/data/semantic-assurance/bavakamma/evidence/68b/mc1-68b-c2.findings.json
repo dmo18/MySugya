@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-68b-c2",
+ "daf": "68b",
+ "pageReading": "Lines 1-5: end of Rabbi Elazar's proof (begun 68a) that ordinary theft means the owner despairs, from the fourfold or fivefold payment for selling. Lines 5-8: challenge that he pays even without despair; answered by likening sale to slaughter (the act must take effect). Lines 8-11: perhaps where we heard despair; answered: like slaughter, immediate. Lines 11-13: Rabbi Yochanan objects from kidnapping; inference that he holds liable before despair. Lines 13-18: after despair, Rabbi Yochanan liable, Reish Lakish exempt, with reasons. Lines 18-29: Rabbi Yochanan objects to Reish Lakish from a teaching (stole, consecrated, slaughtered). Lines 29-30: Reish Lakish answers that the owner consecrated it in the thief's hand. Lines 30-36: how can it be consecrated (Rabbi Yochanan's rule); he follows the tzenuin, from the mishna. Lines 36-37: principal returned; answer: he stood in judgment. Lines 37-41: what is the case; if told go give it to him, exempt anyway, per Rava, being a robber. Continues on 69a; line 42 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (the two sages exchanged through the topic)",
+   "quote": "Reish Lakish said: he is liable. Rabbi Yochanan said: he is exempt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "יוחנן אמר חייב וריש לקיש אמר פטור"
+   },
+   "problem": "The two sages are exchanged throughout topic 2. On the page Rabbi Yochanan says liable and Reish Lakish says exempt, Rabbi Yochanan raises the objection to Reish Lakish, and Reish Lakish answers it. This also contradicts the summary, topic 3 and the English shown.",
+   "fix": "Exchange the names back in every field of this topic: Rabbi Yochanan liable and objecting; Reish Lakish exempt and answering."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אמר חייב וריש לקיש אמר פטור"
+   },
+   "problem": "The page reports an undecided dispute and states no halacha; the topic's own resolution says these lines do not decide. The bottom line presents one side as the ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מכלל דסבר רבי יוחנן לפני יאוש חייב"
+   },
+   "problem": "The page only infers Rabbi Yochanan's view. Nothing on it or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Rabbi Elazar holds like Rav Sheshet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "כרב ששת ס\"ל"
+   },
+   "problem": "The inference that Rabbi Elazar holds like Rav Sheshet is Rashi's, not the Gemara's on this amud.",
+   "fix": "Rashi explains that Rabbi Elazar holds like Rav Sheshet."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (not dropped)",
+   "quote": "do learn from it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לא תילף מינה"
+   },
+   "problem": "Rashi says do not learn from it about an ordinary theft; the English says the opposite.",
+   "fix": "do not learn from it. \"The stealing of a person\" -"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "made him exempt even though his act did not take effect.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "חייביה אע\"ג דלא אהנו מעשיו"
+   },
+   "problem": "Rashi says the Torah made the kidnapper liable, not exempt.",
+   "fix": "made him liable even though his act did not take effect."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another line)",
+   "quote": "from this\" - whatever people gathered today",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "סבר לה כצנועין"
+   },
+   "problem": "The English of line 32 is that of line 39; the Hebrew here says: by the owner; he holds like the discreet ones, as we say.",
+   "fix": "by the owner. \"He holds like the discreet ones\" - as we say"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another line)",
+   "quote": "by the owner. \"He holds like the discreet ones\" - as we say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "כל מה שלקטו בני אדם היום"
+   },
+   "problem": "The English of line 39 is that of line 32; the Hebrew here is the lemma \"from this\" and its explanation, whatever people gathered today.",
+   "fix": "from this\" - whatever people gathered today"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he should also not be exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "הקדיש נמי לא ליחייביה"
+   },
+   "problem": "The Gemara says that even without consecrating he should not be liable; the text says he should not be exempt.",
+   "fix": "Even if the animal was not consecrated, he should also not be liable."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading (wrong number)",
+   "quote": "The Gemara's three questions are about three different payments.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "והרי חזרה קרן לבעלים"
+   },
+   "problem": "Only two payments are at issue: the double payment (principal returned) and the fourfold or fivefold payment (what is the case). The other question, whether it is consecrated, is about no payment, and the same field then names only two.",
+   "fix": "The Gemara's two later questions are about two different payments."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker credited",
+   "quote": "Rabbi Yochanan; Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "סלקא דעתך יאוש קונה אמאי משלם"
+   },
+   "problem": "This closing question is the end of one sage's objection (Rabbi Yochanan's on the page); Reish Lakish says none of these words, his reply starting only at the next step. It stays wrong after the names are exchanged back.",
+   "fix": "Rabbi Yochanan, to Reish Lakish"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Printed Vilna letters beyond the packet",
+  "Maaser Sheni and Torah verse texts checked from memory only, not from a source in the packet"
+ ]
+}

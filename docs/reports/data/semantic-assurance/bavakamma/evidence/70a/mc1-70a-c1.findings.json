@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-70a-c1",
+ "daf": "70a",
+ "pageReading": "Line 1: end of Ravina's sentence from 69b (Rabbi Yochanan did not say to follow an unattributed mishna that is an individual's view). Lines 1-6: Nehardeans do not write an orachta for movables; Rav Ashi asks Ameimar why; because of Rabbi Yochanan (neither thief nor owner can consecrate). Lines 6-9: other version, only movables that he denied, since it looks like a lie; if not denied, it is written. Lines 9-12: Nehardeans: an orachta without 'go, litigate, acquire, collect for yourself' has no substance, since the other can say you are not my opponent. Lines 12-15: Abaye: for a half, third or quarter, since he litigates over half he litigates over all. Lines 15-16: Ameimar: if he seized we do not take it from him (Rashi: two explanations). Lines 16-17: Rav Ashi: he made him an agent (Rashi: he disagrees with Ameimar). Lines 18-19: some say a partner; difference is seizing half; halacha: an agent. Lines 20-30: Mishnah: list of cases with fourfold or fivefold payment; Rabbi Shimon exempts in the last two (Rashi: tereifah and non-sacred animal in the courtyard). Lines 30-32: Gemara: shall we say the Mishnah is not like Rabbi Akiva, who said a matter and not half a matter. Lines 32-35: baraita of Rabbi Yosei begins, cut off; line 35 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "איכא דאמרי"
+   },
+   "problem": "The Rambam is nowhere on the page, and the sentence presents the undecided pair of versions as decided. It also contradicts learning.resolution.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The two versions differ in the reason and in the result",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "איכא דאמרי"
+   },
+   "problem": "The Gemara brings two versions and gives no halacha between them. The topic's own resolution says that it does not choose, so there can be no bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר אביי"
+   },
+   "problem": "The statement about a half, a third or a quarter is Abaye's, not Rav Ashi's.",
+   "fix": "Abaye (in the summary: \"Abaye says that if the document gives a half, a third or a quarter\"; in the correction: \"Abaye says that since the other party argues\")."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "רב אשי אמר כיון דכתביה ליה"
+   },
+   "problem": "The argument from \"I accept upon myself\", that he made him an agent, is Rav Ashi's and not Abaye's. The step's own source note says Rav Ashi.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi brings three explanations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ל\"א ואי תפס"
+   },
+   "problem": "Rashi brings two explanations: his first, and one introduced as another explanation. The sentence itself lists only two.",
+   "fix": "Rashi brings two explanations"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 self-contradiction, wrong number",
+   "quote": "A document of authorization with three sentences marked",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "קבילית עלי"
+   },
+   "problem": "The item says three sentences and lists two: \"collect it for yourself\" and \"I accept upon myself\".",
+   "fix": "A document of authorization with two sentences marked"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "גנב ומכר בשבת"
+   },
+   "problem": "These cases are stated by the Mishnah's first, unnamed opinion. Rabbi Shimon speaks only from line 29.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Rabbi Shimon agrees and exempts him in two of them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי שמעון פוטר בשני אלו"
+   },
+   "problem": "Rabbi Shimon disagrees with the first opinion, which makes the thief pay in these cases.",
+   "fix": "Rabbi Shimon disagrees and exempts him in two of them."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Can the baraita's rule about two pairs of witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "לימא מתניתין דלא כרבי"
+   },
+   "problem": "The rule about a second pair of witnesses is the Mishnah's (lines 20 to 22). The baraita is only beginning and has stated no rule on this amud.",
+   "fix": "Can the Mishnah's rule about two pairs of witnesses fit Rabbi Akiva's reading of the word \"matter\"?"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "\"You are my opponent in this case\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לאו בעל דברים דידי את"
+   },
+   "problem": "The Hebrew has a negative: the guardian says that the agent is not his opponent.",
+   "fix": "to the agent, \"You are not my opponent in this case\"."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "doing so on purpose carries only karet. \"And slaughtered or sold, and after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לא מפקינן מיניה כך מצאתי כתוב"
+   },
+   "problem": "This English belongs to Rashi line 30. Line 16 says that we do not take it from him, and that Rashi found this written.",
+   "fix": "we do not take it from him. This is what I found written"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "agrees with this [statement] of Ameimar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "אשי פליג עליה דאמימר"
+   },
+   "problem": "The word means disagrees: Rav Ashi disputes Ameimar.",
+   "fix": "Ashi\" - disagrees with this [statement] of Ameimar. \"Since it is written:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line's English",
+   "quote": "we do not take it from him. This is what I found written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "זדונו אלא כרת"
+   },
+   "problem": "This English belongs to Rashi line 16. Line 30 says that doing so on purpose carries only karet, and opens the next comment.",
+   "fix": "doing so on purpose carries only karet. \"And slaughtered or sold, and after"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-070a-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, bold word not in the Hebrew",
+   "quote": "<b>Torah with father</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-070a-l32",
+    "quote": "רַבִּי יוֹחָנָן בֶּן נוּרִי אֵצֶל אַבָּא"
+   },
+   "problem": "In the second version the Hebrew says only that Rabbi Yochanan ben Nuri went to Abba; \"to learn Torah\" is not repeated, yet \"Torah\" is in bold. The meaning is right.",
+   "fix": "Torah <b>with father</b>",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 451,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Tosefta reference (Bava Batra 2:4) in the shown English of segment l32: not on the page.",
+  "The Hebrew letters against a printed Vilna."
+ ]
+}

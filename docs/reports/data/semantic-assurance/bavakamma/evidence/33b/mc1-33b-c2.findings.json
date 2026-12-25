@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-33b-c2",
+ "daf": "33b",
+ "pageReading": "L1-4 (continuing Rava's question to Rav Nachman from 33a): since the ox is liened to the injured party, is it not in the damager's power? Rav Nachman: not sold. Rava: a baraita says sold. Rav Nachman: he goes back and collects; sold for plowing. L4-5: does this show a court collects movables a borrower sold? No, here it is like an apotiki. L6-8: Rava: creditor collects a slave apotiki sold, not an ox apotiki. L8-10: slave has publicity, so does a goring ox. L10-12: Rav Tachalifa bar Ma'arava teaches before R. Abbahu: sale void, consecration valid. L12-22: who? damager: not sold is R. Akiva, consecrated is R. Yishmael; injured: not sold is R. Yishmael, consecrated R. Akiva. Answer: damager, all agree: lien; consecration by R. Abbahu's decree. L22-35: baraita: tam before judgment acts valid, after void; creditors' collection void (only from body); mu'ad all valid, creditors valid (from best property). L35-42: sale for plowing; consecration R. Abbahu; gift plowing; slaughter? (baraita: live, also slaughtered) Rav Sheizvi: for the slaughter loss. L42-48: Rav Huna b. R. Yehoshua: damaging another's lien exempt; obvious? (mere breath); Rabbah burning documents (mere paper); slaughter is like digging pits. L48-50: baraita creditors clause for tam; damage first fine, debt first why? L51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction / P7",
+   "quote": "for if he does give him money, he takes the ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דאי לא יהיב ליה"
+   },
+   "problem": "Rashi says that if he does not give him money he takes the ox. The English drops the negative and says the opposite.",
+   "fix": "for if he does not give him money, he takes the ox"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "האי נמי כיון דנגח"
+   },
+   "problem": "Nothing on the amud or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / two names exchanged",
+   "quote": "Rabbi Yishmael taught before Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "תני רב תחליפא בר מערבא"
+   },
+   "problem": "Rav Tachalifa bar Ma'arava and Rabbi Yishmael are exchanged throughout the topic. Rav Tachalifa taught the baraita before Rabbi Abbahu; the Sage who says the ox is appraised in court, and against whom 'not sold' is tested, is Rabbi Yishmael.",
+   "fix": "Rav Tachalifa bar Ma'arava taught it before Rabbi Abbahu; put Rabbi Yishmael wherever the text now has Rav Tachalifa bar Ma'arava as the disputant of Rabbi Akiva."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; English of two lines exchanged",
+   "quote": "consecrated\" - and he does not give the Temple treasury even a small thing.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "מכרו מכור. כולה הך ברייתא"
+   },
+   "problem": "The helper English of Rashi 25 and Rashi 29 is exchanged, so each line shows the other's meaning.",
+   "fix": "rashi[25]: \"If he sold it, it is sold\" - this whole baraita is explained. rashi[29]: consecrated\" - and he does not give the Temple treasury even a small thing."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction / P7",
+   "quote": "since there it is possible",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "דהתם ליכא"
+   },
+   "problem": "Rashi says there one cannot say 'for plowing' (ליכא למימר). The English says it is possible.",
+   "fix": "is said in the sense of taking it away from the injured party, since there one cannot"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer; contradicts Rashi 45 on the same screen",
+   "quote": "written in a Mishnah or a Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "במשנה או בברייתא"
+   },
+   "problem": "Rashi says as if written in a Mishnah or a baraita. The baraita is replaced by a second 'Mishnah'.",
+   "fix": "as if it were written in a Mishnah or a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong speaker",
+   "quote": "Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "קמ\"ל דהא הכא"
+   },
+   "problem": "The closing words 'he teaches us, for here it is like one who dug' are the Gemara's explanation of why Rav Huna's statement was needed, not Rav Huna's own words.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "one who damages his fellow's lien is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "המזיק שעבודו של חבירו פטור"
+   },
+   "problem": "Rav Huna son of Rav Yehoshua says that one who damages his fellow's lien is exempt, not liable.",
+   "fix": "Rav Huna son of Rav Yehoshua: one who damages his fellow's lien is exempt."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separates the three cases that the baraita joins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "בין חב עד שלא הזיק בין הזיק עד שלא חב"
+   },
+   "problem": "The baraita joins two cases, debt before damage and damage before debt, not three.",
+   "fix": "The Gemara separates the two cases that the baraita joins"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number; same screen",
+   "quote": "The word \"first\" is used of three things.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "ניזקין קדמו אבל חב עד שלא הזיק ב\"ח קדים"
+   },
+   "problem": "The sentence announces three things and then gives only two: who collected first and whose claim came first.",
+   "fix": "The word \"first\" is used of two things.",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "אבל חב עד שלא הזיק ב\"ח קדים"
+   },
+   "problem": "The topic ends in an open question on this amud, and the field presents that question as a halachic conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-033b-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 typo in shown English",
+   "quote": "or gave it is a gift",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-033b-l22",
+    "quote": "וּנְתָנוֹ בְּמַתָּנָה"
+   },
+   "problem": "The shown English reads 'gave it is a gift' where the Hebrew says gave it as a gift.",
+   "fix": "gave it as a gift, he has done nothing"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The definition of tam as an ox that has not gored three times (sugyot[2].display.whats) is general background that this amud does not state."
+ ]
+}

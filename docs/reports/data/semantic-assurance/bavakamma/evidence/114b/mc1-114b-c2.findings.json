@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-114b-c2",
+ "daf": "114b",
+ "pageReading": "Lines 1-23: we hold that Rabbi's 'a thief is like a robber' means Rabbi Shimon's robber; dilemma, two proofs (customs collectors; consecrations) deflected by armed bandit per R. Shimon; Rav Ashi to Rabba proves it from what Rabbi taught his son (cow and donkey, honor of father). Lines 23-28: 'and so a swarm of bees', even though only a Rabbinic acquisition, only if owners gave up hope. Lines 28-41: woman and minor believed (Shmuel: owners chasing, speaking in passing); Rav Ashi limits it to testimony for a woman; Ravina's question from bees; Rav Yehuda-Shmuel story (R. Chanina's ending) answered as Rabbinic terumah; Rav Dimi story of captive child answered by leniency. Lines 41-45: baraita of R. Yishmael son of R. Yochanan ben Beroka, court conditions (branch, wine, wood), Joshua. Lines 45-47: Mishnah on recognizing vessels and books. Lines 47-56: Gemara: report of theft; Rav Yehuda-Rav rejected; Rav Kahana-Rav tunnel case; books, small, old answered; challenge from Rav's tunnel exemption answered; Rava's qualification cut off at the foot (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is shown below",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לקמן דהא גנב כגזלן"
+   },
+   "problem": "The Gemara line says only that we hold he meant Rabbi Shimon's robber; 'shown below' is Rashi's explanation, not the Gemara's words.",
+   "fix": "Rashi explains that this is shown below"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yochanan, son of Rabbi Yishmael ben Beroka",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "ר' ישמעאל בנו של"
+   },
+   "problem": "The baraita is by Rabbi Yishmael, son of Rabbi Yochanan ben Beroka; the topic reverses the two names throughout (also 'Rabbi Yochanan' in coreMove, resolution and the misconception). The summary has it right.",
+   "fix": "Rabbi Yishmael, son of Rabbi Yochanan ben Beroka (and 'Rabbi Yishmael' wherever 'Rabbi Yochanan' is used in this topic)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אלא לעדות אשה בלבד"
+   },
+   "problem": "The amud says nothing about the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אין מסיח לפי תומו כשר אלא"
+   },
+   "problem": "No line states a ruling that the halacha follows these answers; the Gemara only answers objections to Rav Ashi.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "והאמר רב יהודה אמר שמואל"
+   },
+   "problem": "The story of the man who remembered his childhood is reported by Rav Yehuda in the name of Shmuel, brought by the Gemara as an objection; Rabbi Chanina only adds its ending.",
+   "fix": "Gemara, citing Rav Yehuda in the name of Shmuel"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "took vessels and left is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "ונטל כלים ויצא פטור"
+   },
+   "problem": "Rav says that one who came through a tunnel and left with vessels is exempt, not liable.",
+   "fix": "took vessels and left is exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three cases with a tunnel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "בא במחתרת ונטל"
+   },
+   "problem": "There are two tunnel cases, Rav Kahana's and Rav's other ruling, and the field itself describes only two.",
+   "fix": "There are two cases with a tunnel."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 Rashi English wrong",
+   "quote": "And since, if they were in his hands, he would be exempt, when he sold them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דקני ולא כגזלן דרבנן"
+   },
+   "problem": "This line's English belongs to another Rashi line; the Hebrew says 'who acquires, and not like the robber of the Rabbis who does not acquire; but if not for the honor of their father, no'.",
+   "fix": "who acquires, and not like the robber of the Rabbis, who does not acquire. \"But if not for the honor of their father, no\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 Rashi English wrong",
+   "quote": "who acquires, and not like the robber of the Rabbis, who does not acquire.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "וכיון דאי הוה בידיה פטור"
+   },
+   "problem": "This line's English belongs to another Rashi line; the Hebrew says 'and since, if it were in his hands, he would be exempt, when he sold them'.",
+   "fix": "And since, if they were in his hands, he would be exempt, when he sold them"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 meaning reversed",
+   "quote": "for it is not only a doubt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דספיקא בעלמא היא"
+   },
+   "problem": "Rashi says it is merely a doubt, which is why the Sages were lenient; the English says the opposite.",
+   "fix": "for it is merely a doubt."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 38
+ },
+ "notChecked": [
+  "Text of the Mishnah and earlier pages referred to by Rashi or the shown English (111b, 114a, 115a) beyond the context lines",
+  "Rashi cross references to Chullin 141b and Yevamot 121b"
+ ]
+}

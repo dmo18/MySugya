@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-26a-c4",
+ "daf": "26a",
+ "pageReading": "Lines 1-3: end of the 25b exchange: only half damage was proposed (in the public domain); 'and they shall divide its money' limits half to keren. 3-9: kal vachomer that shen/regel pay only half on the injured party's property, answered by 'he shall pay'. 9-14: kal vachomer that keren be exempt in the public domain, R. Yochanan answers from 'yechetzun'. 14-18: kal vachomer that a person pay kofer, answered 'upon him'. 18-22: that an ox pay four things, answered 'a man to his fellow'. 22-27: dilemma whether regel trampling a child pays kofer, two sides. 27-31: baraita of R. Tarfon on an ox goring in the courtyard, full kofer for tam and mu'ad. 31-35: proof that he learns from R. Yosei HaGelili and kofer of regel. 35-41: Rav Shimi of Neharde'a: from damages of regel; refuted via fire, hidden things, pit, vessels, fire, hidden vessels, person; so from kofer of regel. 41-46: Rav Acha of Difti to Ravina, support, same conclusion. 47-50: Mishnah, a person is always mu'ad. 50-52: Gemara: eye like vessels, damage but not four things. 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Shimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "טרפון כופר שלם בתם"
+   },
+   "problem": "The ruling in the baraita (full kofer for tam and mu'ad) is Rabbi Tarfon's, not Rav Shimi's. Rav Shimi of Neharde'a is the later amora who says the tanna derives it from the damages of regel.",
+   "fix": "Rabbi Tarfon wherever the author of the baraita or its kal vachomer is meant."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Tarfon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "רב שימי מנהרדעא תנא מניזקין"
+   },
+   "problem": "The one who says the tanna learns from the damages of regel is Rav Shimi of Neharde'a, not Rabbi Tarfon (of Nehardea), who is the tanna of the baraita.",
+   "fix": "Rav Shimi of Neharde'a."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shimi of Nehardea",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "רב אחא מדפתי לרבינא"
+   },
+   "problem": "The argument 'it also stands to reason' is said by Rav Acha of Difti to Ravina, not by Rav Shimi of Neharde'a.",
+   "fix": "Rav Acha of Difti (to Ravina)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "fire is obligated for them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "שפטור באש וחייב"
+   },
+   "problem": "Rashi says fire is exempt for hidden things and regel is liable; the text says fire is obligated for them, which destroys the answer.",
+   "fix": "Rashi explains that fire is exempt for them and regel is liable."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "and they did warn him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ולא אתרו ביה"
+   },
+   "problem": "Rashi says they did not warn him, which is why he is not subject to death.",
+   "fix": "for example, when he acted intentionally and they did not warn him, so that he is not"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 wrong line's English",
+   "quote": "from what does he bring it? \"He brings it from the damages of regel\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "לאו משום דסבר"
+   },
+   "problem": "This English belongs to Rashi line 34; line 22 reads 'to walk and to trample. Is it not because he holds'.",
+   "fix": "to walk and to trample. \"Is it not because he holds"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 wrong line's English",
+   "quote": "to walk and to trample. \"Is it not because he holds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "מניזקין דרגל מייתי"
+   },
+   "problem": "This English belongs to Rashi line 22; line 34 reads 'from what does he bring it? He brings it from the damages of regel'.",
+   "fix": "from what does he bring it? \"He brings it from the damages of regel\" -"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "completely liable in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שפטורין ברשות הרבים לגמרי"
+   },
+   "problem": "Shen and regel are completely exempt in the public domain, not liable.",
+   "fix": "which are completely exempt in the public domain, on the property"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three arguments are mirror images",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ויהא שור חייב בארבעה"
+   },
+   "problem": "This topic has two kal vachomer arguments (person for kofer, ox for the four things), not three.",
+   "fix": "The two arguments are mirror images"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "keep the three liabilities apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ולא על אדם"
+   },
+   "problem": "Only two liabilities are at issue, kofer and the four things (finalRuling says two).",
+   "fix": "Two verses keep the two liabilities apart"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ולא שור בעמיתו"
+   },
+   "problem": "The page states no halachic ruling; the field adds one and restates the takeaway as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "as The Gemara states",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "על נזקי שור משלמין כופר"
+   },
+   "problem": "The Gemara says only 'upon him and not upon a person'; the statement that kofer is paid for what an ox does is Rashi's.",
+   "fix": "as Rashi states"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר רבי יוחנן אמר"
+   },
+   "problem": "Nothing on the page or Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "should be liable like keren",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דתחייב כי קרן"
+   },
+   "problem": "The step (and the topic's opening) never says that the half damage proposed is for the public domain, so a learner cannot tell what 'half' refers to.",
+   "fix": "that shen and regel should be liable in the public domain for half damage, like keren",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 461,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The reference in the shown English to a baraita on 10a (outside the packet)",
+  "Letter accuracy of the Hebrew against a printed Vilna page"
+ ]
+}

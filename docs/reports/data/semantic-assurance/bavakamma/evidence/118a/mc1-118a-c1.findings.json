@@ -1,0 +1,304 @@
+{
+ "reviewId": "mc1-118a-c1",
+ "daf": "118a",
+ "pageReading": "My reading: lines 1-2 end the statement of Rav Pappa begun on 117b: a cow lying in the robbed field was swept away, and Rabbi Elazar and the Rabbis each follow their own view. Lines 2-5 Mishnah: one who robbed, borrowed or received a deposit in a settled area may not return it in the wilderness; on condition of going out there he may. Lines 5-9: contradiction from a teaching that a loan is repaid everywhere; Abaye says it speaks of claiming. Lines 10-14: the condition is obvious; it is a talk between depositor and recipient. Lines 14-18 Mishnah: unsure if he returned, liable; unsure if it happened, exempt. Lines 18-23: Rav Huna and Rav Yehuda liable (certain is better); Rav Nachman and Rabbi Yochanan exempt (money stays with its owner). Lines 23-29: attempted proof from the Mishnah and its rejection: no claim was made, and the first case is duty to Heaven. Lines 29-31: Rabbi Chiyya bar Abba in the name of Rabbi Yochanan: liable for duty to Heaven. Lines 32-35 Mishnah: a stolen lamb returned to the flock. Lines 35-37 Rav: knew, must be told; did not know, count exempts; latter clause. Lines 37-39 Shmuel: count exempts in both; whole Mishnah. Lines 39-42 Rabbi Yochanan: knew, count; did not know, no count needed; first clause. Lines 42-44 Rav Chisda: knew, count; did not know, must be told; first clause. Lines 44-45: Rava begins, cut off, with the catchword. The four views are left undecided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; P3",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לטעמיה ורבנן לטעמייהו"
+   },
+   "problem": "The Rambam and a later ruling are nowhere on the page, and the dispute is left undecided. 'This view' does not even name one side.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a conversation between the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "וא\"ל איהו אנא למדבר נמי"
+   },
+   "problem": "The conversation is between two people, the one giving the deposit and the one receiving it. There is no third party.",
+   "fix": "a conversation between the two"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What the three said to each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "וא\"ל איהו אנא למדבר נמי"
+   },
+   "problem": "Only two people speak, the depositor and the one receiving the deposit.",
+   "fix": "What the two said to each other"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan and Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רב הונא ורב יהודה אמרי חייב"
+   },
+   "problem": "The Sages who say liable, because a certain claim is better, are Rav Huna and Rav Yehuda. Rabbi Yochanan is on the other side and says exempt.",
+   "fix": "Rav Huna and Rav Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman and Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ור\"נ ור' יוחנן אמרי פטור"
+   },
+   "problem": "The Sages who say exempt, leaving the money with its owner, are Rav Nachman and Rabbi Yochanan, not Rav Huna.",
+   "fix": "Rav Nachman and Rabbi Yochanan"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "א\"ר חייא בר אבא א\"ר יוחנן"
+   },
+   "problem": "Rabbi Chiyya bar Abba reports in the name of Rabbi Yochanan, not Rav Huna. The apparent contradiction between exempt and liable is therefore Rabbi Yochanan's; Rav Huna says liable in the dispute.",
+   "fix": "Rabbi Yochanan, in each of these fields"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is obligated from paying",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "וקתני סיפא פטור מלשלם"
+   },
+   "problem": "The latter case teaches that he is exempt from paying, the opposite of obligated.",
+   "fix": "he is exempt from paying"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that even one who exempts him in human law agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אפילו מאן דפטר ליה מדיני אדם מודה דחייב"
+   },
+   "problem": "This is Rashi's explanation, not a statement of the Gemara. The topic's own ahaMoment and misconception credit it to Rashi.",
+   "fix": "Rashi explains that even one who exempts him in human law agrees"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ושמואל אמר בין לדעת בין שלא לדעת מנין פוטר"
+   },
+   "problem": "The view that a count exempts in both cases is Shmuel's. Rava speaks only at the foot of the amud.",
+   "fix": "Shmuel"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The four Sages differ over when the owners must be told",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רב חסדא אמר לדעת מנין פוטר"
+   },
+   "problem": "The page gives four undecided views and no halachic ruling. The topic's resolution itself says they are not decided on this amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "their flock was missing anything, and after the return they counted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אי בעית לאהדוריה ניהלך התם"
+   },
+   "problem": "The English belongs to Rashi line 49. This line is about returning the deposit in the wilderness.",
+   "fix": "\"If you want [me] to return it to you, there"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "\"If you want [me] to return it to you, there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "צאנם חסירה כלום ולאחר חזרה מנו"
+   },
+   "problem": "The English belongs to Rashi line 12. This line is about the flock and the count after the return.",
+   "fix": "their flock was missing anything, and after the return they counted"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 opposite of the Hebrew",
+   "quote": "Huna and Rav Yehuda say he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "הונא ורב יהודה אמרי חייב"
+   },
+   "problem": "Rashi quotes Rav Huna and Rav Yehuda as saying liable, not exempt.",
+   "fix": "Huna and Rav Yehuda say he is liable\" - to pay."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 dropped negative",
+   "quote": "the one robbed does know",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ולא גזלן ידע ולא נגזל ידע"
+   },
+   "problem": "Rashi says that neither the robber nor the one robbed knows, which is why there is no certain claim at all. The English says the one robbed does know.",
+   "fix": "know and the one robbed does not know, there is no claim"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 519,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether the teaching quoted on lines 6-7 is a baraita, as the shown English says: the page does not name its source.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

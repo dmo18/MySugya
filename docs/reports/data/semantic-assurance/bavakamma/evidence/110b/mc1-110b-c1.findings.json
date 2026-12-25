@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-110b-c1",
+ "daf": "110b",
+ "pageReading": "Lines 1-6: Rava's question, begun on 110a, ends: for the watch of Yedayah, what is the law? Given to Yedayah in its own watch there is enough, so the case is giving to Yedayah in Yehoyariv's watch. Is it nothing, or does it stand for Yedayah since it was not fit for the other watch from the start? Teiku.\nLines 6-14: Rava asks if priests may divide one robbery of a convert against another: guilt offering or money? He resolves: called a guilt offering. Rav Acha son of Rava teaches it as Rava's direct statement. Rashi: the rule for offerings is from a verse.\nLines 14-40: Rava asks if priests are heirs or recipients of gifts. Difference: stolen chametz after Pesach. Rav Zeira (21-29) says that case is no question even for gifts; the question is ten animals and animal tithe: heirs obligated, buyer or gift recipient exempt. Proof (29-39): baraita of twenty-four gifts, 10 in the Temple, 4 in Jerusalem, 10 in the borders, including robbery of a convert. It calls it a gift, so they are recipients of gifts.\nLines 40-48: Mishnah quoted. Abaye: money atones for half, otherwise it would return to the heirs. Objections: sin offering whose owner died (received law: dies), guilt offering (received law: grazes), yevamah before a man with boils (answer begins, we are witnesses, and is cut off). Line 48 is the catchword.",
+ "findings": [
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "derived from the Mishnah \"for all the sons of Aaron",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מלכל בני אהרן"
+   },
+   "problem": "Rashi derives the rule from a verse of the Torah (לכל בני אהרן תהיה איש כאחיו), not from a Mishnah. He only refers to Kiddushin and Menachot, where the derivation is made.",
+   "fix": "derived from the verse \"for all the sons of Aaron shall it be, each one like his brother\"",
+   "id": "F1"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three sides of Rava's question?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "או דלמא גזל הגר ממונא הוא"
+   },
+   "problem": "The question has two sides: like a guilt offering, or money. The answer beside it also gives only two.",
+   "fix": "What are the two sides of Rava's question?",
+   "id": "F2"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Zeira asks whether priests are heirs or recipients of gifts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "בעי רבא כהנים בגזל הגר יורשין הוו"
+   },
+   "problem": "Rava asks the question of heirs or recipients of gifts. The step's own source note and the page summary also say Rava.",
+   "fix": "Rava asks whether priests are heirs or recipients of gifts; first step speaker: Rava",
+   "id": "F3"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava asks it this way",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     24
+    ],
+    "quote": "רב זעירא בעי הכי"
+   },
+   "problem": "The reformulation, the statement that the chametz is not in question, and the case of ten animals with its two sides are Rav Zeira's, not Rava's. The two names are exchanged throughout the topic.",
+   "fix": "Name Rav Zeira in all these places",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "is obligated from animal tithe",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "פטור ממעשר בהמה"
+   },
+   "problem": "The mishnah says that a buyer or one given a gift is exempt from animal tithe. The step says the opposite and removes the contrast with heirs.",
+   "fix": "is exempt from animal tithe",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ואלו הן עשר במקדש"
+   },
+   "problem": "The list of ten in the Temple is the baraita's own continuation, like the steps before and after it, which are labelled Baraita.",
+   "fix": "Baraita",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "התם אנן סהדי"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling. The amud ends in the middle of the Gemara's answer.",
+   "fix": "Delete the sentence",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": 41,
+    "quote": "אמר אביי ש\"מ כסף מכפר מחצה"
+   },
+   "problem": "Abaye makes an inference. No line says that the halacha follows it, and the topic's own resolution says the discussion is cut off on this amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty",
+   "id": "F8"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text on the line",
+   "quote": "these are the first fruits, Makkot (page",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ירושה זאת נפלה להן והרי היא לפניהן"
+   },
+   "problem": "The English belongs to Rashi line 56. This line explains the words about what they inherit: this inheritance fell to them and here it is before them.",
+   "fix": "\"This is what they inherit\" - this inheritance fell to them, and here it is before them, for if",
+   "id": "F9"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong text on the line",
+   "quote": "this inheritance fell to them, and here it is before them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "תרומת ידך אלו בכורים"
+   },
+   "problem": "The English belongs to Rashi line 4. This line says that the offering of your hand means the first fruits, citing Makkot.",
+   "fix": "\"the offering of your hand\", these are the first fruits, Makkot (page",
+   "id": "F10"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation reversed",
+   "quote": "where it did become known to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "שלא נודע לו שעבר ודאי"
+   },
+   "problem": "Rashi says it did not become known to him that he had definitely transgressed. That is why he brings a guilt offering for a doubt and not a sin offering.",
+   "fix": "where it did not become known to him",
+   "id": "F11"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "And individual",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "וזבחי שלמי צבור"
+   },
+   "problem": "שלמי צבור are communal peace offerings, the lambs of Shavuot, not individual ones.",
+   "fix": "\"And communal peace offerings\"",
+   "id": "F12"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 644,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "References to other tractates and to the Tosefta, in Rashi and in the shown English, could not be looked up; they were compared with the Hebrew on the page only."
+ ]
+}

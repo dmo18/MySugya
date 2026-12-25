@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-97b-c2",
+ "daf": "97b",
+ "pageReading": "L1-5: end of Rav's words (he gives a coin in circulation at that time); Shmuel: he can say go spend it in Meishan; Rav Nachman: reasonable only if the lender has a way to Meishan. L5-9: Rava objects from a teaching (no redeeming onto coins not in circulation: kozviyot, Jerusalem, early kings; so later ones yes). L9-14: Rav Nachman: kingdoms not particular; Gemara asks how Shmuel's coins can be brought if kingdoms are particular: with difficulty, they do not search but if they find they are particular. L14-22: ta shema, not onto coins of here in Babylonia or of Babylonia here; in Babylonia yes; difficulty from first clause; answer: kingdoms particular; what use are Babylonian coins: buy an animal and bring it up. L21-25: it was taught that coins were instituted to circulate in Jerusalem; Rabbi Zeira: Israel strong versus nations strong. L25-28: baraita on the coin of Jerusalem and of Abraham. L29-34: Rava asks Rav Chisda about a coin that was enlarged; he gives the current coin, even like a sieve or a tartiya; objection that produce is cheaper; Rav Ashi: if because of the coin we deduct, continues past the page; L35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda asks Rava about one who lends to another on the coin",
+   "problem": "The two sages are exchanged through the whole topic: Rava asks and Rav Chisda answers. The summary and the shown English say so.",
+   "fix": "Rava asks Rav Chisda; Rav Chisda answers; Rava presses him with the sieve and the tartiya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "בעא מיניה רבא מרב חסדא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted/forbidden)",
+   "quote": "Interest is a gain that the lender receives on a loan, and it is permitted",
+   "problem": "Interest is forbidden; the objection on this page is that giving the larger coin would be interest.",
+   "fix": "Interest is a gain that the lender receives on a loan, and it is forbidden.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "בתוספת ואינה דומה לראשונים והוי רבית"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is measured by this coin",
+   "problem": "The Gemara says only that the produce has become cheaper. The explanation about this coin, the lender's gain and interest is Rashi's.",
+   "fix": "Rashi explains that this is measured by this coin, so the one who receives it gains from the addition, and it is interest.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "לגבי מטבע זו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "problem": "The answer that the kingdoms are particular is the unnamed Gemara's. Rabbi Zeira first speaks on line 22.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "הכא במאי עסקינן כשמלכיות מקפידות זו על זו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Nachman separates three situations",
+   "problem": "Only two situations are separated, kingdoms that are not particular and kingdoms that are, and the sentence itself lists only two.",
+   "fix": "Rav Nachman separates two situations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "כשאין מלכיות מקפידות זו על זו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later ruling, beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מסתברא מילתיה דשמואל"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines state Rav Nachman's view that Shmuel is reasonable; they do not state that the halacha follows it.",
+   "fix": "Empty, or: Rav Nachman: Shmuel's statement is reasonable when the lender has a way to go to Meishan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב נחמן מסתברא מילתיה דשמואל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "they find, they are particular",
+   "problem": "This English belongs to entry 27; the Hebrew says the later coins, which are in circulation in another province.",
+   "fix": "later ones\" - which are in circulation in another province,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "אחרונים. דנפקי במדינה אחרת"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "which are in circulation in another province",
+   "problem": "This English belongs to entry 10; the Hebrew says they find, they are particular, therefore if he has a way.",
+   "fix": "they find, they are particular\". Therefore, if he has a way,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "אשכחי קפדי הלכך אית ליה אורחא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "One may redeem onto coins of here when they",
+   "problem": "The Hebrew says one may NOT redeem.",
+   "fix": "\"One may not redeem onto coins of here when they",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "אין מחללין על מעות של כאן והן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "and it is like the first ones",
+   "problem": "The Hebrew says it is not like the first ones.",
+   "fix": "and it is not like the first ones, and it is interest.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ואינה דומה לראשונים"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-097b-l33].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker supplied that the Hebrew does not name",
+   "quote": "Rava challenged:",
+   "problem": "The Hebrew names no one for this objection; it is presumably Rava continuing, but the name is an addition.",
+   "fix": "The Gemara challenges:",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-097b-l33",
+    "quote": "והא קא זיילין"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "He also brings another version",
+   "problem": "In Rashi's other version the kozviyot are of Keziv and not of ben Koziva; the step omits this, though the glossary states it.",
+   "fix": "Add that in that version kozviyot are coins of Keziv."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Verse or Tosefta reference numbers in the shown English (Tosefta Ma'aser Sheni 1:6 is not on the page)"
+ ]
+}

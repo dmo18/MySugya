@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-12b-c1",
+ "daf": "12b",
+ "pageReading": "Lines 1 to 5: the Gemara, continuing from 12a, says movables need not be piled on the land, so moving movables must differ from movables that do not move; likewise moving land differs from land that does not move. A slave is moving land; there (Shmuel's fields, per Rashi) the block of the earth is one.\nLines 6 to 11: the Mishnah's 'property that has no misuse' implies it is consecrated. Rabbi Yochanan: offerings of lesser sanctity, following Rabbi Yosei HaGelili, who calls them the owners' property, as in a baraita on 'and commits a trespass against the Lord'.\nLines 11 to 17: a mishna says one who betroths with his portion has not betrothed. Answer: Rabbi Yosei HaGelili spoke of living animals and concedes after slaughter, when portions come from the table of the Most High.\nLines 17 to 23: did he say it of living animals? A mishna lets a firstborn be sold, unblemished alive, blemished alive or slaughtered, and used for betrothal; Rav Nachman in the name of Rabbah bar Avuh limits this to the present time, when it is not fit to be sacrificed, but not when the Temple stands.\nLines 23 to 27: Rava objected to Rav Nachman from Rabbi Yosei HaGelili's baraita; Ravina answered that it is a firstborn outside the Land, according to Rabbi Shimon: if they came unblemished they are sacrificed, but not to begin with.\nLines 28 to 29: 'and if it is so' that Rabbi Yosei HaGelili said 'his property' of living animals; cut off, with the catchword. Left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "עבדא מקרקעי דניידי הוא"
+   },
+   "problem": "These lines are analytical: they draw a distinction and state no halachic ruling. The field presents the write-up's own takeaway as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twelve fields in twelve countries",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דניידי הוא התם סדנא דארעא חד הוא"
+   },
+   "problem": "Shmuel's statement, which 'there' on line 5 refers to, speaks of ten fields in ten countries (context, 12a line 40: עשר שדות בעשר מדינות), not twelve.",
+   "fix": "ten fields in ten countries"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah is brought in which Rabbi Yosei HaGelili includes them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "הוא דתניא ומעלה"
+   },
+   "problem": "The source is introduced with דתניא, so it is a baraita, not a Mishnah. Step 5 of the same topic also calls it a baraita.",
+   "fix": "A baraita is brought in which Rabbi Yosei HaGelili includes them"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אפילו רבי יוסי הגלילי מודה"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, mentions the Rambam or a halachic decision like this view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains that one is exempt for damage to it even though it is consecrated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אע\"ג דמקדש קדשי [אני] חייב בנזקין"
+   },
+   "problem": "Rashi says one is liable for damage to it even though it is consecrated. 'Exempt' is the opposite, and it contradicts learning.coreTension of the same topic.",
+   "fix": "Rashi explains that one is liable for damage to it even though it is consecrated"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "P8, S1 wrong name",
+   "quote": "Rabbi Shimon HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "קלים שהן ממונו דברי ר' יוסי הגלילי"
+   },
+   "problem": "The sage is Rabbi Yosei HaGelili on lines 25 and 28. The topic calls him Rabbi Shimon HaGelili throughout.",
+   "fix": "Rabbi Yosei HaGelili, in every listed field"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].display.whats",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "P8, S1 wrong name",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ואליבא דר\"ש דאמר אם באו תמימים יקרבו"
+   },
+   "problem": "The ruling about firstborn animals that came from outside the Land is Rabbi Shimon's (דר\"ש; pointed text רבי שמעון), not Rabbi Yosei's.",
+   "fix": "Rabbi Shimon, in every listed field"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina, citing Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואמר ר\"נ אמר רבה בר אבוה לא שנו אלא בכור"
+   },
+   "problem": "The limitation to the present time is said by Rav Nachman in the name of Rabbah bar Avuh. Ravina speaks only from line 26.",
+   "fix": "Rav Nachman, citing Rabbah bar Avuh"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in the present time alone. \"Ownership of it\" - while it is alive.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "אבל לאחר שחיטה. כי זכו בין כהנים"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi entry 40; the two were exchanged.",
+   "fix": "\"But after slaughter\" - when they acquire, whether the priests"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"But after slaughter\" - when they acquire, whether the priests",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "אלא בזמן הזה: זכייה בגוייהו. מחיים: ואיתיביה גרסי'"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi entry 28; the two were exchanged.",
+   "fix": "in the present time alone. \"Ownership of it\" - while it is alive. \"And he raised an objection to him\" - this is our reading. \"Which are"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negation",
+   "quote": "which does stand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דלא קאי להקרבה"
+   },
+   "problem": "Rashi says the firstborn born outside the Land does not stand to be sacrificed. The English says that it does.",
+   "fix": "which does not stand"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "that one is exempt for damage to them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "דחייבין על נזקן ואוקימנא"
+   },
+   "problem": "The Hebrew says one is liable for damage to them, not exempt.",
+   "fix": "that one is liable for damage to them"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-012b-l11].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss narrower than Rashi",
+   "quote": "In the case of a priest <b>who betroths</b> a woman",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-012b-l11",
+    "quote": "הַמְקַדֵּשׁ בְּחֶלְקוֹ"
+   },
+   "problem": "The Hebrew names no priest. Rashi entries 28 to 30 explain the answer about these portions as covering both priests (breast and thigh) and owners (the rest of the meat), so limiting the case to a priest is narrower than Rashi.",
+   "fix": "In the case of one <b>who betroths</b> a woman",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-012b-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss narrower than Rashi",
+   "quote": "concerning one who steals another’s property and takes a false oath",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-012b-l09",
+    "quote": "לְרַבּוֹת קֳדָשִׁים קַלִּים"
+   },
+   "problem": "Rashi entries 16 to 20 explain the case as an oath over a deposit that the keeper denies, not a theft. The later words of the segment ('denies having in his possession') fit Rashi.",
+   "fix": "concerning one who denies holding another's deposit and takes a false oath",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 251,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Sources cited outside the packet (Kiddushin 26a and 52b, Me'ilah 7b, Bava Metzia 56a, Temurah 21a, Ma'aser Sheni 1:2) were not opened; the page numbers in Rashi's English were only compared with the printed references.",
+  "The printed Hebrew was not compared with a scan of the Vilna page."
+ ]
+}

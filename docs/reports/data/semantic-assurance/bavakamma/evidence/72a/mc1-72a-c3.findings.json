@@ -1,0 +1,313 @@
+{
+ "reviewId": "mc1-72a-c3",
+ "daf": "72a",
+ "pageReading": "Line 1: end of Rav Nachman's words from the previous amud: he had not eaten ox meat (Rashi: had not examined the reason closely). Lines 1-2: he is asked how the first and latter clauses differ. Lines 2-4: he answers that only the first fits 'and slaughters it', all of it in a forbidden way. Lines 4-6: Mishnah lemma; Rav Chavivi of Mechoza tells Rav Ashi that it shows slaughter is only at the end. Lines 6-8: if it ran from beginning to end, the first bit makes it forbidden and the rest is not the owner's. Lines 9-10: Rav Huna son of Rava: liability is for that first bit. Lines 10-11: Rav Ashi rejects this, all of it is required; then it is difficult. Lines 11-13: Rav Gamda in the name of Rava: part of the simanim was cut outside and they were finished inside. Lines 14-16: some teach it about the dispute of Rabbi Shimon in the name of Rabbi Levi the Elder (only at the end) and Rabbi Yochanan (from beginning to end). Lines 16-18: Rav Chavivi asks Rav Ashi whether Rabbi Yochanan holds that non-sacred animals slaughtered in the courtyard are not by Torah law; the sentence is cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "א\"ל רב אשי לא תידחי"
+   },
+   "problem": "The rejection 'do not put it off, we require all of it' is said by Rav Ashi, not Rava. The topic exchanges Rava and Rav Ashi throughout.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person addressed",
+   "quote": "Rav Chavivi of Mechoza, to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "א\"ל רב חביבי מחוזנאה לרב אשי"
+   },
+   "problem": "Rav Chavivi speaks to Rav Ashi, not to Rava. The same mistake stands in display.whats of this topic ('says to Rava').",
+   "fix": "Rav Chavivi of Mechoza, to Rav Ashi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna son of Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "רב הונא בריה דרבא"
+   },
+   "problem": "The sage is Rav Huna son of Rava, not son of Rav Ashi.",
+   "fix": "Rav Huna son of Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "in the name of Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "רב גמדא משמיה דרבא"
+   },
+   "problem": "Rav Gamda speaks in the name of Rava, not of Rav Ashi. The same mistake stands in display.whats of this topic.",
+   "fix": "in the name of Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it becomes permitted for benefit at the completion of the slaughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "הוא דמיתסר בהנאה"
+   },
+   "problem": "Rashi says that the animal becomes forbidden for benefit at the completion of the slaughter, not permitted.",
+   "fix": "it becomes forbidden for benefit at the completion of the slaughter"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "וטבחו כולו בעינן וליכא"
+   },
+   "problem": "Nothing on the page speaks of later practice; the line only says that all of it is required and is missing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "רישא ומאי שנא סיפא"
+   },
+   "problem": "The page compares two clauses, the first and the latter, not three.",
+   "fix": "The two clauses"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רישא קרינא ביה וטבחו כולו באיסורא"
+   },
+   "problem": "The lines explain why two clauses differ; they do not state a halachic ruling or say that the halacha follows anyone. The bottom line should be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "ור' יוחנן אמר ישנה לשחיטה"
+   },
+   "problem": "The view that slaughter runs from beginning to end is stated by Rabbi Yochanan, not by the Gemara.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it is a dispute in tractate Kiddushin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "חולין שנשחטו בעזרה. פלוגתא היא במסכת קדושין"
+   },
+   "problem": "The reference to a dispute in Kiddushin is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that it is a dispute in tractate Kiddushin"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "is only [at the end]\" - it is called slaughter only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שנא סיפא. כיון דרישא אפי' לא עמד בדין"
+   },
+   "problem": "The English belongs to Rashi line 13. This line opens the question about the latter clause.",
+   "fix": "is different in the latter clause\" - since in the first clause, even if he did not stand trial, [the Merciful One said] that five"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "is different in the latter clause\" - since in the first clause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לשחיטה. אין שחיטה נקראת אלא"
+   },
+   "problem": "The English belongs to Rashi line 2. This line says that it is called slaughter only at the end.",
+   "fix": "is only [at the end]\" - it is called slaughter only"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "Slaughter is not only at the end",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "אינה לשחיטה אלא לבסוף"
+   },
+   "problem": "The Hebrew says that slaughter is only at the end; the English says the opposite.",
+   "fix": "is liable. \"Slaughter is only at the end\" -"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "it becomes permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דבגמר טביחה הוא דאיתסרא"
+   },
+   "problem": "איתסרא means that it became forbidden, not permitted.",
+   "fix": "for it is at the completion of the slaughter that it becomes forbidden, and until"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-072a-l01a].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss differs from Rashi",
+   "quote": "I was fasting yesterday and was unable to concentrate properly",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-072a-l01a",
+    "quote": "דְּלָא אֲכַלִי בִּשְׂרָא דְתוֹרָא"
+   },
+   "problem": "The added gloss explains the words as a fast. The Hebrew mentions no fast, and Rashi line 1 explains only that he had not examined the reason closely, as our write-up says.",
+   "fix": "In other words, I did not examine the reason of the matter closely.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 153,
+  "rashiLinesChecked": 22,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Whether the Rabbi Shimon of line 14 is Rabbi Shimon ben Lakish, as the unbolded gloss in the shown English says: the page does not settle it.",
+  "The Hebrew letters against a printed Vilna page.",
+  "The Kiddushin 58a reference in Rashi against that page."
+ ]
+}

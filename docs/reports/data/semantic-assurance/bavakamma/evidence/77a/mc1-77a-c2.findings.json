@@ -1,0 +1,152 @@
+{
+ "reviewId": "mc1-77a-c2",
+ "daf": "77a",
+ "pageReading": "Lines 1-2: the end of a baraita of Rabbi Shimon, begun at the foot of 76b (דתניא רבי שמעון אומר / פרה): the (red, per Rashi) heifer can receive food impurity (מטמא טומאת אוכלין), since it had a time when it was fit. Rashi: fit to be eaten, once slaughtered and the law of food came upon it. Line 3: ואמר, the catchword for 77b. No ruling, question or answer on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rabbi Shimon, in a Mishnah (continued from 76b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "פרה מטמא טומאת אוכלין"
+   },
+   "problem": "The line continues a baraita (76b introduces it with דתניא רבי שמעון אומר), not a Mishnah. Step 3 of the same topic calls it a baraita, so the screen contradicts itself.",
+   "fix": "Rabbi Shimon, in a baraita (continued from 76b)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הואיל והיתה לה שעת הכושר"
+   },
+   "problem": "The reason is part of Rabbi Shimon's baraita in the Gemara text; Rashi does not give it, he only explains what the fitness was for.",
+   "fix": "Rabbi Shimon, in a baraita (continued from 76b)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this means fit to be eaten, once it was slaughtered.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הואיל והיתה לה שעת הכושר"
+   },
+   "problem": "The Gemara says only that there was a time when it was fit; 'to be eaten, once slaughtered' is Rashi's explanation.",
+   "fix": "Rashi explains that this means fit to be eaten, once it was slaughtered."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "פרה מטמא טומאת אוכלין"
+   },
+   "problem": "Nothing on the page or in its Rashi speaks of doubt or of any rule of stringency in doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "פרה מטמא טומאת אוכלין"
+   },
+   "problem": "Neither the page nor its Rashi says anything about the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הואיל והיתה לה שעת הכושר"
+   },
+   "problem": "The lines state Rabbi Shimon's view in a baraita and no ruling that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, same-screen contradiction",
+   "quote": "Rabbi Shimon, in a baraita (continued from 76b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "לה שעת הכושר"
+   },
+   "problem": "The step's content is Rashi's explanation (the text itself says 'Rashi explains'), but the speaker label puts it under Rabbi Shimon; 'fit to be eaten once slaughtered' is not in the baraita.",
+   "fix": "Rashi"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 40,
+  "rashiLinesChecked": 4,
+  "segmentsChecked": 2
+ },
+ "notChecked": [
+  "Outside sources and the printed page scan (not permitted in a blind review)."
+ ]
+}

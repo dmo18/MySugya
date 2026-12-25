@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-72a-c4",
+ "daf": "72a",
+ "pageReading": "Lines 1-4: continuing from 71b, Rav Nachman says he had not eaten ox meat; Rava asks how the first and latter clauses differ; Rav Nachman: in the first clause 'and slaughters it' is all in prohibition, in the latter not. Lines 4-13: lemma of the Mishnah (found tereifa etc.); Rav Chavivi of Mechoza to Rav Ashi infers slaughter is only at the end, else after the first bit the animal is forbidden and not the owner's; Rav Huna son of Rava: liability is for that bit; Rav Ashi: all of 'and slaughters it' is required; difficulty; answer from Rav Gamda in the name of Rava: part of simanim outside, finished inside. Lines 14-18: another version on the dispute, Rabbi Shimon in the name of Rabbi Levi the Elder (only at the end) against Rabbi Yochanan (beginning to end); Rav Chavivi asks Rav Ashi whether Rabbi Yochanan holds chullin slaughtered in the courtyard is not Torah law; cut off at 'for if'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "since our Mishnah teaches that one who slaughters a non-sacred animal in the courtyard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "כיון דרישא אפי' לא עמד בדין"
+   },
+   "problem": "The English does not translate this line; it says what Rashi line 5 says.",
+   "fix": "is different in the latter clause\" - since in the first clause, even if he did not stand trial, [the Merciful One said] that five"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "since in the first clause, even if he did not stand trial",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מדקתני מתניתין השוחט חולין בעזרה"
+   },
+   "problem": "The English does not translate this line; it says what Rashi line 2 says.",
+   "fix": "since our Mishnah teaches that one who slaughters a non-sacred animal in the courtyard"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "חייב: אינה לשחיטה"
+   },
+   "problem": "Rashi says the one who slaughters in the courtyard is liable, not exempt.",
+   "fix": "is liable. \"Slaughter is only at the end\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "is not only [at the end]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אין שחיטה נקראת אלא"
+   },
+   "problem": "With line 12 this reads 'Slaughter is not only at the end', the opposite of Rashi's lemma, that slaughter is only at the end.",
+   "fix": "is only [at the end]\" - it is called slaughter only"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three clauses are told apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "רישא ומאי שנא סיפא"
+   },
+   "problem": "There are two clauses, the first and the latter, not three.",
+   "fix": "The two clauses are told apart by the act of slaughter, and not by the words \"five cattle\"."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's case",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מדקתני מתניתין השוחט חולין בעזרה"
+   },
+   "problem": "The case is the Mishnah's, not a baraita's.",
+   "fix": "Is slaughter only at the end? The Mishnah's case"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "הכי אמר רב גמדא משמיה דרבא"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "how can the thief be exempt for slaughtering the owner's animal?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "השוחט חולין בעזרה"
+   },
+   "problem": "The Mishnah makes him liable (Rashi: liable); the difficulty is how he can be liable, not exempt.",
+   "fix": "how can the thief be liable for slaughtering the owner's animal?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "וטבחו כולו בעינן וליכא אלא קשיא"
+   },
+   "problem": "The page states no halachic ruling; Rav Ashi's line is one step in an argument that goes on to a difficulty and an answer.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker",
+   "quote": "Rav Chavivi of Mechoza",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "השוחט ונמצאת טריפה"
+   },
+   "problem": "The lemma quoting the Mishnah is the Gemara's heading; Rav Chavivi begins only after it.",
+   "fix": "Gemara, quoting the Mishnah"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "א\"ר שמעון משום"
+   },
+   "problem": "The one who says in the name of Rabbi Levi the Elder that slaughter is only at the end is Rabbi Shimon, not Rav Ashi.",
+   "fix": "Rabbi Shimon, in the name of Rabbi Levi the Elder"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "רב חביבי מחוזנאה לרב"
+   },
+   "problem": "Rav Chavivi puts the question to Rav Ashi, not to Rabbi Shimon.",
+   "fix": "Rav Chavivi of Mechoza, to Rav Ashi"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-072a-l01a].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 shown English adds what the Hebrew does not say",
+   "quote": "I was fasting yesterday and was unable to concentrate properly",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-072a-l01a",
+    "quote": "דְּלָא אֲכַלִי בִּשְׂרָא"
+   },
+   "problem": "The Hebrew says only that he had not eaten ox meat, and Rashi says he had not examined the matter closely; neither says he was fasting.",
+   "fix": "I had not eaten ox meat, so I had not examined the matter closely.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-072a-l11].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 shown English adds what the Hebrew does not say",
+   "quote": "Rav Huna said to Rav Ashi:",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-072a-l11",
+    "quote": "אֶלָּא קַשְׁיָא! אֲמַר לֵיהּ,"
+   },
+   "problem": "The Hebrew names no speaker for 'but it is difficult'; it may be Rav Ashi's own continuation.",
+   "fix": "Mark the speaker as an interpretation or leave it unnamed.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 22,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Whether Rabbi Shimon is ben Lakish (the page says only Rabbi Shimon)",
+  "The verse number in the shown English was not looked up outside the packet",
+  "The Kiddushin 58a reference was not opened"
+ ]
+}

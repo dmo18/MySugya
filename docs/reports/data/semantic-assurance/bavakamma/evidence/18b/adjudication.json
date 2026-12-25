@@ -1,0 +1,157 @@
+{
+ "module": "bavakamma",
+ "daf": "18b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-18b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[1].learning.ahaMoment; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "REJECTED",
+    "severity": "S2",
+    "reason": "It names a planted error at sugyot[1].argumentFlow[4].text; the clean text there was read against the Hebrew (מאי אהני לן) and does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].display.whats; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[1].label; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].display.whats; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[3].finalRuling; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[4].display.whats; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[4].display.whats; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[4].argumentFlow[1].speaker; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[4].argumentFlow[0].speaker; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[48].en; the clean text there does not carry it."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[57].en; the clean text there does not carry it."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[60].en; the clean text there does not carry it."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[63].en; the clean text there does not carry it."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (דְּשַׁנִּי\nוְלָא אִיַּיעַד): The added words read as if pebbles in general are atypical and as if the Rabbis here hold half the damage for pebbles as such. The segment before says they hold like Sumakhos, and Rashi 46 and 47 limit this to an unusual act such as the dog throwing the coal, not pebbles in their usual way. Logged as a minor point; it does not change what a learner takes from the page.",
+    "ownerLayer": true
+   }
+  },
+  "mc1-18b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[1].en; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[55].en; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[4].en; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[41].en; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[57].en; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].argumentFlow[1].text; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[0].argumentFlow[7].text; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[1].display.whats; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[1].finalRuling; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].display.whats; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[5].speaker; the clean text there does not carry it."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[4].display.whats; the clean text there does not carry it."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[4].argumentFlow[1].speaker; the clean text there does not carry it."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (הידוס אינו מועד): The gloss defines mu'ad as an animal inside a sentence where it describes the act of hopping, so it reads oddly. Logged as a minor point; it does not change what a learner takes from the page."
+   }
+  }
+ }
+}

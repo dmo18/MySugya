@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-23b-c1",
+ "daf": "23b",
+ "pageReading": "Lines 1-2 finish the inference begun on 23a: the mouth is like the courtyard of the injured party, for otherwise the owner could say 'What is your bread doing in my dog's mouth?' Lines 2-4: the question had been raised about a cow's mouth. Lines 4-7: if it is the courtyard of the one responsible, where is shen? Rav Mari: rubbing on a wall or soiling produce for its pleasure. Lines 7-10: Mar Zutra objects from 'until it is all gone'; Ravina: rubbed off images; Rav Ashi: trampled. Lines 10-15: teaching about inciting a dog or snake: exempt; the Gemara reads the inciter exempt and the dog's owner liable, and challenges; two answers, the inciter is exempt too, or the dog put out its tooth and scratched. Lines 15-23: making a snake bite, Rabbi Yehuda liable and the Sages exempt; Rav Acha bar Yaakov on the venom; challenge; answer: not said regarding killing. Lines 24-29: baraita of one who entered without permission, ox stoned and owner exempt from kofer, and the inference. Lines 30-35: goats of Tarbu damage Rav Yosef, who sends Abaye; Abaye objects that they will say to build a fence; the Gemara asks where shen is then: it dug in, or the wall fell at night. Lines 35-39: Rav Yosef, some say Rabbah, announces the rule on market goats. Lines 40-44: Mishnah on tam and mu'ad, Rabbi Yehuda three days, Rabbi Meir three times and children touching. Lines 45-48: Abaye counts three and reaches a fourth goring; Rava counts two and now, the third, he is liable. Line 48: Rabbi Meir's reason, a baraita begins; line 49 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, a ruling the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "דשף צלמי רב אשי אמר"
+   },
+   "problem": "The lines only answer a challenge to one side of the question. No ruling is stated, and the topic is analytical, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "אלא לענין קטלא לא אמרינן"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling. The lines hold only the Gemara's own inference from the baraita.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.title",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Goats of the house of Tarbu were causing damage to Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דהוו מפסדי ליה לרב יוסף א\"ל לאביי"
+   },
+   "problem": "Abaye and Rav Yosef are exchanged through the whole topic. The goats damaged Rav Yosef, he asked Abaye to go, Abaye objected, and Rav Yosef (some say Rabbah) made the announcement (line 35, מכריז רב יוסף). The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names back everywhere in the topic: Rav Yosef is the damaged party and the announcer; Abaye is the one asked to go, and the speaker of \"Why should I go?\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "begins to cite a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "דתניא א\"ר מאיר"
+   },
+   "problem": "The citation opens with דתניא, which introduces a baraita. Step 7 of the same topic says baraita.",
+   "fix": "begins to cite a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "מאי טעמא דר' יהודה"
+   },
+   "problem": "The Gemara asks for Rabbi Yehuda's reason. Rabbi Yehuda is not the one asking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "now he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ולא ישמרנו האידנא חייב"
+   },
+   "problem": "Rava says he is liable now. The step's own text also says liable.",
+   "fix": "Two, and now he is liable"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "we resolved it from a dog that took a cake.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שנטל את הנחש בידו"
+   },
+   "problem": "This line says \"the snake [bite him]\" - he took the snake in his hand. The English shown belongs to entry 38.",
+   "fix": "the snake bite him\" - he took the snake in his hand"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, English of another line",
+   "quote": "he took the snake in his hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דפשיטנא לה מכלב שנטל חררה"
+   },
+   "problem": "This line says that the question was resolved from the dog that took a cake. The English shown belongs to entry 22.",
+   "fix": "we resolved it from a dog that took a cake."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, wrong and reversed term",
+   "quote": "it is not obligated, but is put to death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אינו פטור אלא נהרג"
+   },
+   "problem": "Rashi says the snake is not exempt but is put to death. \"Not obligated\" says the opposite.",
+   "fix": "it is not exempt, but is put to death. But regarding"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, dropped negative",
+   "quote": "that it sees oxen and does gore",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "שרואה שוורים ואינו נוגח"
+   },
+   "problem": "Rashi says the ox sees oxen and does not gore, and so returns to being a tam. The English drops the negative.",
+   "fix": "days\" - that it sees oxen and does not gore,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 530,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Tosefta 5:13 and Sanhedrin 76b references in the shown English: those texts are not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

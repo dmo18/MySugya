@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-101b-c1",
+ "daf": "101b",
+ "pageReading": "Lines 1-2: Rava raises a contradiction. A mishna says a garment dyed with orla peels is burned, so appearance counts. Lines 2-5: against it, a teaching on a quarter-log of blood absorbed in a house: impure, and some say pure, with no dispute, since one speaks of vessels there from the start and the other of vessels that came at the end. Lines 6-8: absorbed in a garment, if washing brings out a quarter-log it is impure, and if not, pure. Rashi: the house is pure although the stain is seen, so appearance does not count; the garment itself is impure. Lines 8-9: Rav Kahana answers that this is one of the leniencies of quarter-logs, about tevusah blood, which is rabbinic. Lines 9-13: Rava raises a second contradiction. A mishna gives dye plants, and their money, the Sabbatical year and removal, so wood has this sanctity. Lines 13-16: against it, reed and vine leaves gathered for eating have the sanctity, and for wood do not. Lines 16-18: he answers from the verse, for eating, a thing whose benefit and using up come together, which excludes wood, whose benefit comes after. Lines 18-19: objection from torch wood. Line 19: Rava begins a reply, cut off; line 20 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava sets three teachings against each other.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רבא רמי תנן בגד שצבעו בקליפי ערלה"
+   },
+   "problem": "Rava sets two teachings against each other: the mishna about the garment dyed with orla peels, and one other teaching about blood absorbed in a house and in a garment, brought by a single ורמינהי.",
+   "fix": "Rava sets two teachings against each other."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three do not disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הבית טמא ואמרי לה הבית טהור ולא פליגי"
+   },
+   "problem": "There are only two versions about the house, impure and pure. The same sentence itself lists only one and another.",
+   "fix": "the two do not disagree"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הבית טמא ואמרי לה הבית טהור ולא פליגי"
+   },
+   "problem": "The Hebrew gives two versions about the house, impure and pure, and reconciles two cases (הא, הא). There is no third version.",
+   "fix": "two versions"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav Kahana separates the three teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מקולי רביעיות שנו כאן בדם תבוסה דרבנן"
+   },
+   "problem": "Rav Kahana answers a contradiction between two teachings, orla dye and absorbed blood. There is no third teaching.",
+   "fix": "Rav Kahana separates the two teachings"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "He limits the teaching about blood to a stringent case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מקולי רביעיות שנו כאן בדם תבוסה דרבנן"
+   },
+   "problem": "Rav Kahana calls the teaching one of the leniencies (מקולי) of quarter-logs, about blood that is only a rabbinic matter. That is a lenient case, not a stringent one. Rashi calls it דם קל.",
+   "fix": "He limits the teaching about blood to a lenient case"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "is there, for the blood that remained in the garment, which it is impossible",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דקרקע היא: בכלים. דהוו בבית קודם שנבלעה"
+   },
+   "problem": "The Hebrew says that the house is ground, and explains the vessels that were in the house before the blood was absorbed. The English is that of Rashi line 18.",
+   "fix": "since it is ground. \"Vessels\" - that were in the house before the blood was absorbed, when it was exposed,"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "since it is ground. \"Vessels\" - that were in the house before the blood was absorbed, when it was exposed,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "איכא שהדם שנשאר בבגד שאי אפשר"
+   },
+   "problem": "The Hebrew speaks of the blood that remains in the garment and cannot be squeezed out. The English is that of Rashi line 4.",
+   "fix": "is there, for the blood that remained in the garment, which it is impossible"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "exactly, it became pure.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "טמא שתחלת נגיעה ברביעית מצומצם נטמאה"
+   },
+   "problem": "נטמאה means it became impure. Rashi is giving the reason why the garment itself is impure.",
+   "fix": "exactly, it became impure."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, dropped negative",
+   "quote": "that one may do business with them,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שאין עושין מהן סחורה דרחמנא אמר לאכלה ולא לסחורה"
+   },
+   "problem": "The Hebrew says that one may not do business with them. The dropped negative also contradicts the next line and the background item of topic 2.",
+   "fix": "that one may not do business with them,"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אמר רבא סתם"
+   },
+   "problem": "Nothing on the page speaks of later practice. The amud ends in the middle of Rava's reply to an open objection.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "רבא רמי תנן"
+   },
+   "problem": "Rava raises this contradiction and cites the mishna. The step's own text says so.",
+   "fix": "Rava, citing a mishna"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah says \"for eating\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר קרא לאכלה"
+   },
+   "problem": "The words are quoted from a verse (אמר קרא), not from the Mishnah.",
+   "fix": "the verse says \"for eating\""
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "והא איכא עצים דמשחן דהנאתן וביעורן שוין אמר רבא"
+   },
+   "problem": "The page states no halachic ruling. The topic's own resolution says the discussion is cut off at the foot of the amud, so the field must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-101b-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "brief step 6, added gloss against Rashi",
+   "quote": "that is discharged from a body at the time of death",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-101b-l08",
+    "quote": "בְּדַם תְּבוּסָה דְּרַבָּנַן"
+   },
+   "problem": "The gloss defines this blood simply as blood discharged at the time of death. Rashi lines 23 to 25 define it as a quarter-log that came out during life and in death, with a doubt whether all of it came out in life or all in death. The doubt, which is why it is only rabbinic, is missing.",
+   "fix": "that is discharged from a person around the time of death, when it is uncertain whether it came out before death or after it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 288,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Botanical identification of setis and kotzah: the shown English has woad and safflower, while Rashi's foreign words with his gloss of saffron point another way. The page alone does not settle the modern names.",
+  "Mishnah chapter numbers and verse numbers were checked from memory only, since no outside source may be opened."
+ ]
+}

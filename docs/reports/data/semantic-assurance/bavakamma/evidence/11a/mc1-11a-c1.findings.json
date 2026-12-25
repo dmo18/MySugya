@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-11a-c1",
+ "daf": "11a",
+ "pageReading": "Lines 1-2: end of the baraita begun on 10b: he brings witnesses that it was torn by accident and is exempt; Abba Shaul: he brings the carcass to court. 2-4: is the dispute whether the loss in the carcass's value falls on the injured party or the damager? 4-5: no, all agree it falls on the injured party; they dispute the work of the carcass. 5-7: a supporting baraita: Others derive from 'he shall restore money to its owner, and the dead one' that the pit owner raises the ox. 8-10: Abaye to Rava: if it is worth one zuz in the pit and four at the edge, he works for himself. 10-13: Rava: it is needed where it is worth a zuz in both places; such a case exists, as the saying about a beam shows. 14-16: Shmuel: no appraisal for thief or robber, only for damages, and I say also for a borrower, and Abba (Rav) agrees. 16-18: does that mean one appraises or does not appraise for a borrower? 19-21: Rav told a man who broke a borrowed axe to pay a good axe, so one does not appraise. 21-23: on the contrary, Rav Kahana and Rav Asi objected and Rav was silent, so one does. 23-25: Ulla in the name of Rabbi Elazar: one appraises for thief and robber; Rav Pappi: one does not. 25-27: the law: not for thief or robber, but for a borrower, like Rav Kahana and Rav Asi. 27-29: Ulla in the name of Rabbi Elazar: afterbirth that emerged over two days, she counts from the first. 29-31: Rava: a stringency that leads to a leniency. 31-32: rather she is concerned from the first and counts only from the second. 32-35: what is new, that there is no part of an afterbirth without a child? That is already in a Mishnah about an animal's afterbirth. 35: from the Mishnah I would have said; cut off. 36: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "set up the verse for this lesson, for if it is about",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דהיינו שלל כדמתרגמינן עדאה מפי"
+   },
+   "problem": "The Hebrew says that the word ad means spoil, as the Targum renders it. The English belongs to Rashi line 19.",
+   "fix": "which is spoil, as we translate it, ada'ah. From the mouth of"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "which is spoil, as we translate it, ada'ah. From the mouth of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "לאוקמי לקרא להך דרשה דאי משום"
+   },
+   "problem": "The Hebrew says that the first Tanna could not set up the verse for this lesson. The English belongs to Rashi line 5.",
+   "fix": "set up the verse for this lesson, for if it is about"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "it is needed, for now if he has",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "לא איצטריך דהשתא אי אית"
+   },
+   "problem": "The negative is dropped. Rashi says that for the money of now the verse is not needed, since he could even pay with other carcasses.",
+   "fix": "of now, it is not needed, for now if he has"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "it is not forbidden by the slaughter of the mother",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "ואינו ניתר בשחיטת האם"
+   },
+   "problem": "Rashi says that it is not permitted by the slaughter of the mother. The English says the opposite.",
+   "fix": "and it is not permitted by the slaughter of the mother"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The first view reads the word as \"witness\", and Abba Shaul reads it as \"the torn animal\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבא שאול אומר יביא עדודה"
+   },
+   "problem": "The lines state no halacha. They report two readings in a baraita and rule for neither, and two opposed readings cannot be a conclusion that the halacha follows.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "everyone disagrees that it falls on the one who was harmed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "לא דכ\"ע דניזק"
+   },
+   "problem": "The Gemara says that everyone agrees that the lost value falls on the one who was harmed. This says the reverse and contradicts the rest of the topic.",
+   "fix": "The Gemara first thought so, but then says that everyone agrees that it falls on the one who was harmed."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "והתניא אחרים אומרים"
+   },
+   "problem": "These words are a baraita, said by Others. The step credits them to the Gemara and its text does not mention Others or a baraita.",
+   "fix": "Baraita (Others)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "it is worth five",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ואגודא שויא ארבע"
+   },
+   "problem": "Abaye's case is a carcass worth four at the edge of the pit, not five. The summary field has the same number as 'five at its edge'.",
+   "fix": "worth a zuz in the pit and four at its edge"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "והלכתא אין שמין לא לגנב ולא לגזלן"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or later practice. The ruling here is the Gemara's own.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ואמר עולא א\"ר אלעזר"
+   },
+   "problem": "The two sages are exchanged. Ulla says this in the name of Rabbi Elazar, as the page summary and the topic before it state.",
+   "fix": "Ulla, in the name of Rabbi Elazar (in all three fields)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "From the baraita alone I would have said something else.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-011a-l35",
+    "quote": "אִי מִמַּתְנִיתָא, הֲוָה אָמֵינָא"
+   },
+   "problem": "The source quoted is the Mishnah, introduced by 'we learned' (line 33). The step's own label, the topic summary and the shown English all say Mishnah, so the screen contradicts itself.",
+   "fix": "From the Mishnah alone I would have said something else."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "from when most of it comes out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "עד שיצא רובו"
+   },
+   "problem": "The printed Rashi has 'until most of it comes out', meaning that it is not as if born until then. The English gives 'from when'. The resulting law is the same.",
+   "fix": "until most of it comes out",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 202,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Outside citations in the shown English (Nidda 24b and 29a, Hullin 77a) and in Rashi (Bava Metzia 96b, Niddah 28a) were not looked up in their sources, because the review is limited to this folder.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-24a-c2",
+ "daf": "24a",
+ "pageReading": "L1-3 (continued from 23b) Rabbi Meir's kal vachomer: spaced gorings liable, close ones all the more; they answer from zava (spaced impure, close pure). L3-5 Rabbi Meir: the verse 'vezot' ties zav to sightings, zava to days. L6-13 Gemara: why not exclude zav from days (male compared to female: male also by days); why not compare female to male ('vezot' excludes it; the verse deals with sightings so it excludes sightings). L13-17 baraita: Rabbi Yosei (mu'ad three days, tam when children touch it) vs Rabbi Shimon (mu'ad three times, three days only for return). L17-20 Rav Nachman in the name of Rav Adda bar Ahava: halacha like Rabbi Yehuda in mu'ad, Rabbi Meir in tam. L21-25 Rava asks the reverse; Rav Nachman holds like Rabbi Yosei. L25-30 dilemma: three days for the ox or the man; difference is three groups on one day. L30-35 baraita: testimony before owner and court. L35-43 three pairs: three testimonies, one for hazama; who is exempt or liable. L43-44 fits if for the ox; cut off (ela).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman, in the name of Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ר' שמעון אומר"
+   },
+   "problem": "The step stating that mu'ad is by three times and three days only for the return is Rabbi Shimon's position in the baraita, not Rav Nachman's statement.",
+   "fix": "Rabbi Shimon, in a baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the same three Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שהרי ר' יוסי מודה לו"
+   },
+   "problem": "The counts of three are wrong: the ruling and Rabbi Shimon's agreement involve two Sages (Rabbi Yehuda and Rabbi Meir) on two points (mu'ad and tam). The hint also says 'three opposing views', the takeaway 'three points' and the aha moment 'three different Sages'.",
+   "fix": "Two Sages, two points (mu'ad and tam), and two opposing views."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אבעיא להו שלשה"
+   },
+   "problem": "The page raises an unresolved question and says nothing about the Rambam; no view is even identified by 'this view'.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an open question",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אבעיא להו שלשה"
+   },
+   "problem": "The dilemma is not resolved on this amud, yet a bottom line is filled in and presented as the halacha, and it is only a restated question.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he is liable from paying for the third goring except for half the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "מלשלם על הנגיחה"
+   },
+   "problem": "Rashi says the owner is exempt from paying for the third goring except for half the damage; 'liable' reverses it.",
+   "fix": "he is exempt from paying for the third goring except for half the damage"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Because the Mishnah is dealing with sightings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "בראיות ממעט ראיות"
+   },
+   "problem": "The Gemara's reason is that the verse (the passage of 'and this') deals with sightings, not a Mishnah.",
+   "fix": "Because the verse is dealing with sightings, so it is reasonable that what it excludes is sightings."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this means three sightings on three days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ג' ראיות בג'"
+   },
+   "problem": "The Gemara only says spaced apart and close together; that this means three sightings on three days as against one day is Rashi's explanation.",
+   "fix": "Rashi explains that this means three sightings on three days, as against sightings on one day."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "from paying for the third goring, except for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "והעידו על שלש נגיחות"
+   },
+   "problem": "The Hebrew line reads 'On one day, and they testified about three gorings'; the English shown belongs to another line.",
+   "fix": "\"On one day\" - and they testified about three gorings"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"On one day\" - and they testified about three gorings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "מלשלם על הנגיחה שלישית"
+   },
+   "problem": "The Hebrew line reads 'from paying for the third goring, except'; the English shown belongs to another line.",
+   "fix": "from paying for the third goring, except for"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (dropped negative)",
+   "quote": "and if it was voided, then",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ואם לא בטלה"
+   },
+   "problem": "The Hebrew says 'and if it was not voided', after which the ox is mu'ad. The English says the opposite.",
+   "fix": "half the damage for them; and if it was not voided, then"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "they are obligated, because the witnesses do not pay money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "פטורין שאין העדים"
+   },
+   "problem": "The Hebrew says they are exempt, not obligated.",
+   "fix": "they are exempt, because the witnesses do not pay money"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Tosefta 2:3 citation in the shown English of bavakamma-024a-l30 cannot be verified from the packet.",
+  "Verse chapter and verse numbers were checked from knowledge of the text only, not against a source in the packet."
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-25a-c2",
+ "daf": "25a",
+ "pageReading": "Lines 1-7: Mishnah, continued from 24b. Rabbi Tarfon derives goring from walking: public domain lenient for eating and walking yet strict for goring, so the injured party's property, strict for eating and walking, should be strict for goring. The Sages: dayo, half damage in both. Lines 7-12: Gemara: does Rabbi Tarfon reject dayo, which is Torah law, as the baraita shows from Miriam (seven, by kal vachomer fourteen, dayo keeps seven)? 12-18: he rejects it only where it would nullify the kal vachomer (goring: half is already written); for Miriam seven were not written. 18-23: the Sages say seven are written (tisager); Rabbi Tarfon says that teaches dayo; the Sages cite vatisager Miriam; Rabbi Tarfon: that teaches dayo applies generally, not only for Moses' honor. 23-34: Rav Pappa to Abaye: a tanna learns semen of a zav by kal vachomer for touch and carrying and does not apply dayo to exclude carrying; if touch needs no kal vachomer, no, it is needed, since 'a night occurrence' might exclude a zav. 34: reply: does the verse say 'and not another thing'? 34-42: which tanna says zav semen impurifies by carrying? Not Rabbi Eliezer (touch only) nor Rabbi Yehoshua (carrying only because of zivah drops). 42-43: it is the tanna of the Mishnah 'above them', quotation cut at the foot; 43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: an added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "דיו לבא מן הדין להיות"
+   },
+   "problem": "The page says nothing about doubts. It teaches that what is derived is limited to what its source case has, so no rule about treating doubts stringently comes from it.",
+   "fix": "Delete the sentence in both fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמרו לו דיו לבא מן הדין להיות"
+   },
+   "problem": "The Mishnah on these lines only records the reply of the Sages to Rabbi Tarfon. It does not state that the halacha follows it, so the write-up derives a ruling itself.",
+   "fix": "Leave finalRuling empty, or give only the reply as the words of the Sages without saying the halacha follows it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides then explain the verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     22
+    ],
+    "quote": "ורבנן כתיב קרא אחרינא"
+   },
+   "problem": "There are two sides, Rabbi Tarfon and the Sages, and two verse phrases, not three. The visualizable element also says three phrases and then lists two.",
+   "fix": "\"the two sides then explain the verses\" and \"The two phrases ...\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "וקא מייתי לה בין למגע בין למשא ואמאי"
+   },
+   "problem": "These words are Rav Pappa's analysis of the baraita (the Tanna brings it for touch and carrying; why?). The baraita itself ends before them.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The reply is that the Mishnah does not say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "מידי ולא ד\"א כתיב"
+   },
+   "problem": "The words 'and not something else' are said to be missing from the verse about a night occurrence, not from a Mishnah.",
+   "fix": "The reply is that the verse does not say \"and not something else\"."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "that make pure only by touch",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "ואינם מטמאין אלא במגע"
+   },
+   "problem": "Rashi says these sources make impure only by touch. The text says they make pure.",
+   "fix": "that make impure only by touch"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing the meaning (dropped negation)",
+   "quote": "the kal vachomer has taught us anything",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "לא אגמרינן ק\"ו מידי"
+   },
+   "problem": "Rashi says the kal vachomer has not taught us anything. The English drops the negation.",
+   "fix": "at half the damage, the kal vachomer has not taught us anything."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (impure for pure)",
+   "quote": "is in the impure person's hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שביד הטהור"
+   },
+   "problem": "The Hebrew says the pure person's hand.",
+   "fix": "is in the pure person's hand, as we expound in tractate Niddah"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "\"them\" - above the three main sources of impurity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ואדם נמי מטמא במגע כדכתיב או"
+   },
+   "problem": "The English of lines 32 and 47 is swapped. Line 32 says a person too is made impure by touch, as written 'or'; line 47 says 'them' means the three primary sources of impurity.",
+   "fix": "rashi[32]: And it makes a person impure by touch too, as it is written: \"Or. rashi[47]: \"them\" - above the three main sources of impurity,"
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-025a-l34b].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer; P19 (any line not listed there is rated as before)",
+   "quote": "As we learned</b> in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-025a-l34b",
+    "quote": "דִּתְנַן: שִׁכְבַת זֶרַע שֶׁל זָב"
+   },
+   "problem": "The Hebrew opens with the Mishnah formula and the shown English calls the source a baraita. This line should go to the outside check.",
+   "fix": "As we learned in a mishna"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 483,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Whether the passage quoted with the Mishnah formula on line 36 stands in the Mishnah (outside check, P19).",
+  "The citation Kelim 1:3 and the Niddah and Torat Kohanim page references, which are not on the page."
+ ]
+}

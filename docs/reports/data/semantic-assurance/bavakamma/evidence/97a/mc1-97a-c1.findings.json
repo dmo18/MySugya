@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-97a-c1",
+ "daf": "97a",
+ "pageReading": "Lines 1-5: the Gemara, continuing from the foot of 96b, asks whether Rav said that a slave is like land, when Rav Daniel bar Rav Ketina said in Rav's name that one who seizes another's slave and works with him is exempt; if a slave is like land he stands in his master's possession, so why exempt? Lines 5-10: it was not at a time of work, like the reply sent to Rabbi Abba (through Mari bar Mar, asking Rav Huna) that one living in another's courtyard without his knowledge need not pay rent. Lines 10-14: objection, the house owner is pleased on either reason, but is a master pleased that his slave is weakened? Yes, so that the slave not be spoiled (Rashi: learn idleness). Lines 15-30: Rav Yosef bar Chama seized slaves of his debtors; his son Rabbah asks why; he cites Rav Nachman (slave not worth his bread); Rabbah: that is a slave like Daru; he cites Rav Daniel; Rabbah: only where no money is owed, otherwise it looks like interest, as Rav Yosef bar Minyumi in Rav Nachman's name said of a lender in a courtyard; he retracts. Lines 30-36: seized ship: Rav, rent or loss in value as the owner wishes; Shmuel, only loss in value. Rav Pappa: no dispute, usually rented or not; alternatively both usually rented, rent in mind or robbery in mind. Lines 36-44: Mishnah's coin: Rav Huna, cracked is really cracked, invalidated is by the government; Rav Yehuda, government invalidation is also cracked, invalidated is by one province while it circulates in another. Rav Chisda objects to Rav Huna from rotted fruit and sour wine; answer, taste and smell changed. Rava objects to Rav Yehuda from impure terumah; answer, that damage is not visible, this one is. No decision. Lines 44-45: a loan on a coin that was invalidated, Rav begins to speak; line 45 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "does work with him is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ועשה בו מלאכה פטור"
+   },
+   "problem": "Rav says that he is exempt (פטור), not liable. The whole objection depends on the exemption, and the next sentence of the same step says exempt.",
+   "fix": "does work with him is exempt"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אנא כרב דניאל סבירא לי"
+   },
+   "problem": "The words \"I hold like Rav Daniel\" are Rav Yosef bar Chama's own reply to his son, not the Gemara's statement.",
+   "fix": "Rav Yosef bar Chama, citing Rav Daniel in the name of Rav"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "והא דנחית ליה אדעתא דגזלנותא"
+   },
+   "problem": "Nothing on the page, in the Gemara or in Rashi, mentions the Rambam or a ruling for this explanation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that for a ship that is not usually rented out he gives only its loss in value.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לא יהיב ליה אלא פחתה"
+   },
+   "problem": "The Gemara says only that one case is usually rented out and the other is not. That for the ship not usually rented out he gives only its loss in value is Rashi's explanation.",
+   "fix": "Rashi explains that for a ship that is not usually rented out he gives only its loss in value."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What is different between the three cases?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "הא והא דעבידא לאגרא הא דנחית ליה אדעתא דאגרא והא דנחית ליה אדעתא דגזלנותא"
+   },
+   "problem": "There are two cases, that of Rav and that of Shmuel. The question's own words \"both ships\" and its answer also speak of two.",
+   "fix": "What is different between the two cases?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ורב יהודה אמר פסלתו מלכות"
+   },
+   "problem": "The view that government invalidation is also \"cracked\", and the answer to Rava about terumah, belong to Rav Yehuda, not Rav Chisda. Line 41 also has Rava speaking to Rav Yehuda. The page summary and the shown English have it right.",
+   "fix": "Rav Yehuda in all these places"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "א\"ל רב חסדא לרב הונא"
+   },
+   "problem": "The objection to Rav Huna from rotted fruit and sour wine is made by Rav Chisda, not Rav Yehuda.",
+   "fix": "Rav Chisda, to Rav Huna (and in whats: Rav Chisda objects to Rav Huna)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Huna looks at whether the thing itself changed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "התם נשתנה טעמו וריחו הכא לא נשתנה"
+   },
+   "problem": "No ruling is stated on these lines. Rav Huna and Rav Yehuda each answer the objection against him, and the topic's own resolution says that the lines do not decide between them. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "does not lose, and he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "נהנה וזה אין חסר הוא ופטור"
+   },
+   "problem": "Rashi says ופטור, and he is exempt. The English says liable.",
+   "fix": "benefits and that one does not lose, and he is exempt."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "being about a courtyard that is up for rent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בחצר דלא קיימא לאגרא"
+   },
+   "problem": "Rashi says that the courtyard is NOT up for rent (דלא קיימא לאגרא). The negative is missing.",
+   "fix": "being about a courtyard that is not up for rent"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line, P7",
+   "quote": "that it should not circulate, neither in this province nor in another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ההנהו לבית זה שהוא מיושב בדיורין"
+   },
+   "problem": "This English belongs to Rashi line 28 about the invalidated coin. Line 6 speaks of the benefit to the house from being settled with residents.",
+   "fix": "gave a benefit to this house, in that it is settled with residents."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line, P7",
+   "quote": "gave a benefit to this house, in that it is settled with residents",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שלא יצא לא במדינה זו ולא במדינה"
+   },
+   "problem": "This English belongs to Rashi line 6 about the house. Line 28 gives the king's command that the coin should not circulate in this province or in another.",
+   "fix": "that it should not circulate, neither in this province nor in another"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-097a-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "brief step 6, bold words the Hebrew does not have",
+   "quote": "bar Ḥama said to him: I retract",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-097a-l24",
+    "quote": "אֲמַר לֵיהּ: הֲדַרִי בִּי"
+   },
+   "problem": "The bold (translated) text includes \"bar Ḥama\", but the Hebrew has only \"he said to him\". The identification is correct, so only the bolding is wrong.",
+   "fix": "Rav Yosef bar Ḥama <b>said to him: I retract</b>"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 485,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rashi lines 29-30: the printed words דכיון דלא נסדק לגמרי היזק גמור הוא read oddly (one expects the coin not to circulate at all). The English follows the print; whether the print is right cannot be decided from the packet.",
+  "Whether the son of Rav Yosef bar Chama should be Rava and not Rabbah: both Hebrew texts in the packet have רבה, so it is not a finding.",
+  "The Hebrew letters against a printed Vilna page; no scan is in the packet."
+ ]
+}

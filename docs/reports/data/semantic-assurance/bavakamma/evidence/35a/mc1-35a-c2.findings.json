@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-35a-c2",
+ "daf": "35a",
+ "pageReading": "Lines 1-2 (continuing 34b): the man too does not need the ashes, yet is exempt because judged for his life. Lines 2-3 Gemara: no, his ox is like him; both need it. Lines 3-6: how for the ox? Rav Avya: a clever ox bitten on its back burning to roll in the ash. Lines 6-7 how known: it rolls after burning. Lines 7-10: does this exist? Yes, an ox of Rav Pappa's house with toothache drank beer and was cured. Lines 10-14: the Sages before Rav Pappa: humiliation, how can the ox intend to humiliate? Lines 14-16: where it intended to injure, as the Master said. Lines 16-24: Rava: Mishnah is about an unintentional act, like the school of Chizkiyah: striker of animal and of person compared; animal always pays, person always exempt. Lines 24-28: the Sages: but it says judged for his life; answer: since intentional is capital (where he needs ash), unintentional is exempt. Lines 28-31 Mishnah: ox chasing ox, hurt; your ox vs a rock; claimant must prove. Lines 31-33: two chasing one, each blames the other; cut off (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[7].label",
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "א\"ל רב אויא"
+   },
+   "problem": "The two names are exchanged: Rav Avya, not Rav Pappa, describes the clever ox (line 4), and the ox with the toothache was in Rav Pappa's house (lines 8-9), not Rav Avya's. This also contradicts the page summary and the shown English.",
+   "fix": "Rav Avya describes the clever ox; the ox with the toothache was in the house of Rav Pappa."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "since the baraita implies",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דהכי משמע מתני'"
+   },
+   "problem": "Rashi says our Mishnah implies this; the text credits a baraita.",
+   "fix": "since the Mishnah implies that where the one is liable the other is exempt."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the ruling",
+   "quote": "the other is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דבמקום שזה חייב זה פטור"
+   },
+   "problem": "Rashi says that where the one is liable the other is exempt, not obligated.",
+   "fix": "where the one is liable the other is exempt."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לא שורו דומיא דידיה"
+   },
+   "problem": "The page states no halachic ruling here; this is an analytical answer to a challenge, and the field presents it as halacha.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Sages, to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "רבא אמר מתניתין בשוגג וכדתנא"
+   },
+   "problem": "The citation of the school of Chizkiyah is part of Rava's own explanation (continued by the Gemara), not something the Sages say to Rava; the Sages speak only from line 24.",
+   "fix": "Rava, citing the school of Chizkiyah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three were compared",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ומכה אדם יומת. הוקשו יחד"
+   },
+   "problem": "Two cases are compared (one who strikes a person and one who strikes an animal), and the teaching has two halves, not three.",
+   "fix": "the two were compared in the verse; 'between the two halves of the teaching'."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing the sense",
+   "quote": "for even if it does need it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דאפי' לא בעי ליה"
+   },
+   "problem": "The Hebrew says 'even if it does not need it'; the 'not' is missing.",
+   "fix": "for even if it does not need it, he is also liable to pay; but we are forced to place both of them in one"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not match its Hebrew line",
+   "quote": "even so he is exempt from payment. Therefore, regarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "לעולם מתני' בדלא קבעי ליה לאפרו"
+   },
+   "problem": "The helper English of Rashi lines 26 and 41 is exchanged: line 26 says our Mishnah is where he does not need the ashes; line 41 (אפ\"ה פטור מתשלומין הלכך גבי) says even so he is exempt.",
+   "fix": "rashi[26]: really our Mishnah is where he does not need it for its ashes; rashi[41]: even so he is exempt from payment. Therefore, regarding"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is liable. Mishnah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "פטור: מתני' והוזק"
+   },
+   "problem": "The Hebrew says he is exempt; the English says liable.",
+   "fix": "he is exempt. Mishnah. ..."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling / added later rule",
+   "quote": "a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "המוציא מחבירו עליו הראיה"
+   },
+   "problem": "The page states no such rule, and its ruling goes the other way: the claimant must prove, so in doubt the defendant does not pay.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Vocalization and letters of the Hebrew against a printed Vilna page"
+ ]
+}

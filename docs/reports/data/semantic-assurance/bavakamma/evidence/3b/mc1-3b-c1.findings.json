@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-3b-c1",
+ "daf": "3b",
+ "pageReading": "Lines 1-3 (continuing 3a on stone, knife and load): if he did not make them ownerless, for Shmuel, who learns all from his pit, it is pit; for Rav, who learns all from his ox, it is ox. Lines 3-7: how is pit different? made from the start for damage, your property, guarding on you; so are these. So the subcategory of pit is like pit, and Rav Pappa spoke of mav'eh. Lines 7-12: Shmuel's mav'eh is tooth, already found like tooth; Rav's is a person: awake and asleep is rejected from the Mishnah that a person is always mu'ad. Lines 12-16: spit and mucus: in motion it is his force, at rest it is pit for both; so mav'eh is like mav'eh and Rav Pappa spoke of fire. Lines 16-23: stone, knife, load blown off a roof by an ordinary wind: while moving this is fire, with the same features; so he spoke of foot. Lines 23-26: foot was found like foot; the half damage for pebbles, a received halacha; called foot so as to pay from the aliyah. Lines 26-31: Rava asked whether it is from its body or the aliyah; doubt for Rava, clear for Rav Pappa; for Rava the name foot exempts it in the public domain. Lines 31-40: what is mav'eh? Rav: a person (Isaiah 21:12); Shmuel: the tooth (Obadiah 1:6, with Rav Yosef's Aramaic). Rav: does it teach niv'eh? Shmuel: does it teach bo'eh? Lines 41-44: the verses fit neither; Rav: ox covers everything of an ox; and Shmuel? Lines 44-47: Rav Yehuda: ox is for its horn, mav'eh for its tooth; the horn without pleasure is not like the tooth with pleasure. Line 47 is the catchword velo; the reading of the Mishnah is unfinished.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "for Rav Pappa, who says that we learned all of them from his pit, this is the pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אי לשמואל דאמר כולם מבורו למדנו היינו בור"
+   },
+   "problem": "Shmuel and Rav Pappa are exchanged through the whole topic. The view that all of these are learned from the pit is Shmuel's, and the one whose statement is moved on to a subcategory of mav'eh is Rav Pappa (וכי קאמר רב פפא אתולדה דמבעה, lines 6 to 7), not Shmuel. The topic also contradicts the summary and its own source note 'For Shmuel, the pit'.",
+   "fix": "Everywhere in the topic: for Shmuel, who learns all of them from the pit, this is the pit; and Rav Pappa spoke about a subcategory of mav'eh. Misconception: 'Rav and Shmuel both classify...' with the correction 'That is Shmuel's view.' Memory anchor: 'For Shmuel it is a pit; for Rav it is an ox.'"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": 6,
+    "quote": "אלא תולדה דבור כבור"
+   },
+   "problem": "The lines state no ruling. The topic is an analytical step in locating Rav Pappa's statement, and the objects are the pit only for Shmuel, not for Rav. A halachic conclusion is added by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מאי ניהו אי לשמואל דאמר מבעה זו שן"
+   },
+   "problem": "The question what a subcategory of mav'eh is, tested against Shmuel and Rav, is the Gemara's. No Mishnah speaks here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A baraita says that a person is always mu'ad",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "והתנן אדם מועד לעולם"
+   },
+   "problem": "The source is quoted with והתנן and is a Mishnah (Rashi: at the end of chapter 2). The topic's own step 3, summary text and misconception call it a Mishnah, so the screen contradicts itself.",
+   "fix": "A Mishnah says that a person is always mu'ad, whether awake or asleep."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three ways of paying",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מגופו משלם או מן העלייה משלם"
+   },
+   "problem": "Rava's question has two sides, from its body or from the owner's property. The text itself lists only two.",
+   "fix": "are two ways of paying"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "To obligated it in the public domain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "לפוטרה ברהר"
+   },
+   "problem": "The Hebrew says to exempt it in the public domain. The English says the opposite, and contradicts the step's label.",
+   "fix": "To exempt it in the public domain."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שן שפעמים מגולה ופעמים מכוסה"
+   },
+   "problem": "Neither the Gemara nor Rashi here says anything about a rule of doubt. The sentence is an invented addition.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "every hazard that he did make ownerless",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "כל תקלה שלא הפקירה משור למדנו"
+   },
+   "problem": "Rashi says a hazard that he did NOT make ownerless; that is why it is learned from the ox, which is his property.",
+   "fix": "who says\" - every hazard that he did not make ownerless we learned from the ox: just as an ox is his property, and if"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "uncovered, and this is the tooth, which is sometimes uncovered and sometimes covered",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מסיני דממונא הוא ולא קנס"
+   },
+   "problem": "This English belongs to Rashi line 61. Line 36 says that the half damage for pebbles is a law from Sinai, an ordinary payment and not a fine.",
+   "fix": "at Sinai, that it is an ordinary payment and not a fine. And even though"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "at Sinai, that it is an ordinary payment and not a fine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "מגולה הוא דהיינו שן שפעמים מגולה ופעמים מכוסה"
+   },
+   "problem": "This English belongs to Rashi line 36. Line 61 explains mav'eh as the tooth that is uncovered, and the forms niv'eh and mav'eh.",
+   "fix": "uncovered, and this is the tooth, which is sometimes uncovered and sometimes covered: \"Niv'eh\" - which implies that it itself is uncovered and revealed. It teaches \"mav'eh\", that it uncovers something else: \"Bo'eh\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "To obligated it in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "לפוטרו ברהר כי רגל"
+   },
+   "problem": "Rashi's words are to exempt it in the public domain, like the foot. The English says the opposite.",
+   "fix": "To exempt it in the public domain\" - like the foot, for the foot is not"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-003b-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against the Hebrew",
+   "quote": "in terms of the manner of payment",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-003b-l29",
+    "quote": "לרבא דמבעיא ליה"
+   },
+   "problem": "The gloss says that for Rava the manner of payment is different from Trampling. The Hebrew says that this is exactly what Rava was in doubt about (from its body or from the owner's property), so only the extent, half damage, is certainly different.",
+   "fix": "when its legal status is different in terms of the extent of one's liability, and the manner of payment is in doubt",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-003b-l12].en"
+   ],
+   "severity": "S3",
+   "rule": "wording against Rashi",
+   "quote": "his phlegm or his spittle",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-003b-l12",
+    "quote": "אלא אכיחו וניעו"
+   },
+   "problem": "Rashi (lines 18 to 19) explains kicho as the spit of the mouth and ni'o as the moisture of the nose. The shown English gives no nasal mucus, and differs from our glossary. The argument is not affected.",
+   "fix": "his spittle or his mucus",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 560,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Cross references to other pages (28b, 26a, end of chapter 2) beyond what Rashi on this page says; verse references were checked from memory only"
+ ]
+}

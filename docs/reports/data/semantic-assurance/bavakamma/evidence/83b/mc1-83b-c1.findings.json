@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-83b-c1",
+ "daf": "83b",
+ "pageReading": "Lines 1 to 16, Mishnah: one who injures another is liable for five things: damage, pain, healing, loss of work, humiliation. Damage: he is viewed as a slave sold in the market, worth before and worth now (3 to 6). Pain: a burn even on the fingernail with no bruise, what a person like him would take to suffer so (6 to 9). Healing: growths because of the blow yes, otherwise exempt; healed and reopened, liable; fully healed, not liable (9 to 13). Loss of work: as a watchman of cucumbers, since he was already given the value of hand or leg (13 to 15). Humiliation: by the one who humiliates and the one humiliated (15 to 16). Lines 16 to 38, Gemara: why not an actual eye? A baraita compares one who strikes a person to one who strikes an animal, for payment, and adds, if you wish to object, no ransom for a murderer's life but ransom for extremities that do not return. The Gemara asks which striking verse; the one with \"shall be put to death\" is about killing; rather the verse on striking an animal's life beside the verse on a blemish, by striking and striking. It objects from \"a man who strikes any life of a person shall be put to death\": this is with money, because it is compared to striking an animal and because of \"so shall it be given in him\". Lines 38 to 51: what was the difficulty behind \"if you wish to say\"? Why learn from an animal and not from a person; damages from damages, not from death; on the contrary, a person from a person; hence the ransom verse. It is not needed against two punishments, which comes from \"according to his wickedness\", and \"for the life of a murderer\" is extra beyond the rule not to take money and let him off. The comparison to an animal is still needed so that he has no choice between his eye and its value. Lines 51 to 55: Rabbi Dostai ben Yehuda in a baraita: money, since one eye may be large and one small, and there must be one law equal for all. The Gemara objects that perhaps sight is taken for sight; \"for if you do not say so\" is cut off, and line 55 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "for six things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "משום חמשה"
+   },
+   "problem": "The Mishnah says five things and lists five. The topic says six, against its own list, its memory anchor and the page summary.",
+   "fix": "for five things"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "six",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "משום חמשה"
+   },
+   "problem": "Same wrong number in the title and the learning fields: the Mishnah has five payments, not six.",
+   "fix": "five (The five payments; the five payments; five separate payments; the five one by one; each of the five payments)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states \"like this one\": the more pampered he is, the greater his pain.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לפי מה שהוא מעונג רב צערו וכאיבו"
+   },
+   "problem": "This explanation is Rashi on the Mishnah's words. The Gemara on this page says nothing about it.",
+   "fix": "Rashi explains \"like this one\": the more pampered he is, the greater his pain."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "האי לאו מכה הוא הכאה הכאה קאמרינן"
+   },
+   "problem": "The challenge and the answer \"we say striking and striking\" are the Gemara's Aramaic discussion about the baraita, not the baraita itself. The topic's aha moment and quiz answer also credit the Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "for one wickedness you make him exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "רשעה אחת אתה מחייבו"
+   },
+   "problem": "The Hebrew says you make him liable for one wickedness; the text says exempt, the opposite.",
+   "fix": "for one wickedness you make him liable"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "לנפש רוצח למה לי"
+   },
+   "problem": "The topic is an analysis of why verses are needed. No line says that the halacha follows a conclusion, so this ruling is added by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "אמרי מאי קושיא דלמא נהורא שקיל מיניה"
+   },
+   "problem": "Nothing on the page speaks of later practice. The topic ends with an open objection cut off at the foot of the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "דלמא נהורא שקיל מיניה נהורא"
+   },
+   "problem": "The page has no rule about doubts or stringency. The Gemara only says that perhaps the verse means sight for sight.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from damages, and so on. \"And it is still needed: do not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "קישואין ונותן שכירתו של כל יום"
+   },
+   "problem": "This is the English of Rashi line 41, not of this line about the watchman of cucumbers and the daily wages.",
+   "fix": "cucumbers, and [the one who injured him] gives him his wages for each day,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "cucumbers, and [the one who injured him] gives him his wages for each day,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "ואכתי מבעי ליה לא"
+   },
+   "problem": "This is the English of Rashi line 5. This line ends the comment on damages from damages and opens the comment \"and it is still needed\".",
+   "fix": "from damages, and so on. \"And it is still needed: do not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to exclude extremities, which are not a life.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "אדם קל שבייש בושתו"
+   },
+   "problem": "This is the English of Rashi line 45. This line speaks of a person of low standing who humiliated someone.",
+   "fix": "the one who humiliates\" - when a person of low standing humiliated someone, the humiliation he causes"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the one who humiliates\" - when a person of low standing humiliated someone, the humiliation he causes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "למעוטי ראשי אברים שאינן נפש"
+   },
+   "problem": "This is the English of Rashi line 9. This line says that the extra words exclude extremities, which are not a life.",
+   "fix": "to exclude extremities, which are not a life."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "\"That do return\" - after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שאין חוזרין"
+   },
+   "problem": "The Hebrew says that the extremities do not return after they were cut off. The English drops the \"not\" and says the opposite.",
+   "fix": "\"That do not return\" - after"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 349,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The Old French word in Rashi line 4 against an outside dictionary.",
+  "Verse numbers in the shown English were checked from memory of the verses only, because no other source may be opened."
+ ]
+}

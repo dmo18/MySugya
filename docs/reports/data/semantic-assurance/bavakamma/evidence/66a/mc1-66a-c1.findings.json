@@ -1,0 +1,228 @@
+{
+ "reviewId": "mc1-66a-c1",
+ "daf": "66a",
+ "pageReading": "My reading. Lines 1-4: the end of the 65b dispute; 'them' teaches not their offspring (for Beit Shammai); Beit Hillel derive two exclusions from it, changed forms and offspring; 'also' stays difficult for Beit Hillel. Lines 4-8: the disagreement (Rashi: R. Il'a and R. Chanina) is only whether a change acquires; on payment all agree it is as at the start, from the baraita 'like what he stole'. Lines 8-12: is this a refutation of Rav, who has the principal like what he stole and kefel and fourfold/fivefold as at the time of court? Rava: lambs as at the start, money as now. Lines 12-18: Rabbah: a change acquires is written ('that he robbed') and taught (wood and wool; wool dyed before being given, Rashi: first shearing for the priest). Lines 18-28: Rabbah: the Sages said ye'ush acquires, but it is unknown if by Torah law (like a finder, where the owner gave up hope before it came to his hand) or by rabbinic law (it came to him through a prohibition; the ordinance for those who repent). Lines 28-29: Rav Yosef: it does not acquire even by rabbinic law. Lines 29-31: Rav Yosef objects to Rabbah from robbed chametz after Pesach; cut off, with the catchword on line 31.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the ones who disagree here are Rabbi Il'a and Rabbi Chanina.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ר' אילעא ור' חנינא"
+   },
+   "problem": "The Gemara on lines 4 to 5 says only 'one Sage' and 'one Sage'. The names are given by Rashi, as step 4 and learningBlocker of this topic say.",
+   "fix": "Rashi explains that the ones who disagree here are Rabbi Il'a and Rabbi Chanina."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the finder got the item in a forbidden way",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "דכי אתאי לידיה בהתירא"
+   },
+   "problem": "The Gemara says a lost item came to the finder's hand in a permitted way. The text says the opposite and loses the contrast with the robber.",
+   "fix": "But the finder got the item in a permitted way, and the robber got it through a prohibition."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "makes the three cases different",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "לא דמיא לאבידה אבידה"
+   },
+   "problem": "Only two cases are compared, a robbed item and a lost item, as the first half of the same sentence says.",
+   "fix": "makes the two cases different"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "מיהו לא ידעינן אי דאורייתא"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, mentions the Rambam or a later ruling. The page leaves the matter as Rabbah's doubt and Rav Yosef's disagreement.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states: so that he will not need to go around and take trouble over the robbed item itself.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "שלא יהא צריך לחזר ולטרוח אחר הגזילה עצמה"
+   },
+   "problem": "The Gemara says only 'because of the ordinance for those who repent'. The explanation is Rashi's, as the glossary says.",
+   "fix": "Rashi explains: so that he will not need to go around and take trouble over the robbed item itself."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah (continuing)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ורב יוסף אמר יאוש אינו קונה"
+   },
+   "problem": "The statement that ye'ush does not acquire, even by rabbinic law, is Rav Yosef's, against Rabbah.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לא ידעינן אי דאורייתא אי דרבנן"
+   },
+   "problem": "The lines state no ruling. Rabbah is in doubt, Rav Yosef disagrees, and the objection is cut off at the foot of the amud. The field presents an open question as settled halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "since he can say, \"I will give it to another\". But before",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ליה רב כי השתא דהא כרבה ס\"ל"
+   },
+   "problem": "This English belongs to Rashi line 22. Line 6 says that Rav makes him pay as it is now, since he holds like Rabbah.",
+   "fix": "Rav makes him pay as it is now, since he holds like Rabbah,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Rav makes him pay as it is now, since he holds like Rabbah,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "דיכול לומר לאחר אתננו אבל קודם"
+   },
+   "problem": "This English belongs to Rashi line 6. Line 22 explains why no priest can sue: he can say that he will give it to another.",
+   "fix": "since he can say, \"I will give it to another\". But before"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "when he gives back, he does need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "וכי מהדר לא בעי"
+   },
+   "problem": "The Hebrew has a negative: he does not need to return the things themselves. Read with line 13 the English says the opposite.",
+   "fix": "he certainly acquired them, and when he gives back, he does not need"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "it is forbidden?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "הבעלים שהיא מותרת"
+   },
+   "problem": "The Hebrew says the lost item is permitted. The background item of topic 3 also says permitted.",
+   "fix": "the owner gave up hope of it, it is permitted? The verse says: \"that"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 357,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Citations in the shown English to passages outside the packet (Leviticus 5:23, Bava Kamma 93b and 96b, Chullin 135a) were checked from memory only; no source outside the packet was opened.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-9b-c2",
+ "daf": "9b",
+ "pageReading": "Lines 1-7: the Gemara rejects 'a third of his house' (three mitzvot would take it all); Rabbi Zeira: up to a third in the mitzvah for beautification (3-4); Rav Ashi asks from inside or outside, unresolved (4-5); in Eretz Yisrael in Rabbi Zeira's name: up to a third is his own, beyond it is the Holy One's (5-7). Lines 7-14 Mishnah: whatever I must guard I prepared its damage; part of its damage counts as all; property without me'ilah, of members of the covenant, with owners; every place except the damager's own domain, and the domain of injured and damager; the damager pays from the best land. Lines 14-32 Gemara: baraita: ox or pit given to a deaf-mute, imbecile or minor, liable, not so with fire. Tied ox and covered pit would match an ember (no difference); loose ox and open pit would match a flame, but Reish Lakish in Chizkiyah's name says a flame is liable. Answer: tied, covered, ember: an ox gets loose, a cover falls off, an ember dims. For Rabbi Yochanan (flame also exempt): loose ox, open pit; the deaf-mute's handling causes the fire damage but not the others. Lines 32-39 baraita: ox stricter (kofer, thirty for a slave, no benefit once sentenced, goes and damages); pit stricter (made for damage from the start, mu'ad from the start); catchword at 39.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Yochanan said in the name of Chizkiyah",
+   "problem": "The two sages are exchanged through the topic. Reish Lakish says in the name of Chizkiyah that one who gave a flame must pay; Rabbi Yochanan says that even for a flame he does not pay (lines 28-29).",
+   "fix": "Swap the names everywhere: Reish Lakish in the name of Chizkiyah says a flame makes him pay; Rabbi Yochanan says even a flame does not; resolution: for Reish Lakish the ember dims, for Rabbi Yochanan the flame harms only through the deaf-mute's handling.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמר ריש לקיש משמיה דחזקיה לא שנו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "problem": "The question whether the third is from inside or outside is asked by Rav Ashi, not Rabbi Zeira.",
+   "fix": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "בעי רב אשי שליש מלגיו"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מכאן ואילך משל הקב\"ה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (accepts / rejects)",
+   "quote": "The Gemara accepts this.",
+   "problem": "The Gemara rejects the idea that one spends a third of all one's property; this says it accepts it.",
+   "fix": "The Gemara rejects this.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ליתיב לכוליה ביתיה אלא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that one who damaged hekdesh does not pay.",
+   "problem": "No Gemara line on this page says this; it is Rashi on the Mishnah.",
+   "fix": "Rashi states that one who damaged hekdesh does not pay.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "אבל אם הזקתי נכסי הקדש איני חייב"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah treats three dangerous things in different ways",
+   "problem": "The ox, pit and fire and their different laws are in the baraita; the Mishnah on this amud names none of the three.",
+   "fix": "The baraita treats three dangerous things in different ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     17
+    ],
+    "quote": "ת\"ר כל שחבתי בשמירתו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "then three for the pit",
+   "problem": "The baraita gives two points for the pit (made for damage from the start, and mu'ad from the start), not three.",
+   "fix": "first four points for the ox, then two for the pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "שהבור תחילת עשייתו לנזק ומועד מתחילתו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (wrong number)",
+   "quote": "In what way is each of the three stricter than the other?",
+   "problem": "This baraita compares only two, the ox and the pit; there is no third on these lines.",
+   "fix": "In what way is each of the two stricter than the other?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "חומר בשור מבבור חומר בבור מבשור"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the line",
+   "quote": "to leave out a non-Jew, for one is not liable for damage done to him",
+   "problem": "The English belongs to Rashi line 40; this line says it is on me to prepare and repair.",
+   "fix": "its damage\" - it is on me to prepare and repair",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "את נזקו עלי להכשיר ולתקן את"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the line",
+   "quote": "it is on me to prepare and repair",
+   "problem": "The English belongs to Rashi line 26; this line leaves out a non-Jew, for whose damage one is not liable.",
+   "fix": "to leave out a non-Jew, for one is not liable for damage done to him:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "לאפוקי נכרי דאינו חייב בנזקיו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (liable / exempt)",
+   "quote": "I am not exempt",
+   "problem": "Rashi says one is not liable for damaging hekdesh; the English says the opposite.",
+   "fix": "of hekdesh, I am not liable, for we learn all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "הקדש איני חייב"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "for he did guard it properly",
+   "problem": "Rashi says the owner of the pit pays because he did not guard it properly.",
+   "fix": "for he did not guard it properly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     62
+    ],
+    "quote": "חייב לשלם שלא שמרו כראוי"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 377,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "External citations inside Rashi (Shabbat 133b, Avodah Zarah 3a, Bava Batra 21a) were not looked up; only their English was compared with the printed line.",
+  "The scan of the printed page was not available."
+ ]
+}

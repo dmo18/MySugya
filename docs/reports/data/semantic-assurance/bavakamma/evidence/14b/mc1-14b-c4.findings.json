@@ -1,0 +1,196 @@
+{
+ "reviewId": "mc1-14b-c4",
+ "daf": "14b",
+ "pageReading": "Line 1 opens with the answer begun at the foot of 14a (Rav Nachman bar Yitzchak): three principles in four places. Lines 1-4 Mishnah: appraisal of money, worth money, before a court, by witnesses who are free men and members of the covenant, women included, damaged and damager in payment. 4-9 Gemara: what is appraisal of money; Rav Yehuda: only in money; baraita of cow and cloak, appraised in money. 9-14 baraita: worth money means only property with achrayut, but if the damaged party seized movables the court collects from them; how implied? 14-20 Rabbah bar Ulla (not subject to ona'ah, rejected; acquired with money, rejected); Rav Ashi: worth money and not money. 20-24 Rav Yehuda bar Chinnana to Rav Huna son of Rav Yehoshua: contradiction with baraita including even bran. 24-29 answer: orphans; challenge from latter clause; seized in the father's lifetime (Rava citing Rav Nachman). 29-32 before a court excludes one who sold property; objection from a loan; rather excludes a court of laymen. 33-37 by witnesses excludes admitting a fine then witnesses (exempt); for the view he is liable, the latter clause was needed. 38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "appraised, but whether it is less or more he should take it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "שיהו ב\"ד שמין"
+   },
+   "problem": "The line reads 'It should be only in money: that the court appraises'. The English shown belongs to Rashi line 18 and says something this line does not.",
+   "fix": "\"Is to be only in money\" - that the court should appraise"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "\"Is to be only in money\" - that the court should appraise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "הן חסר והן יותר יטלנה"
+   },
+   "problem": "The line says the appraisal is not made, but whether it is less or more he takes it. The English shown belongs to Rashi line 8.",
+   "fix": "appraised, but whether it is less or more he should take it."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity; P7",
+   "quote": "since movable property of orphans is pledged to a creditor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "דמטלטלי דיתמי לא משתעבדי לבעל חוב"
+   },
+   "problem": "Rashi says movable property of orphans is NOT pledged to a creditor. This also contradicts step 11 of the topic on the same screen.",
+   "fix": "one does not, since movable property of orphans is not pledged to a creditor, for it can be said that after"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing Rava in the name of Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר רבה בר עולא דבר השוה כל כסף"
+   },
+   "problem": "The explanation 'something worth any amount of money' is said by Rabbah bar Ulla, not Rava in the name of Rav Nachman.",
+   "fix": "Rabbah bar Ulla"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "שתפס מחיים הכא נמי שתפס מחיים"
+   },
+   "problem": "Nothing on the page says anything about accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "שתפס מחיים הכא נמי שתפס מחיים"
+   },
+   "problem": "The page states no halachic ruling here; these lines only reconcile two baraitot. The bottom line is derived by the write-up and declared as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "the three explanations of what is excluded",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אלא פרט לב\"ד הדיוטות"
+   },
+   "problem": "The Gemara offers only two explanations of what 'before a court' excludes (one who sold his property, and a court of laymen); the loan case is an objection.",
+   "fix": "the two explanations of what is excluded",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "מאי איכא למימר סיפא אצטריך ליה"
+   },
+   "problem": "The page states no rule about doubt and no stringency at all.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, reversed polarity",
+   "quote": "afterwards witnesses come: he is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "באו עדים שהוא פטור"
+   },
+   "problem": "The Gemara says he is exempt, not liable.",
+   "fix": "This excludes one who admits to a fine and afterwards witnesses come: he is exempt."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "External verse and tractate references beyond what is on the page (checked from memory only)."
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-72b-c1",
+ "daf": "72b",
+ "pageReading": "Lines 1-2: end of Rav Chavivi's argument from 72a: if the law is by Torah law, the first small cut forbids the animal and the rest is not its owner's. Lines 2-4: Rav Acha son of Rava: he is liable for that little bit. Lines 4-5: Rav Ashi: do not put it off so; \"and slaughters it\", all of it, is required and is missing. Line 5: but it is difficult. Lines 5-7: the reply quotes Rav Gamda in the name of Rava: part of the simanim were cut outside and finished inside. Lines 8-17 Mishnah: two witnesses to both acts who are found conspiring pay everything; two and two others, all conspiring: the first pay double, the last pay three; only the last: he pays double, they pay three; one of the last: second testimony void; one of the first: all void, for without theft there is no slaughter or sale. Rashi: three is for an ox and where the last were found conspiring first; with one of the last he pays double and they are exempt; with one of the first he and they are exempt; with both of the first the first testimony is not void and they pay double. Lines 18-19: Abaye: a conspiring witness is disqualified retroactively; Rava: from now on. Lines 20-22: Abaye's reason, wicked from when he testified. Lines 22-24: Rava's reason, a novelty, two against two, so only from the novelty onward. Lines 24-26: some say Rava too holds like Abaye, and his reason here is because of (cut off). The dispute is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three others",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ומכר על פי שנים אחרים"
+   },
+   "problem": "The Mishnah speaks of two witnesses for the theft and two others for the slaughter or sale. The topic says three witnesses, three others, three pairs and three testimonies throughout. (The payment of three is right.)",
+   "fix": "Two witnesses, two others, two pairs, two testimonies in every listed field; \"payment of three\" stays."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three against three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "דהא תרי ותרי נינהו"
+   },
+   "problem": "The Gemara says two against two. The topic says three against three, three and three, or three other witnesses.",
+   "fix": "Two against two (two and two; two witnesses facing two other witnesses)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כי קא מחייב כגון ששחט מקצת סימנין בחוץ"
+   },
+   "problem": "The page only gives Rav Gamda's explanation of when he is liable. It says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Gamda, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אלא קשיא א\"ל הכי אמר"
+   },
+   "problem": "\"But it is difficult\" is the objection said before the reply that quotes Rav Gamda. Rav Gamda's words begin only after \"this is what he said\"; the shown English gives the objection to Rav Acha son of Rava.",
+   "fix": "Rav Acha son of Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains that he is liable and they are exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "והוא פטור והן פטורין"
+   },
+   "problem": "Rashi says that he (the accused) is exempt and they are exempt, since all the testimony is void.",
+   "fix": "Rashi explains that he is exempt and they are exempt."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: if he testified in Nisan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "העיד בניסן והוזם על עדות זו באייר"
+   },
+   "problem": "The Nisan and Iyar example is Rashi's, not the Gemara's. The same topic's learningBlocker rightly calls it Rashi's example.",
+   "fix": "Rashi explains: if he testified in Nisan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Is a conspiring witness disqualified retroactively",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אביי אמר למפרע הוא נפסל רבא אמר מכאן ולהבא הוא נפסל"
+   },
+   "problem": "The dispute is not decided on this amud, as the topic's own resolution says, and the last reason is cut off. No ruling may be shown, and the text is only a question.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "he is obligated and they are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "והוא פטור והן פטורין"
+   },
+   "problem": "Rashi says that he is exempt, not obligated.",
+   "fix": "is all the testimony\" - and he is exempt and they are exempt,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "if he testified in Nisan and was found conspiring about this testimony in Iyar,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "אין משלמין שהרי בטלה עדותן כבר"
+   },
+   "problem": "The English belongs to Rashi line 26. This line says that they do not pay, for their testimony was already void.",
+   "fix": "they do not pay, for their testimony was already void"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "they do not pay, for their testimony was already void",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "העיד בניסן והוזם על עדות זו באייר"
+   },
+   "problem": "The English belongs to Rashi line 17. This line gives the example of testifying in Nisan and being found conspiring in Iyar.",
+   "fix": "if he testified in Nisan and was found conspiring about this testimony in Iyar,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "conspiring, the first testimony is void; rather,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "לא בטלה עדות ראשונה אלא"
+   },
+   "problem": "Rashi says that the first testimony is not void when both are found conspiring; rather they pay double. The English dropped the \"not\".",
+   "fix": "conspiring, the first testimony is not void; rather,"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "Rava points out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רבא אמר מכאן ולהבא הוא נפסל עד זומם חידוש הוא"
+   },
+   "problem": "The reason is the Gemara's explanation of Rava, as the steps label it (\"Gemara, explaining Rava\"), and a second version gives him another reason. The field puts it in his own mouth.",
+   "fix": "In the first version, Rava's reason is that there are two witnesses against two.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "Rav Gamda, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "א\"ל הכי אמר רב גמדא משמיה דרבא"
+   },
+   "problem": "The answer is told by one of the two speakers in the exchange (Rav Ashi in the shown English), who quotes Rav Gamda. The label leaves out who quotes it.",
+   "fix": "Rav Ashi, quoting Rav Gamda in the name of Rava",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 313,
+  "rashiLinesChecked": 30,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Whether the Hebrew matches a printed Vilna page: not visible from the packet.",
+  "The explanation the Gemara gives of \"they pay everything\", which Rashi cites: it is not on this amud."
+ ]
+}

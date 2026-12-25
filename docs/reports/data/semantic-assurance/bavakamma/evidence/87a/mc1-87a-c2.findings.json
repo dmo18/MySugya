@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-87a-c2",
+ "daf": "87a",
+ "pageReading": "Line 1: completion of the baraita begun on 86b, Rabbi Yehuda exempts a blind person from all laws in the Torah. Lines 2-6: the Gemara asks his reason and derives it from 'and the congregation shall judge between the smiter and the avenger of blood'. Lines 6-8: another baraita, a blind person has no boshet and is exempt from all mitzvot. Lines 8-12: Rav Sheisha son of Rav Idi derives it from 'commandments, statutes and laws'. Lines 12-20: Rav Yosef first would celebrate if the halakha follows Rabbi Yehuda; after Rabbi Chanina's statement he would celebrate if it does not. Lines 20-30: Mishnah, person versus ox, parents and Yom Kippur liable, Hebrew and Canaanite slaves (Rabbi Yehuda: slaves have no boshet), deaf-mute, shoteh, minor, slave and woman, parents with bruise and Shabbat exempt, own Canaanite slave exempt. Lines 30-34: Rabbi Elazar asks Rav who gets payment for injuring another's minor daughter, two sides. Line 35: catchword; answer is on 87b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Another baraita, citing Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר קרא ושפטו העדה"
+   },
+   "problem": "Lines 2 to 6 are the Gemara's own explanation of Rabbi Yehuda's reason; the other baraita only opens at תניא אידך on line 6.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מכל דינים שבתורה"
+   },
+   "problem": "These fields speak of three exemptions, but the topic has only two (from all the laws and from all the mitzvot), and each field names only a first and a second.",
+   "fix": "two exemptions"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three verses.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואלה המצות החקים והמשפטים"
+   },
+   "problem": "Only two verses are brought (Numbers for the laws, Deuteronomy for the mitzvot), and the correction itself names only two.",
+   "fix": "There are two verses."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מריש הוה אמינא מאן דאמר הלכה"
+   },
+   "problem": "Nothing on the page says this became accepted practice; Rav Yosef leaves open whether the halakha follows Rabbi Yehuda.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Rav Yosef was blind.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "סגי נהור הוה"
+   },
+   "problem": "The Gemara on these lines does not say Rav Yosef was blind; Rashi does.",
+   "fix": "Rashi states that Rav Yosef was blind."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לי אין הלכה כרבי יהודה"
+   },
+   "problem": "The page states no halakhic ruling; Rav Yosef only says what he would do if told one way or the other. The field also contradicts the topic's own resolution.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "באחרים פטורין אבל משלמין לאחר זמן"
+   },
+   "problem": "Neither the Mishnah nor Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 reversed term",
+   "quote": "or obligated from all of them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "פטור מכולן מפני שהוא נדון בנפשו"
+   },
+   "problem": "The alternative to being liable is being exempt (פטור); 'obligated from all of them' reverses the term and makes the question garbled.",
+   "fix": "or exempt from all of them",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he is liable [to death] until he makes in them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אין חייב עד שיעשה בהן"
+   },
+   "problem": "The Hebrew says he is not liable until he makes a bruise; the English drops the 'not'.",
+   "fix": "he is not liable [to death] until he makes in them"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"I gave my daughter to this man\"; we see that it is in his power",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "חבורה באלו הן הנחנקין"
+   },
+   "problem": "This English belongs to another line (Rashi 22); line 8 reads 'a bruise, in the chapter These are the ones who are strangled (Sanhedrin'.",
+   "fix": "a bruise, [as taught] in [the chapter] \"These are the ones who are strangled\" (Sanhedrin,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a bruise, [as taught] in [the chapter] \"These are the ones who are strangled\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "בתי נתתי לאיש הזה"
+   },
+   "problem": "This English belongs to Rashi 8; line 22 quotes the verse 'I gave my daughter to this man; so it is in his power'.",
+   "fix": "\"I gave my daughter to this man\"; we see that it is in his power"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "they are exempt from the start",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "מתחלה הן חייבין"
+   },
+   "problem": "The Hebrew says they are liable from the start, the opposite of the English.",
+   "fix": "they are liable from the start, only that they have nothing"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-087a-l06].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of a quoted verse",
+   "quote": "And this is the commandment, statutes, and laws",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-087a-l06",
+    "quote": "וְאֵלֶּה הַמִּצְוֹת הַחֻקִּים וְהַמִּשְׁפָּטִים"
+   },
+   "problem": "The Gemara's Hebrew quotes the verse as 'and these are the commandments' (plural), while the English gives the singular 'this is the commandment'.",
+   "fix": "And these are the commandments, the statutes, and the laws",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 25,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Exact verse wording and citation numbers were checked from memory only, as no outside text may be opened."
+ ]
+}

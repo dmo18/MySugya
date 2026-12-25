@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-20a-c3",
+ "daf": "20a",
+ "pageReading": "Lines 1 to 5: a goat climbs for a turnip on a barrel, eats it and breaks the barrel; Rava obligates full damage for both, since climbing is also its way. Lines 5 to 8: Ilfa: an animal in the public domain that stretches its neck and eats from another animal's back is liable, since that back is like the courtyard of the damaged one. Lines 8 to 11: a teaching about a basket slung behind a man is offered as support and deflected: it jumped, as Rava said. Lines 11 to 15: Rava said this on Rabbi Oshaya, who exempts walking and eating and obligates standing and eating. Lines 15 to 18: Rabbi Zeira asks about a sheaf rolling from the private to the public domain. Lines 18 to 24: a teaching of Rabbi Chiyya is offered as proof and rejected in two ways: it speaks of the parts of the load, or of a long stalk of fodder. The question is left open. Lines 24 to 28: to which case does the Mishnah's exemption refer: Rav says all, by the rule of one who acts unusually and another who does so with him; Shmuel says only produce, but for garments and vessels he is liable. Lines 28 to 32: Reish Lakish agrees with Rav, as in his ruling on two cows. Lines 32 to 35: Rabbi Yochanan rules as Shmuel does yet accepts the ruling on the cows, since people do put down cloaks but lying there is not an animal's way. Lines 35 to 40: the measure of benefit: Rabbah, value of stalks; Rava, barley at a cheap price; a baraita for each, undecided. Lines 41 to 47: Rav Chisda tells Rami bar Chama of the question of one who lives in another's courtyard without his knowledge; it is placed in a courtyard not for rent and a man who usually rents; the owner's side is cut off at the foot of the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "בעי ר' זירא"
+   },
+   "problem": "The question about rolling food is asked by Rabbi Zeira, not Rabbi Chiyya. The summary, the step notes and the shown English all name Rabbi Zeira.",
+   "fix": "Name Rabbi Zeira as the one who asks, in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דתני רבי חייא"
+   },
+   "problem": "The teaching about the load partly inside and partly outside is taught by Rabbi Chiyya, not Rabbi Zeira; line 23 says so again.",
+   "fix": "Name Rabbi Chiyya as the one who taught it, in every listed field."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "לא אימא אכלה"
+   },
+   "problem": "The rejection \"No, say\" is the anonymous Gemara. No named sage speaks here, and Rabbi Zeira is the one who asked the question.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara suggests this and accepts it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "מתגלגל ואתי לא אימא אכלה"
+   },
+   "problem": "The Gemara says \"No\" and rejects the suggestion that the teaching is about rolling food. The topic's own resolution says it is rejected.",
+   "fix": "The Gemara suggests this but does not accept it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לימא מסייע ליה היתה"
+   },
+   "problem": "Nothing on the line calls the teaching about the basket a Mishnah, and the English shown beside it calls it a baraita (Tosefta). The wrong layer is credited and the screen contradicts itself.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number, or S2 as an inconsistent count",
+   "quote": "The goat did three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אליפתא ואדנא נזק שלם"
+   },
+   "problem": "Rava rules on two things, the turnip eaten and the barrel broken. \"Three things\" does not fit \"full damage for both\" in the same sentence and suggests a third damage.",
+   "fix": "The goat did two things, ate the turnip and broke the barrel, and Rava made its owner pay full damage for both.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "כסות עבדי אינשי דמנחי גלימי"
+   },
+   "problem": "The lines only separate a garment, which people put down, from an animal, whose way is not to lie down. There is no rule about doubt anywhere on the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "תניא כוותיה דרבה תניא כוותיה דרבא"
+   },
+   "problem": "The page brings a baraita for Rabbah and one for Rava and decides nothing; the topic's own resolution says so. One side of an undecided dispute is given as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "another person usually gives his animal, a kav or two kav",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "בפתילה דאספסתא משוי"
+   },
+   "problem": "The English belongs to Rashi 59. This line says that Rabbi Chiyya spoke about a stalk of fodder.",
+   "fix": "Rabbi Chiyya spoke, it was about a stalk of fodder: a load"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "Rabbi Chiyya spoke, it was about a stalk of fodder: a load",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "שאדם אחר רגיל ליתן לבהמתו"
+   },
+   "problem": "The English belongs to Rashi 24. This line is about what another person usually gives his animal and explains \"Therefore\" and \"if it ate wheat\".",
+   "fix": "another person usually gives his animal, a kav or two kav. \"Therefore\" - since we estimate by something that is fit for it, \"if it ate wheat or anything that is bad for it\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English says the opposite of the Hebrew",
+   "quote": "it is liable in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "דלא נהנית פטורה ברשות הרבים"
+   },
+   "problem": "Rashi says exempt, not liable.",
+   "fix": "since it did not benefit, it is exempt in the public domain"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English says the opposite of the Hebrew",
+   "quote": "This one does benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "זה לא נהנה"
+   },
+   "problem": "The Hebrew has a negative: this one does not benefit, since houses are available to him for free.",
+   "fix": "\"This one does not benefit\" - for houses are available to him for free."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P7",
+   "quote": "feed it barley only at a cheap price. He gives",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מאכיל לה שעורין אלא בזול יתן"
+   },
+   "problem": "The words \"at a cheap price\" go more naturally with \"he gives\", in contrast to \"he does not give him the market price\" (Rashi 51 to 52). The full stop leaves \"He gives\" with no object before \"as we say\" (Rashi 54).",
+   "fix": "feed it barley; rather, he gives at a cheap price, (with Rashi 52: for perhaps he would not)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 635,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Whether the basket teaching stands in the Tosefta place the shown English gives; no outside source was opened.",
+  "Rashi's reference to Bava Batra 146b was not looked up."
+ ]
+}

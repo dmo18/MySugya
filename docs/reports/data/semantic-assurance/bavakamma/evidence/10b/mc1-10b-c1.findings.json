@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-10b-c1",
+ "daf": "10b",
+ "pageReading": "Lines 1-2: end of the case of adding a bundle, from 10a: if the fire would not have gone without him it is obvious, if it would have, what did he do. Lines 2-6: Rav Pappa objects from a baraita: five sat on a bench, one more came and broke it, the last is liable; Rav Pappa: such as Pappa bar Abba. Lines 6-9: the same dilemma, and how is the baraita explained. Lines 9-12: without him it would break in two hours, now in one. Lines 12-13: he can answer that from him alone it would not have broken. Lines 13-16: it broke as he leaned on them, and his force is like his body. Lines 17-21: baraita of ten men with ten sticks: all exempt; Rabbi Yehudah ben Beteira: one after another, the last is liable. Lines 21-25: not speaking of killing, or not of a dispute; like the Rabbis against Rabbi is acceptable, like Rabbi Yehudah ben Beteira against the Rabbis is not. Lines 25-27: 'payments of its damage' teaches that the owners deal with the carcass. Lines 27-34: sources: Rabbi Ami (shall complete it), Rav Kahana (up to the torn animal), Chizkiyah and his school (the dead one is the injured party's), with Abaye explaining the school's proof. Lines 34-39: why all three verses are needed. Lines 39-43: Rav Kahana asks Rav why a verse is needed, since even bran may be paid; it is needed for the lost value of the carcass. Lines 43-44: is this a dispute of Tannaim; a baraita on 'if it is torn' is cut off, with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[3].label",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hours",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מיתבר בתרי שעי"
+   },
+   "problem": "The Hebrew says that without him it would have broken in two hours (תרי שעי), not three. The label 'One hour, not three' has the same error, and the step's own source note says 'In two hours'.",
+   "fix": "two hours (label: One hour, not two)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "ולימא להו אי לאו"
+   },
+   "problem": "The counterargument 'let him say to them' is the Gemara's own anonymous objection. Rav Pappa is named only for the objection from the bench baraita and the remark on Pappa bar Abba.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "only the last one is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "האחרון חייב"
+   },
+   "problem": "Rabbi Yehudah ben Beteira says that the last one is liable, not exempt.",
+   "fix": "only the last one is liable"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ולא כרבנן לא מוקמינן"
+   },
+   "problem": "Nothing on the page speaks of later practice. The lines say only how the baraita is explained.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "רב כהנא אמר מהכא"
+   },
+   "problem": "The derivation from the torn animal verse is Rav Kahana's, not Abaye's. The summary and the step's own note ('Rav Kahana's verse') name Rav Kahana.",
+   "fix": "Rav Kahana"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר אביי אי ס\"ד נבילה דמזיק"
+   },
+   "problem": "The explanation that the verse could have written 'an ox for the ox' and stopped is Abaye's, not Rav Kahana's.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah speaks of the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "תנאי היא דתניא"
+   },
+   "problem": "The quotation is opened by דתניא, so it is a baraita, as the topic's own overview and learning blocker say.",
+   "fix": "A baraita speaks of the verse"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "לא נצרכא אלא לפחת נבילה"
+   },
+   "problem": "No line states a halachic ruling here. The topic ends with an open question (whether it is a dispute of Tannaim) cut off at the foot of the amud, and the rest is Rashi's explanation, not a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "the last one is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דאחרון חייב"
+   },
+   "problem": "Rashi says it had to be taught that the last one is liable (חייב). The English says the opposite.",
+   "fix": "it had to teach that the last one is liable"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "without him it would have broken at all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "לא הוה מיתבר כלל"
+   },
+   "problem": "The Hebrew has a negative: without him it would not have broken at all. The English drops the 'not'.",
+   "fix": "a case where without him it would not have broken at all,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "of death until the time of standing in court",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "לו מה שפחתתו מיתה"
+   },
+   "problem": "This English translates Rashi entry 69, not this line. The Hebrew here says: for him what death took from its value; 'payments of damage teaches', a term of completing; the owners take the carcass.",
+   "fix": "for him what death took from its value: \"Payments of damage teaches\" etc. - from the word for completing, he completes it for the one harmed: \"The owners deal with the carcass\" - that is to say, they take the carcass:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "for him what death took from its value",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "מיתה ועד שעת העמדה בדין פסידא דניזק"
+   },
+   "problem": "This English translates Rashi entry 58, not this line. The Hebrew here says that the loss from death until the time of standing in court falls on the one harmed, and what the one who did damage pays.",
+   "fix": "of death until the time of standing in court, it is the loss of the one harmed, and the one who did damage pays him what the damage is, more than the money that the carcass was worth at the time of death:"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-010b-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "Added gloss in tension with the Hebrew",
+   "quote": "Since he could have potentially broken it even on his own",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-010b-l02",
+    "quote": "כְּגוֹן פָּפָּא בַּר אַבָּא"
+   },
+   "problem": "The added reason is not in the Hebrew. Rashi (entry 15) says only that he was a fleshy man, and on lines 12 and 13 the last man argues that from him alone it would not have broken. That argument belongs to one proposed case, so the conflict is not certain.",
+   "fix": "Drop the added reason, or say only that he was a very heavy man.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 462,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "The content of topic bavakamma-009b-s02, which is linked as related and required: 9b is not in the packet.",
+  "Rashi's references to Sanhedrin 78a, Shabbat 48a and Bava Metzia 94b, and the English's reference to 7a, against those pages: they are not in the packet."
+ ]
+}

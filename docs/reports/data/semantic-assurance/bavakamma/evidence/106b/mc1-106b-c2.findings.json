@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-106b-c2",
+ "daf": "106b",
+ "pageReading": "L1-8: continuation (from 106a) of Rav Acha Saba to Rav Ashi: if he is liable when witnesses come, the offering for the later oath is understood since he can retract and admit; if he is exempt, how can we obligate an offering, when as of now he has not admitted. L8-24: Rabbi Chiya bar Abba in Rabbi Yochanan's name: claiming theft of a deposit pays double, and four or five if slaughtered or sold, compared to a thief; objection that a thief pays double without oath; hekeish; for the view that both verses are about the claimant, 'the thief'. L24-35: Rabbi Chiya bar Abba objects from a baraita (ox eaten, double only); answer: eaten as nevelah; why not tereifah or ben pekuah (Rabbi Meir), or after 'go give him' (Rava: exempt; 'you are obligated to give him': liable); partner; he took one of two or three. L35-45: theft claim on a lost item pays double; Rabbi Abba bar Memel objects from the minor baraita; eaten while a minor; emend to eating and claim; Rav Ashi: not alike, lost item comes from one with understanding. L45-48: theft claim on a deposit liable only with partial denial and admission (ki hu zeh); disagrees with Rabbi Chiya bar Yosef, whose words are cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[2].label",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Yochanan bar Abba",
+   "problem": "The names are exchanged throughout the topic. The statement is Rabbi Chiya bar Abba in the name of Rabbi Yochanan, and it disagrees with Rabbi Chiya bar Yosef (line 47), not with a 'Rabbi Yochanan bar Yosef'.",
+   "fix": "Rabbi Chiya bar Abba in the name of Rabbi Yochanan; Rabbi Chiya bar Yosef; 'According to Rabbi Yochanan'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "ואמר ר' חייא בר אבא א\"ר יוחנן"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines end on a difficulty within an analysis of Rav's view; no ruling is stated, and nothing says the halacha follows it.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מיהת לא אודי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice; the unit ends with 'he took one of two or three answers'.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אלא חדא מתרי ותלתא נקט"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: not fit for eating.",
+   "problem": "The Gemara says only 'slaughter that is not fit'; the words 'for eating' are Rashi's (Rashi lines 30 and 31).",
+   "fix": "Rashi explains: not fit for eating.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "שאינה ראויה שמה שחיטה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "there is one who forbids it without slaughter",
+   "problem": "Rashi says there is one who permits it without slaughter; the text says the opposite.",
+   "fix": "there is one who permits it without slaughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "דמכשר ליה בלא שחיטה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiya bar Abba, to Rabbi Yochanan",
+   "problem": "The 'you are obligated to give it to him' clause is the second half of Rava's statement quoted by the Gemara, not Rabbi Chiya bar Abba speaking.",
+   "fix": "Gemara, citing Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דהא אמר רבא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a thief and one who claims that a thief stole it were compared, since the verses are next",
+   "problem": "The English belongs to a different line; this line says we obligate him an oath offering for the second oath, since because an oath does not.",
+   "fix": "we obligate him to bring an offering for an oath for the second oath; for because an oath does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "מחייבינן ליה קרבן שבועה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "we make him bring an offering for an oath for the second oath; for the rule that an oath does not",
+   "problem": "The English belongs to Rashi line 3; this line says a thief and one who claims a thief stole it (were compared), since the verses are adjacent.",
+   "fix": "a thief and one who claims that a thief stole it, since the verses are next",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "וטוען טענת גנב דסמיכי קראי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "should not obligated him",
+   "problem": "Rashi says 'do not exempt him' (although an oath does not take effect on an oath); the English says not to obligate him.",
+   "fix": "should not exempt him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לא תפטריה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (negation dropped)",
+   "quote": "\"has admitted\" - between this one and that one",
+   "problem": "The comment reads 'as of now he has not admitted'; the English reads, across lines 6 and 7, 'he has admitted'.",
+   "fix": "has not admitted\" - between this one and that one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "לא אודי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording (loose illustration)",
+   "quote": "A deposit divided in three",
+   "problem": "The page speaks only of denying part and admitting part; the item announces three parts and names two.",
+   "fix": "A deposit of which the guardian admits part and denies part",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna image",
+  "Exodus verse numbering checked from memory only"
+ ]
+}

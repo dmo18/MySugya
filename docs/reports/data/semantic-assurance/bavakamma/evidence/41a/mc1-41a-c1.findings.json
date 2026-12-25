@@ -1,0 +1,364 @@
+{
+ "reviewId": "mc1-41a-c1",
+ "daf": "41a",
+ "pageReading": "Lines 1-9: end of a statement begun on the previous amud (Abaye): one might have thought the ox is like one that killed her. Rava (1-4): it had relations with her and did kill her; the horn means harm, this means its own pleasure. They differ (4-7) on an ox that trampled a child in the injured party's courtyard: Abaye kofer, Rava none. Baraita like Rav (7-9): a stadium ox is not liable to death and is fit for the altar, as if compelled. Mishnah (9-14): ox killed a person: mu'ad pays kofer, tam exempt, both oxen die; same for boy and girl; slave or maidservant thirty sela whatever the worth. Gemara (14-34): since a tam is killed, how is there a mu'ad? Rabbah: assessed for three people. Rav Ashi: assessment is nothing; it endangered three. Rav Zevid: killed three animals; challenged. Rav Shimi: three non-Jews; challenged. Reish Lakish: three tereifah people; challenged. Rav Pappa: killed and fled to the marsh, twice stated. Rav Acha son of Rav Ika: the refuting witnesses were refuted; fine for making the ox mu'ad, but for warning the man he can say he did not know; they say he stood by it each time. Ravina: they know the owner but not the ox; he should have guarded the whole herd. Baraita (34-43): a stoned ox is a nevelah and already forbidden, so 'its flesh shall not be eaten' forbids it even if slaughtered after the verdict; benefit from 'the owner shall be clear', explained by Shimon ben Zoma. Gemara (43-51): perhaps the verse forbids benefit from a stoned ox, like Rabbi Abbahu in the name of Rabbi Elazar, that 'not eat' covers eating and benefit unless spelled out as for nevelah. Reply (51-55): here eating is from 'shall be stoned', so for benefit alone it would say 'not benefit', or omit 'its flesh'; it teaches that even slaughtered it is forbidden. Mar Zutra's objection opens (55) and is cut off at the catchword (56).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רבא אמר לעולם דרבעה וקטלה"
+   },
+   "problem": "The page has two explanations of the ox that had relations with a woman, Abaye's and Rava's, and the dispute is given only for those two (לאביי, לרבא on line 6). The same topic's ahaMoment says two.",
+   "fix": "the two explanations"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מה לי קטלה בקרנים מה לי קטלה ברביעה"
+   },
+   "problem": "Two cases are compared here, killing with horns and killing through relations, not three.",
+   "fix": "Yet the ox's intention is not the same in the two cases."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava separates the three by intention",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "קרן כוונתו להזיק האי כוונתו להנאת עצמו"
+   },
+   "problem": "Rava separates two cases, the horn and this act; the sentence itself then lists only two.",
+   "fix": "Rava separates the two by intention"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "A stadium ox is not exempt to death",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אינו חייב מיתה"
+   },
+   "problem": "The baraita says the stadium ox is not liable to death. 'Not exempt' says the opposite and contradicts the topic's whats field and the summary.",
+   "fix": "A stadium ox is not liable to death and is fit for the altar, because it is as if it was compelled."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (P17)",
+   "quote": "The baraita discusses an ox that gored a person",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "מתני' שור שנגח את האדם"
+   },
+   "problem": "These lines are the Mishnah, opened by the printed heading, not a baraita.",
+   "fix": "The Mishnah discusses an ox that gored a person"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דקטל וערק לאגמא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling, and the topic's own resolution says no answer is chosen as final.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, order of transmission reversed",
+   "quote": "the rule of Rabbi Elazar in the name of Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דאמר רבי אבהו אמר ר' אלעזר"
+   },
+   "problem": "Rabbi Abbahu says it in the name of Rabbi Elazar, not the reverse.",
+   "fix": "the rule of Rabbi Abbahu in the name of Rabbi Elazar"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, order of transmission reversed",
+   "quote": "Rabbi Elazar, in the name of Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דאמר רבי אבהו אמר ר' אלעזר"
+   },
+   "problem": "The speaker is Rabbi Abbahu, quoting Rabbi Elazar. The label reverses them on both steps.",
+   "fix": "Rabbi Abbahu, in the name of Rabbi Elazar"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "This would follow Rabbi Elazar.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "דאסור בהנאה הוא כדר' אבהו"
+   },
+   "problem": "The Gemara says that this reading follows Rabbi Abbahu.",
+   "fix": "This would follow Rabbi Abbahu."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "שמעון בן זומא אומר"
+   },
+   "problem": "The step's lines name Shimon ben Zoma as the speaker. The label hides him, while the whats field, the source note and the quiz name him.",
+   "fix": "Shimon ben Zoma"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "מתקיף לה מר זוטרא אימא הני מילי"
+   },
+   "problem": "The page states no halachic decision here. The topic ends on an open, cut off objection, as its resolution and open_question takeaway say, so this field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"Say that these words\" - that it is forbidden if he slaughtered it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "היה הורגן: שסיכן ג' בני אדם"
+   },
+   "problem": "This line ends the comment on Rabbah and opens the one on Rav Ashi. The English shown belongs to Rashi line 64.",
+   "fix": "it would have killed them. \"That it endangered three people\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "it would have killed them. \"That it endangered three people\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "אימא ה\"מ. דאסור אם שחטו"
+   },
+   "problem": "This line explains Mar Zutra's objection. The English shown belongs to Rashi line 10.",
+   "fix": "\"Say that these words\" - that it is forbidden if he slaughtered it."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negative dropped",
+   "quote": "where it was stoned for the first two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "דלא נסקל בשתים הראשונות"
+   },
+   "problem": "Rashi says that the ox was not stoned for the first two. The English says the opposite.",
+   "fix": "where it was not stoned for the first two, such as"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "אסור באכילה ובהנאה"
+   },
+   "problem": "Rashi says that the ox, even properly slaughtered, is forbidden for eating and for benefit. The English says permitted.",
+   "fix": "like meat that was properly slaughtered, it is forbidden"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-041a-l48].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 segment English overlaps the next segment",
+   "quote": "are indicated. This is so <b>unless the verse specifies for you</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-041a-l48",
+    "quote": "וְאֶחָד אִיסּוּר הֲנָאָה בַּמַּשְׁמָע"
+   },
+   "problem": "This segment ends at the word for 'indicated'. The bold clause about the verse specifying, as with a carcass, translates the next segment (l50), where it is shown again, so the learner reads it twice.",
+   "fix": "End this segment's English at \"are indicated\".",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-041a-l48].en"
+   ],
+   "severity": "S3",
+   "rule": "P6 active given as passive",
+   "quote": "wherever it is stated: “It shall not be eaten”;",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-041a-l48",
+    "quote": "לֹא יֹאכַל"
+   },
+   "problem": "The pointed text here reads yochal, 'he shall not eat', an active form, not the passive 'it shall not be eaten'. The rule covers the wording either way, so the effect is small.",
+   "fix": "“He shall not eat”",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-041a-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss fits Rashi loosely",
+   "quote": "who testified to the three incidents of goring",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-041a-l26",
+    "quote": "שֶׁהוּזְמוּ זוֹמְמֵי זוֹמְמִין"
+   },
+   "problem": "The gloss says that the witnesses to all three gorings had been rendered conspiring witnesses. Rashi lines 18 to 24 say that this happened for the first two gorings, and that at the third the refuting group was itself refuted.",
+   "fix": "who testified to the first two incidents of goring",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 630,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Whether the rule of Rabbi Abbahu is worded with the active or passive verb in other editions"
+ ]
+}

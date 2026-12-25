@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-44b-c1",
+ "daf": "44b",
+ "pageReading": "1-2: the Gemara (from 44a) still objects that this is pebbles; Rav Mari son of Rav Kahana: the wall goes bit by bit from the ox. 2-9: a baraita for Shmuel against Rav, four cases: mu'ad with intent death and kofer, mu'ad without intent kofer only, tam with intent death only, tam without intent neither. 10-11: damages without intent, Rabbi Yehuda liable, Rabbi Shimon exempt. 11-19: Rabbi Yehuda learns from kofer (payment from payment), Rabbi Shimon from the ox's death (ox's liability from ox's liability). 20-24: the Mishnah implies liability for intending one person and killing another, not like Rabbi Shimon, who exempts. 24-29: his reason, the ox's death is like the owner's, and the owner's rule is from \"and he lay in wait for him\". 29-34: the Rabbis, by the school of Rabbi Yannai, use it to exclude a stone thrown into a group; nine Jews and one fixed non-Jew, like half and half, leniently. 34-37: Mishnah, six oxen liable to death; Rabbi Yehuda exempts three with no owners. 37-40: baraita, seven times ox. 40-45: Rav Huna, Rabbi Yehuda exempts even if it gored and was then consecrated or made ownerless, proved from his naming two cases. 45-48: a baraita agrees; killing, trial and verdict must be alike. 48-51: Mishnah, consecrating and slaughtering when going out to be stoned and before the verdict (two times); four keepers enter in place of the owner. 51-52: baraita, an ox that killed, sold before its verdict; cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ר' יהודה [א] מחייב ור' שמעון פוטר"
+   },
+   "problem": "The topic explains both sides of an undecided dispute and its own resolution says the Gemara does not decide. No line states a halachic conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "דלא כר' שמעון דתניא ר' שמעון אומר"
+   },
+   "problem": "The sage who exempts an ox that intended one person and killed another, and whom the Mishnah does not follow, is Rabbi Shimon, not Rabbi Yannai. The two names are exchanged through the whole topic.",
+   "fix": "Rabbi Shimon"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "school of Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אמרי דבי רבי ינאי פרט לזורק אבן לגו"
+   },
+   "problem": "The explanation that the verse excludes one who throws a stone into a group is given by the school of Rabbi Yannai, not of Rabbi Shimon, whose view this verse use opposes.",
+   "fix": "The school of Rabbi Yannai"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "it is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "והרג את האדם [וכו'] פטור"
+   },
+   "problem": "The Mishnah says the ox that intended to kill an animal and killed a person is exempt. The step says the reverse, which also destroys the inference that follows.",
+   "fix": "it is exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states what it adds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "דאע\"ג דנגח בחיי הגר ומת והוי ליה הפקר פטור"
+   },
+   "problem": "That the ox gored in the convert's lifetime and he then died is Rashi's explanation. The Gemara itself says only: gored and in the end consecrated, or gored and in the end declared ownerless.",
+   "fix": "Rashi explains what it adds"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Mishnah compares three times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ואם עד שלא נגמר דינו הקדישו בעליו מוקדש"
+   },
+   "problem": "The Mishnah compares two times only: when the ox is going out to be stoned, and before its verdict was given.",
+   "fix": "The Mishnah compares two times"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "sets the three times side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ואם עד שלא נגמר דינו הקדישו בעליו מוקדש"
+   },
+   "problem": "There are two times in the Mishnah, going out to be stoned and before the verdict, not three.",
+   "fix": "sets the two times side by side"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "אינו מוקדש שחטו בשרו אסור"
+   },
+   "problem": "Nothing in this Mishnah deals with a doubt or gives such a general rule. The same amud even says that a doubt in a capital case is judged leniently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker or layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "ואם עד שלא נגמר דינו הקדישו בעליו מוקדש"
+   },
+   "problem": "These words are part of the Mishnah that opens on line 48. The baraita begins only after the Gemara heading on line 51.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed meaning",
+   "quote": "to liable him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "למפטריה: ואי נמי"
+   },
+   "problem": "The Hebrew means to exempt him: where the majority are non-Jews no verse is needed to exempt the thrower. The English says the opposite.",
+   "fix": "to exempt him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 dropped negative",
+   "quote": "and even though perhaps he did intend this one,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "דדלמא לאו להאי איכוין"
+   },
+   "problem": "The Hebrew has a negative: perhaps he did not intend this one. The dropped negative reverses the line and breaks the argument that intending one and killing another is liable.",
+   "fix": "and even though perhaps he did not intend this one,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "like the owner. Gemara. \"If before its verdict was given",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "שור הגר לר' יהודה דאע\"ג דנגח"
+   },
+   "problem": "This is the English of Rashi line 51. Line 44 speaks of the convert's ox for Rabbi Yehuda, that even though it gored.",
+   "fix": "the ox of the convert, for Rabbi Yehuda: that even though it gored"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "the ox of the convert, for Rabbi Yehuda: that even though it gored",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "כבעלים: גמ' אם עד שלא נגמר"
+   },
+   "problem": "This is the English of Rashi line 44. Line 51 ends the comment on liability for damages like the owner and opens the Gemara comment on a sale before the verdict.",
+   "fix": "like the owner. Gemara. \"If before its verdict was given"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 552,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse and Sanhedrin 79a citations were checked from memory only, since no outside source was allowed"
+ ]
+}

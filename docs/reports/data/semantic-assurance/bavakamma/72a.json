@@ -1,0 +1,192 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "72a",
+ "candidateFingerprint": "b03b6d68a4525b63903043e06cef3d3e26a2aa2e9fc7064a48b7f4d89bdd6722",
+ "layerFingerprints": {
+  "writeup": "baf49f64e9d15a95e2df5ea9880539e8b6a87a5d8f9ecd553e9d246a43eb3a1c",
+  "rashiEn": "5369d6598b745fc61d0d6d641d554736e0b41fba594284d32bc0834473118898",
+  "rashiLink": "455fee3df2dacfdd544fb10abe4a4e3250bebd8cf982eb99640b44f46fae6913",
+  "segmentEn": "d94c818319f14ef8f5fe59cef98bff1142dc7351ed3acd1c6c39cb1bdaba98fe",
+  "layout": "ba9d33f3f76679f8952ce54737f5c751b0f4f31a8081326b83adcd50066e581c",
+  "rashiHe": "c31900cb252d3085a2fcb2af9a30a01bf9df61d26d376ba87bae070e7ef56d1e"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-72a-c1",
+   "contextId": "aca7223345c2c90c3",
+   "role": "discovery",
+   "candidateFingerprint": "de38237da26069ac8b6a3135e6e2c5b9906f1c860e26c348185233d852e07a20",
+   "reviewerModel": "opus",
+   "agentId": "aca7223345c2c90c3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "2115f2c3d4295709fe1441c93fef7ab21842b65435c1da319c905637296e62af",
+    "handback": "6e593cfaf6cc77694431f0882c5d0f06ce956d98e9992f778c9e30758ef45dd4",
+    "key": "308b8af99eb53d455c8b0b7b156b671863a9ccdbb12a195667122510738bbb2a"
+   }
+  },
+  {
+   "reviewId": "mc1-72a-c2",
+   "contextId": "a9c2c8db268ded430",
+   "role": "discovery",
+   "candidateFingerprint": "de38237da26069ac8b6a3135e6e2c5b9906f1c860e26c348185233d852e07a20",
+   "reviewerModel": "sonnet",
+   "agentId": "a9c2c8db268ded430",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "56c3d6f8ad32e3f8d0c0e9da7a301e9840c980a1bc7dfef3a4b866e880de5a1b",
+    "handback": "205f47a918c9557a1afc9bdac5578c743da01f12af090d85633e5f9f5ac32885",
+    "key": "1e2aa669e9fe891b3dc8813a804f35bf018833ce52864c285ee64f6e44d6fb39"
+   }
+  },
+  {
+   "reviewId": "mc1-72a-l1",
+   "contextId": "ae77c3162dc8ae786",
+   "role": "ledger",
+   "candidateFingerprint": "de38237da26069ac8b6a3135e6e2c5b9906f1c860e26c348185233d852e07a20",
+   "reviewerModel": "opus",
+   "agentId": "ae77c3162dc8ae786",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "11eac949a5122b669bf74005bede8ae30ae6ea062d85f9dce0342e7bea21c629",
+    "handback": "c97032ff90d9628508910ca4d19563fd723e967e73917c275f0fe7c09846f68f"
+   },
+   "ledgerEntries": 176,
+   "ledgerClaims": 274
+  },
+  {
+   "reviewId": "mc1-72a-c3",
+   "contextId": "a74a0b67b550f3ff0",
+   "role": "confirmation",
+   "candidateFingerprint": "b03b6d68a4525b63903043e06cef3d3e26a2aa2e9fc7064a48b7f4d89bdd6722",
+   "reviewerModel": "opus",
+   "agentId": "a74a0b67b550f3ff0",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "6c340f3cd402bd5a9b4612658fa6497a86b728a19ca89b88c192ac1a1ac5d07a",
+    "handback": "25cd8cc4623642088eda56f86252f5af9ffa04ebdf1d6a5d706182d8f92b121a",
+    "key": "c251b1bd42b8863bfc448768d605f592817ee0829c17ebe500ed77ae00884475"
+   }
+  },
+  {
+   "reviewId": "mc1-72a-c4",
+   "contextId": "a1f347a8a177fdb7e",
+   "role": "confirmation",
+   "candidateFingerprint": "b03b6d68a4525b63903043e06cef3d3e26a2aa2e9fc7064a48b7f4d89bdd6722",
+   "reviewerModel": "sonnet",
+   "agentId": "a1f347a8a177fdb7e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "c77391fc8e53c24595f328b5e29faaf76e069c141880c2cc60af293fc8c6ba16",
+    "handback": "ff7136c6ffc0da3318410bf902eea3a6212d9a1ae7b5d8a8d3fe660a57debddf",
+    "key": "79347bcd7542b0ee056abe2769d701066e94ba757193023e6248f099ad7e4731"
+   }
+  },
+  {
+   "reviewId": "mc1-72a-l2",
+   "contextId": "a4d68a17eac19b4bb",
+   "role": "ledger",
+   "candidateFingerprint": "b03b6d68a4525b63903043e06cef3d3e26a2aa2e9fc7064a48b7f4d89bdd6722",
+   "reviewerModel": "opus",
+   "agentId": "a4d68a17eac19b4bb",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "69ca8272334507538eae77dcdbff6c1f40517d63ecb8395f28e5b2a55dba80d5",
+    "handback": "33376feaa3642384220cf48f5873e3bbca84b16137bd7dade64fc6d617ac8a89"
+   },
+   "ledgerEntries": 176,
+   "ledgerClaims": 267,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "d4bb482369c194db6b064a92edb321a2acc6d7f946f905372c0f6fd03c354457",
+ "independentRulingsSha256": "b82738eb9ff83c1a2f6625dadd086e9b0f5f21ccd933f553ea5568ee2591c683",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerFlaggedFindings": [
+  "mc1-72a-c2 F14",
+  "mc1-72a-c3 F15",
+  "mc1-72a-c4 F13"
+ ],
+ "ownerLayerFlags": [
+  "mc1-72a-c2 F14: segments[bavakamma-072a-l11].en: The Hebrew names no new speaker before 'but it is difficult'; it continues Rav Ashi's words, and only the following 'he said to him' changes speaker. (left as Sefaria has it: both blind outside checkers kept it, since the Steinsaltz Hebrew commentary names Rav Huna here)",
+  "mc1-72a-c3 F15: segments[bavakamma-072a-l01a].en: The added gloss explains the words as a fast. The Hebrew mentions no fast, and Rashi line 1 explains only that he had not examined the reason closely, as our write-up says. (left as Sefaria has it: Tosafot on this line explains it as a fast)",
+  "mc1-72a-c4 F13: segments[bavakamma-072a-l01a].en: The Hebrew says only that he had not eaten ox meat, and Rashi says he had not examined the matter closely; neither says he was fasting. (left as Sefaria has it: Tosafot on this line explains it as a fast)"
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with a scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Version 2: the label of the step \"But then it is difficult\" no longer says that the speaker changes there, because the page names nobody."
+ ]
+}

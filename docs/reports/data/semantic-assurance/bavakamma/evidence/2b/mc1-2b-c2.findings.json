@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-2b-c2",
+ "daf": "2b",
+ "pageReading": "Lines 1-5: end of the quoted Mishnah on impurity (one impure from a corpse); impurity subcategories are unlike primaries (lines 1-3); Gemara asks about damages, Rav Pappa says some are alike and some not (4-5). Lines 5-17: baraita, three primaries in an ox (5-6); horn source by a second baraita with verses of Tzidkiyah and the firstborn bull (6-11); why the second verse, first answer about words of tradition rejected, second answer: attached horn also distinguishes tam and mu'ad (11-17). Lines 17-31: subcategories of horn (17-18); why pushing is not a primary: it is goring, per a baraita (18-22); why gores for man and pushes for animal: mazal, and mu'ad for man covers animals only one way (22-28); why biting is not under tooth and crouching and kicking not under foot (28-31). Lines 31-40: which did Rav Pappa mean; not horn's, so tooth and foot (31-36); baraita sources them, cut off at כאשר יבער, catchword הגלל (36-40).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and he makes a person and vessels pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ומטמא אדם וכלים"
+   },
+   "problem": "Rashi says he makes a person and vessels impure, not pure.",
+   "fix": "of impurity, and one who touches it is a primary source of impurity, and he makes a person and vessels impure, for it"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and by thrusting the horn into the body",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ולקמן מפרש"
+   },
+   "problem": "The English of entries 10 and 60 is exchanged: entry 10 carries entry 60's text and entry 60 carries entry 10's.",
+   "fix": "rashi[10]: perhaps not: \"Some of them are like them\" etc. - and further on it explains. rashi[60]: and by thrusting the horn into the body: \"And in passing it teaches us\" - since the verse speaks of goring for a person and of pushing for an animal, which implies that an animal dies more easily than"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed (lost negative)",
+   "quote": "that is its usual way, and the owner did not have to guard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "משום דאין דרכה בכך"
+   },
+   "problem": "Rashi says the tam does not pay in full because this is NOT its usual way. Read across entries 29 and 30, the English says because that is its usual way.",
+   "fix": "rashi[29]: pay the whole damage, because it is not / rashi[30]: its usual way, and the owner did not have to guard"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תולדותיהן לאו כיוצא בהן"
+   },
+   "problem": "The lines state no ruling; they describe impurity and report Rav Pappa's analytical answer. A bottom line was filled in.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 accepts/rejects reversed",
+   "quote": "and accepts this, since the verse only clarifies what goring is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "והאי מילף הוא"
+   },
+   "problem": "The Gemara rejects the suggestion that the second verse is there because one cannot derive from the Prophets; it does not accept it.",
+   "fix": "and rejects this, since the verse only clarifies what goring is"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that goring is written there about the horns of a re'em",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כתיב בה נגיחה אלמא"
+   },
+   "problem": "The Gemara only quotes the verse. The reasoning about goring written of the re'em's horns, and hence an attached horn, is Rashi's.",
+   "fix": "Rashi explains that goring is written there about the horns of a re'em, so an attached horn is also called goring"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "הני אין הזיקן מצוי"
+   },
+   "problem": "Nothing on these lines speaks of doubt or of stringency; the sentence is an invented general rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Why three words?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "זו היא נגיפה זו היא נגיחה"
+   },
+   "problem": "The question is about two terms (if it gores, if it pushes), and the learning blocker announces three uses of pushing but gives two.",
+   "fix": "Why two words? / The word \"pushing\" is used in two ways."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, quoting a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "דתניא פתח בנגיפה"
+   },
+   "problem": "The source quoted is a baraita (דתניא), not a Mishnah, and the step's own text calls it a baraita.",
+   "fix": "Gemara, quoting a baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "ובער זו השן"
+   },
+   "problem": "The reading of 'and it consumes' as the tooth is part of the same baraita that began with דתניא on line 37, not the Gemara's own voice.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-002b-l28].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara questions the classification in the <i>baraita</i> of biting",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-002b-l28",
+    "quote": "תּוֹלָדָה דְשֵׁן הִיא"
+   },
+   "problem": "The list of subcategories of Goring on lines 17-18 is stated by the Gemara itself; no baraita formula introduces it.",
+   "fix": "The Gemara questions the classification of biting..."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-002b-l31].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "After citing the subcategories listed in the <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-002b-l31",
+    "quote": "דְּאָמַר רַב פָּפָּא"
+   },
+   "problem": "The subcategories were not listed in a baraita; the Gemara lists them itself (lines 17-18).",
+   "fix": "After listing the subcategories of Goring"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-002b-l16].en"
+   ],
+   "severity": "S3",
+   "rule": "S2/S3 wrong speaker",
+   "quote": "Therefore, the <i>baraita</i> says",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-002b-l16",
+    "quote": "תָּא שְׁמַע"
+   },
+   "problem": "Come and hear is the Gemara's formula within its own explanation, not words of the baraita.",
+   "fix": "Therefore, come and hear...",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "And these are a subcategory",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "ואהכי הוו תולדה"
+   },
+   "problem": "ואהכי means 'and for this reason'; the link to the reason is dropped.",
+   "fix": "And for this reason they are a subcategory"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Outside wording of cited verses and of Sanhedrin 15b was checked from memory only, not from any file."
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-14b-c1",
+ "daf": "14b",
+ "pageReading": "Line 1: end of Rav Nachman bar Yitzchak's answer from 14a, three principles in four places. Rashi: three rulings, but a fourth place, a partners' courtyard set aside for one for produce and both for oxen, where one is liable for shen. Lines 1-4: Mishnah: appraisal of money, worth money, before a court, by witnesses who are free and members of the covenant, women included, damaged and damager in the payment. Lines 4-9: Rav Yehuda: the appraisal is only in money; matched to a baraita that a cow and a cloak that damaged each other are not exchanged but appraised. Lines 9-20: baraita: worth money teaches that the court deals only with property with achrayut, but if the damaged one seized movables it collects from them. How implied? Rabbah bar Ulla: not subject to ona'ah, rejected from slaves and documents; Rabbah bar Ulla again: acquired with money, rejected likewise; Rav Ashi: worth money and not money, and all these are money. Lines 20-29: Rav Yehuda bar Chinnana to Rav Huna son of Rav Yehoshua: another baraita includes even bran. Answer: orphans. Then why collect from seized movables? As Rava said in the name of Rav Nachman, seized during the lifetime. Lines 29-32: before a court excludes one who sold his property first; objection from a borrower who sold; rather it excludes a court of laymen. Lines 33-37: by witnesses excludes one who admits to a fine before witnesses come, who is exempt; fine for that view, but for the view that he is liable? The latter clause was needed. Line 38 is the catchword; the answer is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak (continued from 14a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שום כסף שוה כסף"
+   },
+   "problem": "These words open the new Mishnah (after the heading on line 1). Rav Nachman bar Yitzchak's statement ended with 'three principles in four places'.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The number of principles and the number of places are three different counts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שלשה כללות בארבע מקומות"
+   },
+   "problem": "Only two counts are compared: the principles (three) and the places (four). There is no third count.",
+   "fix": "The number of principles and the number of places are two different counts: here there are three principles in four places."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that there are three rulings here but four places.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דאין כאן אלא ג' דינין"
+   },
+   "problem": "The explanation that there are three rulings (dinim) but four places is Rashi's. The Gemara says only 'three principles in four places', which the sentence before already quotes.",
+   "fix": "Rashi explains that there are three rulings here but four places."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains what the baraita accepts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אין אומרים תצא פרה בטלית"
+   },
+   "problem": "The baraita says we do NOT say that the cow goes for the cloak. Rashi is explaining the idea it rejects, not one it accepts.",
+   "fix": "Rashi explains what the baraita rejects: that the owner of the cloak would take the cow with no appraisal, whether it is worth less or more."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbah bar Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר רבה בר עולא"
+   },
+   "problem": "Both suggestions are by Rabbah bar Ulla, not 'Rabbah bar Rava'. The English shown beside the lines also has Rabba bar Ulla.",
+   "fix": "Rabbah bar Ulla"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[12].speaker",
+    "sugyot[2].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "כדאמר רבא אמר רב נחמן"
+   },
+   "problem": "The statement in the name of Rav Nachman is by Rava, not Ulla.",
+   "fix": "Gemara, citing Rava in the name of Rav Nachman; 'It is as Rava said in the name of Rav Nachman'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אלא פרט לב\"ד הדיוטות"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page speaks of later practice. The lines only say what the phrase excludes.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אלא פרט לב\"ד הדיוטות"
+   },
+   "problem": "The page gives an explanation of a phrase in the Mishnah. It does not state that the halacha follows it, so this ruling is the write-up's own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "in which he is exempt for shen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שהוא חייב בה על השן"
+   },
+   "problem": "Rashi says he is LIABLE for shen in this courtyard; that is what makes it a fourth place. The write-up says liable too.",
+   "fix": "since there is a courtyard of partners in which he is liable for shen, such as one set aside for one [of them]"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and land are subject to ona'ah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "והקרקעות אין להן אונאה"
+   },
+   "problem": "The negative is missing. Rashi says that slaves, documents and land are NOT subject to ona'ah.",
+   "fix": "and land are not subject to ona'ah, even if one bought them"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "their father's death they acquired it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "אפי' סובין. אלמא דמטלטלין נמי"
+   },
+   "problem": "This is the English of Rashi line 51. Line 47 says: even bran, so we see that movable property too. The two lines' English is exchanged.",
+   "fix": "even bran\" - so we see that from movable property too"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "so we see that from movable property too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "מיתת אביהן קנאום"
+   },
+   "problem": "This is the English of Rashi line 47. Line 51 says: their father's death they acquired it, then opens the comment on Rava in the name of Rav Nachman.",
+   "fix": "their father's death they acquired it. \"As Rava said in the name of Rav Nachman\" - in tractate"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 630,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Cross references to other tractates and to later pages (Kiddushin 14 and 26, Bava Metzia 56, Ketubot 84a, Bava Kamma 75) were not looked up, because only the packet may be used.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

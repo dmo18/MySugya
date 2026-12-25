@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-115a-c1",
+ "daf": "115a",
+ "pageReading": "L1-3: end of Rava's ruling from 114b, no need to search so much; the Gemara asks that perhaps he needed money and sold; Rav Ashi: a report of theft went out in the city. L3-6: thief stole, sold and was identified: Rav in the name of Rabbi Chiyya, claim with the first; Rabbi Yochanan in the name of Rabbi Yannai, claim with the second. L6-9: Rav Yosef: no dispute, before despair the second, after despair the first, both hold like Rav Chisda. L9-15: Abaye objects from gifts of the priesthood, citing the Mishnah on innards and Rav's limit (butcher weighed, claim with the butcher). L15-16: unnamed answer: also with the butcher. L16-17: for Abaye the dispute is about Rav Chisda. L17-19: Rav Zevid: despair in the buyer's hand only; order of despair and change of possession. L19-23: Rav Pappa: the cloak returns according to all, the dispute is the market provision. L23-26: objection from Rav Huna and Chanan the Wicked; he could not be collected from. L26-28: Rava: none for a well-known thief; Chanan was known for wickedness, not theft. L28-34: debt and credit not; pledge 200 for 100 yes; equal pledge Ameimar no, Mar Zutra yes, halakha yes; equal sale yes; 100 for 200 Rav Sheshet no, Rava yes; halakha yes in all but debt and credit. L34-41: Avimi bar Nazi, Ravina's ruling, Rav Kohen's objection, Rabbi Abbahu: halakha like Rav Kohen. L41-47: scroll sold for 80 and then 120; Abaye: owner pays 80 and the last buyer takes 40 from the middle one; Rava objects: owner pays 120 and collects 40 and 80. L47-49: new Mishnah, wine poured out to save honey, cut off before its ruling.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמר רב יוסף לא פליגי"
+   },
+   "problem": "The resolution that they do not disagree (before despair, after despair, both hold like Rav Chisda) is said by Rav Yosef, not by Rabbi Yannai. Rabbi Yannai is the source in whose name Rabbi Yochanan speaks. The page summary names Rav Yosef correctly, so the screen also contradicts itself.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ר' יוחנן משמיה דרבי ינאי"
+   },
+   "problem": "Rabbi Yochanan speaks in the name of Rabbi Yannai, not in the name of Rav Yosef.",
+   "fix": "in the name of Rabbi Yannai"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that before despair means that the buyer bought it from the thief before the owner despaired.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לפני יאוש. לקחו מן הגנב לפני יאוש"
+   },
+   "problem": "This explanation is Rashi's. The Gemara says only 'before despair'.",
+   "fix": "Rashi explains that before despair means that the buyer bought it from the thief before the owner despaired."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "Wrong speaker; P10 (two parts of the screen contradict each other)",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אימא אף דין עם הטבח"
+   },
+   "problem": "The answer is given anonymously, with no speaker named. The topic's own overview says that the Gemara answers.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: According to Rav Pappa, all agree that the cloak returns to its owner, and the dispute is about where the buyer gets his money.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רב פפא אמר בגלימא דכ\"ע לא פליגי דהדר למריה"
+   },
+   "problem": "No halakha is stated in this topic's lines. Rav Pappa is explaining a dispute, and that explanation is presented here as a binding ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר הלכתא כרב כהן"
+   },
+   "problem": "The Rambam is not on this page. What the page has is Rabbi Abbahu saying that the halakha is like Rav Kohen.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rava accepts Abaye's ruling and gives his own",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "מתקיף לה רבא"
+   },
+   "problem": "Rava objects to Abaye's ruling and replaces it ('rather, Rava said').",
+   "fix": "Rava rejects Abaye's ruling and gives his own"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three people come",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "זה בא בחביתו של יין וזה בא בכדו של דבש"
+   },
+   "problem": "Only two people come, one with wine and one with honey.",
+   "fix": "two people come"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "said that they did not make it\" - and even to take one hundred; for just as the extra hundred is a gift",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "בחנם ואין הלוקח יכול לעכבה על"
+   },
+   "problem": "The English belongs to another Rashi line (entry 62, Rav Sheshet). This line says that the cloak returns for free and the buyer cannot hold it back.",
+   "fix": "for free, and the buyer cannot hold it back for"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for free, and the buyer cannot hold it back for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "אמר לא עשו. ואפילו ליטול מאה"
+   },
+   "problem": "The English belongs to another Rashi line (entry 35). This line explains Rav Sheshet (even one hundred is not taken, for it too was a gift) and opens Rava's view.",
+   "fix": "said that they did not make it\" - and even to take one hundred; for just as the extra hundred is a gift, the hundred that it is worth was also a gift. \"And Rava said that they made the provision\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "it is usual to do so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אין דרך לעשות כן"
+   },
+   "problem": "The negative is dropped. Rashi says that it is not usual to lend the full value of a pledge.",
+   "fix": "it is not usual to do so"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "it was with this pledge in mind that he lent to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "לאו אדעתא דהאי משכנתא אוזפיה"
+   },
+   "problem": "The negative is dropped. Rashi says that he did not lend with this pledge in mind, but rather trusted him.",
+   "fix": "it was not with this pledge in mind that he lent to him"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 770,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "What the Rambam actually rules (outside the packet)",
+  "The cited Mishnah and the Rav Chisda passage in their own places (from memory only, no source opened)"
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-19a-c1",
+ "daf": "19a",
+ "pageReading": "Lines 1-4: end of an attempt begun on 18b: do they disagree about whether there is forewarning for pebbles? No, it happened once and the dispute is that of Sumakhos and the Rabbis. But it is unusual! There were seeds in the vessel. Lines 4-10: Rav Ashi asks whether an unusual act lowers pebbles to a quarter; an attempt to resolve it from Rava's question is rejected (perhaps he spoke in the form \"if you say\"); teiku. Lines 10-13: Rav Ashi asks whether for Sumakhos the force of its force is like its force; teiku. Lines 13-20: Mishnah quoted; does it mean usual pebbles (Rabbis) or pebbles by a kick (Sumakhos)? Lines 20-28: proof from the latter clause, a reading that fits Sumakhos, and the objection that Rav Ashi's question would then be resolved. Lines 28-32: Rav Ashi reads it as the Rabbis and asks quarter or half for a kick; teiku. Lines 32-35: Rabbi Abba bar Memel asks Rabbi Ami, or Rabbi Chiyya bar Abba, about a kick where pebbles must fly; teiku. Lines 36-38: Rabbi Yirmeya asks Rabbi Zeira, keren or regel in the public domain; regel is reasonable. Lines 38-39: public to private: no lifting, is there a placing? Rashi: exempt. Lines 39-41: first objection, answer, \"but you said\", \"I retract\". Lines 41-46: second objection from the Mishnah and what was taught on it, same answer and retraction. Lines 46-47: \"Is that so?\" and the catchword; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Rava was in doubt about both questions.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ותרוייהו מספקי ליה"
+   },
+   "problem": "That Rava was in doubt about both questions is Rashi's explanation. The Gemara only says that perhaps Rava spoke in the form \"if you say\".",
+   "fix": "Rashi explains that Rava was in doubt about both questions."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Ami bar Memel asked Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבי אבא בר ממל מרבי אמי"
+   },
+   "problem": "The two names are exchanged. Rabbi Abba bar Memel is the one who asks, and he asks Rabbi Ami. The shown English and the page summary have it right.",
+   "fix": "Rabbi Abba bar Memel asked Rabbi Ami"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Ami bar Memel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבי אבא בר ממל מרבי אמי"
+   },
+   "problem": "The speaker of these steps is Rabbi Abba bar Memel. Rabbi Ami is the one who is asked.",
+   "fix": "Rabbi Abba bar Memel"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "He asked this of Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "ממל מרבי אמי"
+   },
+   "problem": "The question was asked of Rabbi Ami, not of Rabbi Abba.",
+   "fix": "He asked this of Rabbi Ami"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "קמנתזה צרורות תיקו"
+   },
+   "problem": "Neither the Gemara nor Rashi here mentions the Rambam or any later ruling. The Gemara leaves the question at teiku.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "קמנתזה צרורות תיקו"
+   },
+   "problem": "The question ends in teiku and the topic's own resolution is \"Unresolved\", so there is no conclusion for the halacha to follow. The field must be empty.",
+   "fix": "Empty the field."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yirmeya raises three objections",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "הדרי בי איתיביה דרסה על"
+   },
+   "problem": "There are two objections from texts (lines 39 and 41), each ended by \"I retract\". The third one, \"Is that so?\", is counted separately in the next sentence and is cut off. The summary says he retracts twice.",
+   "fix": "Rabbi Yirmeya raises two objections"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Not named in the Hebrew here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "מהו א\"ל עקירה אין"
+   },
+   "problem": "The line says \"he said to him\": Rabbi Zeira answers Rabbi Yirmeya's question. Later Rabbi Yirmeya quotes these words back to him (\"But you said\") and Rabbi Zeira retracts them. The topic's other fields name Rabbi Zeira, so the screen contradicts itself.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is liable, since the lifting was in a place of exemption",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "כלומר פטור הואיל ועקירה הואי במקום פטור"
+   },
+   "problem": "Rashi says the opposite: it is exempt, since the lifting was in a place of exemption.",
+   "fix": "it is exempt, since the lifting was in a place of exemption"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "\"first\"; and even though they are pebbles, he pays",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ומחמת ביעוט התיזה צרורות ושברה"
+   },
+   "problem": "The English belongs to Rashi line 33. This line says that because of the kick it sent pebbles flying and broke (vessels).",
+   "fix": "and because of the kick it sent pebbles flying and broke"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate this line",
+   "quote": "and because of the kick it sent pebbles flying and broke",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "ראשון ואע\"ג דצרורות נינהו משלם"
+   },
+   "problem": "The English belongs to Rashi line 6. This line says: \"first\"; and even though they are pebbles, he pays (full damage).",
+   "fix": "\"first\"; and even though they are pebbles, he pays"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negative dropped",
+   "quote": "that it should send them flying, and so on.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "שלא תהא מנתזת"
+   },
+   "problem": "The Hebrew has \"not\": it is impossible that it should NOT send them flying. Read with line 44, the English says it is impossible for pebbles to fly, the reverse of the case.",
+   "fix": "that it should not send them flying, and so on."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "for this reason it is exempt in the public domain for half the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "הלכך ברשות הרבים חייבת חצי נזק"
+   },
+   "problem": "Rashi says it is liable in the public domain for half the damage.",
+   "fix": "for this reason it is liable in the public domain for half the damage"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 619,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Outside parallels and other editions, by instruction"
+ ]
+}

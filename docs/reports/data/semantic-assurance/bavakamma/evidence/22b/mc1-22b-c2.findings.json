@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-22b-c2",
+ "daf": "22b",
+ "pageReading": "Lines 1-3: end of the answer begun on 22a (Rav Huna bar Manoach): camel owner liable for overloading, storekeeper liable for a lamp outside. Lines 3-13: come and hear, a stack is lit: goat tied and slave adjacent, liable; slave tied and goat adjacent, exempt. Fits fire as arrows; for fire as property, his ox killing a slave would not be exempt. Reish Lakish would answer: he lit the slave's body and takes the greater punishment; new point: goat and slave belong to different people. Lines 13-24: one who sends fire with a deaf-mute, imbecile or minor is exempt by human law and liable by Heaven. Fits arrows; for property, handing them his ox would not exempt. Reish Lakish in the name of Chizkiyah: only a coal he fanned; a flame is liable, damage is certain. Rabbi Yochanan: exempt even for a flame, the deaf-mute's handling causes it; liable only for wood, chips and a lamp. Lines 24-28: Rava, a verse (fire breaks out by itself, yet the kindler pays) and a baraita support Rabbi Yochanan; fire is as arrows. Baraita begins (the verse opened) and is cut off; line 28 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Yochanan, in the name of Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר ריש לקיש משמיה דחזקיה"
+   },
+   "problem": "The topic exchanges the two sages. Reish Lakish in the name of Chizkiyah limits the exemption to a fanned coal (lines 18-19); Rabbi Yochanan says he is exempt even for a flame (line 21).",
+   "fix": "Reish Lakish, in the name of Chizkiyah, is the one who says a flame makes him liable; Rabbi Yochanan is the one who exempts even for a flame and requires wood and a lamp."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish, in the name of Chizkiyah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אלא למאן דאמר אשו משום"
+   },
+   "problem": "The challenge about handing over his ox is the anonymous Gemara's; the named statement only begins afterwards with הא אתמר עלה.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi and a baraita on 10a credited to the Gemara here)",
+   "quote": "The Gemara states that an ox is stricter than fire in this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "חומר בשור מבאש שאם מסרו"
+   },
+   "problem": "The Gemara on this page does not say that an ox is stricter than fire; Rashi brings this from the first chapter (10a).",
+   "fix": "Rashi notes that the first chapter states that an ox is stricter than fire in this: if he handed it to a deaf-mute, he is liable."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides differ over a flame",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ורבי יוחנן אמר אפילו שלהבת פטור"
+   },
+   "problem": "There are only two sides about a flame: liable (lines 20-21) or exempt (lines 21-22), and the sentence itself names only two.",
+   "fix": "The two sides differ over a flame given to a deaf-mute."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "testing three views about damage done by a person's fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בשלמא למ\"ד אשו משום חציו"
+   },
+   "problem": "The Gemara tests two views, arrows or property, and the sentence itself lists only two.",
+   "fix": "The Gemara is testing two views about damage done by a person's fire."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "לו גחלת וליבה אבל מסר לו שלהבת חייב"
+   },
+   "problem": "Nothing in these lines or in Rashi speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ורבי יוחנן אמר אפילו שלהבת פטור"
+   },
+   "problem": "The page records a dispute and states no halakha, so a bottom line must be empty.",
+   "fix": "Empty finalRuling."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Slave tied: obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "עבד כפות לו וגדי סמוך לו"
+   },
+   "problem": "When the slave was tied and the goat was next to it, he is exempt, not obligated.",
+   "fix": "Goat tied: liable. Slave tied: exempt."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ונשרפו עמו פטור"
+   },
+   "problem": "Rashi's line says פטור, exempt, and the English says obligated.",
+   "fix": "he is exempt"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 meaning reversed (dropped negative)",
+   "quote": "if it was tied but was next to it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ואם אינו כפות וסמוך"
+   },
+   "problem": "The Hebrew says אינו כפות, not tied; the English drops the negative and contradicts itself.",
+   "fix": "and if it was not tied but was next to it, he is also liable,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (text of another line)",
+   "quote": "as if he had lit it himself. We see that a person's fire is like his arrows.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "הא אמרינן בפ"
+   },
+   "problem": "The English belongs to entry 39; entry 24 says: would he also not be liable? But we say in the first chapter.",
+   "fix": "\"Would he also not be liable?\" - but we say in the first chapter"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (text of another line)",
+   "quote": "but we say in the first chapter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "את הבערה כאילו הדליקו בעצמו"
+   },
+   "problem": "The English belongs to entry 24; entry 39 says the fire, as if he had lit it himself, so a person's fire is like his arrows.",
+   "fix": "the fire\", as if he had lit it himself. We see that a person's fire is like his arrows."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Outside sources for Rashi's references (10a, 27a, Exodus 21) and the Mishnah citations in the shown English (59b, 61b) beyond what the packet shows.",
+  "The Rashi line 16 phrase about his ox and his property was checked only against this packet."
+ ]
+}

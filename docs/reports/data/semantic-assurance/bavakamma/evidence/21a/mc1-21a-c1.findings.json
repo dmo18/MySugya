@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-21a-c1",
+ "daf": "21a",
+ "pageReading": "Line 1 ends Rabbah's sentence from 20b: like an ordinary person with knowledge. 1-4: Rabbi Abba bar Zavda sends to Mari bar Mar to ask Rav Huna whether one living in another's courtyard without his knowledge must pay; Rav Huna dies. 5-9: his son Rabbah reports from him in Rav's name: he need not pay, and one who rents from Reuven pays Shimon, meaning the house was found to be Shimon's. 9-10: two contradictory statements? One stands for rent, the other does not. 11-18: Rabbi Chiyya bar Avin, from Rav or Rav Huna, a like pair about a house of the townspeople found to have owners; same question and answer. 18-22: Rav Sechorah, Rav Huna, Rav: exempt because of the verse on she'iyah; Mar bar Rav Ashi saw it goring like an ox. 22-24: Rav Yosef: a lived-in house stays settled; the difference is a house used for wood and straw, where per Rashi only Rav Yosef's reason applies. 24-31: a man builds a mansion on orphans' garbage heap and Rav Nachman seizes it; suggestion that he requires rent is rejected, since Carmanians had paid the orphans a little; the man ignored the order to appease them. 31-35: Mishnah lemma; Rav: also when it turns; Shmuel: turning is exempt, liable only if it left the square and stood at the side. 35-39: the same dispute taught independently. 40-44: Rav Nachman bar Yitzchak objects from the store entrance and answers himself: a corner store. 44-50: another version: turning is liable for all; they dispute a place set aside for the public, Rav exempt, Shmuel liable. 50-53: suggestion: Rav holds one liable for a pit in his own property, Shmuel exempt. 53-54: a reply for Rav begins and is cut off; line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ושמואל אמר אפילו"
+   },
+   "problem": "The disputant who exempts the turning animal is Shmuel in every line of this topic (32, 33, 37). The write-up gives his view to Rav Nachman bar Yitzchak, who only raises and answers the objection from the store entrance (40 to 44). It also contradicts the topic's own link notes and the shown English.",
+   "fix": "Name Shmuel wherever Rav's opponent is meant."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "מתיב רב נחמן בר יצחק"
+   },
+   "problem": "The objection from the store entrance, and the answer that the store stands at a corner, are Rav Nachman bar Yitzchak's, not Shmuel's.",
+   "fix": "Name Rav Nachman bar Yitzchak as the one who raises the objection and answers it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "רב אמר חייבת"
+   },
+   "problem": "No line rules between Rav and Shmuel. The field presents an undecided dispute as a halachic conclusion, against the topic's own resolution that it is not decided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אגביה רב נחמן לאפדניה"
+   },
+   "problem": "Nothing on the page speaks of later practice. The page only tells what Rav Nachman did in this case.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara suggests this and accepts it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "ההוא מעיקרא קרמנאי"
+   },
+   "problem": "The Gemara rejects the suggestion by explaining that Carmanians had lived there and paid the orphans. The correction says the opposite and contradicts the topic's resolution.",
+   "fix": "The Gemara suggests this and rejects it."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is the name of a nation.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "קרמנאי שם אומה"
+   },
+   "problem": "That the Carmanians are a nation is Rashi's comment, not the Gemara's. The next sentence (\"He also gives another reading\") is also Rashi's.",
+   "fix": "Rashi explains that this is the name of a nation."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     52
+    ],
+    "quote": "לימא בבור ברשותו קמפלגי"
+   },
+   "problem": "The step is the second half of the Gemara's suggestion, about Shmuel's view. Rav does not speak here; the reply for him begins only on line 53.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are said about three different people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "רב דאמר פטור קסבר בור ברשותו חייב"
+   },
+   "problem": "The terms are said about two people: the animal's owner and the one with the pit. The sentence itself lists only two.",
+   "fix": "are said about two different people"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "living in it and paying rent to the orphans,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "הלך ודר בו משום שאיה ליכא הואיל"
+   },
+   "problem": "The English belongs to Rashi line 29, on the orphans' heap. This line says that he went and lived in the house and that the reason of She'iyah is absent.",
+   "fix": "went and lived in it. The reason of She'iyah is not present, since"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "went and lived in it. The reason of She'iyah is not present, since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "יושבין בו ומעלים שכר ליתומים"
+   },
+   "problem": "The English belongs to Rashi line 22. This line says that the earlier people lived there and paid rent to the orphans.",
+   "fix": "living in it and paying rent to the orphans,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed negative",
+   "quote": "for this [storage] is settling it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "איכא דאין זה ישוב"
+   },
+   "problem": "Rashi says that storage is not settling the house. The English drops the negative and says the opposite, which also breaks the reasoning of the comment.",
+   "fix": "for this [storage] is not settling it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "for this reason it is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "ומשום הכי פטורה"
+   },
+   "problem": "Rashi says that for this reason the animal is exempt according to Rav. The English says the opposite.",
+   "fix": "and for this reason it is exempt,"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-021a-l35].en"
+   ],
+   "severity": "S3",
+   "rule": "Bold words the Hebrew does not have",
+   "quote": "with regard to that which was said in the <b>mishna, that its owner pays",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-021a-l35",
+    "quote": "וְלִשְׁמוּאֵל, ״מְשַׁלֶּמֶת"
+   },
+   "problem": "The word mishna is in bold as if translated, but the Hebrew only quotes the words \"it pays for what it damaged\" and has no word for mishna. The gloss itself is correct.",
+   "fix": "Move \"mishna, that\" out of the bold.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 692,
+  "rashiLinesChecked": 72,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page.",
+  "The gloss in segment bavakamma-021a-l01a, \"and against his wishes\": the sentence and Rashi on it stand on 20b, so this packet cannot decide it.",
+  "The Mishnah itself, which is not in the packet; statements about it were checked only against the quotations and Rashi here.",
+  "Rashi's cross-references to 30a and 49b."
+ ]
+}

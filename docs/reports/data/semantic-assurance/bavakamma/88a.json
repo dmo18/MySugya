@@ -1,0 +1,106 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "88a",
+ "candidateFingerprint": "fe610d4ba16749f6dd42de87882d439212a1954b1ac2e348e9cfe9699765f7b5",
+ "layerFingerprints": {
+  "writeup": "c536d168f5ba3a109e44b3e7718a8f2679f702e477a6053dfd0f6c6a60b0d0a7",
+  "rashiEn": "c9d429e7c72cca0c11a3af7cc96486cd89fab653ea1267e96ecf34c65b654546",
+  "rashiLink": "e018b13dbe914b0654d58516995c7adc48c908b51b1f1f11f4a4e640a5489a5c",
+  "segmentEn": "63e61550a7c5621bba8934b21a3efc628f2043536e4a76f525fe6b35cd956853",
+  "layout": "c24ab5bf1c7a9dbfc05b7f5f83b1fe278c026441839dfa7e474ca5b08a267105",
+  "rashiHe": "c39ae17db27277218e5a639daee17f9ca238de176613b0c06ca92d9c549f8435"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-88a-c1",
+   "contextId": "a4f4871421ef25518",
+   "role": "confirmation",
+   "candidateFingerprint": "fe610d4ba16749f6dd42de87882d439212a1954b1ac2e348e9cfe9699765f7b5",
+   "reviewerModel": "opus",
+   "agentId": "a4f4871421ef25518",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "487ffd7fc3e7ef4d42700afbf32a20e111bcb9e52b5798361e60dd2c91e853f8",
+    "handback": "805f477e6de43a3d0dddf1553d195edbf2932849f3b8f0502d522509c5e79697",
+    "key": "e123798ddb2192d390fc0835f33fcfaad013f384b5456c5d7af76d60468b3018"
+   }
+  },
+  {
+   "reviewId": "mc1-88a-c2",
+   "contextId": "a347ac864beee96e7",
+   "role": "confirmation",
+   "candidateFingerprint": "fe610d4ba16749f6dd42de87882d439212a1954b1ac2e348e9cfe9699765f7b5",
+   "reviewerModel": "sonnet",
+   "agentId": "a347ac864beee96e7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "3150e2c29338a67b6cb4cd3b10aa8f5fa0e92c213fa511f85d480e78c7ad009a",
+    "handback": "00d9220cfadd265708dfaaf385ba059376ec855f1b2b6e1123814a6e6e1d7eaa",
+    "key": "d982203c0e32505730bb7e0b79959bb86f353f36290202691fbce4bd3ec5b9da"
+   }
+  },
+  {
+   "reviewId": "mc1-88a-l2",
+   "contextId": "a87d0b57cf2be4c68",
+   "role": "ledger",
+   "candidateFingerprint": "fe610d4ba16749f6dd42de87882d439212a1954b1ac2e348e9cfe9699765f7b5",
+   "reviewerModel": "opus",
+   "agentId": "a87d0b57cf2be4c68",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "673e756a945d7928607443e743f1126574b4b0d8c4b75717beac11fa7bd1cb12",
+    "handback": "beb8f19151005d696c78023a771cd5ce34efc1b801f26c092f77f12ea5e7db00"
+   },
+   "ledgerEntries": 363,
+   "ledgerClaims": 535,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "3aab88d7cb860fee041df4135f29b3ebcbe759fc15d9ebe26788bdb43e3d2025",
+ "independentRulingsSha256": "b31e1269f26d9283deea31c8cf99ed2800f5fcff549b750292b3e3f7d5a79371",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "The printed Hebrew was compared with scans of the Vilna page before measuring; no difference was found that needs a correction. One scan copy was used.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Before any blind review a first claim ledger (mc1-88a-l1) logged three S3 points. Two were corrected, and the page then got a new, complete ledger (mc1-88a-l2); the reviews are of the corrected page."
+ ]
+}

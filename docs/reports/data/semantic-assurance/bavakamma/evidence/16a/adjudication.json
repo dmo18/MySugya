@@ -1,0 +1,393 @@
+{
+ "module": "bavakamma",
+ "daf": "16a",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-16a-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].display.whats; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].argumentFlow[1].label; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].learning.ahaMoment; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].visualizableElements[0].item; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].argumentFlow[3].speaker; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[1].learning.takeaway.text; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[0].speaker; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[1].text; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[2].finalRuling; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].display.whats; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].display.hint; the clean text there does not carry it."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].learning.learnerQuestion; the clean text there does not carry it."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].learning.coreTension; the clean text there does not carry it."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].learning.resolution; the clean text there does not carry it."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].argumentFlow[2].speaker; the clean text there does not carry it."
+   },
+   "F16": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].argumentFlow[3].text; the clean text there does not carry it."
+   },
+   "F17": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].argumentFlow[4].text; the clean text there does not carry it."
+   },
+   "F18": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].argumentFlow[8].label; the clean text there does not carry it."
+   },
+   "F19": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].argumentFlow[8].text; the clean text there does not carry it."
+   },
+   "F20": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].quizSeeds[0].question; the clean text there does not carry it."
+   },
+   "F21": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].quizSeeds[0].answer; the clean text there does not carry it."
+   },
+   "F22": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[11].en; the clean text there does not carry it."
+   },
+   "F23": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[45].en; the clean text there does not carry it."
+   },
+   "F24": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[42].en; the clean text there does not carry it."
+   },
+   "F25": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[50].en; the clean text there does not carry it."
+   },
+   "F26": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right, read in the Hebrew (אֶלָּא לְעוֹלָם רַבָּנַן הִיא): The Hebrew names no speaker for this answer; Rav Kahana had only reported the reading that is rejected, and the last named speaker is Rav Zevid. The next segments also disagree with each other: l12 credits Rav Kahana and l13 credits Rav Zevid. Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner.",
+    "ownerLayer": true
+   },
+   "F27": {
+    "verdict": "REJECTED",
+    "severity": "S2",
+    "reason": "Read against the Hebrew: The answer \"אלא לעולם רבנן היא\" stands inside the speech opened by \"ואמר לי\" (Rav Zevid) with no new speaker, so \"as Rav Zevid suggests\" is a reading the Hebrew supports. The clash on screen comes from the Rav Kahana gloss on l10, ruled under F26."
+   },
+   "F28": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right, read in the Hebrew (בְּחָצֵר הַמְיוּחֶדֶת): The Hebrew says only 'the first clause'. Rashi (1 and 2) takes it as the mishna's first clause, 'it is not mu'ad', not as part of the latter clause. Corrected in a later version of the page.",
+    "ownerLayer": true
+   },
+   "F29": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (וְהַבַּרְדְּלָס, וְהַנָּמֵר): In this segment the Hebrew has the bardelas before the leopard; the English has them the other way round. The meaning is not affected. Corrected in a later version of the page."
+   },
+   "F30": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (וְאָמַר רַב יוֹסֵף: צָבוֹעַ זוֹ אַפָּא): Rav Yosef did not say above that the hyena is a bardelas; he said that a nafreza is an appa. Rashi (57 and 58) gives the difficulty as: Rabbi Meir adds the appa, so the bardelas is not an appa. Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner.",
+    "ownerLayer": true
+   }
+  },
+  "mc1-16a-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].argumentFlow[2].speaker; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].argumentFlow[5].text; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[1].finalRuling; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[1].text; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[5].speaker; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].learning.resolution; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].learning.coreMove; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[3].quizSeeds[0].question; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[3].learning.takeaway.text; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[2].en; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[50].en; the clean text there does not carry it."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[64].en; the clean text there does not carry it."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[58].en; the clean text there does not carry it."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right, read in the Hebrew (אֶלָּא לְעוֹלָם רַבָּנַן הִיא): The Hebrew names no speaker here; Rav Kahana is only reporting Rav Zevid's words before this. The write-up says the answer is given with no name. The l12 English repeats the attribution (\"According to Rav Kahana's explanation\"). Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner.",
+    "ownerLayer": true
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right, read in the Hebrew (רֵישָׁא – בְּחָצֵר הַמְיוּחֶדֶת): The Hebrew says reisha, the first clause; Rashi lines 1-2 explain it as the clause 'it is not mu'ad'. It is not the first part of the latter clause. Corrected in a later version of the page.",
+    "ownerLayer": true
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Right, read in the Hebrew (תַּנְיָא נָמֵי הָכִי): This segment quotes a baraita, but the gloss speaks of the next part of the mishna. Corrected in a later version of the page."
+   }
+  },
+  "mc1-16a-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].display.whats; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[1].finalRuling; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[0].speaker; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[1].text; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[2].learning.learningBlocker; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].quizSeeds[0].question; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[3].learning.ahaMoment; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[1].en; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[2].en; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[7].en; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[22].en; the clean text there does not carry it."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right, read in the Hebrew (אֶלָּא לְעוֹלָם רַבָּנַן הִיא): The Hebrew names no speaker for the answer. The added gloss gives it to Rav Kahana, while the English of l13 gives the same answer to Rav Zevid, and our write-up says that no speaker is named. Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner.",
+    "ownerLayer": true
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right, read in the Hebrew (וְהֵיכָן הֶעָדָתָן? בַּחֲצַר הַנִּיזָּק): The same unnamed explanation is credited to Rav Kahana, against the English of l13, which credits it to Rav Zevid. Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner.",
+    "ownerLayer": true
+   },
+   "F14": {
+    "verdict": "REJECTED",
+    "severity": "S2",
+    "reason": "Read against the Hebrew: On l13 'as Rav Zevid suggests' follows the Hebrew's flow: Rav Kahana reports ואמר לי מי מצית, and אלא לעולם רבנן היא continues that speech with no new speaker, so the explanation Ravina attacks (אי אמרת לא איירי בה) can fairly be called Rav Zevid's. The mismatch lies in the Rav Kahana glosses on l10 and l12."
+   }
+  },
+  "mc1-16a-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].display.whats; the clean text there does not carry it."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[0].learning.ahaMoment; the clean text there does not carry it."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].display.title; the clean text there does not carry it."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[1].display.whats; the clean text there does not carry it."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[1].text; the clean text there does not carry it."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[2].argumentFlow[2].label; the clean text there does not carry it."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[2].learning.ahaMoment; the clean text there does not carry it."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[3].finalRuling; the clean text there does not carry it."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[19].en; the clean text there does not carry it."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[26].en; the clean text there does not carry it."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[43].en; the clean text there does not carry it."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports only the error planted at rashi[46].en; the clean text there does not carry it."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports only the error planted at sugyot[0].argumentFlow[4].speaker; the clean text there does not carry it."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right, read in the Hebrew (אלא לעולם רבנן היא): The Hebrew names no speaker for 'Rather, actually it is the Rabbis'; the English gives it to Rav Kahana, while the write-up says it is unnamed. Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner.",
+    "ownerLayer": true
+   }
+  }
+ }
+}

@@ -1,0 +1,1747 @@
+{
+ "daf": "108b",
+ "canonicalRef": "Bava Kamma 108b",
+ "summary": "The amud completes the dispute of Abaye and Rava about a guardian who swore and then paid: Abaye gives the thief's double payment to the owner, and Rava gives it to the guardian. The Gemara asks whether a thief who admitted to the guardian but denied to the owner is exempt, and Rava says that it depends on whether the guardian's oath was true. Related questions, including the reverse case in which the thief admitted to the owner, remain unresolved. Abaye and Rava then disagree about a theft beyond the guardian's control where the thief was recognized: Abaye lets an unpaid guardian choose to swear, and Rava does not. Rabbah Zuti asks whether guarding resumes when the thief returns the animal, and the question stands. A new Mishnah lists the payments for a false oath about a deposit, when witnesses come and when the person admits on his own. It then speaks of one who robbed his father, who then died, and of a father who barred his son by a vow from benefiting from what is his.",
+ "review": {
+  "learning": "ai_generated",
+  "argumentFlow": "ai_generated",
+  "sourceRefs": "ai_generated"
+ },
+ "glossary": [
+  {
+   "he": "שׁוֹמֵר חִנָּם",
+   "translit": "shomer chinam",
+   "en": "An unpaid guardian: one who looks after another person's item without pay."
+  },
+  {
+   "he": "שׁוֹמֵר שָׂכָר",
+   "translit": "shomer sachar",
+   "en": "A paid guardian: one who is paid to look after another person's item."
+  },
+  {
+   "he": "תַּשְׁלוּמֵי כֶפֶל",
+   "translit": "tashlumei kefel",
+   "en": "The double payment that a thief pays."
+  },
+  {
+   "he": "בְּאוֹנֶס",
+   "translit": "be'ones",
+   "en": "In a way beyond his control. Rashi's example here is theft by an armed robber."
+  },
+  {
+   "he": "עוֹשֶׂה עִמּוֹ דִּין",
+   "translit": "oseh imo din",
+   "en": "He goes to judgment with him. Rashi: he pays the owner and collects from the thief."
+  },
+  {
+   "he": "קוּנָּם",
+   "translit": "konam",
+   "en": "A word used in a vow that forbids someone to benefit from something."
+  }
+ ],
+ "sugyot": [
+  {
+   "sugyaNumber": 1,
+   "id": "bavakamma-108b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 11
+   },
+   "lines": [
+    {
+     "vilnaLine": 1,
+     "sefariaRef": "Bava_Kamma.108b.1"
+    },
+    {
+     "vilnaLine": 2,
+     "sefariaRef": "Bava_Kamma.108b.2"
+    },
+    {
+     "vilnaLine": 5,
+     "sefariaRef": "Bava_Kamma.108b.3"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.108b.1",
+    "Bava_Kamma.108b.2",
+    "Bava_Kamma.108b.3"
+   ],
+   "display": {
+    "title": "Swore and then paid: Abaye and Rava read the mishnah",
+    "whats": "The discussion of who receives the thief's double payment (kefel) continues. Abaye's inference is completed: if the guardian (shomer, one who looks after another person's item) swore, then even though he paid, the thief pays the owner of the deposit. Rava infers the opposite from the end of the mishnah, \"he swore and did not want to pay\": if he did pay, then even though he swore, the thief pays the one who had the deposit. The end of the mishnah is then difficult for Abaye, and the beginning is difficult for Rava. Each one answers by reading the difficult clause as a case of a guardian who first swore and then paid.",
+    "hint": "If a guardian swore and later paid anyway, does the thief's double payment go to him or to the owner?"
+   },
+   "learning": {
+    "learnerQuestion": "Who receives the double payment when the guardian first swore and afterwards paid?",
+    "coreTension": "The guardian here both swore and paid. The end of the mishnah is difficult for Abaye and the beginning is difficult for Rava, so each has a clause to explain.",
+    "coreMove": "Each side draws an inference from one clause and then explains the other clause so that it fits his view.",
+    "resolution": "Abaye and Rava each have an answer for the clause that is difficult for him. The Gemara here does not decide between them.",
+    "takeaway": {
+     "type": "conceptual",
+     "text": "For Abaye, a guardian who swore and then paid does not receive the double payment; for Rava, he does."
+    },
+    "ahaMoment": "Each one explains the difficult clause as speaking of the very case in dispute: a guardian who swore and then paid.",
+    "learningBlocker": "The words \"did not want to pay\" sound as if he never paid. Abaye reads them as: he did not want to pay before the oath, but only after the oath.",
+    "memoryAnchor": "Abaye: he swore, so it goes to the owner. Rava: he paid, so it goes to the guardian."
+   },
+   "argumentFlow": [
+    {
+     "id": "s01-step-01",
+     "type": "inference",
+     "label": "Abaye's inference",
+     "speaker": "Abaye (continued from 108a)",
+     "text": "But if he swore, then even though he paid, to whom does the thief pay? To the owner of the deposit. Rashi explains: because he put the owner to the trouble of an oath.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l01",
+       "vilnaLine": 1,
+       "note": "He swore, even though he paid"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l01",
+       "vilnaLine": 2,
+       "note": "The owner of the deposit"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-02",
+     "type": "inference",
+     "label": "Rava's inference from the end",
+     "speaker": "Rava",
+     "text": "Rava infers from the end of the mishnah, \"he swore and did not want to pay\". The reason is that he did not want to pay. But if he paid, then even though he swore, the thief pays the one who had the deposit.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l02",
+       "vilnaLine": 2,
+       "note": "Rava infers from the end"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l02",
+       "vilnaLine": 3,
+       "note": "The reason is that he did not want to pay"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l02",
+       "vilnaLine": 4,
+       "note": "Even though he swore"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-03",
+     "type": "challenge",
+     "label": "The end is difficult for Abaye",
+     "speaker": "Gemara",
+     "text": "For Abaye, the end of the mishnah is difficult.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l05",
+       "vilnaLine": 5,
+       "note": "Difficult for Abaye"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-04",
+     "type": "answer",
+     "label": "He paid after the oath",
+     "speaker": "Gemara, for Abaye",
+     "text": "Abaye would say to you that this is what it teaches: he swore, and did not want to pay before the oath but after the oath. To whom does the thief pay? To the owner of the deposit.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l05",
+       "vilnaLine": 6,
+       "note": "Did not want to pay before"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l05",
+       "vilnaLine": 7,
+       "note": "But after the oath"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l05",
+       "vilnaLine": 8,
+       "note": "To the owner of the deposit"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-05",
+     "type": "challenge",
+     "label": "The beginning is difficult for Rava",
+     "speaker": "Gemara",
+     "text": "For Rava, the beginning of the mishnah is difficult.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l05",
+       "vilnaLine": 8,
+       "note": "Difficult for Rava"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-06",
+     "type": "answer",
+     "label": "He did not stand by his oath",
+     "speaker": "Gemara, for Rava",
+     "text": "Rava would say to you that this is what it teaches: he paid, and did not want to stand by his oath, but paid. To whom does the thief pay? To the one who had the deposit.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l05",
+       "vilnaLine": 9,
+       "note": "Did not want to stand by"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l05",
+       "vilnaLine": 10,
+       "note": "His oath, but paid"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l05",
+       "vilnaLine": 11,
+       "note": "The one who had the deposit"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [
+    "Background from the previous amud (108a): the owner claimed from a guardian, who swore and then paid, and the thief was recognized. Abaye said that the thief's double payment goes to the owner of the deposit, and Rava said that it goes to the one who had the deposit. They differ in what they infer from a mishnah: if the guardian paid and did not want to swear, the thief pays the one who had the deposit, and if he swore and did not want to pay, the thief pays the owner. Abaye began to infer from the first clause."
+   ],
+   "misconceptions": [
+    {
+     "misconception": "Abaye takes \"did not want to pay\" to mean that the guardian never paid.",
+     "correction": "The answer given for Abaye is that he did not want to pay before the oath, but only after the oath."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "contrast",
+     "item": "A guardian who swears first and hands over money afterwards, with two arrows for the thief's double payment: Abaye's to the owner and Rava's to the guardian"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "From which words does Rava infer that a guardian who swore and then paid receives the double payment?",
+     "answer": "From the end of the mishnah, \"he swore and did not want to pay\". The reason is that he did not want to pay, but if he paid, the thief pays him even though he swore.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l02",
+       "vilnaLine": 3,
+       "note": "The reason is that he did not want to pay"
+      }
+     ]
+    },
+    {
+     "question": "How does Abaye explain \"he swore and did not want to pay\"?",
+     "answer": "He did not want to pay before the oath, but he did after the oath. Even so, the thief pays the owner of the deposit.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l05",
+       "vilnaLine": 7,
+       "note": "But after the oath"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "double-payment",
+    "guardian-oath",
+    "abaye-and-rava",
+    "inference-from-the-mishnah",
+    "swore-then-paid"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 2,
+   "id": "bavakamma-108b-s02",
+   "lineRange": {
+    "startVilnaLine": 11,
+    "endVilnaLine": 29
+   },
+   "lines": [
+    {
+     "vilnaLine": 11,
+     "sefariaRef": "Bava_Kamma.108b.4"
+    },
+    {
+     "vilnaLine": 15,
+     "sefariaRef": "Bava_Kamma.108b.5"
+    },
+    {
+     "vilnaLine": 17,
+     "sefariaRef": "Bava_Kamma.108b.6"
+    },
+    {
+     "vilnaLine": 20,
+     "sefariaRef": "Bava_Kamma.108b.7"
+    },
+    {
+     "vilnaLine": 23,
+     "sefariaRef": "Bava_Kamma.108b.8"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.108b.4",
+    "Bava_Kamma.108b.5",
+    "Bava_Kamma.108b.6",
+    "Bava_Kamma.108b.7",
+    "Bava_Kamma.108b.8"
+   ],
+   "display": {
+    "title": "The thief admits to one and denies to the other",
+    "whats": "The owner claimed from a guardian and he swore. The thief was recognized, admitted when the guardian claimed from him, and denied when the owner claimed from him, and witnesses came. Is he exempt because he admitted to the guardian? Rashi explains that the exemption is from the double payment, like anyone who admits to a fine. Rava says that it depends on whether the guardian's oath was true or false. Rava then asks about a guardian who stood up to swear falsely and was not allowed to, and the question stands; in Rav Tavyumei's version, his question was about one who did swear falsely, and it too stands. The Gemara asks the reverse case: the guardian paid, and the thief admitted to the owner but denied to the guardian. Did the owner step out of the matter when he took the money, or does he still go after the thief as a favor to the guardian? This question also stands.",
+    "hint": "If a thief admits his theft to the guardian but denies it to the owner, does his admission count?"
+   },
+   "learning": {
+    "learnerQuestion": "When a thief admits to only one of two people, the guardian or the owner, does that admission exempt him?",
+    "coreTension": "Rashi ties the thief's admission to the claim: when the guardian's claim is a claim, the admission to him is an admission. After the guardian has sworn, or after the owner has been paid, it is not clear whose claim counts.",
+    "coreMove": "Rava makes the answer in the first case depend on the guardian's oath: a true oath leaves the admission to him in force, and a false oath does not.",
+    "resolution": "Rava answers the first question with his distinction between a true and a false oath. The questions about the oath that was stopped, or in the other version the false oath, and about the admission to the owner all remain unresolved.",
+    "takeaway": {
+     "type": "open_question",
+     "text": "It stays open whether a thief's admission to the owner exempts him once the guardian has paid the owner."
+    },
+    "ahaMoment": "Rashi explains that a guardian who swore truthfully is trusted, and the owner would be glad to have the animal found in his hands, so it is still up to him to go after it.",
+    "learningBlocker": "Rashi records two opposite readings of Rava's statement. In the one he prefers, and which stands on our page, a true oath is the case where the thief is exempt.",
+    "memoryAnchor": "A true oath: the admission to the guardian counts. A false oath: it does not."
+   },
+   "argumentFlow": [
+    {
+     "id": "s02-step-01",
+     "type": "question",
+     "label": "Admitted to the guardian, denied to the owner",
+     "speaker": "Gemara",
+     "text": "The owner claimed from the guardian, who swore, and the thief was recognized. The guardian claimed from him and he admitted; the owner claimed from him and he denied, and they brought witnesses. Did the thief become exempt through the admission to the guardian or not? Rashi explains: exempt from the double payment, like others who admit to a fine.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l11",
+       "vilnaLine": 12,
+       "note": "He swore; the thief admitted"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l11",
+       "vilnaLine": 13,
+       "note": "He denied, and witnesses came"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l11",
+       "vilnaLine": 14,
+       "note": "Exempt or not exempt"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-02",
+     "type": "answer",
+     "label": "A true oath and a false oath",
+     "speaker": "Rava",
+     "text": "If the guardian swore truthfully, the thief became exempt through the admission to the guardian. If he swore falsely, the thief did not become exempt through the admission to the guardian. Rashi explains that a guardian who is found to be a liar is no longer wanted by the owner as guardian, so his claim is not a claim.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l15",
+       "vilnaLine": 15,
+       "note": "If he swore truthfully"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l15",
+       "vilnaLine": 16,
+       "note": "Exempt; if he swore falsely"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l15",
+       "vilnaLine": 17,
+       "note": "Not exempt"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-03",
+     "type": "question",
+     "label": "He was not allowed to swear",
+     "speaker": "Rava",
+     "text": "If he stood up to swear falsely and they did not let him, what is the law? The question stands. Rashi explains the two sides: since he did not swear, the owner may still trust him, or since he stood up to swear, the owner may no longer trust him.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l17",
+       "vilnaLine": 18,
+       "note": "They did not let him"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l17",
+       "vilnaLine": 19,
+       "note": "The question stands"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-04",
+     "type": "alternative",
+     "label": "Rav Tavyumei's version of the question",
+     "speaker": "Rav Tavyumei, in the name of Rava",
+     "text": "Rav Kahana taught it that way. Rav Tavyumei taught that Rava asked: if he swore falsely, what is the law? The question stands.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l17",
+       "vilnaLine": 19,
+       "note": "Rav Kahana and Rav Tavyumei"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l17",
+       "vilnaLine": 20,
+       "note": "He swore falsely"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-05",
+     "type": "question",
+     "label": "Admitted to the owner, denied to the guardian",
+     "speaker": "Gemara",
+     "text": "The owner claimed from the guardian, who paid, and the thief was recognized. The owner claimed from him and he admitted; the guardian claimed from him and he denied, and brought witnesses. Did the thief become exempt through the admission to the owner or not?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l20",
+       "vilnaLine": 21,
+       "note": "He paid; the thief was recognized"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l20",
+       "vilnaLine": 22,
+       "note": "Admitted, then denied"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l20",
+       "vilnaLine": 23,
+       "note": "The admission to the owner"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-06",
+     "type": "proposal",
+     "label": "The owner is out of the matter",
+     "speaker": "Gemara",
+     "text": "Do we say that the guardian can tell the owner: \"Since you took money, you have removed yourselves from here\"?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l23",
+       "vilnaLine": 24,
+       "note": "The guardian can say"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l23",
+       "vilnaLine": 25,
+       "note": "Since you took money"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-07",
+     "type": "alternative",
+     "label": "A favor for a favor",
+     "speaker": "Gemara",
+     "text": "Or perhaps the owner can tell him: \"Just as you did a thing for us, we too do for you. We go to trouble after the thief; we take ours, and you take yours.\" The question stands. Rashi explains that the guardian's favor was paying beyond the letter of the law.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l23",
+       "vilnaLine": 26,
+       "note": "Or perhaps they can say"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l23",
+       "vilnaLine": 28,
+       "note": "We go to trouble after the thief"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l23",
+       "vilnaLine": 29,
+       "note": "The question stands"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "Once a guardian swears, a thief's admission to him no longer counts.",
+     "correction": "Rava says that if the guardian swore truthfully, the thief is exempt through the admission to him."
+    },
+    {
+     "misconception": "The Gemara concludes that an owner who took money has no more part in the matter.",
+     "correction": "That is only one side of the question. The other side is that the owner goes after the thief as a favor in return, and the question stands."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "scene",
+     "item": "A thief nodding yes to the guardian and shaking his head no to the owner, as witnesses arrive"
+    },
+    {
+     "type": "contrast",
+     "item": "A guardian's true oath beside a guardian's false oath, and what each does to the thief's admission"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "According to Rava, when does a thief's admission to the guardian exempt him?",
+     "answer": "When the guardian swore truthfully. If the guardian swore falsely, the admission to him does not exempt the thief.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l15",
+       "vilnaLine": 16,
+       "note": "True and false oaths"
+      }
+     ]
+    },
+    {
+     "question": "After the guardian has paid, what could the owner say to show that he is still involved?",
+     "answer": "\"Just as you did a thing for us, we too do for you\": we go to trouble after the thief.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l23",
+       "vilnaLine": 27,
+       "note": "We too do for you"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l23",
+       "vilnaLine": 28,
+       "note": "We go to trouble after the thief"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "advanced",
+   "alternateAngles": [],
+   "topicTags": [
+    "admission-to-a-fine",
+    "double-payment",
+    "guardian-oath",
+    "false-oath",
+    "rava",
+    "unresolved-question"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 3,
+   "id": "bavakamma-108b-s03",
+   "lineRange": {
+    "startVilnaLine": 29,
+    "endVilnaLine": 46
+   },
+   "lines": [
+    {
+     "vilnaLine": 29,
+     "sefariaRef": "Bava_Kamma.108b.9"
+    },
+    {
+     "vilnaLine": 34,
+     "sefariaRef": "Bava_Kamma.108b.10"
+    },
+    {
+     "vilnaLine": 38,
+     "sefariaRef": "Bava_Kamma.108b.11"
+    },
+    {
+     "vilnaLine": 42,
+     "sefariaRef": "Bava_Kamma.108b.12"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.108b.9",
+    "Bava_Kamma.108b.10",
+    "Bava_Kamma.108b.11",
+    "Bava_Kamma.108b.12"
+   ],
+   "display": {
+    "title": "The thief is recognized: may the guardian still swear?",
+    "whats": "The deposit was stolen in a way beyond the guardian's control, and the thief was recognized. Abaye says that an unpaid guardian may choose to go to judgment with him or to swear, while a paid guardian goes to judgment with him and does not swear. Rashi explains that going to judgment means paying the owner and collecting from the thief. Rava says that both go to judgment and do not swear. The Gemara suggests that Rava disagrees with what Rav Huna bar Avin sent, which matches Abaye's words. It answers for Rava that Rav Huna bar Avin spoke of a guardian who had already sworn, who may stand by his oath or go to judgment. Rabbah Zuti puts his question this way: the thief returned the animal to the guardian's house and it died through negligence. Did the guarding end with the theft, or did it come back? The question stands.",
+    "hint": "Once the thief is known, can an unpaid guardian still free himself with an oath?"
+   },
+   "learning": {
+    "learnerQuestion": "When a theft was beyond the guardian's control but the thief is now known, what must the guardian do?",
+    "coreTension": "Rashi explains that even a paid guardian is exempt when an armed robber takes the item. But now that the thief is known, there is someone to collect from, and the question is who must go after him.",
+    "coreMove": "Abaye separates an unpaid guardian from a paid one. Rava treats them alike, and the Gemara explains Rav Huna bar Avin's message so that it does not contradict Rava.",
+    "resolution": "The Gemara shows how Rava can explain Rav Huna bar Avin's message, and does not decide between Abaye and Rava. Rabbah Zuti's question about the returned animal stands.",
+    "takeaway": {
+     "type": "conceptual",
+     "text": "Abaye gives an unpaid guardian the choice of an oath after the thief is recognized. Rava does not, and gives him and the paid guardian the same law."
+    },
+    "ahaMoment": "In the answer for Rava, the unpaid guardian's choice is not whether to swear now. He has already sworn, and he chooses whether to stand by that oath.",
+    "learningBlocker": "\"He goes to judgment with him\" does not say who pays first. Rashi explains that the guardian pays the owner and then collects from the thief.",
+    "memoryAnchor": "Abaye: only the unpaid guardian may choose. Rava: this one and that one go to judgment."
+   },
+   "argumentFlow": [
+    {
+     "id": "s03-step-01",
+     "type": "position",
+     "label": "Unpaid and paid guardians differ",
+     "speaker": "Abaye",
+     "text": "It was stolen in a way beyond his control, and the thief was recognized. If he is an unpaid guardian, if he wants he goes to judgment with him, and if he wants he swears. If he is a paid guardian, he goes to judgment with him and does not swear.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l29",
+       "vilnaLine": 29,
+       "note": "Stolen beyond his control"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l29",
+       "vilnaLine": 31,
+       "note": "The unpaid guardian's choice"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l29",
+       "vilnaLine": 32,
+       "note": "A paid guardian does not swear"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-02",
+     "type": "dispute",
+     "label": "Both go to judgment",
+     "speaker": "Rava",
+     "text": "This one and that one both go to judgment with him and do not swear. Rashi explains that the guardian pays, because it is a mitzvah for him to go after the lost item.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l29",
+       "vilnaLine": 33,
+       "note": "This one and that one"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-03",
+     "type": "proposal",
+     "label": "Does Rava disagree with Rav Huna bar Avin?",
+     "speaker": "Gemara, quoting Rav Huna bar Avin",
+     "text": "Shall we say that Rava disagrees with Rav Huna bar Avin? He sent: it was stolen in a way beyond his control and the thief was recognized. An unpaid guardian, if he wants, goes to judgment with him, and if he wants, swears; a paid guardian goes to judgment with him and does not swear.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l34",
+       "vilnaLine": 34,
+       "note": "Shall we say he disagrees"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l34",
+       "vilnaLine": 37,
+       "note": "If he wants, he swears"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l34",
+       "vilnaLine": 38,
+       "note": "He does not swear"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-04",
+     "type": "answer",
+     "label": "He had already sworn",
+     "speaker": "Gemara, for Rava",
+     "text": "Rava would say to you: what are we dealing with here? A case where he had already sworn. Rashi explains: before the thief was recognized.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l38",
+       "vilnaLine": 39,
+       "note": "He had already sworn"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-05",
+     "type": "objection",
+     "label": "But it says \"if he wants, he swears\"",
+     "speaker": "Gemara",
+     "text": "But he says, \"if he wants, he goes to judgment with him, and if he wants, he swears\".",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l38",
+       "vilnaLine": 40,
+       "note": "\"If he wants, he swears\""
+      }
+     ]
+    },
+    {
+     "id": "s03-step-06",
+     "type": "answer",
+     "label": "He stands by his oath",
+     "speaker": "Gemara, for Rava",
+     "text": "This is what he says: if the unpaid guardian wants, he stands by his oath, and if he wants, he goes to judgment with him.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l38",
+       "vilnaLine": 41,
+       "note": "He stands by his oath"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l38",
+       "vilnaLine": 42,
+       "note": "He goes to judgment with him"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-07",
+     "type": "question",
+     "label": "Returned, and then died through negligence",
+     "speaker": "Rabbah Zuti",
+     "text": "It was stolen in a way beyond his control, the thief returned it to the guardian's house, and it died through negligence. What is the law? Do we say that once it was stolen beyond his control, his guarding ended? Or perhaps once it was returned, it returned to his guarding? The question stands.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l42",
+       "vilnaLine": 43,
+       "note": "The thief returned it"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l42",
+       "vilnaLine": 45,
+       "note": "His guarding ended"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l42",
+       "vilnaLine": 46,
+       "note": "It returned to his guarding"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "The Gemara concludes that Rava disagrees with Rav Huna bar Avin.",
+     "correction": "The Gemara suggests this, and then answers for Rava that the message speaks of a guardian who had already sworn."
+    },
+    {
+     "misconception": "Rabbah Zuti asks about an animal that died in the thief's hands.",
+     "correction": "He asks about an animal that the thief returned to the guardian's house and that then died through negligence."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "contrast",
+     "item": "Abaye's unpaid guardian choosing between an oath and going to judgment with the thief, beside Rava's unpaid guardian with one path"
+    },
+    {
+     "type": "scene",
+     "item": "A stolen animal brought back by the thief to the guardian's house"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "Where do Abaye and Rava disagree, over the unpaid guardian or the paid one?",
+     "answer": "Over the unpaid guardian. Both say that a paid guardian goes to judgment and does not swear, but Abaye lets an unpaid guardian swear if he wants.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l29",
+       "vilnaLine": 31,
+       "note": "The unpaid guardian's choice"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l29",
+       "vilnaLine": 33,
+       "note": "Rava: this one and that one"
+      }
+     ]
+    },
+    {
+     "question": "How can Rav Huna bar Avin's message fit with Rava?",
+     "answer": "It speaks of a guardian who had already sworn. If he wants he stands by his oath, and if he wants he goes to judgment with the thief.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l38",
+       "vilnaLine": 39,
+       "note": "He had already sworn"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l38",
+       "vilnaLine": 41,
+       "note": "He stands by his oath"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "unpaid-guardian",
+    "paid-guardian",
+    "guardian-oath",
+    "recognized-thief",
+    "abaye-and-rava",
+    "unresolved-question"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 4,
+   "id": "bavakamma-108b-s04",
+   "lineRange": {
+    "startVilnaLine": 46,
+    "endVilnaLine": 50
+   },
+   "lines": [
+    {
+     "vilnaLine": 46,
+     "sefariaRef": "Bava_Kamma.108b.13"
+    },
+    {
+     "vilnaLine": 48,
+     "sefariaRef": "Bava_Kamma.108b.14"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.108b.13",
+    "Bava_Kamma.108b.14"
+   ],
+   "display": {
+    "title": "Mishnah: \"Where is my deposit?\" A false oath, witnesses and admission",
+    "whats": "The Mishnah gives two cases of a deposit. In the first, the owner asks where it is and is told that it was lost. The owner says \"I make you swear\", and the other says \"Amen\". If witnesses testify that he ate it, he pays the principal; if he admitted on his own, he pays the principal, a fifth (chomesh, an added payment) and a guilt offering. In the second, he says that it was stolen, and swears in the same way. If witnesses testify that he stole it, he pays the double payment; if he admitted on his own, he again pays the principal, a fifth and a guilt offering.",
+    "hint": "What changes when a person says a deposit was \"stolen\" instead of \"lost\", and what changes when he admits on his own?"
+   },
+   "learning": {
+    "learnerQuestion": "What does a person pay when he swore falsely about a deposit?",
+    "coreTension": "A false oath about a deposit leads to different payments, depending on what he claimed had happened and on how the truth came out.",
+    "coreMove": "The Mishnah sets a claim of loss beside a claim of theft, and in each it sets witnesses beside an admission on his own.",
+    "resolution": "With witnesses he pays the principal if he had claimed that it was lost, and the double payment if he had claimed that it was stolen. If he admitted on his own, both cases have the same law: the principal, a fifth and a guilt offering.",
+    "takeaway": {
+     "type": "legal_principle",
+     "text": "In these two cases, one who admits on his own pays the principal, a fifth and a guilt offering, whether he had claimed that the deposit was lost or that it was stolen."
+    },
+    "ahaMoment": "The difference between \"lost\" and \"stolen\" shows only when witnesses testify. When he admits on his own, the two cases end the same way.",
+    "learningBlocker": "Someone who said only \"Amen\" has not spoken an oath himself, yet the Mishnah gives the payments for him after the owner said \"I make you swear\".",
+    "memoryAnchor": "Witnesses: principal for \"lost\", double for \"stolen\". Admission: principal, a fifth and a guilt offering."
+   },
+   "argumentFlow": [
+    {
+     "id": "s04-step-01",
+     "type": "case",
+     "label": "He said that it was lost",
+     "speaker": "Mishnah",
+     "text": "\"Where is my deposit?\" He said to him, \"It was lost.\" \"I make you swear\", and he said \"Amen\".",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l46",
+       "vilnaLine": 46,
+       "note": "\"Where is my deposit?\" \"Lost\""
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l46",
+       "vilnaLine": 47,
+       "note": "He said \"Amen\""
+      }
+     ]
+    },
+    {
+     "id": "s04-step-02",
+     "type": "ruling",
+     "label": "Witnesses that he ate it",
+     "speaker": "Mishnah",
+     "text": "If the witnesses testify about him that he ate it, he pays the principal. Rashi explains that there is no fifth or guilt offering unless he admitted.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l46",
+       "vilnaLine": 47,
+       "note": "He ate it; he pays the principal"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-03",
+     "type": "ruling",
+     "label": "He admitted on his own",
+     "speaker": "Mishnah",
+     "text": "If he admitted on his own, he pays the principal, a fifth and a guilt offering.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l46",
+       "vilnaLine": 47,
+       "note": "He admitted on his own"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l46",
+       "vilnaLine": 48,
+       "note": "Principal, a fifth, guilt offering"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-04",
+     "type": "case",
+     "label": "He said that it was stolen",
+     "speaker": "Mishnah",
+     "text": "\"Where is my deposit?\" He said to him, \"It was stolen.\" \"I make you swear\", and he said \"Amen\".",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l48",
+       "vilnaLine": 48,
+       "note": "\"It was stolen\""
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l48",
+       "vilnaLine": 49,
+       "note": "He said \"Amen\""
+      }
+     ]
+    },
+    {
+     "id": "s04-step-05",
+     "type": "ruling",
+     "label": "Witnesses that he stole it",
+     "speaker": "Mishnah",
+     "text": "If the witnesses testify about him that he stole it, he pays the double payment.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l48",
+       "vilnaLine": 49,
+       "note": "The double payment"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-06",
+     "type": "ruling",
+     "label": "He admitted on his own",
+     "speaker": "Mishnah",
+     "text": "If he admitted on his own, he pays the principal, a fifth and a guilt offering.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l48",
+       "vilnaLine": 49,
+       "note": "He admitted on his own"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l48",
+       "vilnaLine": 50,
+       "note": "Principal, a fifth, guilt offering"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "A person who swore falsely that a deposit was lost pays a fifth and a guilt offering even when witnesses expose him.",
+     "correction": "The Mishnah says that with witnesses he pays the principal. The fifth and the guilt offering are stated for one who admitted on his own."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "chart",
+     "item": "A two by two chart: the claim \"lost\" or \"stolen\" against witnesses or admission on his own, with the payment in each box"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "Witnesses show that a person's oath about a deposit was false. When does he pay the double payment, and when only the principal?",
+     "answer": "The double payment, when he said that it was stolen and witnesses testify that he stole it. The principal, when he said that it was lost and witnesses testify that he ate it.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l46",
+       "vilnaLine": 47,
+       "note": "He pays the principal"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l48",
+       "vilnaLine": 49,
+       "note": "The double payment"
+      }
+     ]
+    },
+    {
+     "question": "What does one who said that it was stolen pay if he admits on his own?",
+     "answer": "The principal, a fifth and a guilt offering.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l48",
+       "vilnaLine": 50,
+       "note": "Principal, a fifth, guilt offering"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "The Mishnah: one who swore that a deposit was lost, and witnesses testify that he ate it, pays the principal. One who swore that it was stolen, and witnesses testify that he stole it, pays the double payment. In both cases, if he admitted on his own, he pays the principal, a fifth and a guilt offering.",
+   "difficulty": "intro",
+   "alternateAngles": [],
+   "topicTags": [
+    "mishnah",
+    "deposit",
+    "false-oath",
+    "double-payment",
+    "added-fifth",
+    "guilt-offering"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 5,
+   "id": "bavakamma-108b-s05",
+   "lineRange": {
+    "startVilnaLine": 50,
+    "endVilnaLine": 53
+   },
+   "lines": [
+    {
+     "vilnaLine": 50,
+     "sefariaRef": "Bava_Kamma.108b.15"
+    },
+    {
+     "vilnaLine": 52,
+     "sefariaRef": "Bava_Kamma.108b.16"
+    },
+    {
+     "vilnaLine": 53,
+     "sefariaRef": "Bava_Kamma.108b.17"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.108b.15",
+    "Bava_Kamma.108b.16",
+    "Bava_Kamma.108b.17"
+   ],
+   "display": {
+    "title": "Mishnah: one who robbed his father, and a son under a vow",
+    "whats": "The Mishnah turns to one who robbed his father, swore to him, and the father died. He pays the principal, a fifth and a guilt offering to the father's sons or brothers. Rashi explains that he admitted after the father's death, and that he may not hold back even his own share of the inheritance. If he does not want to, or does not have it, he borrows, and the creditors come and are paid. The Mishnah then speaks of one who vows to his son, \"Konam, you shall not benefit from what is mine\": if the father dies, the son inherits him. The Mishnah continues on the next amud.",
+    "hint": "How does a son give back what he robbed from his father when the father has died and he himself is an heir?"
+   },
+   "learning": {
+    "learnerQuestion": "To whom does a son give back what he robbed, once the father he robbed has died?",
+    "coreTension": "Rashi points out that the inheritance came to the robber as well. Even so, he must give back what he robbed, and he may not hold back even his own share.",
+    "coreMove": "The Mishnah sends the payment to the father's sons or brothers, and if he does not want to, or does not have it, he borrows, and the creditors come and are paid.",
+    "resolution": "The son who robbed pays the principal, a fifth and a guilt offering to the father's sons or brothers, or borrows, and the creditors come and are paid. A son who was barred by the father's vow from benefiting from the father's property inherits the father if the father dies.",
+    "takeaway": {
+     "type": "legal_principle",
+     "text": "One who robbed his father and swore to him pays the father's sons or brothers after the father dies."
+    },
+    "ahaMoment": "Rashi explains how borrowing helps: he borrows from others, gives back to his brothers to fulfill the mitzvah of giving back, and the creditors are paid his share out of what was given back.",
+    "learningBlocker": "\"To his sons or to his brothers\" can be read as the robber's own sons and brothers. Rashi explains: the sons of his father, or the brothers of his father if he has no sons.",
+    "memoryAnchor": "Rashi: he does not hold back even his own share."
+   },
+   "argumentFlow": [
+    {
+     "id": "s05-step-01",
+     "type": "case",
+     "label": "He robbed his father",
+     "speaker": "Mishnah",
+     "text": "One who robbed his father, swore to him, and the father died. Rashi explains that he admitted after the father's death.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l50",
+       "vilnaLine": 50,
+       "note": "One who robs his father"
+      }
+     ]
+    },
+    {
+     "id": "s05-step-02",
+     "type": "ruling",
+     "label": "He pays the sons or the brothers",
+     "speaker": "Mishnah",
+     "text": "He pays the principal, a fifth and a guilt offering to his sons or to his brothers. Rashi explains that these are the father's sons, or the father's brothers if he has no sons, and that the one who robbed may not hold back even his own share.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l50",
+       "vilnaLine": 50,
+       "note": "He pays the principal"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l50",
+       "vilnaLine": 51,
+       "note": "To his sons or to his brothers"
+      }
+     ]
+    },
+    {
+     "id": "s05-step-03",
+     "type": "qualification",
+     "label": "He borrows",
+     "speaker": "Mishnah",
+     "text": "If he does not want to, or does not have it, he borrows, and the creditors come and are paid. Rashi explains: he does not have enough property to give up his share, or does not want to lose it. So he borrows from others and gives back to his brothers, and the creditors are paid his share from what was given back.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l50",
+       "vilnaLine": 51,
+       "note": "He does not want to, or has not"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l50",
+       "vilnaLine": 52,
+       "note": "The creditors are paid"
+      }
+     ]
+    },
+    {
+     "id": "s05-step-04",
+     "type": "ruling",
+     "label": "A son barred by a vow",
+     "speaker": "Mishnah",
+     "text": "One who says to his son, \"Konam, you shall not benefit from what is mine\": if he died, the son inherits him.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l52",
+       "vilnaLine": 52,
+       "note": "\"Konam\"; the son inherits"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "A son who robbed his father may simply keep his own share of what he took, since he is an heir.",
+     "correction": "Rashi explains that he must give it back and may not hold back even his own share. The Mishnah adds that if he does not want to, or does not have it, he borrows, and the creditors come and are paid."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "scene",
+     "item": "A son who robbed his father handing the full amount to his brothers, with a lender waiting to be paid"
+    },
+    {
+     "type": "diagram",
+     "item": "Rashi's example: three brothers, one of whom robbed the father, and his third going to the creditors"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "To whom does one who robbed his father and swore to him pay after the father dies?",
+     "answer": "To the father's sons or to the father's brothers. Rashi explains that the brothers are paid if there are no sons.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l50",
+       "vilnaLine": 51,
+       "note": "To his sons or to his brothers"
+      }
+     ]
+    },
+    {
+     "question": "A father said to his son, \"Konam, you shall not benefit from what is mine\", and then died. Does the son inherit?",
+     "answer": "Yes. The Mishnah says that if the father died, the son inherits him.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-108b-l52",
+       "vilnaLine": 52,
+       "note": "The son inherits"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "The Mishnah: one who robbed his father, swore to him, and the father died, pays the principal, a fifth and a guilt offering to the father's sons or brothers; if he does not want to or does not have it, he borrows, and the creditors come and are paid. One who said to his son, \"Konam, you shall not benefit from what is mine\": if he died, the son inherits him.",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "mishnah",
+    "robbing-a-father",
+    "inheritance",
+    "giving-back-what-was-robbed",
+    "creditors",
+    "konam-vow"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  }
+ ],
+ "rashiTranslations": [
+  {
+   "vilnaLine": 1,
+   "en": "\"But if he swore, even though he paid\" - since he [the guardian] troubled him [the owner] with an oath. \"To whom does he pay\", the thief,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l01"
+   ]
+  },
+  {
+   "vilnaLine": 2,
+   "en": "the double payment? \"To the owner of the deposit\", in line with Abaye's reason above. \"Did the thief become exempt\" - from the double payment,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l01",
+    "bavakamma-108b-l11"
+   ]
+  },
+  {
+   "vilnaLine": 3,
+   "en": "like others who admit to a fine. \"Through the admission\" - that he admitted to the guardian. \"Or did he not become exempt\" - since",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l11"
+   ]
+  },
+  {
+   "vilnaLine": 4,
+   "en": "the guardian swore first, he was removed, and it is no longer in his guarding, and this is not an admission.",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l11"
+   ]
+  },
+  {
+   "vilnaLine": 5,
+   "en": "\"If he swore truthfully\" - the guardian, who claimed:",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 6,
+   "en": "it was stolen in a way beyond his control, and it was found to be so. \"Became exempt,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 7,
+   "en": "the thief, through the admission to the guardian\" - since he is trustworthy,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 8,
+   "en": "we can testify that if there were found",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 9,
+   "en": "the animal, its owner would be pleased for it to be in the hands",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 10,
+   "en": "of that one. Therefore it is up to this guardian to go",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 11,
+   "en": "after it, and his claim is a claim, and the admission",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 12,
+   "en": "of the thief is an admission. \"And if he swore falsely\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 13,
+   "en": "where he claimed: it died, or it was broken, or it was captured, or",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 14,
+   "en": "it was stolen in a way beyond his control, and it came to be found that it was not so.",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 15,
+   "en": "Since it was revealed that he was a liar, we can",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 16,
+   "en": "testify that its owner is not pleased for him to be any longer",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 17,
+   "en": "a guardian over it, and his claim is not a claim.",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 18,
+   "en": "\"And they did not let him, what is the law\" - since he did not swear, is he trusted",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l17"
+   ]
+  },
+  {
+   "vilnaLine": 19,
+   "en": "still by the owner? Or perhaps, since",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l17"
+   ]
+  },
+  {
+   "vilnaLine": 20,
+   "en": "he stood up to swear, they no longer trust him,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l17"
+   ]
+  },
+  {
+   "vilnaLine": 21,
+   "en": "the owners? \"He swore falsely, what is the law\" - do",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l17"
+   ]
+  },
+  {
+   "vilnaLine": 22,
+   "en": "we say that it is still placed on him, since,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l17"
+   ]
+  },
+  {
+   "vilnaLine": 23,
+   "en": "because he swore falsely, in the end he will regret it and pay,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l17"
+   ]
+  },
+  {
+   "vilnaLine": 24,
+   "en": "and therefore his claim is a claim, or not? There are",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l17",
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 25,
+   "en": "some who read: \"If he swore truthfully\" that he was not negligent,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 26,
+   "en": "\"the thief did not become exempt\", for since he swore truthfully,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 27,
+   "en": "the guardian has been exempted, and it is no longer placed on him",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 28,
+   "en": "to claim it from the thief. \"And if he swore falsely\",",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 29,
+   "en": "such as where he was negligent, \"the thief became exempt through the admission",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 30,
+   "en": "to the guardian\", since it is still placed on him to pay.",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 31,
+   "en": "But the first [reading] is what I heard, and it is the main one, for here",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 32,
+   "en": "one can object: if so, what is Rava asking,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 33,
+   "en": "\"He stood up to swear falsely and they did not let him, what is the law\"?",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 34,
+   "en": "Now, if when he actually swore, so that he was removed",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 35,
+   "en": "from the court, as there is no longer placed on him",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 36,
+   "en": "either an oath or a payment until there come",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 37,
+   "en": "witnesses that he was negligent, we say that the thief became exempt,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 38,
+   "en": "since it is still placed on the guardian to claim it, all",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 39,
+   "en": "the more so where he did not swear, so that it is placed on him",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 40,
+   "en": "to pay! \"You did a thing for us\" - a favor,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l15",
+    "bavakamma-108b-l23"
+   ]
+  },
+  {
+   "vilnaLine": 41,
+   "en": "that you paid beyond the letter of the law. Therefore on",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l23"
+   ]
+  },
+  {
+   "vilnaLine": 42,
+   "en": "us too it is placed to do a matter",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l23"
+   ]
+  },
+  {
+   "vilnaLine": 43,
+   "en": "of favor, to go after the thief",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l23"
+   ]
+  },
+  {
+   "vilnaLine": 44,
+   "en": "and to claim from him, and their claim is a claim. \"It was stolen",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l23",
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 45,
+   "en": "in a way beyond his control\" - by an armed robber, for whom a paid guardian",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 46,
+   "en": "is exempt, and afterwards the thief was recognized, and he is able",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 47,
+   "en": "to force him and to get it out of his hands. \"If he wants, he swears\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 48,
+   "en": "and the owner will collect from the thief. \"He goes",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 49,
+   "en": "to judgment with him\" - he pays the owner, and he will collect",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 50,
+   "en": "from the thief. \"And if he is a paid guardian\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 51,
+   "en": "even though he is exempt in the case of an armed robber, here,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 52,
+   "en": "since the thief was recognized and he will not lose anything,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 53,
+   "en": "it is on him to take trouble after it. Therefore he pays",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 54,
+   "en": "the owner, and goes back and collects from the thief.",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 55,
+   "en": "\"He goes to judgment with him\" - he pays, for it is a mitzvah on him",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29"
+   ]
+  },
+  {
+   "vilnaLine": 56,
+   "en": "to go after the lost item. \"Shall we say that he disagrees\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l29",
+    "bavakamma-108b-l34"
+   ]
+  },
+  {
+   "vilnaLine": 57,
+   "en": "Rava, with Rav Huna bar Avin. \"Such as",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l34",
+    "bavakamma-108b-l38"
+   ]
+  },
+  {
+   "vilnaLine": 58,
+   "en": "where he had already sworn\" - before the thief was recognized.",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l38"
+   ]
+  },
+  {
+   "vilnaLine": 59,
+   "en": "Mishnah: \"He pays the principal\" - for there is no fifth",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l46"
+   ]
+  },
+  {
+   "vilnaLine": 60,
+   "en": "or guilt offering unless he admitted, as it is written about the robbery",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l46"
+   ]
+  },
+  {
+   "vilnaLine": 61,
+   "en": "of a convert in the portion of Naso, \"and he shall confess\" [Numbers 5:7]. \"And afterwards",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l46",
+    "bavakamma-108b-l50"
+   ]
+  },
+  {
+   "vilnaLine": 62,
+   "en": "his father died\" - and after the father's death",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l50"
+   ]
+  },
+  {
+   "vilnaLine": 63,
+   "en": "he admitted. \"He pays the principal and a fifth",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l50"
+   ]
+  },
+  {
+   "vilnaLine": 64,
+   "en": "to his sons\" - of his father, \"or to his brothers\" - of his father,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l50"
+   ]
+  },
+  {
+   "vilnaLine": 65,
+   "en": "if he has no sons. And even though",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l50"
+   ]
+  },
+  {
+   "vilnaLine": 66,
+   "en": "the inheritance fell to that one [the son who robbed], he needs to carry out a giving back, and he does not hold back even what corresponds to his own share. \"He does not have\" - so much property that he can give up",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l50"
+   ]
+  },
+  {
+   "vilnaLine": 67,
+   "en": "his share, or he does not want to lose his share. \"He borrows\" - from others, and gives back to his brothers, to fulfill the mitzvah of giving back. \"And the creditors come and are paid\" - from what was given back,",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l50"
+   ]
+  },
+  {
+   "vilnaLine": 68,
+   "en": "his share. For example, if there were two brothers and he is the third, his creditors are paid from (what was given back, a third of the debt), and the rest they will collect from him.",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l50"
+   ]
+  },
+  {
+   "vilnaLine": 69,
+   "en": "In his lifetime",
+   "linkedGemaraLineIds": [
+    "bavakamma-108b-l53"
+   ]
+  }
+ ]
+}

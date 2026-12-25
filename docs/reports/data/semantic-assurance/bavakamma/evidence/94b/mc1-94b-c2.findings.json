@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-94b-c2",
+ "daf": "94b",
+ "pageReading": "Lines 1-2: end of Abaye's wording of Shmuel's report begun on 94a: some said the halakha follows Rabbi Shimon ben Elazar, but he does not hold so. Lines 2-6: Rabbi Chiya bar Abba in Rabbi Yochanan's name: by Torah law a changed stolen item returns as is; our Mishnah is an ordinance for the penitent. Lines 6-8: objection from the unattributed Mishnah of dyeing (exempt). Lines 8-11: Rabbi Yaakov, from Rabbi Yochanan: planed wood made into vessels, a reversible change. Lines 11-13: baraita, do not accept from returning robbers and usurers. Lines 14-20: Rabbi Yochanan dates it to Rabbi's days; baraita of the man and the belt. Lines 20-23: objection from interest money left to children. Lines 24-28: father also exempt; latter clause on specific items. Lines 28-32: honor of a wicked father; Rav Pinchas, he repented; died before returning. Lines 32-35: baraita, though they collected they return; answer: they return, we do not accept, to satisfy Heaven. Lines 35-39: shepherds and collectors; same answer rejected; before and after the ordinance. Lines 39-41: via Rav Nachman both may be after the ordinance; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "before he dyed it, he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לא הספיק ליתנו לו עד שצבעו פטור"
+   },
+   "problem": "The Mishnah says exempt, not liable. It also contradicts the rest of the same step and the label.",
+   "fix": "before he dyed it, he is exempt"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "לדידי מפרשא לי מיניה דרבי יוחנן"
+   },
+   "problem": "The lines give only Rabbi Yaakov's report of which case Rabbi Yochanan meant. No halakhic ruling on it is stated.",
+   "fix": ""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pinchas says that this was taught in the days of Rabbi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמר רבי יוחנן בימי רבי נשנית משנה זו"
+   },
+   "problem": "Rabbi Yochanan says this, not Rav Pinchas.",
+   "fix": "Rabbi Yochanan says that this was taught in the days of Rabbi."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pinchas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמר רבי יוחנן בימי רבי"
+   },
+   "problem": "The speaker is Rabbi Yochanan.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "brought as support for Rav Pinchas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמר רבי יוחנן בימי רבי נשנית משנה זו דתניא"
+   },
+   "problem": "The baraita supports Rabbi Yochanan's dating.",
+   "fix": "Baraita, brought as support for Rabbi Yochanan"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "כדאמר רב פנחס בשעשה תשובה"
+   },
+   "problem": "The case cited is Rav Pinchas's statement, not Rabbi Yochanan's.",
+   "fix": "Gemara, citing Rav Pinchas; It is as Rav Pinchas said: when he repented."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and speaker",
+   "quote": "Baraita, brought as support for Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הספיק להחזיר עד שמת"
+   },
+   "problem": "These words are the Gemara's own answer. They are not a baraita and do not support any named sage.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אלא לא קשיא כאן קודם תקנה כאן לאחר תקנה"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "but he himself does hold so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "וליה לא סבירא ליה"
+   },
+   "problem": "The Hebrew says he does not hold so; the negation is missing.",
+   "fix": "but he himself does not hold so."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 English of another line",
+   "quote": "is required. \"Before the ordinance\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אין רוח חכמה וחסידות"
+   },
+   "problem": "This line reads: pleased with him, there is no spirit of wisdom and piety. The English belongs to Rashi line 34.",
+   "fix": "pleased with him\" - there is no spirit of wisdom and piety"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 P7 English of another line",
+   "quote": "there is no spirit of wisdom and piety",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "קודם תקנה. שבימי רבי"
+   },
+   "problem": "This line reads: is required; before the ordinance, for in the days of Rabbi. The English belongs to Rashi line 13.",
+   "fix": "is required. \"Before the ordinance\" - [that is, the ordinance], for in the days of Rabbi"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he is exempt to return",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "נשנית משנה זו דמחייב למהדר"
+   },
+   "problem": "Rashi says this teaching obligates him to return; the English says he is exempt. The bracketed gloss also points to the opposite teaching.",
+   "fix": "was this teaching, which obligates him to return, taught."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 wrong actor",
+   "quote": "to one who recognizes what is his",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "למי שמכיר שלו שגזלוהו"
+   },
+   "problem": "Those 'recognized' are the victims the robber can identify (compare Rashi 29, he does not know to whom to return). The English makes the victim the one who recognizes.",
+   "fix": "to one whom he recognizes, that it was his that they robbed.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose count",
+   "quote": "The three statements of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "והאמר רבי יוחנן הלכה כסתם משנה"
+   },
+   "problem": "The clash raised is between two statements of Rabbi Yochanan (Torah law, and the halakha follows an unattributed Mishnah).",
+   "fix": "The statements of Rabbi Yochanan no longer clash",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 511,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Chagigah 26a reference for Rav Pinchas could not be checked from the packet",
+  "Rashi and Hebrew wording against a printed Vilna"
+ ]
+}

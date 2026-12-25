@@ -1,0 +1,47 @@
+# English correction, Bava Kamma 20b
+
+Correction of Sefaria's English, shown as an overlay marked "Corrected". Sefaria's text stays verbatim in the source layer.
+
+## bavakamma-020b-l28
+
+- Why: A slip in the title. The Hebrew says Rabbi Ami, and the same English line calls him Rabbi Ami twice before this. Nothing supports 'Rav'.
+- Sefaria: This dilemma was not successfully resolved so <b>they sent it</b> to the <b>academy of Rabbi Ami</b> to ask his opinion. Rabbi Ami <b>said: And what did</b> this squatter <b>do to</b> the owner? <b>What loss did he cause him? How did he damage him?</b> Rav Ami holds that if this one derives benefit and that one does not suffer a loss, no payment is necessary. When asked about this dilemma, <b>Rabbi Ḥiyya bar Abba said: Let us consider the matter.</b> After waiting and not receiving a response <b>they sent</b> the question <b>to Rabbi Ḥiyya bar Abba again. He said: They keep sending me this</b> dilemma; <b>had I found a response</b> to their question, <b>would I not have sent them</b> a reply? They should have realized that Rabbi Ḥiyya bar Abba did not have an answer for them.
+- Corrected: This dilemma was not successfully resolved so <b>they sent it</b> to the <b>academy of Rabbi Ami</b> to ask his opinion. Rabbi Ami <b>said: And what did</b> this squatter <b>do to</b> the owner? <b>What loss did he cause him? How did he damage him?</b> Rabbi Ami holds that if this one derives benefit and that one does not suffer a loss, no payment is necessary. When asked about this dilemma, <b>Rabbi Ḥiyya bar Abba said: Let us consider the matter.</b> After waiting and not receiving a response <b>they sent</b> the question <b>to Rabbi Ḥiyya bar Abba again. He said: They keep sending me this</b> dilemma; <b>had I found a response</b> to their question, <b>would I not have sent them</b> a reply? They should have realized that Rabbi Ḥiyya bar Abba did not have an answer for them.
+- Blind outside checker A (opus): CONFIRMED. A slip in the title. The Hebrew says Rabbi Ami, and the same English line calls him Rabbi Ami twice before this. Nothing supports 'Rav'. Its sources:
+  - Vilna/vocalized Gemara text, 20b, segment 12 (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Seder%20Nezikin/Bava%20Kamma/Hebrew/merged.json
+  - Rashi, 20b (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim%20on%20Talmud/Rashi/Seder%20Nezikin/Rashi%20on%20Bava%20Kamma/Hebrew/merged.json
+  - Steinsaltz Hebrew commentary, 20b (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Modern%20Commentary%20on%20Talmud/Steinsaltz/Seder%20Nezikin/Steinsaltz%20on%20Bava%20Kamma/Hebrew/merged.json
+  - Soncino English, Baba Kamma 20b: https://halakhah.com/babakamma/babakamma_20.html
+  - Davidson English on neighboring lines, 20b, the same line (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Seder%20Nezikin/Bava%20Kamma/English/merged.json
+- Blind outside checker B (sonnet): CONFIRMED. He is Rabbi Ami in the Hebrew and in the same English line; 'Rav Ami' is a slip. Its sources:
+  - Sefaria Gemara 20b.12: https://www.sefaria.org/api/v3/texts/Bava_Kamma.20b.12
+  - Rashi on 20b: https://www.sefaria.org/api/v3/texts/Rashi_on_Bava_Kamma.20b
+  - Steinsaltz Hebrew on 20b.12: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Bava_Kamma.20b.12
+  - Soncino English, folio 20: https://halakhah.com/babakamma/babakamma_20.html
+  - Kollel Iyun Hadaf points, daf 20: https://www.dafyomi.co.il/bkama/points/bk-ps-020.htm
+  - Goldschmidt German 20b.12: https://www.sefaria.org/api/v3/texts/Bava_Kamma.20b.12?version=german%7CTalmud%20Bavli.%20German%20trans.%20by%20Lazarus%20Goldschmidt%2C%201929%20%5Bde%5D
+- Approval: Standing approval of the owner (decision card 2026-12-09, docs/sefaria-english-corrections.md) for a correction that two blind outside checkers on two models confirm: both (opus, sonnet) confirmed it on 2026-12-24.
+
+## bavakamma-020b-l38
+
+- Why: The old wording is a held reading, not a plain error; it clashes with the Rashi printed on this page. The added words 'until he actually uses the item' say that later use by the recipient would be misuse. The commentators say the opposite: the gift took the item out to non-sacred status, so the recipient does not misuse it whatever he does with it. Rambam's commentary explains 'the other' as the treasurer, but he too does not say 'until he uses it'. The only support I found is a remark in the modern Steinsaltz Hebrew commentary here, and his commentary on the same mishna in Meilah does not repeat it. Removing the words is right on every reading.
+- Sefaria: If the treasurer <b>gave it to another</b> as a gift, <b>he</b> has then <b>misused</b> consecrated property, as he removed it from the possession of the Temple and conveyed it into the possession of another. But <b>the other</b> man, who received the item, has <b>not misused</b> a consecrated item until he actually uses the item. If the treasurer himself <b>built it into his house, he has not</b> violated the prohibition of <b>misuse</b> of consecrated property <b>until he has lived beneath it</b> for an amount of time <b>worth one <i>peruta</i>.</b>
+- Corrected: If the treasurer <b>gave it to another</b> as a gift, <b>he</b> has then <b>misused</b> consecrated property, as he removed it from the possession of the Temple and conveyed it into the possession of another. But <b>the other</b> man, who received the item, has <b>not misused</b> a consecrated item. If the treasurer himself <b>built it into his house, he has not</b> violated the prohibition of <b>misuse</b> of consecrated property <b>until he has lived beneath it</b> for an amount of time <b>worth one <i>peruta</i>.</b>
+- Blind outside checker A (opus): CONFIRMED. The added words 'until he actually uses the item' say that later use by the recipient would be misuse. The commentators say the opposite: the gift took the item out to non-sacred status, so the recipient does not misuse it whatever he does with it. Rambam's commentary explains 'the other' as the treasurer, but he too does not say 'until he uses it'. The only support I found is a remark in the modern Steinsaltz Hebrew commentary here, and his commentary on the same mishna in Meilah does not repeat it. Removing the words is right on every reading. Its sources:
+  - Rashi, 20b, on netanah lachavero (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim%20on%20Talmud/Rashi/Seder%20Nezikin/Rashi%20on%20Bava%20Kamma/Hebrew/merged.json
+  - Rashi on Chagigah 10b, vachavero lo maal (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim%20on%20Talmud/Rashi/Seder%20Moed/Rashi%20on%20Chagigah/Hebrew/merged.json
+  - Bartenura on Mishnah Meilah 5:4 (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim%20on%20Mishnah/Bartenura/Seder%20Kodashim/Bartenura%20on%20Mishnah%20Meilah/Hebrew/merged.json
+  - Tosafot on Meilah 20a (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim%20on%20Talmud/Tosafot/Seder%20Kodashim/Tosafot%20on%20Meilah/Hebrew/merged.json
+  - Rambam, Mishneh Torah, Meilah 6:3 to 6:7 (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Halakhah/Mishneh%20Torah/Sefer%20Avodah/Mishneh%20Torah%2C%20Trespass/Hebrew/merged.json
+  - Rambam on Mishnah Meilah 5:4 (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim%20on%20Mishnah/Rambam/Seder%20Kodashim/Rambam%20on%20Mishnah%20Meilah/Hebrew/merged.json
+  - Soncino English, Baba Kamma 20b: https://halakhah.com/babakamma/babakamma_20.html
+  - Steinsaltz Hebrew commentary, 20b (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Modern%20Commentary%20on%20Talmud/Steinsaltz/Seder%20Nezikin/Steinsaltz%20on%20Bava%20Kamma/Hebrew/merged.json
+- Blind outside checker B (sonnet): IMPROVE. Once the treasurer gives the item away it has become unconsecrated, so the recipient never commits misuse; 'until he actually uses the item' wrongly implies he later would. The Steinsaltz Hebrew does say 'because he has not yet used it', so the reading has a holder, but Rashi (and Bartenura on the same Mishnah) say otherwise. Its sources:
+  - Rashi on 20b: https://www.sefaria.org/api/v3/texts/Rashi_on_Bava_Kamma.20b
+  - Bartenura on Mishnah Me'ilah 5:4: https://www.sefaria.org/api/v3/texts/Bartenura_on_Mishnah_Meilah.5.4
+  - Rambam on Mishnah Me'ilah 5:4: https://www.sefaria.org/api/v3/texts/Rambam_on_Mishnah_Meilah.5.4
+  - Steinsaltz Hebrew on 20b.15: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Bava_Kamma.20b.15
+  - Soncino English, folio 20: https://halakhah.com/babakamma/babakamma_20.html
+  - Goldschmidt German 20b.15: https://www.sefaria.org/api/v3/texts/Bava_Kamma.20b.15?version=german%7CTalmud%20Bavli.%20German%20trans.%20by%20Lazarus%20Goldschmidt%2C%201929%20%5Bde%5D
+  - Tosafot on 20b: https://www.sefaria.org/api/v3/texts/Tosafot_on_Bava_Kamma.20b
+- Approval: Standing approval of the owner (decision card 2026-12-09, docs/sefaria-english-corrections.md, held reading that clashes with the page's own Rashi, corrected while the page is being measured). Verdicts on 2026-12-24: opus CONFIRMED, sonnet IMPROVE; each found the change right.

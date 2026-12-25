@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-98b-c1",
+ "daf": "98b",
+ "pageReading": "Lines 1-3: end of Rami bar Chama's objection from 98a: with witnesses, write a new note; without them, how do we know? Rava: where he trusts him (Rashi: owner trusts the burner). 4-7: Rav Dimi bar Chanina ties Rabbah's ruling to Rabbi Shimon and the Rabbis on a thing that causes money. 7-12: Rav Huna son of Rav Yehoshua objects: Rabbi Shimon may have said so only for a thing that is money at its origin, as in Rabbah's case of robbed chametz burned by another (during the festival exempt; after Pesach, Rabbi Shimon liable, Rabbis exempt). 12-15: Ameimar: whoever judges garmi collects a proper note's value, whoever does not collects the paper's value; the Gemara reports that Rafram forced Rav Ashi to pay in full. 15-22: chametz after Pesach is returned as is; which tanna? Rav Chisda: Rabbi Yaakov, from the baraita on an ox returned by a guardian after its verdict. 22-28: Rabbah: all agree one may say it; the dispute is whether an ox's verdict is completed in its absence (Rabbis no, Rabbi Yaakov yes). 28-35: Rabbah bar Shmuel cites a baraita with chametz in the list and the ox only before its verdict, so it follows the Rabbis; Rav Chisda asks him not to tell them. 35-37: rotted produce, baraita against mishna; Rav Pappa: all rotted or part rotted. 37-40: Mishnah: craftsmen, carpenter, builder; fell from another side exempt, from the blow liable. 40-43: Rav Asi: liable only for a finished piece; made from wood, exempt, since a craftsman acquires the gain in value. 43-50: is the Mishnah's first case wood? No, the second case explains the first; support from the wording, rejected. 50-51: possible support from wool given to a dyer, cut off; last word is repeated on the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Rav Huna son of Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רב הונא בריה דרב יהושע"
+   },
+   "problem": "The one who objects to Rav Dimi is Rav Huna son of Rav Yehoshua. The topic names a different father throughout. The shown English beside it has the right name.",
+   "fix": "Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name; P8",
+   "quote": "Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "וכפייה רפרם לרב אשי"
+   },
+   "problem": "Rafram forced Rav Ashi, not Rav Yehoshua. The page summary, the topic tag and the source note of the same step say Rav Ashi.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "הוה עובדא וכפייה רפרם לרב אשי"
+   },
+   "problem": "The report of the actual case is told by the Gemara after Ameimar. Rav Huna son of Rav Yehoshua does not speak on these lines.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לרבנן דאמרי דבר הגורם לממון לאו כממון דמי פטור"
+   },
+   "problem": "For the Rabbis the one who burned the chametz is exempt. The step says the opposite, and its own source note says exempt.",
+   "fix": "he is exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the owner of the note trusts",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "בעל השטר לשורף בכל מה"
+   },
+   "problem": "The Gemara says only \"where he trusts him\". That the owner of the note trusts the one who burned it is Rashi, as the same topic says elsewhere, and the sentence before it says the words do not tell who trusts whom.",
+   "fix": "Rashi explains that the owner of the note trusts"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "לימא מסייע ליה"
+   },
+   "problem": "Nothing on the page speaks about later practice. The amud ends while the Gemara is still looking for support for Rav Asi.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "ואפ\"ה חייב לשלם לימא מסייע ליה"
+   },
+   "problem": "The page gives no halachic conclusion. The topic's own resolution says a further attempt at support is cut off on this amud, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opposite ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "תנא סיפא לגלויי רישא"
+   },
+   "problem": "The second case is read in two ways: as explaining a first case about finished pieces, or as revealing that the first case is about wood. The sentence itself lists only two.",
+   "fix": "two opposite ways"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose number",
+   "quote": "The Mishnah's three cases side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "מדקתני סיפא שידה תיבה ומגדל מכלל דרישא עצים"
+   },
+   "problem": "The discussion in this topic compares two cases of the Mishnah, the first and the second. A third (the builder) has no part in it. If this is the same number slip as \"three opposite ways\", it should be corrected with it.",
+   "fix": "The Mishnah's two cases side by side",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "But here, it is about an ox that killed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "הפסח אומר לו הרי שלך לפניך"
+   },
+   "problem": "The Hebrew line says \"Pesach, he says to him, Here is what is yours before you\". The English belongs to line 39 and brings an ox into the chametz case.",
+   "fix": "Pesach, he says to him, \"Here is what is yours before you\";"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "he says to him, \"Here is what is yours before you\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "הפסח אבל הכא בשור שהמית"
+   },
+   "problem": "The Hebrew line says \"Pesach. But here, about an ox that killed\". The English belongs to line 12 and removes the contrast Rashi makes between chametz and the ox.",
+   "fix": "Pesach. But here, it is about an ox that killed"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative; P7",
+   "quote": "even though it is worth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אע\"פ שאינו שוה לכלום"
+   },
+   "problem": "Rashi says the chametz is now not worth anything. The English, read on into line 17, says it is worth anything, the reverse.",
+   "fix": "was money, and now, even though it is not worth"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "Everyone disagrees that one says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "דכ\"ע אומרים באיסורי"
+   },
+   "problem": "The words quoted from Rabbah mean that everyone holds that one says this. \"Disagrees\" reverses the statement.",
+   "fix": "Everyone agrees that one says"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-098b-l07].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss beside Rashi",
+   "quote": "of Passover, when the leavened bread had already become forbidden",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-098b-l07",
+    "quote": "בַּמּוֹעֵד – פָּטוּר"
+   },
+   "problem": "The gloss places the burning during the festival of Passover itself. Rashi (lines 4 and 5) explains the word here as the time of removal, at six hours. The ruling is not affected.",
+   "fix": "during the festival, i.e., at the time when leavened bread must be removed",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 566,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "References to other pages and works (Tosefta 5:4, Pesachim 10b, 74b, 100a) were not opened; the packet does not hold them.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

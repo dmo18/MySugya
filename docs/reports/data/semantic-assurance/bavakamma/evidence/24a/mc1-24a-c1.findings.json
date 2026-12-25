@@ -1,0 +1,316 @@
+{
+ "reviewId": "mc1-24a-c1",
+ "daf": "24a",
+ "pageReading": "Lines 1-3: Rabbi Meir, continuing from 23b: spaced gorings make him liable, close ones all the more. They answer from zava: spaced sightings impure, close ones pure. 3-5: he answers from \"and this\": zav by sightings, zava by days. 6-9: the Gemara asks why not exclude zav from days; male is compared to female, so a male is by days too. 9-11: compare female to male? \"And this\" excludes it. 11-13: why this way? The verse stands among sightings, so it excludes sightings. 13-17: baraita: Rabbi Yosei, mu'ad by three days, tam when children touch it and it does not gore; Rabbi Shimon, mu'ad by three times, three days only for the return. 17-20: Rav Nachman in the name of Rav Adda bar Ahava: like Rabbi Yehuda on mu'ad and Rabbi Meir on tam, as Rabbi Yosei agrees. 20-25: Rava: say the reverse, as Rabbi Shimon agrees; Rav Nachman: I hold like Rabbi Yosei, his reasoning is with him. 25-30: are the three days to make the ox mu'ad or to warn the man; the difference is three groups on one day. 30-43: baraita: testimony must be before owner and court; two, two and two are three testimonies but one for hazamah; first false, two remain, exempt; second false, one remains, exempt; third false, all liable, \"as he plotted\". 43-44: if it is for the ox, fine; \"but\" is the catchword and the question is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "she is pure for seven days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "טמאה ז' ימים"
+   },
+   "problem": "Rashi says she is impure for seven days. The English says pure.",
+   "fix": "three sightings on three days: she is impure for seven days, as it is written, \"when the flow of her blood flows"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "in that it saw oxen and did gore,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "שראה שוורים ולא נגח"
+   },
+   "problem": "The Hebrew says it did not gore. The English drops the negative, so the ox would return to tam by goring.",
+   "fix": "for three days, in that it saw oxen and did not gore,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to set the case where all of them came on one day,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "היו גורמים לו לשלם עליה"
+   },
+   "problem": "The English belongs to Rashi line 48. This line says that they would have caused him to pay full damages for it.",
+   "fix": "would have caused him to pay full damages for it,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "would have caused him to pay full damages for it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "לאוקמא כשבאו כולן ביום אחד"
+   },
+   "problem": "The English belongs to Rashi line 40. This line says that the case can be set where all of them came on one day.",
+   "fix": "to set the case where all of them came on one day,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "if an ox whose gorings were spaced apart makes its owner exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ריחק נגיחותיו חייב"
+   },
+   "problem": "Rabbi Meir's premise is that the owner is liable when the gorings were spaced apart. The text says exempt.",
+   "fix": "if an ox whose gorings were spaced apart makes its owner liable"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that it is because of the verse's decree that the all-the-more-so argument is not used there.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ומשום גזירת הכתוב הוא דלא דרשינן"
+   },
+   "problem": "This is Rashi's explanation. The Gemara lines 3 to 5 do not say it.",
+   "fix": "Rashi explains that it is because of the verse's decree that the all-the-more-so argument is not used there."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "הלכה כר' יהודה במועד שהרי ר' יוסי מודה לו והלכה כרבי מאיר בתם"
+   },
+   "problem": "The page gives only Rav Nachman's ruling and his answer to Rava. Nothing on it speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "voiding one does not void the other three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "שאם בטלה אחת מהם לא בטלו השתים"
+   },
+   "problem": "Rashi says the other two are not voided. There are only three testimonies in all.",
+   "fix": "voiding one does not void the other two"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that when the first group is found false",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     38
+    ],
+    "quote": "הוא פטור מלשלם על הנגיחה שלישית אלא חצי נזק"
+   },
+   "problem": "The limit \"except for half the damage\" is Rashi's. The baraita says only that he is exempt.",
+   "fix": "Rashi explains that when the first group is found false"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If three testified about it the first time, three the second and three the third",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "העידוהו שנים בראשונה ושנים בשניה ושנים בשלישית"
+   },
+   "problem": "The baraita has two witnesses for each goring, not three. The step's own source note says two and two and two.",
+   "fix": "If two testified about it the first time, two the second and two the third"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three testimonies here, and he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "הרי כאן שתי עדיות"
+   },
+   "problem": "When the first group is found false, two testimonies remain, not three.",
+   "fix": "there are two testimonies here, and he is exempt"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited, speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "נמצאת כת שלישית זוממת כולן חייבין ועל זה נאמר"
+   },
+   "problem": "This is still the baraita that steps 4 to 7 quote. The Gemara resumes only at \"if you say\" on line 43.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the tam portion is paid by the last three witnesses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "וצד תמות משלמים שני עדים האחרונים"
+   },
+   "problem": "Rashi says that the last two witnesses pay the tam portion.",
+   "fix": "the tam portion is paid by the last two witnesses"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "While only the first three are found false, they are exempt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     42
+    ],
+    "quote": "נמצאת כת שניה זוממת הרי כאן עדות אחת והוא פטור והן פטורים"
+   },
+   "problem": "There are three groups. The exemption holds while only the first two are found false; with the third, all are liable.",
+   "fix": "While only the first two are found false, they are exempt."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Are the three days needed to make the ox mu'ad, or to warn the man?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אבעיא להו שלשה ימים דקתני לייעודי תורא או לייעודי גברא"
+   },
+   "problem": "The question is open on this amud and the topic's resolution says it is not settled. The field presents a question as a halachic conclusion.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 487,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Tosefta reference (2:3) in the English of line 30: the packet does not hold the Tosefta.",
+  "The content of 24b beyond the context lines."
+ ]
+}

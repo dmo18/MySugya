@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-89a-c2",
+ "daf": "89a",
+ "pageReading": "Lines 1-9: continuing Rav Idi bar Avin from 88b, the teaching of witnesses found conspiring while the wife is still under her husband: they pay not the whole ketubah but its financial advantage (what one would give, given she may die and he inherit); proof for Usha: without it she could sell it entirely; Abaye: what was said of melog would not be said of tzon barzel. Lines 9-15: Abaye: the financial advantage is the wife's, else the witnesses could say the husband would have taken it; Rav Shalman: there is household gain. Lines 15-18: Rava: the halacha is it is the wife's and the husband takes no profits (no profit of profit). Lines 18-26: Rav Pappa and Rav Huna bar Rav Yehoshua: mishna of slave and wife who injure proves Usha, else sell melog; Gemara: even with Usha sell melog for the advantage, so she has none. Lines 26-37: sell the ketubah advantage? Rabbi Meir (forbidden to be without ketubah); rejected, buyers would collect; advantage is words, not pledged; rejected, sold for dinars; Shmuel: a seller of a debt can forgive; let her sell and forgive; she will certainly forgive her husband and we do not directly cause the buyer loss. Lines 37-38: sell it to the injured one, cut off at דאי.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר רב שלמן משום דאיכא רווח"
+   },
+   "problem": "The answer 'because there is a gain for the household' is Rav Shalman's, not Rava's; the two sages are exchanged through the topic (the summary and the shown English have them correctly).",
+   "fix": "Name Rav Shalman as the one who answers Abaye with the gain for the household."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Shalman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אמר רבא הלכתא טובת הנאה"
+   },
+   "problem": "The halacha that the financial advantage belongs to the wife, with its reason, is stated by Rava, not Rav Shalman.",
+   "fix": "Name Rava as the one who rules the halacha and gives its reason."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that even if the husband takes the money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אפילו אם הבעל"
+   },
+   "problem": "The explanation that the sale is good for the wife even if the husband takes the money is Rashi's; the Gemara says only that there is a gain for the household.",
+   "fix": "Rashi explains that even if the husband takes the money, it is good for the wife to sell, so that her support is available in her home with plenty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Abaye separates three kinds of property",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אם אמרו בנכסי מלוג"
+   },
+   "problem": "Abaye distinguishes two kinds of property, usufruct and guaranteed, not three.",
+   "fix": "Abaye separates two kinds of property."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אין אומרים ישלמו כל כתובתה אלא טובת"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אין אומרים ישלמו כל כתובתה אלא טובת"
+   },
+   "problem": "The page never declares that the halacha follows this; it is a teaching quoted as evidence for the ordinance of Usha, and Abaye rejects that evidence.",
+   "fix": "Leave the bottom line empty, or name it only as the teaching's rule without saying the halacha follows it."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a man is permitted to keep his wife even one hour without a marriage contract",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אסור לו לאדם שישהא את אשתו"
+   },
+   "problem": "Rabbi Meir says it is forbidden, not permitted.",
+   "fix": "It is forbidden for a man to keep his wife even one hour without a marriage contract."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa and Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "וטעמא מאי כדי שלא תהא קלה בעיניו להוציאה"
+   },
+   "problem": "The question of Rabbi Meir's reason and why it does not apply here is the anonymous Gemara's; no speaker is named, and Rav Pappa and Rav Huna's statement was the mishna proof that was already rejected.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "to sell it for this financial advantage, she will not be able to.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "הספק שאם נתארמלה או נתגרשה"
+   },
+   "problem": "The English of Rashi lines 8 and 13 is exchanged: line 8 says 'the doubt, that if she is widowed or divorced' and line 13 says 'to sell it for this financial advantage she will not be able'.",
+   "fix": "rashi[8]: the doubt, that if she is widowed or divorced; rashi[13]: to sell it for this financial advantage, she will not be able to."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and the groom rejects responsibility for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ומקבל עליו חתן אחריות"
+   },
+   "problem": "The groom accepts responsibility for the property; the English says the opposite.",
+   "fix": "in her marriage contract, and the groom accepts responsibility for it,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "\"And words are pledged\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ומילי לא משתעבדי"
+   },
+   "problem": "Rashi's lemma says that words are not pledged; the English drops the 'not'.",
+   "fix": "\"And words are not pledged\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Text of the next amud beyond the context lines; the continuation of the last proposal was not judged.",
+  "The Yevamot reference in Rashi was not looked up outside the page."
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-64a-c2",
+ "daf": "64a",
+ "pageReading": "Lines 1-12: the baraita (school of Chizkiyah, continued from 63b) goes on: sheep is stated so theft includes all; ox, sheep, theft would give what is holy as a firstborn (adds donkey), but donkey is stated; with donkey would give animals, but alive is stated, so theft includes all. Lines 12-22: the Gemara (amar mar) asks: is it written ox and theft? It is theft and ox. If 'had it said ox and theft', that is specific then general and includes all, so 'just as the specific' is impossible; if as written, general then specific, only ox. Lines 22-23: Rava: the tanna relies on alive, general-specific-general. Lines 24-26: Gemara objects the last general is unlike the first; this is a tanna of the school of Rabbi Yishmael. Lines 26-42: what troubles him is why 'if it shall surely be found'; the stages are repeated with alive: altar (adds sheep), firstborn (adds donkey), animals, then alive is stated so theft includes all; why then 'if it shall surely be found'? Line 43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "לרבות כל דבר"
+   },
+   "problem": "Nothing on the page says anything about later practice; the baraita only reads the verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "יאמר שור וגניבה מי כתיב"
+   },
+   "problem": "The question on lines 12 to 14 (amar mar) is the unnamed Gemara's. Rava first speaks on line 22.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Perhaps the Mishnah means",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "וכי תימא אילו נאמר קאמר"
+   },
+   "problem": "The text under discussion is a baraita (of the school of Chizkiyah), not a Mishnah.",
+   "fix": "Perhaps the baraita means"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "והא לא דמי כללא בתרא"
+   },
+   "problem": "The objection that the last general term is unlike the first is raised by the unnamed Gemara against Rava's explanation, not by Rava. The summary and whats of this topic say the Gemara objects.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Neither order of the three words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "גניבה ושור מי מצית"
+   },
+   "problem": "There are two words, ox and theft, and so two orders. coreTension says three words and learningBlocker says 'The three orders'.",
+   "fix": "Neither order of the two words; The two orders"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "דריש כללי ופרטי"
+   },
+   "problem": "The page says nothing about doubts or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דריש כללי ופרטי"
+   },
+   "problem": "The topic's lines state no halachic ruling; this is an analytical discussion and the write-up derives the ruling itself.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "they are learned from the verse directly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "גניבה ושור כתיב"
+   },
+   "problem": "The line says 'to the specific term? Theft and ox is written, which is'. The English shown belongs to line 52.",
+   "fix": "to the specific term? \"Theft and ox\" is written, which is"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "to the specific term? \"Theft and ox\" is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "מקרא בהדיא נפקי ולאו מכלל ופרט"
+   },
+   "problem": "The line says they are derived from the verse explicitly and not from general and specific. The English shown belongs to line 8.",
+   "fix": "they are learned from the verse directly, and not from the general and specific terms."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "\"But the last general term is like\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "והא לא דמי כללא בתרא"
+   },
+   "problem": "The Hebrew says the last general term is NOT like the first; the English drops 'not'.",
+   "fix": "his words. \"But the last general term is not like\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "these specific terms between them, as is explained below.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "אם המצא תמצא ל\"ל ומשני אילו כן"
+   },
+   "problem": "The line says 'why do I need if it shall surely be found? And he answers: if so'. The English shown belongs to line 48.",
+   "fix": "why do I need \"if it shall surely be found\"? And he answers: if so,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "why do I need \"if it shall surely be found\"? And he answers: if so,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "הני פרטי בינייהו כדמפרש לקמן"
+   },
+   "problem": "The line says 'these specific terms between them, as is explained below'. The English shown belongs to line 43.",
+   "fix": "these specific terms between them, as is explained below."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-064a-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that may contradict Rashi",
+   "quote": "This is the end of the <i>baraita</i>.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-064a-l10",
+    "quote": "הֲרֵי חַיִּים אָמוּר"
+   },
+   "problem": "Rashi (entries 23 to 27) speaks of the later passage as the last part that the baraita teaches, so the gloss that the baraita ends here is doubtful.",
+   "fix": "Delete the gloss.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Vilna page image and the letters of the Hebrew against print.",
+  "The verse text and the cross reference in Rashi to Chullin were not looked up outside the packet."
+ ]
+}

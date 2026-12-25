@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-110a-c1",
+ "daf": "110a",
+ "pageReading": "Lines 1-2: the baraita begun on 109b continues: an old or sick priest gives his offering to any priest he wishes, and its service and hide go to the men of the watch. 2-5: the Gemara asks: if he can serve, the service and hide should be his; if not, how can he appoint an agent? 5-11: Rav Pappa: he can do it with difficulty; such service counts, but such eating is excessive eating and counts as nothing. 11-13: Rav Sheshet: an impure priest with a communal offering gives it to whom he wishes, and service and hide go to the watch. 13-16: the Gemara objects: with pure priests present the impure cannot serve; without them the watch is impure and cannot eat. 16-17: Rava: it means the pure blemished priests of that watch. 17-19: Rav Ashi: the same for a High Priest who is an onen. 20-21: what is new, we learned that he offers as an onen, does not eat and takes no share for the evening? 21-24: one might think he may offer but not appoint an agent; Rav Ashi teaches that he may. 24-29 Mishnah: one who robs a convert and swears, and the convert dies, pays principal and fifth to the priests and brings a guilt offering, with Numbers 5:8. 29-31: if the robber dies on the way, the money goes to his sons and the animal grazes, is sold, and its money goes for gift offerings. 31-33: once given to the watch, heirs cannot recover it. 34-38: money to Yehoyariv and guilt offering to Yedaya is valid; the reverse order requires Yedaya to offer the animal if it exists, or else another; money must precede the guilt offering. 38-39: the fifth does not hold back. 39-42 Gemara: first baraita: guilt is the principal, returned is the fifth; the reading guilt as ram (which would exclude Rava's rule on night and halves) is rejected from besides the ram. 42-46: second baraita: the reading guilt as the fifth (which would exclude our Mishnah) is rejected from in its principal and its fifth. 46-49: third baraita: robbery of a convert, not theft and double payment. 49-50: Rava's rule itself: at night or in halves he has not fulfilled his duty, since it is called guilt. 50-52: Rava: less than a perutah for each priest does not fulfill the duty, from the guilt that is returned. 52-53: Rava asks about an amount not enough for Yehoyariv but enough for; cut off, left open; line 53 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A Mishnah says that an old or sick priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואם היה זקן או חולה נותנה לכל כהן שירצה"
+   },
+   "problem": "The line continues the baraita that opens on 109b with תנו רבנן; it is not a Mishnah. The Mishnah of this amud opens only on line 24, and step 1 of the same topic says Baraita.",
+   "fix": "A baraita says that an old or sick priest gives his offering to any priest he wishes"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "משום הכי עבודתה ועורה לאנשי משמר"
+   },
+   "problem": "Nothing on the page speaks of accepted practice in later generations. The lines give only the baraita and the amoraim's explanations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "הוי אומר אשם זה קרן"
+   },
+   "problem": "The topic only explains words of a verse. The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "או אינו אלא אשם זה איל"
+   },
+   "problem": "The proposal that guilt is the ram is part of the baraita itself, before the Gemara breaks in with ולמאי נפקא מינה. Rava is quoted only in the next step, and he holds the opposite, that guilt is the principal.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The baraita considers this and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "כשהוא אומר מלבד איל הכפורים הוי אומר אשם זה קרן"
+   },
+   "problem": "The baraita rejects the reading of guilt as the ram because of the words besides the ram of the atonement. Accepts reverses it, and contradicts the next sentence of the same correction.",
+   "fix": "The baraita considers this and rejects it"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three separate reasons here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "מאי טעמא אשם קרייה רחמנא"
+   },
+   "problem": "Rava gives two reasons, not three: the word guilt for both night and halves, and the guilt that is returned for the perutah to each priest. The next sentence of the field itself lists only two.",
+   "fix": "There are two separate reasons here."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rava requires a return to each and every priest, and then asks about an amount that is not enough for the watch of Yehoyariv.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "בעי רבא אין בו למשמרת יהויריב ויש בו"
+   },
+   "problem": "The page never says the halacha follows Rava, and the sentence presents an open question, cut off at the foot of the amud, as a conclusion. The topic's own resolution says the question is cut off, so this field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7",
+   "quote": "so too the principal, and so on. \"When it says 'besides",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ועבודתה ועורה לאנשי משמר"
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi line 65; the two lines have each other's English.",
+   "fix": "he can appoint an agent. \"And its service and its hide go to the men of the watch\" - since he is not fit"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, reversed",
+   "quote": "he does appoint an agent for eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לאכילה לא משוי שליח לאכילה"
+   },
+   "problem": "Rashi says he does not appoint an agent for eating, since he is not fit for eating. The English drops the לא and says the opposite.",
+   "fix": "for eating, he does not appoint an agent for eating."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, reversed",
+   "quote": "[a priest] of the watch - \"pure\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "של המשמר טמא"
+   },
+   "problem": "The Hebrew says impure. The whole comment explains how an impure priest can offer a communal offering.",
+   "fix": "\"If the priest was\" - [a priest] of the watch - \"impure\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7",
+   "quote": "he can appoint an agent. \"And its service and its hide go to the men of the watch\" - since he is not fit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "אף קרן כו': כשהוא אומר מלבד"
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi line 3. The line completes the comparison with a guilt offering, that the principal too does not come at night or in halves.",
+   "fix": "so too the principal, and so on. \"When it says 'besides"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 636,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Whether the teaching introduced by תנינא on line 20 is a baraita (the shown English cites Tosefta Zevahim 11:3) or a Mishnah: the page alone does not show it.",
+  "The talmudic page references Rashi cites (Pesachim 76b, Zevachim 98b) were compared with the printed Hebrew only, not with those pages.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

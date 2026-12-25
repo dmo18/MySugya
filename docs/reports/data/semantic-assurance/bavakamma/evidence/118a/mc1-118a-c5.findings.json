@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-118a-c5",
+ "daf": "118a",
+ "pageReading": "Lines 1-2: end of Rav Pappa's answer from 117b, a cow lying in the robbed field swept away by a river; Rabbi Elazar and the Rabbis follow their own views. Lines 2-5: Mishnah, what was robbed, borrowed or deposited in a settled area may not be returned in the wilderness unless on condition of going out there. Lines 5-9: contradiction (loan repaid anywhere, lost item and deposit only in their place); Abaye: this is about claiming. Lines 10-14: 'obvious'; answered by a conversation where both are going to the wilderness. Lines 14-18: Mishnah, unsure whether he returned: liable; unsure whether it ever happened: exempt. Lines 18-23: dispute on 'you have a maneh of mine' / 'I do not know': Rav Huna and Rav Yehuda liable (certain beats uncertain), Rav Nachman and Rabbi Yochanan exempt (money stays put). Lines 23-29: challenge from the Mishnah; answered that no claim was made and the first clause is for one fulfilling his duty to Heaven. Lines 29-31: Rabbi Chiyya bar Abba in the name of Rabbi Yochanan: liable to fulfill duty to Heaven. Lines 32-35: Mishnah on a stolen lamb returned. Lines 35-44: Rav, Shmuel, Rabbi Yochanan, Rav Chisda on knowledge and counting. Lines 44-45: Rava begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אי בעינא לאהדרינהו לך התם"
+   },
+   "problem": "Nothing on these lines states any rule about treating a doubt stringently; the passage is only about a stipulated place of return.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "ור\"נ ור' יוחנן אמרי"
+   },
+   "problem": "The names are exchanged through the topic: the second pair is Rav Nachman and Rabbi Yochanan, and the later report (line 29) is Rabbi Chiyya bar Abba in the name of Rabbi Yochanan, not Rabbi Yochanan bar Abba in the name of Rabbi Chiyya.",
+   "fix": "Rabbi Yochanan for the disputant; 'Rabbi Chiyya bar Abba, in the name of Rabbi Yochanan' for the report."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Rabbi Chiyya bar Abba, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "האומר לחבירו גזלתיך"
+   },
+   "problem": "This step's words are the Mishnah, not an amoraic report.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided discussion",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ור' יוחנן אמרי פטור"
+   },
+   "problem": "The page decides no halacha; the dispute stays open (the topic's own resolution says so).",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "בין לדעת בין שלא לדעת"
+   },
+   "problem": "There are two cases, the owners knew or did not know, and two terms being contrasted; the text says three (three cases, three different things, three columns).",
+   "fix": "two cases; two different things; two columns"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "is exempt for it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "או נגנב חייב באחריותו"
+   },
+   "problem": "The Mishnah says he is liable, not exempt.",
+   "fix": "is liable for it"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לא ידעו בעלים לא"
+   },
+   "problem": "This clause is part of the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "he does need to fulfill a duty to Heaven",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לא צריך למיפק ידי שמים"
+   },
+   "problem": "Rashi says he does not need to fulfill a duty to Heaven.",
+   "fix": "of certainty at all, he does not need to fulfill a duty to Heaven."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "he must inform them when he returns it, and if he did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "אדם מודה דחייב היכא דאיכא קצת"
+   },
+   "problem": "The English does not translate this line; it belongs to line 43.",
+   "fix": "man agrees that he is liable, where there is some"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "man agrees that he is liable, where there is some",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "צריך שיודיעם כשיחזירנה ואי לא"
+   },
+   "problem": "The English does not translate this line; it belongs to line 31.",
+   "fix": "he must inform them when he returns it, and if he did not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "even though they counted, he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "אע\"ג דמנו חייב"
+   },
+   "problem": "Rashi says that if he did not inform them he is liable even though they counted.",
+   "fix": "even though they counted, he is liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 464,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rashi wording against any edition beyond the packet",
+  "Cow and lamb cases on the neighbouring amudim beyond the context lines shown"
+ ]
+}

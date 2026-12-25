@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-119b-c2",
+ "daf": "119b",
+ "pageReading": "Lines 1-11: end of the baraita from 119a (no more than three stitches; card along the weft, not the warp; even along length not width, up to a handbreadth). Gemara: the baraita's two threads against the Mishnah's three (thick and thin); carding, the opposite is taught (cloak, sarbala); Rabbi Yirmeya asks whether there and back is one or two, teiku; evening, the opposite is taught (cloak, belt). Lines 12-25: baraitot on buying from a carder (not tufts unless custom; cushion and pillow everywhere, acquired by change), a weaver (not irin etc.; yes spotted garment, spun, woven = chains), a dyer (not samples etc.; yes dyed garment, spun, garments = felt), and hides given to a tanner. Lines 26-28: Rav Yehuda on katzra and on threads counting for techelet, his son Yitzchak particular. Lines 29-40: tailor's thread; Rav Asi's needle measure; dilemma; proof from a baraita; concluded as twice the needle. Lines 41-48: carpenter contradiction from a baraita, Rava: two blades in one place, one in the other; baraita on stonecutters, pruners, weeders; Rav Yehuda on dodder and chaziz; Ravina on Mata Mechasya; end of chapter and tractate.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi says that the launderer is called katzra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "א\"ר יהודה קצרא"
+   },
+   "problem": "Rav Yehuda and Rav Asi are exchanged through the topic: line 26-27 give the katzra and techelet statements (and Yitzchak) to Rav Yehuda, and line 30 gives the needle measure to Rav Asi.",
+   "fix": "Rav Yehuda says the katzra and techelet statements (Yitzchak his son); Rav Asi says the needle measure, and it is Rav Asi's measure that is examined and concluded."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 119a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "לא קשיא הא בגלימא הא בסרבלא"
+   },
+   "problem": "The answer (one of a cloak, one of a sarbala) is the Gemara's own, not the baraita's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "דלמא אמטויי ואתויי תרי תיקו"
+   },
+   "problem": "Nothing on the page states any rule that a doubt is treated stringently; Rabbi Yirmeya's question is simply left standing.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "תרי תיקו"
+   },
+   "problem": "The page states no halakhic ruling; the bottom line presents the write-up's own summary as halacha, in an analytical topic that also ends a question with teiku.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "once spun thread is forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "השתא טווי שקיל בגדים"
+   },
+   "problem": "The Gemara's point is that spun thread may be bought (permitted), so clothes would not need mention; the text says it is forbidden.",
+   "fix": "Clothes of spun thread would not need to be mentioned once spun thread is permitted."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three blades",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "איכא תרתי חציני"
+   },
+   "problem": "Rava says there are two blades (kashil and ma'atzad), not three; the resolution likewise speaks of three sources where the contradiction is between two (Mishnah and baraita).",
+   "fix": "two blades; the two sources use the word ma'atzad for different tools."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "ורמינהי מה שהחרש מוציא במעצד"
+   },
+   "problem": "The source brought against the Mishnah on this step is a baraita, not a Mishnah.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "And he should put in it more than three chubin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ולא יטיל בו יותר"
+   },
+   "problem": "The word 'not' is missing: Rashi's lemma says he should NOT put in more than three stitches.",
+   "fix": "\"And he should not put in it more than three chubin\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and the owner forgets it. \"Samples\" - that the owners bring",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "אם טלאן הגרדי לוקחין"
+   },
+   "problem": "The English of Rashi lines 38 and 45 is exchanged: each shows the other's translation.",
+   "fix": "rashi[38]: buy; if the weaver [spun] them, one may buy, since he acquired them. rashi[45]: and the owner forgets it. \"Samples\" - that the owners bring."
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-119b-l46].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "particular about dodder and green wheat",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-119b-l46",
+    "quote": "כְּשׁוּת וַחֲזִיז"
+   },
+   "problem": "The same chaziz is called green grain earlier in the segment (Rashi: wheat and barley), but 'green wheat' here; Ravina's words name neither.",
+   "fix": "particular about dodder and green grain."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 98,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Tosefta chapter and halakha numbers cited in the shown English (not on the page)",
+  "segment l48 shows no English"
+ ]
+}

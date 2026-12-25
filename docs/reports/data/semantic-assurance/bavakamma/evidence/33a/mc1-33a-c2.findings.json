@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-33a-c2",
+ "daf": "33a",
+ "pageReading": "L1-2: Gemara answer carried from 32b: another person lacks awe of the master, this apprentice has it. L2-7: Rav Zevid in Rava's name attaches R. Yosei b. Chanina to the baraita on 'umatza': R. Eliezer b. Yaakov exempts when a stone left the hand and the other put out his head; R. Yosei b. Chanina: exempt from exile, liable for four payments. L7-9: whoever teaches it here teaches it all the more on the first case; whoever teaches it on the first holds here fully exempt. L10-13: baraita: workers claiming wages gored or bitten, exempt; Others: they are permitted. L14-18: difficulty city/home; answer: sometimes found, called at gate, 'yes' means come in or wait. L18-23: baraita supports 'wait'. L24-35: Mishnah on mutual injury, payment on the difference, R. Akiva on tam that injured a person. L35-40: baraita on 'kamishpat hazeh', R. Akiva: like the lower; pays from the body. L40-44: Rabbis use 'this' to exempt from four payments; R. Akiva learns from 'ish ba'amito'. L44-45: Mishnah: maneh ox gores 200 ox, takes the ox. L45-50: it is R. Akiva; R. Yishmael appraisal/creditor, R. Akiva assigned/partners; verse addressee; difference: injured party consecrated. L50-52: Rava asks R. Nachman whether a sale by the damager stands per R. Yishmael; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].argumentFlow[4].text",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].argumentFlow[7].text",
+    "sugyot[4].argumentFlow[8].speaker",
+    "sugyot[4].argumentFlow[8].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].misconceptions[1].correction",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[0].answer",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8): two sages exchanged",
+   "quote": "In a baraita, Rava says that the ox is appraised in court",
+   "problem": "Rabbi Yishmael and Rava are exchanged through the whole topic. The appraisal opinion, the creditor view and the verse reading are Rabbi Yishmael's, and it is Rava who asks Rav Nachman about Rabbi Yishmael's view (lines 46 to 51). The page summary says so, so the screen also contradicts itself.",
+   "fix": "Rabbi Yishmael holds the appraisal and creditor view; Rava asks Rav Nachman what the law is for Rabbi Yishmael.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "דברי רבי ישמעאל"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "to the question of whom the Mishnah is addressing",
+   "problem": "The question of who is being addressed is about the Torah verse (Exodus 21:35), not the Mishnah.",
+   "fix": "and to the question of whom the verse is addressing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ומכרו את השור החי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Others",
+   "problem": "The step that brings support (תניא כמאן דאמר) is the anonymous Gemara citing a second baraita, not the Others, who hold the opposite reading of 'yes' in the dispute.",
+   "fix": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "משמע דתניא פועל שנכנס"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "a case between the three",
+   "problem": "The Gemara's difficulty has two cases (found in town, found at home) and the answer is a case between those two. There are no three.",
+   "fix": "a case between the two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "לא צריכא בגברא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction (accepts / rejects)",
+   "quote": "The baraita accepts this for the source of the payment",
+   "problem": "The baraita rejects the idea that the tam is like a mu'ad for the source of payment: he pays from the ox's body, not from his best property.",
+   "fix": "The baraita rejects this for the source of the payment: he pays from the body of the ox and not from his best property.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "מגופו משלם ואינו משלם מן העלייה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The amud states no halachic ruling; it sets out the Rabbis' and Rabbi Akiva's derivations of an undecided dispute, and the topic's own resolution says it is not decided.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ורבנן זה למה לי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added fact beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page mentions the Rambam or any later ruling, and 'this view' does not even say which of the two is meant.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "לפוטרו מארבעה דברים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "\"Another does have awe\"",
+   "problem": "Rashi's opening words say the other person does not have awe.",
+   "fix": "\"Another does not have awe\" - of the smith upon him, and [the smith] should have considered that perhaps",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אחר לית ליה אימתא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (liable / exempt)",
+   "quote": "\"And exempt for the four payments\"",
+   "problem": "Rashi quotes 'and he is liable for the four payments', not exempt.",
+   "fix": "\"And liable for the four payments\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "וחייב בד' דברים"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: two lines' English exchanged",
+   "quote": "money, I might say that they are like damage and he is liable.",
+   "problem": "The English of Rashi 29 and Rashi 44 is exchanged: 29 is about medical costs and lost work being like damage, 44 is the lemma 'there is a difference between them' and 'for Rabbi Yishmael'.",
+   "fix": "rashi[29]: money, I might say that they are like damage and he is liable. rashi[44]: there is a difference between them\" - for Rabbi Yishmael",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "אימא כי נזק"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 less specific speaker",
+   "quote": "Baraita",
+   "problem": "The 'one might think ... the verse teaches' exchange is the continuation of Rabbi Akiva's words in the baraita; the label does not name Rabbi Akiva.",
+   "fix": "Rabbi Akiva, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "כמשפט הזה כתחתון ולא כעליון"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Printed-page letter accuracy of the Hebrew against a scan",
+  "The Exodus and Leviticus verse numbers were checked from memory, not against a text in the packet"
+ ]
+}

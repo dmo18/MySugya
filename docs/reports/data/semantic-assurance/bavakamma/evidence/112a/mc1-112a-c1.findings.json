@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-112a-c1",
+ "daf": "112a",
+ "pageReading": "Line 1: end of Rami bar Chama's answer from 111b, \"before despair\". 1 to 6: Rav Adda bar Ahava teaches Rami bar Chama's inference (an heir is like a purchaser) about the baraita of interest money. 6 to 10: Rava rejects the inference; the verse warns the father and not his son. 11 to 13: the two versions compared. 13 to 21: first baraita, adults liable and minors exempt; adults who say \"we do not know\" exempt, which Rava explains as \"we know\". 21 to 26: second baraita, adults and minors liable; Rav Pappa explains that they have not yet eaten it. 26 to 30: Rava on heirs left a borrowed cow: use, death, eating by mistake, guaranteed property. 30 to 34: that last line taught about the first or the latter clause, against or with Rav Pappa, whose ruling on a stolen and a borrowed cow slaughtered on Shabbat is quoted. 34 to 37: third baraita, from \"that he robbed\"; the first opinion makes minors liable and Sumakhos exempts them. 37 to 39: Rabbi Yirmeya and the minor son of his father-in-law before Rabbi Avin; the last question is cut off. 40: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רבא אמר לעולם אימא לך רשות יורש"
+   },
+   "problem": "The answer that an heir is not like a purchaser, and the verse that warns the father and not his son, are said by Rava. The topic gives them to Rav Adda bar Ahava, who only teaches Rami bar Chama's statement about the baraita. The page summary and the shown English name Rava.",
+   "fix": "Rava, in every one of these places"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רב אדא בר אהבה מתני להא"
+   },
+   "problem": "The one who teaches the statement about the baraita of interest is Rav Adda bar Ahava, not Rava.",
+   "fix": "Rav Adda bar Ahava, citing a baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "teaches Rami bar Chama's statement about",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רב אדא בר אהבה מתני להא"
+   },
+   "problem": "Both fields say that Rava teaches Rami bar Chama's statement about the baraita. The Hebrew names Rav Adda bar Ahava; Rava is the one who disagrees with the inference.",
+   "fix": "Rav Adda bar Ahava teaches Rami bar Chama's statement about ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The baraita about money of interest has two explanations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "לעולם אימא לך רשות יורש"
+   },
+   "problem": "No halacha is stated on these lines. Rami bar Chama and Rava give two explanations and the Gemara does not decide, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (Mishnah for baraita)",
+   "quote": "A Mishnah teaches that if someone robs and feeds his children",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ת\"ר הגוזל"
+   },
+   "problem": "The source opens with \"the Sages taught\" and is a baraita, not a Mishnah. The same field later calls it \"the baraita\".",
+   "fix": "A baraita teaches that if someone robs and feeds his children"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ת\"ר הגוזל ומאכיל את בניו"
+   },
+   "problem": "These words are the baraita itself. Rava speaks only later, on line 18, to explain it.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ומאכיל את בניו פטורין מלשלם הניח לפניהם"
+   },
+   "problem": "Feeding the children and leaving the item before them are two cases, not three.",
+   "fix": "are two different cases"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three baraitot still differ about minors",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "תניא אידך"
+   },
+   "problem": "This topic has two baraitot, as its title says and as \"in both baraitot\" says. The third baraita stands on lines 34 to 37, outside the range.",
+   "fix": "The two baraitot still differ about minors"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "they are exempt to pay",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אחריות נכסים חייבין לשלם"
+   },
+   "problem": "Rava says that heirs who were left guaranteed property are liable to pay. The step says the opposite.",
+   "fix": "they are liable to pay"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "וכי מקבלין עדים"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the question is cut off here undecided.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for we do not say that the property was pledged",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "משום טעמא דקרא מתני לה"
+   },
+   "problem": "The English belongs to another Rashi line (53). This line says that Rami bar Chama teaches it for the reason of the verse.",
+   "fix": "Chama\" - for the reason of the verse he teaches it,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for the reason of the verse he teaches it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "דלא אמרינן אשתעבוד נכסים"
+   },
+   "problem": "The English belongs to another Rashi line (7). This line explains why the rule is not taught about the first clause: the property was not pledged, since liability for accidents begins only at the accident.",
+   "fix": "\"no\" - for we do not say that the property was pledged, since liability for accidents does not fall on the borrower until the time of the accident, and here, when the accident happened, the borrower was not there, and these did not accept"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "they are obligated?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "משום דאין יודעים פטורים"
+   },
+   "problem": "The Hebrew says exempt. The astonishment is that not knowing should exempt them.",
+   "fix": "\"Because they do not know, they are exempt?\" -"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for we do say that from the time of borrowing he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "דלא אמרינן משעת שאלה מחייב ליה אקרנא"
+   },
+   "problem": "The \"not\" is missing. Rashi says that we do not say he is obligated in the principal from the time of borrowing; it begins only at the slaughter.",
+   "fix": "for we do not say that from the time of borrowing he is obligated"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 348,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Citations to other places (Tosefta, Bava Batra 146b, Ketubot 34b, Bava Kamma 87a) could not be opened",
+  "The segment for line 40 is the catchword and has no English"
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "reviewId": "mc1-97b-c1",
+ "daf": "97b",
+ "pageReading": "Lines 1-5: end of the first opinion (Rav, named at the foot of 97a): he gives him a coin in circulation at that time. Shmuel: he can tell him, go spend it in Meishan. Rav Nachman: Shmuel is reasonable where the lender has a way to go to Meishan, not where he has none. Lines 5-9: Rava objects to Rav Nachman from a teaching: one may not redeem onto coins not in circulation, such as kozviyot of Jerusalem or of early kings; so onto later ones like them one may. Rashi: they circulate in another province, and he may redeem even with no way to go there. Lines 9-14: Rav Nachman answers: kingdoms not particular with one another. Then Shmuel speaks of particular kingdoms; how can he bring them? With difficulty: they do not search, but if they find they are particular. Lines 14-18: come and hear: not onto coins of here when they are in Babylonia, nor of Babylonia when here, but of Babylonia in Babylonia one may; the first is said although he will go up there. Lines 18-21: kingdoms are particular (Rashi: to an extreme, and they search). Then what use are Babylonian coins there? To buy an animal and bring it up to Jerusalem. Lines 21-25: but it was taught that coins were instituted to circulate in Jerusalem. Rabbi Zeira: two times, when Israel's hand is strong and when the nations' hand is strong. Lines 25-28: baraita on the coin of Jerusalem (David and Solomon; Jerusalem the holy city) and of Abraham (old couple; young couple). Lines 29-33: Rava asks Rav Chisda about a coin that was added to; he gives the coin in circulation at that time, even like a sieve, even like a tartiya. Lines 33-35: but produce has become cheaper (Rashi: interest). Rav Ashi: we look; if because of the coin, we deduct for him; the other case is cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ואי משכחי קפדי"
+   },
+   "problem": "Neither the Gemara nor Rashi on this amud mentions the Rambam or any later ruling. The unit ends with the answer that they do not search but are particular if they find the coins.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three teachings about coins in Jerusalem",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "כאן בזמן שיד אומות העולם תקיפה"
+   },
+   "problem": "Rabbi Zeira reconciles two teachings with two \"here\" clauses: one that forbids redeeming onto Babylonian coins here, and one that coins were instituted to circulate in Jerusalem. There are not three.",
+   "fix": "the two teachings about coins in Jerusalem speak of different times"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that \"here\" is Jerusalem",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מעות של כאן ירושלים והמעות"
+   },
+   "problem": "The identification of \"here\" as Jerusalem, of \"they\" as coins and owners, and the point about the produce are all Rashi (entries 34 to 40), not the Gemara. The topic's own \"whats\" credits Rashi, so the screen also contradicts itself.",
+   "fix": "Rashi explains that \"here\" is Jerusalem, that \"they\" are the coins and their owners, ..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "א\"ר זירא לא קשיא"
+   },
+   "problem": "The answer is said by Rabbi Zeira by name. It is not a cited teaching and not the anonymous Gemara.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "בבבל מחללין קתני"
+   },
+   "problem": "No line says that the halacha follows this. The teaching is quoted as an objection, is confined to kingdoms that are particular, and Rabbi Zeira limits it to a certain time. The bottom line is the write-up's own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "בעא מיניה רבא מרב חסדא"
+   },
+   "problem": "Rava asks Rav Chisda, and Rav Chisda gives the answer \"a coin in circulation at that time\" and says yes to the sieve and the tartiya. The topic names Rav Ashi instead throughout, against the page summary and the shown English.",
+   "fix": "Rav Chisda in every one of these places (and the matching tag stays)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב אשי חזינן"
+   },
+   "problem": "The statement that we look whether the produce became cheaper because of the coin, and then deduct, is said by Rav Ashi. The topic gives it to Rav Chisda throughout.",
+   "fix": "Rav Ashi in every one of these places."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "ואינה דומה לראשונים והוי רבית"
+   },
+   "problem": "The objection works only because interest is forbidden: Rashi says the lender gains from the addition and it is interest, and Rav Ashi answers with a deduction. Calling interest permitted reverses this.",
+   "fix": "Interest is a gain that the lender receives on a loan, and it is forbidden."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "wherever it is, he can redeem it, when it is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "אשכחי קפדי הלכך אית ליה אורחא"
+   },
+   "problem": "The English belongs to entry 39. This line says that if they find, they are particular; therefore, if he has a way.",
+   "fix": "they find, they are particular\". Therefore, if he has a way,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "they find, they are particular\". Therefore, if he has a way,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "כל היכא דאיתנהו יכול לחללן והן"
+   },
+   "problem": "The English belongs to entry 27. This line says that wherever the produce is, he can redeem it, when it is (outside Jerusalem).",
+   "fix": "wherever it is, he can redeem it, when it is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "even though he has a way to Meishan, such as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "בידך וליכא ולא על של בבל והן"
+   },
+   "problem": "The English belongs to entry 42. This line ends \"found in your hand, and that is lacking\" and opens the next quotation about coins of Babylonia.",
+   "fix": "in your hand, and that is lacking. \"Nor onto those of Babylonia when they"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in your hand, and that is lacking. \"Nor onto those of Babylonia when they",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "דאית ליה אורחא למישן כגון"
+   },
+   "problem": "The English belongs to entry 37. This line says \"even though he has a way to Meishan, such as\".",
+   "fix": "even though he has a way to Meishan, such as"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "even so we do call them coins in circulation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "לא קרי להו מעות היוצאות"
+   },
+   "problem": "The Hebrew has \"not\": even though he will come up and spend them here, they are not called coins in circulation. The English says the opposite.",
+   "fix": "even so we do not call them coins in circulation."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis, placement of a Rashi comment",
+   "quote": "second tithe",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אין מחללין מעשר שני על"
+   },
+   "problem": "Rashi says \"second tithe\" in his comment on the second teaching (line 14), not on the teaching Rava cites. The fact is right, but \"Rashi explains\" here points to a comment that stands under the next topic.",
+   "fix": "Rashi, on the next teaching, explains that such redeeming is of second tithe.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-097b-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, gloss differs from Rashi",
+   "quote": "are here</b> in Eretz Yisrael",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-097b-l14",
+    "quote": "וְשֶׁל בָּבֶל וְהֵן כָּאן"
+   },
+   "problem": "The gloss makes \"here\" all of Eretz Yisrael. Rashi (entries 34 and 38) says \"here\" is Jerusalem, as our write-up reports.",
+   "fix": "are here in Jerusalem",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-097b-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, P10",
+   "quote": "coins <b>of Jerusalem, or</b> coins <b>of earlier kings,</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-097b-l05",
+    "quote": "מָעוֹת כּוֹזְבִיּוֹת יְרוּשַׁלְמִיּוֹת"
+   },
+   "problem": "The Hebrew has no \"or\" between kozviyot and Jerusalem, and Rashi's first reading (entries 4 to 6) takes them as one kind of coin. The English lists coins of Jerusalem as a separate kind, which fits only his other version; our write-up shows both.",
+   "fix": "coins of bar Kokheva of Jerusalem, or coins of earlier kings",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 446,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Printed letters against a scan of the Vilna page: not in the packet.",
+  "The Tosefta reference in the shown English: no outside source was opened."
+ ]
+}

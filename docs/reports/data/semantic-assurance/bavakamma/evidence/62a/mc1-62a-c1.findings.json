@@ -1,0 +1,329 @@
+{
+ "reviewId": "mc1-62a-c1",
+ "daf": "62a",
+ "pageReading": "Lines 1-4: end of the baraita begun on 61b: the dispute is where he lit on his own property and it spread; if he lit on another's, all agree he pays for everything inside (Rashi: Rava reads this of vessels usually hidden in a stack). Lines 4-10: Rabbi Yehuda concedes about one who lends space for a stack: only the stack is paid; wheat and barley exchanged or covered, only barley is paid. Lines 10-15: Rava: a gold dinar given to a woman as silver; damaged, she pays gold; negligent, silver. Rashi: damaging is by hand, while one who sets a fire is only negligent. Lines 15-21: Rav Mordekhai to Rav Ashi: you teach it from Rava, for us it is clear from the baraita. Lines 21-24: Rav heard something about Rabbi Yehuda; Shmuel: for Rabbi Yehuda, who makes liable for hidden things in a fire, the robbery victim's ordinance applies. Lines 24-27: Ameimar asks about an informer, only for the view that indirect damage is judged; teiku. Lines 27-33: a chest kicked into the river; Rav Ashi examines; Ravina to Rav Acha son of Rava, or Rav Acha to Rav Ashi, compares the mishna of the building; coins yes, a pearl teiku. Lines 33-36: Rav Yeimar to Rav Ashi on a silver goblet: a wealthy or trustworthy person swears and takes. Lines 36-39: Rav Adda son of Rav Avya to Rav Ashi: a chamsan pays, a gazlan does not; objection from Rav Huna on a forced sale; answer: whether he said I want to. Line 40: catchword of the Mishnah on 62b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אמר רבא הנותן דינר זהב לאשה"
+   },
+   "problem": "The dinar ruling is given to Rav Ashi. The Hebrew names Rava, and the page summary also says Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Mordekhai says to Rava: you teach this from Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "א\"ל רב מרדכי לרב אשי אתון בדרבא מתניתו לה"
+   },
+   "problem": "The two sages are exchanged. Rav Mordekhai speaks to Rav Ashi and says that they teach it from Rava.",
+   "fix": "Rav Mordekhai says to Rav Ashi: you teach this from Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person addressed, P8",
+   "quote": "Rav Mordekhai, to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רב מרדכי לרב אשי"
+   },
+   "problem": "Rav Mordekhai addresses Rav Ashi, not Rava.",
+   "fix": "Rav Mordekhai, to Rav Ashi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "You teach this from Rav Ashi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "אתון בדרבא מתניתו לה"
+   },
+   "problem": "The Hebrew says that they teach it from Rava. The step's own source note also says Rava.",
+   "fix": "You teach this from Rava."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: an added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "פשעה בו משלמת של"
+   },
+   "problem": "Nothing on the page speaks of a doubt or of stringency, and the negligence case is in fact the lower payment.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that one who sets a fire is not damaging with his own hands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דמבעיר לא מזיק בידים הוא אלא"
+   },
+   "problem": "This distinction, and the verse brought for it, are Rashi's. The Gemara does not say it.",
+   "fix": "Rashi explains that one who sets a fire is not damaging with his own hands"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who makes one exempt for damage to hidden things in a fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "דמחייב על נזקי טמון באש"
+   },
+   "problem": "Rabbi Yehuda makes him liable, not exempt. The topic's own overview says liable.",
+   "fix": "who makes one liable for damage to hidden things in a fire"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved question",
+   "quote": "The halacha follows this conclusion: For the one who says that we judge damage caused indirectly",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "דמשתבע ושקיל או לא תיקו"
+   },
+   "problem": "The question ends in teiku. There is no conclusion that the halacha follows, and the field presents an open question as a ruling.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yeimar, to Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "ההוא גברא דבטש בכספתא דחבריה"
+   },
+   "problem": "The incident is told by the Gemara with no named speaker. Rav Yeimar speaks only later, on lines 33 to 34, about the silver goblet.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three questions here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "מי מנחי אינשי מרגניתא בכספתא או לא"
+   },
+   "problem": "The field itself lists two questions, one about the pearl and one about the goblet on line 34. There is no third one of this kind.",
+   "fix": "There are two questions here."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three kinds of people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "איניש אמיד הוא דאית ליה כסא דכספא אי נמי איניש מהימנא הוא"
+   },
+   "problem": "Rav Ashi names two kinds of people, a wealthy one and a trustworthy one, and the quiz answer lists two.",
+   "fix": "Which two kinds of people"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "you teach it\" - in the name of Rava you say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "רבא מתרץ לה לטעמיה בכלים שדרכן"
+   },
+   "problem": "This is the English of entry 15. Entry 1 says that Rava explains the baraita according to his own reasoning, as about vessels that people usually hide in a stack.",
+   "fix": "\"He pays for what was inside\" - Rava explains it according to his own reasoning, as about vessels that people usually"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "Rava explains it according to his own reasoning, as about vessels that people usually",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "משמיה דרבא אמריתו"
+   },
+   "problem": "This is the English of entry 1. Entry 15 says: you teach it, that is, you say it in the name of Rava.",
+   "fix": "you teach it\" - in the name of Rava you say"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: dropped negative",
+   "quote": "and therefore I was careful",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "לפיכך לא נזהרתי"
+   },
+   "problem": "The negative is dropped. The Hebrew says that he was not so careful, because he saw only barley.",
+   "fix": "and therefore I was not careful"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: dropped negative",
+   "quote": "is damaging with his own hands, but is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דמבעיר לא מזיק בידים הוא"
+   },
+   "problem": "The negative is dropped. Rashi says that one who sets a fire is not damaging with his own hands but is negligent, which is the whole distinction from the dinar.",
+   "fix": "for one who sets a fire is not damaging with his own hands, but is"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-062a-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added speaker gloss, P10",
+   "quote": "Rav Ashi <b>said to him: If</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-062a-l32",
+    "quote": "אֲמַר לֵיהּ: אִי דְּקָא טָעֵין זוּזֵי"
+   },
+   "problem": "The Hebrew does not name who answers. On the first version in the segment before, Ravina spoke to Rav Acha son of Rava, so the answerer would be Rav Acha. The write-up leaves him unnamed.",
+   "fix": "He <b>said to him: If</b>",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 585,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Whether the baraita wording matches other editions, and the parallels Rashi cites (Shevuot 44b, Bava Kamma 117b): not in the packet.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

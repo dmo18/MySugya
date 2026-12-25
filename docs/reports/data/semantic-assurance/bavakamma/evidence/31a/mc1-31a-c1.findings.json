@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-31a-c1",
+ "daf": "31a",
+ "pageReading": "Lines 1-3: the objection from 30b ends with \"selikusta\". Rav Adda bar Ahava acted as he taught, but did Rav Huna retract? Answer: those owners were warned (Rashi: several times). Lines 3-6: Mishnah, two potters, the first stumbled and fell, the second stumbled over him, the first is liable for the second's damage. Lines 6-8: Rabbi Yochanan: not only Rabbi Meir (stumbling is negligence) but even the Rabbis (he is anus and exempt), for here he could have stood and did not. Lines 8-9: Rav Nachman bar Yitzchak: even if he could not stand, he could have warned and did not. Lines 9-10: Rabbi Yochanan: if he could not stand he could not warn, being preoccupied. Lines 10-16: Mishnah of the beam and barrel. Suggested proof: he stopped to adjust the load, the usual way, and is liable for not warning. Rejected: he stopped to rest. Objection: then distinguish within the case itself. Answer: even one who stopped to rest is exempt if he said \"stop\". Lines 16-23: baraita of potters and glaziers: each is liable for the next, or the first for all if they fell because of him; if they warned they are exempt. Suggested: they could not stand. Rejected: they could. Same objection; answer: even when they could stand, a warning exempts. Lines 23-25: Rava: the first is liable for damage by his body and his property, the second for his body only. Lines 25-26: whichever way: if stumbling is negligence the second should be liable too, if not even the first should be exempt. Left open. Line 27 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "הנהו מותרין הוו"
+   },
+   "problem": "The Gemara only answers that those people had been warned. Nothing on the page speaks of doubt or of a rule of stringency.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לימא הדר ביה הנהו מותרין הוו"
+   },
+   "problem": "The lines explain an act of Rav Huna. They state no halachic ruling, so the bottom line claims a decision the page does not make.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "מתני' שני קדרין שהיו מהלכין"
+   },
+   "problem": "These words are the Mishnah itself. Rabbi Yochanan first speaks in the Gemara on line 6.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר רבי יוחנן לא תימא"
+   },
+   "problem": "The two sages are exchanged through the topic. Rabbi Yochanan says the Mishnah fits even the Rabbis because he could have stood up, and that one who could not stand could not warn. Rav Nachman bar Yitzchak (lines 8 to 9) says that he could have warned. The summary and topics 3 and 4 have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names in every listed field: Rabbi Yochanan for standing up and for \"he was preoccupied\", Rav Nachman bar Yitzchak for the warning."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman bar Yitzchak",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ורבי יוחנן אמר כיון דלא היה לו לעמוד"
+   },
+   "problem": "Steps 2, 3 and 5 are the words of Rabbi Yochanan (named on lines 6 and 9 to 10), not of Rav Nachman bar Yitzchak.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "רב נחמן בר יצחק אמר אפילו תימא לא היה לו לעמוד"
+   },
+   "problem": "The statement that he could have warned even if he could not have stood up is by Rav Nachman bar Yitzchak.",
+   "fix": "Rav Nachman bar Yitzchak"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "a teaching outside the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "ת\"ש הקדרין והזגגין"
+   },
+   "problem": "A baraita is a teaching outside the Mishnah. The gloss says it is outside the baraita, which is false and makes no sense.",
+   "fix": "a teaching outside the Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different cases of liability",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "ראשון חייב בנזקי שני ושני חייב בנזקי שלישי ואם מחמת ראשון נפלו ראשון חייב בנזקי כולם"
+   },
+   "problem": "The teaching has two cases of liability: each stumbled over the one before him, or they fell because of the first. The field itself goes on to list only two and calls the last one \"this second case\".",
+   "fix": "two different cases of liability"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "when they warned one another they are liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "כי הזהירו זה את זה פטורין"
+   },
+   "problem": "The Hebrew says exempt. The step reverses the ruling and contradicts the rest of the topic.",
+   "fix": "when they warned one another they are exempt"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the first they all fell\" - this is explained further on.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "כשמעתיה. דאמר הלכה ומורין כן: מותרין הוו. שהתרו כמה"
+   },
+   "problem": "The English belongs to Rashi line 10. This line explains \"as he taught\" and \"they were warned\".",
+   "fix": "\"As he taught\" - that he said it is the halacha and one rules so. \"They were warned\" - that warning was given several"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that he said it is the halacha and one rules so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ראשון נפלו כולן. לקמן מפרש"
+   },
+   "problem": "The English belongs to Rashi line 3. This line says that \"the first they all fell\" is explained further on.",
+   "fix": "the first they all fell\" - this is explained further on."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "sellers of glass vessels",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "עמד: לכתף. לתקן הקורה על"
+   },
+   "problem": "The English belongs to Rashi line 9. This line ends the comment on standing up and begins the one on adjusting the beam.",
+   "fix": "stand up. \"To adjust it on his shoulder\" - to set right the beam on"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to set right the beam on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "והזגגין. מוכרי כלי זכוכית: ואם מחמת"
+   },
+   "problem": "The English belongs to Rashi line 6. This line explains the glaziers and opens the next comment.",
+   "fix": "\"And the glaziers\" - sellers of glass vessels. \"And if because of"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "a public domain is made for this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ואין רה\"ר עשויה לכך"
+   },
+   "problem": "The negative is dropped. Rashi says a public domain is not made for stopping to rest, as topic 3 step 3 correctly reports.",
+   "fix": "for this is unusual, and a public domain is not made for this."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 122,
+  "rashiLinesChecked": 11,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page, and the text of the Mishnah and baraita quoted here against their own sources (no other file allowed)."
+ ]
+}

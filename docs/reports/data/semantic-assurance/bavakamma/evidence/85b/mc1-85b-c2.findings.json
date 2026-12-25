@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-85b-c2",
+ "daf": "85b",
+ "pageReading": "Lines 1-3: end of the objection that the verse is needed to include unintentional and compelled injury; answer: it could have said 'a wound for a wound', so two things are learned. Lines 3-4: Rav Pappa in the name of Rava: verappo yerappe gives healing where there is damage. Lines 5-9: Gemara objects it is needed for the school of Rabbi Yishmael (permission to a doctor); answered by verofe yerappe. Lines 9-12: still needed to repeat healing; answered by the form of the words. Lines 12-20: so these payments exist without damage; cases of pain, healing, loss of work, humiliation. Lines 20-27: loss of work as a watchman of cucumbers (Mishnah), baraita with the challenge and answer that justice is not harmed. Lines 27-33: Rava: hand, leg, eye, deafening. Lines 33-44: Rava's questions on several injuries, ending teiku. Lines 44-48: Rabbah asks about a temporary drop in value; a mishnah is brought and cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "האי מבעי ליה לכדתנא דבי רבי ישמעאל"
+   },
+   "problem": "The objection that the verse is needed for the school of Rabbi Yishmael is the Gemara's own challenge to Rav Pappa; Rav Pappa does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Here the Gemara learns an added lesson",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ורפא ירפא ש\"מ ליתן רפואה"
+   },
+   "problem": "The page states no ruling about what the halacha follows; the bottom line presents a note on derivation method as a halachic ruling.",
+   "fix": "Leave the bottom line empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: he did not pay him in full",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ואם תאמר לקתה מדת הדין"
+   },
+   "problem": "The Gemara has no words saying he did not pay him in full; this is Rashi's explanation of the measure of justice being harmed.",
+   "fix": "Rashi explains: he did not pay him in full."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says that justice was not harmed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "מדת הדין לא לקתה"
+   },
+   "problem": "The answer that justice was not harmed belongs to the baraita, not the Mishnah.",
+   "fix": "The baraita answers that justice was not harmed."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "ליה דמי כוליה תיקו"
+   },
+   "problem": "The page leaves the question standing and says nothing about the Rambam or any ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "או דלמא כיון דלא שלים"
+   },
+   "problem": "The second question has two sides (one by one, or the value of all of him), not three.",
+   "fix": "The two sides"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is not exempt to death until he makes a bruise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "חיוב מיתה עד שיעשה בהם חבורה"
+   },
+   "problem": "Rashi says there is no liability to death until he makes a bruise; 'not exempt' reverses it.",
+   "fix": "is not liable to death until he makes a bruise."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "come together (Chullin, daf 76a). \"Since in the end it will",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "לדלות ולילך בשליחות"
+   },
+   "problem": "The English belongs to another line (entry 41) and does not translate this one.",
+   "fix": "to draw water or to go on an errand. \"He cut off his hand\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "to draw water or to go on an errand. \"He cut off his hand\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "צומתין (חולין דף עו.): כיון דסופה"
+   },
+   "problem": "The English belongs to another line (entry 13) and does not translate this one.",
+   "fix": "come together (Chullin, daf 76a). \"Since in the end it will"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "there is not only loss of work here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "ואין כאן אלא שבת"
+   },
+   "problem": "Rashi says there is only loss of work here; the English says the opposite.",
+   "fix": "whole as at first, and there is only loss of work here;"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is he exempt for the lowering of his present value",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "מי מחייב אפחת דמיו"
+   },
+   "problem": "Rashi asks whether he is liable, not exempt, for the lowering of present value.",
+   "fix": "is he liable for the lowering of his present value"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The Gemara completes an answer about \"a wound in place of a wound\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואונס כרצון אם כן"
+   },
+   "problem": "The amud opens by completing the objection (the verse is needed for something else), and then gives a whole answer; it does not complete an answer.",
+   "fix": "The Gemara completes an objection about \"a wound in place of a wound\" and answers it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 615,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The gloss on karet in the shown English of segment l46 (excision from the World-to-Come) is not decidable from this page.",
+  "The verse citation Exodus 21:19 and the cross references in Rashi were checked from memory only."
+ ]
+}

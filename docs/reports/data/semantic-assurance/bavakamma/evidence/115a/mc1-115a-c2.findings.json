@@ -1,0 +1,224 @@
+{
+ "reviewId": "mc1-115a-c2",
+ "daf": "115a",
+ "pageReading": "Lines 1-3: end of the ruling from 114b (Rava: no need to search so much); objection that perhaps he needed money and sold; Rav Ashi: a report of theft went out in the city. Lines 3-6: a thief stole and sold, then was identified; Rav (from R. Chiyya): claim with the first; R. Yochanan (from R. Yannai): with the second. Lines 6-9: Rav Yosef: no dispute, before despair the second, after despair the first; both hold Rav Chisda. Lines 9-17: Abaye objects from priestly gifts, the mishna of the innards, and Rav's limit (butcher weighed: claim with butcher); answered 'also with the butcher'; for Abaye the dispute is Rav Chisda's rule. Lines 17-19: Rav Zevid: owner despaired in the buyer's hand and not in the thief's; order of despair and change of possession. Lines 19-28: Rav Pappa: cloak returns by all; dispute is the market provision, read as the buyer's claim; objection from Rav Huna and Chanan the Wicked; answered; Rava on a well known thief; Chanan was known for wickedness, not theft. Lines 28-34: debt and credit: no provision; pledge 200 for 100: provision; equal: Ameimar no, Mar Zutra yes, halakha yes; sale equal: yes; 100 for 200: R. Sheshet no, Rava yes; halakha yes in all except debt and credit. Lines 34-41: Avimi bar Nazi, Ravina's ruling, Rav Kohen's objection, R. Abbahu rules like Rav Kohen. Lines 41-47: stolen scroll sold twice; Abaye; Rava objects and rules otherwise. Lines 47-49: new mishna on wine and honey, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8): Rav Huna and Rabbi Yochanan exchanged through the topic",
+   "quote": "for Rav Huna he takes it from the owner",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ור' יוחנן משום דר' ינאי אמר הדין עם השני"
+   },
+   "problem": "Rav Huna and Rabbi Yochanan are exchanged. The second view is Rabbi Yochanan's, in the name of Rabbi Yannai, while the student of Rav who ruled on Chanan the Wicked is Rav Huna (lines 23 to 24).",
+   "fix": "Name Rabbi Yochanan as the holder of the second view and Rav Huna as Rav's student who told the man to release his pledge."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan, in the name of Rabbi Yannai, as Rav Pappa explains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "נהי דמפורסם לבישותא לגניבותא לא מפורסם"
+   },
+   "problem": "The answer that Chanan was known for wickedness and not for theft is the anonymous Gemara's, not a statement of Rabbi Yochanan.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If a pledge is worth three hundred and the loan is one hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "משכנתא שוי מאתן במאה"
+   },
+   "problem": "The page has two hundred (a pledge worth 200 for 100, and an item worth 100 sold at 200), not three hundred. The same change gives 'three different cases' where two are listed and 'three loans' where Avimi made two.",
+   "fix": "Use two hundred in every place, 'two different cases', and 'Avimi bar Nazi's two loans'."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the debt is a loan and the credit is owed to a shopkeeper",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "חוב. מלוה: הקף. לחנוני"
+   },
+   "problem": "The glosses of debt as a loan and credit as owed to a shopkeeper are Rashi's; the Gemara does not say this.",
+   "fix": "Rashi explains that the debt is a loan and the credit is owed to a shopkeeper."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "Rava accepts Abaye's ruling and gives his own",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "מתקיף לה רבא"
+   },
+   "problem": "Rava objects to Abaye's ruling and replaces it ('rather'); he does not accept it.",
+   "fix": "Rava rejects Abaye's ruling and gives his own: the owner pays one hundred and twenty, and then he himself collects forty and eighty from the two sellers."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אלא אמר רבא ליזיל מריה דספרא"
+   },
+   "problem": "The lines give Abaye's and Rava's rulings and state no halakha; the field declares that the halakha follows Rava.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "נסדקה חבית של דבש ושפך זה את יינו"
+   },
+   "problem": "Nothing on the page speaks of any later practice; the Mishnah is only setting out the case and is cut off.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation (P7)",
+   "quote": "for a kohen does despair of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דכהן לא מייאש מינייהו"
+   },
+   "problem": "Rashi says a kohen does not despair of them; the English says the opposite.",
+   "fix": "\"Despair\" - for a kohen does not despair of them."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation (P7)",
+   "quote": "for presumably he did sell him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דמסתמא מתנות לא זבין"
+   },
+   "problem": "Rashi says that presumably he did not sell him the gifts; the English drops the negation.",
+   "fix": "the stomach to a kohen, for presumably he did not sell him"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en",
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two entries exchanged)",
+   "quote": "for you lent it to him before now",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "דרב לית ליה דרב חסדא"
+   },
+   "problem": "The helper English of entries 26 and 57 is exchanged, so each shows a different comment from its Hebrew.",
+   "fix": "rashi[26]: \"Chisda\" - for Rav does not hold like Rav Chisda. rashi[57]: for you lent it to him before now. \"A pledge"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 663,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "Images and the printed Vilna page layout: not in the packet.",
+  "Cross references to other dapim cited in the shown English (111b, Hullin 132a) and in Rashi (start of the chapter) were not verified against those pages."
+ ]
+}

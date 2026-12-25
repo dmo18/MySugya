@@ -1,0 +1,214 @@
+{
+ "reviewId": "mc1-23a-c2",
+ "daf": "23a",
+ "pageReading": "23a: lines 1-2 end the baraita Rava cited from 22b (property, then body: fire is like arrows). Lines 2-7: Rava reports Abaye's difficulty about tamun and Abaye's answer of a fence that fell not because of the fire. Lines 7-11: Gemara objects about exposed items and concludes that whoever holds arrows also holds property, with a case where he could have fenced it in. Lines 11-13: difference is liability for four things. Lines 13-18: Mishnah quote on the cake, owner of the dog liable, coal owner guarded, dog dug, Rav Mari son of Rav Kahana on ordinary doors. Lines 18-21: where did it eat, on the cake owner's stack. Lines 21-22: a question about a cow's mouth begins, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, citing a baraita (continued from 22b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "איכא בינייהו לחייבו בארבעה דברים"
+   },
+   "problem": "The answer about the four things is the anonymous Gemara's, answering its own question on lines 11 to 13. The baraita cited by Rava ended with the line 1 derivation.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi names the three sides as Rabbi Yochanan, who makes him liable for three reasons",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ליה משום תרתי לר\"ל דלא מחייב"
+   },
+   "problem": "There are two opinions, and Rashi says Rabbi Yochanan makes him liable for two reasons (תרתי), Reish Lakish for one. The same wrong number appears as 'three opinions' in whats and the quiz question.",
+   "fix": "Rashi names the two sides as Rabbi Yochanan, who makes him liable for two reasons, and Reish Lakish, who makes him liable for one; write 'two opinions' in whats and the quiz."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "מאי בינייהו איכא בינייהו"
+   },
+   "problem": "The page states no ruling. The Gemara only reconciles the opinions and names the practical difference, so the claim that the halacha follows it is beyond the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "P8 names and titles",
+   "quote": "Rav Kahana son of Rav Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "אמר רב מרי בריה דרב כהנא"
+   },
+   "problem": "The names are reversed. The speaker is Rav Mari son of Rav Kahana, as the summary and the shown English also say.",
+   "fix": "Rav Mari son of Rav Kahana"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "סתם דלתות חתורות הן אצל כלב"
+   },
+   "problem": "Neither the page nor Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Who is exempt? The owner of the dog.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "מאן חייב בעל כלב"
+   },
+   "problem": "The Gemara asks who is liable (חייב), not who is exempt. The step's own label says 'Who is liable?'.",
+   "fix": "Who is liable? The owner of the dog."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "\"Who is exempt? The owner of the dog\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "מאן חייב בעל הכלב"
+   },
+   "problem": "Rashi's lemma says liable (חייב), and the English says exempt.",
+   "fix": "\"Who is liable? The owner of the dog\""
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English on the wrong line",
+   "quote": "since he holds [him liable for] his property even though it is not his arrows",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "לחייבו בד' דברים"
+   },
+   "problem": "The English of Rashi lines 36 and 43 is exchanged. Line 36 is the lemma on the four things, and line 43 is about liability for his property and his arrows.",
+   "fix": "Swap the two English lines back: 36 gets the four things text, 43 gets the property and arrows text."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "according to the one who does hold [the reason of] his arrows, he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "ולמאן דלית ליה חציו פטור"
+   },
+   "problem": "The Hebrew says the one who does NOT hold the reason of his arrows (דלית ליה) exempts him. The English says the opposite.",
+   "fix": "and according to the one who does not hold [the reason of] his arrows, he is exempt"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the field must be the injured party's.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "בעינן וביער בשדה אחר וליכא"
+   },
+   "problem": "The Gemara only quotes the verse and says it is not met. It is Rashi who states that the other field is the injured party's.",
+   "fix": "Rashi states that the field must be the injured party's."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Exodus verse numbers were checked from memory, not against a text.",
+  "Rashi's page reference to 26b was not checked."
+ ]
+}

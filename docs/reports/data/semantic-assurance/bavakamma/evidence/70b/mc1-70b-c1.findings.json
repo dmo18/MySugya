@@ -1,0 +1,479 @@
+{
+ "reviewId": "mc1-70b-c1",
+ "daf": "70b",
+ "pageReading": "Lines 1 to 6: continuing the baraita from 70a, one Sage asks the other about someone who ate a field's produce for three years, each year before another two witnesses. The other: it is a chazakah. The first: I say so too, but Rabbi Akiva disputes it, for he says a matter and not half a matter.\nLines 6 to 13: Abaye: the Mishnah can fit even Rabbi Akiva. He concedes when two say he betrothed and two say he had relations: the second pair needs the first but the first does not need the second, so it is a matter. The same holds for witnesses to theft and to slaughter. Rashi: the theft pair alone creates kefel, while the three chazakah pairs all need one another.\nLines 13 to 19: What do the Rabbis exclude? First, one witness to one hair on her back and one to one hair on her abdomen. Objection by the Gemara: that is half a matter and half a testimony. Rather, two and two: each pair says she is a minor. Rashi: back means the joints of the fingers; with chazakah all testify that he was in possession.\nLines 19 to 25: The Mishnah on stole and sold on Shabbat, against a baraita: exempt. Rami bar Chama: the buyer said, pick a fig from my tree and acquire to me what you stole. Objection: a court would not tell the thief to pay since he is liable with his life, so it is no sale.\nLines 25 to 31: Rav Pappa: throw it into my courtyard. Like Rabbi Akiva, that what is caught in the air is as if at rest; for the Rabbis he acquires on reaching the courtyard and is liable for Shabbat only on reaching the ground. Answer: he says it shall not be acquired until it rests.\nLines 31 to 37: Rava: actually like Rami bar Chama. An etnan is forbidden even from one who had relations with his mother; a court would not order it paid, yet when given it is an etnan. Here too, though a court would not say go, pay: the sentence is cut off, and line 37 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The first says that he disagrees, but that Rabbi Akiva disputes it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אף אני אומר כן אלא שרבי עקיבא חולק בדבר"
+   },
+   "problem": "The Sage who asked says he too says so: he agrees that it is a chazakah. The text says he disagrees, and step 3 of the same topic says the opposite.",
+   "fix": "The first says that he agrees, but that Rabbi Akiva disputes it"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "כיון דעדי גניבה לא צריכי לעדי טביחה דבר קרינא ביה"
+   },
+   "problem": "Nothing on the page speaks of later practice. Abaye only explains how the Mishnah can fit Rabbi Akiva.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It first suggests a case of three single witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אחד אומר אחד בגבה ואחד אומר אחד בכריסה"
+   },
+   "problem": "The first suggestion has two single witnesses, one for each hair, not three.",
+   "fix": "It first suggests a case of two single witnesses"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It answers that the case is three pairs: three say that there is one on her back, and three say that there is one on her abdomen.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שנים אומרים אחד בגבה ושנים אומרים אחד בכריסה"
+   },
+   "problem": "The Hebrew has two witnesses for each hair, so two pairs and two cases in the topic, not three.",
+   "fix": "It answers that the case is two pairs: two say that there is one on her back, and two say that there is one on her abdomen."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If three full pairs of witnesses each saw one hair",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שנים אומרים אחד בגבה ושנים אומרים אחד בכריסה"
+   },
+   "problem": "The Hebrew has two witnesses for each hair, so two pairs and two cases in the topic, not three.",
+   "fix": "If two full pairs of witnesses each saw one hair"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The first suggested case has three things missing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "האי חצי דבר וחצי עדות הוא"
+   },
+   "problem": "The Gemara names two defects, half a matter and half a testimony, not three.",
+   "fix": "The first suggested case has two things missing."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Rabbis exclude three pairs of witnesses who each testify to one hair",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שנים אומרים אחד בגבה ושנים אומרים אחד בכריסה"
+   },
+   "problem": "The Hebrew has two witnesses for each hair, so two pairs and two cases in the topic, not three.",
+   "fix": "The Rabbis exclude two pairs of witnesses who each testify to one hair"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "as when three witnesses testify to one hair",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שנים אומרים אחד בגבה ושנים אומרים אחד בכריסה"
+   },
+   "problem": "The Hebrew has two witnesses for each hair, so two pairs and two cases in the topic, not three.",
+   "fix": "as when two witnesses testify to one hair"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three kinds of half",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "האי חצי דבר וחצי עדות הוא"
+   },
+   "problem": "The Gemara names two defects, half a matter and half a testimony, not three.",
+   "fix": "The Gemara separates two kinds of half"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three cases sound almost the same. The difference is in the number of people who say each thing: one and one in the first, three and three in the second.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שנים אומרים אחד בגבה ושנים אומרים אחד בכריסה"
+   },
+   "problem": "The Hebrew has two witnesses for each hair, so two pairs and two cases in the topic, not three.",
+   "fix": "The two cases sound almost the same. The difference is in the number of people who say each thing: one and one in the first, two and two in the second."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "it excludes a case where three say that there is one on her back, and three say that there is one on her abdomen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שנים אומרים אחד בגבה ושנים אומרים אחד בכריסה"
+   },
+   "problem": "The Hebrew has two witnesses for each hair, so two pairs and two cases in the topic, not three.",
+   "fix": "it excludes a case where two say that there is one on her back, and two say that there is one on her abdomen"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Therefore the three pairs do not combine.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שנים אומרים אחד בגבה ושנים אומרים אחד בכריסה"
+   },
+   "problem": "The Hebrew has two witnesses for each hair, so two pairs and two cases in the topic, not three.",
+   "fix": "Therefore the two pairs do not combine."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In the final case three witnesses testify to each hair",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שנים אומרים אחד בגבה ושנים אומרים אחד בכריסה"
+   },
+   "problem": "The Hebrew has two witnesses for each hair, so two pairs and two cases in the topic, not three.",
+   "fix": "In the final case two witnesses testify to each hair"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "beside three witnesses for each hair",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שנים אומרים אחד בגבה ושנים אומרים אחד בכריסה"
+   },
+   "problem": "The Hebrew has two witnesses for each hair, so two pairs and two cases in the topic, not three.",
+   "fix": "beside two witnesses for each hair"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "האי חצי דבר וחצי עדות הוא אלא למעוטי"
+   },
+   "problem": "The objection is the Gemara's own words. Rashi only explains it, as the step's text says.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "A baraita says \"liable\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "והתניא פטור"
+   },
+   "problem": "The baraita says he is exempt, as the step's own text states.",
+   "fix": "A baraita says \"exempt\""
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the liability for Shabbat and the liability for the sale then come together.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "נמצא חיוב שבת וחיוב מכירה באין כאחד"
+   },
+   "problem": "This sentence is Rashi's explanation. The Gemara on these lines does not say it.",
+   "fix": "Rashi explains that the liability for Shabbat and the liability for the sale then come together."
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rava points out that",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "לא אמרינן ליה זיל שלים אפילו"
+   },
+   "problem": "No line of the topic states a halachic ruling. Two explanations of the baraita are left standing and Rava's sentence is cut off, as the topic's resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, wrong line's English",
+   "quote": "in possession of it. \"Pick a fig\" - gather",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "ביאה. דבלאו נינהו שוו לה קמאי"
+   },
+   "problem": "The English belongs to Rashi line 20. This line says that without the witnesses to the relations, the first ones made her (a married woman).",
+   "fix": "the relations\" - for without them, the first [witnesses] made her"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, wrong line's English",
+   "quote": "the relations\" - for without them, the first [witnesses] made her",
+   "hebrew": {
+    "src": "r",
+    "lines": 20,
+    "quote": "מוחזק בה: עקוץ תאינה. לקוט"
+   },
+   "problem": "The English belongs to Rashi line 5. This line ends the comment on possession and opens the comment on picking a fig.",
+   "fix": "in possession of it. \"Pick a fig\" - gather"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, reversed",
+   "quote": "and he did so, and became exempt to death.",
+   "hebrew": {
+    "src": "r",
+    "lines": 22,
+    "quote": "וכן עשה ונתחייב מיתה"
+   },
+   "problem": "Rashi says he became liable to death, not exempt.",
+   "fix": "and he did so, and became liable to death."
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 under P7, dropped negative",
+   "quote": "from him in court, we would say to him: Fulfill for her",
+   "hebrew": {
+    "src": "r",
+    "lines": 41,
+    "quote": "ליה בדינא לא אמרינן ליה קיים לה"
+   },
+   "problem": "The Hebrew has a negative: we do not say to him to fulfill her condition, because he is liable with his life (line 42).",
+   "fix": "from him in court, we would not say to him: Fulfill for her"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "glossary[4].translit"
+   ],
+   "severity": "S3",
+   "rule": "P6",
+   "quote": "michayev benafsho",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-070b-l22",
+    "quote": "דְּמִחַיַּיב בְּנַפְשׁוֹ"
+   },
+   "problem": "The pointed word is vocalized michayav (he is liable). The ending -ev suggests the active form, one who obligates. The English meaning given is right.",
+   "fix": "michayav benafsho",
+   "doubt": true
+  },
+  {
+   "id": "F24",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-070b-l31].en"
+   ],
+   "severity": "S3",
+   "rule": "Bold words the Hebrew does not have",
+   "quote": "baraita as Rami bar Ḥama did",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-070b-l31",
+    "quote": "לְעוֹלָם\nכְּרָמֵי בַּר חָמָא"
+   },
+   "problem": "The word baraita is set in bold as if it translated a Hebrew word, but the Hebrew has only \"actually, like Rami bar Chama\". The meaning is not affected.",
+   "fix": "Take the word baraita out of the bold."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 416,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Rashi's cross reference to Shabbat 97a against that page itself."
+ ]
+}

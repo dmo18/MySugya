@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-84b-c2",
+ "daf": "84b",
+ "pageReading": "Unit 1 (lines 1-25): continued from 84a, judges (elohim) are required and absent; so why are ox by ox and ox by person judged as agents, like admissions and loans, and not person by person or by ox. Answers tried: only what is clear to us (objected: ox not clear either, look at the market, same for slaves; also kefel and 4/5 are fixed); only money, not penalty (person by person is money); only common matters (boshet and pegam are common; answered that Rav Pappa collected 400 zuz, rejected by Rav Nachman's reply to Rav Chisda). Conclusion lines 20-25: common and with monetary loss. Unit 2 (lines 25-33): is ox by ox collected, when Rava said an ox that damaged is not? It must be ox by ox; tam against muad; no muad in Babylonia; warned there and brought here, or rabbis came here, both uncommon; Rava spoke of shen and regel. Unit 3 (lines 33-44): Mishnah on pain; which Tanna pays for pain without damage: Rava says ben Azzai, baraita of Rabbi and ben Azzai; Gemara explains the dispute; Rav Pappa reverses it (lines 38-42); another explanation (all agree burn means both) is cut off at line 43, catchword line 44.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].label",
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].argumentFlow[11].speaker",
+    "sugyot[0].argumentFlow[11].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Indeed so, for Rav Chisda had four hundred zuz collected for humiliation.",
+   "problem": "Rav Pappa and Rav Chisda are exchanged: Rav Pappa collected the four hundred zuz, his ruling is rejected, and Rav Chisda is the one who sent to Rav Nachman.",
+   "fix": "Rav Pappa had four hundred zuz collected for humiliation; Rav Pappa's ruling is not accepted, since Rav Chisda sent to Rav Nachman, who sent back: \"Chisda, Chisda, do you collect a penalty in Babylonia?\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דהא רב פפא אגבי ארבע מאה זוזי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "כי עבדינן שליחותייהו במילתא דשכיחא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "and accepts this: the value of an ox and the value of a slave can both be seen in the market",
+   "problem": "The Gemara does not accept the 'clear to us' answer: it objects that an ox is also not clear to us and that oxen and slaves can both be valued in the market.",
+   "fix": "and objects to this: the value of an ox and the value of a slave can both be seen in the market",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "שור בשור ושור באדם נמי לא קים לן בגויה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling here; it only explains which damage Rava meant.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אלא כי קאמר רבא בשן ורגל"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en",
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line (P7)",
+   "quote": "(and knocked it down onto another ox), which is a subcategory",
+   "problem": "The helper English of Rashi 34 and Rashi 45 is exchanged: each shows the translation of the other line.",
+   "fix": "rashi[34]: judge it. \"About a tam\" - we do not collect, for we hold. rashi[45]: (and knocked it down onto another ox), which is a subcategory.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "אין גובין דקיימא לן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three Tannaim refer to the conclusion.",
+   "problem": "The dispute has two Tannaim (Rabbi Yehuda HaNasi and ben Azzai) and two readings of the verse, not three.",
+   "fix": "Use 'two' in each place: the two views, two readings, two Tannaim, two ways.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "איפכא מסתברא רבי אומר כויה נאמרה תחילה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "problem": "The first explanation of the dispute is the Gemara's unattributed explanation; Rav Pappa enters only at line 38, objecting to it.",
+   "fix": "Gemara, explaining Rabbi Yehuda HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "במאי קא מיפלגי רבי סבר כויה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Does the word \"bruise\" in the Mishnah limit the word \"burn\"",
+   "problem": "The word 'bruise' whose effect is disputed is written in the Torah verse, not in the Mishnah.",
+   "fix": "Does the word \"bruise\" in the verse limit the word \"burn\", or does it widen it?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "כתב רחמנא חבורה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "'Burn' means one that does have a bruise",
+   "problem": "The Hebrew says a burn that does not have a bruise.",
+   "fix": "\"'Burn' means one that does not have a bruise\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "כויה דלית בה חבורה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "the verse made him exempt at its beginning",
+   "problem": "Rashi says the verse made him liable, not exempt.",
+   "fix": "the verse made him liable at its beginning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "חייב הכתוב בתחילתו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "in our Mishnah (below, 90a)",
+   "problem": "The Mishnah cited is a later one on 90a, not the Mishnah of this page; the Hebrew says 'in the Mishnah'.",
+   "fix": "in the Mishnah (below, 90a)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 490,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Text of Sanhedrin 3a and 14a, Bava Kamma 15b, 27b and 90a cited by Rashi: not in the packet."
+ ]
+}

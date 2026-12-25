@@ -1,0 +1,296 @@
+{
+ "reviewId": "mc1-19b-c1",
+ "daf": "19b",
+ "pageReading": "Lines 1-6: objection from Rabbi Yochanan (half damage is the same in both domains); answered that the damage was in the private domain; 'but you said no lifting, is there placing'; 'I retract'; or he spoke of keren. Lines 6-13: Rabbi Yehuda Nesia and Rabbi Oshaya at Rabbi Yehuda's entrance hall: tail swinging; 'must he hold it by its tail'; the horn comparison; keren is not its normal way, this is; the question was about excessive swinging. Lines 13-17: Rav Eina asks about the male organ, like keren (urge) or not (no intent to damage); teiku. Lines 17-30: Mishnah of the chickens; Rav Huna: only if tied by itself, but if a person tied it he is liable; the anonymous Gemara asks who is liable, rules out the string's owner and the chicken's owner (a man's pit, not an ox's); so the Mishnah is where the chicken threw it, and Rav Huna spoke separately of an ownerless string; Rav Huna bar Manoach: his pit that rolls along. Lines 30-36: Mishnah on the tooth: fit food, clothing or vessels half, public domain exempt but pays the benefit; square and its sides, shop entrance and inside. Lines 36-47: baraita on fit food; Rav Pappa on eating when pressed (cat and dates, donkey and fish); Rav Yehuda on the donkey, bread and basket; ate and then broke; contradiction from a baraita giving half for bread, meat and cooked food; answers: wild animal and roasted meat, a deer, or a domestic animal at a table. Line 48: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "owner. The owner of the chicken, too: \"a man",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לקמן בהאי פירקין"
+   },
+   "problem": "This English does not translate this line. It is the English of Rashi line 36.",
+   "fix": "\"But Rabbi Yochanan said\" - below, in this chapter (folio 26a). \"When Rabbi Yochanan said\" -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "\"But Rabbi Yochanan said\" - below, in this chapter (folio 26a). \"When Rabbi Yochanan said\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ליה בעלים בעל התרנגול נמי איש"
+   },
+   "problem": "This English does not translate this line. It is the English of Rashi line 1, and here it breaks the sentence about the ownerless string.",
+   "fix": "owner. The owner of the chicken, too: \"a man"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "if a person tripped over it, he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "ואם נתקל בו אדם חייב"
+   },
+   "problem": "Rashi says that the one who tied the string is liable for the damage of a person who trips over it. The English says exempt.",
+   "fix": "since it is a pit, and if a person tripped over it, he is liable"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7 (comment read whole across lines 62 and 63)",
+   "quote": "cases of fines are judged in Babylonia",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62,
+     63
+    ],
+    "quote": "דאין דנין דיני קנסות בבבל"
+   },
+   "problem": "Rashi says that cases of fines are NOT judged in Babylonia, which is why he needs a case where the damaged party seized payment. The English of lines 62 and 63 together has lost the negative.",
+   "fix": "cases of fines are not judged in Babylonia, and half the damage is a fine."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "half the damage in the three domains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לא לרשות היחיד ולא לרשות הרבים"
+   },
+   "problem": "Rabbi Yochanan names two domains, private and public, not three.",
+   "fix": "Rabbi Yochanan on half the damage in the two domains"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi names three of them here, keren and pebbles",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "חצי נזק דקרן"
+   },
+   "problem": "Rashi names two kinds of half payment here, keren and pebbles. The sentence says three and then lists two.",
+   "fix": "Rashi names two of them here, keren and pebbles"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "איבעית אימא כי אמר רבי יוחנן אקרן"
+   },
+   "problem": "The topic only offers two alternative readings of Rabbi Yochanan. No line states a halachic ruling or decides between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda Nesia and Rav Eina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "רבי יהודה נשיאה ורבי אושעיא"
+   },
+   "problem": "The two Sages sitting at the entrance hall are Rabbi Yehuda Nesia and Rabbi Oshaya, not Rav Eina. The page summary has it right.",
+   "fix": "Rabbi Yehuda Nesia and Rabbi Oshaya"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "בעי רב עינא"
+   },
+   "problem": "The question about an animal that swung its male organ is asked by Rav Eina, not Rabbi Oshaya. The page summary, the source note and the topic tag name Rav Eina.",
+   "fix": "Rav Eina (in every listed field)"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "so that it is obligated in the public domain, or not?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אורחה הוא ופטורה ברה\"ר או לא"
+   },
+   "problem": "Rashi says that if this is its normal way it is exempt in the public domain. The step says obligated, and contradicts the topic overview.",
+   "fix": "is this its normal way, so that it is exempt in the public domain, or not?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: to pay the half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לשלומי חצי נזק"
+   },
+   "problem": "The Gemara only asks who is liable. The words \"to pay the half damage\" are Rashi's explanation.",
+   "fix": "If it was tied by itself, who is liable? Rashi explains: to pay the half."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Manoach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "אילימא בעל הדליל היכי דמי"
+   },
+   "problem": "This is the anonymous Gemara working through its own question. Rav Huna bar Manoach speaks only on lines 28 to 30, giving the reason of the rolling pit.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "מפתח החנות משלמת מה שנהנית מתוך החנות משלמת מה שהזיקה"
+   },
+   "problem": "The Mishnah gives two payments for two places. Nothing on the page speaks of a doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-019b-l25].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, wording",
+   "quote": "is one where the chicken <b>moved</b> the string",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-019b-l25",
+    "quote": "מַתְנִיתִין בִּדְאַדְּיֵיהּ אַדּוֹיֵי"
+   },
+   "problem": "Rashi explains the verb as throwing: the chicken threw the string and broke vessels by the throw. \"Moved\" is weaker, and differs from the write-up beside it, which has \"threw\".",
+   "fix": "is one where the chicken <b>threw</b> the string",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 748,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi's references to 6a and 26a, and the Mishnah text outside this amud that the shown English paraphrases at line 17: not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

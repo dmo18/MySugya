@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-36a-c1",
+ "daf": "36a",
+ "pageReading": "Lines 1-2: end of the answer begun earlier: he is fit to take but does not have it. Objection from a baraita (paid for the small from the mu'ad, for the large from the tam); answer: he seized (Rashi: the injured party seized the ox first).\nLines 2-5: the Mishnah's words, both of one man, both are liable. Rava of Parzika to Rav Ashi: so with tam oxen he collects from whichever he wishes. Lines 5-6: it is mu'ad oxen. Lines 6-11: then the latter clause (large and small, burden of proof) makes no sense, since he pays a full ox anyway. Lines 11-12: latter clause tam, first clause mu'ad. Lines 12-14: Rav Acha the Elder objects from the plural liable and from both. Lines 14-18: really tam, and Rabbi Akiva, who holds they are partners; liable because both are there, otherwise bring proof. Line 19: end of the chapter.\nLines 20-23: Mishnah, Rabbi Meir: pay the last, surplus goes back to the one before and then the one before that; the later one gains. Lines 24-31: Rabbi Shimon: 100/100; 100, 50, 50; 100, 50 and a gold dinar (25) each for the first injured party and the owner.\nLines 31-36: whose is the Mishnah? Not Rabbi Yishmael (creditors: the first should gain; Rashi: the first is not a partner and need not guard it) and not Rabbi Akiva (ox of partners: the words about the surplus...). The sentence is cut off at the foot of the page, last word a catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule, beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ולגדול מן התם דתפס"
+   },
+   "problem": "The page says only that the baraita is a case where he seized. No general rule about doubts is stated or derived here, and the answer gives no such stringency.",
+   "fix": "Delete the sentence. Keep: The answer to the baraita is a single word in the Hebrew, which Rashi explains: the injured party seized the ox first."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three oxen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "היו שניהם של איש אחד"
+   },
+   "problem": "The case is two oxen of one owner (both of them), not three. The step label \"Two clauses, three cases\" also has the wrong number: Rav Ashi gives two cases, tam for the latter clause and mu'ad for the first.",
+   "fix": "\"Both are liable\": two oxen of one owner; \"An owner whose two oxen are both there\"; \"if the two oxen are not both there\"; \"Two clauses, two cases\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita says that if both oxen belonged to one person, both are liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "היו שניהם של איש אחד שניהם חייבים"
+   },
+   "problem": "These words are the Mishnah's, quoted by the Gemara for discussion. The topic's own first step and learner question call them the Mishnah, as do the summary and the shown English.",
+   "fix": "The Mishnah says that if both oxen belonged to one person, both are liable."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "both are exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "איש אחד שניהם חייבים"
+   },
+   "problem": "The Mishnah says both are liable, not exempt. The whole topic discusses the word liable.",
+   "fix": "What does the Mishnah mean when it says that \"both are liable\"?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     23
+    ],
+    "quote": "אחרון נשכר דברי ר\"מ"
+   },
+   "problem": "The opening case of an ox that gored four or five oxen belongs to the Mishnah's first statement, which closes with \"the words of Rabbi Meir\". Rabbi Shimon speaks only from line 24, with his own case.",
+   "fix": "Mishnah (the words of Rabbi Meir)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, undecided dispute presented as a ruling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "דברי ר\"מ רבי שמעון אומר"
+   },
+   "problem": "The Mishnah gives two opposing views and decides nothing, as the topic's own resolution says. The field states a halacha that is not on the page and joins both sides of the dispute into one conclusion.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rabbi Akiva, who says that they are creditors",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אי כר' ישמעאל דאמר בעלי חובות נינהו"
+   },
+   "problem": "The two sages are exchanged through the topic. Rabbi Yishmael says that they are creditors, and Rabbi Akiva (lines 34 to 35) says that it is an ox of partners. The glossary, topic 2 and the shown English have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names: Rabbi Yishmael for creditors and \"the earlier one gains\"; Rabbi Akiva for partners and the cut-off sentence about the surplus."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate its line",
+   "quote": "for damages. And this is not like one who owed [money] before [his ox] did damage, about which we say in [the chapter] HaMeniach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "נינהו בגוף של שור הלכך אבד"
+   },
+   "problem": "The Hebrew says: in the body of the ox, therefore if lost. The English belongs to Rashi line 57.",
+   "fix": "in the body of the ox. Therefore, if the ox was lost,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "that he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "הוא דמחייב ואי ליתנהו לתרוייהו"
+   },
+   "problem": "Rashi says that when both oxen are there he is liable. The English says exempt.",
+   "fix": "that he is liable; and if both of them are not there,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped, P7",
+   "quote": "for the first one is a partner in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "שהרי אין ראשון שותף בו"
+   },
+   "problem": "The Hebrew says that the first one is not a partner in it, which is why guarding it is not his duty. The English says the opposite.",
+   "fix": "for the first one is not a partner in it, that guarding it should be his duty, to make him liable"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate its line",
+   "quote": "in the body of the ox. Therefore, if the ox was lost,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "בנזקין והא לא דמיא לחב עד שלא הזיק"
+   },
+   "problem": "The Hebrew says: for damages, and this is not like one who owed before it did damage, about which we say in HaMeniach. The English belongs to Rashi line 24.",
+   "fix": "for damages. And this is not like one who owed [money] before [his ox] did damage, about which we say in [the chapter] HaMeniach"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 387,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "References to other pages (Bava Kamma 33a and 33b, Bava Metzia 45b) could not be opened.",
+  "The Hebrew letters were not checked against a printed Vilna page."
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-66a-c3",
+ "daf": "66a",
+ "pageReading": "Lines 1-4: the end of Beit Shammai's reading (from 65b): \"them\" excludes offspring. Beit Hillel learn two things from \"them\": not changed forms, not offspring. \"Also\" stays difficult for Beit Hillel.\nLines 4-8: the Gemara: they (Rashi: Rabbi Il'a and Rabbi Chanina) disagree only whether a change acquires; for payment all agree he pays as at the start, from the baraita's \"like what he stole\".\nLines 8-12: is this a refutation of Rav, who said principal like what he stole, but double and fourfold or fivefold payment as at the time of standing in court? Rava: lambs as at the start, money as now.\nLines 12-18: Rabbah: a change acquires, written (\"that he robbed\": if like what he robbed he returns it, if not only money) and taught (wood into vessels, wool into garments, pays as at the time of the robbery; or, he did not manage to give it until he dyed it, exempt).\nLines 18-28: Rabbah: ye'ush acquires according to the Sages, but it is not known if by Torah law (like a finder, where the owner gave up hope before it reached him) or by rabbinic law (the item came through a prohibition; ordinance for those who repent).\nLines 28-29: Rav Yosef: it does not acquire, even by rabbinic law.\nLines 29-31: Rav Yosef objects to Rabbah from one who robbed chametz and Pesach passed; cut off, then the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Beit Hillel learn three things from",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "תרתי שמעית מינה"
+   },
+   "problem": "The Gemara says two lessons, and the sentence itself then lists only two. The page summary also says two.",
+   "fix": "Beit Hillel learn two things from"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three things do Beit Hillel learn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "תרתי שמעית מינה"
+   },
+   "problem": "The Gemara counts two lessons, and the quiz answer gives two.",
+   "fix": "Which two things do Beit Hillel learn from the word \"them\"?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אבל לענין שלומי כ\"ע כדמעיקרא משלם"
+   },
+   "problem": "The Gemara separates two matters, whether a change acquires and how much is paid. The sentence itself lists only two.",
+   "fix": "The Gemara separates two questions"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ובית הלל תרתי שמעית מינה"
+   },
+   "problem": "The unnamed Gemara gives Beit Hillel's answer here. Rava first speaks on line 11, on another matter.",
+   "fix": "Gemara, for Beit Hillel"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah has the thief pay kefel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דקתני משלם תשלומי כפל ותשלומי ארבעה וחמשה כעין שגנב"
+   },
+   "problem": "These words are from the baraita from which Rabbi Chanina objected (65b lines 32 to 33), as the topic's own whats, ahaMoment and background say, and as the shown English says. They are not a Mishnah.",
+   "fix": "The baraita has the thief pay kefel"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "until he dyed it, and is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "עד שצבעו פטור"
+   },
+   "problem": "The Hebrew says he is exempt. The proof that a change acquires depends on the exemption, and step 4 of the same topic says exempt.",
+   "fix": "until he dyed it, and is exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אם כעין שגזל יחזיר ואם לאו דמים בעלמא בעי שלומי"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מה ת\"ל אשר גזל"
+   },
+   "problem": "The page says nothing about later practice. Rabbah only derives the rule from the verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Is a robbed item whose owner gave up hope like a lost item",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לא ידעינן אי דאורייתא אי דרבנן"
+   },
+   "problem": "No ruling or conclusion is stated here. Rabbah leaves the question open, Rav Yosef disagrees, and his objection is cut off, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "everyone disagrees that he pays as at the start",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דכולי עלמא כדמעיקרא משלם"
+   },
+   "problem": "Rashi says that everyone agrees that he pays as at the start. The English says the opposite.",
+   "fix": "everyone agrees that he pays as at the start"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "lambs, as at the start is enough, for he stole a lamb",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ליה רב כי השתא דהא כרבה ס\"ל"
+   },
+   "problem": "This is the English of entry 9. Entry 6 says that Rav makes him pay as it is now, since he holds like Rabbah.",
+   "fix": "Rav makes him pay as it is now, since he holds like Rabbah,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Rav makes him pay as it is now, since he holds like Rabbah,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "טלאים כדמעיקרא סגי דטלה גנב"
+   },
+   "problem": "This is the English of entry 6. Entry 9 says that lambs as at the start is enough, for he stole a lamb.",
+   "fix": "lambs, as at the start is enough, for he stole a lamb"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negative dropped, P7",
+   "quote": "so that he will need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "שלא יהא צריך"
+   },
+   "problem": "Rashi says that he will not need to go after the robbed item itself. The English drops the negative and reverses the purpose of the ordinance.",
+   "fix": "so that he will not need"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 432,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Sources cited from outside the page (the mishna and Bava Metzia references in the shown English and in Rashi) could not be opened; checked from general knowledge only"
+ ]
+}

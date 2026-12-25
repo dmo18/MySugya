@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-5a-c4",
+ "daf": "5a",
+ "pageReading": "Lines 1-2: why does Rabbi Oshaya not teach scheming witnesses (an ordinary payment)? He holds like Rabbi Akiva that they do not pay by their own admission (so it is a fine). Lines 2-6: if so he should teach two kinds of ox (ox damaging ox, ox damaging person), as we learned in a Mishnah that Rabbi Akiva says even a tam that injured a person pays full damage for the difference. Lines 6-9: Rabbi Akiva weakened his own statement; baraita: from its body, not from the best property. Lines 9-13: rapist, seducer, defamer: either way already taught (damage, pain, shame, degradation = damage) or a fine. Lines 13-17: one who makes impure, mixes, pours a libation: if unseen damage is damage, taught as damage; if not, a fine. Lines 17-20: shall we say Rabbi Chiya holds unseen damage is not damage? No: he teaches visible and unseen damage. Lines 21-24: each number excludes the next list; Rabbi Chiya's excludes informer and one who makes piggul. Lines 24-32: why not teach them? piggul is consecrated matter; informer is speech; defamer is speech with an action; scheming witnesses' speech is called action by the Torah. Lines 32-35: why are all called primary in the long lists? Rabbi Abbahu: all pay from the best (35-36), derived from tachat, netina, yeshalem, kesef (36-37). Lines 37-40: Rav Zevid in Rava's name on 'the ox is not like the mav'eh': write one and learn the other; one is not learned from one. Lines 41-43: Rav Mesharshiya in Rava's name begins on 'neither of these'; cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "a peace offering, for the offering does not count for its owner's",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "פי עצמן כגון"
+   },
+   "problem": "The line says they do not pay by their own admission, such as if they were shown to be scheming in this court. The English is about a peace offering and belongs to another line.",
+   "fix": "their own word, such as if they were shown to be scheming in this court,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "their own word, such as if they were shown to be scheming in this court,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "שלמים דאין הקרבן"
+   },
+   "problem": "The line says it was slaughtered as a peace offering, so the offering does not count for its owner's obligation. The English is about scheming witnesses.",
+   "fix": "a peace offering, for the offering does not count for its owner's"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to a fine is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "בקנס פטור"
+   },
+   "problem": "Rashi says one who admits to a fine is exempt (פטור), not obligated.",
+   "fix": "to a fine is exempt"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "that Rabbi Chiya holds that it is called damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "לא שמיה היזק"
+   },
+   "problem": "Rashi's words are that it is NOT called damage; the English drops the not.",
+   "fix": "that Rabbi Chiya holds that it is not called damage"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "תרי גווני שור"
+   },
+   "problem": "The Gemara asks him to teach two kinds of ox, not three.",
+   "fix": "two kinds of ox"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "He disagrees with Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "סבר לה כר\"ע"
+   },
+   "problem": "The answer is that Rabbi Oshaya holds like Rabbi Akiva; the text says the opposite.",
+   "fix": "He agrees with Rabbi Akiva"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "We learned in a baraita that Rabbi Akiva says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "שור דאזיק אדם דתנן"
+   },
+   "problem": "The statement is introduced by דתנן, a Mishnah (33a), not a baraita.",
+   "fix": "We learned in a Mishnah that Rabbi Akiva says"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מגופו משלם ואינו משלם מן העלייה"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 names exchanged",
+   "quote": "Rabbi Chiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "קסבר ר' חייא היזק שאינו ניכר"
+   },
+   "problem": "These cases are on Rabbi Chiya's list; the question is why Rabbi Oshaya leaves them out. The topic gives the omission to Rabbi Chiya.",
+   "fix": "Rabbi Oshaya"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 names exchanged",
+   "quote": "Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "קסבר ר' חייא"
+   },
+   "problem": "The Gemara asks whether Rabbi Chiya, who lists these cases, holds that damage that is not visible is not damage. The topic says Rabbi Oshaya lists them and holds this.",
+   "fix": "Rabbi Chiya"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "תנא היזקא דמינכרא ותנא היזקא דלא מינכרא"
+   },
+   "problem": "The page states no halachic ruling here; this is analysis about what the lists include.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Zevid, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "מאי קאמר אמר רב זביד"
+   },
+   "problem": "The question 'What is he saying?' is the Gemara's; Rav Zevid speaks only in the answer that follows.",
+   "fix": "Gemara"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 317,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Outside sources, verse texts beyond memory, and the printed page image were not consulted."
+ ]
+}

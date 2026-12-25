@@ -1,0 +1,223 @@
+{
+ "reviewId": "mc1-111b-c2",
+ "daf": "111b",
+ "pageReading": "Lines 1-3 Mishnah: one who robs and feeds or leaves before his children, they are exempt; if something with achrayut, obligated. 3-7 Rav Chisda: owner not despaired, another ate it from the robber, collect from either; reason: still in owner's possession. 7-10 Gemara objects from the Mishnah, answered for Rav Chisda: after despair. 10-12 Rami bar Chama: heir is like buyer. 12-14 Rava: not so, the Mishnah is where they ate it. 14-18 objection from the latter clause; answer for Rava: father left property. 18-22 objection from what Rabbi taught Rabbi Shimon (even cow or donkey, honor of father). 22-27 Rava: Rabbi Oshaya will greet me; his baraita (fed: exempt; left and exists: obligated; not exists: exempt; property left: obligated). 27-30 'not exists, exempt' raised against Rav Chisda, answered: after despair. 30-33 'exists, obligated' raised against Rami bar Chama, answer cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8): Rava and Rav Chisda exchanged through the topic",
+   "quote": "Rav Chisda explains the Mishnah like Rabbi Oshaya's baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אלא אמר רבא כי שכיבנא"
+   },
+   "problem": "The Hebrew says Rava (line 22) said Rabbi Oshaya will come out to him, and lines 28-30 raise the 'does not exist' clause against Rav Chisda, who answers. The topic swaps the two names throughout.",
+   "fix": "Rava explains the Mishnah like Rabbi Oshaya; the first objection is against Rav Chisda, and the answer is given for Rav Chisda."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he left the robbed item before them while it still exists.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שהניח לפניהם הגזילה"
+   },
+   "problem": "It is Rashi, not the Gemara, who says the item left to them still exists; the Gemara disputes this (Rava reads the Mishnah as a case where they ate it).",
+   "fix": "Rashi explains that he left the robbed item before them while it still exists."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "רשות יורש לאו כרשות לוקח דמי"
+   },
+   "problem": "Nothing on the page or in its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing Rabbi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "רבא אמר"
+   },
+   "problem": "The statement that an heir is not like a buyer is Rava's, not Rabbi's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 count does not match what is listed",
+   "quote": "is read in three ways here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לא דבר שיש בו אחריות ממש"
+   },
+   "problem": "It announces three readings but gives only two (property the father left, and even a cow or donkey).",
+   "fix": "Say two ways, or name the third reading.",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for obligated)",
+   "quote": "when the robbed item exists they are exempt to pay",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "גזילה קיימת חייבין לשלם"
+   },
+   "problem": "The baraita clause says that when the item exists they are obligated to pay.",
+   "fix": "when the robbed item exists they are obligated to pay"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided, cut-off discussion",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר לך רמי בר חמא כי תניא ההיא"
+   },
+   "problem": "The page states no halachic conclusion, and the discussion is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed Rashi English (P7)",
+   "quote": "For by despair alone one does acquire it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "דאי ביאוש כדי לא קני"
+   },
+   "problem": "Rashi says that by despair alone one does not acquire.",
+   "fix": "and a change of domain. For by despair alone one does not acquire it,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "because of their father's honor, for people",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "אין יכול לתובען שהרי לא גזלוהו"
+   },
+   "problem": "The English of entries 12 and 17 is swapped: line 12 says he cannot claim from them since they did not rob him, and line 17 is about returning it because of their father's honor.",
+   "fix": "rashi[12]: cannot claim from them, for they did not rob him. rashi[17]: to return it - because of their father's honor, for people"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for obligated)",
+   "quote": "\"They are exempt\" - for the domain of an heir",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "חייבין. דרשות יורש"
+   },
+   "problem": "Rashi's lemma here is 'they are obligated'.",
+   "fix": "and the one who was robbed claimed it from them. \"They are obligated\" - for the domain of an heir"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Rambam's ruling (not on the page)",
+  "The continuation on 112a beyond the context lines"
+ ]
+}

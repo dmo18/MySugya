@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-89b-c1",
+ "daf": "89b",
+ "pageReading": "Lines 1-4: end of a suggestion begun on 89a. If she forgives the ketubah to her husband, the injured party loses nothing, for now too she gives him nothing. Reply: she will surely forgive in her husband's favour, and we do not trouble the court for nothing. Lines 4-8: a baraita says a wife who injured her husband has not lost her ketubah. Why not sell it to him for tovat hana'ah against the injury, where forgiving causes no loss? Lines 8-12: it is Rabbi Meir, who forbids keeping a wife even one hour without a ketubah, so that divorcing her not be easy; here he would divorce her and collect his injury from her. Lines 12-13: now too he can. Lines 13-15: her ketubah is large, and he will not lose much for a little. Lines 15-17: then leave the Torah amount and sell him the rest. Lines 17-20: her ketubah is not above the Torah amount, the injury is four zuz, and he will not lose twenty-five (Rashi: sela, one hundred zuz, a widow's ketubah). Lines 20-24: the baraita \"just as she does not sell while under him, so she does not lose while under him\"; but sometimes she loses, when the ketubah is above the Torah amount. Lines 24-29: Rava: the latter clause is about the ketubah of the male children; as one who sells to others does not lose it, since money forced her, so one who sells to her husband. All of this is Rava's reading. Lines 29-36: is Usha a dispute of tannaim? One baraita: melog slaves go free for tooth and eye because of the wife, not the husband; another: because of neither. Assumed: all hold owning produce is not like owning the body, and they differ on Usha: the first does not accept it, the second does. Lines 36-38: no, all accept it; one is before and one after the ordinance. Lines 38-41: or both are after it, and the reason of the one who frees because of the wife is like Rava, whose statement is cut off. Line 42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who permits a man to keep his wife even one hour without a ketubah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אסור לאדם שישהא את אשתו אפילו שעה"
+   },
+   "problem": "Rabbi Meir forbids this; the sentence says he permits it. It also contradicts step 4 and the summary.",
+   "fix": "who forbids a man to keep his wife even one hour without a ketubah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Torah ketubah is three hundred for a virgin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לבתולה יותר ממאתים"
+   },
+   "problem": "Rashi gives two hundred for a virgin, not three hundred. The glossary also says two hundred.",
+   "fix": "the Torah ketubah is two hundred for a virgin"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In this baraita the ketubah protects the wife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "דמשום ארבעה זוזי לא מפסיד"
+   },
+   "problem": "No line on the page rules halacha here. The Gemara only fits a baraita to a case, within the view of Rabbi Meir, and the sentence is the write-up's own takeaway presented as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "It is taught in a Mishnah: just as she does not sell",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אלא הא דתניא כשם שלא"
+   },
+   "problem": "The formula is דתניא, which introduces a baraita. The step's own speaker field also says baraita.",
+   "fix": "It is taught in a baraita: just as she does not sell"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     28
+    ],
+    "quote": "אמר רבא סיפא אתאן לכתובת"
+   },
+   "problem": "The words \"so too, one who sells her ketubah to her husband\" are the second half of Rava's reading (והכי קתני), not a baraita quoted by the Gemara. Step 4, the first half of the same sentence, is rightly given to Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "כאן קודם תקנה כאן לאחר תקנה"
+   },
+   "problem": "Nothing on the page speaks of later practice. The Gemara only offers two ways to reconcile the baraitot.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that she knocked out the slave's tooth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     42
+    ],
+    "quote": "הפילה היא את שינו"
+   },
+   "problem": "This explanation, and the reason that the slave's body is not owned by the husband, are Rashi's words. The Gemara lines give only the baraita.",
+   "fix": "Rashi explains that she knocked out the slave's tooth"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "since the buyers would have collected it.\" For",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "יתר על חולקיהון דעם אחוהון"
+   },
+   "problem": "The Hebrew says \"beyond their share with their brothers. If he had\". The English shown belongs to Rashi line 35.",
+   "fix": "beyond their share with their brothers.\" If he had"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "beyond their share with their brothers.\" If he had",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "שהרי לקוחות היו גובין אותה"
+   },
+   "problem": "The Hebrew says \"since the buyers would have collected it. For\". The English shown belongs to Rashi line 17.",
+   "fix": "since the buyers would have collected it.\" For"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, says the opposite of the Hebrew",
+   "quote": "the produce is like owning the thing itself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "פירות לאו כקנין הגוף דמי"
+   },
+   "problem": "The Hebrew has לאו: both tannaim hold that owning the produce is NOT like owning the thing itself.",
+   "fix": "the produce is not like owning the thing itself, and here this is"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, says the opposite of the Hebrew",
+   "quote": "he rejects the ordinance of Usha",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "דאית ליה תקנת אושא"
+   },
+   "problem": "אית ליה means that he accepts the ordinance. That is why neither act frees the slave.",
+   "fix": "he accepts the ordinance of Usha"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-089b-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss, brief step 6",
+   "quote": "the properties listed in the marriage contract as payment",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-089b-l10",
+    "quote": "וְגָבֵי לֵיהּ בַּחֲבָלֵיהּ מִינַּהּ"
+   },
+   "problem": "The added gloss makes the husband collect listed properties. The discussion is about the ketubah payment itself, which Rashi measures as one hundred zuz for a widow, and the gloss on line 17 also speaks of that sum.",
+   "fix": "collect payment for his injuries from her, by way of the marriage contract payment he would owe her",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 440,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Tosefta and Ketubot 52b references, which were not looked up outside the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

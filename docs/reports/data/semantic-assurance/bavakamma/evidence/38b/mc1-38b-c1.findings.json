@@ -1,0 +1,304 @@
+{
+ "reviewId": "mc1-38b-c1",
+ "daf": "38b",
+ "pageReading": "Lines 1-8: end of Ulla's words begun on 38a. Moses's argument: the Moabites themselves, all the more so (Rashi: they began the wrong and hired Bilam). God answers that His thought differs: two good fledglings, Ruth the Moabite and Naamah the Ammonite, are to come from them. Ulla infers that if his teacher's daughter had been worthy and fit to produce something good, she would have lived. Lines 9-17: Rabbi Chiyya bar Abba in the name of Rabbi Yochanan: God withholds no creature's reward, even for refined speech. The elder said Moab, so only war with Moab was forbidden and forced service was open; the younger said Ben Ammi, so even forced service on Ammon was forbidden. Lines 17-23: Rabbi Chiyya bar Abba in the name of Rabbi Yehoshua ben Korcha: go early to a mitzvah; for one night the elder preceded by four generations in Israel (Obed, Yishai, David, Solomon), the younger only from Rechavam. Lines 23-28: baraita on a Jew's and a Samaritan's ox. First opinion: Jew's ox exempt; Samaritan's tam half, mu'ad full. Rabbi Meir: Jew's ox exempt; Samaritan's ox full in both cases. Line 29: does Rabbi Meir hold them converts of lions? Lines 30-35: contradiction from the Mishnah on stains: Rekem pure, Rabbi Yehuda impure since they are converts who err; from non-Jews pure; from Jews and Samaritans Rabbi Meir impure, Sages pure; so Rabbi Meir holds them true converts. Lines 35-36: Rabbi Abbahu: a fine on their money against assimilation. Lines 37-40: Rabbi Zeira objects from the fine for a Samaritan young woman: here too let us fine. Lines 40-41: Abaye begins a reply, \"in order\", and the amud ends (שלא is the catchword). Open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אם כשרה היא וראויה היא לצאת ממנה דבר טוב"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any later ruling, and this aggadic argument has no ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "אמר רבי חייא בר אבא אמר רבי יוחנן"
+   },
+   "problem": "The teaching that God does not hold back any creature's reward, with its proof from Moab and Ammon, is said in the name of Rabbi Yochanan, not Rabbi Yehoshua. The page summary also has Rabbi Yochanan, so the screen contradicts itself.",
+   "fix": "Rabbi Chiyya bar Abba, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan ben Korcha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ואמר ר' חייא בר אבא אמר ר' יהושע בן קרחה"
+   },
+   "problem": "The teaching about going early to a mitzvah is said in the name of Rabbi Yehoshua ben Korcha, not Rabbi Yochanan ben Korcha. The page summary also has Rabbi Yehoshua ben Korcha.",
+   "fix": "Rabbi Chiyya bar Abba, in the name of Rabbi Yehoshua ben Korcha"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "How do the three verses about Moab and Ammon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     16
+    ],
+    "quote": "אל תצר את מואב ואל תתגר בם מלחמה"
+   },
+   "problem": "The proof rests on two verses, one about Moab (line 12) and one about Ammon (lines 15 to 16), not three.",
+   "fix": "How do the two verses about Moab and Ammon show that refined speech is rewarded?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The difference between the three nations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "וקרבת מול בני עמון אל תצורם ואל תתגר בם כלל דאפילו אנגריא לא תעביד בהו"
+   },
+   "problem": "The topic compares two nations, Moab and Ammon, not three.",
+   "fix": "The difference between the two nations"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Each daughter gains in one of the three teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ואמר ר' חייא בר אבא אמר ר' יהושע בן קרחה"
+   },
+   "problem": "The topic holds two teachings, one on refined speech and one on going early to a mitzvah, not three.",
+   "fix": "Each daughter gains in one of the two teachings"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (Mishnah for Torah verse)",
+   "quote": "the Mishnahs are not worded alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר לו הקב\"ה למשה אל תצר את מואב ואל תתגר בם מלחמה"
+   },
+   "problem": "The two texts compared are Torah verses, God's words to Moses. No Mishnah stands in this topic, and the same field has just called them a verse.",
+   "fix": "but the verses are not worded alike"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "so it does not show that Rabbi Meir accepts their conversion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     36
+    ],
+    "quote": "אלמא קסבר ר\"מ כותים גרי אמת הם א\"ר אבהו קנס הוא שקנס ר\"מ בממונם"
+   },
+   "problem": "The question was whether the ox ruling shows that Rabbi Meir holds them to be converts of lions, that is, rejects their conversion. Rabbi Abbahu's answer is that it is only a fine, so it does not show that he rejects it. The sentence says the reverse.",
+   "fix": "so it does not show that Rabbi Meir rejects their conversion"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ורמינהי כל הכתמים הבאים מרקם טהורים רבי יהודה מטמא"
+   },
+   "problem": "This step is Rabbi Yehuda's opinion in the Mishnah that the Gemara cites with \"ורמינהי\". Rabbi Zeira speaks only from line 37, with a different Mishnah.",
+   "fix": "Rabbi Yehuda, in the Mishnah"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rabbi Abbahu says that Rabbi Meir's ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "אמר אביי כדי שלא"
+   },
+   "problem": "The page states no halacha here, and the topic's own resolution says the discussion is not settled on this amud. The bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "fine, but we do not fine them so much that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "דקאמרה מואב. לשון פריצות שהוא"
+   },
+   "problem": "The English belongs to another line (Rashi 11). This line explains \"who said Moab\" as immodest language.",
+   "fix": "\"Who said 'Moab'\" - immodest language, that he is"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"Who said 'Moab'\" - immodest language, that he is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "זה אבל כולי האי לא קנסינן שיהא"
+   },
+   "problem": "The English belongs to another line (Rashi 5). This line says that this fine is enough, and we do not fine them so far that they should pay full damage for a tam.",
+   "fix": "fine, but we do not fine them so much that"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "and do make impure when dry",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "מטמאין לח ואינן מטמאין יבש"
+   },
+   "problem": "The Hebrew says they do not make impure when dry. The English drops the negative.",
+   "fix": "which make impure when moist and do not make impure when dry."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "the blood of Samaritans makes pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "מדאמר ר\"מ דם כותים מטמא"
+   },
+   "problem": "The Hebrew says that the blood of Samaritans makes impure. That is what proves they are true converts.",
+   "fix": "It follows, since Rabbi Meir said that the blood of Samaritans makes impure,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 439,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The tractate references added in the shown English (Nidda 56b, Ketubot 29a) and Rashi's references to Niddah 34a and 56b: those texts are not in the packet."
+ ]
+}

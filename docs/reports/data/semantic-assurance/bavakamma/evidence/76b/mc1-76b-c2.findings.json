@@ -1,0 +1,211 @@
+{
+ "reviewId": "mc1-76b-c2",
+ "daf": "76b",
+ "pageReading": "Lines 1: Reish Lakish: the case is slaughtering blemished animals outside. Lines 2-4: Rabbi Elazar wonders: for Rabbi Yochanan the sprinkling permits, for Reish Lakish the redemption permits, not the slaughter. Lines 4-6: the Gemara: Rabbi Shimon's rule that what stands to be sprinkled or redeemed is as if done escaped him. Lines 6-11: baraita of Rabbi Shimon on leftover meat that does or does not receive food impurity (overnight before or after sprinkling). Lines 11-13: before and after mean before and after it was fit for sprinkling. Lines 13-19: slaughtered near sunset, no time, no impurity; time in the day, receives it; so what stands to be sprinkled is as sprinkled. Lines 19-21: for redemption a baraita of Rabbi Shimon begins (פרה) and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "their slaughter outside is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שחיטתן היתר בחוץ"
+   },
+   "problem": "Rashi says the slaughter of blemished animals outside is permitted (היתר), the opposite of forbidden.",
+   "fix": "their slaughter outside is permitted"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "תהי בה רבי אלעזר"
+   },
+   "problem": "The question about Reish Lakish (the redemption permits) is the second half of Rabbi Elazar's wondering; Rabbi Shimon is not cited here.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אלמא כל העומד"
+   },
+   "problem": "The conclusion introduced by אלמא is the Gemara's inference, not words of Rabbi Shimon in the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "כל העומד לזרוק כזרוק דמי"
+   },
+   "problem": "Nothing on the page speaks of doubt or of treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אישתמיטתיה הא"
+   },
+   "problem": "The page only cites Rabbi Shimon's view to answer Rabbi Elazar; it states no ruling that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Elazar asks three separate questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "והלא זריקה מתרת"
+   },
+   "problem": "Rabbi Elazar asks two questions, one for Rabbi Yochanan (sprinkling) and one for Reish Lakish (redemption).",
+   "fix": "Rabbi Elazar asks two separate questions, and the one statement of Rabbi Shimon has a half for each of them."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "their blood was not sprinkled and [the meat] was not permitted for eating, it cannot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "והערכה ומשנשחטה אינה יכולה"
+   },
+   "problem": "The English belongs to another line; this line says: and valuation, and once it is slaughtered it cannot.",
+   "fix": "and valuing it, and once it has been slaughtered it cannot"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and valuing it, and once it has been slaughtered it cannot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לא נזרק דמן ולא ניתר באכילה"
+   },
+   "problem": "The English belongs to another line; this line says their blood was not sprinkled and it was not permitted for eating.",
+   "fix": "their blood was not sprinkled and it was not permitted for eating, it does not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "so that it was standing to be sprinkled that day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "דלאו עומד לזרוק ביום הוה"
+   },
+   "problem": "Rashi says it was NOT standing to be sprinkled that day (דלאו).",
+   "fix": "so that it was not standing to be sprinkled that day"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that blemished animals are as if redeemed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "מומין כפדוים דמו"
+   },
+   "problem": "The Gemara states only the general rule; that blemished animals are as redeemed because that is their end is Rashi's statement.",
+   "fix": "Rashi says that blemished animals are considered as redeemed, since that is where they are headed."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Outside sources cited by Rashi (Bava Batra 22a, Temurah 32b, Bekhorot 9b, Menahot) were not opened; only the packet was used."
+ ]
+}

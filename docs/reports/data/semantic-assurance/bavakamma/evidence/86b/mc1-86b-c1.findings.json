@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-86b-c1",
+ "daf": "86b",
+ "pageReading": "Line 1 finishes the 86a answer: a minor whom people humiliate and who is humiliated. Lines 1 to 5, Mishnah: one who humiliates a naked, blind or sleeping person is liable; a sleeping person who humiliated is exempt; one who fell from a roof pays damage and not humiliation unless he intends. Lines 5 to 8, baraita: naked is not like dressed, bathhouse not like marketplace. Lines 8 to 14: Is a naked person, or one in a bathhouse, subject to humiliation? Rav Pappa: a wind rolled up his clothes and the other raised them more; on the bank of the river. Lines 14 to 18: Rabbi Abba bar Memel asks about a sleeping person who was humiliated and died; Rav Zevid explains: embarrassment or disgrace. Lines 18 to 24: attempted proof from Rabbi Meir's teaching about a minor; what about a shoteh, no greater humiliation than this; rejected, as Rav Pappa said, with a minor who is humiliated. Lines 24 to 30: Rav Pappa's version: own embarrassment or the family's humiliation; same proof and same reply. Lines 31 to 32: baraita of Rabbi, a minor sometimes has it and sometimes not. The question is left without a decision. Lines 33 to 35: the Mishnah is not like Rabbi Yehuda, who says a blind person has no humiliation (Rashi: if he humiliated another he is exempt), and who exempts him from exile, lashes and court death. Lines 35 to 36: your eye, from conspiring witnesses. Lines 36 to 41: exile, without seeing; Rabbi Yehuda excludes, Rabbi Meir includes by two exclusions one after the other; Rabbi Yehuda uses without knowledge to exclude one who intends. Lines 42 to 43: court death from exile through killer, lashes from court death through wicked. Line 43: another baraita opens with Rabbi Yehuda's statement. Line 44: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (wrong layer)",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "נפל מן הגג והזיק ובייש"
+   },
+   "problem": "The rule of one who fell from a roof stands in the Mishnah, which opens with מתני' on line 1 and ends on line 5 before גמ'. It is not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "קטן פעמים יש לו פעמים אין לו"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice. The baraita only distinguishes two kinds of minor.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three exclusions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "בלא ראות למעוטי וכתב רחמנא בבלי דעת למעוטי"
+   },
+   "problem": "Rabbi Meir counts two exclusions, \"without seeing\" and \"without knowledge\": an exclusion after an exclusion. The number three is wrong in every one of these fields.",
+   "fix": "two exclusions"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that blind people cannot be witnesses, for sight is needed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "עדים אי אפשר בסומין דבעינן ראיה"
+   },
+   "problem": "The reason that witnesses need sight is Rashi's. The Gemara says only that there blind people are not included.",
+   "fix": "Rashi explains that blind people cannot be witnesses, for sight is needed."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (wrong layer)",
+   "quote": "Baraita, on Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "חייבי מלקיות אתיא רשע רשע"
+   },
+   "problem": "The derivation of lashes through \"wicked\" is the Gemara's explanation of Rabbi Yehuda, parallel to the \"killer\" derivation just before it. The next baraita opens only after it, with תניא אידך.",
+   "fix": "Gemara, for Rabbi Yehuda"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Those exempt to lashes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "חייבי מלקיות אתיא"
+   },
+   "problem": "The Hebrew says those liable to lashes, not those exempt.",
+   "fix": "Those liable to lashes"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; one side of an undecided dispute given as the halacha",
+   "quote": "The halacha follows this conclusion: In Rabbi Meir's reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "דברי ר' יהודה ר' מאיר אומר לרבות את הסומא"
+   },
+   "problem": "The page gives both readings and does not decide. It states no halacha for Rabbi Meir, and the topic's own resolution says that the Gemara does not decide between them here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement; P7",
+   "quote": "though he does take it to heart",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ואף על פי שאינו שם על לבו"
+   },
+   "problem": "Rashi says that he does not take it to heart. The English says the opposite, and also contradicts the glossary and step 2 of the topic.",
+   "fix": "though he does not take it to heart. \"And it is taught\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "and here it was without seeing. \"It is learned through 'killer',",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "סומא אין לו בושת אם בייש חבירו"
+   },
+   "problem": "The English belongs to Rashi line 20. This line says that a blind person has no humiliation, if he humiliated another.",
+   "fix": "a blind person has no humiliation; if he humiliated another"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation; P7",
+   "quote": "a blind person has no humiliation; if he humiliated another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "וכאן היה בלא ראות: אתיא רוצח"
+   },
+   "problem": "The English belongs to Rashi line 10. This line ends the comment on \"without seeing\" and opens the comment on \"killer\".",
+   "fix": "and here it was without seeing. \"It is learned through 'killer',"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "from those exempt to exile",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "רוצח מחייבי גליות"
+   },
+   "problem": "The Hebrew says those liable to exile, not those exempt.",
+   "fix": "'killer' from those liable to exile\" - about death it is written"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 252,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The Tosefta number 9:12 in the shown English of the baraita: it cannot be checked from the packet.",
+  "The shown English gloss on line 41, that \"one who intends\" means one who intended to kill a particular person and killed someone else: neither the Gemara line nor Rashi on this page explains the case, so it could not be confirmed or refuted.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "reviewId": "mc1-84b-c1",
+ "daf": "84b",
+ "pageReading": "Lines 1 to 5: the statement from the previous amud ends: elohim are required and there are none. An ox damaged by an ox or by a person is judged because we act as agents of those judges, as with admissions and loans. Then a person injured by a person or by an ox should be the same. Lines 5 to 7: we act as agents only in what is clear to us. Lines 7 to 12: objections: an ox too is valued by the market, and a slave can be valued so as well; and double, fourfold and fivefold payments are fixed. Lines 13 to 14: agency is for money, not for a penalty. Lines 14 to 17: a person by a person is money; answer: only a common matter. Lines 18 to 20: humiliation and pegam are common; indeed Rav Pappa had 400 zuz collected; but that is rejected, since Rav Chisda sent to Rav Nachman, who replied \"Chisda, Chisda, do you collect a penalty in Babylonia?\" Lines 20 to 25: the rule: common and with a monetary loss, both together; so neither a person by a person nor humiliation. Lines 25 to 28: is an ox by an ox collected? Rava said an ox that did damage is not collected for, and this must mean an ox that damaged an ox. Lines 28 to 32: there a tam, here a mu'ad; but Rava said there is no mu'ad in Babylonia; warned there and brought here, or Rabbis came and warned here; both rejected as not common. Lines 32 to 33: Rava spoke about shen and regel, mu'ad from the start. Lines 33 to 35: pain without damage is paid: which Tanna? Rava: ben Azzai, from a baraita: Rabbi says burn is stated first, ben Azzai says bruise is stated first. Lines 35 to 38: Rabbi: burn means without a bruise, and bruise limits it; ben Azzai: burn means with a bruise, and bruise widens it. Lines 38 to 42: Rav Pappa: the opposite is more reasonable, the views are exchanged, and they refer to the conclusion. Lines 42 to 44: or else all agree that burn means both kinds, and here, cut off, with a catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Gemara requires three things together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "במילתא דשכיחא ואית ביה חסרון כיס"
+   },
+   "problem": "The rule names two conditions, common and a monetary loss. The sentence itself then lists only two.",
+   "fix": "For judges in Babylonia to act as agents, the Gemara requires two things together: the matter is common, and it involves a monetary loss."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "until three conditions are joined together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "במילתא דשכיחא ואית ביה חסרון כיס"
+   },
+   "problem": "The final rule joins two conditions, not three.",
+   "fix": "until two conditions are joined together"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[13].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בושת אע\"ג דשכיחא"
+   },
+   "problem": "The step applies the rule to two cases only: a person by a person, and humiliation.",
+   "fix": "The two cases"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the injurer lowered the injured person's value.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "הוא דקא מפחתיה מדמיה"
+   },
+   "problem": "The Gemara says only that the case is monetary. That he lowered his value is Rashi's explanation.",
+   "fix": "Rashi explains that the injurer lowered the injured person's value."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].label",
+    "sugyot[0].argumentFlow[10].speaker",
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chisda had four hundred zuz collected for humiliation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דהא רב פפא אגבי ארבע מאה זוזי לבושת"
+   },
+   "problem": "It was Rav Pappa who had four hundred zuz collected. The names of Rav Pappa and Rav Chisda are exchanged throughout.",
+   "fix": "Rav Pappa had four hundred zuz collected for humiliation (also in the label, the speaker, \"Gemara, citing Rav Pappa's act\", and the misconception)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[11].text",
+    "sugyot[0].argumentFlow[11].speaker",
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "What Rav Chisda did is not accepted. Rav Pappa sent to Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "והא ליתיה לדרב פפא דשלח ליה רב חסדא לרב נחמן"
+   },
+   "problem": "What is not accepted is Rav Pappa's act, and it was Rav Chisda who sent to Rav Nachman. The quoted reply, addressed to Chisda, shows this too.",
+   "fix": "What Rav Pappa did is not accepted. Rav Chisda sent to Rav Nachman, who sent back to him: \"Chisda, Chisda, do you collect a penalty in Babylonia?\" Speaker: \"Gemara, citing Rav Nachman's reply to Rav Chisda\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אלא כי קאמר רבא בשן ורגל דמועדין מתחילתן נינהו"
+   },
+   "problem": "The Gemara ends with an explanation of Rava's statement. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts this, because it is not a common matter.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "והא מילתא דלא שכיחא היא ומילתא דלא שכיחא הא אמרת דלא עבדינן שליחותייהו"
+   },
+   "problem": "The Gemara rejects this case because it is not common.",
+   "fix": "The Gemara does not accept this, because it is not a common matter."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אלא כי קאמר רבא בשן ורגל דמועדין מתחילתן נינהו"
+   },
+   "problem": "The lines explain which case Rava spoke about. They do not state that the halacha follows anything, so the bottom line is the write-up's own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, on a quotation from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "אמר רבא בן עזאי היא דתניא"
+   },
+   "problem": "The identification with ben Azzai, with the baraita, is said by Rava. This step does not quote the Mishnah.",
+   "fix": "Rava, citing a baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "There is no mu'ad in Babylonia",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "כגון הכא דבעינן למשיימיה"
+   },
+   "problem": "The English belongs to Rashi line 36. This line explains \"not clear to us\" by the need to appraise him.",
+   "fix": "to us\" - such as here, where we need to appraise him."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "such as here, where we need to appraise him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אין מועד בבבל דכיון דמנגיחות"
+   },
+   "problem": "The English belongs to Rashi line 15. This line opens the comment on \"there is no mu'ad in Babylonia\".",
+   "fix": "\"There is no mu'ad in Babylonia\" - since for the gorings"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation dropped",
+   "quote": "we do collect, for we hold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "בתם אין גובין דקיימא לן"
+   },
+   "problem": "Rashi says that for a tam we do not collect, because half the damage is a penalty.",
+   "fix": "judge it. \"About a tam\" - we do not collect, for we hold"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "he is exempt only where there is a bruise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "שאין חייב אלא במקום שיש בה חבורה"
+   },
+   "problem": "Rashi says that he would be liable only where there is a bruise. The English says exempt.",
+   "fix": "he is liable only where there is a bruise"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 490,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Talmud cross references in Rashi (Sanhedrin 3a and 14a, Bava Kamma 15b, 27b and 90a) were not looked up, since only the packet may be opened.",
+  "The printed Hebrew was not compared with a printed Vilna page."
+ ]
+}

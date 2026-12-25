@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-32b-c1",
+ "daf": "32b",
+ "pageReading": "Lines 1-3: the words begun on the previous amud, \"come and let us go out to greet the bride, the queen\", with a version naming Shabbat; Rabbi Yannai wraps himself, stands and says \"come, bride\". Lines 4-5, Mishnah: one who chops, public to private, private to public, or private to another private domain, is liable. Lines 6-14: the three cases are all needed (many people found; without permission from the start; the third has neither). Lines 15-17, baraita: one enters a carpenter's shop without permission and is killed by a chip, exempt; with permission, liable. Lines 17-20: Rabbi Yosei bar Chanina says liable for four things, exempt from exile, because it is not like a forest. Lines 21-24: Rava objects by kal vachomer from the forest. Lines 24-26: Rava explains instead that exile is not enough, as this is unintentional close to intentional. Lines 26-31: Rava objects from the added lash; Rav Shimi of Nehardea answers a mistake in the count; Rava rejects it, since the second judge counts; Rav Shimi answers that the judge erred. Lines 31-39: objection from one who throws a stone; Rav Shmuel bar Yitzchak: demolishing his wall; then at night; then by day into a garbage dump; Rav Pappa: a dump used at night and not by day, where some happen to sit. Lines 39-43: Rav Pappa in the name of Rava teaches Rabbi Yosei bar Chanina's words about the first clause; the Gemara compares the versions: in the last clause he is then liable to exile. Lines 43-47: objection from the smith's shop, exempt even with permission; it is an apprentice whose master urged him to leave and thought he had left; if so, another person too. The amud ends open there, with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "\"Many people are found\" - at the place of the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דלא שכיחי רבים"
+   },
+   "problem": "Rashi quotes the words \"many people are NOT found\" and says this is at the place of the damage. The English drops the negative.",
+   "fix": "\"Many people are not found\" - at the place of the damage."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "because it is not like a forest, all the more so the first clause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אם לא מת אלא הוזק"
+   },
+   "problem": "The English belongs to Rashi line 29. This line says: for four things, if he did not die but was injured.",
+   "fix": "for four things\" - if he did not die but was injured,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "for four things\" - if he did not die but was injured",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שאינו דומה ליער"
+   },
+   "problem": "The English belongs to Rashi line 5. This line says that it is not like a forest, and all the more so in the first clause.",
+   "fix": "because it is not like a forest, all the more so the first clause."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "who is exempt to lashes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שחייב מלקות"
+   },
+   "problem": "Rashi speaks of one who is liable to lashes, not exempt.",
+   "fix": "who is liable to lashes."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rava accepts the comparison to the forest as the reason for the exemption",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     24
+    ],
+    "quote": "אמר רבא ק\"ו ומה יער"
+   },
+   "problem": "Rava attacks the forest reason: from the forest there should be exile all the more so. He then replaces it with another reason.",
+   "fix": "Rava rejects the comparison to the forest as the reason for the exemption, and explains that exile is not enough for this carpenter."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A forest that three people each enter as their own domain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "יער זה לרשותו נכנס וזה לרשותו נכנס"
+   },
+   "problem": "The Gemara speaks of two people in the forest, this one and that one, not three.",
+   "fix": "A forest that two people each enter as their own domain"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     39
+    ],
+    "quote": "מזיד לא הוי דהא אינה עשויה להפנות ביום"
+   },
+   "problem": "The page states no halachic ruling here. Rav Pappa only explains the teaching about the thrown stone, so a bottom line saying that the halacha follows this is added.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "רב פפא משמיה דרבא מתני לה ארישא"
+   },
+   "problem": "Rav Pappa teaches in the name of Rava, not of Rabbi Yosei.",
+   "fix": "Rav Pappa, in the name of Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava bar Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רבי יוסי בר חנינא חייב בארבעה דברים"
+   },
+   "problem": "The author of the statement is Rabbi Yosei bar Chanina. No \"Rava bar Chanina\" is on the page.",
+   "fix": "Rabbi Yosei bar Chanina"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מאן דמתני לה אסיפא כ\"ש ארישא"
+   },
+   "problem": "This is the Gemara comparing the two versions. It describes the one who teaches the words about the last clause, which is not the version of Rav Pappa in the name of Rava. The next step, the other half of the same comparison, is labelled Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, general rule added",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אבל אסיפא כיון דברשות חייב גלות"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a general rule of stringency. The Gemara only compares the law of the two clauses.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: the student of that smith",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "תלמידו של אותו נפח"
+   },
+   "problem": "The words \"the student of that smith\" are Rashi's explanation, not the Gemara's. The Gemara says only \"a smith's apprentice\". The glossary credits Rashi correctly.",
+   "fix": "Rashi explains: the student of that smith."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-032b-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "the doctors assessed that he would be able to endure",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-032b-l26",
+    "quote": "הוֹסִיף לוֹ רְצוּעָה אַחַת"
+   },
+   "problem": "The added gloss credits the estimate to doctors. Rashi line 16 says the court estimated what he could bear, as the write-up says.",
+   "fix": "the court assessed that he would be able to endure",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-032b-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the eldest of the judges recites",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-032b-l29",
+    "quote": "גָּדוֹל שֶׁבְּדַיָּינִין קוֹרֵא"
+   },
+   "problem": "The Hebrew says the greatest of the judges. \"Eldest\" narrows it to age and differs from the write-up on the same screen.",
+   "fix": "the greatest of the judges recites",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 691,
+  "rashiLinesChecked": 32,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The Tosefta number 6:25 in the shown English of bavakamma-032b-l15 and the Makkot 22b reference in l26: not on the page, no outside sources allowed.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

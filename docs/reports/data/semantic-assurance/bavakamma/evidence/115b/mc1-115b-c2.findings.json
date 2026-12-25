@@ -1,0 +1,256 @@
+{
+ "reviewId": "mc1-115b-c2",
+ "daf": "115b",
+ "pageReading": "Lines 1-7: end of the Mishnah (from 115a): the rescuer has only his wage unless he stipulated for the value of his own; same for two donkeys swept by a river (100 and 200). Lines 7-13: Gemara asks why he cannot claim the honey as ownerless, citing a baraita on breaking jugs of wine and oil; answered by the olive press basket (R. Yirmeya). Lines 13-19: challenge from the traveler baraita, where his words stand; he can save it, with difficulty. Lines 19-25: does one never say it lechatchila where there is loss? Baraita of ten barrels of impure tevel; not with oil. Lines 25-27: R. Yirmeya, basket; but what is an uncovered barrel fit for? Lines 27-31: sprinkling rejected by the baraita on uncovered water; answered by a strainer per R. Nechemya. Lines 31-40: strainer baraita, objection from R. Simon in the name of R. Yehoshua ben Levi about stirring, answered by placing something on the barrel mouth and pouring. Lines 40-46: R. Nechemya on impure for impure only with demai; here too demai. Lines 46-55: why priest's loss with oil and not wine; Shmuel on price of sprinkling; new wine; mishap; oil in a foul vessel, not wine wanted for sprinkling. Lines 55-56: mishap is a Tannaitic dispute; baraita of impure terumah wine barrel, Beit Shammai, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "its smell is not strong. And it is a small loss",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "איבוד לגמרי כי הכא"
+   },
+   "problem": "The English belongs to another line (entry 22). This line says there is no complete loss, as here, where you explained it.",
+   "fix": "complete loss, as here, where you explained it"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "complete loss, as here, where you explained it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "אלים ריחא ופסידא פורתא הוא"
+   },
+   "problem": "The English belongs to another line (entry 14). This line says its smell is not strong and it is a small loss.",
+   "fix": "its smell is not strong, and it is a small loss"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity; P7",
+   "quote": "so that its terumat maaser is fit for a priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "לא חזיא לכהן"
+   },
+   "problem": "Rashi says its terumat maaser is NOT fit for the priest (to drink); the English drops the 'not'.",
+   "fix": "so that its terumat maaser is not fit for a priest"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling; P7",
+   "quote": "if he stirred it, it is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     48
+    ],
+    "quote": "טרקו אסור"
+   },
+   "problem": "The Hebrew says that if he stirred it, it is forbidden.",
+   "fix": "if he stirred it, it is forbidden"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "they were stringent with demai",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "הקילו משום דרוב עמי הארץ"
+   },
+   "problem": "Rashi says they were lenient with demai, not stringent.",
+   "fix": "they were lenient with demai"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel, in the name of Rabbi Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "הכא במאי עסקינן בחדש"
+   },
+   "problem": "The answer that the baraita speaks of new wine is the Gemara's own, not Shmuel's statement, which ends with the prices on line 50.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Nechemya appears in three different baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ר' נחמיה אומר"
+   },
+   "problem": "Rabbi Nechemya is quoted in two baraitot on this page (the strainer, lines 32-33, and separating from impure produce, lines 43-44). The field itself then names only 'one' and 'the other'.",
+   "fix": "Rabbi Nechemya appears in two different baraitot."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the honey then does not all spill, but drips little by little",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "הכל אלא מנטף מעט מעט"
+   },
+   "problem": "That the honey drips little by little and so is not ownerless is Rashi's explanation; the Gemara says only that the olive press basket is wrapped around it.",
+   "fix": "Rashi explains that the honey then does not all spill, but drips little by little, so it is not ownerless."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "חייב ליתן לו"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "דעבר לה במסננת"
+   },
+   "problem": "The lines state no halachic ruling; this is the Gemara's explanation of a baraita, presented as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "שותין מלוג בסלע"
+   },
+   "problem": "Shmuel's price statement is not the source of any rule about doubts; nothing on the page says so.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose speaker label",
+   "quote": "Shmuel, in the name of Rabbi Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "וכי תימא זילוף לאו"
+   },
+   "problem": "The step opens with the Gemara's own words ('And if you say sprinkling is nothing') and the Gemara cites Shmuel.",
+   "fix": "Gemara, citing Shmuel in the name of Rabbi Chiyya"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Old French gloss word in Rashi entry 55-56 checked only as a transliteration",
+  "No outside check of Sefaria verse or text variants; none of the shown English was verified against other editions"
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "23b",
+ "candidateFingerprint": "9dd179f14393724c8f04c357d1696116678cbb0338d0404195160f1b2d8cc277",
+ "layerFingerprints": {
+  "writeup": "7f754fb8a6257679cc6eba1dd78b957f3e8edcd50b0ae43634f93038c37d6dd4",
+  "rashiEn": "5022589b9fda53286fc69b0b49894d62ec1f86d60dd310868439e827fe946438",
+  "rashiLink": "237e61d793a84525549f5004533ee034551838194de83815757634e287c552a3",
+  "segmentEn": "270a8e73152303fc93f1b4836f24b2edd171c5a82874774b80888025c177b07a",
+  "layout": "5736d3690efb407bd0bd822c63499cf40c1c1b27fb7a90a7466346badc2cebe8",
+  "rashiHe": "ff0047b1c5eb91796807664f606df9b5db09e2de4b59f14f40376f5bf3da1589"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-23b-c1",
+   "contextId": "a75e3af426507b6bb",
+   "role": "discovery",
+   "candidateFingerprint": "eb45e5f0751d8080c232d37e74edc5d0c393d87c91528fa1a0caf6d7513b7e48",
+   "reviewerModel": "opus",
+   "agentId": "a75e3af426507b6bb",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "7354e295d22074ac3554dca340dc171f8754bec7e95e2a3f747b54360a2e813a",
+    "handback": "1464beab93ff9a81c42a2bd90b65b5d869158846a50024bacf7718025f4feeec",
+    "key": "f05266b01025a477f7bdfdfe956f2c44fc523c35cdb4d2969c2e939ee066e159"
+   }
+  },
+  {
+   "reviewId": "mc1-23b-c2",
+   "contextId": "afe5478eaa13ca8be",
+   "role": "discovery",
+   "candidateFingerprint": "eb45e5f0751d8080c232d37e74edc5d0c393d87c91528fa1a0caf6d7513b7e48",
+   "reviewerModel": "sonnet",
+   "agentId": "afe5478eaa13ca8be",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "fd5bb865ff48d08347a1946e6765499b8174add2b389fb6438bd1cd6ef55f444",
+    "handback": "87210dae655b8d243d5f290b0ba2df5380d3de1f9fcb6711b9dd57d1cf3f6dcb",
+    "key": "7f296a68789f5f8fe0814aba1b5f824c312b17e1003dc0d4983d18f117d8b39a"
+   }
+  },
+  {
+   "reviewId": "mc1-23b-l1",
+   "contextId": "a515ea239e224b640",
+   "role": "ledger",
+   "candidateFingerprint": "eb45e5f0751d8080c232d37e74edc5d0c393d87c91528fa1a0caf6d7513b7e48",
+   "reviewerModel": "opus",
+   "agentId": "a515ea239e224b640",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "8cfd11c3bbeb68538228f37a44cd434f1597691195aa15a747f32da82f9b461e",
+    "handback": "5448d3a06522ced0914689cc1425ec4489eb116957151fb1665e2eb1cb8442bd"
+   },
+   "ledgerEntries": 318,
+   "ledgerClaims": 535
+  },
+  {
+   "reviewId": "mc1-23b-c3",
+   "contextId": "a00fe08628a2e614c",
+   "role": "confirmation",
+   "candidateFingerprint": "9dd179f14393724c8f04c357d1696116678cbb0338d0404195160f1b2d8cc277",
+   "reviewerModel": "opus",
+   "agentId": "a00fe08628a2e614c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "1568d5a01ccbf37e82f8561718778d4f766de29b4fb74a7285e42c037c59ac1f",
+    "handback": "244bbdda794192bdd2360ef842d9751a7fc2a70d0b6c189242fb35e89d821ba6",
+    "key": "8d261aed292ff2e2a36a101bfcd98c71004871637221ac3b75ec8aa87bb93b1e"
+   }
+  },
+  {
+   "reviewId": "mc1-23b-c4",
+   "contextId": "a1e11640b1fc4dffe",
+   "role": "confirmation",
+   "candidateFingerprint": "9dd179f14393724c8f04c357d1696116678cbb0338d0404195160f1b2d8cc277",
+   "reviewerModel": "sonnet",
+   "agentId": "a1e11640b1fc4dffe",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "3dc63ef170a757528c63f565c126eeb501caef68a40382682c0ffec4bae61b9b",
+    "handback": "cf05dc593d753dcd05db0e0d3f6c1465cc865a0d35aafb4bf5c81a84fe53d6bd",
+    "key": "3ef4ed8a6a2d03f9e179fdbff72ac4b4bf7daf398c261a315263c1818e434053"
+   }
+  },
+  {
+   "reviewId": "mc1-23b-l2",
+   "contextId": "aee57abb740084058",
+   "role": "ledger",
+   "candidateFingerprint": "9dd179f14393724c8f04c357d1696116678cbb0338d0404195160f1b2d8cc277",
+   "reviewerModel": "opus",
+   "agentId": "aee57abb740084058",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "02fa3b1c3ff0f594adf0468e1479a87469b113aced8902fb859e98ccef28d8a2",
+    "handback": "256a58ecef907f3e9287c03d0bb8da8c387494315d78544dfd6737ae1126054e"
+   },
+   "ledgerEntries": 318,
+   "ledgerClaims": 487,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "41be5750e30758ea8b0ee69208269d4153cc40af88109a2f072797a4b5449243",
+ "independentRulingsSha256": "f733ac26ecd8395c8f855ca8f19780bbb95775a931937818439881cf4dca2709",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerLayerFlags": [],
+ "limitations": [
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "The printed Hebrew was compared with scans of the Vilna page before measuring; no correction was needed on this page.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Second version: the guiding question of topic 2 now ends as a question (an authoring rule refused the old form), and the first words of topic 1 speak of the Gemara's inference."
+ ]
+}

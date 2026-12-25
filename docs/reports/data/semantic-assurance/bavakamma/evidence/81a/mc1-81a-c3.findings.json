@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-81a-c3",
+ "daf": "81a",
+ "pageReading": "Lines 1-12: the baraita begun at the foot of 80b lists Joshua's conditions: grazing in forests, gathering wood in their fields, gathering grasses except from fenugreek, cutting shoots except from olive stumps, a newly emerged spring for the people of the city, hook fishing in the Sea of Tiberias without a barrier that stops the boat, relieving oneself behind a fence even in a saffron field, walking on permitted paths until the second rainfall, moving to the roadsides because of the pegs, one lost among vineyards cuts his way, a met mitzvah acquires his place. Lines 12-14: Rav Pappa: only small animals in a forest of large trees; not small in small, not large in large, and certainly not large in small. Lines 15-19: the unnamed Gemara limits wood to thorns and shrubs, attached, moist, and not uprooted. Lines 20-23: does the exclusion of fenugreek mean grasses are good for it? Contradiction from the teaching that one is not required to uproot them. Lines 23-26: Rav Yirmeya: for seed they weaken it, for stalks they are good since it climbs. Lines 26-28: or, for people against for animals. Lines 28-30: how do we know? Rav Pappa: in beds, for people; not in beds, for animals. Lines 30-36: Rabbi Tanchum and Rabbi Berayes in the name of a certain elder: olive, the size of an egg; reeds and vines, from the knot up; other trees, from the ovo and not the point, from the new without fruit and not the old with fruit, from a place that does not face the sun. Line 37 is the catchword; the explanation is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "the owner of the forest should be strict about it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ושלא יקפיד בעל היער על כך"
+   },
+   "problem": "Rashi says the owner should NOT be strict about it; the English says he should.",
+   "fix": "\"To graze\" - animals in the forests, and the owner of the forest should not be strict about it."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi line, P7",
+   "quote": "that hold him back, and goes up and down until",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "לה לא נצרכה אלא ליטול הימנה"
+   },
+   "problem": "The English belongs to Rashi entry 45 (lost among the vineyards). This line says the rule of the fence was needed only to permit taking from it a pebble.",
+   "fix": "this: it was needed only [to permit] taking from it"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi line, P7",
+   "quote": "this: it was needed only [to permit] taking from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "המעכבות אותו ועולה ויורד עד"
+   },
+   "problem": "The English belongs to Rashi entry 23 (behind the fence). This line speaks of branches that hold him back, and he goes up and down until he finds the road.",
+   "fix": "that hold him back, and goes up and down until"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "They are called \"forbidden paths\" because",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "והן נקראין שבילי הרשות לפי"
+   },
+   "problem": "The paths are called paths of permission, since they are made with permission (entry 30). \"Forbidden\" is the opposite.",
+   "fix": "go around. They are called \"permitted paths\" because"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "leaves stumps of three fists",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מלא שני אגרופין"
+   },
+   "problem": "Rashi says two stumps, the full measure of two fists. The glossary on the same page also says two.",
+   "fix": "leaves two stumps, the full measure of two fists, which grow new branches"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רב ירמיה לא"
+   },
+   "problem": "The answer distinguishing seed from stalks is said by Rav Yirmeya, not Rav Pappa.",
+   "fix": "Rav Yirmeya in all these places"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yirmeya",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-081a-l26",
+    "quote": "אָמַר רַב\nפָּפָּא: שָׁארְיָה מְשָׁארֵי"
+   },
+   "problem": "The sign of the beds (for people or for animals) is said by Rav Pappa, not Rav Yirmeya.",
+   "fix": "Rav Pappa in all these places"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "kilayim (permitted mixtures of plants)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "העשבים ממנה משום כלאים"
+   },
+   "problem": "Kilayim are forbidden mixtures; the whole question of uprooting arises because they are forbidden.",
+   "fix": "kilayim (forbidden mixtures of plants)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states the question: how do we know whether he sowed it for people, so that a person may gather some of the grasses under Joshua's condition?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "דשרי ליה למלקט מן העשבים בתנאי יהושע"
+   },
+   "problem": "The Gemara says only \"and how do we know\". The wording about sowing for people and gathering under Joshua's condition is Rashi's explanation.",
+   "fix": "Rashi explains the question: how do we know whether he sowed it for people, so that a person may gather some of the grasses under Joshua's condition?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ממקום שאינו רואה את החמה"
+   },
+   "problem": "Nothing on these lines speaks of doubt or of a general rule of stringency; they only say from where a shoot is cut.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "פי' ר' תנחום ור' ברייס משום זקן אחד"
+   },
+   "problem": "The measure for reeds and vines is part of the explanation by Rabbi Tanchum and Rabbi Berayes in the name of a certain elder. The baraita does not mention reeds or vines.",
+   "fix": "Rabbi Tanchum and Rabbi Berayes, in the name of a certain elder"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ולא מן ישן שהוא עושה פירות"
+   },
+   "problem": "No line states that the halacha follows this explanation, and the topic's own resolution says it is cut off on this amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-081a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P10",
+   "quote": "except for olive shoots",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-081a-l01",
+    "quote": "מִגְּרוֹפִיּוֹת שֶׁל זַיִת"
+   },
+   "problem": "Rashi (entries 6 to 11) explains the word as the stumps left when an olive tree is cut down, and the write-up says stumps. The shown English calls them shoots.",
+   "fix": "except from the stumps of an olive tree",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-081a-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "if the species have a negative impact on each other’s growth, it is not prohibited",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-081a-l20",
+    "quote": "אֵין מְחַיְּיבִין אוֹתוֹ לַעֲקוֹר"
+   },
+   "problem": "The gloss gives a general exemption for species that harm each other. Rashi (entries 51 and 52) gives a narrower reason: the owner will have to remove the grasses in any case, since they harm the fenugreek.",
+   "fix": "Say that he need not uproot them because he will remove them anyway, since they harm the fenugreek.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The writeupFieldsChecked count is approximate.",
+  "The Taanit page printed in Rashi entry 33 and the Bava Batra page in entry 9 were not checked against those tractates; the English gives what is printed.",
+  "The Kilayim reference in the shown English and the Old French and Ashkenaz words in Rashi were not checked in an outside source."
+ ]
+}

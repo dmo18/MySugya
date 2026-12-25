@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-13b-c1",
+ "daf": "13b",
+ "pageReading": "Lines 1-2: end of the answer begun on 13a: here he cannot say that the meat did the damage and the sacrificial portions did not. 2-3 Rava: a todah that did damage, he collects from its meat, not its bread. 3-8 Gemara: the bread is obvious; the last clause was needed (damaged party eats meat, owner brings bread); that too is obvious; one might have said the owner can refuse, so Rava teaches that the bread is the owner's duty. 8-12 'members of the covenant': excludes a non-Jew's property, taught here and explained later. 12-17 'designated': Rav Yehuda, each says 'your ox did it'; taught and then explained. 17-21 baraita: excludes ownerless property, an ownerless ox that gored ours, where another acquired it first. 21-22 Ravina: gored and then consecrated or made ownerless. 23-29 baraita support, Rabbi Yehuda: exempt; death, standing trial and, as corrected, verdict must be the same. 30-31 the domain of the one who did the damage: what does your ox want in my domain. 31-35 Rav Chisda in the name of Avimi: liable for shen and regel in a courtyard of partners, joined to the liability clause. 36-39 Rabbi Elazar: exempt, joined to the exemption; the liability clause adds keren. 39-41 fine for Shmuel, but for Rav what does it add? 41-43 baraita: the four guardians; tam half, mu'ad full; broken open at night or by robbers, exempt. 44-50 what is the case: lender's ox damaged borrower's ox (lender objects to paying), borrower's ox damaged lender's ox (lender objects to only half); really the first case, when the borrower accepted guarding its body. 51 catchword; the sentence is unfinished.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "הא נמי פשיטא"
+   },
+   "problem": "The objection 'this too is obvious' is raised by the Gemara against Rava's statement. Rava does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "רבינא אמר למעוטי"
+   },
+   "problem": "Nothing on the page speaks of later practice. Ravina's is one of three explanations and the Gemara does not choose between them.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "רבינא אמר למעוטי"
+   },
+   "problem": "The page states no halachic decision for Ravina. The topic's own resolution says that the Gemara does not choose between the three explanations.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ור' אלעזר אמר פטור על השן ועל הרגל"
+   },
+   "problem": "The view that one is exempt for shen and regel in a courtyard of partners, and that the liability clause adds keren, is Rabbi Elazar's, not Shmuel's. The page summary and the shown English name Rabbi Elazar.",
+   "fix": "Rabbi Elazar, in every listed field."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "הניחא לשמואל אלא לרב"
+   },
+   "problem": "The Gemara says that this is fine according to Shmuel, whose reading of ox and mav'eh Rashi explains. The text says Rabbi Elazar, and the step's own source note says Shmuel.",
+   "fix": "Shmuel: 'This is fine according to Shmuel'; in the display, 'this suits Shmuel'."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 number not on the page",
+   "quote": "three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "חצר השותפין חייב בה"
+   },
+   "problem": "The page speaks of a courtyard of partners, shared by the one who was damaged and the one who did the damage. Nothing mentions three, and the same sentences go on to 'the one' and 'the other'.",
+   "fix": "two partners"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three opinions dispute shen and regel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ור' אלעזר אמר פטור על השן ועל הרגל"
+   },
+   "problem": "There are only two opinions about shen and regel here: Rav Chisda in the name of Avimi (liable) and Rabbi Elazar (exempt). The next sentence itself says 'both'.",
+   "fix": "The two opinions dispute shen and regel."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "the one who did the damage is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "כשהזיק חב המזיק"
+   },
+   "problem": "The words mean that the one who did the damage is liable. The baraita includes the guardians in liability.",
+   "fix": "the one who did the damage is liable"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     44
+    ],
+    "quote": "אמר מר כשהזיק חב המזיק להביא שומר חנם"
+   },
+   "problem": "'The Master said' quotes the baraita introduced on line 41 with 'our Rabbis taught'. The list of guardians is the baraita's, not the Mishnah's.",
+   "fix": "Gemara, citing the baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"the best\" [of his land], the first part already taught that; rather, it is to add",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "דמתניתין הכי משמע שיהו כל נכסים"
+   },
+   "problem": "The English belongs to Rashi line 53. This line says that 'designated' in our Mishnah implies that all the property that did the damage belongs to one person.",
+   "fix": "of our Mishnah implies this: that all the property"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "of our Mishnah implies this: that all the property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מיטב הא תנא ליה רישא אלא לאתויי"
+   },
+   "problem": "The English belongs to Rashi line 19. This line says that paying from the best was already taught in the first part, so the clause comes to add something else.",
+   "fix": "\"the best\" [of his land], the first part already taught that; rather, it is to add"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "he is exempt, for we apply to it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "חייב דבשדה אחר קרינן ביה"
+   },
+   "problem": "Rashi says liable: he is explaining Avimi's view that one is liable for shen and regel in a courtyard of partners.",
+   "fix": "he is liable, for we apply to it \"in another's field\", and it is not"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "it did need to say so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "לא אצטריך למימר"
+   },
+   "problem": "The negative is missing. Rashi says that for keren the Mishnah did not need to say so, since one is liable for it even in a public domain.",
+   "fix": "it did not need to say so, since in a public domain, where"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 528,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Cross references in the shown English to other dapim (3b, 35a, 37b, 44b), which are not in the packet"
+ ]
+}

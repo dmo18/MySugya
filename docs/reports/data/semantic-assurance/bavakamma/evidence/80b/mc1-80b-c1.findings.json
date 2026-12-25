@@ -1,0 +1,305 @@
+{
+ "reviewId": "mc1-80b-c1",
+ "daf": "80b",
+ "pageReading": "Lines 1-6: continuing the story from 80a, Shmuel will not go in before Rav Asi, nor Rav Asi before Rav. They ask who should stay behind and settle on Shmuel. The Gemara asks why not Rav or Rav Asi, and answers that Rav's deference to Shmuel was a mere gesture, taken on because he had cursed him (Rashi: Rav Asi was greater than Shmuel and a student of Rav; Shmuel was the least of them). Lines 6-9: meanwhile a cat severs the baby's hand, and Rav teaches that a cat may be killed, may not be kept, and is subject neither to theft nor to returning a lost item. Lines 9-14: why each addition is needed; Ravina answers the second question: for its hide. Lines 14-17: objection from Rabbi Shimon ben Elazar, who permits raising cats; answer, black versus white (Rashi: the white one is prone to harm). Lines 18-21: Rav's cat was black; it was the offspring of a white one; but Ravina asked about that; his question was black, son of white, son of black, while Rav's case was black, son of white, son of white. Lines 21-27: mnemonic, three chains of bar Pappa Sages, three sayings (alarm on Shabbat over sores, the locked door, a bill of sale even on Shabbat). Lines 27-31: objection from a source where they only cried out; moist versus dry; Rabbi Yehoshua ben Levi on the boils of Egypt. Lines 31-34: the locked door: Mar Zutra, ordination; Rav Ashi, not quickly treated well; Rav Acha of Difti, never; rejected, he spoke of himself. Lines 34-37: the bill of sale is written by telling a non-Jew, and the Sages did not decree against it because of settling Eretz Yisrael. Lines 37-39: Rabbi Shmuel bar Nachmani in the name of Rabbi Yonatan: the buyer of a city is forced to buy a road from its four sides. Line 39: a baraita opens, Joshua made ten conditions; line 40 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7: the English does not translate this printed line",
+   "quote": "is harsher than moist. \"Blisters breaking out\" - where it breaks out,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שמואל לא עייל קמיה דרב אסי. שהיה גדול ממנו"
+   },
+   "problem": "The Hebrew is about Shmuel not going in before Rav Asi, who was greater than he. The English is that of Rashi line 23, about sores.",
+   "fix": "\"Shmuel would not go in before Rav Asi\" - who was greater than he; and Rav Asi was a student"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7: the English does not translate this printed line",
+   "quote": "\"Shmuel would not go in before Rav Asi\" - who was greater than he; and Rav Asi was a student",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "קשה מלח: אבעבועות פורח. בפריחתו"
+   },
+   "problem": "The Hebrew says that dry is harsher than moist and opens the comment on the blisters. The English is that of Rashi line 1.",
+   "fix": "is harsher than moist. \"Blisters breaking out\" - where it breaks out,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7: the English does not translate this printed line",
+   "quote": "sound the alarm\" - on Shabbat. \"They cry out\" - each person alone. \"Dry\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "מאן נתרח. מי יתאחר מבחוץ ויבא אחרונה יחידי"
+   },
+   "problem": "The Hebrew says 'of Rav' and explains who will wait outside and come in last, alone. The English is that of Rashi line 22, about the alarm.",
+   "fix": "of Rav. \"Who should stay behind?\" - who will wait outside and come in last, alone?"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7: the English does not translate this printed line",
+   "quote": "of Rav. \"Who should stay behind?\" - who will wait outside and come in last, alone?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "מתריעין. בשבת: צועקין. ביחיד: יבש"
+   },
+   "problem": "The Hebrew says that they did not sound the alarm on Shabbat and that they cried out singly. The English is that of Rashi line 2.",
+   "fix": "sound the alarm\" - on Shabbat. \"They cry out\" - each person alone. \"Dry\" -"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7: the English does not translate this printed line",
+   "quote": "where they decided to seat him at the head, and the matter did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "בשמונה שרצים (שבת דף קח.)"
+   },
+   "problem": "The Hebrew only gives the place where the incident of the curse is told, Shabbat 108a. The English is that of Rashi line 19, about Rav Acha of Difti, so it makes the curse incident about seating Shmuel at the head.",
+   "fix": "in [the chapter] \"Eight Creeping Animals\" (Shabbat 108a)."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7: the English does not translate this printed line",
+   "quote": "in [the chapter] \"Eight Creeping Animals\" (Shabbat 108a).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "דאימנוה לאותוביה ברישא ולא"
+   },
+   "problem": "The Hebrew says that they decided to seat him at the head and it did not succeed. The English is the reference that belongs to Rashi line 7.",
+   "fix": "where they decided to seat him at the head, and the matter did not"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: bottom line on a narrative topic",
+   "quote": "The halacha follows this conclusion: The honor that Rav showed Shmuel was a mere gesture",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רב מילתא בעלמא הוא דעבד ליה לשמואל"
+   },
+   "problem": "The topic is a narrative about who goes in first. The Gemara explains Rav's conduct and states no halacha, so no ruling follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Shmuel held back because Rav Asi was greater than he, and Rav Asi because he was Rav's student",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שהיה גדול ממנו ורב אסי תלמיד של רב הוה"
+   },
+   "problem": "The Gemara (lines 1 and 2) gives no reasons for Shmuel or Rav Asi holding back. Rashi supplies both reasons, as the same topic says in argumentFlow[0] and the quiz.",
+   "fix": "Rashi explains that Shmuel held back because Rav Asi was greater than he, and Rav Asi because he was Rav's student, while Rav held back for Shmuel as a favor and an honor."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ravina ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "רבי שמעון בן אלעזר אומר מגדלין"
+   },
+   "problem": "The Sage who permits raising cats is Rabbi Shimon ben Elazar. No Ravina ben Elazar is on the page.",
+   "fix": "Rabbi Shimon ben Elazar in every place listed."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "אמר רבינא לעורו"
+   },
+   "problem": "Ravina gives the answer about the hide, not Rabbi Shimon.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[10].label",
+    "sugyot[1].argumentFlow[10].text",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דבעי רבינא אוכמא בר חיורא מהו"
+   },
+   "problem": "The question about a black cat that is the offspring of a white one was raised by Ravina, not Rabbi Shimon. The notes on the source links of these steps say Ravina.",
+   "fix": "Ravina (Ravina's) in every place listed."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: an added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ולא היא רב אחא מדיפתי מילתא דנפשיה הוא דאמר"
+   },
+   "problem": "Nothing in lines 21 to 34 speaks of a doubt or of treating a doubt stringently. The passage ends with the rejection of Rav Acha of Difti's words.",
+   "fix": "Delete the sentence in both fields."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shmuel bar Nachmani, in the name of Rabbi Yonatan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "ת\"ר עשרה תנאין התנה יהושע"
+   },
+   "problem": "The ten conditions open with the formula for a baraita (the Sages taught). Rabbi Shmuel bar Nachmani's statement ended before it, and the topic's own overview calls this a baraita.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-080b-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "S3: gloss names the father differently from the Hebrew",
+   "quote": "various names of the sons of Rav Pappa in the ensuing list",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-080b-l21",
+    "quote": "רַבִּי אַחָא בַּר פָּפָּא"
+   },
+   "problem": "The Hebrew calls each Sage 'bar Pappa', with no title. The added words make the father Rav Pappa, a named amora, which the page does not say. The page cannot settle whether that identification is right.",
+   "fix": "various names of the Sages called bar Pappa in the ensuing list",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 631,
+  "rashiLinesChecked": 26,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Whether the father of the bar Pappa Sages was the amora Rav Pappa: the page cannot show it.",
+  "The outside passages cited by Rashi and the shown English (Shabbat 108a, Bava Batra 12b, Taanit): not in the packet."
+ ]
+}

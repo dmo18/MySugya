@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-65a-c2",
+ "daf": "65a",
+ "pageReading": "Lines 1-2: end of a baraita (from 64b): only his hand; roof, courtyard, enclosure from 'im himmatze timmatze', any place. Lines 2-4: Gemara: the verse could have doubled one form; since it changed, learn two things. Lines 4-6: Rav: principal as when stolen, kefel and 4/5 as at standing in court. Lines 6-8: reason: 'theft' and 'alive', revive the principal. Lines 8-12: Rav Sheshet: Rav said it while dozing; baraita lean then fattened pays as when stolen. Lines 12-13: answer: I fattened it. Lines 13-15: ta shema fat then made lean, as when stolen. Lines 15-17: killing half is like killing all; Rav spoke of price rise and fall. Lines 17-23: what case? If 1 then 4, Rav would differ with Rabbah's barrel (broke or drank pays 4, broke by itself pays 1). Lines 23-24: Rav spoke of 4 falling to 1. Lines 24-27: Rabbi Chanina teaches a baraita supporting Rav: false thief claim, oath, admission; before witnesses principal, fifth, asham; after, kefel and asham, fifth absorbed; words of Rabbi Yaakov. Line 28: 'and the Sages', continues on 65b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.display.whats",
+    "sugyot[3].authored.learning.coreMove",
+    "sugyot[3].authored.learning.resolution",
+    "sugyot[3].authored.learning.takeaway.text",
+    "sugyot[3].authored.argumentFlow[0].speaker",
+    "sugyot[3].authored.argumentFlow[0].text",
+    "sugyot[3].authored.argumentFlow[1].speaker",
+    "sugyot[3].authored.argumentFlow[2].speaker",
+    "sugyot[3].authored.argumentFlow[3].speaker",
+    "sugyot[3].authored.argumentFlow[3].text",
+    "sugyot[3].authored.misconceptions[0].misconception",
+    "sugyot[3].authored.misconceptions[0].correction",
+    "sugyot[3].authored.quizSeeds[0].question",
+    "sugyot[3].authored.quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Chanina",
+   "problem": "The two names are exchanged through the topic. Rabbi Chanina only teaches the baraita in support of Rav (line 25); the rulings in it are the words of Rabbi Yaakov. The write-up says Rabbi Yaakov teaches it and that these are Rabbi Chanina's words and view, including in Rashi's explanation.",
+   "fix": "Rabbi Chanina teaches the baraita in support of Rav; the view in it (and Rashi's comment on it) is Rabbi Yaakov's.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "דברי רבי יעקב"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three times at which he may admit",
+   "problem": "The baraita gives only two times: before the witnesses came and after they came. The sentence itself then names only two.",
+   "fix": "There are two times at which he may admit, before the witnesses come and after.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אם עד שלא באו עדים הודה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since one who admits to a fine is liable",
+   "problem": "Rashi says one who admits to a fine is exempt, which is why there is no kefel. The write-up says liable.",
+   "fix": "since one who admits to a fine is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דמודה בקנס פטור"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "one who admits to a fine is obligated",
+   "problem": "The Hebrew says exempt, not obligated.",
+   "fix": "since one who admits to a fine is exempt. \"And if after the witnesses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דמודה בקנס פטור"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English reverses the line (dropped negative)",
+   "quote": "it would be a fifth",
+   "problem": "The line says לאו חומשא, not a fifth; the negative is dropped.",
+   "fix": "the kefel were more than the fifth, it would not be a fifth,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "מחומשא לאו חומשא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "page 43a) it explains the reason: as long as",
+   "problem": "The English of entries 8 and 11 is exchanged: this is the translation of entry 11's Hebrew.",
+   "fix": "its slaughter. \"And in the end it was worth four\" - at the time",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "לה טביחה: ולבסוף שויא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "its slaughter. \"And in the end it was worth four\" - at the time",
+   "problem": "The English of entries 8 and 11 is exchanged: this line reads 'page 43a) it explains the reason, that as long as'.",
+   "fix": "page 43a) it explains the reason: as long as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "מפרש טעמא דכל כמה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "problem": "The answer that Rav spoke about a rise and fall in price is the anonymous Gemara's. Rav Sheshet's words are the objection on lines 8 to 12.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "כי קאמר רב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "problem": "Nothing on the page makes this a Mishnah; it is a baraita introduced by ta shema, and other fields of the topic call it a baraita.",
+   "fix": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ת\"ש שמינה והכחישה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].authored.finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling here; this is an explanation of Rav's statement, and the ruling is added by the write-up.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "ביוקרא וזולא הוא דקאמר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].authored.learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "ש\"מ תרתי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].authored.argumentFlow[4].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 layer labelled loosely",
+   "quote": "Gemara",
+   "problem": "The opening word 'and the Sages' is part of the baraita quoted on lines 24 to 28, not the Gemara's own voice.",
+   "fix": "Baraita",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 459,
+  "rashiLinesChecked": 30,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Bava Metzia 43a citation in Rashi was not checked against that page.",
+  "Exodus verse numbering checked from memory only."
+ ]
+}

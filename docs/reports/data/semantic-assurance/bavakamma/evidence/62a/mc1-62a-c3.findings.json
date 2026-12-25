@@ -1,0 +1,295 @@
+{
+ "reviewId": "mc1-62a-c3",
+ "daf": "62a",
+ "pageReading": "Lines 1-4: the baraita begun on 61b limits its dispute to a fire lit on one's own property that spread; on another's property all agree he pays for all inside. 4-10: Rabbi Yehuda concedes to the Sages that one who lent space for a stack pays only for the stack, and in the four wheat and barley cases (two of wrong grain, two of covering) only for barley. 10-15: Rava: gold dinar described as silver; she pays gold if she damaged it, silver if negligent. 15-21: Rav Mordekhai to Rav Ashi: we know this from the baraita. 21-24: Rav heard something about Rabbi Yehuda and does not know what it is; Shmuel supplies it: for Rabbi Yehuda, who makes one liable for hidden things, the ordinance of the robbery victim applies to a fire. 24-27: Ameimar asks about an informer, only on the view that indirect damage is judged; teiku. 27-33: a chest kicked into a river; Rav Ashi examines it; compared to the mishna of the building; coins yes, a pearl teiku. 33-36: Rav Yeimar asks Rav Ashi about a silver goblet; a wealthy or trusted person swears and takes. 36-39: Rav Adda son of Rav Avya and Rav Ashi: a chamsan gives money, a robber does not; objection from Rav Huna on a forced sale; answer: whether he said 'I want to'. 40: heading of the next Mishnah, printed at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "everyone disagrees that he pays for all that was inside",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "דברי הכל) משלם כל מה"
+   },
+   "problem": "The baraita says all agree that he pays; the text says everyone disagrees. It also contradicts the summary and step 2.",
+   "fix": "everyone agrees that he pays for all that was inside"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In three of them the wrong grain was stacked, and in three of them one grain was covered with the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "להגדיש חטין והגדיש שעורין שעורין והגדיש חטין חטין וחיפן בשעורין שעורין וחיפן בחטים"
+   },
+   "problem": "There are four cases: two where the wrong grain was stacked and two where one grain was covered with the other. Three and three is wrong and does not add up to four.",
+   "fix": "In two of them the wrong grain was stacked, and in two of them one grain was covered with the other"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "ומודה ר' יהודה לחכמים במשאיל מקום לחבירו להגדיש גדיש"
+   },
+   "problem": "The page states no halachic decision. The baraita only says that Rabbi Yehuda concedes to the Sages; 'the halacha follows' is added by the write-up.",
+   "fix": "Leave empty, or name it only as the baraita's ruling: The baraita: one who lends another space to stack grain pays only the value of the stack, even if things were hidden in it."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Does the Mishnah say that Rabbi Yehuda and the Sages disagree about it?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "במה דברים אמורים במדליק בתוך שלו והלכה ודלקה בתוך של חבירו אבל מדליק בתוך של חבירו"
+   },
+   "problem": "These lines are the baraita begun with תנו רבנן on 61b, not the Mishnah. Every other field of the topic calls them a baraita.",
+   "fix": "Does the baraita say that Rabbi Yehuda and the Sages disagree about it?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "heard something about Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר רב שמעית מילתא לר' יהודה"
+   },
+   "problem": "Rav heard something about Rabbi Yehuda, not about Shmuel. Shmuel and Rabbi Yehuda are exchanged throughout the topic. Rashi too says it is the view of Rabbi Yehuda of the Mishnah.",
+   "fix": "heard something about Rabbi Yehuda (and in the step: Rashi explains: it was about the view of Rabbi Yehuda in the Mishnah)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "or Shmuel, ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "לר' יהודה דמחייב על נזקי טמון באש עשו תקנת נגזל באשו"
+   },
+   "problem": "It is Rabbi Yehuda who makes one liable for hidden things in a fire and for whom the ordinance applies to a fire. The text gives that view to Shmuel.",
+   "fix": "For Rabbi Yehuda, ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר שמואל ולא ידע אבא"
+   },
+   "problem": "Shmuel is the one who answers and supplies what Rav had heard, not Rabbi Yehuda. The core tension should read that Shmuel says the ordinance applies, according to Rabbi Yehuda.",
+   "fix": "Shmuel"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר רב שמעית מילתא"
+   },
+   "problem": "The speaker of 'I heard something and I do not know what it is' is Rav. Shmuel speaks only in the reply on line 23. The step's own label says 'Something Rav heard'.",
+   "fix": "Rav"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "לא קשיא הא דאמר רוצה אני הא דלא אמר רוצה אני"
+   },
+   "problem": "Nothing on these lines speaks of a doubt or of treating it stringently. The Gemara only separates two cases of a forced sale.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed Rashi (P7)",
+   "quote": "and therefore I was careful",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "לפיכך לא נזהרתי בהן כל כך"
+   },
+   "problem": "Rashi says 'therefore I was NOT careful with them so much'. The negative is dropped, which reverses the reason.",
+   "fix": "only barley, and therefore I was not careful"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and feeds\" (below, page 117b). \"A chest\" - a box",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "בהן כל כך: מאי הוה ליך גביה"
+   },
+   "problem": "This is the English of Rashi line 26, not of this line.",
+   "fix": "with it so much. \"What business did you have with it,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "with it so much. \"What business did you have with it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "בכספתא. ארגז"
+   },
+   "problem": "This is the English of Rashi line 6, not of this line.",
+   "fix": "and feeds\" (below, page 117b). \"A chest\" - a box"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed Rashi (P7)",
+   "quote": "she did guard it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "לא שמרתו כדרך השומרים"
+   },
+   "problem": "Rashi defines negligence as not guarding it in the way of guardians. The English says that she did guard it.",
+   "fix": "\"She was negligent with it\" - she did not guard it"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-062a-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "brief step 6, a speaker the Hebrew does not name",
+   "quote": "Rav Ashi <b>said to him: If</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-062a-l32",
+    "quote": "אֲמַר לֵיהּ: אִי דְּקָא טָעֵין זוּזֵי"
+   },
+   "problem": "The Hebrew says only 'he said to him'. By the first version on line 29 the one asked is Rav Acha son of Rava; only by the second version is it Rav Ashi. The unbolded gloss decides between them.",
+   "fix": "He <b>said to him: If</b>",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 534,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Facts outside the packet: whether the Shevuot and page 117b references are right, and the letters against a printed Vilna page."
+ ]
+}

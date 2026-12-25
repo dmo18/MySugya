@@ -1,0 +1,304 @@
+{
+ "reviewId": "mc1-18b-c1",
+ "daf": "18b",
+ "pageReading": "Lines 1-13: The amud opens inside Rav Sama's challenge to Ravina about Rabbi Yehuda (1). Rather, Rabbi Elazar's full damage is where there was warning, and the dispute is whether there is warning for pebbles (1-4). Then Rava's question is already a dispute of the Rabbis and Rabbi Elazar (4-7). Answer: Rava asks on the view of the Rabbis who disagree with Sumakhos, but here both hold like Sumakhos; the Rabbis say half because it acted unusually and was not warned, and the dispute is that of Rabbi Tarfon and the Rabbis (7-13).\nLines 13-18: Did Rabbi Tarfon say from its body? Yes, he derives from keren in the public domain, and dayyo applies. But he does not hold dayyo? Only where it would refute the kal vachomer.\nLines 18-25: Rava's question itself, two sides: like keren or a derivative of regel. Proof from hopping that made something fly, read as three times; rejected, one time, and the dispute is Sumakhos and the Rabbis.\nLines 25-30: Dung on dough, Rav Yehuda full, Rabbi Elazar half. Three times? No, one time. It is unusual? The animal was in a tight place. Let them state the halacha like Sumakhos or the Rabbis? Dung was needed, since one might think it is like the body.\nLines 30-34: Rami bar Yechezkel: rooster crowing in a glass vessel, full damage. Rav Yosef from the school of Rav: horse neighing or donkey braying, half. Is it not three times? Cut off; line 34 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "היכא דלא מפריך"
+   },
+   "problem": "Nothing on the amud or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states: if one paid only half the damage, the kal vachomer would add nothing.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "מאי אהני לן"
+   },
+   "problem": "The Gemara says only that he does not hold the rule where the kal vachomer is refuted. The explanation about paying only half is Rashi's.",
+   "fix": "Rashi explains: if one paid only half the damage, the kal vachomer would add nothing."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three opinions disagree about warning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "מר סבר יש העדאה ומר סבר אין העדאה"
+   },
+   "problem": "There are two opinions: one holds there is warning and the other holds there is not.",
+   "fix": "the two opinions disagree about warning"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "לקרן מדמינן ליה או דלמא תולדה"
+   },
+   "problem": "Rava's question has two sides, keren or a derivative of regel. The step text and the quiz answer themselves give only two.",
+   "fix": "two sides"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "It accepts this: it was one time",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "לא בחד זימנא"
+   },
+   "problem": "The Gemara rejects the suggestion of three times with the word לא. The topic's own step 3 is a rejection.",
+   "fix": "It rejects this: it was one time"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ובתר גופיה גרירין"
+   },
+   "problem": "The lines explain why the dispute was stated about dung and state no halacha. The dispute of Rav Yehuda and Rabbi Elazar is left undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef's question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "בעי רבא יש העדאה"
+   },
+   "problem": "The question whether there is warning for pebbles is Rava's, not Rav Yosef's.",
+   "fix": "Rava's question"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava said that the school of Rav say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ואמר רב יוסף אמרי בי רב"
+   },
+   "problem": "Rav Yosef, not Rava, reports the teaching of the school of Rav.",
+   "fix": "Rav Yosef said that the school of Rav say"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava, quoting the school of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ואמר רב יוסף אמרי בי רב"
+   },
+   "problem": "The speaker of the horse and donkey teaching is Rav Yosef.",
+   "fix": "Rav Yosef, quoting the school of Rav"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef, quoting the school of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דתני רמי בר יחזקאל תרנגול"
+   },
+   "problem": "The rooster teaching is taught by Rami bar Yechezkel. Rav Yosef and the school of Rav come only with the horse and donkey.",
+   "fix": "Rami bar Yechezkel"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (negation dropped)",
+   "quote": "for according to the Rabbis it is clear to him to set this up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "דאילו לרבנן לא פסיקא ליה"
+   },
+   "problem": "Rashi says it is NOT clear to Rava on the view of the Rabbis; that is why he preferred to set both up like Sumakhos.",
+   "fix": "for according to the Rabbis it is not clear to him to set this up"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (negation dropped)",
+   "quote": "we are dealing with [dung] that is for its benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ובשלא להנאתה עסקינן"
+   },
+   "problem": "The Hebrew says not for its benefit. The next clause (if it is for its benefit it is a derivative of shen) also requires the negative.",
+   "fix": "we are dealing with [dung] that is not for its benefit"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "And these words seem right, for we ask: let Rav Yehuda say that the halacha is like Sumakhos",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "אמר נזק שלם בצרורות גבי כלב שנטל חררה"
+   },
+   "problem": "The English translates Rashi line 63, not this line.",
+   "fix": "he said full damage for pebbles, about a dog that took a cake, and here he teaches half the damage: we must say that the one above is set up as we set it up at first, where it acted in an unusual way with the coal,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 (English of another line)",
+   "quote": "he said full damage for pebbles, about a dog that took a cake",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "ונראין הדברים דהא פרכינן ולימא רב יהודה"
+   },
+   "problem": "The English translates Rashi line 60, not this line.",
+   "fix": "find it difficult, Rabbi Elazar against Rabbi Elazar. And these words seem right, for we ask: let Rav Yehuda say that the halacha is like Sumakhos, and Rabbi Elazar that the halacha is like the Rabbis. And if they are tannaim, how do we ask"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-018b-l11].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, added gloss loose against Rashi",
+   "quote": "in the case of pebbles the animal <b>acted atypically",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-018b-l11",
+    "quote": "דְּשַׁנִּי\nוְלָא אִיַּיעַד"
+   },
+   "problem": "The added words read as if pebbles in general are atypical and as if the Rabbis here hold half the damage for pebbles as such. The segment before says they hold like Sumakhos, and Rashi 46 and 47 limit this to an unusual act such as the dog throwing the coal, not pebbles in their usual way.",
+   "fix": "in this case the animal acted atypically and was not forewarned",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 600,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Content cited from outside the packet (the Mishnah on 24b, Rashi's reference to 3a, Rav Ashi's later question beyond the 19a lines shown)"
+ ]
+}

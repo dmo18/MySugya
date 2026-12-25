@@ -1,0 +1,202 @@
+{
+ "reviewId": "mc1-32b-c2",
+ "daf": "32b",
+ "pageReading": "L1-3: end of Rabbi Chanina's saying (begun 32a) 'come let us greet the bride, the queen', a variant naming Shabbat, and Rabbi Yannai wrapping, standing and saying 'come, bride'. L4-5: Mishnah, one who chops in one domain and damages in another is liable. L6-14: Gemara shows all three cases are needed. L15-17: baraita, visitor to a carpenter's shop killed by a chip, exempt without permission, liable with it. L17-26: Rabbi Yosei bar Chanina, liable for four things, exempt from exile; not like a forest; Rava objects a fortiori and explains exile does not suffice as it is close to intentional. L26-31: Rava objects from the added lash; Rav Shimi: miscount; Rava: the second judge counts; Rav Shimi: the judge erred. L31-39: objection from a thrown stone; Rav Shmuel bar Yitzchak: demolishing his wall; at night; by day into a dump; Rav Pappa: dump used by night, not by day, someone may sit there. L39-43: Rav Pappa in Rava's name applies Rabbi Yosei's words to the first clause; then the last clause carries exile. L43-47: objection from the smith baraita; apprentice urged to leave, master thought he left; open objection that another person too.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "\"Many people are found\" - at the place of the damage",
+   "problem": "The lemma is 'where many people are not found'; the English drops the 'not' and reverses it.",
+   "fix": "looked carefully. \"Many people are not found\" - at the place of the damage. \"Exempt\" - from exile. \"Liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "דלא שכיחי רבים. במקום הנזק"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"A smith's apprentice\" - a student of that",
+   "problem": "The English of Rashi lines 8 and 30 is exchanged: line 8 is about embarrassment needing intent and the first clause, line 30 about the smith's apprentice.",
+   "fix": "rashi 8: for embarrassment unless he intends [it]. And in the first clause, where it was without. rashi 30: \"A smith's apprentice\" - a student of that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "על הבושת עד שיתכוין ורישא דשלא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "liable from exile",
+   "problem": "Rashi says exempt from exile; the English says liable.",
+   "fix": "\"The one who teaches it about the last clause\" - exempt from exile,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "אסיפא. פטור מגלות"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shmuel bar Yitzchak",
+   "problem": "Rav Shmuel bar Yitzchak said only that he is demolishing his wall; the later answer 'by day into a garbage dump' is the Gemara's, with no name.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "בסותר את כותלו ביום לאשפה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yosei, in the name of Rava",
+   "problem": "The names are exchanged through the topic: it is Rav Pappa, in the name of Rava, who teaches Rabbi Yosei bar Chanina's words. 'Rav Pappa bar Chanina' is nobody on the page.",
+   "fix": "Rav Pappa, in the name of Rava, teaches Rabbi Yosei bar Chanina's words; 'In Rav Pappa's version'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "רב פפא משמיה דרבא מתני לה ארישא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The amud ends on an open objection; no ruling is stated, and a question is presented as the halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "אי הכי אחר נמי"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Neither the Gemara nor Rashi on this page mentions the Rambam or any ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דלא סגי ליה בגלות"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A forest that three people each enter as their own domain",
+   "problem": "The forest case has two people, this one and that one, not three.",
+   "fix": "A forest that two people each enter as their own domain, beside a carpenter's shop that a visitor enters as another person's domain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "זה לרשותו נכנס וזה לרשותו נכנס"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the carpenter should have looked carefully.",
+   "problem": "The Gemara here says only that it is unintentional close to intentional; 'he should have looked carefully' is Rashi.",
+   "fix": "Rashi explains that the carpenter should have looked carefully.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "קרוב למזיד. דאיבעי ליה לעיוני"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 32,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Verse and tractate references in the shown English (Deuteronomy 19:5, Tosefta, Makkot) were checked only from memory, not against a source."
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-108a-c1",
+ "daf": "108a",
+ "pageReading": "Lines 1 to 6: end of Rami bar Chama's question from 107b. One claimed theft and swore, then claimed loss and swore; witnesses came about the first and he admitted the last. Either the money that makes him liable to double payment exempts him from the fifth, and he is liable to double for this money, or the oath that makes him liable to double exempts, and the last oath does not, so it should bring the fifth. Lines 6 to 18: Rava proves from the man of the marketplace, whom witnesses and not the oath make liable to double, that after witnesses an admission brings no fifth; so it is the money that exempts. The Gemara agrees. Lines 18 to 25: Ravina asks about a fifth and a double payment on two men who were given one ox: is the Torah particular about one man or about one sum of money? Teiku. Lines 25 to 33: Rav Pappa asks about two fifths or two double payments on one man: two kinds, or two payments? Answered from Rava on the verse of fifths: many fifths for one principal; learn from it. Rashi extends this to two double payments. Lines 33 to 36: an unpaid guardian swore and then paid, and the thief was identified. Abaye: double goes to the owner, since he was troubled with an oath. Rava: to the guardian, since he paid. Lines 36 to 42: they differ about the inference from a Mishnah: paid and did not want to swear, the guardian receives; swore and did not want to pay, the owner receives. Lines 42 to 44: Abaye infers from the first clause, Rava from the latter; Abaye's inference opens (the reason is that he did not want to swear) and is cut off, with the catchword at line 44.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the Gemara's response",
+   "quote": "Rava; the Gemara disagrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "שמע מינה ממון המחייבו כפל פוטרתו מן החומש ש\"מ"
+   },
+   "problem": "The closing ש\"מ affirms Rava's proof. The label says the Gemara disagrees, and it contradicts the step's own text.",
+   "fix": "Rava; the Gemara agrees"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three claims and three oaths about the same money.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אקמייתא והודה אבתרייתא"
+   },
+   "problem": "There are two claims and two oaths: the first (stolen) and the last (lost), as the end of 107b sets out and as line 1 presupposes.",
+   "fix": "There are two claims and two oaths about the same money."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "והכא נמי חד ממונא הוא תיקו"
+   },
+   "problem": "The page ends with teiku. No ruling by the Rambam is on the page, and the sentence presents an open question as decided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer: a verse called a Mishnah",
+   "quote": "Rava's teaching on the Mishnah \"and his fifths he shall add to it\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "וחמישיתו יוסיף עליו התורה ריבתה חמישיות הרבה"
+   },
+   "problem": "The quoted words are a verse (Leviticus 5:24), and Rava says that the Torah included many fifths. They are not a Mishnah; the topic's own ahaMoment says verse.",
+   "fix": "Rava's teaching on the verse \"and his fifths he shall add to it\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "התורה ריבתה חמישיות הרבה לקרן אחת שמע מינה"
+   },
+   "problem": "The lines give Rava's derivation from a verse and the Gemara's acceptance of the proof. They do not say that the halacha follows it; that is a ruling statement added by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].label",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava said: to the owner of the deposit. Abaye said: to the one who had the deposit with him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אביי אמר לבעל הפקדון רבא אמר למי שהפקדון אצלו"
+   },
+   "problem": "Abaye and Rava are exchanged through the whole topic. Abaye gives the double payment to the owner, because of the trouble of the oath, and infers from the first clause; Rava gives it to the guardian, because he paid, and infers from the latter clause (lines 34 to 36 and 42). The inference cut off at the foot is Abaye's. The page summary and the shown English have it right.",
+   "fix": "Exchange the two names in every listed field: Abaye for the owner and the first clause, Rava for the guardian and the latter clause."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Gemara, explaining Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "דמתניתין דתנן המפקיד אצל חבירו"
+   },
+   "problem": "This step is the wording of the Mishnah's first clause, introduced by דתנן. It is not the Gemara explaining Abaye; the next step, the latter clause, is rightly labelled Mishnah.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 the English is of another line",
+   "quote": "of judges, as long as he denies money. \"He said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אודי והך שבועה לא חייבתיה כפילא"
+   },
+   "problem": "The English belongs to Rashi line 16. This line says that he admitted, and that this oath did not make him liable to double payment.",
+   "fix": "he admitted, and this oath did not make him liable to double payment,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 the English is of another line",
+   "quote": "he admitted, and this oath did not make him liable to double payment,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "דיינין ובלבד שיכפור ממון"
+   },
+   "problem": "The English belongs to Rashi line 7. This line ends the comment about an oath of judges, provided that he denies money, and opens the next lemma.",
+   "fix": "of judges, as long as he denies money. \"He said"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "even without an oath he is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "בלאו שבועה נמי מיחייב"
+   },
+   "problem": "מיחייב means that he is liable. Rashi says that double payment is owed even without an oath; the English says the opposite.",
+   "fix": "even without an oath he is also liable. \"Two fifths"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "the owner does transfer to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לא מקנו ליה בעלים"
+   },
+   "problem": "The Hebrew has לא: although he then paid, the owner does not transfer the double payment to the guardian. The English drops the negative and reverses the reason for Abaye's view.",
+   "fix": "he then paid, the owner does not transfer to"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 461,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The folio references in the shown English to the Mishnah in Shevuot 49b and Bava Metzia 33b, and Rashi's reference to 106a: the cited pages are not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

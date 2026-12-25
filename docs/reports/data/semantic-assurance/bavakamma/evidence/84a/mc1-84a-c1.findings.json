@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-84a-c1",
+ "daf": "84a",
+ "pageReading": "Lines 1-6: end of the reply begun on 83b: small and large killers show that the law looks at the life taken; so too sight for sight. Lines 6-9: baraita, R. Shimon ben Yochai: money, since a blind person who blinded cannot be paid in kind and the law must be equal. Lines 10-12: objection: perhaps where impossible he is exempt, as with a tereifah who killed. Lines 13-17: school of R. Yishmael, 'so shall it be given'; challenge and answer from an extra verse. Lines 17-21: school of R. Chiyya, 'a hand for a hand' (Rashi: conspiring witness); same challenge and answer. Lines 22-27: Abaye from the school of Chizkiyah, not a life and an eye for an eye; objection: estimate him, as in the mishna of lashes. Lines 27-31: Rav Zevid in the name of Rabbah, pain where there is damage; objection: delicate and not delicate. Lines 31-35: Rav Pappa in the name of Rava, healing; objection: quick and slow healing. Lines 35-39: Rav Ashi, tachat from the ox; challenge from 'a life for a life'; damages from damages against person from person; finally 'for he afflicted her'. Lines 39-41: baraita, R. Eliezer 'actual'; Rabbah, Abaye's objection, Rav Ashi: the estimate is on the one who injured. Lines 41-45: donkey case before Rav Pappa bar Shmuel, with Rava, Abaye and the father. Lines 45-46: ox case before Rava; estimate in case he seizes. Lines 47-49: Rava's list (Rashi: 'nizkei shor be'adam' is damage to an ox by a person); question about the difference, left open in mid sentence, then the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "או ליטול אבר ממש או לפטור לגמרי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling. Rashi only explains why exempting him is still an equal law.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Gemara suggests that the law is carried out where it is possible",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דלמא היכא דאפשר אפשר"
+   },
+   "problem": "The Gemara offers this only as a 'perhaps' that deflects a proof. No ruling is stated on these lines, and the topic's own resolution says only that an objection was raised.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is obligated because the testimony against him is testimony that you cannot refute",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "איהו נמי פטור"
+   },
+   "problem": "Rashi says the tereifah who killed is exempt, because the testimony against him cannot be refuted. The text says obligated, the opposite, and defeats the step's own argument.",
+   "fix": "he is exempt because the testimony against him is testimony that you cannot refute as conspiring testimony"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "דבי רבי ישמעאל תנא אמר קרא"
+   },
+   "problem": "The derivation from 'so shall it be given to him' is taught by the school of Rabbi Yishmael, not by the Gemara.",
+   "fix": "The school of Rabbi Yishmael"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "אביי אומר אתיא מדתני דבי חזקיה"
+   },
+   "problem": "The derivation from the school of Chizkiyah's teaching (an eye, and not an eye and a life) is Abaye's, not Rav Zevid's. The names are exchanged through the topic, against the page summary, the shown English and the step's Hebrew.",
+   "fix": "Name Abaye as the one who learns from the school of Chizkiyah. Misconception: 'Abaye's derivation is from the payment for pain.' Correction: 'Abaye learns from \"an eye for an eye\" and not an eye and a life for an eye. The derivation from pain is Rav Zevid's, in the name of Rabbah.'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "רב זביד משמיה דרבה אמר אמר קרא"
+   },
+   "problem": "The derivation from 'a wound for a wound' (pain) is said by Rav Zevid in the name of Rabbah, not by Abaye. The step's own source note says Rav Zevid.",
+   "fix": "Rav Zevid, in the name of Rabbah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "נפקא מינה למתבי ליה היאך דביני ביני"
+   },
+   "problem": "The difference is between two people, the injured one and the one who caused the injury (one delicate, one not). No third person is involved.",
+   "fix": "the two people"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Why does the Mishnah \"for he afflicted her\" answer both sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "מתחת אשר ענה יליף ליה אדם מאדם"
+   },
+   "problem": "'For he afflicted her' is a verse (Deuteronomy 22:29, as the topic's own background item says), not a Mishnah.",
+   "fix": "Why does the verse \"for he afflicted her\" answer both sides of the argument about the comparison?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "he too is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "איהו נמי פטור"
+   },
+   "problem": "Rashi says that he too is exempt. The English says the opposite.",
+   "fix": "he too is exempt. And so we say in [the chapter] \"These are"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he makes a treasured property for them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "של מזיק שיימינן כמה הוא שוה לימכר"
+   },
+   "problem": "This line says that we estimate the one who caused the injury, how much he is worth to be sold. The English shown is that of line 32, about minors.",
+   "fix": "of the one who caused the injury is what we estimate: how much he is worth to be sold"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of the one who caused the injury is what we estimate: how much he is worth to be sold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "קטנים יעשה להם סגולה"
+   },
+   "problem": "This line cites 87b: for minors he makes a treasured property for them. The English shown is that of line 22, about estimating the one who caused the injury.",
+   "fix": "(87b): [if they are] minors, he makes a treasured property for them."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "it is collected in Babylonia",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אין גובין אותו בבבל"
+   },
+   "problem": "Rashi, quoting the Gemara, says it is not collected in Babylonia. The English drops the 'not'.",
+   "fix": "it is not collected in Babylonia, and the reason is explained"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 642,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Verse and tractate references in the shown English and Rashi were checked from memory only, since no outside source may be opened.",
+  "The Hebrew letters were not checked against a printed Vilna page."
+ ]
+}

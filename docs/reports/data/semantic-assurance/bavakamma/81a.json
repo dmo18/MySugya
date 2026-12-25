@@ -1,0 +1,186 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "81a",
+ "candidateFingerprint": "05f6fbf54c12f6c4c96844312006139f8cabdcb83d675bf2a20090505f78db77",
+ "layerFingerprints": {
+  "writeup": "70fa26ca5e510b5702d2a52adacae751bb4fb1f3f9165057907885f1f653a7ef",
+  "rashiEn": "563aeafe983cb49339f0559cc77c8d2dde95a361d4578d5bbdfa1e1fe2d96a6c",
+  "rashiLink": "395eb8b954574e2880e6f65b10d3c5b2170d2855d221cc01d7465d8a886da06a",
+  "segmentEn": "09abcd6de1a4cae7acc7da680f01880d27095a25d4c36ffc2e51825c0bc78d17",
+  "layout": "2e20f3bbe6055edd8569b609cf45e25bffe38b62a92b60b67f73e460dd1abb23",
+  "rashiHe": "0acf3527da7cf0a944270eae7de602008814f2b3925e71bc220f12f59ad6adf4"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-81a-c1",
+   "contextId": "aa1a9957ab9ead60c",
+   "role": "discovery",
+   "candidateFingerprint": "790491f40fbb446bb333e12abbcc0e25d90941f4f0a99079eaebc2d9885df47b",
+   "reviewerModel": "opus",
+   "agentId": "aa1a9957ab9ead60c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "f20cd87127c92d8f4d2e9b1100b66d0ebdb49f40b34eb88c494df90e27780093",
+    "handback": "974dbd2fe57b19f4a96b0267c356de97e54cbba122d579ef62aec155d8bf17f8",
+    "key": "3c0c334c4b1c0a9cadcafa874782846ded88452ad5a2f91f3228a6533700cef3"
+   }
+  },
+  {
+   "reviewId": "mc1-81a-c2",
+   "contextId": "a562a763d97efd6bd",
+   "role": "discovery",
+   "candidateFingerprint": "790491f40fbb446bb333e12abbcc0e25d90941f4f0a99079eaebc2d9885df47b",
+   "reviewerModel": "sonnet",
+   "agentId": "a562a763d97efd6bd",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "7448ba0792ee80197d26ea3540de847f8054a32d225e613cca097f00f8de32d0",
+    "handback": "d80d616a6ab82f34e6b12cc3ebce2c855b1dd97ae14aa1ead7482abcfe43e005",
+    "key": "29a984d3626e15b54854a3188e3ad6472aa508fe9d4dbdbe63fb43618256a59f"
+   }
+  },
+  {
+   "reviewId": "mc1-81a-l1",
+   "contextId": "a9f177b82a66a3112",
+   "role": "ledger",
+   "candidateFingerprint": "790491f40fbb446bb333e12abbcc0e25d90941f4f0a99079eaebc2d9885df47b",
+   "reviewerModel": "opus",
+   "agentId": "a9f177b82a66a3112",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "7f8e930b12546d7f70494370d280400a6d15b3844360fecd4adbc8bbc99bbe37",
+    "handback": "fb091e22ebe1127cb6340992cf9e8a55b54b548f242a7937b7e0ec1cd6e07185"
+   },
+   "ledgerEntries": 304,
+   "ledgerClaims": 462
+  },
+  {
+   "reviewId": "mc1-81a-c3",
+   "contextId": "ad82c1d7f3421f470",
+   "role": "confirmation",
+   "candidateFingerprint": "05f6fbf54c12f6c4c96844312006139f8cabdcb83d675bf2a20090505f78db77",
+   "reviewerModel": "opus",
+   "agentId": "ad82c1d7f3421f470",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "97b1fa857164e2341add7926f7985cfd5bd478dd39e6a001ffd7b959d8cc3b3a",
+    "handback": "80ea1bc47a95557d78ae89c50de8b7a1adf5cc43ad05e996cb9bb93cba8eaf26",
+    "key": "c20f51cd541295567c01e2a44896bbc9f4c057d2c1cdffa0c4431511559b988e"
+   }
+  },
+  {
+   "reviewId": "mc1-81a-c4",
+   "contextId": "a4a87d09bac8ba598",
+   "role": "confirmation",
+   "candidateFingerprint": "05f6fbf54c12f6c4c96844312006139f8cabdcb83d675bf2a20090505f78db77",
+   "reviewerModel": "sonnet",
+   "agentId": "a4a87d09bac8ba598",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "4d41c81ab578b85e45a00262c11a958aa57356a21ec65cf77fe98d1c7c23842a",
+    "handback": "f3d88877814494e511eaee64bebad1f0af3335ebb9c173122df819a3201478f4",
+    "key": "b34bbec58f2c7326e10b6843c218db48648d6446e25cbb36eec75aac399766d1"
+   }
+  },
+  {
+   "reviewId": "mc1-81a-l2",
+   "contextId": "a12da493d20b5cd6a",
+   "role": "ledger",
+   "candidateFingerprint": "05f6fbf54c12f6c4c96844312006139f8cabdcb83d675bf2a20090505f78db77",
+   "reviewerModel": "opus",
+   "agentId": "a12da493d20b5cd6a",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "0863bcec205ead90d47ab89c74daa8b1b71307bc339f6a594fd5e02072a83196",
+    "handback": "2d235a57e16120db7e2ddfabaf76f967f883ea5c46233ce215267b7a137f719a"
+   },
+   "ledgerEntries": 304,
+   "ledgerClaims": 487,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "82d8f52723edcf8795a28f34cb90630e08d68b04b7ccfbf3d0c3509eafd1fffa",
+ "independentRulingsSha256": "cf2610e512a84337c0b4be4f69af02014ffe14f63db0c97ce463744112954165",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerFlaggedFindings": [
+  "mc1-81a-c2 F13",
+  "mc1-81a-c3 F14"
+ ],
+ "ownerLayerFlags": [
+  "mc1-81a-c2 F13: segments[bavakamma-081a-l15].en: The Hebrew gives no purpose for the wood; Rashi on the Mishnah line (entry 2) attaches animal fodder to the grasses, and entry 50 speaks of dry thorns for fire. (corrected in the next version of the page)",
+  "mc1-81a-c3 F14: segments[bavakamma-081a-l20].en: The gloss gives a general exemption for species that harm each other. Rashi (entries 51 and 52) gives a narrower reason: the owner will have to remove the grasses in any case, since they harm the fenugreek. (left as Sefaria has it: the ruling is right, only the added reason is wider than Rashi's; not checked outside)"
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with a scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Version 2 corrects the shown Sefaria English after an outside check by two blind checkers."
+ ]
+}

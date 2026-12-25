@@ -1,0 +1,115 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "119b",
+ "candidateFingerprint": "bc325b4a6908a147935d46bb34a290d5ec2256644819b0cc1d9a750428903ca5",
+ "layerFingerprints": {
+  "writeup": "876aa2ae91c02dd99c1a79a01004f775512e5939ec4708c3921ff8e9a4002133",
+  "rashiEn": "4a1ac125286a0bce63f0095c59b73f1917a51ed2297bd09964f75a2b7d9051fb",
+  "rashiLink": "9067c8ec334f99763fa20964d6874d3db2427980fa53beff6c6549de9e56d336",
+  "segmentEn": "cadfcf366b655cb4ad72384a822f9be7a0ee82815d8f5a2883cc7f5dd08e5845",
+  "layout": "b8153006ced3244dc2f21ccc0aa0f7a9b4f52e1c77c61a71d2db4008f47b993d",
+  "rashiHe": "07915ce313bd30fab7e34ab8c8a22da1144e8ed893fff59a8e9f0514239e1c3d"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-119b-c1",
+   "contextId": "a1edfb37eaaa46af4",
+   "role": "confirmation",
+   "candidateFingerprint": "bc325b4a6908a147935d46bb34a290d5ec2256644819b0cc1d9a750428903ca5",
+   "reviewerModel": "opus",
+   "agentId": "a1edfb37eaaa46af4",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "9eaea0276ceed2f9f6916a5626f5164575069aa6e337cbbb5c502b8ef517099a",
+    "handback": "cfeb1040f04847415469692d057b8b119d0dc61b99c97d8269bd4df6a8feb1f6",
+    "key": "ae9c779fa1aff4d3576a062232db3e4dee6f98acd6fcb81a65b38a49ffb08bd4"
+   }
+  },
+  {
+   "reviewId": "mc1-119b-c2",
+   "contextId": "a411310ec82a317d0",
+   "role": "confirmation",
+   "candidateFingerprint": "bc325b4a6908a147935d46bb34a290d5ec2256644819b0cc1d9a750428903ca5",
+   "reviewerModel": "sonnet",
+   "agentId": "a411310ec82a317d0",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "fe38fb7fc6fa32917acefa584e650a6942c8623bdf308ae797e7b1e83dc11fa8",
+    "handback": "3596bd6dec6b6b4a2396a0ae8c01d4ed90569968855fb18017e22eafcd46bf03",
+    "key": "4e51c6fd7e94420d8bdb78d812382580cd16e7912e4a6aef6872db73f31a6632"
+   }
+  },
+  {
+   "reviewId": "mc1-119b-l2",
+   "contextId": "ab70f592946312310",
+   "role": "ledger",
+   "candidateFingerprint": "bc325b4a6908a147935d46bb34a290d5ec2256644819b0cc1d9a750428903ca5",
+   "reviewerModel": "sonnet",
+   "agentId": "ab70f592946312310",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "2123384af3a40b73cc1b11200f72decf1b384d118801f780aa6b9ffa1ff14de6",
+    "handback": "483d97d16294c1fb466d53ef1088363d4c872746f14accda41e04fd2bfc8eef1"
+   },
+   "ledgerEntries": 329,
+   "ledgerClaims": 613,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "b0886a276fdcbee5282e5db8bfc469a0a9fe8e6428930ce347a0f7677697d7fd",
+ "independentRulingsSha256": "965699106ac34b70c6a16fcef02c313d24db2432d5ea72044d9edb1c0cbe2e14",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 3
+ },
+ "ownerFlaggedFindings": [
+  "mc1-119b-c1 F15"
+ ],
+ "ownerLayerFlags": [
+  "mc1-119b-c1 F15: segments[bavakamma-119b-l46].en: The Hebrew gives no reason. Rashi explains chaziz as the young stalks of wheat and barley, which are ordinary sown crops, so \"grow on their own and no one tends to them\" does not fit it. (still shown)"
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person, and not with a second scan.",
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Before any blind review a first claim check (l1) covered an earlier text that no reviewer read; its defects were corrected, so it is not part of this record.",
+  "Minor (S3) findings that stay on the page are logged in the rulings of the lead and of the independent adjudicator."
+ ]
+}

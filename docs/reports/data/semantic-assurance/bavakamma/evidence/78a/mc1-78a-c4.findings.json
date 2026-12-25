@@ -1,0 +1,216 @@
+{
+ "reviewId": "mc1-78a-c4",
+ "daf": "78a",
+ "pageReading": "78a, lines 1-9: continuing an objection from 77b (והא), the Gemara asks that since 'shor o kesev' is also written about offerings, from which kilayim cannot be produced, kilayim should be included (1-2). Answer: since the latter clause excludes, the first also excludes (3). Counter: since the first includes, the latter also includes (3-4). Rejected: two exclusions are needed (kilayim, and also nidmeh), but two inclusions would not be (4-9).\nLines 9-16: for which law did Rava say seh always excludes kilayim (9-11)? Not offerings (written explicitly, 11-12), not animal tithe (tachat-tachat from offerings, 12-13), not firstborn (haavara from tithe, 13-14; or since even nidmeh is excluded by 'bechor shor', 14-16).\nLines 16-27: rather for peter chamor, Mishnah: not redeemed with calf, wild animal, slaughtered, tereifa, kilayim, koy (16-19). According to R. Elazar who permits kilayim (19-21), Rava's rule is for a non-kosher animal born of a kosher one conceived from a non-kosher one, unlike R. Yehoshua who derives it from seh kesavim veseh izim (21-26). Can that happen? Yes, as we hold ... (26); catchword 27.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[1].item",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three exclusions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "תרי מיעוטי"
+   },
+   "problem": "The Hebrew speaks of two exclusions and two inclusions (תרי), and the offerings words are two (כשב or עז, shor or kesev). The topic says three throughout: three animals, these three, three exclusions, three inclusions.",
+   "fix": "Two exclusions, two inclusions; 'two animals' in whats and 'from these two' in step 2."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "all the more so it was needed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כל שכן דלא איצטריך"
+   },
+   "problem": "Rashi says it was all the more so NOT needed.",
+   "fix": "nidmeh, all the more so it was not needed, for since kilayim is included from the first part, all"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "a kosher one, nor a kosher one from a non-kosher one.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "משני מיני בהמות"
+   },
+   "problem": "This line reads 'Kilayim: from two kinds of domestic animals. Koy'; the English shown belongs to entry 35.",
+   "fix": "\"Kilayim\" - from two kinds of domestic animals. \"Koy\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "from two kinds of domestic animals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "ולא טהורה מן הטמאה"
+   },
+   "problem": "This line reads 'the kosher one, nor a kosher one from a non-kosher one'; the English shown belongs to entry 23.",
+   "fix": "a kosher one, nor a kosher one from a non-kosher one."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "which is permitted to eat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "דאסור באכילה"
+   },
+   "problem": "Rashi says the offspring is forbidden to eat.",
+   "fix": "which is forbidden to eat, for it is written, \"This is the animal"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "כלאים מבעיא"
+   },
+   "problem": "Nothing on the page says anything about later practice; the Gemara here rejects a suggestion and goes on.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "איתמר דרבא לענין"
+   },
+   "problem": "The page and Rashi say nothing about the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "According to the baraita's ruling against kilayim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "חמור כדתנן אין"
+   },
+   "problem": "The ruling is quoted with כדתנן, a Mishnah, not a baraita.",
+   "fix": "According to the Mishnah's ruling against kilayim"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "לך ר\"א כי איתמר"
+   },
+   "problem": "The answer 'Rabbi Elazar can say to you' is the Gemara's, not a Mishnah's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ודלא כרבי"
+   },
+   "problem": "The lines state no halachic ruling; the field turns an analytical conclusion into halacha.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Cited tractate page references (Bekhorot 7a, 12a) beyond what the packet shows"
+ ]
+}

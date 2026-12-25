@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-30b-c2",
+ "daf": "30b",
+ "pageReading": "L1: end of Rav Ashi's answer (from 30a): the Mishnah teaches straw and stubble because they are slippery. L1-3: on 'whoever comes first acquires', Rav: the things and their gain; Zeiri: the gain only. L4-5: they differ whether the things were penalized because of the gain. L6-7: objection from the Mishnah's dung clause, which lacks 'whoever comes first'. L8: taught in the first clause, same for the last. L8-10: a teaching says forbidden as robbery; answered: applies to the whole Mishnah, about the one who already acquired. L10-15: not so, the teaching permits straw and forbids dung. L15-18: Rav Nachman b. Yitzchak: penalized the thing only where there is gain. L18-20: is the penalty immediate or with the gain; L20 proof from dung; L20-23 rejected as that predates Rav Nachman's answer. L23-27: compare to a document with interest, R. Meir vs Sages; is Rav like R. Meir and Zeiri like the Sages. L27-32: each says his view fits the other. L32-38: compare to tanna kamma vs Rabban Shimon b. Gamliel; contradiction resolved by gain vs things; for Zeiri a tannaitic dispute. L38-41: for Rav they differ on 'halacha but not taught' (Rav Huna in Rav's name vs Rav Adda b. Ahava). L41: objection from their declaring things ownerless, cut off. L42: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "thought that even though it will not gain in value in the end,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "וכי קאמר רבי יהודה בזבל קאמר"
+   },
+   "problem": "The English belongs to Rashi line 16. Line 2 says that when Rabbi Yehuda speaks, he speaks about fertilizer, which is not so likely to make people slip.",
+   "fix": "on them. And when Rabbi Yehuda speaks, he speaks about fertilizer: that a person takes out his fertilizer, which is not so likely"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "And when Rabbi Yehuda speaks, he speaks about fertilizer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "סבירא לן דאע\"ג דאין סופו להשביח"
+   },
+   "problem": "The English belongs to Rashi line 2. Line 16 is about what was thought: even though the thing will not gain in value in the end.",
+   "fix": "thought that even though it will not gain in value in the end,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "this \"permitted because of robbery\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "האי אסורין משום גזל"
+   },
+   "problem": "Rashi says \"forbidden\" (אסורין); the English says \"permitted\".",
+   "fix": "this \"forbidden because of robbery\""
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "but we do teach so.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "ואין מורין כן"
+   },
+   "problem": "The Hebrew says we do not teach so; the English says the opposite.",
+   "fix": "but we do not teach so."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separates the three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דבר שיש בו שבח קנסו"
+   },
+   "problem": "The distinction and the quoted teaching have two cases (straw and stubble, and dung), and the robbery phrase is explained here in two ways, not three.",
+   "fix": "separates the two cases; explained in two ways here; The two cases are taught differently"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's case of dung",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "תנן ההופך את הגלל"
+   },
+   "problem": "The case of dung quoted here with תנן is the Mishnah's clause, not a baraita; the same topic calls it the Mishnah's case.",
+   "fix": "The Mishnah's case of dung"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דבר שאין בו שבח לא"
+   },
+   "problem": "Nothing on the amud or in its Rashi speaks of doubt or a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "רב אדא בר אהבה אפקר"
+   },
+   "problem": "Nothing on the amud or in its Rashi speaks of doubt or a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רב סבר קנסו גופן משום"
+   },
+   "problem": "The topic's lines state no ruling; the dispute of Rav and Zeiri is left undecided, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of argument",
+   "quote": "It accepts the proof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ותסברא כי איירינן גלל"
+   },
+   "problem": "The Gemara rejects the proof with ותסברא; it does not accept it.",
+   "fix": "It rejects the proof"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna in the name of Rav; Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "הא גופא קשיא אמרת"
+   },
+   "problem": "The difficulty within the baraita is raised by the anonymous Gemara; Rav Huna and Rav Adda bar Ahava appear only later, at line 40.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-030b-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "P19 layer of a תנן quotation",
+   "quote": "as we learned</b> in a <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-030b-l10",
+    "quote": "דִּתְנַן: הַמּוֹצִיא תִּבְנוֹ"
+   },
+   "problem": "The shown English calls a quotation opened with דתנן a baraita. It contains robbery clauses, so the gloss may well be right, but this line needs the outside check P19 asks for.",
+   "fix": "Keep if an outside check finds it is not the Mishnah; otherwise say mishna.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 160,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Exodus 22 verse text was checked from memory only, not opened.",
+  "Whether the teaching at lines 11-15 appears in the Mishnah or a Tosefta could not be checked from the packet."
+ ]
+}

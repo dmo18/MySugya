@@ -1,0 +1,241 @@
+{
+ "reviewId": "mc1-113b-c1",
+ "daf": "113b",
+ "pageReading": "Lines 1-2: the end of the teaching begun on the previous amud: one should not pull the slave away so that he leaves, and not stretch the sum, but reckon exactly with the buyer. 2-3: Rav Yosef separates a non-Jew from a ger toshav. 4-8: Abaye objects that both are written side by side: to a ger is a ger toshav, the family of a ger is the non-Jew, or to the offshoot is one sold to idol worship. 9-10: Rava: robbery here, canceling his loan there. 10-12: Abaye: a Hebrew slave is a case of canceling a loan; the reply is that Rava holds that the slave's body is owned. 12-14: Rav Beivai bar Giddel in the name of Rabbi Shimon Chasida: robbing a non-Jew is forbidden, his lost item permitted. 14-18: Rav Huna's verse for robbery. 18-21: Rav Chama bar Gurya in the name of Rav, the verse for the lost item. 22-25: perhaps only before it came into his hand; Ravina answers from and you found it. 25-26: a baraita of Rabbi Pinchas ben Yair: with a desecration of God's name even the lost item is forbidden. 27-31: Shmuel permits his mistake; the golden bowl (Shmuel), the barrels (Rav Kahana), the palm tree (Ravina). 31-35: Rav Ashi and the grapes. 35-36: Shmuel's law of the kingdom; Rava's support from the bridges. 36-38: Abaye suggests that the owners gave up; Rava rejects this. 38-41: they did not cut as the king said; the king's agent is like the king, and the owners caused their own loss. 41-42: Rava on the one found at the granary, a partner and not a sharecropper. 42-44: Rava on one townsman for another, only for this year's taxes. 44-46: Rava on pens inside and outside the boundary. 46-47: Ravina: if the owners were chasing, forbidden even outside. 47-50: Rava, some say Rav Huna, announces a ban on a Jew who testifies unasked for a non-Jew in a non-Jewish court against a fellow Jew; the reason starts (they take money away) and is cut off, with a catchword on line 50.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "רבא לטעמיה דאמר רבא עבד עברי גופו קנוי"
+   },
+   "problem": "No line of this topic states a ruling. The Gemara only says that Rava follows his own view; the topic is an analysis that settles a contradiction, and the write-up derives a halacha the page does not state.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר רב ביבי בר גידל אמר"
+   },
+   "problem": "The one who reports Rabbi Shimon Chasida's rule on robbery and the lost item is Rav Beivai bar Giddel, not Rav Ashi.",
+   "fix": "Rav Beivai bar Giddel, in the name of Rabbi Shimon Chasida"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[10].speaker",
+    "sugyot[1].argumentFlow[11].speaker",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Beivai bar Giddel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רב אשי הוה קאזיל באורחא"
+   },
+   "problem": "The Sage on the road who sent his attendant to the grapes and answered the non-Jew is Rav Ashi, not Rav Beivai bar Giddel.",
+   "fix": "Rav Ashi in every one of these places"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "so that the non-Jew took four instead of four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שלקח ג' במקום ד'"
+   },
+   "problem": "Rashi says that he took three instead of four. The text says four instead of four, which also makes no sense.",
+   "fix": "so that the non-Jew took three instead of four"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רבא מאן דמשתכח בבי דרי"
+   },
+   "problem": "The ruling about the one found at the granary is Rava's. The topic's own summary also says Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Ravina adds a sign that permits buying even outside the boundary",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "אם היו בעלים מרדפים אחריהם אפילו חוץ לתחום אסור"
+   },
+   "problem": "Ravina's sign, owners chasing after them, forbids buying even outside the boundary. It does not permit it.",
+   "fix": "Ravina adds a sign that forbids buying even outside the boundary"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that they are non-Jews who have animals and fertilize fields with them for pay",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     65
+    ],
+    "quote": "שיש להם בהמות ומזבלין מהן שדות בשכר"
+   },
+   "problem": "This description is Rashi's. The Gemara says only that they keep pens.",
+   "fix": "Rashi explains that they are non-Jews who have animals and fertilize fields with them for pay."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "מאי טעמא דאינהו מפקי ממונא"
+   },
+   "problem": "Nothing on these lines speaks of a doubt or of a general rule of stringency. The reason given only begins with taking money away.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "may be seized as security\" - a Jew who is a collector",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לחטוב עצים ולשאוב מים ואכולהו"
+   },
+   "problem": "The English of entries 9 and 59 is exchanged. Entry 9 is about chopping wood and drawing water and all of them; entry 59 (מיעבט. רשות ביד ישראל גבאי) is about the Jewish collector who may take security.",
+   "fix": "Entry 9: \"to chop wood and to draw water. And to all of them\". Entry 59: \"may be seized as security\" - a Jew who is a collector"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "a non-Jew is permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אלמא גזל כנעני אסור"
+   },
+   "problem": "Rashi concludes that robbing a non-Jew is forbidden. The English says the opposite.",
+   "fix": "a non-Jew is forbidden."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "But they do do his [the king's] mission",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "והא לא עבדי שליחותיה"
+   },
+   "problem": "The Hebrew has לא: they do not do the king's mission as he said. The English drops the negative and reverses the objection.",
+   "fix": "\"But they do not do his [the king's] mission"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 412,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Whether the printed Hebrew letters match a Vilna page: no scan is in the packet.",
+  "Segment l10 English says the slave works until the Jubilee, while Rashi 16 to 17 on the page speaks of six years. The gloss may follow the verse, so it is not filed as an error.",
+  "Segment l47 English adds that those who go up and those who go down agree on this. The page neither shows nor contradicts that gloss.",
+  "Rashi's cross references to Kiddushin and Arachin were not looked up."
+ ]
+}

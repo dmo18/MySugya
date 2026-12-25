@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-94a-c4",
+ "daf": "94a",
+ "pageReading": "Lines 1-8: end of Guryon of Asporak's teaching (from 93b): Beit Shammai forbid, Beit Hillel permit; Shammai include changes from 'also', Hillel exclude them from 'they'; Shammai use 'they' for offspring, Hillel learn both; 'also' is difficult for Hillel. Lines 8-26: baraitot of R. Eliezer ben Yaakov (challah from stolen wheat), R. Shimon ben Elazar (robber's gain; Rav Sheshet splits gain and loss; enactment for penitents), R. Yishmael (pe'ah, even from dough). Lines 26-39: Rav Pappa asks Abaye; Abaye answers; Rava distinguishes each of the five cases, gifts to the poor being different. Lines 39-49: R. Yonatan's question on R. Yishmael's reason; why the extra 'you shall leave', also for the Rabbis; answered by the baraita of the ownerless vineyard. Lines 49-57: Rav Yehuda in Shmuel's name rules like RSbE; contradiction with 'one does not appraise'; resolved for Rava; for Abaye another version begins and is cut off; line 58 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שניהם לרבות שינוייהם ובית הלל אמר קרא"
+   },
+   "problem": "Nothing on the page speaks of doubt or a rule about treating doubts stringently; the lines only argue whether changed items are included.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Forbidden or forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בית שמאי אוסרין וב\"ה מתירין"
+   },
+   "problem": "Beit Hillel permit; the label says both sides forbid.",
+   "fix": "Forbidden or permitted"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: Beit Shammai include the changed items from \"also both of them\", and Beit Hillel exclude them from \"they\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "נמי הכתיב גם"
+   },
+   "problem": "The page states no halachic ruling on this dispute, and two opposed views cannot be one ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "P8 names",
+   "quote": "Rabbi Eliezer ben Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "קאמר רבי שמעון בן יהודה"
+   },
+   "problem": "The Sage who spoke about dye is Rabbi Shimon ben Yehuda, not Rabbi Eliezer ben Yehuda.",
+   "fix": "Rabbi Shimon ben Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 names",
+   "quote": "Rabbi Shimon ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אליעזר בן יעקב התם"
+   },
+   "problem": "The Sage who spoke about the blessing is Rabbi Eliezer ben Yaakov.",
+   "fix": "Rabbi Eliezer ben Yaakov"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "P8 names",
+   "quote": "Rabbi Eliezer ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ר\"ש בן אלעזר התם"
+   },
+   "problem": "The Sage is Rabbi Shimon ben Elazar, not Rabbi Eliezer ben Elazar.",
+   "fix": "Rabbi Shimon ben Elazar"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אמר רבא ממאי"
+   },
+   "problem": "This distinction about the blessing is part of Rava's single reply to Abaye; Abaye does not say it.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three houses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "לא נחלקו בית שמאי וב\"ה"
+   },
+   "problem": "Only two houses are named, Beit Shammai and Beit Hillel.",
+   "fix": "the two houses"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "it is written in three passages",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "תרי קראי תעזוב אותו למה"
+   },
+   "problem": "Rashi cites two verses (Kedoshim and the portion of the ox or sheep), and says two verses of 'you shall leave'.",
+   "fix": "Rashi explains that it is written in two passages"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "explained by the Mishnah about the vineyard",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "מבעי ליה לכדתניא המפקיר"
+   },
+   "problem": "The source about the ownerless vineyard is a baraita (לכדתניא), not a Mishnah.",
+   "fix": "explained by the baraita about the vineyard"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "carcass for the one who was damaged, and the damager adds to it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "מהן כרי פטור מן המעשר"
+   },
+   "problem": "The English belongs to another Rashi line; this line says that he makes a pile of them and is exempt from the tithe.",
+   "fix": "a pile of them, he is exempt from the tithe, for"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "a pile of them, he is exempt from the tithe, for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "הנבילה לניזק ומוסיף עליה מזיק"
+   },
+   "problem": "The English belongs to another Rashi line; this line speaks of the carcass going to the damaged party and the damager adding to it.",
+   "fix": "carcass for the one who was damaged, and the damager adds to it"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "ownerless property is liable from all of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דהפקר פטור מכולם"
+   },
+   "problem": "Rashi says ownerless property is exempt from all of them.",
+   "fix": "ownerless property is exempt from all of them"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "that you should take its glory [tif'arto] from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שלא תטול תפארתו ממנו"
+   },
+   "problem": "The Hebrew says that you should not take its glory from it; the English drops the 'not'.",
+   "fix": "that you should not take its glory [tif'arto] from it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 220,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The Tosefta 10:2 citation in the shown English of line 13 cannot be checked from the packet.",
+  "Verse numbers were checked from memory, not against a Bible text in the packet."
+ ]
+}

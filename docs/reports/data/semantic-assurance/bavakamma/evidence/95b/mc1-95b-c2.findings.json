@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-95b-c2",
+ "daf": "95b",
+ "pageReading": "Lines 1-3 (continued from 95a): the principal is collected from liened property, the gain from unsold property, since the land's owner took land and gain. Lines 3-7: the Gemara suggests the buyer is an am haaretz who does not know whether land can be stolen, so R. Meir penalizes even the unintentional; answered: a buyer who is a Torah scholar and knew. Lines 7-13: proof from the dyer who used the wrong color (R. Meir: value of the wool, not wool and gain): R. Meir penalizes the intentional, not the unintentional; shma minah. Lines 13-15: R. Yehuda: the stolen thing returns as it is; R. Shimon: viewed as appraised in money; what is between them? 15-17 Rav Zevid: gain on the stolen thing belongs to the robbed (R. Yehuda) or the robber (R. Shimon). 17-22 Rav Pappa: all agree it is the robber's; they differ on all versus half, third or quarter. 22-29 mishna of the cow and ewe: fine for Rav Zevid (R. Yehuda), but for Rav Pappa whose is it? 29-32 Rav Pappa: same even before birth; 'gave birth' copied from the first clause. 32-34 baraita of R. Shimon supports Rav Pappa. 34-38 Rav Ashi: at Rav Kahana's it was asked whether the robber is removed with money or takes from the meat. 38-41 resolved from Rav Nachman in Shmuel's name: three paid in money (firstborn to regular son, creditor to buyer, creditor to orphans). 42-46 Ravina to Rav Ashi: did Shmuel say a creditor gives the buyer the gain, when Shmuel said the creditor collects it? Rav Ashi: gain reaching the shoulders versus not. 46-48 Ravina: but daily Shmuel collects even gain reaching the shoulders. Rav Ashi: not difficult; the answer is cut off (catchword, line 49).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged through the topic)",
+   "quote": "Ravina asks Shmuel whether Rav Ashi really said that a creditor gives a buyer the gain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     44
+    ],
+    "quote": "אמר ליה רבינא לרב אשי מי אמר שמואל"
+   },
+   "problem": "Rav Ashi and Shmuel are exchanged through the whole topic. Ravina speaks to Rav Ashi about what Shmuel said; Rav Ashi answers; and it is Shmuel who in daily cases collects even gain that reaches the shoulders (line 47).",
+   "fix": "Ravina asks Rav Ashi whether Shmuel really said this; Rav Ashi answers both times; the daily practice is Shmuel's. Swap the two names in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi, reporting a question asked in the house of Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דאמר רב נחמן אמר שמואל שלשה שמין"
+   },
+   "problem": "The first case in the list (firstborn to a regular son) is part of the statement of Rav Nachman in the name of Shmuel, not Rav Ashi's report of the question.",
+   "fix": "Rav Nachman, in the name of Shmuel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "שלשה שמין להן השבח ומעלין אותן בדמים"
+   },
+   "problem": "The lines state no ruling that the halacha follows anything; they only cite Shmuel's list to resolve a question, and do not even say which answer follows.",
+   "fix": "Leave finalRuling empty, or state it only as Shmuel's rule."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     34
+    ],
+    "quote": "תניא כוותיה דרב פפא"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that for Rav Pappa \"as it is\" means as it was at the beginning.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ובעיניה דקאמר ר' יהודה כדמעיקרא קאמר"
+   },
+   "problem": "It is Rashi, not the Gemara, who says that for Rav Pappa 'as it is' means as at the beginning.",
+   "fix": "Rashi explains that for Rav Pappa \"as it is\" means as it was at the beginning."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number",
+   "quote": "can be heard in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     19
+    ],
+    "quote": "אמר רב זביד בשבח שעל גבי גזילה קמיפלגי"
+   },
+   "problem": "The page and Rashi give two readings of 'as it is' (Rav Zevid's and Rav Pappa's), and the field itself lists only two.",
+   "fix": "\"It returns as it is\" can be heard in two ways.",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "many people do not know that it is permitted to change from what the owner said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "דלא ידעי דאסור לשנות בדבור של בעל הבית"
+   },
+   "problem": "Rashi says that many people do not know that it is forbidden to change from the owner's instruction, not permitted.",
+   "fix": "many people do not know that it is forbidden to change from what the owner said"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity (P7)",
+   "quote": "do not know that it is permitted to change from the word of the owner",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "דלא ידעי דאסור לשנות"
+   },
+   "problem": "אסור means forbidden; the English says permitted.",
+   "fix": "many people who do not know that it is forbidden to change from the word of the owner."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged with entry 13)",
+   "quote": "or it gave birth, he certainly pays its loss, for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "כגון שהשביחה אצלו"
+   },
+   "problem": "This English is that of entry 13; entry 5 says 'the stolen thing - for example, it gained in value with him'.",
+   "fix": "\"the stolen thing\" - for example, it gained in value with him [the robber],"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (exchanged with entry 5)",
+   "quote": "for example, it gained in value with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "וילדה משלם פחתה ודאי דהדר"
+   },
+   "problem": "This English is that of entry 5; entry 13 says 'and it gave birth, he certainly pays its loss, for'.",
+   "fix": "or it gave birth, he certainly pays its loss, for"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity (P7)",
+   "quote": "that he does pay for the fleeces and the calves as they are now",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "דלא משלם גיזות וולדות כדהשתא"
+   },
+   "problem": "The Hebrew says that he does not pay for the fleeces and calves as they are now.",
+   "fix": "that he does not pay for the fleeces and the calves as they are now,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 523,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The mishna page numbers (93b, 100b) given in the shown English, which this packet does not show.",
+  "Printed Vilna letters against a scan."
+ ]
+}

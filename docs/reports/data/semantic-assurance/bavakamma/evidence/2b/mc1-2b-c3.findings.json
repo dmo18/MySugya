@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-2b-c3",
+ "daf": "2b",
+ "pageReading": "Lines 1-3: end of the Mishnah list of primary impurities (one impure from a corpse); the Gemara says their subcategories are unlike them: a primary makes a person and vessels impure, a subcategory only food and drink. 4-5: the Gemara asks about damages; Rav Pappa: some are alike, some are not. 5-6: baraita, three primary categories in an ox: horn, tooth, foot. 6-11: source for the horn, a baraita: goring is only with a horn, from Tzidkiyah's iron horns and from the firstborn bull verse. 11-14: why the second verse? Suggestion: Torah matters are not derived from Prophets; rejected, it is a mere clarification. 14-17: rather, one might limit the tam and mu'ad distinction to a detached horn and call an attached one always mu'ad; the bull verse shows otherwise. 17-18: subcategories of the horn: pushing, biting, crouching, kicking. 18-22: pushing is written too; answer, that pushing is goring, as a baraita shows from the verse. 22-26: gores for a person, who has mazal; pushes for an animal, which has none. 26-28: in passing, mu'ad for a person is mu'ad for an animal, not the reverse. 28-31: biting is not under the tooth (no pleasure), crouching and kicking not under the foot (not common). 31-36: which did Rav Pappa mean? Not the horn's subcategories, which share its intent, ownership and guarding; rather the tooth and the foot. 36-40: where are these written? Baraita: 'and he sends' is the foot, 'and it consumes' is the tooth; the verse for the tooth is cut off, with the catchword at line 40.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "is written about one pure from a corpse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בטמא מת כתיב"
+   },
+   "problem": "The Hebrew says one who is impure from a corpse. The English says pure, the opposite.",
+   "fix": "is written about one impure from a corpse, and it implies that he makes a person impure, for it is written, \"and the person who touches\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi English, P7",
+   "quote": "standing and shoved him with its horns. Another version: he has mazal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "דלמא לא: יש מהן כו'. ולקמן מפרש"
+   },
+   "problem": "The English belongs to Rashi line 59. This line says: perhaps not; 'some of them are' etc., and further on it explains.",
+   "fix": "perhaps not: \"Some of them are like them\" etc. - and further on it explains"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi English, P7",
+   "quote": "perhaps not: \"Some of them are like them\" etc. - and further on it explains",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "עומד ודחפו בקרניו לישנא אחרינא אית ליה מזלא"
+   },
+   "problem": "The English belongs to Rashi line 10. This line is about the ox finding a person standing and shoving him, and a second version of what mazal means.",
+   "fix": "standing and shoved him with its horns. Another version: he has mazal, and it is not easy to kill him by pushing, which is a slight shove of the horn, but by goring, with force and on purpose"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "And it is written \"that it is a pushing ox\" but",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "ולא כתיב כי שור נגף הוא אלא"
+   },
+   "problem": "Rashi says the verse does NOT write 'a pushing ox' but 'goring'. The English drops the not and reverses the proof.",
+   "fix": "And it is not written \"that it is a pushing ox\" but"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רב פפא יש מהן כיוצא בהן ויש מהן לאו כיוצא בהן"
+   },
+   "problem": "No line of the topic states a halachic ruling. It is an analytical comparison and an unexplained statement of Rav Pappa, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "and accepts this, since the verse only clarifies what goring is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "והאי מילף הוא גילוי מילתא בעלמא הוא דנגיחה בקרן הוא"
+   },
+   "problem": "The Gemara rejects this suggestion: it is not a derivation, only a clarification. The sentence says it accepts it, against step 6 and the quiz of the same topic.",
+   "fix": "and rejects this, since the verse only clarifies what goring is"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אלא מהו דתימא כי פליג רחמנא בין תם למועד"
+   },
+   "problem": "The 'rather, you might say' is the Gemara's own explanation of why the baraita brought a second verse, not words of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The \"pushing\" in the Mishnah is goring itself.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "האי נגיפה נגיחה היא דתניא פתח בנגיפה וסיים בנגיחה"
+   },
+   "problem": "The pushing that is goring is the word in the Torah verse ('if it pushes'), as the baraita shows from how the verse begins and ends. No Mishnah here mentions pushing.",
+   "fix": "The \"pushing\" in the verse is goring itself."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The word \"pushing\" is used in three ways.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "דהך נגיפה לאו דחיפת הגוף היא אלא נגיחת קרן"
+   },
+   "problem": "There are two uses, shoving with the body (the list) and goring with a horn (the verse), and the field itself goes on to name only two.",
+   "fix": "The word \"pushing\" is used in two ways."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Why three words?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "אדם דכתיב כי יגח ומאי שנא גבי בהמה דכתיב כי יגוף"
+   },
+   "problem": "The question is about two words, 'gores' for a person and 'pushes' for an animal.",
+   "fix": "Why two words?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "שן ורגל היכא כתיבי"
+   },
+   "problem": "Nothing on these lines speaks of doubt or stringency. The lines give verses for the foot and the tooth.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אלא תולדה דקרן כקרן וכי קאמר רב פפא אשן ורגל"
+   },
+   "problem": "This is the Gemara's own conclusion about Rav Pappa's statement. The baraita is quoted only from line 37 on.",
+   "fix": "Gemara"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 550,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page. Line 7 of the print has 'only with a horn' (with the prefix) where the pointed text lacks the prefix; the sense is the same.",
+  "Verse references were checked from memory only, no outside text was opened.",
+  "writeupFieldsChecked counts every stored value, including ids and line numbers."
+ ]
+}

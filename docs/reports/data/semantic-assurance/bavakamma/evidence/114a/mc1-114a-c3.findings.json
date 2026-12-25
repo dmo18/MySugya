@@ -1,0 +1,237 @@
+{
+ "reviewId": "mc1-114a-c3",
+ "daf": "114a",
+ "pageReading": "Lines 1-4: the end of a reason from 113b (on the word of one witness), limited to one witness (not two) in a court of the magista, not the government court, which only imposes an oath. Lines 4-8: Rav Ashi reports a question from Rav Huna's study house whether an important person, relied on like two, may testify; teiku. Lines 9-16: Rav Ashi excommunicates a Jew who sells a non-Jew land bordering a fellow Jew; the bordering neighbor law is rejected as the reason; the reason is 'you have set a lion on my border', until he accepts all harm. Lines 16-26: Mishnah on goods given by customs collectors or bandits, things saved from river, troop or bandits, a swarm of bees, the woman or minor believed, walking into another's field, not cutting the branch, Rabbi Yishmael allowing it. Lines 26-29: baraita that he returns it (despair alone does not acquire); others: if he comes to return it (despair acquires, unless he refuses what is not his). Lines 29-35: Rav Ashi limits to a non-Jewish bandit; Rav Yosef objects that the reverse is reasonable; the statement is moved to the later clause. Lines 35-43: Mishnah on hides of householder, tanner, robber, thief; Rabbi Shimon reverses; Ulla: dispute only when unspecified; Rabbah: even when known; Abaye infers from the wording; Rabbah reads another wording. Lines 43-51: whose view is the Mishnah, and then a baraita on thief, robber and one who forces; fine for Ulla; for Rabbah, armed bandit and Rabbi Shimon, two kinds of robber; or Rabbi, who says a thief is like a robber. Line 52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב אשי לא שנו אלא לסטים עובד כוכבים"
+   },
+   "problem": "Rav Yosef and Rav Ashi are exchanged throughout this topic: Rav Ashi states the first version with the 'tomorrow in court' reason, and Rav Yosef objects (line 31, מתקיף לה רב יוסף). The shown English says the same.",
+   "fix": "Rav Ashi states the first version (steps 1 and 2); Rav Yosef objects that the opposite is more reasonable (step 3); correct display.whats, coreMove, the misconception and quiz question to match."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אלא אי איתמר אסיפא איתמר"
+   },
+   "problem": "The topic's lines restate where the distinction was said; they state no halachic ruling. The bottom line is derived by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "רבה אמר בידוע נמי מחלוקת"
+   },
+   "problem": "Nothing on the page says any view became accepted practice; the dispute between Ulla and Rabbah is left open here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three versions of the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ואיכא דאמרי אם בא להחזיר"
+   },
+   "problem": "The page gives two versions of the baraita (the first, and ואיכא דאמרי), not three; the resolution field of the same topic says two.",
+   "fix": "The two versions of the baraita differ about whether despair alone acquires."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and speaker",
+   "quote": "Baraita, explained by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "נטלו מוכסין את"
+   },
+   "problem": "The donkey and garment rule is the Mishnah on this amud (from מתני׳ on line 16), not a baraita explained by the Gemara.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the branch to carry them all together, even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "היאך ביאוש ושינוי רשות"
+   },
+   "problem": "This printed line says that the other person (acquired it) through despair and a change of possession; the English belongs to the later line about cutting the branch.",
+   "fix": "this other one, through despair and a change of possession. \"If"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "this other person acquired them through despair and a change of possession",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "הסוכה להוליכן כולן ביחד ואפילו"
+   },
+   "problem": "This printed line is about cutting the branch to carry all the bees together; the English given belongs to the earlier line about despair and change of possession.",
+   "fix": "the branch to carry them all together, even"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "he may cut",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שלא יברחו לא יקוץ את"
+   },
+   "problem": "Rashi says לא יקוץ, he may not cut; the English says he may cut, the opposite of the Mishnah.",
+   "fix": "one by one, lest they flee; he may not cut"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "and the baraita agrees with our Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ופליגא ברייתא אמתני"
+   },
+   "problem": "ופליגא means the baraita disagrees with the Mishnah; the English says it agrees.",
+   "fix": "and the baraita disagrees with our Mishnah. \"Despair alone\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the baraita agrees with the Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ופליגא ברייתא אמתני"
+   },
+   "problem": "Rashi says the baraita disagrees with the Mishnah, and on the page the baraita has him return what the Mishnah lets him keep.",
+   "fix": "Rashi says that this is about a donkey from the customs collectors, and that the baraita disagrees with the Mishnah."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that they say, \"Go out and give it to him\", and do not beat with sticks.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "צא ותן לו ואין חובטין"
+   },
+   "problem": "These words are Rashi's explanation of אמרי מימר; the Gemara on lines 32 and 33 says only that with a Jew they only speak.",
+   "fix": "Rashi explains that they say, \"Go out and give it to him\", and do not beat with sticks."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 30
+ },
+ "notChecked": [
+  "Verse or cross-reference citations outside the page (Megillah 28a, Kelim 26:8, Bava Metzia) were not looked up.",
+  "The Hebrew letters against a printed edition."
+ ]
+}

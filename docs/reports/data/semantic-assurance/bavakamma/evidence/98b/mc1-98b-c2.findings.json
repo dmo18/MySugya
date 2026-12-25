@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-98b-c2",
+ "daf": "98b",
+ "pageReading": "Lines 1-3: end of Rami bar Chama's question (from 98a): with witnesses write a new note, without them how do we know; Rava: the creditor trusts the burner. Lines 4-7: Rav Dimi bar Chanina: Rabbah's ruling is the dispute of R. Shimon and the Rabbis on davar hagorem lemamon. Lines 7-12: Rav Huna son of Rav Yehoshua objects: perhaps only for a thing that is money at its origin, as Rabbah's chametz case (burned during the festival exempt; after Pesach the dispute). Lines 12-15: Ameimar (garmi: proper note or mere paper); Rafram made Rav Ashi pay. Lines 15-22: which tanna allows returning forbidden-benefit items; Rav Chisda: R. Yaakov, from the baraita of the ox that killed. Lines 22-28: Rabbah: all allow it; the dispute is whether an ox is sentenced in its absence. Lines 28-35: Rav Chisda asks Rabbah bar Shmuel, who cites a baraita that follows the Rabbis and still allows return of chametz; 'do not tell them'. Lines 35-37: rotted produce, Rav Pappa: all vs part. Lines 37-40: Mishnah on craftsmen, carpenter, builder. Lines 40-43: Rav Asi: liable only for a finished vessel; wood made into a vessel is exempt since a craftsman acquires the gain. Lines 43-50: challenge from the Mishnah, answer (second clause explains first), attempted support, rejected. Lines 50-51: a support from the wool-and-dyer mishnah begins, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna says that Rabbah's ruling is the dispute of Rabbi Shimon and the Rabbis about whether a thing that causes money is like money. Rav Dimi bar Chanina son of Rav Yehoshua objects",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     8
+    ],
+    "quote": "אמר רב דימי בר חנינא הא דרבה מחלוקת"
+   },
+   "problem": "The two sages are exchanged and merged. Rav Dimi bar Chanina states that Rabbah's ruling is the dispute, and Rav Huna son of Rav Yehoshua objects; there is no 'Rav Dimi bar Chanina son of Rav Yehoshua'.",
+   "fix": "Rav Dimi bar Chanina identifies the dispute (step 3); Rav Huna son of Rav Yehoshua raises the objection and the chametz-versus-note distinction (steps 4 to 7, resolution, aha moment, quiz)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sources about rotted produce",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "והתנן פירות והרקיבו משלם כשעת הגזילה"
+   },
+   "problem": "Only two sources are set against each other: the baraita and the Mishnah. The misconception's own correction says 'both' and the summary says 'two sources'.",
+   "fix": "two sources about rotted produce"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and that the guardian is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ופטור שומר"
+   },
+   "problem": "Rashi says that when the guardian returns the ox before the verdict it is returned and the guardian is exempt.",
+   "fix": "and that the guardian is exempt."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[13].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he means the members of the study hall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     56
+    ],
+    "quote": "לבני הישיבה"
+   },
+   "problem": "The explanation that 'them' means the members of the study hall, and that they would be happy at a refutation, is Rashi's; the Gemara says only not to say anything to them.",
+   "fix": "Rashi explains that he means the members of the study hall, who would be happy to find a refutation of his statement."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מאי לאו דיהיב להו עצים לא שידה תיבה ומגדל"
+   },
+   "problem": "The answer 'No, a chest, a box or a cabinet' is the anonymous Gemara's defence of Rav Asi; Rav Asi does not speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "לימא מסייע ליה הנותן צמר לצבע"
+   },
+   "problem": "Nothing on the page says how the Rambam rules; this is later practice added to the write-up.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     50
+    ],
+    "quote": "לימא מסייע ליה הנותן צמר לצבע"
+   },
+   "problem": "The page states no halachic decision and the discussion of Rav Asi is cut off at the foot of the amud, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "return it to its owner and be liable, as we learned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "מחזירו גזלן לבעליו ופטור דתנן"
+   },
+   "problem": "ופטור means the robber would be exempt, not liable.",
+   "fix": "return it to its owner and be exempt, as we learned"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "and now that it is in existence, he must return money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "ועכשיו שאין בעין יחזיר דמים"
+   },
+   "problem": "The Hebrew says it is no longer in existence.",
+   "fix": "and now that it is not in existence, he must return money"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"An ox that killed\" - a person, and he sold it before",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "השטר שהרי גרמו להפסיד ואכפייה"
+   },
+   "problem": "This English belongs to Rashi line 29; line 22 speaks of the note, the loss caused, and Rafram forcing him.",
+   "fix": "note, for he caused him to lose it. \"And Rafram forced"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "note, for he caused him to lose it. \"And Rafram forced",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "שור שהמית את האדם ומכרו עד"
+   },
+   "problem": "This English belongs to Rashi line 22; line 29 is about an ox that killed a person and was sold.",
+   "fix": "\"An ox that killed\" - a person, and he sold it before"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-098b-l12].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss against Rashi",
+   "quote": "<b>as</b> if he had damaged <b>a beam</b> used <b>for</b> crafting",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-098b-l12",
+    "quote": "ואגבי ביה כי כשורא לצלמא"
+   },
+   "problem": "The gloss 'as if he had damaged a beam' is not in the Hebrew; Rashi (lines 26 to 28) explains the beam as an image of full payment from the best land, chosen like a fine beam.",
+   "fix": "and collected from him like a beam for a figure, that is, a full payment from the best land.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The Tosefta reference and the 96b and 100b page references in the shown English, which the packet cannot confirm."
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "reviewId": "mc1-38a-c2",
+ "daf": "38a",
+ "pageReading": "Line 1 ends Reish Lakish's argument from 37b: if so, the verse should have written re'ehu about a mu'ad. Lines 2-6: the Mishnah rule that a Jew's ox goring a non-Jew's ox is exempt, and the anonymous either-way question on re'ehu. Lines 6-9: Rabbi Abbahu answers from Habakkuk (seven mitzvot accepted, not kept, money permitted). Lines 9-11: Rabbi Yochanan answers from Mount Paran. Lines 11-14: a baraita with both verses. Lines 15-22: why the second verse; Rav Mattana (exiled them), the vayyatter/lenatter proof, Rav Yosef (permitted to them). Lines 22-28: objection of the rewarded sinner, Mar son of Rabbana, objection from Rabbi Meir's baraita, answer with Rabbi Chanina's statement. Lines 28-34: baraita of the two Roman officials, ending that they will not report the rule. Lines 34-40: Ulla, Rav Shmuel bar Yehuda's daughter, the Moab and Midian argument, cut off; line 41 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אמרי ממה נפשך"
+   },
+   "problem": "The second half of the either-way question is part of the anonymous question opened by אמרי. Rabbi Yochanan first speaks on lines 9-10, as an answerer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 statement the page does not make",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "תניא נמי הכי"
+   },
+   "problem": "Nothing on the page speaks of doubts or of any rule to be stringent in a doubt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "with three arrows: exact, and not exact",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אי רעהו דוקא"
+   },
+   "problem": "The question has only two readings of the word, exact and not exact; the item says three arrows and names two.",
+   "fix": "The word \"his fellow\" with two arrows: exact, and not exact",
+   "doubt": true
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "This is challenged from Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "והתניא ר\"מ אומר"
+   },
+   "problem": "Rabbi Meir and Rabbi Chanina are exchanged throughout the topic. The baraita about the non-Jew who engages in Torah, with its proof from \"a person\", is Rabbi Meir's (line 24). The statement that one who is commanded and does it is greater is Rabbi Chanina's (line 28).",
+   "fix": "Rabbi Meir for the challenge and its proof; Rabbi Chanina for the statement about one who is commanded."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "He did not liable them from punishment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "אבל מעונשין לא פטרן"
+   },
+   "problem": "Rashi says He did not exempt them from punishments. The text says the opposite word and is garbled.",
+   "fix": "He did not exempt them from punishment"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The word \"a person\" in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אשר יעשה אותם האדם"
+   },
+   "problem": "\"A person\" is a word of the verse (Leviticus 18:5) that the baraita expounds, not of a Mishnah.",
+   "fix": "The word \"a person\" in the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר להו מאי אית לי"
+   },
+   "problem": "This is a narrative about Ulla's own refusal; the page states no halachic ruling and never says the halacha follows Ulla.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "He revealed their money and forbidden it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "גילה ממונן והתירו"
+   },
+   "problem": "והתירו means He permitted it, the opposite of forbade.",
+   "fix": "\"He appeared\" - He revealed their money and permitted it. \"From Paran\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "the nations and they did accept it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ולא קיבלוה"
+   },
+   "problem": "Rashi says the nations did not accept the Torah.",
+   "fix": "the nations and they did not accept it. \"And exiled them\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "your Torah.\" \"Except for this matter\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "וכן אומות הרבה"
+   },
+   "problem": "The helper English of Rashi lines 6 and 9 is exchanged: each shows the translation of the other line.",
+   "fix": "rashi[6]: etc.\" (there), and so too many nations. \"To say; rashi[9]: your Torah.\" \"Except for this matter\" - and they [the Sages] did not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 580,
+  "rashiLinesChecked": 13,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse wording and verse numbers were checked from memory; no book of Scripture was available in the folder."
+ ]
+}

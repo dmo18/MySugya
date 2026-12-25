@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-80a-c2",
+ "daf": "80a",
+ "pageReading": "Lines 1-2: end of a baraita from 79b: the butcher may buy and slaughter or keep, not keeping the last one thirty days. 2-7: students ask Rabban Gamliel about raising, he permits; Gemara objects from the Mishnah and corrects the question to keeping; permitted if tied to the bed, not grazing in the herd. 7-18: baraita of the pious man and his goat, his one sin. 18-23: Rabbi Yishmael on his father's household: grazing and single judge, a small field crossed. 23-29: baraita: repentant shepherd, convert with dogs and pigs sell gradually; one who vowed to buy a house or marry waits for the suitable one. 30-34: the woman's oath, only a suitable man. 34-35: no small wild animals either. 36-37: Rabbi Yishmael permits kufri dogs, cats, monkeys, chuldot sena'im since they clean the house. 37-39: Rav Yehuda identifies them; others say charza; why shirtza. 39-43: Rav Yehuda in Rav's name: Babylonia like Eretz Yisrael; Rav Adda bar Ahava and Rav Huna on Chova, the curse; second version by Rav Huna. 43-45: Rav, Shmuel, Rav Asi at a celebration, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ר' ישמעאל אומר מגדלין כלבים כופרין"
+   },
+   "problem": "The list of animals that may be raised, with its reason, is said by Rabbi Yishmael, not Rav Yehuda. Rav Yehuda only identifies chuldot sena'im.",
+   "fix": "Rabbi Yishmael"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אמר רב יהודה שרצא"
+   },
+   "problem": "The identification shirtza chartza is given by Rav Yehuda, not Rabbi Yishmael.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מגדלין כלבים כופרין וחתולים"
+   },
+   "problem": "The page states no halachic decision; this adds that the law follows Rabbi Yishmael, and the topic's own resolution says no ruling is stated.",
+   "fix": "Remove the field, or state only that Rabbi Yishmael permits them, without saying the halacha follows."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "He forbids keeping the animal for a while",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "מהו לשהות אמר להן מותר"
+   },
+   "problem": "Rabban Gamliel permits keeping the animal for a while, on condition; he does not forbid it.",
+   "fix": "He permits keeping the animal for a while, tied to the legs of the bed and not grazing in the herd."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "as three different questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "והתנן אין מגדלין אלא הכי קא בעו מיניה"
+   },
+   "problem": "Only two matters are distinguished, raising and keeping for a while.",
+   "fix": "as two different questions"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "לא ישהה אותה"
+   },
+   "problem": "The explanation about an animal bought close to the market day is Rashi's, not a statement of the Gemara.",
+   "fix": "Rashi explains:"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "א\"ל דידן קא מינטרא להו חובה"
+   },
+   "problem": "The answer that Chova guards them is Rav Huna's reply to Rav Adda bar Ahava.",
+   "fix": "Rav Huna"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "עשינו עצמנו בבבל"
+   },
+   "problem": "Nothing on the page or in Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he may keep it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לא ישהה אותה"
+   },
+   "problem": "Rashi says he may NOT keep it; the English says the opposite.",
+   "fix": "he may not keep it"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "\"Diktinei\" - thin. \"Whose legs are low\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בעל היער על כך"
+   },
+   "problem": "The English belongs to entry 28; entry 17 says the owner of the forest (would not object) to this, even so they were punished.",
+   "fix": "about this by the owner of the forest; even so, they were punished"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "about this by the owner of the forest; even so, they were punished",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דקטיני. דקים"
+   },
+   "problem": "The English belongs to entry 17; entry 28 explains diktinei as thin and begins the lemma 'whose legs are low'.",
+   "fix": "\"Diktinei\" - thin. \"Whose legs are low\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that it is permitted to raise them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "במתניתין דאסור לגדלן"
+   },
+   "problem": "Rashi says the Mishnah forbids raising them.",
+   "fix": "that it is forbidden to raise them"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-080a-l18].en"
+   ],
+   "severity": "S3",
+   "rule": "bold words the Hebrew does not have",
+   "quote": "among the wealthy property holders",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-080a-l18",
+    "quote": "מִבַּעֲלֵי בָתִּים שֶׁבַּגָּלִיל הָעֶלְיוֹן"
+   },
+   "problem": "'wealthy' is in bold as if translated, but the Hebrew says only householders.",
+   "fix": "among the householders (with 'wealthy', if kept, unbolded)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Outside sources for the Sefaria English cross-reference '(see 83a)'",
+  "Sizes and formatting of the print beyond the packet"
+ ]
+}

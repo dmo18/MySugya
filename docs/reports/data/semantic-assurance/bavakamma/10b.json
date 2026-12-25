@@ -1,0 +1,112 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "10b",
+ "candidateFingerprint": "41ef51f926e9718f1add719b20e2d47af3859fc9ce8b8d940ea80252370e3e42",
+ "layerFingerprints": {
+  "writeup": "0764bc907972741e315651aece221f9f749b838005a993538f2f1bf6796901a3",
+  "rashiEn": "674f0cfa74e0bfe4c45b483644cdf78908f3161ef731d0134f6e2022dcecbe3f",
+  "rashiLink": "30891a02abd80c34756d3fa630ebb6ccfd969de11677dad9dd37543939bd5e4e",
+  "segmentEn": "060c29b46e270e361232d2e806adff42da21e140a7641c91eb83a2c6690bea74",
+  "layout": "d46b7a9606343555dd9809d2252d156f8e16810b8e623269087a6f336cc68123",
+  "rashiHe": "8f67a1cfac4de6708edfa049c13c79948cce2b5e9f00a46af375a311ce329e83"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-10b-c1",
+   "contextId": "ab2e78ddadb668d2d",
+   "role": "confirmation",
+   "candidateFingerprint": "41ef51f926e9718f1add719b20e2d47af3859fc9ce8b8d940ea80252370e3e42",
+   "reviewerModel": "opus",
+   "agentId": "ab2e78ddadb668d2d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "dd82d3a6a78dd0dba05e4cf63f4d42f79056b3e3d885048cb793f2de8d0d76c5",
+    "handback": "9e39eb80fe5c77a34abe400f1ae1bf4e78712813f0d26063a55501e8c66ba770",
+    "key": "5b9728b1ce4edeecb3ed0157c65b4b236bcde9eff9483695624236f845fa5c27"
+   }
+  },
+  {
+   "reviewId": "mc1-10b-c2",
+   "contextId": "af4455768a6bb94de",
+   "role": "confirmation",
+   "candidateFingerprint": "41ef51f926e9718f1add719b20e2d47af3859fc9ce8b8d940ea80252370e3e42",
+   "reviewerModel": "sonnet",
+   "agentId": "af4455768a6bb94de",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "851fc4cff6a714c2e91cdb207859a711588d9ae8e65941a09c93ad59809ba052",
+    "handback": "104d040610fef9edfd7e6f9fa9bea2d5809a6cc6deeb529bdf2857dc8d96a5b4",
+    "key": "81be9a65b786a749cb3ce2adb4dac22072d89eddab92ea0130c874ec9ed44c74"
+   }
+  },
+  {
+   "reviewId": "mc1-10b-l1",
+   "contextId": "a9c646b23723a3fc0",
+   "role": "ledger",
+   "candidateFingerprint": "41ef51f926e9718f1add719b20e2d47af3859fc9ce8b8d940ea80252370e3e42",
+   "reviewerModel": "opus",
+   "agentId": "a9c646b23723a3fc0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "79a3e7cd52c88843ecc09e93b023554d306b7b2a70b5ff13e033ebcf218a22fe",
+    "handback": "e646efc1e766275b10c85de2ee9c19ef9ec04bd4caeccccb042e73ebef5a891e"
+   },
+   "ledgerEntries": 241,
+   "ledgerClaims": 388,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "ab23e5270bb4948e3945f50be2030b83a352cd62b5735af8c05e04f9f20d2d39",
+ "independentRulingsSha256": "ddf1d6288d320e5017b45706125ba365aea0186be11f80487b21020cef581bf7",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 3
+ },
+ "ownerFlaggedFindings": [
+  "mc1-10b-c1 F13"
+ ],
+ "ownerLayerFlags": [
+  "mc1-10b-c1 F13: segments[bavakamma-010b-l02].en: The added reason is not in the Hebrew. Rashi (entry 15) says only that he was a fleshy man, and on lines 12 and 13 the last man argues that from him alone it would not have broken. That argument belongs to one proposed case, so the conflict is not certain. (left as Sefaria has it: a possible ground for the liability, set outside the translated words)"
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with scans of two Vilna copies by a reader and by program, with every flagged spot looked at; this is not a letter by letter proofreading by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+ ]
+}

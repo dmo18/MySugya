@@ -1,0 +1,225 @@
+{
+ "reviewId": "mc1-74a-c2",
+ "daf": "74a",
+ "pageReading": "L1-4: since the latter clause of the baraita is reversal plus hazamah, so is the first clause; the latter clause: tooth then eye, as the slave says, zomemin pay the eye to the master. L5-9: not a case where the second set denies all injury (they would owe the whole slave), so all agree on the injury and the second set reversed and made zomemin. L9-15: timing: not later (master not yet liable), so earlier; and not before trial, so he had stood trial. L16-21: Rav Acha son of Rav Ika asks Rav Ashi which clause Rava infers from; in the first clause the middle set is not contradicted, since 100 is included in 200, only the first set. L22-31: Rav Ashi: Rava reads the latter clause with three sets like the first; the first set is contradicted and then found zomemin and pays, so contradiction is the start of hazamah. L32-36: Abaye would answer that only the first clause needs three sets; a slave says anything, being pleased to go free. L37-38: Rabbi Zeira begins an objection, cut off; L38 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction (Rashi says two sets do not fit)",
+   "quote": "the first clause alone would not fit easily with three sets of witnesses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לן לאוקמה בשתי כיתות אלא בג'"
+   },
+   "problem": "Rashi says the first clause does not fit well with two sets, only with three; the write-up says it would not fit with three.",
+   "fix": "the first clause alone does not fit well with two sets of witnesses, only with three"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "in another court, which exempt him to let the slave go",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "וחייבוהו להניח העבד"
+   },
+   "problem": "Rashi says the other court obligated the master to let the slave go; the write-up says it exempted him.",
+   "fix": "in another court, which obligated him to let the slave go"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number; the field contradicts itself",
+   "quote": "The second set does three things at once",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אפכינן ואזמינהו"
+   },
+   "problem": "The second set does two things, reversing the order and making the first set zomemin; the same field lists two and says 'Both'.",
+   "fix": "The second set does two things at once"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "from which clause of the Mishnah Rava makes his inference",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "והזמה דקתני סיפא"
+   },
+   "problem": "The text Rava infers from is a baraita, not a Mishnah (the previous amud introduces it with דתניא, and the rest of this screen calls it a baraita).",
+   "fix": "from which clause of the baraita Rava makes his inference"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "כוותייהו פסקינן דיש בכלל מאתים מנה"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about a ruling of the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אלא סיפא למה לי שלש"
+   },
+   "problem": "These lines leave Rava and Abaye's dispute undecided and state no halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that two sets are enough",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "הא בתרי סגיא"
+   },
+   "problem": "That two sets are enough with reversal, and that nothing can be inferred from the first clause, is Rashi's explanation; the Gemara only asks why three sets are needed.",
+   "fix": "Rashi explains that two sets are enough, where the second reversed the order and made the first zomemin, and that nothing can be inferred from the first clause."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "since it is by their word",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "כיון דלא אפומייהו"
+   },
+   "problem": "The Hebrew says it is NOT by their word (that the judgment is ruled); the English drops the 'not'.",
+   "fix": "and blinded his eye\", since it is not by their word"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged with entry 61)",
+   "quote": "And granted that it is not possible that there was another set earlier",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בשתי כיתות ומיפך"
+   },
+   "problem": "The English shown is that of entry 61; this line says 'at first glance, with two sets and reversal'.",
+   "fix": "at first glance, to be with two sets, and reversal"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged with entry 29)",
+   "quote": "at first glance, to be with two sets, and reversal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "כיתות ונהי דלא אפשר"
+   },
+   "problem": "The English shown is that of entry 29; this line says 'sets. And granted that it is not possible that there was another earlier set...'.",
+   "fix": "sets. And granted that it is not possible that there was another set earlier, for if so, where the first ones say \"he blinded and then knocked out\" and these say \"he knocked out and then blinded\", the judgment is not concluded"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 liable/exempt reversed",
+   "quote": "making him exempt for the value of an eye",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "דהוה מחייב ליה דמי עין"
+   },
+   "problem": "The Hebrew says the earlier set was making him liable for the value of an eye; the English says exempt.",
+   "fix": "that was making him liable for the value of an eye"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Printed letters against a scan of the Vilna page",
+  "Verse citations: none on this amud"
+ ]
+}

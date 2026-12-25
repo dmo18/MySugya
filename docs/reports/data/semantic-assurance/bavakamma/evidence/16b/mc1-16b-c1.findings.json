@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-16b-c1",
+ "daf": "16b",
+ "pageReading": "Lines 1-3: 'Rabbi Elazar says: also the snake' (from the statement quoted on 16a). The Gemara objects from a mishna: Rabbi Elazar says that when tame they are not mu'ad and the snake is always mu'ad. Answer: teach 'snake'. Lines 3-8: Shmuel: a lion in the public domain, clawed and ate exempt, tore and ate liable; clawing is its way and so is shen in the public domain, tearing is not its way. Lines 8-12: objection from Nahum, each clause answered (for cubs, lionesses, holes, dens). Lines 13-17: baraita of a wild animal in the damaged party's courtyard paying full damage; answered as tearing to leave and changing its mind; rejected: how do we know, and perhaps Shmuel's case is the same. Lines 17-19: Rav Nachman bar Yitzchak: two cases. Lines 19-27: Ravina on a tame lion according to Rabbi Elazar; objection that clawing too should be liable; moved to the baraita; half damage? it became mu'ad; why taught with shen and not keren? difficulty. Lines 27-29 Mishnah: tam half from its body, mu'ad full from the aliyah. Lines 30-34: Rabbi Elazar: the best of his property; verse on Hezekiah, beside the best of the family, David and Solomon. Lines 34-39: spices and zenim (Asa, per Rashi): Rabbi Elazar many kinds, Rabbi Shmuel bar Nachmani spices leading to lewdness. Lines 39-49: Jeremiah's pit: Rabbi Elazar suspected with a zonah, Rabbi Shmuel bar Nachmani with a married woman; 'pit' and 'for death' explained for both, undecided. Lines 49-53: Rava: make them stumble with unworthy recipients so that they get no reward. Lines 53-55: honor at his death, a yeshiva at his grave; Rabbi Natan and the Rabbis disagree, one said three, and the other opinion is cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar (continued from 16a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "תני נחש"
+   },
+   "problem": "The instruction to teach the statement as 'the snake' is the Gemara's answer to its own objection, not words of Rabbi Elazar.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "תני נחש"
+   },
+   "problem": "The lines only correct the wording of a quoted statement. No line states a halachic ruling or says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states: perhaps there too it tore in order to put the prey away",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דטרף על מנת להצניע ונמלך ואכל"
+   },
+   "problem": "The Gemara says only 'perhaps it was so'. The spelled out case, tearing to put away and then changing its mind, and the conclusion that he should be exempt are Rashi's words.",
+   "fix": "Rashi explains: perhaps there too it tore in order to put the prey away and then changed its mind and ate, and the owner should be exempt."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "even when it clawed he should be exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "דרסה נמי ליחייב"
+   },
+   "problem": "The Hebrew objects that he should be liable for clawing too. The text says exempt, the opposite, and contradicts the step's own label.",
+   "fix": "If so, even when it clawed he should be liable."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "במעלה אצל מעולים שבמשפחה"
+   },
+   "problem": "Nothing on these lines speaks of doubt or stringency. They explain the word 'ma'aleh' as beside the best of the family.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three differences",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "שהתם משלם חצי נזק מגופו ומועד משלם נזק שלם מן העלייה"
+   },
+   "problem": "The Mishnah gives two differences: the amount (half or full) and the source of payment (its body or the aliyah). The same field and the quiz answer list only two.",
+   "fix": "two differences"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava bar Nachmani",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ר' שמואל בר נחמני אמר"
+   },
+   "problem": "The sage who disagrees with Rabbi Elazar in both disputes is Rabbi Shmuel bar Nachmani. No Rava bar Nachmani is on the page.",
+   "fix": "Rabbi Shmuel bar Nachmani"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "דרש רבא"
+   },
+   "problem": "The explanation of 'Let them be made to stumble' is Rava's. The page summary names Rava correctly, so the screen also contradicts itself.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "itself, as in this case, is its usual way.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כי האי לאו אורחיה"
+   },
+   "problem": "Rashi says that tearing and eating it itself is NOT its usual way. The English drops the 'not' and reverses the answer.",
+   "fix": "itself, as in this case, is not its usual way. And the Gemara objects:"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "in the public domain he should be obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "וברה\"ר ליפטר"
+   },
+   "problem": "The Hebrew says that in the public domain he should be exempt, since it is a form of shen.",
+   "fix": "and it is a form of shen, and in the public domain he should be exempt."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "how does it stand according to Ravina? \"Half the damage he should",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "דטרף על מנת להצניע ונמלך ואכל"
+   },
+   "problem": "The English is not a translation of this line. It belongs to Rashi line 42; the two lines' English is exchanged.",
+   "fix": "that it tore apart in order to put away, and changed its mind and ate,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that it tore apart in order to put away, and changed its mind and ate,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "היכי איתא לדרבינא חצי נזק בעי"
+   },
+   "problem": "The English is not a translation of this line. It belongs to Rashi line 24; the two lines' English is exchanged.",
+   "fix": "how does it stand according to Ravina? \"Half the damage he should"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-016b-l39].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, bold definition",
+   "quote": "a woman who had engaged in sexual intercourse with a man forbidden to her by the Torah",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-016b-l39",
+    "quote": "שֶׁחֲשָׁדוּהוּ מִזּוֹנָה"
+   },
+   "problem": "The Hebrew has one word, zonah. The bold English gives a technical definition that the Hebrew does not have, and it blurs the contrast with a married woman; Rashi (line 58) speaks here of an unmarried zonah.",
+   "fix": "a zona (unbolded gloss: here an unmarried one, as Rashi explains)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 647,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Hebrew letters against a scan of the printed page: no scan in the packet.",
+  "Verse citations and wording were checked from memory only, since no verse text was available beyond the packet."
+ ]
+}

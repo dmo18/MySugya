@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-89a-c1",
+ "daf": "89a",
+ "pageReading": "Lines 1-6: continuation of the teaching Rav Idi bar Avin began to quote on 88b. She is still under her husband, the witnesses are found conspiring, and they pay not the whole ketubah but its financial advantage: what one would pay for it given that he collects if she is widowed or divorced, and the husband inherits if she dies. Lines 6-8: Rav Idi's inference: without the ordinance of Usha, why would he inherit, let her sell it completely. Lines 8-9: Abaye rejects: what was said of usufruct property would not be said of guaranteed property (Rashi: the dowry in the ketubah, for which the groom accepts responsibility). Lines 9-14: Abaye: the financial advantage is the wife's, or the witnesses could say they cost her nothing. Lines 14-15: Rav Shalman: there is a gain for the household. Lines 15-18: Rava: the halacha is that it is the wife's and the husband does not use the profits, since profit was instituted for him but not profit of profit. Lines 18-23: Rav Pappa and Rav Huna son of Rav Yehoshua find Usha in the mishna of the slave and the wife. Lines 23-26: rejected: even with Usha she could sell for financial advantage, so she has none. Lines 26-29: let her sell the ketubah for its financial advantage; it is Rabbi Meir, who forbids being without a ketubah. Lines 29-32: rejected, since the buyers would collect from him. Lines 32-33: it is mere words, not pledged (Rashi: to the injured person); rejected, they are sold for dinars. Lines 33-35: because of Shmuel: one who sold a debt document can forgive it, and so can an heir. Lines 35-37: let her sell and if she forgives, she forgives; answer: she will certainly forgive her husband and we do not directly cause the buyer a loss. Lines 37-38: a suggestion to sell to the injured person is cut off; the last word is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Abaye separates three kinds of property",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אם אמרו בנכסי מלוג יאמרו בנכסי צאן ברזל"
+   },
+   "problem": "Abaye contrasts two kinds of property, usufruct and guaranteed. The same field names only two, and step 5 is labelled 'Two kinds of property'.",
+   "fix": "Abaye separates two kinds of property."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Abaye accepts the evidence from this teaching.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אם אמרו בנכסי מלוג יאמרו בנכסי צאן ברזל"
+   },
+   "problem": "Abaye rejects the evidence for the ordinance of Usha: even if she can sell usufruct property, she could not sell guaranteed property. The summary, step 5 and the quiz all say he rejects it.",
+   "fix": "Abaye rejects the evidence from this teaching."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אין אומרים ישלמו כל כתובתה אלא טובת הנאת כתובתה"
+   },
+   "problem": "Nothing on the page states or derives a general rule about doubts. The lines only set what these witnesses pay.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shalman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "אמר רבא הלכתא טובת הנאה לאשה ואין הבעל אוכל פירות מאי טעמא פירא תקינו ליה רבנן"
+   },
+   "problem": "The reason about the profit of the profit belongs to Rava's ruling. Rav Shalman's words end with the gain for the household on lines 14 to 15.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel and Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כי אתא רב פפא ורב הונא בריה דרב יהושע"
+   },
+   "problem": "The two who came from the study hall are Rav Pappa and Rav Huna son of Rav Yehoshua, not Shmuel. The summary has it right.",
+   "fix": "Rav Pappa and Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "דאמר שמואל המוכר שטר חוב לחבירו וחזר"
+   },
+   "problem": "The rule that one who sold a debt document can still forgive the debt is Shmuel's, not Rav Pappa's. The summary and the source notes on the same step name Shmuel.",
+   "fix": "Shmuel (Shmuel's rule; what Shmuel said)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: to the injured person.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ומילי לא משתעבדי. לניזק"
+   },
+   "problem": "The Gemara says only that words are not pledged. The addition 'to the injured person' is Rashi's.",
+   "fix": "Rashi explains: to the injured person."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A wife who sold her marriage contract would certainly forgive it to her husband",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "כל לגבי בעל ודאי מחלה ליה"
+   },
+   "problem": "No halacha is stated on these lines. This is a step in the Gemara's explanation, and a further suggestion is cut off at the foot of the amud, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "the groom rejects responsibility for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ומקבל עליו חתן אחריות"
+   },
+   "problem": "The Hebrew says the groom accepts responsibility for the dowry. That is what makes it guaranteed property.",
+   "fix": "in her marriage contract, and the groom accepts responsibility for it,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "\"And words are not pledged\" - to the injured person. \"And then",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "נכסים העומדים באחריות המקבל"
+   },
+   "problem": "The English belongs to Rashi line 36. This line defines guaranteed property.",
+   "fix": "is property that is the responsibility of the one who receives it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "is property that is the responsibility of the one who receives it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ומילי לא משתעבדי. לניזק: וחזר"
+   },
+   "problem": "The English belongs to Rashi line 25. This line explains that words are not pledged to the injured person, and opens the next comment.",
+   "fix": "\"And words are not pledged\" - to the injured person. \"And then"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "And the husband does use the profits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ואין הבעל אוכל פירות"
+   },
+   "problem": "The negative is dropped. The words quoted say that the husband does not use the profits, and the rest of the comment explains that.",
+   "fix": "\"And the husband does not use the profits\" - we do not say"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-089a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of an added gloss",
+   "quote": "This offsets the wife’s potential loss.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-089a-l09",
+    "quote": "מִשּׁוּם דְּאִיכָּא רְוַוח\nבֵּיתָא"
+   },
+   "problem": "The added closing sentence is muddled. Rav Shalman's gain for the household is why the wife does lose when the sale is taken from her (as the start of the same gloss says), not something that offsets her loss.",
+   "fix": "Therefore the witnesses did try to cause her a loss.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 262,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed page",
+  "The mishna reference (87a) and the Yevamot reference were not opened, since no other source may be used"
+ ]
+}

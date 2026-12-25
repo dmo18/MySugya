@@ -1,0 +1,300 @@
+{
+ "reviewId": "mc1-16a-c3",
+ "daf": "16a",
+ "pageReading": "Lines 1-4: the statement carried over from 15b (Rabbi Elazar in the name of Rav) says the whole mishna is Rabbi Tarfon; its first clause is about a courtyard set aside for one party's produce and for both parties' oxen, which is the damaged party's courtyard for shen and a public domain for keren. Lines 4-10: Rav Kahana reports that he said this before Rav Zevid of Neharde'a, who objected: the mishna limits the tooth to what is fit for the animal, but Rabbi Tarfon holds that unusual keren in the damaged party's courtyard pays full damage. Lines 10-13: with no speaker named, the mishna is the Rabbis and words are missing: five are tam, if warned they are mu'ad, shen and regel are mu'ad from the start, in the damaged party's courtyard. Lines 13-17: Ravina objects from the later mishna's \"how so?\". Lines 17-23: Ravina's own fuller wording, with the dispute of Rabbi Tarfon and the Rabbis and the other mu'ad animals. Lines 23-28: a baraita teaches the same. Lines 28-36: others raise it as a contradiction about the count of five, answered by Ravina's wording. Lines 37-39: not to crouch; Rabbi Elazar limits this to large jars; a baraita is offered as support and put aside, perhaps it means from the side. Lines 39-42: second version, even small jars are not its usual way; the baraita is raised as an objection and Rabbi Elazar answers, perhaps from the side. Lines 43-45: third version, mishna against baraita, Rabbi Elazar answers large jars and small jars. Lines 45-48: the bardelas is a nafreza (Rav Yehuda), which is an appa (Rav Yosef); objection from Rabbi Meir's added hyena, which Rav Yosef called an appa; answer, one is a male hyena and one a female, without saying which. Lines 48-51: a baraita on the male hyena's changes every seven years and on a person's spine becoming a snake, limited to one who did not bow at Modim. Lines 51-52: the Gemara quotes Rabbi Meir's words again and the amud ends; line 52 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Zevid repeated this before Rav Kahana of Neharde'a, who objected",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אמר רב כהנא אמריתה לשמעתא קמיה דרב זביד מנהרדעא ואמר לי"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Kahana reports that he said the teaching before Rav Zevid of Neharde'a, and Rav Zevid is the one who objects. The page summary and the source note on argumentFlow[2] have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every listed field: Rav Kahana repeated this before Rav Zevid of Neharde'a, who objected; the objector's speaker label is \"Rav Zevid of Neharde'a, as told by Rav Kahana\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In Ravina's reading the mishna holds separate groups",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     21
+    ],
+    "quote": "אלא אמר רבינא חסורי מחסרא"
+   },
+   "problem": "These lines state no halachic ruling. Ravina gives a fuller wording of the mishna, and one of its clauses is an open dispute between Rabbi Tarfon and the Rabbis. The bottom line is an invented ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar, in the version of \"some say\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "ולא לרבוץ: אמר רבי אלעזר"
+   },
+   "problem": "The step is the Gemara's quotation of the mishna's words. Rabbi Elazar speaks only after it, and the version of \"some say\" begins only at the end of line 39.",
+   "fix": "Gemara, quoting the mishna"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "obligated in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "ואם רבצה עליהן ברה\"ר פטור"
+   },
+   "problem": "Rashi says that the owner is exempt in the public domain, since this is an offshoot of regel. The text says the opposite.",
+   "fix": "exempt in the public domain"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the animal is walking, there are vessels beside it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     52
+    ],
+    "quote": "הצד כשהיא מהלכת ויש בצידה כלים ממעכתן בינה לכותל"
+   },
+   "problem": "The Gemara says only \"perhaps from the side\". The walking, the vessels at its side and the wall are Rashi's explanation.",
+   "fix": "Rashi explains that the animal is walking, there are vessels beside it, and it crushes them between itself and the wall."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "How do the first three versions of Rabbi Elazar's teaching differ?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "איכא דאמרי א\"ר אלעזר לא תימא פכין גדולים"
+   },
+   "problem": "The answer compares two versions, the first and the second. There are only three versions in all, and the third again separates large jars from small ones.",
+   "fix": "How do the first two versions of Rabbi Elazar's teaching differ?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     51
+    ],
+    "quote": "דתניא צבוע זכר לאחר שבע שנים נעשה עטלף"
+   },
+   "problem": "Nothing on the page speaks of doubts or of a general rule of stringency. The baraita only tells of changes every seven years.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "the first clause does deal with a complete courtyard of the one who was damaged",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ורישא לאו בחצר הניזק גמורה עסקינן"
+   },
+   "problem": "Rashi says that the first clause does not deal with a complete courtyard of the one who was damaged. The \"not\" is missing.",
+   "fix": "and the first clause does not deal with a complete courtyard of the one who was damaged; for"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "as for making him exempt for shen and regel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ודקא מחייב ליה אשן ורגל"
+   },
+   "problem": "The Hebrew says that he is made liable for shen and regel, not exempt.",
+   "fix": "And as for making him liable for shen and regel"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "which explains all the mu'ad cases of the first chapter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "רבי טרפון כו'. הא ודאי לגבי שן"
+   },
+   "problem": "This English belongs to Rashi line 22. Line 7 says: Rabbi Tarfon, etc., surely this, for shen.",
+   "fix": "it is Rabbi Tarfon\", etc. - surely this, for shen,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "surely this, for shen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "כיצד דקמפרש לכולהו מועדין דפ\"ק"
+   },
+   "problem": "This English belongs to Rashi line 7. Line 22 says: \"Keitzad\", which explains all the mu'ad cases of the first chapter.",
+   "fix": "\"Keitzad\" [\"How so\"], which explains all the mu'ad cases of the first chapter,"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-016a-l10].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker the Hebrew does not name",
+   "quote": "Rav Kahana said: Actually it must be",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-016a-l10",
+    "quote": "אֶלָּא לְעוֹלָם רַבָּנַן הִיא"
+   },
+   "problem": "The Hebrew names no speaker for the answer. The added gloss gives it to Rav Kahana, while the English of l13 gives the same answer to Rav Zevid, and our write-up says that no speaker is named.",
+   "fix": "Rather, actually it must be that the entire mishna is in accordance with the opinion of the Rabbis (no speaker named)",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-016a-l12].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker the Hebrew does not name",
+   "quote": "According to Rav Kahana’s explanation",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-016a-l12",
+    "quote": "וְהֵיכָן הֶעָדָתָן? בַּחֲצַר הַנִּיזָּק"
+   },
+   "problem": "The same unnamed explanation is credited to Rav Kahana, against the English of l13, which credits it to Rav Zevid.",
+   "fix": "According to this explanation",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-016a-l13].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 speaker the Hebrew does not name, same-screen contradiction",
+   "quote": "as Rav Zevid suggests, that the mishna here",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-016a-l13",
+    "quote": "אֶלָּא אִי אָמְרַתְּ לָא אַיְירִי בַּהּ"
+   },
+   "problem": "Ravina's words name nobody. The gloss credits the explanation to Rav Zevid, while the English of l10 and l12 credits the same explanation to Rav Kahana.",
+   "fix": "But if you say, as the previous explanation suggests, that the mishna here",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 519,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Statements about the mishna on 24b and the exact identity of the animals: they are not on the packet's lines."
+ ]
+}

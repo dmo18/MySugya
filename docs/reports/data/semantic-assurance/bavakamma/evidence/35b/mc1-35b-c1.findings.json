@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-35b-c1",
+ "daf": "35b",
+ "pageReading": "Lines 1-14, Mishnah continued from 35a: both are exempt; if both oxen were one man's, both are liable (1-2). Large and small ox, or tam and mu'ad: the injured party names the large or the mu'ad, the damager the small or the tam; the one who takes from his fellow must bring proof (2-6). Two injured and two damaging oxen, large and small, or tam and mu'ad: the sides dispute which injured which; same rule (6-14). Lines 15-17: Rabbi Chiyya bar Abba infers that Sumakhos's colleagues dispute his rule that money in doubt is divided. Lines 17-20: Rabbi Abba bar Memel asks whether Sumakhos said it even for two certain claims; Rabbi Chiyya says yes. Lines 20-21: the Mishnah's wording shows two certain claims. Lines 22-37: Rav Pappa objects: then the latter clause is also two certain claims, and would refute Rabbah bar Natan (wheat and barley); a certain injured party with an unsure damager would refute him too; so the injured party is unsure and the damager certain, and the first clause likewise, but would Sumakhos divide there? Line 37: no, the first clause is a certain injured party and an unsure damager. Lines 37-39: the clauses are then unlike; certain/unsure and unsure/certain are one matter, certain/certain is another. Lines 39-42: Rabbah bar Natan's statement itself; it adds that he is completely exempt, even from the barley. Lines 42-44: objection from the two injured oxen; fit to take but does not have it; baraita that he is paid; he seized. Lines 44-47: objection from tam and mu'ad, open at the end of the amud. Line 48: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Both are obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שניהם פטורים"
+   },
+   "problem": "The Mishnah on this line says both are exempt. The label says the opposite, and contradicts the step's own text.",
+   "fix": "Both are exempt"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ברי וברי שמא וברי תרי מילי נינהו"
+   },
+   "problem": "The unit ends with the answer that these are two matters. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of the argument",
+   "quote": "accepts that for the latter clause",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     35
+    ],
+    "quote": "שמא אכתי לימא תהוי תיובתא דרבה בר נתן אלא דקאמר ניזק שמא וקאמר מזיק ברי"
+   },
+   "problem": "A certain injured party is rejected for the latter clause, because it would still refute Rabbah bar Natan. The latter clause is set with an unsure injured party.",
+   "fix": "it first tries the injured party as the certain one and rejects that for the latter clause."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states: since in the end they are not set in one matter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "וכיון דסוף סוף לאו בחדא מילתא מוקמת להו שפיר מצי ר' חייא"
+   },
+   "problem": "The Gemara says only that the first clause is not like the latter clause. The explanation that follows, about Rabbi Chiyya bar Abba and Rav Pappa's objection, is Rashi's.",
+   "fix": "Rashi explains: since in the end they are not set in one matter, ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three injured oxen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "היו הניזקין שנים אחד גדול ואחד קטן"
+   },
+   "problem": "The Mishnah speaks of two injured oxen, one large and one small, not three.",
+   "fix": "two injured oxen (in every place)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "הניזק אומר מועד הזיק את הגדול ותם את הקטן והמזיק אומר לא כי"
+   },
+   "problem": "There are two sides, the injured party and the damager.",
+   "fix": "the two sides disagree"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah bar Natan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "תנן היו הניזקין שנים אחד גדול ואחד קטן וכו' הא לא מייתי ראיה שקיל כדקאמר מזיק אמאי"
+   },
+   "problem": "This is the Gemara's objection from the Mishnah against Rabbah bar Natan. He does not raise it himself.",
+   "fix": "Gemara, citing the Mishnah"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rabbah bar Natan says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "הא לא מייתי ראיה שקיל כדקאמר מזיק ואמאי חטין ושעורין נינהו"
+   },
+   "problem": "The page gives no halachic decision like Rabbah bar Natan, and an objection to him is still open when the amud ends, as the topic's own resolution says. Under P3 the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in doubt is divided. And from our Mishnah we hear",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דתרוייהו מדחו ליה: שניהם חייבין. מפרש בגמרא"
+   },
+   "problem": "The English belongs to Rashi line 8. This line explains why both are exempt and says that \"both are liable\" is explained in the Gemara.",
+   "fix": "\"Both are exempt\" - for both of them push him off. \"Both are liable\" - this is explained in the Gemara."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for both of them push him off",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "בספק חולקין וממתני' שמעינן"
+   },
+   "problem": "The English belongs to Rashi line 1. This line ends the quotation that money in doubt is divided and begins what is heard from our Mishnah.",
+   "fix": "in doubt is divided. And from our Mishnah we hear"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "that I am not exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ברי ואפילו היכא דנתבע טוען ברי לי שאיני חייב"
+   },
+   "problem": "The one being claimed from says that he is certain he is not liable. The English makes him say the opposite.",
+   "fix": "that I am not liable\"; and even so, since the court"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "since in the end it is in one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "וכיון דסוף סוף לאו בחדא מילתא מוקמת להו"
+   },
+   "problem": "Rashi says that the clauses are NOT set in one matter. The English drops the negative, so the comment (lines 36 to 40) says the opposite.",
+   "fix": "the latter clause\" - and since in the end it is not in one"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 295,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: not possible from the packet.",
+  "The Mishnah reference Shevuot 38b and the baraita reference 46a: checked from memory only, not in the packet."
+ ]
+}

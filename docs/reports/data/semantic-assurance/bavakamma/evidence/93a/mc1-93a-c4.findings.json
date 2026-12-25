@@ -1,0 +1,212 @@
+{
+ "reviewId": "mc1-93a-c4",
+ "daf": "93a",
+ "pageReading": "Lines 1-2: end of Rabbah bar Mari's answer from 92b, the verse 'I send an angel'. Lines 2-5: Rava asks Rabbah bar Mari the source of 'after a property owner drag wood'; answer, the verse about Lot. Lines 5-9: Rav Chanan, one who passes judgment on another to Heaven is punished first (Sarai and Sarah's death), only where there is judgment on earth. Lines 9-13: Rabbi Yitzchak, woe to the one who cries out; baraita, both are included but they hurry to the one who cries. Lines 13-20: Rabbi Yitzchak on an ordinary person's curse (Abimelech, Isaac's eyes). Lines 20-23: Rabbi Abbahu, be among the pursued. Lines 24-33: Rav Asi bar Chama asks Rava why the first clause differs from the latter; Rava, no one forgives limbs; objection from pain and a baraita; Rava silent, asks; Rav Sheshet, family blemish. Lines 31-38: Rabbi Oshaya, family blemish; Rava, limbs; Rabbi Yochanan, a yes like a no; baraita teaches so. Lines 38-42: break my jug is liable; contradiction from 'to guard and not to tear'; Rav Huna; Rabbah objects and distinguishes guarding from tearing. Lines 43-45: charity purse, Rav Yosef deposits and holds liable, Abaye objects, Rav Yosef answers that Pumbedita's poor have a fixed amount. Line 46: end of chapter.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.learnerQuestion",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[1].question",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye held him liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אפקדה רב יוסף גבי ההוא גברא"
+   },
+   "problem": "Rav Yosef and Abaye are exchanged throughout the topic. Rav Yosef deposited the purse, held the man liable and answered; Abaye raised the objection from the baraita. Rashi says Rav Yosef was the collector.",
+   "fix": "Rav Yosef deposited the purse and held the man liable; Abaye objected from the baraita; Rav Yosef answered that the poor of Pumbedita have a fixed amount."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "א\"ל רב אסי"
+   },
+   "problem": "The question about the first and latter clause is asked by Rav Asi bar Chama to Rava, not by a baraita.",
+   "fix": "Rav Asi bar Chama, to Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "On condition to be liable?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "על מנת לפטור"
+   },
+   "problem": "Rashi's question is on condition to be exempt, not liable; this reverses the case.",
+   "fix": "the other asked \"On condition to be exempt?\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "רבא אמר משום שאין אדם"
+   },
+   "problem": "The page states no halachic ruling and reports three explanations without choosing, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שהרי אבימלך קלל את שרה"
+   },
+   "problem": "Nothing on the page speaks of any accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in the Mishnah about Lot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "דכתיב וגם ללוט ההולך"
+   },
+   "problem": "The source about Lot is a verse in the Torah (Genesis 13:5), not a Mishnah.",
+   "fix": "in the verse about Lot, who went with Abram."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "On condition to be obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "על מנת לפטור"
+   },
+   "problem": "The lemma is 'on condition to be exempt'; the English says the opposite.",
+   "fix": "\"On condition to be exempt\""
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "a person does forgive the loss of his limbs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "לפי שאין אדם מוחל"
+   },
+   "problem": "Rashi says a person does not forgive the loss of his limbs; the negation is dropped.",
+   "fix": "said, because a person does not forgive the loss of his limbs\" - and the baraita is no difficulty,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "as it is written, \"And when he gives\", and even so it excludes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "פטור וברייתא דלעיל דקתני"
+   },
+   "problem": "The English of Rashi lines 17 and 37 is exchanged: line 17 says 'exempt. And the baraita above, which teaches Strike me', while line 37 (דכתיב וכי יתן) is the one about the verse.",
+   "fix": "Line 17: [the other] is exempt. And the baraita above, which teaches \"Strike me. Line 37: as it is written, \"And when he gives\", and even so it excludes."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Mishnah on 92a that is quoted by its opening words is not in the packet beyond what this amud quotes."
+ ]
+}

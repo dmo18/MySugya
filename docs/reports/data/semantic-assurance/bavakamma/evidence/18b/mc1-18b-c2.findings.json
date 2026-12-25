@@ -1,0 +1,280 @@
+{
+ "reviewId": "mc1-18b-c2",
+ "daf": "18b",
+ "pageReading": "Lines 1-13: end of Rav Sama's challenge from 18a (did you hear him). Rather, Rabbi Elazar's full damage is where there was warning and they differ on warning for pebbles (1-3). Objection from Rava's question (4-7). Answer for Rava: he asks within the Rabbis who disagree with Sumakhos; here both hold like Sumakhos, the Rabbis say half because of an unusual act with no warning, the dispute of Rabbi Tarfon and the Rabbis (7-13). Lines 13-18: did you hear that Tarfon's full damage is from the body; yes, from keren in the public domain and dayyo; objection that he rejects dayyo; he rejects it only where it refutes the kal vachomer. Lines 18-25: gufa, Rava's question (keren or derivative of regel); hopping baraita, read as hopping and propelling; three times proof rejected as one time, Sumakhos and Rabbis. Lines 25-30: dung on dough, Rav Yehuda vs Rabbi Elazar; rejected as one time; unusual, answered by a tight place; why not state the halacha; dung needed. Lines 30-34: Rami bar Yechezkel on the rooster, Rav Yosef citing the school of Rav on horse and donkey; proposal of three times cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "it is a derivative of regel, for it is its usual way and its damage is common",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "הא לא הוי לה תמות מעולם"
+   },
+   "problem": "The English of Rashi line 1 is the text of another line (it matches line 55). Line 1 says 'Did you hear him: this one never had the status of tam, and if as pebbles in'.",
+   "fix": "\"Did you hear him\" - for this one never had the status of a tam. And if it is as pebbles in"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "for this one never had the status of a tam. And if it is as pebbles in",
+   "hebrew": {
+    "src": "r",
+    "lines": 55,
+    "quote": "תולדה דרגל היא דהא אורחה הוא והזיקא מצוי"
+   },
+   "problem": "The English of Rashi line 55 is the text of line 1; the Hebrew here says it is a derivative of regel, its damage is common, it pays half, this is its warning and there is no other.",
+   "fix": "in its usual way, it is a derivative of regel, for it is its usual way and its damage is common, and even so it pays only half the damage. Therefore this is its warning, and it has no other warning."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "do set it up as pebbles of one time",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "לא תוקמא בצרורות דחד זימנא"
+   },
+   "problem": "Rashi says do NOT set it up as pebbles of one time; the English says do set it up.",
+   "fix": "Rava's question, that one pays from its body, do not set it up as pebbles of one time and in"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "that is narrow and has no room to move from there",
+   "hebrew": {
+    "src": "r",
+    "lines": 41,
+    "quote": "שהן תולדה דרגל גמיר"
+   },
+   "problem": "The English of Rashi line 41 is the text of line 57 (about dung and a narrow place). Line 41 finishes the point that the law was received about pebbles in their usual way.",
+   "fix": "their usual way, which are a derivative of regel, that it was received?) Or perhaps,"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "their usual way, which are a derivative of regel, that it was received?",
+   "hebrew": {
+    "src": "r",
+    "lines": 57,
+    "quote": "צר ואין לה מקום לזוז משם"
+   },
+   "problem": "The English of Rashi line 57 is the text of line 41; line 57 speaks of a narrow place with no room to move, dung not for its benefit, and all dung being for its benefit.",
+   "fix": "that is narrow and has no room to move from there. And we are dealing with [dung] that is not for its benefit, such as [an animal] with diarrhea, for if it is for its benefit, it is a derivative of shen. And it seems in my eyes that all dung is for its benefit,"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi gives three explanations",
+   "hebrew": {
+    "src": "r",
+    "lines": 20,
+    "quote": "לישנא אחרינא אלא בדאייעד"
+   },
+   "problem": "Rashi gives two explanations (the first, warned after acting unusually, and another version, warned after three times in the usual way), and the text itself lists only two.",
+   "fix": "Rashi gives two explanations"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Rabbi Elazar is like Rabbi Tarfon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ובפלוגתא דרבי טרפון ורבנן קמיפלגי"
+   },
+   "problem": "The Gemara says only that they disagree in the dispute of Rabbi Tarfon and the Rabbis; the statement that Rabbi Elazar is like Rabbi Tarfon is Rashi's (entry 47).",
+   "fix": "Rashi states that Rabbi Elazar is like Rabbi Tarfon"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "היכא דלא מפריך ק\"ו אית ליה דיו"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "היכא דלא מפריך ק\"ו אית ליה דיו"
+   },
+   "problem": "The page only explains Rabbi Tarfon's view; it states no ruling that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "It accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "לא בחד זימנא ובפלוגתא"
+   },
+   "problem": "The Gemara rejects the suggestion of three times (No, one time); the text says it accepts it.",
+   "fix": "It rejects this"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "לא בחד זימנא ובפלוגתא"
+   },
+   "problem": "The rejection is the anonymous Gemara's; Rava is the one who asked the question and does not speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Yosef's question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "בעי רבא יש העדאה לצרורות"
+   },
+   "problem": "The question these teachings are brought for is Rava's, not Rav Yosef's.",
+   "fix": "Rava's question"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, quoting the school of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "ואמר רב יוסף אמרי בי רב"
+   },
+   "problem": "Rav Yosef, not Rava, reports the school of Rav's statement (also 'Rava said that the school of Rav say' in the overview).",
+   "fix": "Rav Yosef, quoting the school of Rav"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "hopping is not mu'ad (an animal whose owner has been warned)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "הידוס אינו מועד"
+   },
+   "problem": "The gloss defines mu'ad as an animal inside a sentence where it describes the act of hopping, so it reads oddly.",
+   "fix": "hopping is not mu'ad (treated as already warned)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 535,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi's Old French gloss and the cross-reference to page 3a were not looked up outside the packet",
+  "Whether the shown English addition of a chicken in the hopping segment matches anything beyond this packet"
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-6a-c3",
+ "daf": "6a",
+ "pageReading": "Line 1: end of the answer from 5b, fire includes scorching a field and singeing stones. Lines 1-17: what does 'the common side' include? Abaye: stone, knife, load on a roof that fell in an ordinary wind. While moving it is fire (4-7); after rest and ownerless it is pit for Rav and Shmuel (8-12); not ownerless, pit for Shmuel (12-13). Answer: ownerless, but another force is involved; fire proves, pit proves, the argument goes around (13-17). Lines 17-28: Rava, a pit rolled by feet of people and animals; same check without the 'as they go' option; his act did not cause it; ox proves, pit proves. Lines 28-42: Rav Adda bar Ahava, baraita on gutters and caves, liable even with permission; as it goes it is his own force; after rest it is pit; answer: ownerless, but unlike the pit it is with permission. Line 42 is the catchword 'ox'; the argument is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמר אביי לאתויי"
+   },
+   "problem": "The case of the stone, knife and load on the roof is stated by Abaye, not Shmuel. The summary, the topic tag and topic 2's related link also say Abaye.",
+   "fix": "Abaye in each of these places"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "לשמואל דאמר כולם מבורו למדנו"
+   },
+   "problem": "The view that all of them are learned from his pit is Shmuel's, and the pair on ownerless objects is Rav and Shmuel (line 8 to 9), not Rav and Abaye.",
+   "fix": "for both Rav and Shmuel; for Shmuel, who says that we learned all of them from his pit; for Shmuel this is again the pit"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of the three answers the objection to the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בור תוכיח וחזר הדין"
+   },
+   "problem": "Only two categories answer each other here, fire and the pit. There is no third.",
+   "fix": "each of the two answers the objection to the other"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The ox shows that this is no reason to liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "שאין מעשיו גרמו לו שור יוכיח"
+   },
+   "problem": "The ox proves that the lack of his own act is no reason to exempt him. The sentence has the reversed term.",
+   "fix": "The ox shows that this is no reason to exempt."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "בור תוכיח וחזר הדין לא ראי זה כראי זה"
+   },
+   "problem": "The lines give Rava's case and its derivation. They state no halachic ruling and never say that the halacha follows it; other amoraim give other cases.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "includes what a Mishnah teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "לאתויי הא דתניא"
+   },
+   "problem": "The source is introduced with \"detanya\", a baraita. The rest of the topic calls it a baraita.",
+   "fix": "includes what a baraita teaches"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אע\"פ שברשות אם הזיקו חייבים לשלם"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a rule of stringency. The baraita only says that they must pay even though they had permission.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "לעולם דאפקרינהו ולא דמי לבור מה לבור שכן שלא ברשות"
+   },
+   "problem": "This is the Gemara's own answer to its question. The baraita ended on line 32.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "his stones, he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אבניו חייב באבנים"
+   },
+   "problem": "Rashi says that he is liable.",
+   "fix": "his stones, he is liable"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "it did no damage, and the feet of people and animals rolled it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שכן דרכו לילך כו'. אבל אלו"
+   },
+   "problem": "This is the English of entry 36. Entry 29 says something else.",
+   "fix": "they share\": \"Since its way is to go\" etc. - but these"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "they share\": \"Since its way is to go\" etc. - but these",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "לא הזיקה וגלגלה רגלי אדם ובהמה"
+   },
+   "problem": "This is the English of entry 29. Entry 36 says that the stone did no damage in its place and feet rolled it.",
+   "fix": "it did no damage, and the feet of people and animals rolled it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "did do the damage, but the feet of people and animals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "לא הזיקו אלא רגלי אדם ובהמה"
+   },
+   "problem": "Rashi says that this one's act did not do the damage. The negative is missing.",
+   "fix": "did not do the damage, but the feet of people and animals"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S2 or S3, reason not the page's own",
+   "quote": "This case is unlike the pit because the damage was not done where the thing was first put.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תאמר בהני שאין מעשיו גרמו לו"
+   },
+   "problem": "The Gemara's stated difference is that his act did not cause the damage; Rashi adds that the feet of people and animals did. The change of place is part of the case, not the stated reason.",
+   "fix": "This case is unlike the pit because his own act did not cause the damage; the feet that rolled it did.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-006a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against Rashi",
+   "quote": "i.e., when they are placed in the public domain,",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-006a-l09",
+    "quote": "הָנֵי נָמֵי, תְּחִילַּת עֲשִׂיָּיתָן לְנֵזֶק"
+   },
+   "problem": "He put the objects on his roof, not in the public domain. Rashi (entries 25 to 27) explains the phrase by his duty to foresee that they would fall in an ordinary wind, so it refers to placing them on the roof.",
+   "fix": "i.e., when they are placed on the roof,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 169,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Rashi's cross references (Chullin 17b, Bava Kamma 28b and 49b) and the project's Sefaria wording against outside sources: only the packet was open."
+ ]
+}

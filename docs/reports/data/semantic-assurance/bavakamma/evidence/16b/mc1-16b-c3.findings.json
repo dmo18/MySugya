@@ -1,0 +1,424 @@
+{
+ "reviewId": "mc1-16b-c3",
+ "daf": "16b",
+ "pageReading": "Lines 1-3: Rabbi Elazar says 'also the snake'. Objection from the mishna: he says tame animals are not mu'ad and the snake always is. Answer: teach 'snake'. Lines 3-8: Shmuel, a lion in the public domain: clawed and ate, exempt (usual way, shen in the public domain); tore and ate, liable (not its usual way). Lines 8-12: objection from the verse in Nahum phrase by phrase; tearing is for cubs, lionesses, lairs, dens. Lines 13-17: a baraita gives full damage for tearing and eating in the injured party's courtyard; answer: it tore to leave it and changed its mind; rejected. Lines 17-19: Rav Nachman bar Yitzchak: two cases. Lines 19-27: Ravina: a tame lion according to Rabbi Elazar, moved from Shmuel to the baraita; half damage? it had become mu'ad; why taught with shen? difficulty. Lines 27-29: Mishnah: tam pays half from its body, mu'ad full from the aliyah. Lines 30-34: Rabbi Elazar: the best of his property; Hezekiah buried beside the best of the family, David and Solomon. Lines 34-39: Asa's spices: Rabbi Elazar, many kinds; Rabbi Shmuel bar Nachmani, spices leading to lewdness. Lines 39-49: Jeremiah: Rabbi Elazar, suspected with a zonah; Rabbi Shmuel bar Nachmani, with a married woman; the anonymous Gemara tests 'pit' and 'for death' and answers both. Lines 49-53: Rava: make them stumble with unworthy recipients so that they get no reward. Lines 53-55: Hezekiah's honor, a yeshiva at his grave; Rabbi Natan and the Rabbis, one said three; the other is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "this is shen in the public domain, and he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "דהוה ליה שן ברשות הרבים ופטור"
+   },
+   "problem": "The Gemara says shen in the public domain is exempt. The step says liable, the reverse, and contradicts step 1 of the same topic.",
+   "fix": "this is shen in the public domain, and he is exempt"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "בעי למיתנייה קשיא"
+   },
+   "problem": "No halacha is decided on these lines. The Gemara is analysing Shmuel's statement and the topic ends with a difficulty, so the bottom line must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava and Rabbi Shmuel bar Nachmani explain two verses differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "רבי אלעזר אמר זיני זיני ר' שמואל בר נחמני"
+   },
+   "problem": "The disputant of Rabbi Shmuel bar Nachmani in both disputes is Rabbi Elazar, not Rava. The same field names Rava for the spices and for the pit.",
+   "fix": "Rabbi Elazar and Rabbi Shmuel bar Nachmani explain two verses differently (and Rabbi Elazar in the two later places)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava; Rabbi Shmuel bar Nachmani",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "רבי אלעזר אמר שחשדוהו מזונה"
+   },
+   "problem": "Both disputes are between Rabbi Elazar and Rabbi Shmuel bar Nachmani. Rava does not speak in them.",
+   "fix": "Rabbi Elazar; Rabbi Shmuel bar Nachmani"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava said: many kinds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "רבי אלעזר אמר זיני זיני"
+   },
+   "problem": "Rabbi Elazar says this, as the step's own source note states.",
+   "fix": "Rabbi Elazar said: many kinds"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava said that they suspected him with a zonah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "רבי אלעזר אמר שחשדוהו מזונה"
+   },
+   "problem": "Rabbi Elazar says this, not Rava.",
+   "fix": "Rabbi Elazar said that they suspected him with a zonah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "as Rava explains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "רבי אלעזר אמר זיני זיני"
+   },
+   "problem": "The explanation of many kinds is Rabbi Elazar's.",
+   "fix": "as Rabbi Elazar explains"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar then explains another verse as Jeremiah's request",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "דרש רבא מאי דכתיב"
+   },
+   "problem": "Rava expounds this verse, not Rabbi Elazar. The page summary correctly says Rava.",
+   "fix": "Rava then explains another verse as Jeremiah's request"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "דרש רבא"
+   },
+   "problem": "The step's lines open with \"Rava expounded\".",
+   "fix": "Rava"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "According to Rabbi Elazar, why did Jeremiah ask",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "דרש רבא"
+   },
+   "problem": "The teaching about charity is Rava's.",
+   "fix": "According to Rava, why did Jeremiah ask"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "אלא למאן דאמר שחשדוהו מזונה מאי למות שהשליכוהו לבאר טיט"
+   },
+   "problem": "The answer about the pit of mud is the anonymous Gemara's. Rava is named only afterwards, for the next teaching.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "said four, which Rashi explains as four days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "חד אמר שלשה"
+   },
+   "problem": "The first opinion is three, not four.",
+   "fix": "said three, which Rashi explains as three days"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One opinion says four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "חד אמר שלשה"
+   },
+   "problem": "The first opinion is three, not four.",
+   "fix": "One opinion says three"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "said four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "חד אמר שלשה"
+   },
+   "problem": "The page says \"one said three\". The correction quotes it as four.",
+   "fix": "said three"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What does the number four refer to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "שלשה. ימים הושיבו שם ישיבה"
+   },
+   "problem": "The number is three. The question also contradicts its own answer, \"Three days\".",
+   "fix": "What does the number three refer to"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "מלמד שהושיבו ישיבה על קברו"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: students, to study Torah there.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "ישיבה. תלמידים לעסוק שם בתורה"
+   },
+   "problem": "This explanation is Rashi's, not the Gemara's. The Gemara says only that they set up a yeshiva at his grave.",
+   "fix": "Rashi explains: students, to study Torah there."
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he is liable, since this is its usual way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אכלה פטור דאורחיה הוא"
+   },
+   "problem": "Rashi says exempt.",
+   "fix": "he is exempt, since this is its usual way"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "is two matters: it tore apart an animal and left it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "והכתיב ומחנק ללבאותיו. אלמא"
+   },
+   "problem": "The English belongs to Rashi line 29, not to this line.",
+   "fix": "but it is written, \"and strangles for its lionesses\", so"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "but it is written, \"and strangles for its lionesses\", so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "תרי מילי נינהו טרפה בהמה והניחה"
+   },
+   "problem": "The English belongs to Rashi line 11, not to this line.",
+   "fix": "is two matters: it tore apart an animal and left it,"
+  },
+  {
+   "id": "F21",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "was said about Shmuel's; rather",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אלא ודאי דרבינא לא אדשמואל אתמר"
+   },
+   "problem": "The Hebrew has \"not\": Ravina's statement was not said about Shmuel's. The English dropped it and reverses the comment.",
+   "fix": "was not said about Shmuel's; rather, if there is a place"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 630,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page",
+  "Where verses are cited by chapter and verse, they were checked from memory only, since no outside source may be opened"
+ ]
+}

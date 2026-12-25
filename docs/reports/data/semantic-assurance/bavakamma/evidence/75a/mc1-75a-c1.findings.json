@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-75a-c1",
+ "daf": "75a",
+ "pageReading": "Lines 1-2: end of the answer begun on 74b, it was not in court; against it a baraita, 'for you already admitted'. 2-6: suggestion that the two wordings are a tannaitic dispute about one who admits to a fine and then witnesses come (no witnesses: liable; already admitted: exempt). 6-10: rejected; all hold exempt and they differ whether it was outside or in the court. 10-12: Rav exempts, Shmuel holds liable. 12-16: Rava bar Ahilai derives Rav's view from himatzei timatzei, extra beside asher yarshiun. 16-18: Shmuel needs that verse for the thief himself, as the school of Chizkiyah taught. 18-22: Rav objects from the baraita of the thief who saw witnesses approaching and pays only the principal; Shmuel: the witnesses turned back. 22-24: the end of the baraita, Rabbi Elazar son of Rabbi Shimon says let witnesses come and testify, so the first tanna says no. 24-27: Shmuel follows Rabbi Elazar son of Rabbi Shimon. 27-33: for Shmuel it is certainly a tannaitic dispute (Rashi: the first tanna cannot agree with him); Rav can fit even Rabbi Elazar son of Rabbi Shimon, who spoke only of admission out of fear. 33-38: Rav Hamnuna: Rav's view is reasonable for 'I stole', which makes him liable for the principal, but not where he denied the theft, witnesses came, and he then admitted slaughter and sale. 38-42: Rava refutes the elders of the school of Rav from Rabban Gamliel, whose case Rav Chisda put to Rav Huna without getting that answer. 42-46: Rabbi Chiya bar Abba in the name of Rabbi Yochanan makes the same distinction. 46-50: Rav Ashi: the Mishnah and a baraita point this way; quotes the Mishnah (two witnesses to the theft) and asks why it is not worded more simply. 51: catchword. The argument is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "the court was sitting, and it was not the place where the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לא היו בית דין יושבין"
+   },
+   "problem": "Rashi says the court was NOT sitting. The English drops the negative and says the opposite, against step 1 of the first topic too.",
+   "fix": "the court was not sitting, and it was not the place where the"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "for he cannot say that the first tanna stands",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אלא לאו שמע מינה חד למודה"
+   },
+   "problem": "The English belongs to Rashi line 21. This line says: himself; rather, is it not to learn from it, one is for one who admits.",
+   "fix": "himself! Rather, is it not to learn from it: one [verse] is for one who admits"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "Rather, is it not to learn from it: one [verse] is for one who admits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דהא לא מצי למימר דתנא קמא קאי"
+   },
+   "problem": "The English belongs to Rashi line 5. This line says that Shmuel cannot say that the first tanna stands with him.",
+   "fix": "for he cannot say that the first tanna stands"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "that one who admits to a fine is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "שהמודה בקנס פטור"
+   },
+   "problem": "Rashi says that one who admits to a fine is exempt. The English says liable, which reverses the rule and destroys the reasoning.",
+   "fix": "that one who admits to a fine is exempt; therefore this is not"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "A Mishnah with another wording",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "והתניא אמר לו"
+   },
+   "problem": "The quotation opens with vehatanya, the formula for a baraita, and the speaker field of the same step says baraita. The label calls it a Mishnah.",
+   "fix": "A baraita with another wording"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ובהא קמיפלגי"
+   },
+   "problem": "Nothing on the page speaks of later practice. The lines only offer two ways to explain the two wordings.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ובהא קמיפלגי האי תנא דאמר שכבר אין לך עדים סבר חוץ לב\"ד הוה"
+   },
+   "problem": "The lines state no halachic ruling. The Gemara only explains how two baraitot may differ about where the event took place, so the field must be empty.",
+   "fix": "Empty the field."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava says that he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "ושמואל אמר חייב"
+   },
+   "problem": "The one who disagrees with Rav, holds him liable and uses the verse for the thief himself is Shmuel (lines 12 and 16), not Rava. The topic's own source notes say Shmuel.",
+   "fix": "Replace Rava with Shmuel in all these fields."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel bar Ahilai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר רבא בר אהילאי"
+   },
+   "problem": "The sage who explains Rav's reason is Rava bar Ahilai. There is no Shmuel bar Ahilai on the page.",
+   "fix": "Rava bar Ahilai"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement of Rashi",
+   "quote": "Shmuel cannot say the first tanna disagrees with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "דהא לא מצי למימר דתנא קמא קאי כוותיה"
+   },
+   "problem": "Rashi says Shmuel cannot claim that the first tanna AGREES with him (stands with him). The text says the opposite, and the reason that follows then makes no sense.",
+   "fix": "Rashi explains that Shmuel cannot say the first tanna agrees with him"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three sets of witnesses in the second case.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ובאו עדים שגנב וחזר ואמר טבחתי ומכרתי ובאו עדים שטבח"
+   },
+   "problem": "The second case has two sets of witnesses, one to the theft and one to the slaughter and sale. The field itself then lists only two.",
+   "fix": "There are two sets of witnesses in the second case."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר רבא [קפחתי] לסבי דבי רב"
+   },
+   "problem": "The speaker who says he has struck down the elders of the school of Rav is Rava. Rav Ashi speaks only from line 46.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "according to three witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "גנב על פי שנים וטבח"
+   },
+   "problem": "The Mishnah speaks of two witnesses to the theft (al pi shenayim), not three. The source note on the last step has \"according to two\".",
+   "fix": "two witnesses; label: Why \"according to two\"?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 256,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "References to other pages (63b in the shown English, Sanhedrin 17b in Rashi) could not be looked up in the packet.",
+  "The Hebrew letters were not compared with a printed page."
+ ]
+}

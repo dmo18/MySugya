@@ -1,0 +1,290 @@
+{
+ "reviewId": "mc1-116b-c1",
+ "daf": "116b",
+ "pageReading": "Lines 1-4: end of the objection begun on 116a by Rav to Rabbi: a worker sent to bring cabbage and plums to a sick person who had died or recovered is paid in full. Reply: there the agent did his errand, here he did not. Lines 4-15: baraita on a caravan. Robbers: count by money, not persons. Hired guide: also by persons (Rashi: straying is a danger to life). Custom of donkey drivers is kept. They may agree to replace a lost donkey, not if lost by negligence; 'give me and I will guard' is refused. Obvious? Needed where he has another donkey: guarding one differs from guarding two. Lines 15-26: baraita on a ship in a storm: by weight, not money; sailors' custom; replacement of a lost ship, not by negligence, not if he went where ships do not go. Needed for Nisan (one rope) and Tishrei (two ropes), when he went in Nisan to the Tishrei place. Lines 26-41: baraita: one who rescued from robbers rescued for the common, unless he said 'for myself'. Question: if they can rescue, even the second part is common; if not, even the first is his. Rami bar Chama: partners, who may divide without consent. Rava: laborers, following Rav that a laborer may go back even at midday; verse 'servants to Me' and not servants to servants. Rav Ashi: a rescue with difficulty, depending on whether he made his intention known. Lines 41-44: Mishnah: stolen field taken by massikin: regional disaster, 'what is yours is before you'; because of the robber, he provides another field. Lines 44-48: Rav Nachman bar Yitzchak: massikin and matzikin are both right, with a verse for each. Lines 48-51: what case is 'because of the robber'? Only his land seized is known from the first part; so he pointed it out. Other version: non-Jews forced him to show his lands and he showed that one too. Lines 52-56: a man pointed out the Exilarch's wheat; Rav Nachman made him pay. Rav Huna bar Chiyya, sitting before Rav Nachman with Rav Yosef behind him, asked Rav Nachman: law or fine? Rav Nachman: it is our Mishnah, explained as pointing out. After he left, Rav Yosef asked Rav Huna bar Chiyya what difference it makes to him; cut off, with the catchword at line 56.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The reply compares the two cases by one question: did the agent carry out his errand?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הכא לא עביד שליח שליחותיה"
+   },
+   "problem": "No line of the topic says that the halacha follows this. The lines hold only an analytic reply to an objection, so a bottom line is invented.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that straying from the way in the desert is a danger to life.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "שטעות הדרך במדבר סכנת נפשות היא"
+   },
+   "problem": "This reason is Rashi's (entries 3 and 4). The baraita and the Gemara give no reason for counting persons for the guide.",
+   "fix": "Rashi explains that straying from the way in the desert is a danger to life."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three ropes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ובתשרי מרחקי תרי אשלי"
+   },
+   "problem": "In Tishrei the boats keep two ropes' length away, not three. The step's own source note and the shown English also say two.",
+   "fix": "Change three ropes to two ropes in every field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three can give very different shares",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מחשבין לפי משאוי ואין מחשבין לפי ממון"
+   },
+   "problem": "Only two measures are named, weight and money value, both in the sentence itself and in the baraita. There is no third.",
+   "fix": "the two can give very different shares"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rami bar Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "רבא אמר הכא בפועלין עסקינן"
+   },
+   "problem": "The answer about laborers is Rava's. Rami bar Chama gave the previous answer, about partners.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "לא צריכא דאחוי אחוויי"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page mentions the Rambam or later practice. The sentence is added from outside the page.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].display.hint",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.learningBlocker",
+    "sugyot[5].argumentFlow[1].speaker",
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].argumentFlow[2].text",
+    "sugyot[5].argumentFlow[3].speaker",
+    "sugyot[5].argumentFlow[3].text",
+    "sugyot[5].argumentFlow[4].speaker",
+    "sugyot[5].argumentFlow[5].text",
+    "sugyot[5].misconceptions[0].misconception",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].visualizableElements[0].item",
+    "sugyot[5].quizSeeds[0].question",
+    "sugyot[5].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "אתא לקמיה דרב נחמן חייביה רב נחמן לשלומי"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Nachman is the judge who made the man pay and who answers from the Mishnah. Rav Huna bar Chiyya sat before him, with Rav Yosef behind, and asked whether it was the law or a fine. Rav Yosef's later question is addressed to Rav Huna bar Chiyya. The page summary, the source notes and the related-topic reason have it right.",
+   "fix": "Exchange the two names back in every listed field: Rav Nachman judges and answers; Rav Huna bar Chiyya asks, and Rav Yosef speaks to Rav Huna bar Chiyya."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7",
+   "quote": "really it is about any other person, and in a case where they can",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דורמסקנין. פרושים לשון מורי"
+   },
+   "problem": "This English does not translate this line. It belongs to entry 39 (Rav Ashi's case). Entry 1 explains the word for plums.",
+   "fix": "\"Plums\" - perushim [it seems, a word for plums]; this is my teacher's explanation. Another explanation: adrofi'ish [a foreign word], and it is a plant"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7",
+   "quote": "\"Plums\" - perushim [it seems, a word for plums]; this is my teacher's explanation. Another explanation: adrofi'ish [a foreign word], and it is a plant",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "לעולם באיניש דעלמא וכגון דיכולין"
+   },
+   "problem": "This English is the comment on plums from entry 1. Entry 39 says that Rav Ashi's case is about any other person, where they can rescue with difficulty.",
+   "fix": "really it is about any other person, and in a case where they can"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7",
+   "quote": "on it\" - and he acquires it from ownerless property. \"Rav Ashi said\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "מרחקים חד אשלא מלא חבל משפת"
+   },
+   "problem": "This English belongs to entry 38 (the laborer who acquires from ownerless property). Entry 18 explains keeping one rope's length from the bank.",
+   "fix": "they keep one rope away, a full rope's length from the bank of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7",
+   "quote": "they keep one rope away, a full rope's length from the bank of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "וזכי מהפקירא"
+   },
+   "problem": "This English belongs to entry 18 (the rope's length from the bank). Entry 38 says that the laborer goes back on it and acquires from ownerless property, and then opens Rav Ashi's answer.",
+   "fix": "on it\" - and he acquires it from ownerless property. \"Rav Ashi said\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew / P7",
+   "quote": "even if the other does want it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "ואפי' לא ירצה חבירו"
+   },
+   "problem": "Rashi says that a partner divides even if the other does NOT want it. The English drops the negative and reverses the point, which is division without the other's consent.",
+   "fix": "divides\" - and even if the other does not want it. \"[If] he said it,"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-116b-l34].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss",
+   "quote": "who were hired to protect the caravan",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-116b-l34",
+    "quote": "הָכָא בְּפוֹעֲלִין\nעָסְקִינַן"
+   },
+   "problem": "The Hebrew says only laborers. Rashi (entries 36 and 37) describes them as hired by the owners of the ship, and does not say that they were hired as guards.",
+   "fix": "who were hired by the owners",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 819,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The meaning of the foreign words in Rashi entry 1 (peirushim, adrofi'ish) was not checked outside the page.",
+  "Differences between the print and the pointed text (line 10 and line 20, 'he will provide' against 'we will provide') cannot be decided from the page.",
+  "Verse references were checked from memory only, since no outside source was allowed."
+ ]
+}

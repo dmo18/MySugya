@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-29a-c2",
+ "daf": "29a",
+ "pageReading": "Lines 1-6: end of the baraita from 28b (the Sages: exempt in human law, liable in Heaven's law); the Sages concede to Rabbi Meir liability for stone, knife, load fallen from the roof in a common wind; Rabbi Meir concedes exemption for pitchers in an uncommon wind. Lines 6-12: Abaye: two disputes, at the time of the fall (is a stumbler negligent) and after it (one who abandons his hazards). Lines 12-15: the Gemara proves it from the mishna's two cases, water and shards. Lines 15-19: the baraita too is about two; how does the camel fit at the time of the fall? Lines 20-23: Rav Acha: a flooded river; rejected (other road: negligent; none: forced); rather he stumbled and the camel stumbled over him. Lines 24-26: what intention is there after the fall? Rav Yosef and Rav Ashi: intent to acquire the shards. Lines 26-31: Rabbi Elazar: the dispute is at the time of the fall; then after the fall all exempt (but Rabbi Meir) or all liable (but the Rabbis)? rather even at the time of the fall, as Abaye. Line 32: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Since the mishna is about three cases, the baraita is also about three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "ומדמתניתין בתרתי ברייתא נמי בתרתי"
+   },
+   "problem": "The Gemara says two (tartei), not three; the learner question also speaks of 'the three disputes' although there are two.",
+   "fix": "Since the mishna is about two cases, the baraita is also about two. (learnerQuestion: the two disputes; label: The baraita is also about two)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "רבי אלעזר אמר בשעת נפילה מחלוקת"
+   },
+   "problem": "The statement 'the dispute is at the time of the fall' is Rabbi Elazar's; the whole topic attributes it to Rabbi Meir.",
+   "fix": "Rabbi Elazar (says the dispute is at the time of the fall; his words; he teaches the same as Abaye)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והא איכא ר\"מ דמחייב"
+   },
+   "problem": "The one who makes him liable after the fall is Rabbi Meir, not Rabbi Elazar.",
+   "fix": "But there is Rabbi Meir, who makes him liable. (coreTension: Rabbi Meir and the Rabbis do disagree about it)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אלא מאי בשעת נפילה אף בשעת נפילה"
+   },
+   "problem": "The page only explains what Rabbi Elazar meant; it states no halachic ruling, so the bottom line must be empty.",
+   "fix": ""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, the Sages (continued from 28b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "וממאי מדקתני תרתי"
+   },
+   "problem": "'And from where? Since it teaches two' is the Gemara's own question and proof about the mishna, not words of the Sages in the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "In the Mishnah, in which case does Rabbi Meir concede",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "חכמים לר\"מ באבנו סכינו ומשאו"
+   },
+   "problem": "The concessions are stated in the baraita, not in the Mishnah.",
+   "fix": "In the baraita, in which case does Rabbi Meir concede ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If he no longer intends to acquire them he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "מתכוין שוב לזכות בהן פטור"
+   },
+   "problem": "Rashi says that if he does not intend to acquire them he is exempt, not obligated; the sentence also contradicts its own reason.",
+   "fix": "If he no longer intends to acquire them he is exempt"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אי דאיכא דרכא אחרינא פושע הוא"
+   },
+   "problem": "Nothing on the page or in Rashi mentions doubt or any rule of stringency; the claim is added and false.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "from the same expression as \"sarua and kalut\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "דלא סליק: ברוח שאין מצויה"
+   },
+   "problem": "This English belongs to Rashi line 27; line 2 says 'he did not remove it; in an uncommon wind, for it is beyond his control; rather Abaye said, two'.",
+   "fix": "he did not remove it. \"In an uncommon wind\" - for it is beyond his control. \"Rather, Abaye said: about two things"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "he did not remove it. \"In an uncommon wind\" - for it is beyond his control",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שרעתא. לשון שרוע וקלוט"
+   },
+   "problem": "This English belongs to Rashi line 2; line 27 explains sra'ta from 'sarua and kalut' (Leviticus).",
+   "fix": "\"Flooded part\" [sra'ta] - from the same expression as \"sarua and kalut\" (Leviticus"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "that he is liable, [holds] that where he gave up ownership",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "פטור [ס\"ל] דהפקיר רשותו ולא"
+   },
+   "problem": "The Hebrew says Rabbi Yehuda holds him exempt, not liable.",
+   "fix": "that he is exempt, [holds] that where he gave up ownership of his domain but did not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "\"and he did remove it\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "בברייתא ולא סלקה ולא"
+   },
+   "problem": "The Hebrew says 'and he did not remove it'.",
+   "fix": "since it teaches in the baraita \"and he did not remove it\" and \"he did not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 361,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse Leviticus 22:23 was checked from memory only; no outside text was opened.",
+  "Printed letters against a scan of the Vilna page."
+ ]
+}

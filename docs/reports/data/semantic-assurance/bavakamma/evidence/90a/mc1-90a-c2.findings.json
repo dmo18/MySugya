@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-90a-c2",
+ "daf": "90a",
+ "pageReading": "Lines 1-2: end of Rava's rule from 89b: consecration, chametz and freeing a slave remove a lien. 2-4: is Rava's rule a dispute of tannaim? No, all accept it; here the Sages strengthened the husband's lien. 4-7: alternatively none of these tannaim accepts the Usha ordinance and they dispute whether owning produce is like owning the body. 7-20: baraita on a slave sold but serving 30 days: R. Meir first owner (under him), R. Yehuda second (his money), R. Yosei both (doubt, capital doubt is lenient), R. Eliezer neither. 20-21: Rava derives R. Eliezer from 'his money', his alone. 21-24: the Gemara asks whom Ameimar follows (husband and wife selling melog property do nothing): R. Eliezer. 24-30: who taught the baraita that a half slave and a partners' slave do not go free through extremities? Rav Mordekhai to Rav Ashi: in Rava's name, R. Eliezer; 'his slave' means his alone. 30-37: Mishnah: blow a sela (R. Yehuda in the name of R. Yosei HaGelili: a maneh), slap 200, backhand 400, five more acts 400; continues on 90b; line 37 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "בדין יום או יומים"
+   },
+   "problem": "The page and Exodus 21:21 say a day or two days, not a day or three days; the number is wrong throughout this topic.",
+   "fix": "a day or two days (and 'for a day or two')"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי יהודה אומר משום ר' יוסי הגלילי"
+   },
+   "problem": "The names are exchanged: the Mishnah says Rabbi Yehuda says in the name of Rabbi Yosei HaGelili, not Rabbi Yosei in the name of Rabbi Yehuda HaGelili. In the misconception, 'Rabbi Yosei's maneh' and the other mentions follow the same swap.",
+   "fix": "Rabbi Yehuda, in the name of Rabbi Yosei HaGelili"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Mordekhai to Rav Ashi, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "כמאן אזלא הא דאמר אמימר"
+   },
+   "problem": "The question about Ameimar is asked by the anonymous Gemara; Rav Mordekhai speaks to Rav Ashi only later, on line 27, about the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "כמאן כרבי אליעזר"
+   },
+   "problem": "Nothing on this amud or in its Rashi says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (accepts / rejects)",
+   "quote": "if everyone rejects Rava's rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לא דכולי עלמא אית להו דרבא"
+   },
+   "problem": "The first answer says everyone accepts Rava's rule.",
+   "fix": "if everyone accepts Rava's rule"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "מתני' התוקע לחבירו נותן לו סלע"
+   },
+   "problem": "The five acts are part of the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "התוקע לחבירו נותן לו סלע"
+   },
+   "problem": "The page states no halachic decision; the field adds that the halacha follows a conclusion and leaves out the disputed first sum.",
+   "fix": "Leave finalRuling empty, or give only the Mishnah's stated sums as the Mishnah's rule."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (forbidden / permitted)",
+   "quote": "and become permitted for benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ונאסרין בהנאה"
+   },
+   "problem": "Rashi says the shrouds become forbidden for benefit.",
+   "fix": "and become forbidden for benefit"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "for there this one has a share in all of it, to take half,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "דמחוסר גוביינא שהיה עומד החמץ"
+   },
+   "problem": "This line has the English that belongs to entry 45.",
+   "fix": "so that it still needs to be collected, for the chametz was standing"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "so that it still needs to be collected, for the chametz was standing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "דהתם יש לזה חלק בכולו ליטול חצי"
+   },
+   "problem": "This line has the English that belongs to entry 12.",
+   "fix": "for there this one has a share in all of it, to take half,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "And they are comparable to partners in general",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "ולא דמו לשותפין דעלמא"
+   },
+   "problem": "Rashi says they are not comparable to ordinary partners; the negation is lost, and this also contradicts the topic's learningBlocker.",
+   "fix": "And they are not comparable to partners in general,"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S2 undecided answers presented as decided (rated low)",
+   "quote": "the Gemara says that the Sages strengthened the lien of a husband",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ואיבעית אימא דכולי עלמא לית להו"
+   },
+   "problem": "This is only the first of two answers; the second does without the strengthening, and the Gemara does not choose.",
+   "fix": "and one answer says that the Sages strengthened the lien of a husband.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-090a-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss against the Hebrew and Rashi",
+   "quote": "man or a woman,</b> i.e., a husband or a wife",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-090a-l21",
+    "quote": "אִישׁ וְאִשָּׁה"
+   },
+   "problem": "The Hebrew says a man and a woman, and Rashi stresses that even both selling together do nothing; the English says 'or'.",
+   "fix": "a man and a woman, i.e., a husband and a wife",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 446,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Claims about what Rashi on 89b says (sugyot[0].prerequisiteKnowledge): the packet does not show 89b Rashi.",
+  "The cross reference page numbers printed inside Rashi (Arakhin, Pesachim, Kiddushin, Sanhedrin, Bekhorot) were not looked up."
+ ]
+}

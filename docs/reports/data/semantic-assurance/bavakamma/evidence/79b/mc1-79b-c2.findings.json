@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-79b-c2",
+ "daf": "79b",
+ "pageReading": "Lines 1-2: end of a question begun on 79a: rental of movables, do movables pass by deed? Rav Chisda: rental of land. Lines 3-5: R. Elazar: seen hiding in the woods, slaughtered or sold, pays four and five; he did not pull it; Rav Chisda: he hit it with a stick. Lines 6-7: seen, so a robber; since he hid from them he is a thief. Lines 7-16: who is a robber? R. Abbahu: like Benayahu; R. Yochanan: like the men of Shechem; why R. Abbahu did not use them (they hid), and R. Yochanan: they hid so people would not see and flee. Lines 16-26: students ask Rabban Yochanan ben Zakkai why stricter with a thief; answer on honor of servant and Master, eye and ear below, three verses. Lines 26-33: baraita, R. Meir's parable in R. Gamliel's name, two feast makers. Lines 33-38: R. Meir: power of work; R. Yochanan b. Zakkai: human dignity. Lines 38-46: Mishnah on small animals, chickens, pigs, dog, pigeon snares. Lines 46-47: first baraita (woods, Syria, outside the Land). Lines 47-52: second baraita (wildernesses of Judea and Akko, large animals, decree on the public, import, thirty days before a festival or son's feast). Lines 52-53: Gemara explains the last condition. Line 54: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "שכירות דקרקע"
+   },
+   "problem": "Nothing on this amud speaks of doubt or stringency; Rav Chisda only says that the rental of land is meant.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב חסדא שכירות דקרקע"
+   },
+   "problem": "Rav Chisda's line explains which rental is meant; the page states no halachic ruling in these words, and the claim that the halacha follows it is added.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "א\"ר חסדא שהכישה"
+   },
+   "problem": "The answer that he hit the animal with a stick is Rav Chisda's, not Rabbi Yochanan's.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ר' יוחנן אמר כגון בעלי שכם"
+   },
+   "problem": "The example of the men of Shechem, and the reply about why they hid, belong to Rabbi Yochanan, not Rav Chisda.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three people who made a feast",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לשני בני אדם שהיו בעיר"
+   },
+   "problem": "The parable is about two people, not three.",
+   "fix": "two people who made a feast"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three reasons are given",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     36
+    ],
+    "quote": "אמר רבי מאיר בא וראה"
+   },
+   "problem": "Only two reasons are given for five and four: Rabbi Meir's (work) and Rabban Yochanan ben Zakkai's (human dignity).",
+   "fix": "two reasons are given"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "God was stringent with him in the payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "לפיכך היקל הקב\"ה עליו בתשלומין"
+   },
+   "problem": "Rashi says that God was lenient with him (he pays only four), the opposite of stringent.",
+   "fix": "so God was lenient with him in the payment"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "was stringent with him in the payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "היקל הקב\"ה עליו בתשלומין"
+   },
+   "problem": "היקל means was lenient; the English says the opposite.",
+   "fix": "therefore the Holy One, blessed be He, was lenient with him in the payment."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "and he is like one who steals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ולא דומה לגנב"
+   },
+   "problem": "Rashi says that this is not like one who steals; the English drops the not and reverses it.",
+   "fix": "and he is not like one who steals"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English of a different line",
+   "quote": "and [others] close to the festival, he should not say:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "בארץ ישראל. משום ישוב"
+   },
+   "problem": "Rashi line 26 says 'in the Land of Israel, because of the settling of the Land of Israel'; the English shown belongs to line 51.",
+   "fix": "in the Land of Israel\" - because of the settling of the Land of Israel,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English of a different line",
+   "quote": "because of the settling of the Land of Israel,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שלשים יום וסמוך לרגל לא יאמר"
+   },
+   "problem": "Rashi line 51 says 'thirty days, and [others] close to the festival, he should not say'; the English shown belongs to line 26.",
+   "fix": "thirty days, and [others] close to the festival, he should not say:"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Where does the baraita allow small animals to be raised?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אבל מגדלין בסוריא ובמדברות"
+   },
+   "problem": "The answer and source are the Mishnah's; the baraitot give different places (woods, Syria even settled, the wildernesses of Judea and Akko).",
+   "fix": "Where does the Mishnah allow small animals to be raised?"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "First baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     49
+    ],
+    "quote": "לפי שאין גוזרין גזרה"
+   },
+   "problem": "The reason about a decree on the public is in the second baraita (tanya idakh), not the first.",
+   "fix": "Second baraita"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi on 80a and the Vilna print images were not checked beyond the packet."
+ ]
+}

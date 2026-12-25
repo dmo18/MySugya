@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-26b-c2",
+ "daf": "26b",
+ "pageReading": "L1-5: the Gemara asks for the source of liability for unintentional damage; Chizkiyah and his school: wound for wound (petza tachat patza); objection that it is needed for pain where there is damage; answer: it could have said petza befatza, so two things. L6-14: Rabbah, stone in lap never noticed: liable damages, exempt four things, Shabbat needs planned labor, exempt from exile, slave is the dispute of Rabban Shimon ben Gamliel and the Rabbis (baraita of the doctor master, L11-14). L14-19: knew and forgot: liable damages, exempt four, liable to exile (verse 'in error'), exempt Shabbat, slave dispute. L19-24: meant two threw four: liable, exempt four, Shabbat needs planned labor, exile excluded by asher lo tzadah, slave dispute. L24-30: meant four threw eight: same, Shabbat depends on saying 'wherever it wants'. L30-32: Rabbah, vessel thrown from roof broken by another with stick: exempt, broken vessel. L32-35: cushions below removed by another or himself: exempt, arrows stopped. L35-40: child thrown and received with sword: dispute of R. Yehuda ben Beteira and Rabbis; baraita of ten with ten sticks, cut off at 'they are all' with catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction of ruling reversed",
+   "quote": "he is exempt,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "לענין גלות. חייב"
+   },
+   "problem": "Rashi says liable (chayav) for exile in this first version; the English says exempt.",
+   "fix": "labor is what we need. \"For exile\" - he is liable,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that reverses the meaning",
+   "quote": "one who \"did lie in wait\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "משמע שלא צדה"
+   },
+   "problem": "Rashi reads \"who did NOT lie in wait\"; the English says \"did lie in wait\".",
+   "fix": "what it means: one who \"did not lie in wait\", who did not mean to aim"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; English of another line",
+   "quote": "from the top of the roof. \"Exempt\" - this one who broke it with a stick",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "חייב שהרי יש כאן מלאכת מחשבת"
+   },
+   "problem": "The line says he is liable because there is planned labor here; the English shown is that of line 44 and says Exempt.",
+   "fix": "he is liable, for there is planned labor here,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; English of another line",
+   "quote": "he is liable, for there is planned labor here,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "פטור. זה ששברו במקל"
+   },
+   "problem": "The line says from the top of the roof; Exempt - this one who broke it with a stick. The English says he is liable.",
+   "fix": "from the top of the roof. \"Exempt\" - this one who broke it with a stick"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of ruling",
+   "quote": "Now exempt for exile",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "לענין גלות חייב"
+   },
+   "problem": "The person who knew and forgot is liable for exile; the label says now exempt. It contradicts the step text.",
+   "fix": "Now liable for exile"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "because the Mishnah said \"in error\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "דאמר קרא בשגגה"
+   },
+   "problem": "The Gemara cites a verse (kera), not the Mishnah.",
+   "fix": "because the verse says \"in error\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "דתניא הכוהו עשרה"
+   },
+   "problem": "The ten-people statement is a baraita quoted by the Gemara, not Rabbah's words.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four cases of a throw",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ואמר רבה זרק תינוק"
+   },
+   "problem": "The amud has three roof cases from Rabbah (vessel and stick, vessel and cushions, child and sword), not four.",
+   "fix": "Rabbah gives three cases of a throw from the top of a roof."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 derived ruling and later practice",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ואמר רבה זרק כלי"
+   },
+   "problem": "The page states Rabbah's ruling only; it never says the halacha follows it.",
+   "fix": "Rabbah's ruling: one who breaks with a stick a vessel thrown from the roof is exempt, because he broke a broken vessel."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he is liable for exile",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "פרט לנתכוין לזרוק שתים"
+   },
+   "problem": "The Gemara only says the verse excludes this case; that he is liable is Rashi's first version (the topic's own learningBlocker says the Gemara does not say from what).",
+   "fix": "In Rashi's first version he is liable for exile"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P16 previous amud named; the question opens on this amud",
+   "quote": "Gemara (continued from 26a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "מנא הני מילי"
+   },
+   "problem": "The question begins on line 1 of this amud (26a ends only with the catchword), so it is not a continued statement.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-026b-l32].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss differs from Rashi on who is exempt",
+   "quote": "the one who threw the vessel is <b>exempt</b> from liability",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-026b-l32",
+    "quote": "וְסִלְּקָן – פָּטוּר"
+   },
+   "problem": "Rashi says the one exempted is whoever removed the cushions (even the thrower himself); the gloss names only the thrower, leaving another remover unaddressed.",
+   "fix": "the one who removed them, even the thrower himself, is exempt",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 470,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Tosefta reference number given in the shown English of 26b l10",
+  "Whether the Rambam statement matches the Rambam (not on the page)"
+ ]
+}

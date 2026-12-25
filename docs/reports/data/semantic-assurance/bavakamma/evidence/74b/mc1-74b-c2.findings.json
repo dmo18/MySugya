@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-74b-c2",
+ "daf": "74b",
+ "pageReading": "Lines 1-5: end of Rabbi Zeira's objection (both eye and tooth) and Abaye's answer from the verses. 5-15: Rav Idi bar Avin brings the Mishnah (stole by two witnesses) to show contradiction is the start of hazamah. 15-16: deflected: hazamah on slaughter first. 16-25: dispute of R. Yochanan and R. Elazar; concluded R. Elazar says they are not put to death. 25-27: two against two; Abaye: the victim came on his feet. 27-36: Mishnah, double but not four or five; R. Shimon on consecrated animals. 36-42: one witness teaches that admission then witnesses is liable, against Rav Huna. 42-48: Rav Chisda objects from Rabban Gamliel, Tavi and R. Yehoshua; Rav Huna: not before a court; but R. Yehoshua was head of the court. Left open; 49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[5].speaker",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].argumentFlow[6].speaker",
+    "sugyot[4].argumentFlow[8].label",
+    "sugyot[4].argumentFlow[8].text",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].misconceptions[1].correction",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Yehoshua objects from an incident",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "איתיביה רב חסדא לרב הונא"
+   },
+   "problem": "Throughout the topic Rav Chisda and Rabbi Yehoshua are exchanged. Rav Chisda objects to Rav Huna; in the incident Rabban Gamliel speaks to Rabbi Yehoshua, who says his words are nothing, and Rabbi Yehoshua (not Rav Chisda) was head of the court (lines 45-48).",
+   "fix": "Rav Chisda objects to Rav Huna; Rabban Gamliel meets Rabbi Yehoshua, who says 'your words are nothing'; the Gemara objects that Rabbi Yehoshua was head of the court."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "גנב ע\"פ שנים וטבח"
+   },
+   "problem": "The Mishnah's theft is established by two witnesses, not three.",
+   "fix": "two witnesses"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in three halves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "גנב ע\"פ שנים וטבח"
+   },
+   "problem": "A thing has two halves; the sentence then gives two points (theft by witnesses, slaughter by admission), resting on the two witnesses of the Mishnah.",
+   "fix": "in two halves"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable/exempt)",
+   "quote": "they then became exempt for a payment of three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ונתחייבו בתשלומי שלשה"
+   },
+   "problem": "Rashi says they became liable for the payment of three, not exempt.",
+   "fix": "they then became liable for a payment of three"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "שהוזמו על הטביחה תחילה"
+   },
+   "problem": "The page states no halacha here; the Gemara only deflects a proof, and the topic is analytical.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "הא קמ\"ל ע\"פ עצמו דומיא"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: the one they said was killed came before us alive",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "נהרג בא חי ברגליו לפנינו"
+   },
+   "problem": "These words are Rashi's explanation, not the Gemara's; the Gemara says only Abaye's three words.",
+   "fix": "Rashi explains: the one they said was killed came before us alive, on his feet."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between two lines)",
+   "quote": "for the halakha follows Rabbi Yehoshua ben Korchah, who said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "דהלכה כר' יהושע בן קרחה"
+   },
+   "problem": "The English of Rashi 37 and Rashi 41 is exchanged: each line shows the other line's translation.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "that is where witnesses did come afterward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "דלא באו עדים אחרי"
+   },
+   "problem": "Rashi says the exemption is where witnesses did not come afterward.",
+   "fix": "is exempt, that is where witnesses did not come afterward."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ואתו בתר הודאה חייב"
+   },
+   "problem": "Rashi says he is liable (chayav).",
+   "fix": "witnesses\" - and they came after the admission, he is liable."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ואי ס\"ד הכחשה"
+   },
+   "problem": "The conclusion 'if contradiction is not the start...' is the end of Rav Idi bar Avin's own argument, which steps 2 and 3 and the shown English credit to Rav Idi; the Gemara answers only from the word amri on line 15.",
+   "fix": "Rav Idi bar Avin",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "The daf number (72b) of the earlier Mishnah cited in the shown English of line 5",
+  "Rashi's bracketed reconstructions on entry 24 against another edition"
+ ]
+}

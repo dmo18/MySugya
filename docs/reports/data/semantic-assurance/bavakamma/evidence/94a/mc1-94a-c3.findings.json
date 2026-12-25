@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-94a-c3",
+ "daf": "94a",
+ "pageReading": "Lines 1-8: continuing the baraita of Guryon of Asporak (93b): Beit Shammai forbid, Beit Hillel permit. Beit Shammai: 'gam shneihem' includes changed items. Beit Hillel: 'hem' excludes them. Beit Shammai use 'hem' to exclude offspring; Beit Hillel learn two exclusions from 'hem'; 'gam' stays difficult for Beit Hillel.\nLines 8-13: Rabbi Eliezer ben Yaakov: challah from stolen wheat, ground, kneaded and baked: his blessing is scorning (Psalms 10:3).\nLines 13-20: Rabbi Shimon ben Elazar: the robber has the upper hand in a gain. Rav Sheshet: gained, he takes the gain; became worse, he says 'here is yours', because a change stands in its place. Objection: then also when it gained. Answer: enactment for those who repent.\nLines 20-26: baraita: pe'ah from standing grain, sheaves, pile until smoothed; after smoothing he tithes and gives. In the name of Rabbi Yishmael: even from the dough. Rashi: the first tanna holds he acquired it by the change.\nLines 26-39: Rav Pappa asks Abaye whether all these tannaim come to teach Beit Shammai's view; Abaye: the houses did not disagree on this. Rava: perhaps each spoke only of his own case: dye, the Most High, a blessing, a reversible worsening, pe'ah because of the extra 'ta'azov'; gifts to the poor are different.\nLines 39-49: Rabbi Yonatan asks about Rabbi Yishmael's reason: a change does not acquire, or it does and here the extra word decides. If the former, why the extra word, and why for the Rabbis? For the baraita of one who made his vineyard ownerless and harvested it: obligated in peret, olelot, forgotten produce and pe'ah, exempt from tithe.\nLines 49-58: Rav Yehuda in Shmuel's name: halacha like Rabbi Shimon ben Elazar. But Shmuel said one does not appraise for a thief or robber. Fine for Rava (reversible against irreversible worsening); for Abaye, who reads Rabbi Shimon ben Elazar of irreversible worsening, difficult. Abaye teaches another version, cut off at the foot. Line 58 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: wrong direction of a dispute",
+   "quote": "Forbidden or forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "בית שמאי אוסרין וב\"ה מתירין"
+   },
+   "problem": "The label makes both sides forbid. Beit Shammai forbid and Beit Hillel permit.",
+   "fix": "Forbidden or permitted"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three things from",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "תרתי שמעת מינה"
+   },
+   "problem": "The Hebrew says two (tartei): not their changes and not their offspring. The three fields say three, and also contradict the step label \"Two things from one word\".",
+   "fix": "Beit Hillel learn two things from \"they\"; two exclusions; Learn two things from it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דשינוי במקומו עומד"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אמר רבא ממאי"
+   },
+   "problem": "This challenge is said by Rava against Abaye. The step's own source note says Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "This is like the question of Rabbi Yishmael: what is Rabbi Yonatan's reason?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דבעי ר' יונתן מאי טעמא דר' ישמעאל"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rabbi Yonatan asks the question, and it is about the reason of Rabbi Yishmael, who allows pe'ah to be taken from dough.",
+   "fix": "Exchange the two names in every listed field: the question is Rabbi Yonatan's, the view and reason are Rabbi Yishmael's."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that ownerless property is exempt from all of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "דאע\"ג דהפקר פטור מכולם"
+   },
+   "problem": "The Gemara only quotes the baraita. That ownerless property is exempt from all of them, and that the extra words exclude this case, is Rashi's explanation.",
+   "fix": "Rashi explains that ownerless property is exempt from all of them, and the extra \"you shall leave\" teaches that this case does not count as ownerless for that exemption."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "מבעי ליה לכדתניא"
+   },
+   "problem": "The lines state no halachic ruling. They give a use for the extra words by quoting a baraita, and the topic's own resolution says the question about Rabbi Yishmael is not decided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "it became exempt in the tithe",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "נתחייב במעשר"
+   },
+   "problem": "Rashi says that once the pile was smoothed in the householder's hand it became obligated in the tithe, not exempt. This is the reason he tithes first.",
+   "fix": "in the hand of the householder, it became obligated in the tithe, for so"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "if he has already given it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אם לא נתנה כבר"
+   },
+   "problem": "The Hebrew has a negative: he separates pe'ah from the dough if he has not already given it.",
+   "fix": "pe'ah, if he has not already given it. But according to the first tanna,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7: English belongs to another line",
+   "quote": "And pe'ah too is understood from here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "בקוצרך תרי קראי תעזוב אותו למה"
+   },
+   "problem": "This line ends the verse and asks why two verses of \"you shall leave them\" are needed. The English shown is the translation of Rashi line 47 (escovier, and pe'ah too).",
+   "fix": "when you reap\". Two verses of \"you shall leave them\", why"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7: English belongs to another line",
+   "quote": "Two verses of \"you shall leave them\", why",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ופאה נמי מהכא משמע"
+   },
+   "problem": "This line gives the Old French word for tefa'er and says that pe'ah too is understood from here. The English shown is the translation of Rashi line 29.",
+   "fix": "\"escovier\" [a word in Old French]. And pe'ah too is understood from here,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 508,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The Tosefta reference (10:2) in the shown English of l13: the Tosefta is not in the packet.",
+  "The previous amud beyond the lines printed in the packet context, and any pointed text of it.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

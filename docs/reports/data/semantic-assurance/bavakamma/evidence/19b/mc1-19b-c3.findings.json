@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-19b-c3",
+ "daf": "19b",
+ "pageReading": "Lines 1-6: the exchange continued from 19a. Rabbi Yochanan's rule that half damage does not differ between domains is raised as an objection, since it seems to impose half damage for something sent flying with damage in the public domain. Answers: the damage was in the private domain (requiring 'I retract'), or he spoke of keren. Rashi: pebbles are always exempt in the public domain.\nLines 6-13: Rabbi Yehuda Nesia and Rabbi Oshaya discuss a swinging tail; must he hold it by the tail? Keren is distinguished as not its normal way; the question was about too much swinging. Lines 13-17: Rav Eina asks about the male organ, urge against intent; teiku.\nLines 17-30: Rav Huna on the string tied to a chicken. Neither the owner of the string nor of the chicken fits half payment, so the Mishnah is about a chicken that threw the string, and Rav Huna spoke separately of an ownerless string: tied by itself exempt, tied by a person liable, as a rolling pit (Rav Huna bar Manoach).\nLines 30-36: Mishnah on the tooth: fit food, clothing or vessels half, public domain exempt but pays the benefit; square, its sides, shop entrance, inside the shop.\nLines 36-41: baraita with domestic animal, wild animal, cow, donkey, dog, pig: full damage. Lines 41-43: Rav Pappa infers cat with dates and donkey with fish. Lines 43-45: Rav Yehuda on the donkey, bread full and basket half; it ate and then broke. Lines 45-47: a baraita giving half for bread, meat and cooked food is explained as a wild animal with roasted meat, a deer, or a domestic animal at a table. Line 48: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "they seem to make the owner exempt even when all of it happened in the public domain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אין חצי נזק חלוק לא לרשות היחיד ולא לרשות הרבים"
+   },
+   "problem": "The statement that half the damage does not differ between the domains would make the owner liable for half in the public domain too. That is why it is an objection. 'Exempt' reverses it.",
+   "fix": "they seem to make the owner liable even when all of it happened in the public domain"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda Nesia and Rav Eina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "רבי יהודה נשיאה ורבי אושעיא"
+   },
+   "problem": "The second Sage sitting at the entrance hall is Rabbi Oshaya, not Rav Eina. The page summary has it right.",
+   "fix": "Rabbi Yehuda Nesia and Rabbi Oshaya"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "בעי רב עינא"
+   },
+   "problem": "The question about the male organ is asked by Rav Eina, not Rabbi Oshaya. The step's own source note and the summary say Rav Eina.",
+   "fix": "Rav Eina"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "קרן לאו אורחיה הא אורחיה"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, mentions the Rambam or a ruling on this distinction.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, P17",
+   "quote": "In this baraita an animal is mu'ad",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "מתני' כיצד השן מועדת לאכול את הראוי לה"
+   },
+   "problem": "This topic is the Mishnah, not a baraita. The baraita begins only at the Gemara on line 36.",
+   "fix": "In this Mishnah an animal is mu'ad"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ופרה שאכלה שעורין וחמור שאכל כרשינן"
+   },
+   "problem": "These four cases are still the baraita opened by תנו רבנן on line 36. Rav Pappa speaks only from line 41 and builds on them.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רב פפא השתא דאמרת"
+   },
+   "problem": "The page reports Rav Pappa's inference. It nowhere states that the halacha follows it.",
+   "fix": "Delete the opening words and begin with Rav Pappa's statement, named as his."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number, same-screen contradiction",
+   "quote": "it gives four answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "דמטוי ואיבעית אימא בטביא ואיבעית אימא לעולם בבהמה ובפתורא"
+   },
+   "problem": "The Gemara gives three explanations of the baraita: a wild animal (with roasted meat, which only defends that explanation), a deer, or a domestic animal at a table. The topic's own resolution and misconception list three.",
+   "fix": "it gives three answers",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "the one who tied it is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "בעל התרנגול והקושר פטור"
+   },
+   "problem": "Rashi says that the one who tied the string is exempt, because no person tripped over his pit. The English says the opposite.",
+   "fix": "the one who tied it is exempt"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "for this is a proper",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "דהא לאו בור מעליא הוא"
+   },
+   "problem": "Rashi says that this is not a proper pit, since the damage was not done where he tied it. The negative לאו is dropped, so the comment reads as the opposite.",
+   "fix": "for this is not a proper"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "it is explained. \"What it benefited\" - this is not a full",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לקמן בהאי פירקין"
+   },
+   "problem": "The English belongs to Rashi line 50. This line introduces Rabbi Yochanan's statement, found below in this chapter (26a).",
+   "fix": "\"But Rabbi Yochanan said\" - below, in this chapter (folio 26a). \"When Rabbi Yochanan said\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"But Rabbi Yochanan said\" - below, in this chapter (folio 26a). \"When Rabbi Yochanan said\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "מה שנהנית. לאו תשלומין"
+   },
+   "problem": "The English belongs to Rashi line 1. This line ends the previous comment and says that 'what it benefited' is not a full payment.",
+   "fix": "it is explained. \"What it benefited\" - this is not a full"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 716,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Rashi's reference to 26a and 6a against those pages, which are not in the packet",
+  "The Old French gloss in Rashi line 5"
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-82b-c1",
+ "daf": "82b",
+ "pageReading": "Lines 1-3: continuing from 82a, he (Ezra) came and instituted combing; peddlers go around the towns for women's adornments, so that women not become unattractive to their husbands. Lines 3-7: immersion for men who had a seminal emission. Objection: it is Torah law, by the verse. Answer: Torah law is for terumah and sacred offerings; he instituted it even for words of Torah. Lines 7-15: ten things said about Jerusalem, listed without reasons. Lines 15-25: four of them (house, heifer, city led astray, leprous marks) are explained by a verse and the view that Jerusalem was not divided among the tribes. Lines 25-31: five prohibitions with reasons: tent of impurity and injury to pilgrims; creeping creatures; smoke; bad smell; sacred offerings, which Rashi says chickens make impure. Lines 31-32: no dead body overnight, a tradition. Line 32: no raising pigs anywhere. Lines 33-41: baraita on the Hasmonean war: Hyrcanus inside, Aristobulus outside, dinars down and daily offerings up, the elder's advice, the pig, the quake of 400 by 400 parsah, the two curses, and the omer from Tzerifin and two loaves from Ein Sokher. Lines 41-42: the Gemara asks whether Greek wisdom is forbidden and starts a baraita of Rabbi, cut off at the foot; line 42 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate its line",
+   "quote": "Jerusalem, came at that time from the gardens of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "כך שמה והיא היתה צריכה לקטורת"
+   },
+   "problem": "The line is about the rose garden: that is its name, and it was needed for the incense. The English shown belongs to Rashi line 37, about the omer.",
+   "fix": "that is its name, and it was needed for the incense,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English does not translate its line",
+   "quote": "that is its name, and it was needed for the incense,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "לירושלים אותה שעה בא מגנות"
+   },
+   "problem": "The line says that the omer, usually from near Jerusalem, came at that time from the gardens of Tzerifin. The English shown belongs to Rashi line 7, about the rose garden.",
+   "fix": "Jerusalem, came at that time from the gardens of"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "make the sacred offerings pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ומטמאין את הקדשים"
+   },
+   "problem": "Rashi says the chickens make the sacred offerings impure. The English says the opposite.",
+   "fix": "in their mouths and make the sacred offerings impure."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "make the sacred offerings pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ומטמאין את הקדשים"
+   },
+   "problem": "The step reports Rashi as saying that chickens make the sacred offerings pure. He says they make them impure, which is the reason for the prohibition.",
+   "fix": "make the sacred offerings impure"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three areas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "במים דאורייתא הוא לתרומה וקדשים אתא הוא תיקן אפילו לדברי תורה"
+   },
+   "problem": "The Gemara separates two areas: terumah and sacred offerings under Torah law, and words of Torah under the ordinance. The sentence itself lists only these two.",
+   "fix": "The Gemara separates two areas"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "דאורייתא הוא לתרומה וקדשים אתא הוא תיקן אפילו לדברי תורה"
+   },
+   "problem": "No line states that the halacha follows this. The Gemara only explains what the ordinance added to the Torah law, so the write-up has made its own ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The teaching about Jerusalem",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ואין מוציאין בה זיזין וגזוזטראות מפני אהל הטומאה"
+   },
+   "problem": "These lines are the explanation of the item, not the list. The list on lines 10 to 11 gives the item without a reason; the Gemara requotes it here and explains it, as in the steps before and after, which are labelled Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "וחכמת יוונית מי אסירא והתניא"
+   },
+   "problem": "Nothing on the amud speaks of practice in later generations. The question whether Greek wisdom is forbidden is left open here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "באותה שעה אמרו ארור האיש שיגדל חזירים וארור האדם שילמד את בנו חכמת יוונית"
+   },
+   "problem": "The story gives two curses and says nothing about cases of doubt or a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that those inside lowered the dinars",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "אותם שבפנים מורידין מעל החומה דינרין מתרומת הלשכה בקופה לאותן שבחוץ לקנות תמידין"
+   },
+   "problem": "It is Rashi who says who lowered the dinars and for what. The baraita says only that they would lower dinars to them, which is the very unclarity this field describes.",
+   "fix": "Rashi explains that those inside lowered the dinars"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "The city led astray",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "וירושלים לא נתחלקה לשבטים"
+   },
+   "problem": "The answer names four items, but the source links cover only the house, the city led astray and leprous marks. The heifer has no link.",
+   "fix": "Add a link to bavakamma-082b-l18, line 21, \"The heifer\"."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-082b-l18].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words the Hebrew does not have",
+   "quote": "<b>maintains</b> that <b>Jerusalem was not apportioned to</b> any one of",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-082b-l18",
+    "quote": "וִירוּשָׁלַיִם\nלֹא נִתְחַלְּקָה לִשְׁבָטִים"
+   },
+   "problem": "\"maintains\" is in bold as a translated word, but this segment has no וקסבר; that word stands only in the segment on the house (l15). The sense is not changed.",
+   "fix": "Show \"maintains that\" in plain type, as in segments l21 and l23.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 450,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Rashi's cross references to Keritot 6a and Menachot 64b, and the Old French word, against outside sources."
+ ]
+}

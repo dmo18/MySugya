@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-106a-c1",
+ "daf": "106a",
+ "pageReading": "Line 1: end of the statement of Rav Idi bar Avin from 105b: one who denies a deposit is disqualified from testifying (Rashi: witnesses saw it in his hand when he denied it, even without an oath). Lines 1-3: objection from Ilfa, an oath acquires, so denial does not; answer: he too speaks of a deposit standing in the swamp. Lines 3-8: or else Ilfa means what Rav Huna said in the name of Rav: after an oath, even if witnesses came, he is exempt, from \"its owner shall accept and he shall not pay\". Lines 8-13: the statement itself. Lines 13-16: Rava: reasonable for a loan, but by God Rav said it even of a deposit. Lines 17-20: Rav Nachman says the teaching; Rav Acha bar Minyumi objects from a mishnah (lost, Amen, witnesses that he ate it: principal). Lines 20-21: Rav Nachman: outside court. Lines 21-24: Rav Acha: the latter clause has double payment. Lines 24-26: Rav Nachman: could split the clauses but that is forced; both in court, one with jumping and one without. Lines 26-28: Rami bar Chama asks why he exerts himself for Rav; Rav Nachman: only to explain Rav. Lines 28-30: but Rav cites a verse; it teaches that the one who has to pay is the one who swears. Lines 30-35: Rav Hamnuna objects from five oaths and the reason of Rabbi Shimon, blocks jumping and outside court, then resolves it himself by separate cases. Lines 35-38: Rava objects from a householder who claimed theft; double payment blocks both answers. Lines 38-42: Rava limits Rav: not where he admitted, not theft with witnesses, only a claim of loss, an oath, no admission, and witnesses. Lines 42-44: Rav Gamda repeats it before Rav Ashi, who challenges from Rav Hamnuna. Line 44: Rav Acha the Elder begins to explain what was difficult for Rav Hamnuna; cut off. Line 45: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואיבעית אימא"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or a later ruling. The page offers the second answer only as \"if you wish, say\".",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "הכא נמי דקיימא באגם ואיבעית אימא"
+   },
+   "problem": "The Gemara gives two answers: the swamp, and \"if you wish, say\" with Rav Huna. The same fields and the resolution (\"both answers\") list only two.",
+   "fix": "two answers"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can be read in three ways",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "קס\"ד להתחייב באונסים"
+   },
+   "problem": "Only two readings exist on the page: liability for accidents, and no longer paying. The sentence itself then lists only two (\"one\" and \"the other\").",
+   "fix": "can be read in two ways"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Idi bar Avin (continued from 105b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ואיבעית אימא"
+   },
+   "problem": "The alternative answer is the anonymous Gemara speaking. The statement of Rav Idi bar Avin ended with \"disqualified from testifying\" on line 1, before the objection from Ilfa.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he becomes exempt for accidents",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "להתחייב באונסים"
+   },
+   "problem": "Rashi says that the oath is first thought to make him liable for accidents, not exempt. It also contradicts the takeaway and step 2 of the same topic.",
+   "fix": "he becomes liable for accidents"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha bar Minyumi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     26
+    ],
+    "quote": "א\"ל רב נחמן הכא במאי"
+   },
+   "problem": "The two sages are exchanged through the topic. Rav Nachman sat and said the teaching, gave the answers (outside court, then jumping), and was asked by Rami bar Chama why he pledges himself for Rav. Rav Acha bar Minyumi is the objector. The page summary has it right.",
+   "fix": "Rav Nachman in all these places (in the title: \"Rav Nachman's defense\"); in \"whats\", Rav Nachman was repeating the teaching and Rav Acha bar Minyumi objected."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "איתיביה רב אחא בר מניומי לרב נחמן"
+   },
+   "problem": "Rav Acha bar Minyumi raised the objection from the mishnah to Rav Nachman, and he also pressed the latter clause. These fields credit both to Rav Nachman.",
+   "fix": "Rav Acha bar Minyumi (for step 4: \"Rav Acha bar Minyumi, citing a mishnah\")"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that this is Rava's teaching",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "להא דרבא דאמר כל הודה לא אמר רב"
+   },
+   "problem": "The Gemara says only that Rav Gamda said the teaching before Rav Ashi. It is Rashi who identifies it as the teaching of Rava about admission.",
+   "fix": "Rashi explains that this is Rava's teaching"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     44
+    ],
+    "quote": "ואת אמרת הודה לא אמר רב"
+   },
+   "problem": "The page states no halachic conclusion. Rava only defines the scope of the rule of Rav, Rav Ashi challenges it, and the reply is cut off at the foot of the amud, as the resolution of the topic itself says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "pay a penalty by his own admission",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "דלהוצאה ניתנה. ובעיא"
+   },
+   "problem": "This is the English of Rashi line 57. The Hebrew here finishes \"Rav Huna\", then opens the comment on a loan \"which was given to be spent\".",
+   "fix": "Huna. \"Which was given to be spent\" - and it requires"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"Which was given to be spent\" - and it requires",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "משלם קנס על פי עצמו"
+   },
+   "problem": "This is the English of Rashi line 7. The Hebrew here says that one does not pay a penalty by his own admission, and that with double payment there is no fifth.",
+   "fix": "pay a penalty by his own admission. \"He pays double and a guilt offering\" - but not a fifth, for his fifth is covered by his double, as we say in the chapter Merubah (above, page 65a)."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "He is exempt for each and every one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "חייב על כל אחת ואחת"
+   },
+   "problem": "The Hebrew says liable, not exempt; Rashi then lists what he owes, a fifth and a guilt offering.",
+   "fix": "\"He is liable for each and every one\" - a fifth and a guilt offering."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "is an objection to Rav Huna",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "לאו תיובתא הוא לרב הונא"
+   },
+   "problem": "The Hebrew says it is not an objection to Rav Huna, because Rav never spoke of a case where he admitted. The \"not\" is missing.",
+   "fix": "go back and admit\" is not an objection to Rav Huna"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 524,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Wording of passages cited from elsewhere (Mishnah 108b, Shevuot 36b, Bava Kamma 65a, Sanhedrin 17b, the start of Shnayim Ochazin) was not opened, since only the packet may be read.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

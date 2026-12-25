@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-66b-c1",
+ "daf": "66b",
+ "pageReading": "Lines 1-4: end of Rav Yosef's objection to Rabbah, begun on 66a: the robber says 'yours is before you', though once the prohibition came the owner surely despaired; if ye'ush acquired he would owe full value. 4-6: Rabbah: I spoke where this one despairs and that one wants to acquire; here he does not want to. 6-9: Abaye objects to Rabbah from 'his offering, and not a stolen one': before ye'ush no verse is needed, so it is after ye'ush, and ye'ush does not acquire. 9-14: Rava answers Abaye from 'his bedding, and not stolen': not stolen wool made into bedding, since all agree a change by action acquires, but another's bedding; so too another's offering. Rashi: consecrated by the other, before ye'ush; or, even after ye'ush, since an offering cannot be stolen. 14-21: Abaye objects to Rav Yosef from the mishna on hides: homeowner yes, leatherworker no, thief yes, robber no; Rabbi Shimon reverses the last two because the owners have not despaired; so ye'ush acquires. 21-22: Rav Yosef: he trimmed them. 22-26: Rabbah bar Rav Chanan: it is about an itzba, which needs no trimming, as in the mishna 'except for the itzba'. 26-30: Rava: Rabbah put this difficulty to Rav Yosef twenty-two years, until he sat at the head and resolved it: change of name is like change by action. 30-32: wood and vessels, hide and abrazin. 32-36: objection from the beam, called a beam and then a roof, where the mishna gives the value because of the enactment for those who repent. 36-37: the reason is the enactment; cut off, with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rabbah's statement that ye'ush acquires is about a case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "כי קאמינא אנא זה מתייאש וזה רוצה לקנות"
+   },
+   "problem": "The lines hold only Rabbah's defence of his view against Rav Yosef. No halacha is stated, and the dispute goes on in the next topics.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "Rabbah disagrees that this owner gives up hope",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "האי זה מתייאש וזה אינו רוצה לקנות"
+   },
+   "problem": "Rabbah says himself that this owner gives up hope. The sentence says the opposite and contradicts learningBlocker.",
+   "fix": "Rabbah agrees that this owner gives up hope. His answer is that the robber does not want to acquire the item."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he says this to the one who was robbed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לנגזל: הרי שלך לפניך. בעין כמות שהוא דהיזק שאינו ניכר"
+   },
+   "problem": "That he speaks to the one robbed, that the item is there as it is, and that the damage is not noticeable are Rashi's words, not the Gemara's.",
+   "fix": "Rashi explains that he says this to the one who was robbed, and that the item is there just as it is, for this is damage that is not noticeable."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "איתיבי' אביי לרבה קרבנו"
+   },
+   "problem": "Abaye and Rava are exchanged through the topic. Abaye raises the objection to Rabbah (line 6), and Rava answers him with the bedding teaching (line 9, אמר ליה רבא וליטעמיך). The page summary has it right.",
+   "fix": "Exchange the names: Abaye raises the objection and draws the inference; Rava answers Abaye."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "והלא עיצבא שנו כאן ועיצבא אין צריכה קיצוע"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling, and the topic ends in an open objection.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "רבי שמעון אומר חילוף הדברים"
+   },
+   "problem": "The step's words are Rabbi Shimon's in the mishna, not Abaye's.",
+   "fix": "Rabbi Shimon, in the mishna"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twenty-three years",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "עשרין ותרתין שנין"
+   },
+   "problem": "The Gemara says twenty-two years. The page summary and the shown English say twenty-two.",
+   "fix": "twenty-two years"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara puts the three changes side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "שינוי השם נמי מעיקרא קרו ליה משכא"
+   },
+   "problem": "The Gemara compares two changes, one by an action and one of name. The sentence itself lists only two.",
+   "fix": "The Gemara puts the two changes side by side: first wood and now vessels, first a hide and now abrazin."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who took it, he goes and claims it from him in court.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "וליטעמיך. דס\"ד דגזל חולין ואקדשינהו"
+   },
+   "problem": "This is the English of entry 35, not of this line.",
+   "fix": "etc. \"And according to your reasoning\" - for it enters your mind that he stole non-sacred animals and consecrated them. \"That which was taught\" - about"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for it enters your mind that he stole non-sacred animals and consecrated them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "מאן שקליה אזיל ותבע ליה לדינא"
+   },
+   "problem": "This is the English of entry 4, not of this line, which finishes why an ordinary robbery has no ye'ush.",
+   "fix": "who took it, he goes and claims it from him in court."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "they can become pure right away",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "חסרון מלאכה מקבלין טומאה מיד"
+   },
+   "problem": "The Hebrew says that they receive impurity right away. The English says the opposite.",
+   "fix": "any lack of work, they can become impure right away."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "alone does acquire",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ולעולם יאוש גרידא לא קני"
+   },
+   "problem": "Rashi says that ye'ush alone does not acquire. The English drops the not.",
+   "fix": "alone does not acquire."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 451,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Whether the Old French word in Rashi entry 40 is transliterated correctly: the page gives no vowels for it.",
+  "The Hebrew letters against a printed Vilna page.",
+  "Citations of tractates and mishna numbers in the shown English were checked from knowledge only, since no outside source may be opened."
+ ]
+}

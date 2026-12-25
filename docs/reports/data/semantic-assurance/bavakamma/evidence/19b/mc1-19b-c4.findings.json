@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-19b-c4",
+ "daf": "19b",
+ "pageReading": "L1-6: objection from Rabbi Yochanan (half damage does not differ between private and public domain), presumed about pebbles thrown and damaging in the public domain; first answer: thrown in public, damage in private; 'but you said no lifting, is there placing', 'I retract'; other answer: he spoke of keren. L6-13: Rabbi Yehuda Nesia and Rabbi Oshaya at Rabbi Yehuda's entrance hall: swung its tail? the other: must he hold its tail; then of the horn too; horn is not normal, tail is; so the question was excessive swinging. L13-17: Rav Eina's question on the male organ, like keren (urge) or not (keren intends damage); teiku. L17-30: chickens Mishnah; Rav Huna: tied by itself, but by a person liable; who pays if by itself: not owner of string (anus or negligent), not owner of chicken (man's pit, not ox's pit); so Mishnah is where it threw it, and Rav Huna spoke of an ownerless string: by itself exempt, by a person liable; Rav Huna bar Manoach: his pit that rolls at feet of people and animals. L30-36: Mishnah of tooth: fit food, fruit and vegetables, clothing or vessels half, only in the injured party's domain, public exempt but pays benefit; square, sides, shop entrance, inside. L36-43: baraita examples of full damage; Rav Pappa: eating when pressed is eating, cat with dates, donkey with fish. L43-47: donkey, bread and basket, Rav Yehuda full and half; why, breaking is normal; ate then broke; is bread normal, baraita half for bread meat cooked food; wild animal; meat is normal for it; roasted; or a deer; or domestic at a table. L48: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in; S2 a ruling the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "איבעית אימא כי אמר רבי יוחנן"
+   },
+   "problem": "The page gives two alternative readings of Rabbi Yochanan's words and states no ruling. The field also claims the halacha follows a conclusion, which no line says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names",
+   "quote": "Rav Eina Nesia and Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "רבי יהודה נשיאה ורבי אושעיא"
+   },
+   "problem": "The two sitting together are Rabbi Yehuda Nesia and Rabbi Oshaya, at Rabbi Yehuda's entrance hall, not Rav Eina.",
+   "fix": "Rabbi Yehuda Nesia and Rabbi Oshaya, at the entrance hall of Rabbi Yehuda."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "בעי רב עינא כשכשה"
+   },
+   "problem": "The question about the male organ is asked by Rav Eina, not Rabbi Yehuda.",
+   "fix": "Rav Eina."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "משום בורו המתגלגל ברגלי"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the chicken threw it and broke vessels by the throw",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אלא מתני' בדאדייה אדויי וכי"
+   },
+   "problem": "The Gemara says only that the Mishnah is where it threw it. That the chicken threw the string and broke vessels by the throw, and the pebbles consequence, are Rashi's explanation (Rashi 26 to 31).",
+   "fix": "Rashi explains that the chicken threw the string and broke vessels by the throw."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / obligated)",
+   "quote": "if it was tied by itself he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "נקשר מאליו פטור"
+   },
+   "problem": "For an ownerless string tied by itself Rav Huna says he is exempt.",
+   "fix": "if it was tied by itself he is exempt; if a person tied it, he is liable."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "ואיבעית אימא בטביא"
+   },
+   "problem": "The answer about a deer is the anonymous Gemara's; Rav Pappa's statement ended before the case of the donkey and the basket.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "person tripped over his pit. And Rav Huna's statement cannot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "מאליו. הדליל ברגל התרנגול"
+   },
+   "problem": "The line says 'by itself: the string, on the leg of the chicken. But'. The English belongs to Rashi 31.",
+   "fix": "by itself\" - the string, on the leg of the chicken. \"But"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "by itself\" - the string, on the leg of the chicken",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "נתקל אדם בבורו ודרב הונא לא"
+   },
+   "problem": "The line says 'a person tripped over his pit. And Rav Huna's statement cannot'. The English belongs to Rashi 13.",
+   "fix": "person tripped over his pit. And Rav Huna's statement cannot"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable / exempt)",
+   "quote": "and the owner of the chicken is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "וחייב בעל התרנגול"
+   },
+   "problem": "Rashi says the owner of the chicken is liable.",
+   "fix": "a chicken took it out of his house, and the owner of the chicken is liable."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "since it did do damage in the place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "שהרי לא הזיק במקום"
+   },
+   "problem": "Rashi says it did not do damage in the place where he tied it.",
+   "fix": "pit, since it did not do damage in the place"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 number loosely counted",
+   "quote": "it gives four answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ואיבעית אימא בטביא"
+   },
+   "problem": "The Gemara answers the contradiction in three ways (a wild animal, with roasted meat as its follow-up; a deer; a domestic animal at a table), as the resolution field itself lists. Four counts the follow-up as a separate answer.",
+   "fix": "and it gives three answers.",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15 continued speaker",
+   "quote": "Rabbi Yirmeya (continued from 19a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "והאמר ר' יוחנן אין חצי נזק"
+   },
+   "problem": "The objection opens with 'איני והאמר' (the first words at the foot of 19a), the usual formula of the anonymous Gemara; no line says that Rabbi Yirmeya raises it.",
+   "fix": "Gemara",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Whether 'איני' on 19a is the anonymous Gemara or Rabbi Yirmeya cannot be settled from the packet (see the P15 finding)",
+  "The verse and folio references outside this amud (folio 26a, folio 6a) were not looked up"
+ ]
+}

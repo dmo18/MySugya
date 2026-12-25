@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-109a-c4",
+ "daf": "109a",
+ "pageReading": "Lines 1-3: end of the Mishnah (in his life and in his death he does not inherit, returns it to sons or brothers; if he has not, he borrows and creditors are repaid). Lines 3-5: Rav Yosef, even to a charity purse; Rav Pappa, he must say it is what was robbed from his father. Lines 5-7: why not forgive himself, since a Mishnah shows the principal can be forgiven. Lines 7-9: Rabbi Yochanan, one source is R. Yosei HaGelili, the other R. Akiva. Lines 9-17: baraita on robbing a convert; R. Yosei HaGelili: after the loan and death he acquires; R. Akiva: no remedy until he gives it up. Lines 17-24: for R. Yosei HaGelili he can forgive himself and others, for R. Akiva neither; same without a loan, the loan shows the force of R. Akiva. Lines 24-28: Rav Sheshet objects. Lines 28-32: Rav Sheshet, both are R. Yosei HaGelili, others yes, himself no; the loan explains the acquisition. Lines 32-34: Rava, both are R. Akiva, himself no, others yes. Line 35: catchword; the discussion continues.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].label",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8 names",
+   "quote": "Rabbi Akiva HaGelili and Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דברי רבי יוסי הגלילי ר' עקיבא אומר אין לו תקנה"
+   },
+   "problem": "Throughout this topic the two sages are exchanged. The Hebrew has Rabbi Yosei HaGelili (he acquires; can forgive himself and others) and Rabbi Akiva (no remedy; cannot forgive); there is no Rabbi Akiva HaGelili.",
+   "fix": "Restore Rabbi Yosei HaGelili wherever the text says Rabbi Akiva HaGelili, and Rabbi Akiva wherever it says Rabbi Yosei."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "מתקיף לה רב ששת"
+   },
+   "problem": "The objection is Rav Sheshet's, not Rava's.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between three Sages, as Rabbi Yochanan did",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "הא רבי יוסי הגלילי הא רבי עקיבא"
+   },
+   "problem": "Rabbi Yochanan divides the sources between two sages, not three.",
+   "fix": "between two Sages, as Rabbi Yochanan did"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לנפשיה אבל לאחרים מצי מחיל"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבא אמר הא והא רבי עקיבא"
+   },
+   "problem": "The page states no halachic ruling; Rav Sheshet and Rava give competing explanations and the discussion continues on the next amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "In the baraita's case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ואם אין לו לוה ובעלי חוב באים ונפרעים"
+   },
+   "problem": "The case of borrowing and creditors is in the Mishnah, not a baraita.",
+   "fix": "In the Mishnah's case, what happens if he does not have?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / obligated)",
+   "quote": "forgives himself and is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "פטור ולוקמה כר' יוסי"
+   },
+   "problem": "Rashi says the Mishnah should teach that he is exempt, not obligated.",
+   "fix": "forgives himself and is exempt"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "\"obligated\", and set it up as Rabbi Yosei",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "פטור ולוקמה כר' יוסי"
+   },
+   "problem": "פטור means exempt, the opposite of obligated.",
+   "fix": "\"exempt\", and set it up as Rabbi Yosei, ..."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement; P7",
+   "quote": "by that man himself, it is forgiveness",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "גופיה לאו מחילה היא"
+   },
+   "problem": "Rashi says it is NOT forgiveness.",
+   "fix": "by that man himself, it is not forgiveness. \"The same is true even if"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en",
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English belongs to another line",
+   "quote": "Rabbi Akiva says that he cannot forgive. But now that it has taught us",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "דלא זקפו עליו במלוה ולא יצא"
+   },
+   "problem": "The English of Rashi lines 42 and 53 is exchanged: line 42 says although it was not turned into a loan and did not leave; line 53 says Rabbi Akiva says he cannot forgive, but now that it taught us about others it is forgiveness.",
+   "fix": "Swap the English of lines 42 and 53."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-109a-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn: speaker the Hebrew does not name",
+   "quote": "Rabbi Yoḥanan explains their respective opinions",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-109a-l17",
+    "quote": "לרבי יוסי הגלילי"
+   },
+   "problem": "The Hebrew names no speaker here; after Rabbi Yochanan's short answer and the baraita, this analysis is anonymous Gemara.",
+   "fix": "The Gemara explains",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-109a-l20].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn: speaker the Hebrew does not name",
+   "quote": "Rabbi Yoḥanan continues his analysis",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-109a-l20",
+    "quote": "ולרבי יוסי הוא"
+   },
+   "problem": "The Hebrew names no speaker here; after Rabbi Yochanan's short answer and the baraita, this analysis is anonymous Gemara.",
+   "fix": "The Gemara explains",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Tosefta 10:16 citation in the shown English of line 9 and the 103a and 110a references cannot be checked from the packet."
+ ]
+}

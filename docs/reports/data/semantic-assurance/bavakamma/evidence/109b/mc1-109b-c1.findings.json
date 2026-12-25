@@ -1,0 +1,310 @@
+{
+ "reviewId": "mc1-109b-c1",
+ "daf": "109b",
+ "pageReading": "Lines 1 to 3: a challenge to Rava (so Rashi): it follows that Rabbi Yosei HaGelili lets the robber forgive even himself, so when is the robbed property of a convert ever given to the priests? Lines 3 to 6: Rava: he robbed, swore, the convert died, and he admitted only then; at the admission God acquired it and gave it to the priests. Rashi: an admission in the convert's lifetime makes it like a loan, which he forgives himself. Lines 6 to 8: Ravina asks about a female convert: does \"man\" exclude a woman or is it the way of the verse? Lines 9 to 14: Rav Aharon answers Ravina from a baraita: \"hamushav\" makes two, to include a woman; \"man\" teaches that one looks into the kinsmen of a man, not of a minor. Lines 14 to 19: baraita: it goes to the priest of that watch, from \"besides the ram of atonement\". Lines 20 to 33: baraita: a priest who is the robber might claim it by a fortiori logic; Rabbi Natan words the argument differently; it is rejected since others share in it, and it is divided among all his fellow priests. Lines 33 to 36: objection from \"a man's consecrated things shall be his\"; answer, an impure priest; rejected, since he has no share; rather it is learned from \"to the priest\" of an ancestral field (Rashi: really a pure priest). Lines 36 to 44: baraita on a priest who redeemed a field that goes out to the priests in the Jubilee: not his, divided among all. Lines 44 to 48: baraita: a priest offers his own offerings whenever he wishes, and the service (Rashi: its pay, the meat) and hide are his; if blemished he gives it to a priest of that watch and they are still his. Line 49: \"And if\", the catchword, with the baraita left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אמר רבא הכא במאי עסקינן"
+   },
+   "problem": "The answer on lines 3 to 5 opens with \"Rava said\"; it is Rava who gives this case, not the anonymous Gemara.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Aharon asks about what was stolen from a female convert.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בעי רבינא גזל הגיורת מהו"
+   },
+   "problem": "Ravina raises the question and Rav Aharon answers him from the baraita. The two names are exchanged here, against the Hebrew and the page summary.",
+   "fix": "Ravina asks about what was stolen from a female convert. ... Rav Aharon answers him from a baraita."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Aharon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בעי רבינא גזל הגיורת מהו"
+   },
+   "problem": "The question and its two sides are spoken by Ravina, not Rav Aharon.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Ravina, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר ליה רב אהרן לרבינא תא שמע דתניא"
+   },
+   "problem": "Rav Aharon says \"come and hear\" to Ravina and brings the baraita; Ravina is the one being answered.",
+   "fix": "Rav Aharon, citing a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Ravina brings a baraita that includes a woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אמר ליה רב אהרן לרבינא"
+   },
+   "problem": "Rav Aharon brings the baraita, to Ravina.",
+   "fix": "Rav Aharon brings a baraita that includes a woman"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "That is one side of Rav Aharon's question.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בעי רבינא גזל הגיורת מהו"
+   },
+   "problem": "The question is Ravina's.",
+   "fix": "That is one side of Ravina's question."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "איש איש אתה צריך לחזור אחריו"
+   },
+   "problem": "No line of the topic says that the halacha follows this. The page only brings a baraita as an answer, and the field states a halachic decision the page does not make.",
+   "fix": "Leave empty, or state it only as what the baraita teaches."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three logical arguments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "ודין הוא אי בשל אחרים הוא זוכה בשל עצמו לא כ\"ש רבי נתן אומר בלשון אחר"
+   },
+   "problem": "The baraita has two wordings of the argument for the priest, the first one and Rabbi Natan's. The sentence itself lists only two.",
+   "fix": "The two logical arguments"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the case is really a impure priest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "לעולם בכהן טהור"
+   },
+   "problem": "Rashi says the case is really a pure priest. The impure priest is the explanation that the Gemara has just rejected.",
+   "fix": "the case is really a pure priest"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ומניין שעבודתה ועורה שלו"
+   },
+   "problem": "Nothing on these lines speaks about doubts or stringency. The sentence credits the baraita with a rule that is not there.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that they mean the pay for the service",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "שכר עבודתה דהיינו בשרה"
+   },
+   "problem": "This is Rashi's explanation. The Gemara on this amud does not explain the word.",
+   "fix": "Rashi explains that they mean the pay for the service, which is the meat."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "really it is a pure priest, and the reason we take it out of his hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "לכל בני משמר וכולם תובעין"
+   },
+   "problem": "The English is not that of this line; it belongs to entry 62. This line finishes the comment that what was stolen belongs to all the members of the watch, who all claim it.",
+   "fix": "to all the members of the watch, and all of them claim it:"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "to all the members of the watch, and all of them claim it:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "לעולם בכהן טהור והאי דמוציאין מידו"
+   },
+   "problem": "The English is not that of this line; it belongs to entry 48. This line says it is really a pure priest, and it is taken from him because of the comparison of words with an ancestral field.",
+   "fix": "\"Rather\" - really it is a pure priest, and the reason we take it out of his hand is that we learn by a comparison of words, \"priest\", \"priest\", from an ancestral field; and \"a man, his consecrated things\" is explained as being about other matters:"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "who is fit to offer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "דאין ראוי להקריב"
+   },
+   "problem": "Rashi says the impure priest is not fit to offer the ram. The negative was dropped.",
+   "fix": "who is not fit to offer"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "an pure [priest] does not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "דאין טמא חולק בקדשי המקדש"
+   },
+   "problem": "The Hebrew says that an impure priest does not share in the consecrated things; the English says a pure one does not.",
+   "fix": "an impure [priest] does not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 529,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Tosefta reference in the shown English of bavakamma-109b-l44 and the folio references in Rashi 16 and 59: the packet does not hold those sources.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

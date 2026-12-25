@@ -1,0 +1,285 @@
+{
+ "reviewId": "mc1-71a-c1",
+ "daf": "71a",
+ "pageReading": "Lines 1-2: end of Rava's statement from 70b: even so, since he transfers ownership in this way, it is a sale. Lines 2-15: on the Mishnah of slaughter on Yom Kippur, there are lashes, and we hold one is not lashed and made to pay; it is Rabbi Meir, who holds lashed and pays. Then even on Shabbat; perhaps he does not hold death with payment; but a baraita has Rabbi Meir obligating on Shabbat, for idol worship and for the ox to be stoned, and the Sages exempt. It was explained in the name of Rabbi Yochanan (some say Rabbi Shimon ben Lakish) as slaughter through another. Lines 15-23: does one sin and another become liable? Rava from the sale comparison, school of Rabbi Yishmael from \"or\", school of Chizkiyah from \"tachat\"; Mar Zutra objects, Rav Ashi answers that he is liable but under a greater punishment. Lines 23-34: why do the Rabbis exempt? They are Rabbi Shimon, unfit slaughter is not slaughter; Shabbat slaughter is valid per a mishna; he holds like Rabbi Yochanan HaSandlar in the mishna on cooking. Lines 34-40: Rabbi Chiya's derivation from \"holy to you\", forbidden to eat, allowed for benefit, only intentional; Rav Acha and Ravina dispute Torah or rabbinic law; the rabbinic view reads it is holy and its products are not. Line 40 opens a sentence on the Torah law view, cut off; line 41 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ר\"מ היא דאמר לוקה ומשלם"
+   },
+   "problem": "The view that one receives lashes and pays, and the baraita that obligates the thief on Shabbat, are Rabbi Meir's (lines 5, 6 and 10), not Rabbi Yochanan's. The topic also contradicts the page summary, the glossary and the shown English.",
+   "fix": "Replace Rabbi Yochanan with Rabbi Meir in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "משמיה דרבי יוחנן אמרי בטובח"
+   },
+   "problem": "The explanation that the baraita speaks of slaughter through another is reported in the name of Rabbi Yochanan (lines 12 and 14), or by some of Rabbi Shimon ben Lakish. Rabbi Meir is the tanna of the baraita being explained, not the source of the explanation.",
+   "fix": "Speaker: \"Gemara, citing Rabbi Yochanan or Rabbi Shimon ben Lakish\". In the text replace both mentions of Rabbi Meir with Rabbi Yochanan."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הא מני ר\"מ היא"
+   },
+   "problem": "The Gemara only assigns the Mishnah to Rabbi Meir. It states no halachic ruling, and line 4 says that we hold that one does not both receive lashes and pay.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מכירה ע\"י אחר אף טביחה ע\"י אחר"
+   },
+   "problem": "Nothing on the page speaks of later practice. Rava only derives the law from the verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: does the agent sin and the sender become liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "שליח חוטא ושולח"
+   },
+   "problem": "The wording about agent and sender, and the rule that there is no agent for a matter of transgression, are Rashi's explanation. The Gemara on line 15 asks only \"does this one sin and that one become liable?\"",
+   "fix": "\"Rashi explains: does the agent sin and the sender become liable ...\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a sale is only between three people, a seller and a buyer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אין מכירה אלא בשנים"
+   },
+   "problem": "Rashi says that a sale takes place only between two people, a seller and a buyer.",
+   "fix": "\"a sale is only between two people, a seller and a buyer\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "It is not that he is not exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "לאו משום דלא מיחייב הוא"
+   },
+   "problem": "Rav Ashi says it is not that he is not liable. The answer puts exempt for liable, which reverses the statement.",
+   "fix": "\"It is not that he is not liable, but that he is under a punishment greater than the payment.\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "רבי יוחנן הסנדלר אומר"
+   },
+   "problem": "The words of this step are the stated opinion of Rabbi Yochanan HaSandlar in the mishna. The two parallel steps name Rabbi Meir and Rabbi Yehuda as speakers.",
+   "fix": "\"Rabbi Yochanan HaSandlar, in the mishna\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "for the category that brings them to lashes is the one that brings them to payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שלא השם המביאן לידי מכות מביאן לידי תשלומין"
+   },
+   "problem": "The English drops the negative לא. Rashi says that the category that brings them to lashes is not the one that brings them to payment, which is why both apply.",
+   "fix": "\"and pay, for the category that brings them to lashes is not the one that brings them to payment.\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he has made it permitted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "מעשה אסרה"
+   },
+   "problem": "אסרה means that he has made it forbidden. The English says the opposite.",
+   "fix": "\"an act, he has made it forbidden.\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "by him himself after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "הוא עצמו ואפילו בו ביום"
+   },
+   "problem": "The line says that in Rabbi Meir's view it may be eaten by him himself, and even on that same day. The English belongs to line 27 (Rabbi Yehuda) and gives \"after\" instead.",
+   "fix": "\"by him himself, and even on that same day. \"Intentionally,\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and even on that same day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "הוא בעצמו למוצאי שבת ובו ביום לא"
+   },
+   "problem": "Here Rashi explains Rabbi Yehuda: unwittingly, he himself may eat it after Shabbat, and not on that day. The English belongs to line 22 and permits it on that same day.",
+   "fix": "\"Unwittingly, it may be eaten\" - by him himself after\""
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].argumentFlow[7].label"
+   ],
+   "severity": "S3",
+   "rule": "P13",
+   "quote": "question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "בשלמא למ\"ד דאוריית'"
+   },
+   "problem": "The sentence is cut off after \"this is well according to the one who says it is by Torah law\". The opening formula signals that a question is coming, but the question itself is not on this amud.",
+   "fix": "Say that the amud ends in the middle of a sentence opening with \"this is well according to the one who says it is by Torah law\".",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 616,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Passages cited by Rashi and the shown English from outside the page (Makkot 4a, Kiddushin 42b, Avodah Zarah 54a, Chullin 14a, Terumot 2:3, Mishnah 74b) could not be opened; only their use here was checked."
+ ]
+}

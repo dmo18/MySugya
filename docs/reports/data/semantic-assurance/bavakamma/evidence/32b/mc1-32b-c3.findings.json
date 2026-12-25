@@ -1,0 +1,367 @@
+{
+ "reviewId": "mc1-32b-c3",
+ "daf": "32b",
+ "pageReading": "Lines 1-3: end of Rabbi Chanina's saying from 32a, 'come and let us go out to greet the bride, the queen', another version that names Shabbat, and Rabbi Yannai's practice. Lines 4-5: Mishnah, one who chops and causes damage from public to private, private to public, or private to another private domain is liable. Lines 6-14: the Gemara shows each case is needed; if two were taught, one has many people and the other lack of permission, and private to private has neither. Lines 15-17: baraita, a chip killed one who entered a carpenter's shop: without permission exempt, with permission liable. Lines 17-20: Rabbi Yosei bar Chanina: liable for four things and exempt from exile, since it is not like a forest. Lines 21-26: Rava objects a fortiori and explains instead that exile is not enough, since it is unintentional but close to intentional. Lines 26-31: Rava objects from the added lash; Rav Shimi of Neharde'a answers a mistake in the count; Rava hits his sandal and cites a baraita that the second judge counts; Rav Shimi answers that the judge himself erred. Lines 31-39: objection from one who throws a stone into the public domain; Rav Shmuel bar Yitzchak: demolishing his wall; at night; by day into a garbage dump; Rav Pappa: a dump used at night and not by day, but some happen to sit there. Lines 39-43: Rav Pappa in the name of Rava teaches Rabbi Yosei bar Chanina's words on the first clause; the two versions are compared, and on this one the last clause carries exile. Lines 43-46: objection from the baraita of the smith's shop, answered by the apprentice whose master urged him to leave and thought he had left; then 'if so, another person too'. Line 47 is the catchword. The discussion is open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Shabbat is greeted here as a bride and a queen.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "מתעטף וקאי ואמר בואי כלה בואי כלה"
+   },
+   "problem": "This topic is narrative: it reports sayings and a practice. The page states no halacha and no conclusion that the halacha follows.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If it had taught these three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ואי תנא הנך תרתי"
+   },
+   "problem": "The Hebrew says 'these two'. The third case, private to private, is the one still missing, as the next step says.",
+   "fix": "If it had taught these two (and label: If it taught these two)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If one or three were taught",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ואי תנא הנך תרתי"
+   },
+   "problem": "The Gemara supposes that one case, or two, were taught. If all three were taught nothing would be missing, so the sentence contradicts the argument.",
+   "fix": "If only one or two were taught"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three reasons for liability are missing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "דלא שכיחי רבים ומעיקרא ברשות"
+   },
+   "problem": "There are two reasons, many people and acting without permission. The answer itself lists only two.",
+   "fix": "Which two reasons for liability are missing"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "דלא סגי ליה בגלות והיינו טעמא דרבי יוסי בר חנינא"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "why is the carpenter obligated from exile?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "מאי פטור מגלות"
+   },
+   "problem": "The Hebrew says exempt from exile. 'Obligated' reverses it.",
+   "fix": "why is the carpenter exempt from exile?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "מתיב רבא הוסיף לו רצועה אחת"
+   },
+   "problem": "Rava raises the objection from the added lash, not Rav Shimi. The summary says so correctly, so the screen also contradicts itself.",
+   "fix": "Rava (whats: Rava raises an objection from a teaching)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava of Neharde'a",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר רב שימי מנהרדעא"
+   },
+   "problem": "Both answers, the mistake in the count and the judge's own mistake, are given by Rav Shimi of Neharde'a. There is no 'Rava of Neharde'a'.",
+   "fix": "Rav Shimi of Neharde'a"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and actor",
+   "quote": "Rav Shimi hit Rava's sandal and said to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "טפח ליה רבא בסנדליה"
+   },
+   "problem": "Rava hit Rav Shimi's sandal and asked the question. Rashi explains: Rava, to Rav Shimi, on Rav Shimi's sandal. The step's own source note says 'Rava hit his sandal'.",
+   "fix": "Speaker: Rava. Text: Rava hit Rav Shimi's sandal and said to him"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shimi objects that the one who strikes does not count, since a baraita gives that task to the second judge, and Rava answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "אלא אמר רב שימי מנהרדעא דטעה דיינא גופיה"
+   },
+   "problem": "The two are exchanged: Rava objects that the striker does not count, and Rav Shimi answers that the judge himself erred.",
+   "fix": "Rava objects that the one who strikes does not count, since a baraita gives that task to the second judge, and Rav Shimi answers"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Why does Rav Shimi reject Rava's first answer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר רב שימי מנהרדעא דטעי במנינא טפח ליה רבא"
+   },
+   "problem": "The first answer is Rav Shimi's and Rava rejects it.",
+   "fix": "Why does Rava reject Rav Shimi's first answer"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says that the greatest of the judges reads",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "והתניא גדול שבדיינין קורא"
+   },
+   "problem": "The Gemara cites this with והתניא, a baraita. The write-up calls it a baraita in its step and quiz.",
+   "fix": "The baraita says that the greatest of the judges reads"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "שוליא דנפחי למקטלא קאי"
+   },
+   "problem": "This is the unnamed Gemara's question on its own answer about the apprentice. Rav Pappa's statement in the name of Rava ended at line 41.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from the other. \"Close to intentional\" - because he should have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ברשות פטור מד' דברים דליכא"
+   },
+   "problem": "The English belongs to Rashi line 13. This line says that in the first clause, without permission, he is exempt from the four things because there is no negligence.",
+   "fix": "permission, he is exempt from the four things, because there is no"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "permission, he is exempt from the four things, because there is no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "מחבירו קרוב למזיד דאיבעי ליה"
+   },
+   "problem": "The English belongs to Rashi line 9. This line finishes 'he did not take permission from the other' and begins the comment on 'close to intentional'.",
+   "fix": "from the other. \"Close to intentional\" - because he should have"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "But for the damage he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "אבל אנזק חייב כדקיימא"
+   },
+   "problem": "Rashi says he is liable for the damage, and proves it from 'a wound for a wound', which makes one liable for what was beyond his control.",
+   "fix": "negligence. But for the damage he is liable, as we hold:"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped, P7",
+   "quote": "because it is like a forest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שאינו דומה ליער"
+   },
+   "problem": "The Hebrew says it is not like a forest. That is the reason for the exemption from exile.",
+   "fix": "because it is not like a forest, all the more so the first clause."
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-032b-l08].en"
+   ],
+   "severity": "S3",
+   "rule": "brief step 6, bold words the Hebrew does not have",
+   "quote": "he was acting without permission by chopping wood in the public domain. But",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-032b-l08",
+    "quote": "משום דמעיקרא שלא ברשות עביד"
+   },
+   "problem": "The words 'by chopping wood in the public domain' are bold, as if translated, but the Hebrew says only that he acted without permission from the start. The added explanation itself is correct.",
+   "fix": "End the bold after 'without permission' and leave 'by chopping wood in the public domain' plain."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 701,
+  "rashiLinesChecked": 32,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The outside citations in the shown English (Tosefta 6:25, Makkot 22b) and the verse numbers were judged from general knowledge only, since no outside source may be opened.",
+  "The Hebrew letters were not checked against a printed Vilna page."
+ ]
+}

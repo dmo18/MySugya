@@ -1,0 +1,128 @@
+{
+ "module": "bavakamma",
+ "daf": "5b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-5b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a9d5cad1dc6a515ee",
+   "rulings": {
+    "mc1-5b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change: the clean coreTension reads 'The Mishnah says that one is not learned from two', not 'baraita', which fits הדר אמר חדא מתרתי לא אתי as an explanation of the Mishnah."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean step 3 speaker is already 'Rava', whose sentence אמר רבא ... משום דאיכא למיפרך runs on with no new speaker."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change: the clean display.whats has no sentence about the Rambam and ends on the cut-off question, matching לאתויי מאי."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change: the clean finalRuling of this topic is empty, which is right since אלא למאי הלכתא כתבינהו רחמנא states no ruling and the end is cut off."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean learningBlocker says 'those two categories', matching Rabbi Yehuda on the pit and on טמון באש."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean question reads 'what does the pit come to exempt?', which matches לפטור בו את האדם."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean English of entry 32 already reads 'so I too will bring in all these. But the horn is not learned', matching אבל קרן לא אתיא מינייהו."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean English of entry 60 matches מה שאין כן בבור: ולמאן דאמר כו'. לא איתפרש היכא."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean entry 63 ends with 'To exempt', matching לפטור, and the rest of the line matches דהא מכל תרי מינייהו לא נפק."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean entry 66 reads 'And this is not so for the ox, the pit and the mav'eh', matching מה שאין כן בשור ובור ומבעה."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "reason": "P18: the write-up uses 'mav'eh' (background on ותיתי אידך מינייהו, 'the ox is not like the mav'eh') with no short gloss and the glossary lacks it. It does not change what a learner believes, so S3."
+     }
+    },
+    "mc1-5b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change: the clean display.whats has no rule about doubt; the rest of the field follows אפילו קרן נמי אתיא and the lines before it."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change: the clean takeaway has no sentence about later practice; it leaves the horn disputed, as אדרבה קרן עדיפא requires."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change: the clean finalRuling of the first topic is empty; no ruling is declared on אפילו קרן נמי אתיא."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean step 2 speaker is already 'Rava', matching אמר רבא וכולהו כי שדית בור."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Describes only a planted change: the clean coreMove already says 'Rashi explains how', so nothing about בינייהו אתיא כולהו is put in the Gemara's mouth."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean learningBlocker says 'those two categories', for the pit and for טמון באש."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean answer reads 'To exempt them in the public domain', matching לפוטרן ברשות הרבים."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean entries 32 and 42 are not exchanged: 32 gives אבל קרן לא אתיא and 42 gives ואבנים תאמר בשן."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean entry 58 reads 'exempt for vessels', matching תאמר בשן דפטור על הכלים."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Describes only a planted change: the clean entry 63 reads 'it does not follow from any two of them', matching לא נפק."
+     },
+     "F11": {
+      "verdict": "CONFIRMED",
+      "severity": "S2",
+      "ownerLayer": true,
+      "reason": "Raised to S2, an added reason: לִפְטוֹר בּוֹ אֶת הָאָדָם gives no reason, yet Sefaria's English says the owner is exempt because the person could have avoided the pit. Rashi on this amud derives it from שור ולא אדם instead."
+     }
+    }
+   }
+  }
+ ]
+}

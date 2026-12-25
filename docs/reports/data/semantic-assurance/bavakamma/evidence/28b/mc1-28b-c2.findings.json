@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-28b-c2",
+ "daf": "28b",
+ "pageReading": "L1: end of Rav's ruling (begun on 28a): the person himself is exempt, the ground injured him. L2-6: Rav Yehuda reports Shmuel: stone, knife and load are learned from pit, ox not person, donkey not vessels; that is for death, but for injury a person is paid and vessels are not. L6-8: for Rav this is where they were made ownerless, otherwise they are his property. L8-13: Rav Oshaya objects from a baraita (pit: liable for the animal, exempt for equipment, similar to stone, knife, load). L13-15: wording corrected to 'what is similar to this'. L16: therefore one who struck his flask on the stone: liable. L16-19: first clause hard for Rav, last for Shmuel; the baraita is hard in itself; each explains by his view. L20-22: Rav: ownerless versus not. L23-26: Shmuel: per Rabbi Yehuda on vessels in a pit. L26-28: Rabbi Elazar first version: stumbled on stone, liable; on ground, exempt; not like Rabbi Natan. L29-33: second version: liable even if stumbled on ground; like Rabbi Natan. L33-37: Rabbi Yehuda 'intending is liable'; Rabba explains lowering below the shoulder; Abaye asks whether Rabbi Meir holds liable even if it dissolved; Rabba: even with the handle in his hand. L37-38: but he is compelled (verse). L38-42: perhaps only for death; baraita of broken jug and fallen camel, Rabbi Meir liable, Sages ... (continues).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Yehuda and Rabba exchanged)",
+   "quote": "Rabbi Yehuda explains that he intends to lower the jug below his shoulder",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רבה במתכוין להורידה"
+   },
+   "problem": "Rabbi Yehuda and Rabba are exchanged through the topic. 'One who intends is liable' is Rabbi Yehuda's statement in the Mishnah, and Rabba explains it, answers Abaye and states what Rabbi Meir holds; the screen also contradicts the summary and the shown English.",
+   "fix": "Rabbi Yehuda says that one who intends is liable; the Gemara asks what that means; Rabba explains it as intending to lower the jug below his shoulder; Abaye asks Rabba, and Rabba answers that Rabbi Meir would make him liable even with the handle in his hand."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling (liable for exempt)",
+   "quote": "if he stumbled on the ground and it scraped against the stone, he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ונשוף באבן פטור"
+   },
+   "problem": "In the first version of Rabbi Elazar's words the owner is exempt if the person stumbled on the ground; the step says liable.",
+   "fix": "But if he stumbled on the ground and it scraped against the stone, he is exempt."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "איכא דאמרי א\"ר אלעזר"
+   },
+   "problem": "The page gives two versions of Rabbi Elazar's words (the first, then 'some say'), not three; the other fields say two.",
+   "fix": "two versions"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi presented as the Gemara)",
+   "quote": "The Gemara states that Rabbi Natan says about an ox that pushed another into a pit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "נתן. דאמר לקמן"
+   },
+   "problem": "The Gemara here only says 'not like Rabbi Natan'; the account of Rabbi Natan's ox case is Rashi's.",
+   "fix": "Rashi explains that Rabbi Natan says about an ox that pushed another into a pit that wherever payment cannot be had from the ox, it is paid from the pit."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "כמאן כר' נתן"
+   },
+   "problem": "Nothing on the page says either version became accepted practice; the page records both and does not decide.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רב מתרץ לטעמיה"
+   },
+   "problem": "The page states no ruling between Rav and Shmuel, and the topic's own resolution says the Gemara does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English does not translate its line",
+   "quote": "\"In what case is this said\" - that his stone is similar to a pit?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "ממונו הוא. ומשורו למדנו"
+   },
+   "problem": "The English of another line stands here: the line says 'they are his property, and we learned them from his ox'.",
+   "fix": "make them ownerless, they are his property\" - and we learned them from his ox."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 helper English does not translate its line",
+   "quote": "make them ownerless, they are his property\" - and we learned them from his ox.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "דאבנו דומה לבור"
+   },
+   "problem": "The English of line 17 stands here: the line says 'we learned it. In what case is this said - that his stone is similar to a pit'.",
+   "fix": "we learned it. \"In what case is this said\" - that his stone is similar to a pit?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for liable)",
+   "quote": "\"exempt\", it speaks of injury to his body",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "חייב בהיזק גופו"
+   },
+   "problem": "Rashi says that when the Mishnah teaches 'liable' it speaks of bodily injury; the English says 'exempt'.",
+   "fix": "\"liable\", it speaks of injury to his body and not of his vessels [his clothes]."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "that it did fall from his hand but dissolved",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "שלא נפלה מידו"
+   },
+   "problem": "Rashi says the jug did not fall from his hand; the English says it did.",
+   "fix": "that it did not fall from his hand but dissolved"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 58,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi's cross references to 6a, 50b, 53a, 53b and Exodus 16 were not looked up, as only the packet may be opened."
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "reviewId": "mc1-2b-c4",
+ "daf": "2b",
+ "pageReading": "Lines 1-5: end of the impurity Mishnah quote (one impure from a corpse); impurity subcategories are unlike the primary ones; for damages Rav Pappa says some are and some are not. Lines 5-17: baraita of three primary categories in an ox; baraita sourcing the horn from 'if it gores' with two verses; Gemara asks why the second, rejects the words-of-tradition answer, explains detached versus attached horn. Lines 17-31: subcategories of the horn (pushing, biting, crouching, kicking); why pushing is not primary; person and animal, mazal, mu'ad; why not tooth or foot. Lines 31-40: Rav Pappa meant tooth and foot; baraita sources them from Exodus 22:4; cut off at the tooth verse, catchword line 40.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "יש מהן כיוצא בהן"
+   },
+   "problem": "The page states no halachic ruling here; it only reports Rav Pappa's answer, which the Gemara then goes on to analyze.",
+   "fix": "Empty the field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "and accepts this, since the verse only clarifies what goring is",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "והאי מילף הוא גילוי מילתא בעלמא הוא"
+   },
+   "problem": "The Gemara rejects the suggestion: since this is only a clarification and not a derivation, a verse from the Prophets may be used.",
+   "fix": "and rejects this, since the verse only clarifies what goring is."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "וכי תימא דברי תורה מדברי"
+   },
+   "problem": "The question and the suggested answer 'and if you would say' are the Gemara's own analysis of the baraita, not the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "come and hear the Mishnah about the firstborn bull",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ת\"ש בכור שורו הדר לו"
+   },
+   "problem": "What is brought is a verse (Deuteronomy 33:17), not a Mishnah.",
+   "fix": "come and hear the verse about the firstborn bull."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "מאי שנא גבי בהמה"
+   },
+   "problem": "Only two words are compared (yiggach and yiggof), and the learning blocker itself names only two uses of 'pushing' (the list and the verse).",
+   "fix": "'used in two ways' and 'Why two words?'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "ושלח זה הרגל"
+   },
+   "problem": "Nothing on the page mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Which word in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "דתניא ושלח זה הרגל"
+   },
+   "problem": "The baraita reads words of a Torah verse (Exodus 22:4), not words of a Mishnah.",
+   "fix": "Which word in the verse does the baraita read as the foot, and which as the tooth?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the pure one touches",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "יגע בו הטמא"
+   },
+   "problem": "Rashi quotes Numbers 19:22, 'anything that the impure one touches'; the English says the pure one.",
+   "fix": "\"Anything that the impure one touches shall be impure\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (helper English swapped)",
+   "quote": "to break them: \"Kicking\" - it kicked with its feet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "כספו דלא משלם אלא חצי נזק"
+   },
+   "problem": "The English of Rashi lines 23 and 40 is exchanged: line 23 speaks of the money and half damages, line 40 of breaking them and kicking.",
+   "fix": "rashi[23]: money\", that it pays only half the damage. rashi[40]: to break them: \"Kicking\" - it kicked with its feet."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it is easy to kill him by pushing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "ואינו נוח להמיתו בנגיפה"
+   },
+   "problem": "Rashi says it is not easy to kill a person by pushing; the English drops the negation.",
+   "fix": "and it is not easy to kill him by pushing"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 484,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Verse wording and numbering checked from memory only, no outside source opened",
+  "Whether the Rambam ruling is correct (outside the page)"
+ ]
+}

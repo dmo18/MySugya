@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-3b-c4",
+ "daf": "3b",
+ "pageReading": "Lines 1-7: continuing 3a, if the owner did not renounce the objects they are the pit for Shmuel and the ox for Rav; they share the pit's features, so a subcategory of the pit is like the pit and Rav Pappa meant mav'eh. Lines 7-15: for Shmuel mav'eh is the tooth, already settled; for Rav it is a person: awake/asleep is rejected by the Mishnah (11-12), spit and mucus are own force in flight and a pit at rest; so like mav'eh. Lines 16-23: fire: stone, knife, load off a roof in a common wind share fire's features; so Rav Pappa meant the foot. Lines 23-31: foot already settled; answer: half damage for pebbles, a received halacha; called foot for payment from the owner's property; but Rava asked exactly that; to Rava it is a question, to Rav Pappa clear; for Rava the name teaches exemption in the public domain. Lines 31-47: mav'eh: Rav says a person (Isaiah), Shmuel the tooth (Obadiah, Rav Yosef's Targum); neither agrees because of the word form; verses fit neither; Rav: Ox covers all of the ox; for Shmuel Rav Yehuda: ox is horn, mav'eh tooth; the reading of the Mishnah is begun and cut at the foot with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rava and Rav Pappa exchanged through the topic)",
+   "quote": "For Rav Pappa it is a question. For Rava it is clear.",
+   "problem": "Rava and Rav Pappa are exchanged throughout: it is Rav Pappa who spoke of subcategories and is certain, and Rava who raised the dilemma and for whom the name teaches exemption in the public domain.",
+   "fix": "Exchange the two names back: Rav Pappa meant the half damage for pebbles; Rava asked how it is paid; for Rava it is a question and for Rav Pappa it is clear; for Rava the name teaches exemption in the public domain.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "לרבא מבעיא ליה לרב פפא פשיטא ליה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that this is like the foot and unlike the horn, where payment is only from the animal's body.",
+   "problem": "The Gemara says only 'to pay from the property'; the contrast with the horn and payment from the animal's body there is Rashi's explanation.",
+   "fix": "So that he pays from his own property. Rashi explains that this is like the foot and unlike the horn, where payment is only from the animal's body.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "תולדה דרגל לשלם מן העלייה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled for an analytical topic",
+   "quote": "The halacha follows this conclusion: What marks fire is that another force is mixed in",
+   "problem": "These lines state no halachic ruling; it is an analytical classification and the page does not say the halacha follows it.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "תולדה דאש כאש"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "problem": "The question about a subcategory of mav'eh and its analysis by Shmuel and Rav is the Gemara's, not a Mishnah's.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "מאי ניהו אי לשמואל"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for liable)",
+   "quote": "just as an ox is his property and he is exempt if it does damage",
+   "problem": "Rashi says he is liable when his ox does damage, not exempt.",
+   "fix": "just as an ox is his property and he is liable if it does damage, so too with any property of his.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "הזיק חייב אף כל ממונו"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page says any view became accepted practice; the passage is left as a dispute with Rav Yehuda's explanation.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "תנא שור לקרנו ומבעה לשינו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav and Shmuel use three different meanings of similar words",
+   "problem": "Only two meanings are given, asking and being uncovered; the sentence itself lists two.",
+   "fix": "Rav and Shmuel use two different meanings of similar words: asking for something, and being uncovered.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "מי קתני נבעה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "said\" that the subcategory is like its primary category",
+   "problem": "Rashi says the subcategory is NOT like its primary category.",
+   "fix": "said\" that a subcategory is not like its primary category, it was about a subcategory",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "תולדה לאו כאב דידה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English exchanged between two lines)",
+   "quote": "for if it was in a wind that is not ordinary, it is beyond his control",
+   "problem": "The English of Rashi lines 16 and 28 is exchanged: line 16 is about the primary category and 'a person is mu'ad', line 28 about a wind that is not ordinary.",
+   "fix": "rashi[16]: this is the primary category: \"A person is mu'ad\" - awake or asleep. rashi[28]: for if it was in a wind that is not ordinary, it is beyond his control",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "היינו אב אדם מועד"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (obligate for exempt)",
+   "quote": "To obligated it in the public domain",
+   "problem": "The Hebrew says to exempt it in the public domain.",
+   "fix": "To exempt it in the public domain\" - like the foot, for the foot is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "לפוטרו ברה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "the word mav'eh does not fit exactly with either",
+   "problem": "The Gemara says the verses are not precise for either Sage, not the word mav'eh.",
+   "fix": "Both sides have a verse with a similar word, and neither verse fits exactly.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "מכדי קראי לא כמר דייקי"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Verse context of Exodus 21, Isaiah 21:12 and Obadiah 1:6 checked from memory only; no Tanakh in the packet.",
+  "Hebrew letters against a printed Vilna scan."
+ ]
+}

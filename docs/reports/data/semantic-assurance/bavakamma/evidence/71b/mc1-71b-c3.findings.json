@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-71b-c3",
+ "daf": "71b",
+ "pageReading": "Lines 1-2: end of the question from the previous amud: that is why the Sages exempt, but on the view that it is rabbinic, why do they exempt? Answer: they speak of the rest, idol worship and the stoned ox. Lines 3-7: why does Rabbi Meir make one who slaughters for idol worship liable, since after the first bit it is forbidden and the rest is not its owner's animal? Rava: he says he worships at the end of the slaughter. Lines 7-9: the stoned ox is forbidden for benefit, so it is not its owner's. Lines 9-17: Rava: it was given to a guardian and did damage, became mu'ad and was sentenced there; Rabbi Meir holds like Rabbi Yaakov (returned even after sentence) and like Rabbi Shimon (what causes money is like money), shown from the mishna on offerings he is responsible for (Rashi: double payment). Lines 18-23: Rav Kahana before Rav Zevid: how can the mishna be Rabbi Meir and not Rabbi Shimon, when Rabbi Shimon exempts only in these two? Rav Zevid: it shows agreement only about healing and dogs (Rashi: on Yom Kippur he disagrees). Lines 23-30: mishna quoted; Rava asks Rav Nachman about an ox of two partners when the thief admitted to one; five oxen and not five halves, or even five halves? Rav Nachman: not five halves. Lines 30-32: Rava objects from the father who died. Lines 32-33: the father had stood in court. Lines 33-37: Rava: then the mishna should distinguish within that case. Lines 37-38: Rav Nachman: indeed, the last clause follows the form of the first. Lines 38-40: in the morning Rav Nachman says even five half-oxen; his reason for not saying so in the evening is cut off, with the catchword on line 40.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "That is why the Sages obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "להכי פטרי רבנן"
+   },
+   "problem": "Rashi's opening words say the Sages exempt; the English says they obligated.",
+   "fix": "\"That is why the Sages exempt\" - because it is a slaughter that is not fit, and like the words of Rabbi Shimon."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line (P7)",
+   "quote": "and set this one aside. \"He is liable\" - to pay the double payment, for although",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "כיון דשחיט בה פורתא איתסרא"
+   },
+   "problem": "This English translates Rashi 22, not this line, which says that once he slaughtered a little it became forbidden because of offerings to the dead. It is exchanged with entry 22.",
+   "fix": "\"Once he slaughtered a little of it, it became forbidden\" - because of \"offerings to the dead\" [offerings to an idol], for you now"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line (P7)",
+   "quote": "Once he slaughtered a little of it, it became forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "והפריש זו: חייב. לשלם כפל"
+   },
+   "problem": "This English translates Rashi 2, not this line, which says he set this one aside, and that he is liable to pay the double payment. It is exchanged with entry 2.",
+   "fix": "and set this one aside. \"He is liable\" - to pay the double payment, for although"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "it is its owner's animal that he is slaughtering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לאו דמריה קטבח"
+   },
+   "problem": "The Hebrew says that when he finishes it is NOT its owner's animal that he slaughters. The English drops the not and reverses the argument.",
+   "fix": "further on. So when he finishes it, it is not its owner's animal that he is slaughtering,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a first bit, which makes the animal permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דשחט בה פורתא אסרה אידך איסורי הנאה"
+   },
+   "problem": "The first bit of slaughter makes the animal forbidden, not permitted; the sentence also contradicts its own ending.",
+   "fix": "a first bit, which makes the animal forbidden, and the rest, which is done to an animal that is already forbidden."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Meir answers that the owner had given the ox to a guardian ... Rava holds like Rabbi Yaakov ... Rabbi Meir explains Rava as holding ... Rabbi Meir says that Rava holds like him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     12
+    ],
+    "quote": "אמר רבא הכא במאי עסקינן כגון שמסרו לשומר והזיק בבית שומר והועד בבית שומר ונגמר דינו בבית שומר ור\"מ סבר לה כרבי יעקב"
+   },
+   "problem": "Rava and Rabbi Meir are exchanged through the whole topic. Rava gives the answer about the guardian, and it is Rabbi Meir who makes him liable and who holds like Rabbi Yaakov and Rabbi Shimon. The summary has it right.",
+   "fix": "Exchange the two names in every listed field: Rava sets the case and explains; Rabbi Meir makes him liable and holds like Rabbi Yaakov and like Rabbi Shimon. Speakers: \"Rava\", \"Rava, citing Rabbi Yaakov\", \"Rava, citing Rabbi Shimon\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "וסבר לה כרבי שמעון דאמר דבר הגורם לממון כממון"
+   },
+   "problem": "The lines only give Rabbi Shimon's view, used to explain Rabbi Meir. No line rules that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "לא מכלל דמודה בטבח ומכר לרפואה ולכלבים"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this needed to be taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "ואיצטריך לאשמועינן אע\"ג דלרבי שמעון שחיטה שאינה ראויה לא שמה שחיטה"
+   },
+   "problem": "This explanation is Rashi's, not the Gemara's. The Gemara line has only Rav Zevid's words.",
+   "fix": "Rashi explains that this needed to be taught: ..."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an ox of three partners ... one of three partners ... one of the three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "גנב שור של שני שותפין וטבחו והודה לאחד מהן"
+   },
+   "problem": "The ox belongs to two partners, not three. The topic's own title and the phrase \"the other one\" also say two.",
+   "fix": "two partners, in every listed field"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "\"five oxen\", in three ways: first as excluding",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לצפרא א\"ל חמשה בקר אמר רחמנא ואפי' חמשה חצאי בקר"
+   },
+   "problem": "Rav Nachman reads the words in two ways, first excluding and then including half-oxen; the sentence itself lists only two.",
+   "fix": "in two ways"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three clauses about the father differ in order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "איידי דנסיב רישא גנב משל אביו וטבח ומכר ואח\"כ מת אביו נסיב סיפא נמי"
+   },
+   "problem": "The page has two clauses about the father, the first and the last, and the field describes only two.",
+   "fix": "The two clauses about the father differ in order."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting the mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "בעא מיניה רבא מרב נחמן גנב שור של שני שותפין וטבחו"
+   },
+   "problem": "The question about the partners is Rava's question to Rav Nachman, not a quotation of the mishna.",
+   "fix": "Rava, asking Rav Nachman"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-071b-l16].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss differs from Rashi",
+   "quote": "to pay the fourfold or fivefold payment if he slaughters the animal. Although one is generally",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-071b-l16",
+    "quote": "קֳדָשִׁים שֶׁחַיָּיב בְּאַחְרָיוּתָן"
+   },
+   "problem": "The Hebrew says only that he is liable. The gloss makes this the fourfold or fivefold payment for slaughter, while Rashi (entries 19 to 22) explains it as a thief who stole them and is liable to pay the double payment (לשלם כפל).",
+   "fix": "the thief is obligated to pay the double payment",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 480,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Texts outside the packet: the mishna on 74b and the source of Rabbi Yaakov's view, beyond what Rashi and the shown lines say."
+ ]
+}

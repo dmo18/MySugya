@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-13b-c2",
+ "daf": "13b",
+ "pageReading": "Lines 1-2: end of the answer begun on 13a, here one cannot say only the meat did damage. 2-3: Rava, a thanks offering that did damage, collect from meat not bread. 3-8: bread obvious; needed for the last part, the damaged one eats meat, the owner brings the bread; this too obvious; one might have thought the owner could refuse, so the bread is the owner's duty. 8-12: members of the covenant excludes what; a non-Jew is taught later; taught then explained. 12-17: designated property, Rav Yehuda, each says your ox did it; taught later; same answer. 17-21: baraita, excludes ownerless; ownerless ox gored ours; take it; another acquired first. 21-22: Ravina, gored then consecrated or made ownerless. 23-29: baraita, Rabbi Yehuda exempts, death and trial the same; verdict too; emended. 30-31: domain of the damager. 31-35: Rav Chisda from Avimi, partners' courtyard liable for shen and regel. 36-39: Rabbi Elazar exempts, last clause adds keren. 39-43: fine for Shmuel, but for Rav? baraita of four guardians, tam half, muad full, broken open at night exempt. 44-50: whose ox gored whose, two options rejected, back to lender's ox, borrower accepted guarding its body; 51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "about three different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "הא נמי פשיטא"
+   },
+   "problem": "\"It is obvious\" is asked about two things (not collecting from the bread, and the owner bringing the bread), and the sentence itself lists only two.",
+   "fix": "\"It is obvious\" is asked twice, about two different things: ..."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (sentence about later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בשקדם וזכה בו אחר"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, reversed term",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "פטור שנאמר והועד בבעליו"
+   },
+   "problem": "Rabbi Yehuda rules that the owner is exempt, not obligated.",
+   "fix": "he is exempt"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[13].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אלא אימא עד שתהא"
+   },
+   "problem": "The corrected wording is the Gemara's own; Rav Yehuda does not speak here (and Rabbi Yehuda's baraita is what is being emended).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר רב חסדא אמר אבימי"
+   },
+   "problem": "The first opinion is Rav Chisda in the name of Avimi, not Shmuel.",
+   "fix": "Rav Chisda, in the name of Avimi"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "according to Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "הניחא לשמואל אלא לרב"
+   },
+   "problem": "The Gemara says this reading works well according to Shmuel, not Rav Chisda.",
+   "fix": "This is fine according to Shmuel"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "taught in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "לאתויי הא דת\"ר"
+   },
+   "problem": "The source quoted is a baraita (תנו רבנן), not a Mishnah, and it contradicts the step's own speaker field.",
+   "fix": "It comes to add what is taught in a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "שקבל עליו שמירת גופו"
+   },
+   "problem": "The page states no halachic ruling here; this is a Gemara explanation of a case, cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "and it consumes in another's field",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "הוי כרשות הרבים"
+   },
+   "problem": "The English of Rashi lines 39 and 50 is exchanged: line 39 says \"is like a public domain; and all the more so for keren\", line 50 says \"and it consumes in another's field; but for keren he is liable\".",
+   "fix": "rashi[39]: \"like a public domain; and all the more so for keren\"; rashi[50]: \"and it consumes in another's field; but for keren he is liable, for it is no\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "the one who did the damage is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "חב המזיק ובשן וברגל"
+   },
+   "problem": "חב means is liable, not exempt.",
+   "fix": "the one who did the damage is liable"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[13].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "until the death, the standing trial and the verdict are all the same",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "עד שתהא מיתה והעמדה"
+   },
+   "problem": "עד שתהא here means the owner is exempt unless all three are the same; \"until ... are all the same\" without the exemption is hard to follow.",
+   "fix": "Rather, say: he is exempt unless at the death, the standing trial and the verdict it is all the same."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "If it was broken open at night",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "נפרצה בלילה או שפרצוה"
+   },
+   "problem": "\"It\" has no antecedent; the thing broken open is the enclosure (Rashi: the wall).",
+   "fix": "If the pen was broken open at night"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "by asking what the borrower accepted on himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "שקבל עליו שמירת גופו"
+   },
+   "problem": "The Gemara does not ask this; it states that the case is one where the borrower accepted guarding the ox's body.",
+   "fix": "The Gemara explains the case as one where the borrower accepted guarding the ox's body."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 282,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Mishnah daf numbers cited in the shown English (35a, 37b, 44b) could not be verified from the packet."
+ ]
+}

@@ -1,0 +1,95 @@
+# English correction, Bava Kamma 20a
+
+Correction of Sefaria's English, shown as an overlay marked "Corrected". Sefaria's text stays verbatim in the source layer.
+
+## bavakamma-020a-l35
+
+- Why: The old wording is a held reading, not a plain error; it clashes with the Rashi printed on this page. Rashi says explicitly that he does not pay the price in the market, but a cheap price of two thirds. Nimukei Yosef, Meiri, Bartenura and Soncino agree. The Talmud itself defines 'cheap' in this kind of assessment as up to a third less (Bava Batra 146b). 'Based on the cheapest price available in the market' is a different sum, and I found it only in the modern Steinsaltz Hebrew commentary, which stands behind this English, and in no Rishon. 'At a cheap price' is the literal meaning of bezol.
+- Sefaria: § The mishna teaches: <b>And if</b> the animal <b>derives benefit</b> from eating another’s produce in the public domain, although the owner is exempt from paying for the damage it caused, nevertheless the owner of the animal <b>pays</b> for the benefit that it derives. The Gemara asks: <b>And how much</b> is this payment, i.e., how is it calculated? <b>Rabba says:</b> It is <b>the value of,</b> i.e., the amount one would pay, for an equal quantity of <b>stalks</b> of hay or straw. This is because the owner can claim that had his animal not eaten the produce, he would have fed it inexpensive straw, so the animal’s benefit is limited to the cost of the straw that it would have eaten. <b>Rava says:</b> If the animal ate barley, his owner must pay <b>the value of the barley,</b> i.e., as that is typical animal food, but <b>based on</b> the <b>cheapest</b> price available in the market.
+- Corrected: § The mishna teaches: <b>And if</b> the animal <b>derives benefit</b> from eating another’s produce in the public domain, although the owner is exempt from paying for the damage it caused, nevertheless the owner of the animal <b>pays</b> for the benefit that it derives. The Gemara asks: <b>And how much</b> is this payment, i.e., how is it calculated? <b>Rabba says:</b> It is <b>the value of,</b> i.e., the amount one would pay, for an equal quantity of <b>stalks</b> of hay or straw. This is because the owner can claim that had his animal not eaten the produce, he would have fed it inexpensive straw, so the animal’s benefit is limited to the cost of the straw that it would have eaten. <b>Rava says:</b> If the animal ate barley, his owner must pay <b>the value of the barley,</b> i.e., as that is typical animal food, but <b>at a cheap price</b>.
+- Blind outside checker A (opus): CONFIRMED. Rashi says explicitly that he does not pay the price in the market, but a cheap price of two thirds. Nimukei Yosef, Meiri, Bartenura and Soncino agree. The Talmud itself defines 'cheap' in this kind of assessment as up to a third less (Bava Batra 146b). 'Based on the cheapest price available in the market' is a different sum, and I found it only in the modern Steinsaltz Hebrew commentary, which stands behind this English, and in no Rishon. 'At a cheap price' is the literal meaning of bezol. Its sources:
+  - Rashi, 20a, on demei seorin bezol (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim%20on%20Talmud/Rashi/Seder%20Nezikin/Rashi%20on%20Bava%20Kamma/Hebrew/merged.json
+  - Nimukei Yosef, on 20a (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim%20on%20Talmud/Rif/Commentary/Nimukei%20Yosef/Nimukei%20Yosef%20on%20Bava%20Kamma/Hebrew/merged.json
+  - Bartenura on the Mishnah, 2:2 (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim%20on%20Mishnah/Bartenura/Seder%20Nezikin/Bartenura%20on%20Mishnah%20Bava%20Kamma/Hebrew/merged.json
+  - Meiri, on the mishna, 19b to 20a (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim%20on%20Talmud/Meiri/Seder%20Nezikin/Meiri%20on%20Bava%20Kamma/Hebrew/merged.json
+  - Bava Batra 146b (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Seder%20Nezikin/Bava%20Batra/Hebrew/merged.json
+  - Soncino English, Baba Kamma 20a: https://halakhah.com/babakamma/babakamma_20.html
+  - Kollel Iyun Hadaf outline, Bava Kama 20a: https://www.dafyomi.co.il/bkama/points/bk-ps-020.htm
+  - Steinsaltz Hebrew commentary, 20a (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Modern%20Commentary%20on%20Talmud/Steinsaltz/Seder%20Nezikin/Steinsaltz%20on%20Bava%20Kamma/Hebrew/merged.json
+- Blind outside checker B (sonnet): IMPROVE. Rashi: not the market price but a reduced one (two thirds). 'Cheapest price available in the market' is what the Steinsaltz Hebrew says, so it is held, but 'at a cheap price' is right either way. Its sources:
+  - Rashi on 20a.14: https://www.sefaria.org/api/v3/texts/Rashi_on_Bava_Kamma.20a.14
+  - Steinsaltz Hebrew on 20a.14: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Bava_Kamma.20a.14
+  - Rashbam on Bava Batra 146b: https://www.sefaria.org/api/v3/texts/Rashbam_on_Bava_Batra.146b.2.3
+  - Soncino English, folio 20: https://halakhah.com/babakamma/babakamma_20.html
+  - Goldschmidt German 20a.14: https://www.sefaria.org/api/v3/texts/Bava_Kamma.20a.14?version=german%7CTalmud%20Bavli.%20German%20trans.%20by%20Lazarus%20Goldschmidt%2C%201929%20%5Bde%5D
+  - Kollel Iyun Hadaf points, daf 20: https://www.dafyomi.co.il/bkama/points/bk-ps-020.htm
+  - Ritva on Ketubot 34b: https://www.sefaria.org/api/v3/texts/Ritva_on_Ketubot.34b.6
+- Approval: Standing approval of the owner (decision card 2026-12-09, docs/sefaria-english-corrections.md, held reading that clashes with the page's own Rashi, corrected while the page is being measured). Verdicts on 2026-12-24: opus CONFIRMED, sonnet IMPROVE; each found the change right.
+
+## bavakamma-020a-l37
+
+- Why: The old wording is a held reading, not a plain error; it clashes with the Rashi printed on this page. Same gloss as on Rava's statement, on the baraita that supports him. Rashi says explicitly that he does not pay the price in the market, but a cheap price of two thirds. Nimukei Yosef, Meiri, Bartenura and Soncino agree. The Talmud itself defines 'cheap' in this kind of assessment as up to a third less (Bava Batra 146b). The payment is what a person would be willing to spend on such feed, not the lowest market rate.
+- Sefaria: It <b>is taught</b> in a <i>baraita</i> <b>in accordance with</b> the opinion <b>of Rava</b> (<i>Tosefta</i> 1:7): <b>If</b> the animal <b>derived benefit</b> from eating another’s produce, the owner of the animal <b>pays</b> for <b>the benefit that it derived. How so?</b> If the animal <b>ate</b> one <b><i>kav</i> or two <i>kav</i></b> of grain, <b>we do not say</b> that <b>he should pay their value. Rather,</b> the court <b>estimates how much a person would pay in order to feed his animal</b> typical food <b>fit for it</b> to eat, <b>even if</b> this particular animal <b>does not usually</b> eat that food, as its owner gives it cheaper food. Therefore, if the animal ate barley, which is typical animal fare, even though it does not usually do so, its owner must pay compensation for the barley that was eaten, at its cheapest market price. <b>Therefore,</b> if the animal <b>ate wheat or</b> another <b>item that is detrimental to</b> it, so that it did not derive any benefit, if this occurred in the public domain the owner is <b>exempt</b> from all liability.
+- Corrected: It <b>is taught</b> in a <i>baraita</i> <b>in accordance with</b> the opinion <b>of Rava</b> (<i>Tosefta</i> 1:7): <b>If</b> the animal <b>derived benefit</b> from eating another’s produce, the owner of the animal <b>pays</b> for <b>the benefit that it derived. How so?</b> If the animal <b>ate</b> one <b><i>kav</i> or two <i>kav</i></b> of grain, <b>we do not say</b> that <b>he should pay their value. Rather,</b> the court <b>estimates how much a person would pay in order to feed his animal</b> typical food <b>fit for it</b> to eat, <b>even if</b> this particular animal <b>does not usually</b> eat that food, as its owner gives it cheaper food. Therefore, if the animal ate barley, which is typical animal fare, even though it does not usually do so, its owner must pay compensation for the barley that was eaten, at a cheap price. <b>Therefore,</b> if the animal <b>ate wheat or</b> another <b>item that is detrimental to</b> it, so that it did not derive any benefit, if this occurred in the public domain the owner is <b>exempt</b> from all liability.
+- Blind outside checker A (opus): CONFIRMED. Same gloss as on Rava's statement, on the baraita that supports him. Rashi says explicitly that he does not pay the price in the market, but a cheap price of two thirds. Nimukei Yosef, Meiri, Bartenura and Soncino agree. The Talmud itself defines 'cheap' in this kind of assessment as up to a third less (Bava Batra 146b). The payment is what a person would be willing to spend on such feed, not the lowest market rate. Its sources:
+  - Rashi, 20a, on demei seorin bezol (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim%20on%20Talmud/Rashi/Seder%20Nezikin/Rashi%20on%20Bava%20Kamma/Hebrew/merged.json
+  - Nimukei Yosef, on 20a (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim%20on%20Talmud/Rif/Commentary/Nimukei%20Yosef/Nimukei%20Yosef%20on%20Bava%20Kamma/Hebrew/merged.json
+  - Bartenura on the Mishnah, 2:2 (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Mishnah/Rishonim%20on%20Mishnah/Bartenura/Seder%20Nezikin/Bartenura%20on%20Mishnah%20Bava%20Kamma/Hebrew/merged.json
+  - Meiri, on the mishna, 19b to 20a (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim%20on%20Talmud/Meiri/Seder%20Nezikin/Meiri%20on%20Bava%20Kamma/Hebrew/merged.json
+  - Bava Batra 146b (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Seder%20Nezikin/Bava%20Batra/Hebrew/merged.json
+  - Rashi, 20a, on af al pi she-eino ragil (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Rishonim%20on%20Talmud/Rashi/Seder%20Nezikin/Rashi%20on%20Bava%20Kamma/Hebrew/merged.json
+  - Soncino English, Baba Kamma 20a: https://halakhah.com/babakamma/babakamma_20.html
+  - Steinsaltz Hebrew commentary, 20a (Sefaria bulk export): https://storage.googleapis.com/sefaria-export/json/Talmud/Bavli/Modern%20Commentary%20on%20Talmud/Steinsaltz/Seder%20Nezikin/Steinsaltz%20on%20Bava%20Kamma/Hebrew/merged.json
+- Blind outside checker B (sonnet): IMPROVE. Same as l35: Rashi gives a reduced price, not a market minimum. 'At a cheap price' is safe on every reading. Its sources:
+  - Rashi on 20a.14: https://www.sefaria.org/api/v3/texts/Rashi_on_Bava_Kamma.20a.14
+  - Rashi on 20a.16: https://www.sefaria.org/api/v3/texts/Rashi_on_Bava_Kamma.20a.16
+  - Steinsaltz Hebrew on 20a.16: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Bava_Kamma.20a.16
+  - Soncino English, folio 20: https://halakhah.com/babakamma/babakamma_20.html
+  - Goldschmidt German 20a.16: https://www.sefaria.org/api/v3/texts/Bava_Kamma.20a.16?version=german%7CTalmud%20Bavli.%20German%20trans.%20by%20Lazarus%20Goldschmidt%2C%201929%20%5Bde%5D
+  - Kollel Iyun Hadaf points, daf 20: https://www.dafyomi.co.il/bkama/points/bk-ps-020.htm
+- Approval: Standing approval of the owner (decision card 2026-12-09, docs/sefaria-english-corrections.md, held reading that clashes with the page's own Rashi, corrected while the page is being measured). Verdicts on 2026-12-24: opus CONFIRMED, sonnet IMPROVE; each found the change right.
+
+## bavakamma-020a-l15
+
+- Why: The old wording is a held reading, not a plain error; it clashes with the Rashi printed on this page. The case given in the line itself is a sheaf that rolls from private to public ground, and Rashi, Tosafot, Rashba and the modern translations all take the food as what rolls. The current opening, 'if an animal was rolling', clashes with the rest of its own line. It is not without a holder, though: Meiri explains the question as the animal moving along from place to place as it eats, with a different version of the text. The proposal is right for Rashi and for the text printed on the page.
+- Sefaria: § <b>Rabbi Zeira raises a dilemma:</b> If an animal was <b>rolling, what is</b> the <i>halakha</i>? The Gemara asks: <b>What are the circumstances</b> of the case about which Rabbi Zeira inquires? The Gemara answers: <b>For example,</b> if there was <b>a sheaf</b> of grain <b>on private property, and it was rolled along</b> by the animal <b>and</b> the sheaf <b>went from the private property into the public domain,</b> and the animal ate it there, <b>what</b> is the <i>halakha</i>? Should this be treated as a case of Eating on private property, rendering the owner of the animal liable, or should it be treated as a case of Eating in the public domain, thereby exempting him from liability?
+- Corrected: § <b>Rabbi Zeira raises a dilemma:</b> If the food was <b>rolling, what is</b> the <i>halakha</i>? The Gemara asks: <b>What are the circumstances</b> of the case about which Rabbi Zeira inquires? The Gemara answers: <b>For example,</b> if there was <b>a sheaf</b> of grain <b>on private property, and it was rolled along</b> by the animal <b>and</b> the sheaf <b>went from the private property into the public domain,</b> and the animal ate it there, <b>what</b> is the <i>halakha</i>? Should this be treated as a case of Eating on private property, rendering the owner of the animal liable, or should it be treated as a case of Eating in the public domain, thereby exempting him from liability?
+- Blind outside checker A (opus): IMPROVE. The case given in the line itself is a sheaf that rolls from private to public ground, and Rashi, Tosafot, Rashba and the modern translations all take the food as what rolls. The current opening, 'if an animal was rolling', clashes with the rest of its own line. It is not without a holder, though: Meiri explains the question as the animal moving along from place to place as it eats, with a different version of the text. The proposal is right for Rashi and for the text printed on the page. Its sources:
+  - Rashi: https://www.sefaria.org/api/v3/texts/Rashi_on_Bava_Kamma.20a
+  - Tosafot: https://www.sefaria.org/api/v3/texts/Tosafot_on_Bava_Kamma.20a
+  - Meiri: https://www.sefaria.org/api/v3/texts/Meiri_on_Bava_Kamma.20a
+  - Rashba: https://www.sefaria.org/api/v3/texts/Rashba_on_Bava_Kamma.20a
+  - Soncino English: https://halakhah.com/babakamma/babakamma_20.html
+  - Goldschmidt German (Sefaria): https://www.sefaria.org/api/v3/texts/Bava_Kamma.20a.5?version=german
+  - Kollel Iyun Hadaf, points: https://www.dafyomi.co.il/bkama/points/bk-ps-020.htm
+- Blind outside checker B (sonnet): IMPROVE. Meiri reads the question as the animal moving ('mitgalgelet') from place to place as it eats (with a slightly different text), so the current subject has a source. Rashi and our text have the sheaf rolling, moved by the animal from private to public ground; 'the food was rolling' states that correctly and agrees with the rest of the line. Its sources:
+  - Rashi on Bava Kamma 20a: https://www.sefaria.org/api/v3/texts/Rashi_on_Bava_Kamma.20a?version=source
+  - Meiri on Bava Kamma 20a: https://www.sefaria.org/api/v3/texts/Meiri_on_Bava_Kamma.20a?version=source
+  - Tosafot on Bava Kamma 20a: https://www.sefaria.org/api/v3/texts/Tosafot_on_Bava_Kamma.20a?version=source
+  - Rashba on Bava Kamma 20a: https://www.sefaria.org/api/v3/texts/Rashba_on_Bava_Kamma.20a?version=source
+  - Soncino English (halakhah.com) folio 20: https://www.halakhah.com/babakamma/babakamma_20.html
+  - Goldschmidt German 20a: https://www.sefaria.org/api/v3/texts/Bava_Kamma.20a?version=german|all
+  - Kollel Iyun Hadaf points 20: https://www.dafyomi.co.il/bkama/points/bk-ps-020.htm
+  - Steinsaltz Hebrew commentary 20a: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Bava_Kamma.20a?version=source
+- Approval: Standing approval of the owner (decision card 2026-12-09, docs/sefaria-english-corrections.md, held reading that clashes with the page's own Rashi, corrected while the page is being measured). Verdicts on 2026-12-24: opus IMPROVE, sonnet IMPROVE; each found the change right.
+
+## bavakamma-020a-l24a
+
+- Why: The one who eats is the animal, and the same sentence has just said 'the animal ate them'. 'He' is a slip and 'it' is right.
+- Sefaria: § The mishna teaches: If the animal <b>ate garments</b> or vessels, the owner must pay for half the cost of the damage. In what case is this statement said? It is said when the animal ate them while located on the property of the injured party, but if he ate them in the public domain the owner of the animal is exempt from liability.
+- Corrected: § The mishna teaches: If the animal <b>ate garments</b> or vessels, the owner must pay for half the cost of the damage. In what case is this statement said? It is said when the animal ate them while located on the property of the injured party, but if it ate them in the public domain the owner of the animal is exempt from liability.
+- Blind outside checker A (opus): CONFIRMED. The one who eats is the animal, and the same sentence has just said 'the animal ate them'. 'He' is a slip and 'it' is right. Its sources:
+  - Mishnah Bava Kamma 2:2, English: https://www.sefaria.org/api/v3/texts/Mishnah_Bava_Kamma.2.2?version=english
+  - Steinsaltz Hebrew commentary: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Bava_Kamma.20a
+  - Goldschmidt German (Sefaria): https://www.sefaria.org/api/v3/texts/Bava_Kamma.20a.8?version=german
+  - Rabbeinu Chananel: https://www.sefaria.org/api/v3/texts/Rabbeinu_Chananel_on_Bava_Kamma.20a
+  - Meiri: https://www.sefaria.org/api/v3/texts/Meiri_on_Bava_Kamma.20a
+  - Hebrew Wikisource: https://he.wikisource.org/wiki/בבא_קמא_כ_א
+- Blind outside checker B (sonnet): CONFIRMED. The animal eats, so 'he ate them' is a pronoun slip for 'it'. (The rest of the line paraphrases the mishna; the Gemara then disputes its scope, which the proposal does not touch.) Its sources:
+  - Soncino English (halakhah.com) folio 20: https://www.halakhah.com/babakamma/babakamma_20.html
+  - Goldschmidt German 20a: https://www.sefaria.org/api/v3/texts/Bava_Kamma.20a?version=german|all
+  - Rashi on Bava Kamma 20a: https://www.sefaria.org/api/v3/texts/Rashi_on_Bava_Kamma.20a?version=source
+  - Steinsaltz Hebrew commentary 20a: https://www.sefaria.org/api/v3/texts/Steinsaltz_on_Bava_Kamma.20a?version=source
+  - Kollel Iyun Hadaf points 20: https://www.dafyomi.co.il/bkama/points/bk-ps-020.htm
+  - Meiri on Bava Kamma 20a: https://www.sefaria.org/api/v3/texts/Meiri_on_Bava_Kamma.20a?version=source
+- Approval: Standing approval of the owner (decision card 2026-12-09, docs/sefaria-english-corrections.md) for a correction that two blind outside checkers on two models confirm: both (opus, sonnet) confirmed it on 2026-12-24.

@@ -1,0 +1,237 @@
+{
+ "reviewId": "mc1-116a-c2",
+ "daf": "116a",
+ "pageReading": "Lines 1-5: end of the baraita begun on 115b: Beit Shammai (pour it all out), Beit Hillel (use for sprinkling); Rabbi Yishmael son of Rabbi Yosei offers to decide (house: sprinkle, field: pour; some say old/new); they reply a third decision does not decide. Lines 6-16: on the Mishnah's 'I will save yours', why not say 'I was joking'; baraita of the man fleeing prison and the ferry (only his wage); answer: compare to the end, 'as your wage', paid in full; what differs? Rami bar Chama: a fisherman who lost a zuz of fish. Lines 16-23: the river and the two donkeys; both cases are needed (by hand vs by itself; stated vs unspecified). Lines 24-32: Rav Kahana asks Rav about own property coming up by itself: Heaven had mercy; Rav Safra and the lion; Rav Acha of Difti asks Ravina; to be on the safe side. Lines 32-34: Rav asks Rabbi about one who did not save: only his wage; objection from one who hires a laborer begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 names; S1 wrong speaker",
+   "quote": "Rabbi Yosei son of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ר' ישמעאל ב\"ר יוסי"
+   },
+   "problem": "The name is reversed: the page says Rabbi Yishmael son of Rabbi Yosei. It also contradicts the summary, step 2, the final ruling and the shown English.",
+   "fix": "Rabbi Yishmael son of Rabbi Yosei"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael son of Rabbi Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "וב\"ה אומרים תעשה זילוף"
+   },
+   "problem": "The words \"it should be used for sprinkling\" are said by Beit Hillel, not by Rabbi Yishmael son of Rabbi Yosei; the step note itself says Beit Hillel.",
+   "fix": "Beit Hillel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אין הכרעה שלישית מכרעת"
+   },
+   "problem": "The page states no halachic ruling; rejecting the third decision does not settle which view is followed, as the resolution field itself says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; reversed term (pure for impure)",
+   "quote": "whether it became pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ב\"ש בין נטמאת"
+   },
+   "problem": "Rashi says נטמאת, it became impure; the English says pure.",
+   "fix": "Beit Shammai [say], whether it became impure"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "two, as it is written, \"to incline after the majority\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "דתרוייהו קמכרע והוו להו לגבי"
+   },
+   "problem": "This English belongs to Rashi line 12; line 9 says he is deciding by both of them, and so there are, concerning.",
+   "fix": "of both of them he is deciding, and so there are, concerning"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "of both of them he is deciding, and so there are, concerning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "שנים דאחרי רבים להטות כתיב"
+   },
+   "problem": "This English belongs to Rashi line 9; line 12 says \"two, for it is written: to incline after the majority\".",
+   "fix": "two, as it is written, \"to incline after the majority\""
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7; negation dropped",
+   "quote": "for the words of one person do stand against",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שאין עומדין דברי יחיד במקום"
+   },
+   "problem": "Rashi says אין עומדין: the words of one do not stand against two. The English says the opposite.",
+   "fix": "like two, for the words of one person do not stand against"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added general rule)",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אפסדתני כוורי בזוזא"
+   },
+   "problem": "Nothing on the page says anything about doubt or stringency; the sentence is an invented general rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "שטף נהר חמורו וחמור חבירו"
+   },
+   "problem": "The Gemara compares two cases (the first and the latter) and the river sweeps away two donkeys, his and his fellow's; these fields say three cases and three donkeys.",
+   "fix": "two cases; the two donkeys"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he pours out his wine with his hands for the other.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "שופך את יינו בידים בשבילו"
+   },
+   "problem": "The pouring out of the wine by hand is Rashi's explanation; the Gemara says only דבידים קא פסיד.",
+   "fix": "Rashi explains that he pours out his wine with his hands for the other."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אין לו אלא שכרו"
+   },
+   "problem": "The page says nothing about later practice, and an objection to Rabbi's answer is still open at the foot of the amud.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 445,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The content of 115b beyond the context lines, and the cited verse and Shabbat 29a reference beyond what the Rashi line shows."
+ ]
+}

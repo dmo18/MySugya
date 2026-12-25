@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-32a-c1",
+ "daf": "32a",
+ "pageReading": "Lines 1-6: the Mishnah continues from 31b. A beam owner who stopped is liable, unless he told the barrel owner to stop. Barrel first and beam last: the beam owner is liable; if the barrel owner stopped he is exempt; if he was told to stop he is liable. The same for a lamp and flax. Lines 6-18: Rabbah bar Natan asks Rav Huna about a husband who injures his wife in relations: exempt because he acts with permission, or should he have taken care. Rav Huna answers from the Mishnah's permission to walk. Rava argues a kal vachomer from the forest for liability. The Gemara objects from the Mishnah and answers that there both are alike and here he does the act; it objects from the verse, and answers that both have pleasure but he does the act. No ruling is stated. Lines 18-29: Reish Lakish: a walking cow that kicked one lying down is exempt, one lying down that kicked a walking one is liable. The first clause of the Mishnah is offered as support, turned into a difficulty (damage by itself) and answered (the beam blocked the road like a carcass). The latter clause is offered and rejected (walking in the usual way is not kicking). Lines 29-30: Mishnah: one running and one walking, or both running, are exempt. Lines 30-39: not like Isi ben Yehuda, who holds a runner liable but concedes at twilight on the eve of Shabbat. Rabbi Yochanan rules like Isi; the Gemara asks from his rule about an unattributed mishnah, and answers that the Mishnah speaks of the eve of Shabbat, shown by the extra case of both running; on a weekday a runner against a walker is liable, two runners are exempt. Then it asks what permission there is, and begins an answer from Rabbi Chanina, cut off. Line 40 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].label",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "א\"ר יוחנן"
+   },
+   "problem": "The sage who rules like Isi ben Yehuda, and who holds that the halacha is like an unattributed mishnah, is Rabbi Yochanan (lines 32 to 33), not Rabbi Chanina. The page summary and the note on step 5 name him correctly, so the screen also contradicts itself.",
+   "fix": "Rabbi Yochanan in every one of these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[9].label",
+    "sugyot[3].argumentFlow[9].speaker",
+    "sugyot[3].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "כדר' חנינא דאמר ר' חנינא"
+   },
+   "problem": "The answer begun at the foot of the amud is cited from Rabbi Chanina, not Rabbi Yochanan. The step's own source note says \"Like Rabbi Chanina\".",
+   "fix": "Rabbi Chanina: \"It is like Rabbi Chanina, for Rabbi Chanina said.\" Speaker \"Gemara, citing Rabbi Chanina\"; label \"A saying of Rabbi Chanina\"."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "one who runs is exempt, because he acts in an unusual way",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "רץ חייב מפני שהוא משונה"
+   },
+   "problem": "Isi says that one who runs is liable because he acts unusually. The text says the opposite, and contradicts its own label and note.",
+   "fix": "Isi ben Yehuda says that one who runs is liable, because he acts in an unusual way."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אבל בחול אחד רץ ואחד מהלך חייב שניהם רצין אפי' בחול פטורין"
+   },
+   "problem": "Nothing on the amud speaks of the practice of later generations. The lines hold only the Gemara's reading of the Mishnah.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the difficulty from the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "והא מתני' דממילא"
+   },
+   "problem": "The difficulty against Reish Lakish is raised from the Mishnah. No baraita is quoted in this topic.",
+   "fix": "the difficulty from the Mishnah rests on that inference"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "הכא איהו קעביד מעשה"
+   },
+   "problem": "The lines state no halachic conclusion, only an answer that defends Rava's argument. The topic's own resolution says that no final ruling is stated here, so the bottom line contradicts it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "והיא לא והכתיב"
+   },
+   "problem": "The objection from the verse is the unnamed Gemara's, and it is raised against the answer given for Rava's argument. Rava does not speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שלזה רשות להלך ולזה רשות להלך התם תרוייהו כהדדי נינהו"
+   },
+   "problem": "The teaching speaks of two people, this one and that one, and the Gemara says \"both of them\" are alike. The write-up says three people.",
+   "fix": "two people"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "is used here in three senses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     12
+    ],
+    "quote": "כיון דברשות קעביד"
+   },
+   "problem": "The word has two senses in this topic, permission (lines 8 to 10) and domain (lines 11 to 13), and the field itself then lists only two.",
+   "fix": "is used here in two senses"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, meaning reversed",
+   "quote": "since it is usual to rest in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שאין דרך לפוש ברה\"ר"
+   },
+   "problem": "Rashi says that it is not usual to rest in the public domain, which is why stopping there is unusual. The English drops the negative.",
+   "fix": "for the owner of the beam who stopped acted unusually, since it is not usual to rest in the public domain."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, meaning reversed",
+   "quote": "a walking one is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דרבוצה במהלכת חייבת"
+   },
+   "problem": "Rashi says that a cow lying down that kicked a walking one is liable. The English says exempt.",
+   "fix": "that a cow lying down [that kicked] a walking one is liable."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "But a walking cow that kicked one lying down has changed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ראשיה לרוחב הדרך הלכך אפילו"
+   },
+   "problem": "This is the English of Rashi line 16. Line 10 speaks of the ends of the beam lying across the width of the road.",
+   "fix": "its ends were across the width of the road; therefore, even"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "its ends were across the width of the road; therefore, even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אבל מהלכת שבעטה ברבוצה שינתה"
+   },
+   "problem": "This is the English of Rashi line 10. Line 16 speaks of a walking cow that kicked one lying down and so changed from its way.",
+   "fix": "But a walking cow that kicked one lying down has changed"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-032a-l29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose added gloss",
+   "quote": "who were walking in the public domain,</b> or <b>one</b> who was",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-032a-l29",
+    "quote": "אֶחָד רָץ וְאֶחָד\nמְהַלֵּךְ"
+   },
+   "problem": "The added \"or\" makes \"two who were walking\" a separate case. The Hebrew introduces two people going in the public domain and then gives two cases: one running and one walking, or both running.",
+   "fix": "two people who were walking in the public domain, one running and one walking, or who were both running",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 579,
+  "rashiLinesChecked": 23,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Whether the liability in the forest case (line 12) means exile, as the shown English adds, or payment: neither the Gemara line nor Rashi on this page says.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

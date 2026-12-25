@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-4a-c1",
+ "daf": "4a",
+ "pageReading": "Lines 1-2: end of Rav Yehuda's reading for Shmuel begun on 3b: the tooth, without intent, is not like the horn, with intent. Lines 2-4: the Gemara objects that the horn follows all the more so. Lines 4-6: needed, for one might compare it to slaves, who intend damage yet are exempt. Lines 6-9: Rav Ashi rejects the comparison: slaves have a strong reason, an angered slave could burn a stack and cost his master a hundred maneh daily. Lines 10-13: the Gemara rereads: horn has intent, tooth has pleasure. Lines 13-14: the foot is included by the closing words of the Mishnah; let him teach it openly. Lines 14-18: Rava: ox is the foot, mav'eh is the tooth; foot's damage is common, tooth has pleasure. Lines 18-21: the horn is included by the closing words; it is not named because the list is of those mu'ad from the start. Lines 21-25: Shmuel does not say as Rav because a person is in the later part; the first part speaks of property, not one's body. Lines 25-27: Rav: that is to count him with the mu'ad. Lines 27-31: for Rav, ox pays kofer and a person does not; a person is liable for four things and an ox is not. Lines 31-35: their way is to do damage: a mu'ad ox; a sleeping person, who bends and stretches. Lines 35-36: guarding them is on you does not fit a person. Lines 36-39: the same question on Karna's four categories; Rabbi Abbahu told the reciter to teach that a person's guarding of his body is on him. Line 40: catchword; the application is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rav Ashi accepts this, because for slaves there is a strong reason",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אמר רב אשי אטו עבד ואמה לאו טעמא רבה אית בהו"
+   },
+   "problem": "Rav Ashi objects to the comparison with slaves: they have a strong reason of their own. He does not accept it. The summary and step 4 also say he rejects it.",
+   "fix": "Rav Ashi rejects this, because for slaves there is a strong reason"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולאו ק\"ו הוא ומה שן שאין כוונתו להזיק חייב"
+   },
+   "problem": "The all the more so objection is the Gemara's, with no name. Rav Ashi speaks only from line 6, against the later comparison with slaves.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Each has something the other lacks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "אלא פריך הכי לא ראי הקרן שכוונתו להזיק"
+   },
+   "problem": "These lines only explain the Mishnah's wording. They state no ruling and never say that the halacha follows anything.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "So Shmuel explains it differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אלא אמר רבא תנא שור לרגלו ומבעה לשינו"
+   },
+   "problem": "The speaker of the new explanation (ox is its foot, mav'eh is its tooth) is Rava, who is explaining Shmuel's view. The topic exchanges the two names throughout: it gives Rava's statement to Shmuel, and says the discussion follows Rava as the one for whom mav'eh is the tooth, which is Shmuel's view. The summary has it right.",
+   "fix": "Exchange the names back: \"So Rava explains it differently\", speaker \"Rava\", \"Rava changes which kind is left out\", \"This whole discussion follows Shmuel, for whom mav'eh is the tooth\", and so on in every listed field."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "וליתנייה בהדיא במועדין מתחילתן קמיירי"
+   },
+   "problem": "Nothing on the page speaks of later practice. The lines only explain why the Mishnah does not name the horn.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Is a person on the baraita's list?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "הא קתני סיפא שור המועד"
+   },
+   "problem": "The list is the Mishnah's: the discussion is about its first part and its later part, and Rashi says the Tanna of the Mishnah. The rest of the topic says Mishnah.",
+   "fix": "Is a person on the Mishnah's list?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are five primary categories",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "קרנא ארבעה אבות נזיקין ואדם אחד מהן"
+   },
+   "problem": "Karna taught four primary categories of damage, not five.",
+   "fix": "there are four primary categories"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "the horn would be learned from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "כתב שן לא אתיא קרן מינה"
+   },
+   "problem": "Rashi says the horn would NOT be learned from the tooth. The English dropped the negative.",
+   "fix": "it had written the tooth, the horn would not be learned from it: \"And the foot,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for Rav, who says that mav'eh is a person: A mu'ad ox that gored a person and he died pays kofer.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "הא קתני אדם בסיפא ולמה ליה למיתני ברישא"
+   },
+   "problem": "The English belongs to Rashi line 55. This line asks why a person, taught in the later part, had to be taught at the beginning.",
+   "fix": "speak of: \"But he teaches a person\" - in the later part, so why did he need to teach him at the beginning? \"To count him"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in the later part, so why did he need to teach him at the beginning?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "לרב דאמר מבעה זה אדם שור מועד שנגח אדם ומת משלם כופר"
+   },
+   "problem": "The English belongs to Rashi line 52. This line says that the question is for Rav, and that the owner of a mu'ad ox that killed a person pays kofer.",
+   "fix": "for Rav, who says that mav'eh is a person: A mu'ad ox that gored a person and he died pays kofer."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed",
+   "quote": "is exempt for four things: pain, healing, loss of work and shame",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "חייב בארבעה דברים צער ריפוי שבת ובושת"
+   },
+   "problem": "Rashi says that one who injures his fellow is LIABLE for four things, not exempt.",
+   "fix": "is liable for four things: pain, healing, loss of work and shame. But damage he does not count,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 486,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Rashi's references to other pages (87a, 15b, 26a) and the shown English's reference to the Mishnah on 15b were not looked up, since only the packet may be opened.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

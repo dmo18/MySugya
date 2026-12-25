@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-15a-c2",
+ "daf": "15a",
+ "pageReading": "Lines 1-6: 'free men and members of the covenant' excludes slaves and non-Jews, and both are needed (slave: no lineage; non-Jew: no connection to mitzvot). Lines 6-26: source for women being included in damages: Rav Yehuda in the name of Rav and the school of Rabbi Yishmael (punishments, Num 5:6); school of Rabbi Elazar (monetary laws, Ex 21:1); school of Chizkiyah and Rabbi Yosei HaGelili (deaths, Ex 21:29); each needed (atonement, livelihood, loss of life). Lines 26-44: half damage, Rav Pappa money, Rav Huna son of Rav Yehoshua fine; challenge from 'injured and damager are in the payments', answered by loss in value of the carcass; already taught in the first clause; one for tam, one for mu'ad. Lines 44-49: proof from tam versus mu'ad differences: admission is not listed; taught and left out; what else: half kofer; rejected as Rabbi Yosei HaGelili's view; a new 'come and hear' begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "אמר רב יהודה אמר רב"
+   },
+   "problem": "The punishments verse is brought by Rav Yehuda in the name of Rav (with the school of Rabbi Yishmael), not by Rabbi Elazar.",
+   "fix": "Rav Yehuda, in the name of Rav; the school of Rabbi Yishmael"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "school of Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דבי רבי אלעזר תנא"
+   },
+   "problem": "The monetary-laws verse is taught by the school of Rabbi Elazar, not the school of Rav Yehuda.",
+   "fix": "The school of Rabbi Elazar"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ואי אשמעינן הני תרתי"
+   },
+   "problem": "The Gemara speaks of the other two teachings (and the hint: two more verses beyond the first), not three. The third one is the kofer teaching itself.",
+   "fix": "two: 'If only the first two had been taught', 'these two', 'the other two', 'why are two more needed?'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, explaining Rav Huna son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אתמר פלגא נזקא רב פפא אמר ממונא"
+   },
+   "problem": "This step is the report of a dispute, with both Rav Pappa's and Rav Huna's positions; it is not an explanation of Rav Huna.",
+   "fix": "Gemara, reporting a dispute of Rav Pappa and Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "one who admits before witnesses come is not obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דאי מודה מקמי דאתו סהדי לא"
+   },
+   "problem": "Rashi says that if it is money, one who admits before witnesses come is NOT exempt (lo miftar, entries 16-17). The write-up says the opposite, that he is not obligated.",
+   "fix": "if it is money that is owed, one who admits before witnesses come is not exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "liable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דאי מודה מקמי דאתו סהדי לא מיפטר"
+   },
+   "problem": "Miftar means exempted. Read with entry 16 the English says 'he is not liable', the opposite of 'he is not exempt'.",
+   "fix": "exempt."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "if it is worth as much as the whole damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "אם אינו שוה כנגד כל הנזק"
+   },
+   "problem": "Rashi says 'if it is NOT worth as much as the whole damage'. The negation is missing.",
+   "fix": "the upper storey\" - if it is not worth as much as the whole damage,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "a kofer, and there is no omission here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "כופר וליכא שיורא דאי משום"
+   },
+   "problem": "The English of entries 7 and 46 is exchanged: entry 7 (all included; 'the first', a man or a woman) shows the kofer sentence, and entry 46 shows entry 7's English.",
+   "fix": "rashi[7]: all of them are included. \"The first\" - \"a man or a woman,  rashi[46]: a kofer, and there is no omission here, for if it is because"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "שיורא הוא הא מני רבי יוסי הגלילי"
+   },
+   "problem": "Nothing on the page speaks of any practice or later acceptance; the discussion is left open and another proof begins.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line must be empty when unresolved",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "תם משלם חצי כופר ת\"ש"
+   },
+   "problem": "The page states no halachic ruling; the topic itself says the question stays open. A question is presented as the halacha.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that if half the damage is a fine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "ומועד הוי ממון ומשלם"
+   },
+   "problem": "The statement that half the damage, being a fine, is not paid on admission while the mu'ad payment is money is Rashi's explanation (entries 38-40); the Gemara does not state it in these words.",
+   "fix": "Rashi explains that if half the damage is a fine, ..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Rashi quotation of the Ben Hadad genealogy (entry 4) was not compared with the verse's printed wording beyond the page itself",
+  "Segment line breaks and layout against a printed Vilna image"
+ ]
+}

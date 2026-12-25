@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-7a-c4",
+ "daf": "7a",
+ "pageReading": "L1-4: end of the 6b objection (a creditor collects from middle land); even if Rabbi Akiva holds a creditor collects from the best, the creditor is strong in damages and the Temple weak. L4-10: rather our ox gored a Temple ox; Rabbi Akiva holds like Rabbi Shimon ben Menasya, whose baraita exempts a Temple ox and makes a layman's ox, tam or muad, pay in full. L11-20: then perhaps Akiva and Yishmael both value by the injured party and differ only as Rabbi Shimon ben Menasya and the Rabbis; refuted by 'the verse comes only', 'all the more so for the Temple', and Rav Ashi's explicit baraita. L21-27: Abaye asks Rava: best land versus anything, even bran; willing versus forced; Ulla son of Rav Ilai supports from 'yeshalem'; Abaye rejects. L27-35: Abaye answers as the Master did with the baraita of the landowner who cannot sell (tithe for the poor up to half); the Master asks the case; if all land fell give him more; rather all rose and his fell because he needs money; continues on 7b. L35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of the argument",
+   "quote": "Rabbi Akiva disagrees with Rabbi Shimon ben Menasya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ר\"ע סבר לה כר\"ש בן מנסיא"
+   },
+   "problem": "The Gemara says Rabbi Akiva holds like Rabbi Shimon ben Menasya, the opposite of disagreeing. It also contradicts the resolution and step 3 of the same topic.",
+   "fix": "The answer is that Rabbi Akiva agrees with Rabbi Shimon ben Menasya."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Menasya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וכי תימא סבר ר\"ע"
+   },
+   "problem": "This step is the Gemara's own 'and if you would say' and its refutation. Rabbi Shimon ben Menasya is not brought until line 7.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Ashi holds like the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "הא אמר רב אשי"
+   },
+   "problem": "Rabbi Yishmael and Rav Ashi are exchanged throughout the topic. The disputant with Rabbi Akiva is Rabbi Yishmael (lines 11, 14-15, 19), and the one who says the baraita is taught openly is Rav Ashi (lines 16-17).",
+   "fix": "Read Rabbi Yishmael wherever the dispute with Rabbi Akiva is meant, and Rav Ashi as the one who cites the baraita (step 5 speaker: Rav Ashi, citing a baraita)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the first proof",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "דמשמע דבקרא גופיה פליגי"
+   },
+   "problem": "The Gemara only asks what 'the verse comes only' means. The explanation that this shows a dispute about the verse itself, and so about an ordinary person too, is Rashi's.",
+   "fix": "Rashi explains the first proof: ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading number",
+   "quote": "Could three Sages who seem to argue about land",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "דברי רבי ישמעאל"
+   },
+   "problem": "The dispute about whose land sets the standard is between two Sages, Rabbi Yishmael and Rabbi Akiva. No third Sage argues about land on the page.",
+   "fix": "Could two Sages who seem to argue about land really be arguing only about the Temple?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "איידי דעייל ונפיק אזוזי"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of doubt or of any general rule of stringency.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מאכילין אותו מעשר"
+   },
+   "problem": "The page states no ruling of halacha. The line is a baraita still under discussion, and the same field says the question is still being asked.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (agrees / disagrees)",
+   "quote": "for Rabbi Akiva disagrees with Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "דמודה ר\"ע"
+   },
+   "problem": "Rashi says Rabbi Akiva concedes to (agrees with) Rabbi Yishmael.",
+   "fix": "it is like the best land of the one who was harmed, for Rabbi Akiva agrees with Rabbi"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en",
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English exchanged between two lines",
+   "quote": "Yishmael spoke only of an ordinary person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "דלא איירי אלא בהדיוט"
+   },
+   "problem": "The English of Rashi 22 and Rashi 36 is exchanged: line 22 says Yishmael spoke only of an ordinary person, and line 36 explains 'he shall give back money to its owner'.",
+   "fix": "rashi[22]: Yishmael spoke only of an ordinary person, ; rashi[36]: \"He shall give back\" - \"he shall give back money to its owner\". For it should have"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 attribution; P10 shown English names Rava",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "לא קשיא כאן מדעתו"
+   },
+   "problem": "Abaye put the contradiction to Rava (line 21), so 'it is not difficult' is Rava's reply, as the shown English says.",
+   "fix": "Rava",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "disagree about the best land of the one harmed and the poorest land of the one who did damage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דבעידית דניזק וזיבורית דמזיק"
+   },
+   "problem": "The case is one where the injured party's best land equals the damager's poorest; the wording reads as a dispute about two separate lands.",
+   "fix": "disagree about a case where the best land of the one harmed is like the poorest land of the one who did damage",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Outside sources for Sefaria English and printed-page letter check: not available from the packet.",
+  "Source-link line positions were checked against the Vilna lines only, not against the app display."
+ ]
+}

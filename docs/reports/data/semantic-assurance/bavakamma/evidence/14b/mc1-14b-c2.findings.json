@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-14b-c2",
+ "daf": "14b",
+ "pageReading": "Line 1: end of Rav Nachman bar Yitzchak's answer (continued from 14a): three principles in four places. Lines 1-4: Mishnah: appraisal of money, worth money, before a court, by witnesses who are free and of the covenant, women included, injured and damager share in payment. Lines 4-9: Gemara on 'appraisal of money': Rav Yehuda, only in money; baraita of cow and cloak, appraised in money. Lines 9-29: 'worth money': baraita limits to land unless movables were seized; how implied: two proposals of Rabba bar Ulla rejected, Rav Ashi: worth money and not money; Rav Yehuda bar Chinnana to Rav Huna: contradiction from 'even bran'; answer: orphans, and seizure during lifetime (Rava citing Rav Nachman). Lines 29-32: 'before a court': excludes one who sold property, rejected from a loan; excludes a lay court. Lines 33-37: 'by witnesses': excludes one who admits to a fine before witnesses (exempt); what of the view he is liable: the latter clause was needed, cut off. Line 38: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman bar Yitzchak (continued from 14a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "והניזק והמזיק בתשלומין"
+   },
+   "problem": "This clause is the last line of the Mishnah, not part of Rav Nachman bar Yitzchak's statement.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "obligated from everything",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ברשות המזיק פטור מכל"
+   },
+   "problem": "Rashi says that in the domain of the one who did the damage he is exempt from everything.",
+   "fix": "in the domain of the one who did the damage, exempt from everything"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi describes three different places",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "בחצר הניזק וטלית שהזיקה פרה ברה\"ר"
+   },
+   "problem": "Rashi describes two places only: the courtyard of the one who was damaged and the public domain.",
+   "fix": "Rashi describes two different places"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one hundred or three hundred",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "מנה או מאתים"
+   },
+   "problem": "Rashi says a maneh or two hundred (manim), not three hundred.",
+   "fix": "one hundred or two hundred"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 and S2 added claim",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אלא שמין אותה בדמים"
+   },
+   "problem": "The lines state a baraita's rule; nothing on the page says that the halacha follows it.",
+   "fix": "The baraita rules: when a cow damages a cloak or a cloak damages a cow, one is not handed over for the other; the damage is appraised in money."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "in the first chapter of Kiddushin (daf 26). \"A slave too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "קנאן ביותר מדמיהן שתות אין מוכר"
+   },
+   "problem": "The English belongs to line 38; this line says that if one bought them for a sixth more than their value, the seller is not (obligated).",
+   "fix": "bought them for a sixth more than their value, the seller is not"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "one bought them for a sixth more than their value, the seller is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "בפ\"ק דקדושין"
+   },
+   "problem": "The English belongs to line 30; this line reads: in the first chapter of Kiddushin (daf 26), 'A slave too'.",
+   "fix": "in the first chapter of Kiddushin (daf 26). \"A slave too"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and land are subject to ona'ah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "והקרקעות אין להן אונאה"
+   },
+   "problem": "Rashi says that slaves, documents and land are not subject to ona'ah.",
+   "fix": "and land are not subject to ona'ah, even if one bought them"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[12].speaker",
+    "sugyot[2].argumentFlow[12].text",
+    "sugyot[2].argumentFlow[12].sourceRefs[0].note"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "כדאמר רבא אמר רב נחמן"
+   },
+   "problem": "The Gemara says that Rava said in the name of Rav Nachman; the write-up reverses the two, and the source note credits Rav Nachman alone.",
+   "fix": "Gemara, citing Rava in the name of Rav Nachman"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "לב\"ד הדיוטות"
+   },
+   "problem": "Nothing in these lines or in Rashi speaks of doubt or of treating it stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "באו עדים שהוא פטור"
+   },
+   "problem": "The first explanation says that such a person is exempt.",
+   "fix": "he is exempt"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita's words \"by witnesses\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "ועל פי עדים"
+   },
+   "problem": "The words 'by witnesses' are the Mishnah's, not a baraita's; the step's own speaker says so.",
+   "fix": "The Gemara takes up the Mishnah's words \"by witnesses\"."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-014b-l32].en"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "added gloss that goes beyond Rashi",
+   "quote": "from judging all types of damages",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-014b-l32",
+    "quote": "פְּרָט לְבֵית דִּין הֶדְיוֹטוֹת"
+   },
+   "problem": "Rashi limits the exclusion to cases of fines; the gloss says a lay court is excluded from judging all types of damages.",
+   "fix": "from judging cases of fines"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 630,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Citations to other tractates in Rashi and the shown English (Kiddushin, Bava Metzia, Ketubot, Bava Kamma 75) could not be opened from the packet."
+ ]
+}

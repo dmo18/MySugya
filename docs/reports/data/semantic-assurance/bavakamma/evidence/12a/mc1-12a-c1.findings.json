@@ -1,0 +1,318 @@
+{
+ "reviewId": "mc1-12a-c1",
+ "daf": "12a",
+ "pageReading": "Lines 1-3: after he (Rashi: Rav Nachman) left, Ulla said that Rabbi Elazar said even from orphans; Rav Nachman: Ulla slipped away from me. Lines 3-6: cases in Neharde'a (the judges) and Pumbedita (Rav Chana bar Bizna); Rav Nachman orders them to reverse it or lose their mansions. Lines 6-9: Rava asks whom Rav Nachman follows. Lines 9-12: Rav Nachman cites Avimi's baraita: prozbul on land and not on slaves; movables acquired with land and not with slaves. Lines 12-18: suggestion that it is a dispute of tannaim; baraita one in three clauses (slaves and land, land and movables, slaves and movables). Lines 18-19: baraita two, possession of slaves acquired movables. Lines 19-21: suggestion that they dispute whether slaves are like land or movables. Lines 21-24: Rav Ika son of Rav Ami: all hold like land; the baraita of did not acquire needs land that does not move, like the fortified cities. Lines 25-29: Mishnah and Chizkiyah's verse. Lines 30-32: second version: all hold like movables; acquired is where they are still on him. Lines 32-35: objection, moving courtyard, and Rava on standing and sitting; the halakha is where he is bound. Lines 36-37: a baraita that possession of land acquired slaves; standing on it, so the other is not standing on it. Lines 37-38: good for the version of like movables. Lines 39-41: for the version of like land, why standing on it, given Shmuel's ten fields. Line 41: and by your reasoning, for the version of like movables, why standing on it. Line 42: catchword only; the reply is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that Rav Nachman is the one who left",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לבתר דנפק. ר\"נ"
+   },
+   "problem": "The Gemara says only 'after he left'. That it was Rav Nachman, and that the reason is that a slave is like land, are both Rashi's explanations. The topic's own learningBlocker and whats credit Rashi, so the screen also contradicts itself.",
+   "fix": "Rashi explains that Rav Nachman is the one who left, and that the reason for the ruling is that a slave is like land."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אנא מתניתא ידענא"
+   },
+   "problem": "The Rambam is nowhere on the page. The lines give only Rav Nachman's baraita, and the topic's resolution says no final decision is stated.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "פרוזבול חל על הקרקע ואינו חל על העבדים"
+   },
+   "problem": "No line states a halacha here. Rav Nachman cites a baraita as his source, and the topic's own resolution says the lines do not state a final decision between him and the others.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "איכא דאמרי אמר רב איקא"
+   },
+   "problem": "There are two baraitot in the dispute (did not acquire, acquired) and two versions of Rav Ika's answer, not three. The text itself goes on to describe only two of each, and the summary says two.",
+   "fix": "Change 'three' to 'two' in every place: the two disagree, two versions, the two baraitot."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "והלכתא בכפות"
+   },
+   "problem": "The Rambam is nowhere on the page. The Gemara itself states the halakha is where he is bound.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ika son of Rav Ami, in another version",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     17
+    ],
+    "quote": "קרקעות ומטלטלין החזיק בקרקע קנה מטלטלין"
+   },
+   "problem": "These lines are the continuation of the first baraita. Rav Ika speaks only from line 21, and his other version only from line 30.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "להך לישנא דאמר רב איקא בריה דרב אמי"
+   },
+   "problem": "The two versions about the status of slaves are Rav Ika son of Rav Ami's, not Shmuel's. There is no 'Shmuel son of Rav Ami' on the page.",
+   "fix": "Rav Ika (son of Rav Ami) in each of these places."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "הא אמר שמואל מכר לו עשר שדות"
+   },
+   "problem": "The rule about ten fields in ten countries is Shmuel's, not Rav Ika's.",
+   "fix": "Shmuel in each of these places (step speaker: Shmuel, cited by the Gemara)."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 opposite of the Hebrew (dropped negative)",
+   "quote": "for since they [lands] are lacking collection",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "דכיון דלא מחוסרי גוביינא"
+   },
+   "problem": "Rashi says the lands are NOT lacking collection, and so they stand in the lender's possession. The English drops the negative and reverses the reason.",
+   "fix": "for since they [lands] are not lacking collection, and this one [the lender] wrote"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "a slave is like movable property. This is how we read it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "שיגבנו כל זמן שירצה קיימי ברשותיה"
+   },
+   "problem": "The English is that of Rashi line 21. This line says he may collect it whenever he wants and that they stand in the lender's possession.",
+   "fix": "he may collect whenever he wants, they stand in the possession"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "he may collect whenever he wants, they stand in the possession",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "עבדא כמטלטלי: ה\"ג בקרקע לא"
+   },
+   "problem": "The English is that of Rashi line 14. This line concludes that a slave is like movable property and gives the reading of the baraita.",
+   "fix": "a slave is like movable property. This is how we read it: \"of land, he did not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "teaching [the baraita] as holding that slaves are like movable property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "נקנין בחזקת קרקעות דכתיב ויתן"
+   },
+   "problem": "The English is that of Rashi line 42. This line says movable property is acquired by possession of land and opens the verse.",
+   "fix": "is acquired by taking possession of land, as it is written, \"And their father gave"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "is acquired by taking possession of land, as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "מתני' דעבדי כמטלטלי דמי"
+   },
+   "problem": "The English is that of Rashi line 29. This line says Rav Ika explained the baraita as holding that slaves are like movable property.",
+   "fix": "teaching [the baraita] as holding that slaves are like movable property, etc."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].type"
+   ],
+   "severity": "S3",
+   "rule": "P4",
+   "quote": "challenge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אשתמטין עולא"
+   },
+   "problem": "Rav Nachman only remarks that Ulla slipped away from him. He raises no challenge in these words, so the step type fits loosely.",
+   "fix": "narrative",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-012a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of an added gloss",
+   "quote": "a debt assumed by one who owns <b>slaves</b> of the debtor",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-012a-l09",
+    "quote": "וְאֵינוֹ חָל עַל הָעֲבָדִים"
+   },
+   "problem": "The added gloss is garbled: the point is a debtor who owns slaves, not someone who owns slaves of the debtor.",
+   "fix": "a debt assumed by one who owns slaves",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 482,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Line 30: the printed line has Rav Ika son of Rav Idi (אידי) where the pointed text has Rav Ami. The write-up follows the pointed text, and line 37-38 of the print itself calls the author of this version son of Rav Ami. Under P20 the spelling needs an outside check, which I could not do.",
+  "Rashi 12-13, who 'this one' is who wrote (the bracket says the lender): the page does not decide it.",
+  "The Mishnah and verse citations were compared from general knowledge only, not looked up."
+ ]
+}

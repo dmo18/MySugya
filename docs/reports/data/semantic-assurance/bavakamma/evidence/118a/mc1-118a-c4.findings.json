@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-118a-c4",
+ "daf": "118a",
+ "pageReading": "Lines 1-2: end of Rav Pappa's explanation from the previous amud: a cow was lying in the field and a river swept it away; Rabbi Elazar follows his reasoning and the Rabbis theirs. Rashi: the robber did not pull the cow, so it is like land; for Rabbi Elazar the field can be robbed, the cow is acquired with it and he must pay; for the Rabbis neither is acquired.\nLines 2-5 Mishnah: what was robbed, borrowed or deposited in a settled area may not be returned in the wilderness; on condition of going out there, it may. Lines 5-7: contradiction from a teaching that a loan is repaid anywhere, a lost item and deposit only in their place. Lines 7-9 Abaye: it speaks of claiming. Lines 10-14: the condition is obvious; answer: the depositor said he is going to the wilderness and the recipient said he too wants to go and may return it there. Two speakers.\nLines 14-18 Mishnah: unsure whether he returned it, liable; unsure whether it ever happened, exempt. Lines 18-23: maneh claim against I do not know: Rav Huna and Rav Yehuda liable (certain is better), Rav Nachman and Rabbi Yochanan exempt (money stays with its holder). Lines 23-27: proof from the Mishnah for exempt, if there was a claim. Lines 27-29: rejected, no claim, and the first clause is about his duty to Heaven. Lines 29-31: Rabbi Chiyya bar Abba in the name of Rabbi Yochanan: liable when he comes to fulfill his duty to Heaven. The dispute is not decided.\nLines 32-35 Mishnah: stole a lamb, returned it and it died or was stolen, liable; owners knew of neither theft nor return and counted a whole flock, exempt. Lines 35-37 Rav: knew, must be told; did not know, count exempts; count refers to the latter clause. Lines 37-39 Shmuel: count exempts in both; refers to all. Lines 39-42 Rabbi Yochanan: knew, count exempts; did not know, no count needed; refers to the first clause. Lines 42-44 Rav Chisda: knew, count exempts; did not know, must be told; first clause. Line 44: Rava begins to speak and is cut off; line 45 is the catchword.",
+ "findings": [
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and the robber did pull it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "וגזלן לא משכה"
+   },
+   "problem": "Rashi says the robber did NOT pull the cow; the English says he did. It also contradicts the write-up of topic 1.",
+   "fix": "and the robber did not pull it, and it is like land",
+   "id": "F1"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, P7",
+   "quote": "he acquires the cow with it and is exempt to pay",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "קונה פרה עמה וחייב לשלם"
+   },
+   "problem": "Rashi says that for Rabbi Elazar the robber is liable to pay; the English says exempt.",
+   "fix": "he acquires the cow with it and is liable to pay",
+   "id": "F2"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"To the latter case\" - if the owners did not know of its theft",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "רישא בדלא תבע הואיל ואיכא"
+   },
+   "problem": "The English is of a different line (Rashi 51, on the lamb). This line says that Rav Huna explained the first case as one where he did not claim, since there is some certainty.",
+   "fix": "the first case as one where he did not claim, since there is",
+   "id": "F3"
+  },
+  {
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the first case as one where he did not claim, since there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "לא ידעו הבעלים בגניבתו"
+   },
+   "problem": "The English is of a different line (Rashi 33, on the certain claim). This line opens the comment on \"to the latter case\": the owners did not know of its theft.",
+   "fix": "\"To the latter case\" - if the owners did not know of its theft",
+   "id": "F4"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a conversation between the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דא\"ל ליהוי האי פקדון גבך דאנא למדבר נפיקנא וא\"ל איהו"
+   },
+   "problem": "Only two people speak: the one giving the deposit and the one receiving it. The same sentence then names only two.",
+   "fix": "a conversation between the two",
+   "id": "F5"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What the three said to each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "וא\"ל איהו אנא למדבר נמי"
+   },
+   "problem": "The step has two speakers, the depositor and the recipient, not three.",
+   "fix": "What the two said to each other",
+   "id": "F6"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ושמואל אמר בין לדעת בין שלא לדעת מנין פוטר"
+   },
+   "problem": "The view that a count exempts in both cases is Shmuel's, not Rava's. The step's own quiz source note and the shown English also say Shmuel.",
+   "fix": "Shmuel",
+   "id": "F7"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אמר רבא"
+   },
+   "problem": "The speaker whose words are cut off at the foot of the amud is Rava, not Shmuel. The page summary and the step's own source note say Rava.",
+   "fix": "Rava",
+   "id": "F8"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "assigns the baraita's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ומנו את הצאן ושלימה היא פטור"
+   },
+   "problem": "The words about counting the sheep are the Mishnah's. No baraita is quoted in this topic, and the same sentence goes on to speak of parts of the Mishnah.",
+   "fix": "assigns the Mishnah's words",
+   "id": "F9"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רב חסדא אמר לדעת מנין פוטר שלא לדעת צריך דעת"
+   },
+   "problem": "Nothing on the page derives a rule about doubt from the dispute between Rav and Rav Chisda. The dispute is about telling the owners and counting, not about doubt.",
+   "fix": "Delete the sentence.",
+   "id": "F10"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "they counted the sheep and the flock is whole, he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ומנו את הצאן ושלימה היא פטור"
+   },
+   "problem": "The Mishnah rules that he is exempt in this case. The step's source note also says exempt.",
+   "fix": "they counted the sheep and the flock is whole, he is exempt",
+   "id": "F11"
+  },
+  {
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אמר רב לדעת צריך דעת"
+   },
+   "problem": "The page gives no ruling among the four explanations, and the topic's own resolution says they are not decided on this amud. The field presents an open dispute as settled halacha.",
+   "fix": "Leave the field empty.",
+   "id": "F12"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 460,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "The source of the teaching on lines 6 to 7 and whether it is a baraita, since the packet does not show its source."
+ ]
+}

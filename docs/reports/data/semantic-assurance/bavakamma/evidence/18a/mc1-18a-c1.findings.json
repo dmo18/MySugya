@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-18a-c1",
+ "daf": "18a",
+ "pageReading": "Independent reading. Lines 1-2 finish the answer begun on the previous amud: it propelled pebbles, and the dispute is that of Sumakhos and the Rabbis. Lines 2-4: baraita of chickens pecking at a bucket's rope, full damage, suggested proof that we follow the origin. Lines 4-5: explained as payment for the rope; a rope is unusual; it was soiled with dough. Line 6: but the baraita says the bucket broke. Lines 6-7: it is Sumakhos. Lines 7-11: the later clause gives half damage for the second vessel, which does not fit Sumakhos. Lines 11-15: a distinction between its force and the force of its force is refused by the Gemara from Rav Ashi's question. Lines 15-16: so it is the Rabbis and we follow the origin. Lines 16-17: Rav Beivai bar Abaye answers that the bucket kept being moved by the chicken. Lines 17-21: Rava asks if half damage for pebbles is paid from the body or from the best property, with a reason for each side. Lines 21-25: suggested proof from hopping that propelled. Lines 25-26: rejected, the dispute is that of Sumakhos and the Rabbis. Lines 26-30: mishna of the dog and the loaf, with the teaching that the half is paid from its body. Lines 31-32: for Rabbi Elazar, is there full damage from its body? Lines 32-34: an unusual act with the coal, Rabbi Elazar like Rabbi Tarfon. Lines 34-39: not so, Rabbi Elazar can hold like Sumakhos and like Rabbi Yehuda, and from its body refers to the side of tam. Lines 39-41: Rav Samma son of Rav Ashi to Ravina: you heard Rabbi Yehuda about a tam that became mu'ad, but about a mu'ad from the start; cut off. Line 42 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "אימא סיפא ניתז ממנו שבר"
+   },
+   "problem": "Nothing on the page speaks of later practice. The lines only raise the later clause against the reading that follows Sumakhos.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three steps of force here.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "הוי כח כחו"
+   },
+   "problem": "Rashi names two steps only: the rolled bucket is its force, and the other vessel is the force of its force. The same field then lists only two.",
+   "fix": "There are two steps of force here."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that on this reading we follow the breaking of the vessel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ולעולם בתר תבר"
+   },
+   "problem": "The Gemara on lines 6 and 7 says only that it is Sumakhos, who says full damage for pebbles. That we follow the breaking of the vessel and it is a case of pebbles is Rashi's explanation.",
+   "fix": "Rashi explains that on this reading we follow the breaking of the vessel, and it is a case of pebbles."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Beivai bar Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "תפשוט ליה דלאו ככחו"
+   },
+   "problem": "The objection from Rav Ashi's question is the Gemara's own. Rav Beivai bar Abaye first speaks on line 16, with the answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לא בפלוגתא דסומכוס"
+   },
+   "problem": "The Gemara says no: it rejects the suggestion that the two opinions differ on Rava's question. The resolution, step 7 and the misconception of the same topic all say it is rejected.",
+   "fix": "The Gemara rejects this"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לא בפלוגתא דסומכוס"
+   },
+   "problem": "No ruling is stated on these lines, and the question is left unanswered here. The field also presents an open question as a halachic conclusion.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     36
+    ],
+    "quote": "רבי אלעזר סבר כסומכוס"
+   },
+   "problem": "Names exchanged through the topic. The sage who says full damage, and who is explained as like Rabbi Tarfon or like Sumakhos, is Rabbi Elazar.",
+   "fix": "Rabbi Elazar in every one of these places"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     41
+    ],
+    "quote": "וסבר לה כרבי יהודה דאמר"
+   },
+   "problem": "Names exchanged through the topic. The sage who says the side of tam stays in its place, and about whom Rav Samma speaks, is Rabbi Yehuda.",
+   "fix": "Rabbi Yehuda in every one of these places"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the Hebrew line",
+   "quote": "that they differ. And about pebbles in their usual way,",
+   "hebrew": {
+    "src": "r",
+    "lines": 21,
+    "quote": "לנזק שלם אלא לענין עלייה לחצי"
+   },
+   "problem": "This is the English of entry 47. The Hebrew here says that mu'ad is not for full damage but for payment from the best property, for half.",
+   "fix": "about full damage, but about [paying from] the best property, for half"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not match the Hebrew line",
+   "quote": "about full damage, but about [paying from] the best property, for half",
+   "hebrew": {
+    "src": "r",
+    "lines": 47,
+    "quote": "בהן קמיפלגי ובצרורות כי אורחייהו"
+   },
+   "problem": "This is the English of entry 21. The Hebrew here says that they differ about it, and turns to pebbles in their usual way.",
+   "fix": "that they differ. And about pebbles in their usual way,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "for it is not only its force,",
+   "hebrew": {
+    "src": "r",
+    "lines": 25,
+    "quote": "הוי צרורות דאינו אלא כחו"
+   },
+   "problem": "The Hebrew means that it is nothing but its force, which is why it counts as pebbles. The English says it is more than its force.",
+   "fix": "for it is only its force,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "everyone disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "בצרורות כאורחייהו דכולי עלמא"
+   },
+   "problem": "The Hebrew says that all hold that he pays from the best property. The English says the reverse.",
+   "fix": "for with pebbles in their usual way everyone agrees"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 427,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page, and the outside sources cited in the shown English (mishnayot on 21b and 24b, the Tosefta), which are not in the packet"
+ ]
+}

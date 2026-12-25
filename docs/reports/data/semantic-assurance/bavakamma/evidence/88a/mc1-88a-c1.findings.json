@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-88a-c1",
+ "daf": "88a",
+ "pageReading": "Lines 1 to 3: the amud opens in the middle of an objection from 87b: the question was only about an injury that lowered her money value, but about a wound that did not lower it he had no question. Rabbi Yosei bar Chanina answers that he wounded her on her face and lowered her value. Rashi: her father may sell her.\nLines 4 to 8: the Mishnah on injuring another's Canaanite slave. Rabbi Yehuda's reason is the verse \"a man and his brother\", since a slave has no brotherhood. The Rabbis: he is a brother in mitzvot.\nLines 8 to 11: against Rabbi Yehuda, conspiring witnesses against a slave should not be killed. Rava in the name of Rav Sheshet: \"you shall put away the evil\", in any case.\nLines 11 to 14: against the Rabbis, a slave should be fit for kingship. A convert is difficult for everyone; the verse means the choicest of your brothers.\nLines 15 to 33: against the Rabbis, a slave should be fit to testify. Ulla: kal vachomer from a woman. Woman is not fit for circumcision; a minor proves otherwise; a minor is not in mitzvot; a woman proves otherwise; common point, not in all the mitzvot. Rejected, since they are not a man. From a robber: his actions caused it. From a robber and one of the others.\nLines 33 to 39: Mar son of Ravina: \"fathers shall not be put to death for children\", on the word of fathers without lineage with children, since it does not say \"their children\".\nLines 40 to 51: the Gemara objects from the second half that a convert would be disqualified. A convert has lineage below, a slave has none either way. If a convert were disqualified the verse would have been written otherwise and a slave learned by kal vachomer from a convert. Conclusion: a slave is disqualified, a convert is fit.\nLines 51 to 53: why \"for fathers\" and not \"for their fathers\"? To match the first half.\nLines 53 to 55: the Mishnah on a deaf-mute, a person of unsound mind and a minor; the mother of Rav Shmuel bar Abba of Hagronya, married to Rabbi Abba, wrote her property to her son. After she died: the story is left open. Line 55 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אבל פציעה דלא אפחתה מכספה"
+   },
+   "problem": "The lines contrast two cases, an injury that lowered her money value and a wound that did not. The sentence itself then lists only two.",
+   "fix": "The lines speak of two different cases: an injury that lowered her money value and a wound that did not."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].prerequisiteKnowledge[0]",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "מאי טעמא דרבי יהודה"
+   },
+   "problem": "The view that a slave has no brotherhood is Rabbi Yehuda's, on lines 5 and 8 and in Rashi 8 to 9. Through the whole topic it is credited to Rav Sheshet, who only supplies the answer from \"you shall put away the evil\" on line 10. It also contradicts the summary, the glossary and the English shown.",
+   "fix": "Replace Rav Sheshet with Rabbi Yehuda in all these fields."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אמר רבא אמר רב ששת"
+   },
+   "problem": "Rava reports the answer in the name of Rav Sheshet. Rabbi Yehuda is the one whose view is being defended, not the source of the answer.",
+   "fix": "Rava, in the name of Rav Sheshet"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "ממובחר שבאחיך"
+   },
+   "problem": "The Gemara only explains the verse to answer a difficulty. It states no halachic ruling, and the topic's own resolution says the dispute is not decided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "the first half of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אמר קרא לא יומתו אבות על בנים"
+   },
+   "problem": "The words being expounded are a verse (Deuteronomy 24:16), introduced by \"the verse says\". They are not from a Mishnah.",
+   "fix": "The same missing word is given a meaning in the first half of the verse and is explained as matching language in the second."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "which the Gemara accepts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "אבל גר כיון דיש לו חייס למטה כשר לעדות"
+   },
+   "problem": "The Gemara rejects the possibility that a convert is disqualified and concludes that he is fit. The sentence says the reverse, and contradicts the topic's resolution and learningBlocker.",
+   "fix": "It belongs to the possibility that a convert is disqualified, which the Gemara rejects."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mar son of Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "וכ\"ת לכתוב רחמנא ובנים לא יומתו על אבותיהם"
+   },
+   "problem": "The question \"and if you say\" is raised by the anonymous Gemara against the conclusion it has just stated. No named sage is introduced here; Mar son of Ravina's statement is on lines 33 to 39.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "כתבתינהו לנכסי מלוג לאחר שנישאת לר אבא"
+   },
+   "problem": "Nothing in the Gemara or Rashi on this amud mentions the Rambam or any later ruling, and Rashi here only gives the order of events.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "witnesses who made him exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "עדים שחייבוהו מיתת בית דין"
+   },
+   "problem": "The Hebrew says that they made him liable to death by the court. The English says exempt.",
+   "fix": "\"Conspiring witnesses against a slave\" - witnesses who made him liable"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "[as taught] in the chapter \"One who has relations with his yevamah\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דלאו בר עונשין הוא"
+   },
+   "problem": "This is the English of Rashi line 43. The line itself says that he, a minor, is not subject to punishments, and then opens the comment \"they are not in all\".",
+   "fix": "as he is not subject to punishments. \"They are not obligated in all"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "as he is not subject to punishments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "בפרק הבא על יבמתו"
+   },
+   "problem": "This is the English of Rashi line 21. The line itself only gives the source of the teaching about a convert's children: the chapter HaBa al Yevimto in Yevamot 62a.",
+   "fix": "[as taught] in the chapter \"One who has relations with his yevamah\" (Yevamot, folio 62a)."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "that is to say, do set",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "כלומר אל תשת רשע דחמס עד"
+   },
+   "problem": "Rashi says do NOT set a wicked man of robbery as a witness. The English drops the negative and says the opposite.",
+   "fix": "\"Do not set your hand\" and so on, that is to say, do not set"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-088a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, bold name",
+   "quote": "Rabbi Elazar did not",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-088a-l01",
+    "quote": "לָא קָמִיבַּעְיָא לֵיהּ"
+   },
+   "problem": "The bold marks \"Rabbi Elazar\" as translated words, but the Hebrew of this segment has only a pronoun, \"he\". The identification itself is right, from the end of 87b.",
+   "fix": "Leave the name outside the bold, for example \"he, Rabbi Elazar, did not\", with only \"he did not\" in bold.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 676,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "Verse numbers and the wording of passages Rashi cites elsewhere (Makkot, Yevamot, Shevuot, Sanhedrin): checked from knowledge only, since no outside source was opened.",
+  "Content of 87a beyond what the shown English says of the Mishnah: not in the packet."
+ ]
+}

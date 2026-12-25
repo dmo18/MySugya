@@ -1,0 +1,5246 @@
+{
+ "module": "bavakamma",
+ "daf": "78a",
+ "candidateFingerprint": "0f1c4708fa5654585f2fbda21d637f3045538ce0b3164cb041c97fbc20ca8663",
+ "topics": [
+  {
+   "sugyaId": "bavakamma-078a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 9
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "77b",
+    "startVilnaLine": 32,
+    "endVilnaLine": 36,
+    "justification": "77b lines 32 to 35 give the baraita on the offerings verse and Rava's answer that each verse is read by its context; line 36 is the catchword of the objection to that answer, which opens 78a line 1."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "No leftover of an earlier version seen in the steps, quiz or summary for lines 1 to 9."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Step speakers checked: all unnamed Gemara, and no sage is named in lines 1 to 9 before Rava on the shared line."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Rava appears as speaker only in the 77b background; no field gives him the objection or the reply."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Resolution, takeaway and both quiz answers agree that both parts exclude."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The closure is earned: האי מאי on line 4 rejects the counterclaim and nothing reopens it."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing rests on 78b; the topic ends on line 9."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each quoted sentence was matched to lines 1 to 9 or to Rashi 1 to 5."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Two questions, on two exclusions and on two inclusions, both answered from lines 5 to 9."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, which suits a verse derivation."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The first two sentences of the page summary match this topic."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Resolution, aha moment and learning blocker compared with lines 3 to 9."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The single misconception is denied by איצטריך למעוטי נדמה."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The reason for s02 matches its lines 11 and 12."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Ox and sheep, sheep and goat, and the two countings match lines 1 to 9 and Rashi 2 and 3."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Each step and quiz link was compared with the words of lines 1 to 8 and lands on the right line."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Only the background item uses 77b, where that is allowed; Rashi 5 is shown under this topic."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "An animal of mixed breeds. Rashi on the Mishnah here: from two kinds of domestic animals.",
+     "claims": [
+      {
+       "claim": "kilayim named on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאימעט כלאים"
+       }
+      },
+      {
+       "claim": "Rashi: from two kinds of domestic animals",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "משני מיני בהמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Definition plus Rashi's own gloss, credited to him."
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "כִּלְאַיִם",
+     "claims": [
+      {
+       "claim": "the Hebrew term kilayim",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l01",
+        "quote": "כִּלְאַיִם מִבֵּינֵיהֶם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Pointed spelling as in the segment that opens the topic."
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "kilayim",
+     "claims": [
+      {
+       "claim": "read kilayim",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l04",
+        "quote": "דְּאִימַּעַט כִּלְאַיִם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Reads the pointed word in the counting argument."
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "An animal that looks like another kind.",
+     "claims": [
+      {
+       "claim": "nidmeh is a class of its own, excluded after kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "למעוטי נדמה"
+       }
+      },
+      {
+       "claim": "it is what fails \"it an ox and its firstborn an ox\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "נדמה אמרת לא דכתיב אך בכור שור עד שיהא הוא שור ובכורו שור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Rashi here gives no definition; the page sets nidmeh apart from kilayim, and the firstborn verse shows offspring unlike its parent."
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "נִדְמֶה",
+     "claims": [
+      {
+       "claim": "the Hebrew term nidmeh",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l04",
+        "quote": "לְמַעוֹטֵי נִדְמֶה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Matches the vowels of the second exclusion."
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "nidmeh",
+     "claims": [
+      {
+       "claim": "read nidmeh",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l14",
+        "quote": "אִי נָמֵי, נִדְמֶה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Reads the pointed word in the firstborn passage."
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "A sheep or goat; the page speaks of \"seh of sheep and seh of goats\".",
+     "claims": [
+      {
+       "claim": "seh covers sheep and goats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "משה כשבים ושה עזים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The quoted verse phrase is Rabbi Yehoshua's proof text."
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "שֶׂה",
+     "claims": [
+      {
+       "claim": "the Hebrew term seh",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l09",
+        "quote": "שֶׁנֶּאֱמַר ״שֶׂה״"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Pointed as in Rava's rule."
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "seh",
+     "claims": [
+      {
+       "claim": "read seh",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l19",
+        "quote": "מִפְּנֵי שֶׁהוּא שֶׂה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Reads the pointed word in Rabbi Elazar's reason."
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "\"This sets the pattern\": one verse teaches how a word is read in other places.",
+     "claims": [
+      {
+       "claim": "this sets the pattern",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "זה בנה אב"
+       }
+      },
+      {
+       "claim": "it governs every place where the word stands",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "כל מקום שנאמר שה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Explains the phrase by what Rava says straight after it."
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "זֶה בָּנָה אָב",
+     "claims": [
+      {
+       "claim": "the Hebrew phrase zeh banah av",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l09",
+        "quote": "זֶה בָּנָה אָב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Pointed spelling of Rava's phrase."
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "zeh banah av",
+     "claims": [
+      {
+       "claim": "read zeh banah av",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l09",
+        "quote": "רָבָא: זֶה בָּנָה אָב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Banah, an active verb, as pointed."
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "A firstborn donkey, which is redeemed with a seh.",
+     "claims": [
+      {
+       "claim": "the firstborn donkey has a redemption",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "לענין פדיון פטר חמור"
+       }
+      },
+      {
+       "claim": "seh is written about it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דכתיב שה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The redemption is in Rashi's heading, with seh as the verse's word."
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "פֶּטֶר חֲמוֹר",
+     "claims": [
+      {
+       "claim": "the Hebrew term peter chamor",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l16",
+        "quote": "פֶּטֶר חֲמוֹר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Pointed spelling of the donkey law."
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "peter chamor",
+     "claims": [
+      {
+       "claim": "read peter chamor",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l16",
+        "quote": "לְעִנְיַן פֶּטֶר חֲמוֹר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Reads the construct phrase as pointed."
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Rashi: an animal from a domestic animal and a wild animal.",
+     "claims": [
+      {
+       "claim": "koy is from a domestic and a wild animal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "כוי. מבהמה וחיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Correctly credited to Rashi, not to the Mishnah."
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "כוֹי",
+     "claims": [
+      {
+       "claim": "the Hebrew term koy",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l16",
+        "quote": "וְלֹא בְּכוֹי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The last item in the Mishnah's list, without its prefix."
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "koy",
+     "claims": [
+      {
+       "claim": "read koy",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-078a-l16",
+        "quote": "בְּכִלְאַיִם וְלֹא בְּכוֹי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Reads the pointed word with the prefix removed."
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with an objection: \"an ox or a sheep\" is said about offerings too, so kilayim (an animal of mixed breeds) should be included there. The Gemara concludes that both parts of the verse exclude, one for kilayim and one for nidmeh (an animal that looks like another kind). It then asks for which law Rava said that \"seh\" (a sheep or goat) comes only to exclude kilayim, and rejects offerings, the tithe of animals and the firstborn. It answers that Rava's rule is about redeeming a firstborn donkey, where a Mishnah does not allow kilayim. According to Rabbi Elazar, who permits kilayim there, the rule is about a non-kosher animal born from a kosher mother and a non-kosher father. Rabbi Yehoshua learns that law from other words. The Gemara asks whether such a pregnancy is possible and answers yes, and its support is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "offerings too have \"an ox or a sheep\", so include",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "והא גבי קדשים נמי נאמר שור או כשב שאין אתה יכול להוציא כלאים מביניהם ונרבי"
+       }
+      },
+      {
+       "claim": "both parts exclude, one for kilayim and one for nidmeh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "תרי מיעוטי דאע\"ג דאימעט כלאים איצטריך למעוטי נדמה"
+       }
+      },
+      {
+       "claim": "for which law is Rava's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "הא דאמר רבא זה בנה אב כל מקום שנאמר שה אינו אלא להוציא את הכלאים למאי הלכתא"
+       }
+      },
+      {
+       "claim": "offerings rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "אי לקדשים בהדיא כתיב בהו"
+       }
+      },
+      {
+       "claim": "tithe rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי למעשר תחת תחת יליף מקדשים"
+       }
+      },
+      {
+       "claim": "firstborn rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אי לבכור העברה העברה יליף ממעשר"
+       }
+      },
+      {
+       "claim": "the rule is about the firstborn donkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "אלא כי איתמר דרבא לענין פטר חמור"
+       }
+      },
+      {
+       "claim": "a Mishnah does not allow kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "כדתנן אין פודין לא בעגל ולא בחיה ולא בשחוטה ולא בטריפה ולא בכלאים"
+       }
+      },
+      {
+       "claim": "Rabbi Elazar permits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ולרבי אלעזר דמתיר בכלאים"
+       }
+      },
+      {
+       "claim": "for him: non-kosher from a kosher mother and non-kosher father",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "לטמא שנולד מן הטהור ועיבורו מן הטמא"
+       }
+      },
+      {
+       "claim": "Rabbi Yehoshua uses other words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "משה כשבים ושה עזים נפקא ליה"
+       }
+      },
+      {
+       "claim": "is it possible, yes, cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וטהורה מטמאה מי מיעברא אין דקיי\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Every sentence was followed in order through the amud; the last one says only that the support is cut off."
+    },
+    {
+     "path": "argumentFlow[s01-step-01].label",
+     "class": "SEMANTIC",
+     "value": "\"An ox or a sheep\" is also said of offerings",
+     "claims": [
+      {
+       "claim": "said also of offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "גבי קדשים נמי נאמר שור או כשב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"Too\" renders נמי."
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"An ox or a sheep\"",
+     "claims": [
+      {
+       "claim": "an ox or a sheep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שור או כשב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The quoted verse words stand on line 1."
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Let us include",
+     "claims": [
+      {
+       "claim": "let us include",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מביניהם ונרבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The demand closes line 2."
+    },
+    {
+     "path": "argumentFlow[s01-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara (continued from 77b)",
+     "claims": [
+      {
+       "claim": "anonymous objection against the offerings case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "והא גבי קדשים"
+       }
+      },
+      {
+       "claim": "the opening word at the foot of 77b",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "והא"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The unnamed Gemara objects; its opening word already stands as the catchword of 77b, after Rava's answer. The label adds no named speaker."
+    },
+    {
+     "path": "argumentFlow[s01-step-01].text",
+     "class": "SEMANTIC",
+     "value": "About offerings too it is said, \"an ox or a sheep\", from which you cannot produce kilayim. So let us include kilayim!",
+     "claims": [
+      {
+       "claim": "said also of offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "קדשים נמי נאמר שור או כשב"
+       }
+      },
+      {
+       "claim": "kilayim cannot come from them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שאין אתה יכול להוציא כלאים מביניהם"
+       }
+      },
+      {
+       "claim": "so include",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ונרבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Both halves are the Gemara's own words."
+    },
+    {
+     "path": "argumentFlow[s01-step-01].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1 and 2 turn Rava's own test against his reading of the offerings verse, which is an objection."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].label",
+     "class": "SEMANTIC",
+     "value": "Learn the first part from the latter part",
+     "claims": [
+      {
+       "claim": "first part follows the latter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מדסיפא למעט רישא נמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Direction is latter to first, as in the Hebrew."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The latter part excludes",
+     "claims": [
+      {
+       "claim": "the latter part excludes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מדסיפא למעט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The clause is at the head of line 3."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רישא נמי למעט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "No named sage is given for this reply."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].text",
+     "class": "SEMANTIC",
+     "value": "Since the latter part excludes, the first part also excludes. Rashi explains that the latter part is the \"or\" in \"a sheep or a goat\": it certainly comes to exclude, for kilayim can come from these two, and there was no need for a word to include it.",
+     "claims": [
+      {
+       "claim": "both parts exclude",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מדסיפא למעט רישא נמי למעט"
+       }
+      },
+      {
+       "claim": "Rashi: the \"or\" of the latter part certainly excludes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דסיפא דקרא כשב או עז ודאי למעט אתא"
+       }
+      },
+      {
+       "claim": "Rashi: kilayim come from them, no need to include",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "שהרי כלאים באים מהם וממילא משתמע לרבות לא איצטריך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The Rashi part is credited to him and keeps his two reasons."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 3 replies to \"let us include\" by reading the first part like the latter."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].label",
+     "class": "SEMANTIC",
+     "value": "The other way around",
+     "claims": [
+      {
+       "claim": "the reverse inference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אדרבה מדרישא לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Renders the reversal of the previous inference."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "On the contrary",
+     "claims": [
+      {
+       "claim": "on the contrary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "למעט אדרבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The word ends line 3."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The first part includes",
+     "claims": [
+      {
+       "claim": "the first part includes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "מדרישא לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The words open line 4."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous counterclaim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אדרבה מדרישא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Still the anonymous give and take."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].text",
+     "class": "SEMANTIC",
+     "value": "On the contrary: since the first part includes, the latter part also includes!",
+     "claims": [
+      {
+       "claim": "since the first includes, so does the latter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אדרבה מדרישא לרבות סיפא נמי לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Order of first and latter is kept."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3 and 4 challenge the reply by running the same inference the other way."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].label",
+     "class": "SEMANTIC",
+     "value": "Two exclusions are needed",
+     "claims": [
+      {
+       "claim": "two exclusions were needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "הוא דאיצטריך תרי מיעוטי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Two exclusions each have work to do."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "If you say it excludes",
+     "claims": [
+      {
+       "claim": "if you say it excludes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אי אמרת בשלמא למעט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The first horn opens on line 5."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Two exclusions",
+     "claims": [
+      {
+       "claim": "two exclusions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תרי מיעוטי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The count is on line 6."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "To exclude nidmeh",
+     "claims": [
+      {
+       "claim": "to exclude nidmeh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "למעוטי נדמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The object of the second exclusion is on line 7."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous rebuttal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "האי מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The rebuttal is unattributed."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].text",
+     "class": "SEMANTIC",
+     "value": "What is this? If you say that the verse excludes, this is why two exclusions were needed: even though kilayim was excluded, it was necessary to exclude nidmeh.",
+     "claims": [
+      {
+       "claim": "what is this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "האי מאי"
+       }
+      },
+      {
+       "claim": "on the excluding reading two were needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "אי אמרת בשלמא למעט הוא דאיצטריך תרי מיעוטי"
+       }
+      },
+      {
+       "claim": "kilayim excluded, yet nidmeh had to be excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "דאימעט כלאים איצטריך למעוטי נדמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Follows the Hebrew order: exclamation, first horn, reason."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].type",
+     "class": "METADATA",
+     "value": "reason",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The דאע\"ג clause gives the reason why two exclusions are not one too many."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Two inclusions are not needed",
+     "claims": [
+      {
+       "claim": "why two inclusions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "תרי ריבויי למה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Sums up the rhetorical question."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "If you say it includes",
+     "claims": [
+      {
+       "claim": "if you say it includes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אלא אי אמרת לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The second horn is on line 7."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Why two inclusions?",
+     "claims": [
+      {
+       "claim": "why inclusions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ריבויי למה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The question falls on line 8, its number word at the end of line 7."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous second horn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אלא אי אמרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The same unnamed voice completes the argument."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].text",
+     "class": "SEMANTIC",
+     "value": "But if you say that the verse includes, why are there two inclusions? Now that kilayim has been included, is it necessary to include nidmeh? Rashi explains that nidmeh is the less severe case.",
+     "claims": [
+      {
+       "claim": "on the including reading, why two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אלא אי אמרת לרבות תרי ריבויי למה"
+       }
+      },
+      {
+       "claim": "kilayim included, is nidmeh needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "השתא כלאים אירבי ליה נדמה מבעיא"
+       }
+      },
+      {
+       "claim": "Rashi: nidmeh is less severe",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שכן נדמה דקיל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The severity remark is credited to Rashi, whose word is דקיל."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 7 to 9 show that the including reading leaves an idle word, and so reject the counterclaim."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The proof needs two verse parts, two categories and a which-word-is-idle argument held together, so advanced fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If one part of a verse seems to include and the other to exclude, how does the Gemara decide which part sets the reading of both?",
+     "claims": [
+      {
+       "claim": "one part said to include, the other to exclude",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "מדסיפא למעט רישא נמי למעט אדרבה מדרישא לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A question that gives no answer away."
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "\"An ox or a sheep\" about offerings: to include or to exclude?",
+     "claims": [
+      {
+       "claim": "the words about offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "גבי קדשים נמי נאמר שור או כשב"
+       }
+      },
+      {
+       "claim": "exclude or include",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         7
+        ],
+        "quote": "למעט הוא דאיצטריך תרי מיעוטי דאע\"ג דאימעט כלאים איצטריך למעוטי נדמה אלא אי אמרת לרבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Names the verse words and the two options."
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "About offerings too it says \"an ox or a sheep\", two animals from which you cannot produce kilayim (an animal of mixed breeds). The Gemara asks: then let us include kilayim there! It answers that since the latter part of the verse excludes, the first part also excludes. It objects that one could say the opposite: since the first part includes, the latter part also includes. The Gemara rejects this by counting. Two exclusions are needed, one for kilayim and another for nidmeh (an animal that looks like another kind). Two inclusions are not needed, since once kilayim is included there is no need to include nidmeh.",
+     "claims": [
+      {
+       "claim": "offerings too, no kilayim from the two",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "קדשים נמי נאמר שור או כשב שאין אתה יכול להוציא כלאים מביניהם"
+       }
+      },
+      {
+       "claim": "include them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ונרבי"
+       }
+      },
+      {
+       "claim": "the latter excludes, so the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מדסיפא למעט רישא נמי למעט"
+       }
+      },
+      {
+       "claim": "the opposite could be said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אדרבה מדרישא לרבות סיפא נמי לרבות"
+       }
+      },
+      {
+       "claim": "two exclusions needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "תרי מיעוטי דאע\"ג דאימעט כלאים איצטריך למעוטי נדמה"
+       }
+      },
+      {
+       "claim": "two inclusions not needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "ריבויי למה השתא כלאים אירבי ליה נדמה מבעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Six moves told in page order; none is missing or added."
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Kilayim and nidmeh do not work the same way in both directions. Excluding kilayim does not yet exclude nidmeh, but including kilayim leaves no need to include nidmeh.",
+     "claims": [
+      {
+       "claim": "excluding kilayim leaves nidmeh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "דאימעט כלאים איצטריך למעוטי נדמה"
+       }
+      },
+      {
+       "claim": "including kilayim makes nidmeh needless",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "השתא כלאים אירבי ליה נדמה מבעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The asymmetry is what the two horns say when set side by side."
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara tests each reading by asking whether both parts of the verse would be needed.",
+     "claims": [
+      {
+       "claim": "need for two exclusions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "דאיצטריך תרי מיעוטי"
+       }
+      },
+      {
+       "claim": "no need for two inclusions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "לרבות תרי ריבויי למה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The test is need: איצטריך on one side, למה on the other."
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Kilayim cannot be produced from an ox and a sheep, and this suggests that the words include kilayim. But the latter part of the same verse excludes.",
+     "claims": [
+      {
+       "claim": "no kilayim from the two, so include",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שאין אתה יכול להוציא כלאים מביניהם ונרבי"
+       }
+      },
+      {
+       "claim": "the latter part excludes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מדסיפא למעט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The inclusion is presented as a suggestion, as ונרבי is."
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does \"an ox or a sheep\", said about offerings, include kilayim or exclude it?",
+     "claims": [
+      {
+       "claim": "include",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ונרבי"
+       }
+      },
+      {
+       "claim": "or exclude",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רישא נמי למעט"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Asks what ונרבי and למעט dispute."
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The words \"on the contrary\" can sound like the conclusion. They are an objection, and the Gemara rejects it.",
+     "claims": [
+      {
+       "claim": "on the contrary is an objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אדרבה"
+       }
+      },
+      {
+       "claim": "the Gemara rejects it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "האי מאי אי אמרת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Right about its status: האי מאי rejects it at once."
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Two exclusions, yes; two inclusions, what for?",
+     "claims": [
+      {
+       "claim": "two exclusions, yes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "דאיצטריך תרי מיעוטי"
+       }
+      },
+      {
+       "claim": "two inclusions, what for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "תרי ריבויי למה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A short form of the two questions about need."
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Both parts exclude. Even though kilayim is excluded, a second exclusion is needed for nidmeh. If both parts included, the second inclusion would have no use.",
+     "claims": [
+      {
+       "claim": "both exclude",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רישא נמי למעט"
+       }
+      },
+      {
+       "claim": "the second is for nidmeh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "איצטריך למעוטי נדמה"
+       }
+      },
+      {
+       "claim": "a second inclusion has no use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "כלאים אירבי ליה נדמה מבעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara settles this by argument within lines 3 to 9, so the closure is real."
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In this verse two exclusions each have a use, one for kilayim and one for nidmeh, while of two inclusions one would have no use.",
+     "claims": [
+      {
+       "claim": "each exclusion has a use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "תרי מיעוטי דאע\"ג דאימעט כלאים איצטריך למעוטי נדמה"
+       }
+      },
+      {
+       "claim": "an inclusion would be idle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ריבויי למה השתא כלאים אירבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Confined to \"this verse\", so no general rule is made."
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "What the lines yield is how two verse phrases are derived, by asking if each is needed."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says that even though kilayim was excluded, it was necessary to exclude nidmeh. This is why there are two exclusions.",
+     "claims": [
+      {
+       "claim": "nidmeh still had to be excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "דאימעט כלאים איצטריך למעוטי נדמה"
+       }
+      },
+      {
+       "claim": "hence two exclusions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תרי מיעוטי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Restates line 6 into 7."
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Once a verse excludes kilayim from offerings, nidmeh is excluded without any further words.",
+     "claims": [
+      {
+       "claim": "denied: a further exclusion was needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "כלאים איצטריך למעוטי נדמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A false idea on purpose; the page denies it with איצטריך."
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud (77b): a baraita taught that \"an ox or a sheep\" excludes kilayim and \"or a goat\" excludes nidmeh. Rava said that each verse is read by its context. About theft it is written \"an ox or a seh\", from which you cannot produce kilayim, so \"or\" includes kilayim. About offerings \"sheep\" and \"goat\" are written, from which you can produce kilayim, so \"or\" excludes.",
+     "claims": [
+      {
+       "claim": "the baraita's two exclusions",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "והתניא שור או כשב פרט לכלאים או עז פרט לנדמה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rava: each by its context",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "אמר רבא הכא מענייניה דקרא והכא מענייניה דקרא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "theft: ox or seh, or includes",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "גניבה דכתיב שור או שה שאי אתה יכול להוציא כלאים מביניהם או לרבות כלאים"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "offerings: sheep and goat, or excludes",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "קדשים דכתיב כשב ועז שאתה יכול להוציא כלאים מביניהם או למעט הוא"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Background only, on a topic that starts at line 1, and it follows 77b lines 32 to 35 closely."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Even though kilayim was excluded, a second exclusion was needed for nidmeh.",
+     "claims": [
+      {
+       "claim": "a second was needed for nidmeh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "דאע\"ג דאימעט כלאים איצטריך למעוטי נדמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Correct answer to why two."
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "If the verse excludes, why does it need two exclusions?",
+     "claims": [
+      {
+       "claim": "if it excludes, two exclusions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "למעט הוא דאיצטריך תרי מיעוטי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Asks what the first horn explains."
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Two exclusions",
+     "claims": [
+      {
+       "claim": "two exclusions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "תרי מיעוטי דאע\"ג"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to line 6."
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "To exclude nidmeh",
+     "claims": [
+      {
+       "claim": "to exclude nidmeh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "למעוטי נדמה אלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to the line that names nidmeh."
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Once kilayim is included, there is no need for a second inclusion for nidmeh.",
+     "claims": [
+      {
+       "claim": "nidmeh needs no inclusion after kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "השתא כלאים אירבי ליה נדמה מבעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Correct answer from the second horn."
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does the Gemara reject the reading that both parts of the verse include?",
+     "claims": [
+      {
+       "claim": "the including reading and its difficulty",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "אלא אי אמרת לרבות תרי ריבויי למה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Assumes rightly that this reading is rejected."
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Why two inclusions?",
+     "claims": [
+      {
+       "claim": "why inclusions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ריבויי למה השתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to line 8, where the question word stands."
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It uses the exclusion of kilayim from offerings when it asks what Rava's rule is for.",
+     "claims": [
+      {
+       "claim": "asks about Rava's saying",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אלא הא דאמר רבא"
+       }
+      },
+      {
+       "claim": "offerings are its first suggestion",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "אי לקדשים"
+       }
+      },
+      {
+       "claim": "the exclusion settled here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "דאימעט כלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The next topic begins on line 9 and uses \"an ox or a sheep\" to reject offerings; the support inside this range is the shared line and Rashi's lemma."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "An ox beside a sheep, which cannot produce kilayim together, and a sheep beside a goat, which can",
+     "claims": [
+      {
+       "claim": "ox and sheep cannot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שור או כשב שאין אתה יכול להוציא כלאים מביניהם"
+       }
+      },
+      {
+       "claim": "sheep and goat can",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "כשב או עז ודאי למעט אתא שהרי כלאים באים מהם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The goat half rests on Rashi's quotation of the latter part."
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two animal pairs with opposite results stand side by side, a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Two exclusions, one for kilayim and one for nidmeh, beside two inclusions of which the second has no use",
+     "claims": [
+      {
+       "claim": "one for kilayim, one for nidmeh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "דאימעט כלאים איצטריך למעוטי נדמה"
+       }
+      },
+      {
+       "claim": "the second inclusion is idle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "תרי ריבויי למה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Pictures the two horns of lines 5 to 9."
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The two countings, needed against needless, are set against each other in the Gemara itself."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-078a-s02",
+   "lineRange": {
+    "startVilnaLine": 9,
+    "endVilnaLine": 16
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "No trace of older wording about Rava's rule found in lines 9 to 16."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rava is credited only with the rule; the rejections are given to the Gemara."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Step 1 and the summary both have the Gemara quoting Rava, with no conflict."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "No field says that offerings, the tithe or the firstborn is the accepted answer."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution says plainly that the question is not yet answered in these lines."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No content of 78b is used."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "The libations verse, the tithe of animals and the rod are credited to Rashi 6 to 14."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The tithe and firstborn questions match lines 12 to 16."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty while the inquiry stays open."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The third sentence of the summary lists the same three rejected laws."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "The chain in the aha moment and the memory anchor runs in the right direction."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The tithe misconception is met by תחת תחת יליף מקדשים."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The reason for s03 is true to its opening on lines 16 and 17."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The chain drawing and the ox drawing match lines 12 to 16."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Links for steps 1 to 5 and both quiz items were compared word by word with lines 9 to 16."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "The donkey answer after אלא כי is left to s03 and no field here states it, apart from the pointer to that topic."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s02-step-01].label",
+     "class": "SEMANTIC",
+     "value": "For which law did Rava say it?",
+     "claims": [
+      {
+       "claim": "for which law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "הכלאים למאי הלכתא"
+       }
+      },
+      {
+       "claim": "Rava said it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הא דאמר רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The question names Rava."
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "What Rava said",
+     "claims": [
+      {
+       "claim": "what Rava said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "הא דאמר רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Opening of the quotation on line 9."
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Wherever \"seh\" is stated",
+     "claims": [
+      {
+       "claim": "wherever seh is stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "מקום שנאמר שה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The rule's scope is on line 10."
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "For which law?",
+     "claims": [
+      {
+       "claim": "for which law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למאי הלכתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The question itself is on line 11."
+    },
+    {
+     "path": "argumentFlow[s02-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing Rava",
+     "claims": [
+      {
+       "claim": "the Gemara quotes Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אלא הא דאמר רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara asks and Rava is quoted, two layers kept apart."
+    },
+    {
+     "path": "argumentFlow[s02-step-01].text",
+     "class": "SEMANTIC",
+     "value": "But then, what Rava said, \"This sets the pattern: wherever 'seh' is stated, it comes only to exclude kilayim\", for which law is it?",
+     "claims": [
+      {
+       "claim": "this sets the pattern",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דאמר רבא זה בנה אב"
+       }
+      },
+      {
+       "claim": "seh only excludes kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "כל מקום שנאמר שה אינו אלא להוציא את הכלאים"
+       }
+      },
+      {
+       "claim": "for which law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למאי הלכתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"Comes only to exclude\" keeps אינו אלא."
+    },
+    {
+     "path": "argumentFlow[s02-step-01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "למאי הלכתא on line 11 is an open inquiry into where the rule applies."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].label",
+     "class": "SEMANTIC",
+     "value": "Not for offerings",
+     "claims": [
+      {
+       "claim": "offerings suggested and answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "אי לקדשים בהדיא כתיב בהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The suggestion fails since the verse is explicit."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "If for offerings",
+     "claims": [
+      {
+       "claim": "if for offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אי לקדשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The suggestion is on line 11."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"An ox or a sheep\"",
+     "claims": [
+      {
+       "claim": "an ox or a sheep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שור או כשב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The verse words are on line 12."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous rejection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אי לקדשים בהדיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "No sage is named for the rejection."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].text",
+     "class": "SEMANTIC",
+     "value": "If for offerings, it is explicitly written about them, \"an ox or a sheep\", excluding kilayim. Rashi explains the suggestion: \"seh\" is written about voluntary offerings, in the passage of the libations.",
+     "claims": [
+      {
+       "claim": "explicit for offerings, excluding kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "בהדיא כתיב בהו שור או כשב פרט לכלאים"
+       }
+      },
+      {
+       "claim": "Rashi: seh is written of voluntary offerings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         8
+        ],
+        "quote": "דכתיב בהו שה בנדבות בפרשת נסכים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The verse about libations is Rashi's and is so marked."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "בהדיא כתיב removes offerings as a place where Rava's rule is needed."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].label",
+     "class": "SEMANTIC",
+     "value": "Not for the tithe",
+     "claims": [
+      {
+       "claim": "tithe is learned from offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי למעשר תחת תחת יליף מקדשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Tithe already has a source."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"Under\", \"under\"",
+     "claims": [
+      {
+       "claim": "under, under",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תחת תחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Both occurrences are on line 13."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous derivation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תחת תחת יליף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The derivation is given without a name."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].text",
+     "class": "SEMANTIC",
+     "value": "If for the tithe, it is learned from offerings: \"under\", \"under\". Rashi explains that this is the tithe of animals, and that \"under the rod\" is learned from \"under its mother\".",
+     "claims": [
+      {
+       "claim": "tithe learned from offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי למעשר תחת תחת יליף מקדשים"
+       }
+      },
+      {
+       "claim": "Rashi: the tithe of animals",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "אי למעשר בהמה"
+       }
+      },
+      {
+       "claim": "Rashi: under the rod from under its mother",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "דגמר תחת השבט מתחת אמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Rashi's two points are both on his lines."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "יליף מקדשים disposes of the second suggestion, so it is a rejection."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].label",
+     "class": "SEMANTIC",
+     "value": "Not for the firstborn",
+     "claims": [
+      {
+       "claim": "firstborn suggested and answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אי לבכור העברה העברה יליף ממעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The firstborn is learned from the tithe."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "If for a firstborn",
+     "claims": [
+      {
+       "claim": "if for a firstborn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אי לבכור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The words end line 13."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"Passing\", \"passing\"",
+     "claims": [
+      {
+       "claim": "passing, passing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "העברה העברה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The word pair opens line 14."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous derivation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "העברה יליף ממעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Again the unnamed Gemara."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].text",
+     "class": "SEMANTIC",
+     "value": "If for a firstborn animal, it is learned from the tithe: \"passing\", \"passing\".",
+     "claims": [
+      {
+       "claim": "firstborn learned from tithe by passing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לבכור העברה העברה יליף ממעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"Animal\" rightly separates this from the firstborn donkey later on."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "יליף ממעשר disposes of the third suggestion in the same way as the second."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Another reason it is not for the firstborn",
+     "claims": [
+      {
+       "claim": "an alternative about the firstborn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אי נמי נדמה אמרת לא דכתיב אך בכור שור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "אי נמי adds a second ground for the same rejection."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Nidmeh",
+     "claims": [
+      {
+       "claim": "nidmeh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "נמי נדמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The word ends line 14."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"But the firstborn of an ox\"",
+     "claims": [
+      {
+       "claim": "but the firstborn of an ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אך בכור שור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The verse is on line 15."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Is kilayim necessary?",
+     "claims": [
+      {
+       "claim": "is kilayim necessary",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כלאים מבעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The rhetorical question is on line 16."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous alternative",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אי נמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The alternative is unattributed."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].text",
+     "class": "SEMANTIC",
+     "value": "Or else: for nidmeh you have said no, for it is written, \"but the firstborn of an ox\", meaning not until it is an ox and its firstborn is an ox. So is it necessary to say this of kilayim?",
+     "claims": [
+      {
+       "claim": "nidmeh ruled out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אי נמי נדמה אמרת לא"
+       }
+      },
+      {
+       "claim": "from the firstborn verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דכתיב אך בכור שור"
+       }
+      },
+      {
+       "claim": "it and its firstborn an ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עד שיהא הוא שור ובכורו שור"
+       }
+      },
+      {
+       "claim": "kilayim all the more",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כלאים מבעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The final question is kept as a question."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "אי נמי introduces another way to the same result, which is what alternative means."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three laws, two word links and an a fortiori step come in eight short lines, so advanced fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If offerings, the tithe and the firstborn each have their own source for excluding kilayim, where is Rava's rule needed?",
+     "claims": [
+      {
+       "claim": "offerings have their own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "בהדיא כתיב בהו שור או כשב פרט לכלאים"
+       }
+      },
+      {
+       "claim": "tithe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תחת תחת יליף מקדשים"
+       }
+      },
+      {
+       "claim": "firstborn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "העברה העברה יליף ממעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Rests on the three separate sources."
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "What is Rava's rule about the word \"seh\" for?",
+     "claims": [
+      {
+       "claim": "what Rava's seh rule is for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "שנאמר שה אינו אלא להוציא את הכלאים למאי הלכתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Puts למאי הלכתא in plain words."
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rava said that this verse sets the pattern: wherever \"seh\" (a sheep or goat) is stated, it comes only to exclude kilayim. The Gemara asks for which law he said it. If for offerings, \"an ox or a sheep\" is explicitly written about them, excluding kilayim. If for the tithe of animals, that is learned from offerings through the shared word \"under\". If for a firstborn animal, that is learned from the tithe through the shared word \"passing\". Or else, for a firstborn even nidmeh is ruled out by \"but the firstborn of an ox\", so is it necessary to speak of kilayim?",
+     "claims": [
+      {
+       "claim": "Rava's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "זה בנה אב כל מקום שנאמר שה אינו אלא להוציא את הכלאים"
+       }
+      },
+      {
+       "claim": "for which law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למאי הלכתא"
+       }
+      },
+      {
+       "claim": "offerings explicit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "אי לקדשים בהדיא כתיב בהו שור או כשב"
+       }
+      },
+      {
+       "claim": "tithe by under",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי למעשר תחת תחת יליף מקדשים"
+       }
+      },
+      {
+       "claim": "firstborn by passing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אי לבכור העברה העברה יליף ממעשר"
+       }
+      },
+      {
+       "claim": "nidmeh out, kilayim needless",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "אי נמי נדמה אמרת לא דכתיב אך בכור שור עד שיהא הוא שור ובכורו שור כלאים מבעיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Each suggestion is paired with its own rejection."
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The laws form a chain: the tithe is learned from offerings, and the firstborn is learned from the tithe.",
+     "claims": [
+      {
+       "claim": "tithe from offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "למעשר תחת תחת יליף מקדשים"
+       }
+      },
+      {
+       "claim": "firstborn from tithe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יליף ממעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The two derivations share the tithe as their middle link."
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara tries offerings, the tithe and the firstborn in turn, and shows another source for each one.",
+     "claims": [
+      {
+       "claim": "offerings first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אי לקדשים בהדיא"
+       }
+      },
+      {
+       "claim": "tithe second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי למעשר תחת"
+       }
+      },
+      {
+       "claim": "firstborn third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אי לבכור העברה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Order and outcome match lines 11 to 14."
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rava's rule speaks of every place where \"seh\" is stated. Yet in each law the Gemara tries here, kilayim is already excluded in another way.",
+     "claims": [
+      {
+       "claim": "every place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "כל מקום שנאמר שה"
+       }
+      },
+      {
+       "claim": "already excluded elsewhere",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "שור או כשב פרט לכלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Limited to the laws tried \"here\", so nothing is claimed about the donkey."
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "For which law did Rava say that \"seh\" excludes kilayim?",
+     "claims": [
+      {
+       "claim": "seh excludes kilayim, for which law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "שה אינו אלא להוציא את הכלאים למאי הלכתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The guiding question in Rava's terms."
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Offerings, the tithe and the firstborn are suggestions that the Gemara rejects. They are not places where Rava applied his rule.",
+     "claims": [
+      {
+       "claim": "offerings suggested",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "אי לקדשים"
+       }
+      },
+      {
+       "claim": "tithe suggested",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי למעשר"
+       }
+      },
+      {
+       "claim": "firstborn suggested",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אי לבכור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The three אי clauses are suggestions only."
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "\"Under\" from offerings to the tithe, \"passing\" from the tithe to the firstborn.",
+     "claims": [
+      {
+       "claim": "under, from offerings",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תחת תחת יליף מקדשים"
+       }
+      },
+      {
+       "claim": "passing, from the tithe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "העברה העברה יליף ממעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Directions of both word links are right."
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "None of the three suggestions is accepted. In these lines the question of what Rava's rule is for has not yet been answered.",
+     "claims": [
+      {
+       "claim": "explicit verse defeats the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "אי לקדשים בהדיא כתיב בהו"
+       }
+      },
+      {
+       "claim": "the tithe and firstborn fall too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "יליף מקדשים אי לבכור העברה העברה יליף ממעשר"
+       }
+      },
+      {
+       "claim": "the question they leave",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "למאי הלכתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The answer begins only with the words that open the next topic."
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rava's rule is not explained by offerings, the tithe or the firstborn, since for each of them the Gemara has another source that excludes kilayim.",
+     "claims": [
+      {
+       "claim": "offerings have a source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "כתיב בהו שור או כשב פרט לכלאים"
+       }
+      },
+      {
+       "claim": "tithe has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "יליף מקדשים"
+       }
+      },
+      {
+       "claim": "firstborn has one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "יליף ממעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A summary of the three failures with no answer imported."
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 9 to 16 leave למאי הלכתא unanswered, so open_question fits this range."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "It rejects this suggestion, since the tithe is learned from offerings through the word \"under\".",
+     "claims": [
+      {
+       "claim": "tithe learned from offerings by under",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי למעשר תחת תחת יליף מקדשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The correction is the Gemara's own derivation."
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara says that Rava's rule is the source for excluding kilayim from the tithe of animals.",
+     "claims": [
+      {
+       "claim": "denied: the source is the word under",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תחת תחת יליף מקדשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A false idea on purpose; line 13 gives a different source."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "From offerings, through the word \"under\" that is used for both.",
+     "claims": [
+      {
+       "claim": "from offerings by under",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "תחת תחת יליף מקדשים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Correct source and correct link word."
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "From where is the exclusion of kilayim from the tithe learned?",
+     "claims": [
+      {
+       "claim": "the tithe's source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אי למעשר תחת תחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Asks about the second suggestion."
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"Under\", \"under\"",
+     "claims": [
+      {
+       "claim": "under, under",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "למעשר תחת תחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to line 13."
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The law of the firstborn does not apply until it is an ox and its firstborn is an ox, so nidmeh is ruled out.",
+     "claims": [
+      {
+       "claim": "until it and its firstborn are oxen",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "עד שיהא הוא שור ובכורו שור"
+       }
+      },
+      {
+       "claim": "nidmeh ruled out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "נדמה אמרת לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Gives the exclusion and its effect on nidmeh."
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does \"but the firstborn of an ox\" teach?",
+     "claims": [
+      {
+       "claim": "but the firstborn of an ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "דכתיב אך בכור שור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Asks about the verse quoted on line 15."
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"But the firstborn of an ox\"",
+     "claims": [
+      {
+       "claim": "but the firstborn of an ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לא דכתיב אך בכור שור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to the verse itself."
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "It and its firstborn",
+     "claims": [
+      {
+       "claim": "it and its firstborn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "הוא שור ובכורו שור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to line 16, where the explanation ends."
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It answers the question of what Rava's rule is for.",
+     "claims": [
+      {
+       "claim": "the answer opens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אלא כי"
+       }
+      },
+      {
+       "claim": "its subject, in Rashi's heading",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "לענין פדיון פטר חמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The next topic opens on the shared line 16; Rashi's lemma, shown there, names the answer."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Offerings linked to the tithe by the word \"under\", and the tithe linked to the firstborn by the word \"passing\"",
+     "claims": [
+      {
+       "claim": "offerings to tithe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "למעשר תחת תחת יליף מקדשים"
+       }
+      },
+      {
+       "claim": "tithe to firstborn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לבכור העברה העברה יליף ממעשר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A chain in the right order."
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "chain",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two links that share one member make a chain."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "An ox and its firstborn, which is also an ox",
+     "claims": [
+      {
+       "claim": "an ox whose firstborn is an ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "שור ובכורו שור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Draws the case that does have firstborn law."
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "animal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item is simply a parent animal and its young, so the tag animal fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-078a-s03",
+   "lineRange": {
+    "startVilnaLine": 16,
+    "endVilnaLine": 27
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "No older reading survives in the donkey or offspring steps."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Mishnah, Gemara, Rabbi Elazar and Rabbi Yehoshua each carry only their own words."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Every field gives the permission to Rabbi Elazar and the verse to Rabbi Yehoshua."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Quiz, misconceptions and takeaway give the same two uses as the resolution."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The yes on line 26 is reported and its ground is said to be cut off, so nothing is closed too early."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No field tells what follows דאיעבר or whom it follows."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Cow and horse, forbidden to eat, and the meaning of koy are credited to Rashi 23 to 27."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The answers on Rabbi Elazar's reason and Rabbi Yehoshua's verse match lines 21, 24 and 25."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty; the Mishnah's list serves here as proof in a derivation."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The last four sentences of the summary match lines 16 to 26."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Core tension, learning blocker and resolution compared with lines 17 to 26."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions are denied by lines 22 to 24."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The reason for s02 matches its three rejections."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "All six animals are listed, and Rashi's horse example is right."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Links for seven steps and two quiz items compared with lines 17 to 26, with no wrong line."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All Gemara quotes fall in lines 16 to 27, and the Rashi used is shown under l16, l21 or l26."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s03-step-01].label",
+     "class": "SEMANTIC",
+     "value": "Redeeming a firstborn donkey",
+     "claims": [
+      {
+       "claim": "the firstborn donkey law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לענין פטר חמור"
+       }
+      },
+      {
+       "claim": "Rashi: its redemption",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "לענין פדיון פטר חמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Pidyon is Rashi's word for the case."
+    },
+    {
+     "path": "argumentFlow[s03-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "About the firstborn donkey",
+     "claims": [
+      {
+       "claim": "about the firstborn donkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לענין פטר חמור כדתנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The words stand on line 17."
+    },
+    {
+     "path": "argumentFlow[s03-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "אלא כי איתמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "No name is attached to the answer."
+    },
+    {
+     "path": "argumentFlow[s03-step-01].text",
+     "class": "SEMANTIC",
+     "value": "Rather, Rava's rule was said about the firstborn donkey. Rashi explains that \"seh\" is written there, and that Rava teaches us the source of the Mishnah's ruling that one may not redeem with kilayim.",
+     "claims": [
+      {
+       "claim": "Rava's rule is about the donkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "אלא כי איתמר דרבא לענין פטר חמור"
+       }
+      },
+      {
+       "claim": "Rashi: seh is written",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דכתיב שה"
+       }
+      },
+      {
+       "claim": "Rashi: Rava gives the Mishnah's source",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "וקא אשמעינן רבא טעמא דמתני' דקתני אין פודין בכלאים מהכא הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Rashi's two points are both in his comment."
+    },
+    {
+     "path": "argumentFlow[s03-step-01].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "אלא כי איתמר replaces the failed suggestions with the Gemara's own answer."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].label",
+     "class": "SEMANTIC",
+     "value": "What may not be used",
+     "claims": [
+      {
+       "claim": "one may not redeem with these",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אין פודין לא בעגל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A heading for the excluded animals."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Calf, wild, slaughtered",
+     "claims": [
+      {
+       "claim": "calf, wild, slaughtered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "לא בעגל ולא בחיה ולא בשחוטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Three items on line 18."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Tereifah, kilayim, koy",
+     "claims": [
+      {
+       "claim": "tereifah, kilayim, koy",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "ולא בטריפה ולא בכלאים ולא בכוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Three items on line 19."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "introduced as a Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כדתנן אין"
+       }
+      },
+      {
+       "claim": "Rashi calls it our Mishnah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "רבא טעמא דמתני'"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "כדתנן marks a Mishnah, and Rashi says מתני'."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].text",
+     "class": "SEMANTIC",
+     "value": "As we learned: one may not redeem with a calf, nor with a wild animal, nor with a slaughtered animal, nor with a tereifah, nor with kilayim, nor with a koy. Rashi explains that kilayim here is from two kinds of domestic animals, and a koy is from a domestic animal and a wild animal.",
+     "claims": [
+      {
+       "claim": "six animals not allowed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "כדתנן אין פודין לא בעגל ולא בחיה ולא בשחוטה ולא בטריפה ולא בכלאים ולא בכוי"
+       }
+      },
+      {
+       "claim": "Rashi on kilayim",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "כלאים. משני מיני בהמות"
+       }
+      },
+      {
+       "claim": "Rashi on koy",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "כוי. מבהמה וחיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "All six items present, each with its negative, and Rashi's glosses kept apart."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].type",
+     "class": "METADATA",
+     "value": "quotation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The list is quoted word for word from the Mishnah as proof, so quotation fits."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].label",
+     "class": "SEMANTIC",
+     "value": "What about Rabbi Elazar?",
+     "claims": [
+      {
+       "claim": "and for Rabbi Elazar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ולרבי אלעזר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Opens the difficulty from the opposing view."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Elazar permits",
+     "claims": [
+      {
+       "claim": "Rabbi Elazar permits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אלעזר דמתיר בכלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to line 20, with his permission in the quoted Mishnah."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Because it is a \"seh\"",
+     "claims": [
+      {
+       "claim": "because it is a seh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מפני שהוא שה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "His reason is on line 21."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a Mishnah",
+     "claims": [
+      {
+       "claim": "asked by the Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ולרבי אלעזר דמתיר"
+       }
+      },
+      {
+       "claim": "cites a Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "בכלאים דתנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara asks and cites with דתנן."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].text",
+     "class": "SEMANTIC",
+     "value": "And according to Rabbi Elazar, who permits kilayim, as we learned, \"Rabbi Elazar permits kilayim, because it is a 'seh'\", for which law is Rava's rule?",
+     "claims": [
+      {
+       "claim": "according to Rabbi Elazar who permits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ולרבי אלעזר דמתיר בכלאים"
+       }
+      },
+      {
+       "claim": "as we learned, because it is a seh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "דתנן ר\"א מתיר בכלאים מפני שהוא שה"
+       }
+      },
+      {
+       "claim": "for which law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "למאי הלכתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The quotation and the question around it are kept apart."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "למאי הלכתא on line 21 reopens the inquiry for the view that permits."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].label",
+     "class": "SEMANTIC",
+     "value": "A non-kosher animal born from a kosher one",
+     "claims": [
+      {
+       "claim": "non-kosher born from kosher",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "לטמא שנולד מן הטהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"Non-kosher\" and \"kosher\" stand in the right order."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Non-kosher offspring",
+     "claims": [
+      {
+       "claim": "the non-kosher one that was born",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "לטמא שנולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Line 22 names the offspring."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Born from a kosher one",
+     "claims": [
+      {
+       "claim": "from the kosher one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מן הטהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Line 23 names the mother."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, for Rabbi Elazar",
+     "claims": [
+      {
+       "claim": "he can say to you",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אמר לך ר\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara words the reply that he could give."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].text",
+     "class": "SEMANTIC",
+     "value": "Rabbi Elazar can say to you: Rava's rule was said about a non-kosher animal that was born from a kosher one, whose conception was from a non-kosher one. Rashi gives the example of a cow that gave birth to a horse whose father is a horse, and explains that the offspring may not be eaten.",
+     "claims": [
+      {
+       "claim": "he can say to you",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אמר לך ר\"א כי איתמר דרבא"
+       }
+      },
+      {
+       "claim": "born from kosher, conceived from non-kosher",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "לטמא שנולד מן הטהור ועיבורו מן הטמא"
+       }
+      },
+      {
+       "claim": "Rashi: cow, horse, father a horse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "פרה שילדה סוס ואביו סוס"
+       }
+      },
+      {
+       "claim": "Rashi: forbidden to eat",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דאסור באכילה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Rashi's first example is given; his second, a ewe and a pig, is left out without harm."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The reply gives Rava's rule a use under the permitting view, so it answers the question."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Not like Rabbi Yehoshua",
+     "claims": [
+      {
+       "claim": "not like Rabbi Yehoshua",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ודלא כרבי יהושע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Keeps the negative ודלא."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehoshua's source",
+     "claims": [
+      {
+       "claim": "Rabbi Yehoshua from seh of sheep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ר' יהושע משה כשבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to line 24, where his name and the verse stand."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Its father is a sheep",
+     "claims": [
+      {
+       "claim": "its father a sheep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שיהא אביו כבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to line 25."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "A ewe",
+     "claims": [
+      {
+       "claim": "a ewe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "כבשה וטהורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The feminine word opens line 26."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara compares",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ודלא כרבי יהושע דאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The comparison is the Gemara's, not Rabbi Yehoshua's own speech."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].text",
+     "class": "SEMANTIC",
+     "value": "This is not like Rabbi Yehoshua. If it were Rabbi Yehoshua, he learns it from \"seh of sheep and seh of goats\": not until its father is a sheep and its mother is a ewe.",
+     "claims": [
+      {
+       "claim": "not like him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "ודלא כרבי יהושע"
+       }
+      },
+      {
+       "claim": "he learns it from this verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דאי ר' יהושע משה כשבים ושה עזים נפקא ליה"
+       }
+      },
+      {
+       "claim": "father a sheep and mother a ewe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "עד שיהא אביו כבש ואמו כבשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The condition and the double parent requirement are complete."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "ודלא כרבי יהושע separates two sources for one law, a distinction."
+    },
+    {
+     "path": "argumentFlow[s03-step-06].label",
+     "class": "SEMANTIC",
+     "value": "Can this happen?",
+     "claims": [
+      {
+       "claim": "can it become pregnant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מטמאה מי מיעברא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Shortens the question of line 26."
+    },
+    {
+     "path": "argumentFlow[s03-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Can it become pregnant?",
+     "claims": [
+      {
+       "claim": "can it become pregnant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מי מיעברא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The verb is on line 26."
+    },
+    {
+     "path": "argumentFlow[s03-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וטהורה מטמאה מי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The question has no named asker."
+    },
+    {
+     "path": "argumentFlow[s03-step-06].text",
+     "class": "SEMANTIC",
+     "value": "But can a kosher animal become pregnant from a non-kosher one? Rashi explains the question: was there a need to exclude such a case, when we hold that this never happens?",
+     "claims": [
+      {
+       "claim": "can a kosher one conceive from a non-kosher one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וטהורה מטמאה מי מיעברא"
+       }
+      },
+      {
+       "claim": "Rashi: was an exclusion needed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "מי מיעברא. דאיצטריך למעוטי"
+       }
+      },
+      {
+       "claim": "Rashi: we hold it never happens",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "והא קיימא לן בפ\"ק דבכורות (דף ז.) לעולם אין מתעברת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara's question comes first, then Rashi's explanation of its force."
+    },
+    {
+     "path": "argumentFlow[s03-step-06].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "מי מיעברא is a real question that receives its answer in the next word."
+    },
+    {
+     "path": "argumentFlow[s03-step-07].label",
+     "class": "SEMANTIC",
+     "value": "Yes",
+     "claims": [
+      {
+       "claim": "yes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "מיעברא אין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "One word in the Hebrew too."
+    },
+    {
+     "path": "argumentFlow[s03-step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Yes, for we hold",
+     "claims": [
+      {
+       "claim": "yes, for we hold",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "אין דקיי\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The words end line 26."
+    },
+    {
+     "path": "argumentFlow[s03-step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "anonymous answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "אין דקיי\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The answer is anonymous."
+    },
+    {
+     "path": "argumentFlow[s03-step-07].text",
+     "class": "SEMANTIC",
+     "value": "Yes, for we hold. The sentence is cut off here and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "yes, for we hold",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "אין דקיי\"ל"
+       }
+      },
+      {
+       "claim": "nothing but the catchword follows",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "דאיעבר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Says only that the sentence goes on; its content is not told."
+    },
+    {
+     "path": "argumentFlow[s03-step-07].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "אין is a direct yes to the question before it; only its ground is cut off."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two opinions, two applications and a separate source for Rabbi Yehoshua must be kept apart, so advanced fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If Rabbi Elazar allows a donkey to be redeemed with kilayim, what is left for \"seh\" to exclude?",
+     "claims": [
+      {
+       "claim": "Rabbi Elazar allows kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ולרבי אלעזר דמתיר בכלאים"
+       }
+      },
+      {
+       "claim": "what is the rule for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "שהוא שה למאי הלכתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Built on the difficulty raised in lines 19 to 21."
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Rava's rule: the firstborn donkey and a non-kosher animal born from a kosher one",
+     "claims": [
+      {
+       "claim": "firstborn donkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "דרבא לענין פטר חמור"
+       }
+      },
+      {
+       "claim": "non-kosher born from kosher",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "דרבא לטמא שנולד מן הטהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Names both applications."
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers that Rava's rule was said about redeeming a firstborn donkey. A Mishnah teaches that one may not redeem it with a calf, a wild animal, a slaughtered animal, a tereifah (an animal with a fatal defect), kilayim or a koy. But Rabbi Elazar permits kilayim there, because it is a \"seh\", so for which law is the rule according to him? He can say that it was said about a non-kosher animal born from a kosher mother that became pregnant from a non-kosher male. This is not like Rabbi Yehoshua, who learns that law from \"seh of sheep and seh of goats\". The Gemara asks whether a kosher animal can become pregnant from a non-kosher one at all. It answers yes, and its support is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "rule about the donkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "אלא כי איתמר דרבא לענין פטר חמור"
+       }
+      },
+      {
+       "claim": "six animals not allowed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "אין פודין לא בעגל ולא בחיה ולא בשחוטה ולא בטריפה ולא בכלאים ולא בכוי"
+       }
+      },
+      {
+       "claim": "Rabbi Elazar permits because seh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ר\"א מתיר בכלאים מפני שהוא שה"
+       }
+      },
+      {
+       "claim": "he can apply it to this offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "אמר לך ר\"א כי איתמר דרבא לטמא שנולד מן הטהור ועיבורו מן הטמא"
+       }
+      },
+      {
+       "claim": "Rabbi Yehoshua's other source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "ודלא כרבי יהושע דאי ר' יהושע משה כשבים ושה עזים"
+       }
+      },
+      {
+       "claim": "can it be, yes, cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "וטהורה מטמאה מי מיעברא אין דקיי\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Seven sentences followed one by one. The tereifah gloss explains a common term and is no claim about the page."
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rabbi Elazar permits kilayim for the donkey because it is a \"seh\", and he can still accept Rava's rule that \"seh\" excludes kilayim, in a different case.",
+     "claims": [
+      {
+       "claim": "permits because seh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "מתיר בכלאים מפני שהוא שה"
+       }
+      },
+      {
+       "claim": "accepts the rule elsewhere",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ר\"א כי איתמר דרבא לטמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The two sayings do not clash, as the Gemara's reply shows."
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara gives the rule one use according to the Mishnah's ruling against kilayim, and a different use according to Rabbi Elazar.",
+     "claims": [
+      {
+       "claim": "for the Mishnah's ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "לענין פטר חמור כדתנן אין פודין לא בעגל ולא בחיה ולא בשחוטה ולא בטריפה ולא בכלאים"
+       }
+      },
+      {
+       "claim": "for Rabbi Elazar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "כי איתמר דרבא לטמא שנולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "One use for each view."
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Redeeming a firstborn donkey gives Rava's rule a place. But Rabbi Elazar permits kilayim in that very case, because it is a \"seh\".",
+     "claims": [
+      {
+       "claim": "the donkey gives a place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "איתמר דרבא לענין פטר חמור"
+       }
+      },
+      {
+       "claim": "he permits there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "דתנן ר\"א מתיר בכלאים מפני שהוא שה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The clash is on the word seh itself."
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Where is Rava's rule about \"seh\" needed, and can Rabbi Elazar accept it too?",
+     "claims": [
+      {
+       "claim": "where it is needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "כי איתמר דרבא לענין"
+       }
+      },
+      {
+       "claim": "Rabbi Elazar can accept it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אמר לך ר\"א כי איתמר דרבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Two questions, both answered inside the range."
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehoshua is not the one who permits kilayim for the donkey. He is named here for learning the law about the animal's parents from a different source, \"seh of sheep and seh of goats\".",
+     "claims": [
+      {
+       "claim": "the one who permits is Rabbi Elazar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ולרבי אלעזר דמתיר"
+       }
+      },
+      {
+       "claim": "Rabbi Yehoshua's own source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ר' יהושע משה כשבים ושה עזים נפקא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Keeps Rabbi Elazar and Rabbi Yehoshua apart, as the lines do."
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Its father a sheep and its mother a ewe.",
+     "claims": [
+      {
+       "claim": "father a sheep, mother a ewe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אביו כבש ואמו כבשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A close rendering of the closing phrase."
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "According to the Mishnah's ruling against kilayim, Rava's rule is about redeeming a firstborn donkey. According to Rabbi Elazar, it is about a non-kosher animal born from a kosher mother and a non-kosher father. The support for saying that such a pregnancy is possible is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "the donkey under the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לענין פטר חמור כדתנן אין"
+       }
+      },
+      {
+       "claim": "Rabbi Elazar's case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "לטמא שנולד מן הטהור ועיבורו מן הטמא"
+       }
+      },
+      {
+       "claim": "the support is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "אין דקיי\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Both uses are given by view, and the open end is stated without its content."
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Gemara finds two uses for Rava's rule: redeeming a firstborn donkey, and, according to Rabbi Elazar, a non-kosher animal born from a kosher one.",
+     "claims": [
+      {
+       "claim": "first use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "כי איתמר דרבא לענין פטר חמור"
+       }
+      },
+      {
+       "claim": "second use",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אמר לך ר\"א כי איתמר דרבא לטמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "\"According to Rabbi Elazar\" is kept on the second use only."
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines locate where a rule applies under two views and state no bottom line, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says that he can apply the rule to a non-kosher animal born from a kosher one.",
+     "claims": [
+      {
+       "claim": "he applies it to this offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         23
+        ],
+        "quote": "אמר לך ר\"א כי איתמר דרבא לטמא שנולד מן הטהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The answer the Gemara supplies for him."
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Since Rabbi Elazar permits kilayim for redeeming a firstborn donkey, he must reject Rava's rule about \"seh\".",
+     "claims": [
+      {
+       "claim": "true: he permits kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "אלעזר דמתיר בכלאים"
+       }
+      },
+      {
+       "claim": "denied: he can still explain Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אמר לך ר\"א כי איתמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A false idea on purpose; its first half is true and the second is denied."
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says that it is not like Rabbi Yehoshua, who learns this from \"seh of sheep and seh of goats\".",
+     "claims": [
+      {
+       "claim": "not like Rabbi Yehoshua, who has another verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "ודלא כרבי יהושע דאי ר' יהושע משה כשבים ושה עזים נפקא ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Names the difference in source."
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rava's rule for the case of the non-kosher offspring follows Rabbi Yehoshua.",
+     "claims": [
+      {
+       "claim": "denied: not like him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "הטמא ודלא כרבי יהושע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A false idea on purpose, denied by the word ודלא."
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Rashi notes that the Torah uses the word \"seh\" about redeeming a firstborn donkey.",
+     "claims": [
+      {
+       "claim": "seh is written about the redemption",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "פדיון פטר חמור. דכתיב שה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Credited to Rashi, and it is found in his comment on this topic's own lines."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Because it is a \"seh\".",
+     "claims": [
+      {
+       "claim": "because it is a seh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בכלאים מפני שהוא שה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "His reason in his own words."
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why does Rabbi Elazar permit redeeming a firstborn donkey with kilayim?",
+     "claims": [
+      {
+       "claim": "Rabbi Elazar permits kilayim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ר\"א מתיר בכלאים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Asks for the reason in the quoted Mishnah."
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Because it is a \"seh\"",
+     "claims": [
+      {
+       "claim": "because it is a seh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "מפני שהוא שה למאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to line 21, where the reason stands."
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "From \"seh of sheep and seh of goats\".",
+     "claims": [
+      {
+       "claim": "seh of sheep and seh of goats",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "משה כשבים ושה עזים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The right verse words, across lines 24 and 25."
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "From which words does Rabbi Yehoshua learn that the father must be a sheep and the mother a ewe?",
+     "claims": [
+      {
+       "claim": "he learns it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ר' יהושע משה כשבים ושה עזים נפקא ליה"
+       }
+      },
+      {
+       "claim": "father a sheep and mother a ewe",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "שיהא אביו כבש ואמו כבשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Asks for the source of the parent requirement."
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"Seh of sheep\"",
+     "claims": [
+      {
+       "claim": "seh of sheep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "משה כשבים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to line 24."
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Its father is a sheep",
+     "claims": [
+      {
+       "claim": "its father a sheep",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אביו כבש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Links to line 25."
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It asks what Rava's rule is for and rejects three suggestions.",
+     "claims": [
+      {
+       "claim": "the last rejection, then the turn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "כלאים מבעיא אלא כי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Points back to the inquiry before this topic; the words inside this range are the last of its rejections and the turn to the answer on shared line 16."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A firstborn donkey beside the animals the Mishnah does not allow for its redemption: a calf, a wild animal, a slaughtered animal, a tereifah, kilayim and a koy",
+     "claims": [
+      {
+       "claim": "the firstborn donkey",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "פטר חמור"
+       }
+      },
+      {
+       "claim": "the six animals",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לא בעגל ולא בחיה ולא בשחוטה ולא בטריפה ולא בכלאים ולא בכוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The list is complete and in the Mishnah's order."
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "list",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Six separate items stand under one rule, so list fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Rashi's example: a cow that gave birth to a horse whose father is a horse",
+     "claims": [
+      {
+       "claim": "cow, horse, father a horse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "פרה שילדה סוס ואביו סוס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Credited to Rashi."
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "example",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rashi makes the abstract case concrete with named animals, which is an example."
+    }
+   ]
+  }
+ ],
+ "reviewId": "mc1-78a-l1"
+}

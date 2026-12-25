@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-22b-c1",
+ "daf": "22b",
+ "pageReading": "Lines 1 to 3: end of the explanation begun on 22a. First clause: the camel's owner is liable, he should not have overloaded. Latter clause: the storekeeper is liable, he should not have put his lamp outside. Lines 3 to 6: a teaching: one lights a stack; goat tied and slave next to it, liable; slave tied and goat next to it, exempt. Rashi: for goat and stack; in the second case because killing a slave carries death. Lines 6 to 9: fits fire as arrows; for fire as property why exempt, since if his ox killed a slave he would be liable (Rashi: thirty shekels). Lines 9 to 11: for Reish Lakish, he set fire to the slave's own body. Lines 12 to 13: what is new: goat of one owner, slave of another (Rashi: no death on account of the goat, yet its owner loses). Lines 13 to 15: a teaching: sending fire by a deaf-mute, mentally incompetent person or minor: exempt by human law, liable by the law of Heaven. Lines 15 to 18: fits arrows (the deaf-mute's); for property, if he handed over his ox would he be exempt? Lines 18 to 21: Reish Lakish in the name of Chizkiyah: only a coal that was fanned; a flame, liable, the damage is sure. Lines 21 to 24: Rabbi Yochanan: exempt even for a flame, the deaf-mute's handling causes it, until he hands him dry wood, chips and a lamp. No decision. Lines 24 to 27: Rava: verse and baraita support Rabbi Yochanan; the fire breaks out by itself, yet he is the one who lit it. Lines 27 to 28: the baraita opens and is cut off; line 28 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the reasons for three rulings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "סיפא חנווני חייב"
+   },
+   "problem": "The page gives reasons for two rulings only: the camel's owner in the first clause and the storekeeper in the latter clause. The sentence itself then lists only two.",
+   "fix": "the reasons for two rulings"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the goat and the slave belong to three different people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בגדי דחד ועבד דחד"
+   },
+   "problem": "The Gemara speaks of a goat of one person and a slave of another: two owners, not three.",
+   "fix": "Even when the goat and the slave belong to two different people, the person who lit the fire is exempt."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is obligated by human law and liable by the law of Heaven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "פטור מדיני אדם"
+   },
+   "problem": "The teaching says he is exempt by human law. The text says the opposite, and contradicts the topic's own description and source note.",
+   "fix": "is exempt by human law and liable by the law of Heaven"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting a teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "קסבר צבתא דחרש קא גרים לא מיחייב עד דמסר ליה גווזא"
+   },
+   "problem": "These words continue Rabbi Yochanan's position (he holds that the handling causes it; he is not liable until he hands him wood). No teaching is quoted here, and the topic's description and quiz credit Rabbi Yochanan.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "עד דמסר ליה גווזא סילתא ושרגא"
+   },
+   "problem": "Nothing on these lines speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "דשור מזומן להזיק אבל הא דגחלת חרש עביד ליה להיזק"
+   },
+   "problem": "Neither the Gemara nor Rashi says anything about later practice; Rashi only explains the difference between an ox and a coal.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: undecided dispute presented as a ruling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "שלהבת חייב מאי טעמא ברי היזיקא ורבי יוחנן אמר אפילו שלהבת פטור"
+   },
+   "problem": "The lines state no halacha and leave the dispute over a flame undecided, as learning.resolution says. The field must be empty.",
+   "fix": "Empty the field."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "still the Mishnah calls him the one who lit the fire",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ואפילו הכי קרי מבעיר את הבערה"
+   },
+   "problem": "Rashi is speaking of the verse (he says \"to explain the verse\"), which calls him the one who lit the fire. No Mishnah is involved.",
+   "fix": "and still the verse calls him the one who lit the fire"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "and they were burned with it, he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ונשרפו עמו פטור"
+   },
+   "problem": "Rashi's line says he is exempt, because he stands under the greater punishment. The English says liable.",
+   "fix": "to it and a goat was next to it, and they were burned with it, he is exempt\" - for the goat and for the stack, because he stands under the greater"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "but in this case, that of a coal, the deaf-mute makes it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "מיניה שההורג העבד נהרג דכתיב"
+   },
+   "problem": "The line says that one who kills a slave is put to death, as it is written. The English shown belongs to Rashi line 28.",
+   "fix": "punishment, since one who kills a slave is put to death, as it is written,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English does not translate this line",
+   "quote": "punishment, since one who kills a slave is put to death, as it is written,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "אבל הא דגחלת חרש עביד ליה"
+   },
+   "problem": "The line says that with a coal it is the deaf-mute who makes it do damage. The English shown belongs to Rashi line 5.",
+   "fix": "but in this case, that of a coal, the deaf-mute makes it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (dropped negative)",
+   "quote": "he is liable to death on account of the goat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "דאין חייב מיתה בשביל הגדי"
+   },
+   "problem": "Rashi says he is NOT liable to death on account of the goat, and still the goat's owner loses. The English drops the negative.",
+   "fix": "he is not liable to death on account of the goat, the goat's owner"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 365,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page or scan: only the packet was available.",
+  "Page references inside the shown English and Rashi (10a, 27a, 59b, 61b) were not looked up, since those pages are not in the packet."
+ ]
+}

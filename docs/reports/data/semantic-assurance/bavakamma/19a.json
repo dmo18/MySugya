@@ -1,0 +1,196 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "19a",
+ "candidateFingerprint": "3ac907663bd423a7e1b289f69199b26b980e2dd25e03773f817aef2de4a92842",
+ "layerFingerprints": {
+  "writeup": "1aab57fa8bcb4943be7ebf224440dfba60b333db0168c5fe4d02bb078e1e7d7b",
+  "rashiEn": "00a082d7f1f5a1992374e0ae4e80782a4339f01b61e20018781d7fac445b19c3",
+  "rashiLink": "22bae2183fb9bca7c354d12fc3d5ae09dcb9b1db63b72be1d1c2a6ec1514c74e",
+  "segmentEn": "795b7400120cad7ee8a1b283c8083c1c960850694192c95be31b542fae45adf7",
+  "layout": "a052baab15dce5dfa13a95d242628f1b18c0754768d2533992382847e2ed0159",
+  "rashiHe": "43bb2085e692adcabfa14f2446d3906cdbdd919d2bdce70b06894d8853ecfb68"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-19a-c1",
+   "contextId": "ab78490f5bca8c92b",
+   "role": "discovery",
+   "candidateFingerprint": "1eb2961382dfd8d7d90beba24419bdbfab32d61b1f43916575814f610d77fb60",
+   "reviewerModel": "opus",
+   "agentId": "ab78490f5bca8c92b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "a61ad7e002f26d34fc2d56793ff5f1f23ff46b0de6801f86f1b2818c28adcc66",
+    "handback": "b80f815688b462115cec0c572a08a5c49728faf2d39dd11691f15601f472c167",
+    "key": "5ed37f36320410043e70d2f5e7599226c540bc75d0cf7187197ccba9cb470df4"
+   }
+  },
+  {
+   "reviewId": "mc1-19a-c2",
+   "contextId": "a8574cb1115ea519b",
+   "role": "discovery",
+   "candidateFingerprint": "1eb2961382dfd8d7d90beba24419bdbfab32d61b1f43916575814f610d77fb60",
+   "reviewerModel": "sonnet",
+   "agentId": "a8574cb1115ea519b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 4,
+    "ownerFlaggedIds": [
+     "F14",
+     "F15",
+     "F16",
+     "F17"
+    ]
+   },
+   "evidence": {
+    "findings": "0772557ee77f1bc8195d0d48eaa251293e3bb8cb0738f54f3f35cef526a33c30",
+    "handback": "b237e829a68ef9910cca9e8666fdf77f64067fed618993c50ad4a86e7d1eb958",
+    "key": "318465422665c4b2427f280a31b5e24b8cc51484a2a62c1455e918fd86de22f3"
+   }
+  },
+  {
+   "reviewId": "mc1-19a-l1",
+   "contextId": "a8f7ae135c1c47da4",
+   "role": "ledger",
+   "candidateFingerprint": "1eb2961382dfd8d7d90beba24419bdbfab32d61b1f43916575814f610d77fb60",
+   "reviewerModel": "sonnet",
+   "agentId": "a8f7ae135c1c47da4",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "5bde40c3bf07b77b244d3a8caa507d6856a41357922f9f0dfd8b95827d3b13c8",
+    "handback": "ec0e8f45179aa07449ee4cc56eb09a26f94436b0abb6d231ccd98e10e632ac01"
+   },
+   "ledgerEntries": 331,
+   "ledgerClaims": 527
+  },
+  {
+   "reviewId": "mc1-19a-c3",
+   "contextId": "a5c2e60a9345f77fc",
+   "role": "confirmation",
+   "candidateFingerprint": "3ac907663bd423a7e1b289f69199b26b980e2dd25e03773f817aef2de4a92842",
+   "reviewerModel": "opus",
+   "agentId": "a5c2e60a9345f77fc",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "rejectedBlocking": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F12"
+    ]
+   },
+   "evidence": {
+    "findings": "5920b8449d0fc47c5a685ed5e810743da67941d8597638abb941fb8fa51049db",
+    "handback": "6060ee2a701d34fd82beba1b6b7d7e3cbb08ab0d060b52de082a7401630dc3bf",
+    "key": "b65a34e6029df10ee8663a9efafc1173cece9cdf2f52ee54cb51ff5cc60f5ecd"
+   }
+  },
+  {
+   "reviewId": "mc1-19a-c4",
+   "contextId": "ae26d9cd5d2c2b591",
+   "role": "confirmation",
+   "candidateFingerprint": "3ac907663bd423a7e1b289f69199b26b980e2dd25e03773f817aef2de4a92842",
+   "reviewerModel": "sonnet",
+   "agentId": "ae26d9cd5d2c2b591",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "49366e2e785b1c27139ac27be89ddeddff2a203af4f8378f872279a84fdfd100",
+    "handback": "b38a2d00008b48c39f369d629a68f16fa536fcec71d5ec93d1cc638b2298772e",
+    "key": "053d9b572cfac0901c96ef045d385fbc24d5fe58deacadf9c581e43baf4404dc"
+   }
+  },
+  {
+   "reviewId": "mc1-19a-l2",
+   "contextId": "a915eff88f155a150",
+   "role": "ledger",
+   "candidateFingerprint": "3ac907663bd423a7e1b289f69199b26b980e2dd25e03773f817aef2de4a92842",
+   "reviewerModel": "sonnet",
+   "agentId": "a915eff88f155a150",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "3fbfdeabf3d4caf724716ce57779bf656d068116d54fb996fb922af451854a24",
+    "handback": "6226079a34f617cac8c89c88ee851a6fc82f08f06d0e5a14fd939ec79e97451a"
+   },
+   "ledgerEntries": 331,
+   "ledgerClaims": 480,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "c9cb602602d02956ba399885cf9d9275b9d300d61767afc7859e2ec8fff9fc93",
+ "independentRulingsSha256": "6fdbceccaa7dd55b7ad47763cdf08541ff2117b7e94957781ad4bb9fe844a07c",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 2
+ },
+ "ownerFlaggedFindings": [
+  "mc1-19a-c2 F14",
+  "mc1-19a-c2 F15",
+  "mc1-19a-c2 F16",
+  "mc1-19a-c2 F17",
+  "mc1-19a-c3 F12"
+ ],
+ "ownerLayerFlags": [
+  "mc1-19a-c2 F14: segments[bavakamma-019a-l04].en: If there is no change for pebbles, the owner pays half, not a quarter (Rashi: לעולם חצי נזק). The sentence also contradicts itself. Corrected in a later version of the page.",
+  "mc1-19a-c2 F15: segments[bavakamma-019a-l05].en: The inference that there is no change means the owner pays half, not a quarter; only if there were a change would it be a quarter. Corrected in a later version of the page.",
+  "mc1-19a-c2 F16: segments[bavakamma-019a-l08].en: No change means half the damage, not a quarter; the gloss states both at once. Corrected in a later version of the page.",
+  "mc1-19a-c2 F17: segments[bavakamma-019a-l46].en: The Hebrew names no speaker for 'Is that so?'; it follows Rabbi Yirmeya's exchange and reads as the Gemara's own challenge. The write-up beside it says the speaker is not named. Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner.",
+  "mc1-19a-c3 F12: segments[bavakamma-019a-l36].en: The gloss gives intent as the reason to compare the case to goring. The Hebrew gives no reason, and Rashi 58, 59 and 62 give another: half the damage is paid, as with keren, and he reads the question as about pebbles in the usual way. The added reason follows Steinsaltz's Hebrew commentary on the line, so it is a held reading, though Rashi gives another reason; Sefaria's wording stays and the point is logged for the owner. The lead rates it S3; the independent adjudicator rated it S2."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Second version: Sefaria's English on l04, l05 and l08 was corrected (it could be read as saying a quarter where the owner pays half). The page view word corrected to the print (owner decision 2026-12-24) is not part of the study text."
+ ]
+}

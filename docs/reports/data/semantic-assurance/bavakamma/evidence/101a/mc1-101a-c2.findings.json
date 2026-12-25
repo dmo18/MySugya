@@ -1,0 +1,212 @@
+{
+ "reviewId": "mc1-101a-c2",
+ "daf": "101a",
+ "pageReading": "Line 1: kafra dudei closes the answer on kalbus begun on 100b. Lines 1-11: baraita on a carpenter who made a bench for a chair or the reverse; Rabbi Meir: he gives the value of the wood; Rabbi Yehuda: expense or gain, the lesser; Rabbi Meir concedes for an ugly chair or bench. Lines 11-36: question whether there is a gain of dyes on wool; cases of ground stolen dyes (change), soaked dyes (claim for ruined dyes), the other side (take them; soap), wool and dyes of one (value rose; price fell, or a kofa), Ravina's monkey. Lines 36-42: garment dyed with orla peels, Rava: visible benefit forbidden, baraita on the verse; seventh-year peels, different because of 'it shall be'; line 42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "And it is not about a robber that he asks this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "חזותא מילתא היא או לאו"
+   },
+   "problem": "Rashi line 5 says: that is to say, is appearance a significant matter or not. The English gives a different sentence (about a robber), which belongs to line 29.",
+   "fix": "that is to say, is appearance a [significant] matter, or not?"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "That is to say: is appearance a [significant] matter, or is it not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ולאו לענין גזלן קבעי לה"
+   },
+   "problem": "Rashi line 29 says that he does not ask this with regard to a robber. The English says instead 'is appearance a significant matter or not', which belongs to line 5.",
+   "fix": "to one etc. And he does not ask this with regard to a robber,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "It is permitted to do business with its fruits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אסור לעשות סחורה בפירותיה"
+   },
+   "problem": "Rashi says it is forbidden to do business with seventh-year fruits; the English says permitted.",
+   "fix": "It is forbidden to do business with its fruits."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "for the seventh year does apply to wood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דעצים אין שביעית חלה עליהן"
+   },
+   "problem": "Rashi says the seventh year does not apply to wood; the English says it does.",
+   "fix": "for the seventh year does not apply to wood,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (permitted / forbidden)",
+   "quote": "one because visible benefit was permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "הנאה הנראה לעינים אסרה תורה"
+   },
+   "problem": "Rava says the Torah forbade benefit visible to the eyes; the text says such benefit was permitted.",
+   "fix": "one because visible benefit was forbidden"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ומודה רבי מאיר"
+   },
+   "problem": "The page states no halachic ruling that follows Rabbi Meir; the baraita records a dispute with Rabbi Yehuda and leaves it standing.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "צמר ואמר ליה לית לך גבאי כלום"
+   },
+   "problem": "Nothing on the page says this question is the source of any general rule about treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "תהיה בהויתה תהא"
+   },
+   "problem": "No ruling of the Rambam stands on this page or in its Rashi.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the carpenter acquires it through the change",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דקנינהו בשינוי"
+   },
+   "problem": "The Gemara on these lines says no such thing; it is Rashi on 'he gives him the value of his wood' who says the carpenter acquired it through the change.",
+   "fix": "Rashi explains that the carpenter acquires it through the change."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number, lowered: the sentence then lists only two",
+   "quote": "The baraita sets three cases side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ומודה רבי מאיר"
+   },
+   "problem": "The sentence announces three cases but names two (a different item, and an ugly item), and then speaks only of a first and a second.",
+   "fix": "The baraita sets two kinds of case side by side",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 414,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Tosefta, Orlah and Leviticus references in the shown English were checked from memory only, not against a source.",
+  "The text on 101b that may continue these questions."
+ ]
+}

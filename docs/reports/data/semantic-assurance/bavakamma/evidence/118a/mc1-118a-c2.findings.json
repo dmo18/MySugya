@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-118a-c2",
+ "daf": "118a",
+ "pageReading": "Lines 1-2: end of Rav Pappa's answer from 117b: a cow lying in the robbed field swept away by a river; Rabbi Elazar and the Rabbis follow their reasoning. Lines 2-5 Mishnah: robbed, borrowed or deposited in a settled area, not returned in the wilderness unless on that condition. Lines 5-9: contradiction from a teaching that a loan is repaid anywhere; Abaye: claimed anywhere. Lines 10-14: the Gemara asks that the condition is obvious and answers with a conversation between depositor and recipient. Lines 14-18 Mishnah: unsure whether he returned it, liable; unsure whether it happened, exempt. Lines 18-23: maneh claim, Rav Huna and Rav Yehuda liable (certain over uncertain), Rav Nachman and Rabbi Yochanan exempt (money stays with holder). Lines 23-29: challenge from the Mishnah, answered: no claim there, first clause is duty to Heaven. Lines 29-31: Rabbi Chiyya bar Abba in Rabbi Yochanan's name, liable toward Heaven. Lines 32-35 Mishnah: stolen lamb returned. Lines 35-44: Rav, Shmuel, Rabbi Yochanan, Rav Chisda on knowledge and counting; line 44 Rava begins, line 45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "פשיטא לא"
+   },
+   "problem": "The answer to 'it is obvious' (לא צריכא) is the anonymous Gemara. Abaye's words are only the earlier answer to the contradiction.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a conversation between the three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "איהו אנא למדבר נמי"
+   },
+   "problem": "The case has only two people, the depositor and the one receiving the deposit, not three (label: 'What the three said to each other').",
+   "fix": "a conversation between the two / What the two said to each other"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that although this is not a full condition, the owner must accept it there.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "דלא תנאי גמור הוא"
+   },
+   "problem": "The Gemara says nothing about a full condition or a duty to accept; this is Rashi (lines 13 to 16).",
+   "fix": "Rashi explains that although this is not a full condition, the owner must accept it there."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "חייב בבא לצאת ידי שמים"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rava says that if they knew, a count exempts him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "יוחנן אומר לדעת"
+   },
+   "problem": "Rabbi Yochanan and Rava are exchanged through the topic. The third view (no count needed if they did not know, the first case) is Rabbi Yochanan's (lines 39 to 42), and the statement cut off at the foot is Rava's (line 44, אמר רבא).",
+   "fix": "Swap the two names: Rabbi Yochanan holds the third view, and Rava begins to speak at the foot of the amud."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "They counted and it is whole, he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "פטור אכולה"
+   },
+   "problem": "The Mishnah's words, as Shmuel applies them, end in exempt (פטור), not liable.",
+   "fix": "They counted and it is whole, he is exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אמר רבא"
+   },
+   "problem": "The page states no halachic conclusion; the four views are left undecided and the discussion continues on the next amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he does fulfill his duty to Heaven until he makes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "לא נפיק ידי שמים"
+   },
+   "problem": "The Hebrew says he does not fulfill his duty to Heaven until he returns it; the negative is missing.",
+   "fix": "he does not fulfill his duty to Heaven until he makes"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "knowledge, a count exempts, and when it teaches 'they counted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ובעינן השבה מעליותא"
+   },
+   "problem": "This helper English belongs to another line (it is exchanged with line 55).",
+   "fix": "and we require a proper return. \"Without knowledge\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and we require a proper return.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "לדעת מנין פוטר"
+   },
+   "problem": "This helper English belongs to line 47; line 55 says that without knowledge a count exempts, and quotes 'they counted the'.",
+   "fix": "knowledge, a count exempts, and when it teaches 'they counted"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he is obligated, but if they knew",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "פטור אבל ידעו"
+   },
+   "problem": "פטור means exempt, not obligated.",
+   "fix": "he is exempt, but if they knew, a count does not help."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "one who does not know whether he returned what he robbed or borrowed must pay",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "הפקדת אצלי ואיני יודע"
+   },
+   "problem": "The Mishnah's two cases also include a deposit, which the summary leaves out.",
+   "fix": "returned what he robbed, borrowed or was given to keep"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Printed Vilna letters against a scan",
+  "Shown English beyond the Hebrew and Rashi in the packet; no outside sources"
+ ]
+}

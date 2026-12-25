@@ -1,0 +1,234 @@
+{
+ "reviewId": "mc1-108b-c2",
+ "daf": "108b",
+ "pageReading": "Lines 1-11: end of the Abaye and Rava dispute on who gets the double payment from a guardian who swore and paid; each explains the other clause. Lines 11-18: guardian swore, thief admitted to him and denied to owner; Rava distinguishes a true oath (exempt) from a false one (not exempt). Lines 17-20: Rava asks about one stopped from swearing falsely (teiku); Rav Kahana teaches it so, Rav Tavyumei teaches that Rava asked about one who did swear falsely (teiku). Lines 20-29: guardian paid, thief admitted to owner and denied to guardian; two sides, teiku. Lines 29-42: Abaye and Rava on theft by force with thief found; Rava challenged from Rav Huna bar Avin and answered with a prior oath. Lines 42-46: Rabba Zuti on returned animal dying by negligence, teiku. Lines 46-50: Mishnah on deposit claimed lost or stolen. Lines 50-52: one who robbed his father; son under konam inherits. Line 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Tavyumei says that it depends on whether the guardian's oath was true or false",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אמר רבא אם באמת"
+   },
+   "problem": "Rava and Rav Tavyumei are exchanged through the topic: the true or false oath ruling and both dilemmas are Rava's; Rav Tavyumei only transmits the second version of Rava's question (lines 17 to 20).",
+   "fix": "Rava gives the true/false oath distinction and asks both dilemmas; Rav Kahana teaches the first version and Rav Tavyumei teaches that Rava asked about one who did swear falsely."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "לאביי קשיא סיפא"
+   },
+   "problem": "The difficulty against Abaye is raised by the anonymous Gemara, not by Rava.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states: because he put the owner to the trouble of an oath.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "כיון דאטרחיה בשבועה"
+   },
+   "problem": "No Gemara line of this amud gives that reason here; it is Rashi's explanation on this page.",
+   "fix": "Rashi explains: because he put the owner to the trouble of an oath."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: It stays open whether a thief's admission to the owner exempts him once the guardian has paid the owner.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "את דידך תיקו"
+   },
+   "problem": "The question ends in teiku, so there is no ruling and finalRuling must be empty; the page states no halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The Gemara suggests that Rava agrees with what Rav Huna bar Avin sent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "לימא פליגא אדרב הונא"
+   },
+   "problem": "The Gemara suggests that Rava disagrees with Rav Huna bar Avin, the opposite.",
+   "fix": "The Gemara asks whether Rava disagrees with what Rav Huna bar Avin sent."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "אם מת ירשנו"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four brothers, one of whom robbed the father",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "אם היו שנים אחין"
+   },
+   "problem": "Rashi's example is two brothers and he is the third, so three brothers, which also fits the third going to the creditors.",
+   "fix": "three brothers, one of whom robbed the father"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "such as where he was negligent, \"the thief became exempt through the admission",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "תביעתו תביעה או לא"
+   },
+   "problem": "The English belongs to line 29; this line says: therefore his claim is a claim, or not? There are.",
+   "fix": "and therefore his claim is a claim, or not? There are"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong helper English",
+   "quote": "and therefore his claim is a claim, or not? There are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "כגון דפשע נפטר הגנב"
+   },
+   "problem": "The English belongs to line 24; this line says: such as where he was negligent, the thief became exempt through the admission.",
+   "fix": "such as where he was negligent, \"the thief became exempt through the admission"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "the thief did not become obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "לא נפטר הגנב"
+   },
+   "problem": "נפטר means became exempt; 'did not become obligated' says the opposite.",
+   "fix": "the thief did not become exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "and he does hold back even what corresponds to his own share",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "ואין מעכב אפילו כנגד חלקו"
+   },
+   "problem": "Rashi says he does not hold back even his own share; the English says he does.",
+   "fix": "and he does not hold back even what corresponds to his own share"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page, outside the packet"
+ ]
+}

@@ -1,0 +1,292 @@
+{
+ "reviewId": "mc1-29b-c1",
+ "daf": "29b",
+ "pageReading": "Lines 1 to 10: Rabbi Yochanan says the dispute (Rabbi Meir and the Rabbis) is after the fall. The Gemara asks what he holds about the time of the fall: not that all exempt (his later words imply Rabbi Meir holds liable), and not that all hold liable (the same words imply the Rabbis exempt). So he teaches that the Rabbis exempt one who gives up his hazards only here, as it was beyond his control, but in an ordinary case they hold him liable.\nLines 10 to 22: Rabbi Yochanan and Rabbi Elazar dispute giving up ownership of hazards, one liable and one exempt, unnamed. All agree about Rabbi Meir; they differ about the Rabbis. Rabbi Elazar is the one who said liable, since he said in the name of Rabbi Yishmael that a pit in the public domain and chametz from six hours are not in a person's possession but the verse made them as if they were.\nLines 22 to 43: But Rabbi Elazar limits the Mishnah of turning over dung to one who intended to acquire it, so a hazard given up seems exempt. Rav Adda bar Ahava: he returned it to its place. Ravina compares a pit covered and uncovered. Mar Zutra son of Rav Mari rejects: there the first act was not removed, here it was, so it is like a pit filled in and dug again. Rav Ashi: turned over at less than three. Why not say above three, and liable even without intent? Rava: the word turned over, not lifted, means below three.\nLines 43 to 54: So Rabbi Yochanan said exempt. Question from the Mishnah of thorns, glass and fence, which Rabbi Yochanan limits to thorns that spread out; kept in is exempt, apparently as a pit in his own domain, so a pit in the public domain is liable. Answer: the exemption is because people do not rub against walls (Rav Acha son of Rav Ika). Second question: he rules like an unattributed Mishnah, and one holds the digger of a pit in the public domain liable. So Rabbi Yochanan said liable. Then did Rabbi Elazar say exempt? An objection from his own words is cut off at the foot of the page; line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "chametz is in his possession,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "אין חמץ ברשותו"
+   },
+   "problem": "Rashi says chametz is NOT in his possession after six hours; the English drops the negative and reverses the comment, whose next lines say the verse made it as if it were his.",
+   "fix": "hours onward\" - chametz is not in his possession,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he did not intend to acquire it, so that he cannot be made liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "וחייב משום ממונו דלאחר שקנייה"
+   },
+   "problem": "The Hebrew says he is liable because it is his property, for after he acquired it he did not give it up. The English says he did not intend to acquire it and cannot be made liable. It is the English of entry 46.",
+   "fix": "and he is liable on account of his property, for after he acquired it,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and he is liable on account of his property, for after he acquired it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "דלא נתכוין לקנותה דליכא לחיוביה"
+   },
+   "problem": "The Hebrew says he did not intend to acquire it, so that there is no ground to make him liable. The English says the reverse. It is the English of entry 23.",
+   "fix": "he did not intend to acquire it, so that he cannot be made liable"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling, P7",
+   "quote": "he is obligated.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "שהקצהו לרה\"ר פטור"
+   },
+   "problem": "Rashi ends that he is exempt (פטור) for a pit in his own domain even though he gave that domain up. The English says obligated.",
+   "fix": "in that he set it aside for the public domain, he is exempt. \"To rub"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, wording of a printed word",
+   "quote": "that looking at an ownerless thing acquires it without lifting,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "חבטה בהפקר קני"
+   },
+   "problem": "The printed word is חבטה, not הבטה (looking). The English silently translates a different word from the one shown. The sense, acquiring an ownerless thing without lifting, is kept, and looking may well be the intended reading.",
+   "fix": "Keep \"looking at\" only with a bracketed note that it reads הבטה for the printed חבטה.",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "אלא הא קמ\"ל דמפקיר נזקיו דהכא הוא דפטרי רבנן"
+   },
+   "problem": "The Gemara only explains what Rabbi Yochanan teaches about the Rabbis' view. No line of the topic says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael and Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "נזקיו רבי יוחנן ור\"א חד אמר חייב"
+   },
+   "problem": "The two who disagree are Rabbi Yochanan and Rabbi Elazar. Rabbi Yishmael is only the one in whose name Rabbi Elazar cites the statement on lines 19 to 22.",
+   "fix": "Rabbi Yochanan and Rabbi Elazar"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "רבי אלעזר משום רבי ישמעאל שני דברים"
+   },
+   "problem": "Rabbi Elazar says the statement about two things in the name of Rabbi Yishmael, not Rabbi Yochanan, who is his opponent here.",
+   "fix": "in the name of Rabbi Yishmael"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one said that he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "חד אמר חייב וחד אמר פטור"
+   },
+   "problem": "The second amora said exempt. As written both amoraim say the same thing and there is no dispute.",
+   "fix": "one of them said that he is liable, and one said that he is exempt."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "ש\"מ כל הפך למטה משלשה הוא"
+   },
+   "problem": "Rava only infers what the Mishnah's word means. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that this is about a fence of thorns.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "דגודר בקוצים חייב"
+   },
+   "problem": "The Gemara says only לא שנו אלא במפריח. It is Rashi who explains that the limit is about one who makes a fence of thorns, as this topic's own step 3 says.",
+   "fix": "Rashi explains that this is about a fence of thorns."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three amoraim disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "רבי יוחנן ור\"א חד אמר חייב וחד"
+   },
+   "problem": "The dispute is between two amoraim, Rabbi Yochanan and Rabbi Elazar; the inference that one said liable so the other said exempt needs exactly two.",
+   "fix": "The two amoraim disagree"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "can have three different reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "לאו משום דהויא ליה בור ברשותו"
+   },
+   "problem": "The Gemara gives two reasons for the exemption: it is a pit in his own domain, or people do not usually rub against walls. The field itself goes on to speak of one reason and the other.",
+   "fix": "can have two different reasons"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ומי א\"ר יוחנן הכי והתנן המצניע את הקוץ"
+   },
+   "problem": "The Gemara asks this question against Rabbi Yochanan by quoting a Mishnah. Rabbi Yochanan does not speak until the next step.",
+   "fix": "Gemara, citing a Mishnah"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 122,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Whether the printed חבטה in Rashi 50 is a misprint for הבטה: not decidable from the packet.",
+  "Cross references to other pages (30a, 31a, 50b, Bava Metzia 118a) were not opened."
+ ]
+}

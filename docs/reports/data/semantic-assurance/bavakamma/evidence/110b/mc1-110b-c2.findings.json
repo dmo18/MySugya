@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-110b-c2",
+ "daf": "110b",
+ "pageReading": "Lines 1-6: end of Rava's question begun on 110a (watch of Yedayah). The Gemara: given to Yedayah in Yedayah's watch there is enough, so the case is giving to Yedayah during Yehoyariv's watch; either nothing, or since unfit for Yehoyariv from the start it stands for Yedayah; teiku (line 6). Lines 6-14: Rava asks whether priests divide one robbery of a convert against another: called asham, or money; he resolves it from asham; Rav Acha son of Rava reports it as Rava's direct statement. Lines 14-21: Rava asks whether priests are heirs or recipients of gifts; difference: chametz over which Pesach passed. Lines 21-29: Rav Zeira: that case is not in doubt; the difference is ten animals and animal tithe (heirs liable, gift recipients exempt). Lines 29-40: baraita of 24 priestly gifts (10 Temple, 4 Jerusalem, 10 borders) calls gezel hager a gift; conclude recipients of gifts. Lines 40-47: Mishnah quote; Abaye: money atones for half, else it returns to heirs; objections from sin offering (received law: dies), guilt offering (grazes), yevamah before a man with boils; the answer begins and is cut off; line 48 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page (later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "קאי תיקו"
+   },
+   "problem": "Nothing on the page or in its Rashi cites the Rambam, and the question ends in teiku, so there is no view to rule by.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (continued from 110a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "קאי תיקו"
+   },
+   "problem": "Teiku is the Gemara's closing verdict on Rava's question, not something Rava says.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that the rule for offerings is derived from the verse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "מלכל בני אהרן תהיה איש כאחיו"
+   },
+   "problem": "The verse source for not dividing offerings is given only by Rashi; the Gemara on lines 8 to 11 cites no verse.",
+   "fix": "Rashi explains that the rule for offerings is derived from the verse \"for all the sons of Aaron shall it be, each one like his brother\"."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rava and Rav Zeira exchanged)",
+   "quote": "Rav Zeira asks whether priests are heirs or recipients of gifts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "בעי רבא"
+   },
+   "problem": "The dilemma of heirs or recipients of gifts is Rava's (line 14), and the reformulation with the ten animals is Rav Zeira's (line 21, רב זעירא בעי הכי). The topic exchanges the two names throughout.",
+   "fix": "Rava asks the opening question; Rav Zeira says the chametz case is not in question and gives the case of ten animals."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable for exempt)",
+   "quote": "Second side: a gift is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ותנן הלוקח והניתן לו במתנה פטור ממעשר בהמה"
+   },
+   "problem": "A recipient of a gift is exempt from animal tithe, not liable.",
+   "fix": "Second side: a gift is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "For the three offerings the Gemara answers that there is a received law.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     45
+    ],
+    "quote": "אשם נמי הלכתא גמירי לה"
+   },
+   "problem": "Only two offerings are discussed, a sin offering and a guilt offering; the third case is a yevamah.",
+   "fix": "For the two offerings the Gemara answers that there is a received law."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling the lines do not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אמר אביי ש\"מ כסף מכפר מחצה"
+   },
+   "problem": "The page states no halachic ruling here: Abaye's inference is tested and the last answer is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes meaning",
+   "quote": "this is not a question for us, for it is a gift",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "תהיה איש כאחיו נפקא לן בקדושין"
+   },
+   "problem": "The line says the rule is derived from \"shall it be, each one like his brother\" in Kiddushin and Menachot; the English belongs to line 8.",
+   "fix": "shall it be, each one like his brother\" we derive it, in Kiddushin (page 53a) and in Menachot, chapter \"Elu"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes meaning",
+   "quote": "shall it be, each one like his brother\" we derive it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "הוו הא לא מבעיא לן דהא מתנה"
+   },
+   "problem": "The line says this is not a question for us, for this gift; the English belongs to line 2.",
+   "fix": "are they, this is not a question for us, for this is the gift"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (individual for communal)",
+   "quote": "\"And individual",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "שלמי צבור"
+   },
+   "problem": "The offerings are communal peace offerings, not individual ones.",
+   "fix": "that he had definitely transgressed, so that he would bring a sin offering. \"And communal"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "it does go out to ordinary status to be sold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68,
+     68
+    ],
+    "quote": "אין יוצא לחולין לימכר"
+   },
+   "problem": "Rashi says that while unblemished it does not go out to ordinary status to be sold.",
+   "fix": "And as long as it is unblemished it does not go out to ordinary status to be sold."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "External page references inside Rashi and the Sefaria English (Menachot, Kiddushin, Bekhorot, Tosefta) were not looked up.",
+  "Printed page layout and Hebrew letters against a Vilna scan."
+ ]
+}

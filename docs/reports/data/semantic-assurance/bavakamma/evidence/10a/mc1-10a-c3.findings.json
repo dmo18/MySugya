@@ -1,0 +1,327 @@
+{
+ "reviewId": "mc1-10a-c3",
+ "daf": "10a",
+ "pageReading": "Lines 1-12: the baraita continued from 9b. Ox over fire: kofer, thirty for a slave, no benefit after its verdict, giving it to a deaf-mute, person of unsound mind or child. Fire over ox: mu'ad from the start. Pit over fire: made for damage from the start, and giving it to such a person. Fire over pit: it travels and is mu'ad for what is fit and not fit for it. Lines 13-23: the Gemara asks why vessels (ox liable, pit not) are not listed; it answers that this is Rabbi Yehudah, who obligates for vessels in a pit, and rejects that from the end of the baraita (not fit = vessels). Lines 23-27: rather it is the Rabbis, who taught and left out, and hidden things were also left out; or it is Rabbi Yehudah and not fit means a licked plowed field and singed stones. Lines 27-34: Rav Ashi asks about a disqualified offering: for the Rabbis it is one more omission, for Rabbi Yehudah what else was omitted? Trampling a plowed field is suggested and rejected, as it is covered by goes about and does damage. Lines 34-43: the Mishnah's partial damage; baraita of a pit of nine completed to ten, the last is liable; not like Rabbi, who divides death (last) from damage (both); Rav Pappa: it is about death and all agree; a second version. Lines 43-48: Rabbi Zeira brings an ox given to five, one careless; rejected, since he did either all or nothing. Lines 48-50: Rav Sheshet brings one who adds a bundle; what is the case? Cut off, with the catchword on line 50.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "ר' יהודה היא דמחייב על נזקי כלים בבור"
+   },
+   "problem": "The view that one pays for vessels damaged in a pit is Rabbi Yehudah's, not Rav Ashi's. The two names are exchanged through the whole topic.",
+   "fix": "Rabbi Yehudah in every one of these places"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehudah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "מתקיף לה רב אשי ליתני"
+   },
+   "problem": "The objection from the disqualified offering is raised by Rav Ashi, not by Rabbi Yehudah.",
+   "fix": "Rav Ashi as the one who objects"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "six people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "לחמשה בני אדם"
+   },
+   "problem": "The ox was given to five people, not six. The hint, label and picture item of the same topic say five.",
+   "fix": "five people"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the six guards",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "לחמשה בני אדם"
+   },
+   "problem": "The same wrong number: there are five guards, not six.",
+   "fix": "the five guards"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "מתקיף לה רבי זירא"
+   },
+   "problem": "This step is Rabbi Zeira's objection, named in the Hebrew and in the topic's own text.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "It accepts him only as an example of doing part of the damage.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אלא דבלאו איהו נמי מינטר מאי קעביד"
+   },
+   "problem": "The Gemara rejects the careless guard as an example of partial damage: he did either all of it or nothing. The sentence says it accepts him.",
+   "fix": "It rejects him only as an example of doing part of the damage."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "היכי דמי"
+   },
+   "problem": "No halacha is stated in these lines. The topic is analytical and is cut off at the foot of the amud, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מסרו לחרש שוטה וקטן חייב"
+   },
+   "problem": "The page is a baraita's comparison and says nothing of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 two parts of the screen contradict each other",
+   "quote": "The ox and the pit are stricter than fire in one point",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שהשור משלם כופר וחייב בשלשים של עבד נגמר דינו אסור בהנאה"
+   },
+   "problem": "The baraita lists four points in which the ox is stricter than fire and two for the pit. Only one of them (giving it to someone who cannot guard it) is common to both, and the sentence does not say so, so it reads as if each has only one stricter point.",
+   "fix": "The ox and the pit are each stricter than fire in some points, and fire is stricter than each of them in others, so none is simply the strictest.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "fire is stricter in some points and the ox and the pit in another",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "שתחילת עשייתו לנזק מסרו לחרש שוטה וקטן חייב"
+   },
+   "problem": "The ox and the pit are stricter in several points, not in one other point. Only the case of the deaf-mute, person of unsound mind and child is common to both.",
+   "fix": "fire is stricter in some points and the ox and the pit in others",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that nine tefachim are not enough to kill.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "דט' טפחים אין בהם כדי להמית"
+   },
+   "problem": "This statement is Rashi's. The Gemara lines do not say it, and the takeaway of the same topic credits Rashi.",
+   "fix": "Rashi explains that nine tefachim are not enough to kill."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "with fire one is not exempt for the burning of a person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אש לא חייב בה שריפת אדם"
+   },
+   "problem": "Rashi says that one is not liable for the burning of a person. The English says the opposite.",
+   "fix": "with fire one is not liable for the burning of a person"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "And what is fit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ובין שאין ראוי"
+   },
+   "problem": "The opening words are \"and what is not fit\". The negative was dropped, so the comment is attached to the wrong category.",
+   "fix": "\"And what is not fit\" -"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong English for the line, P7",
+   "quote": "and nothing is left out here, for with vessels in a pit and hidden things",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דהוה ליה למתני חומר בשור"
+   },
+   "problem": "This is the English of entry 36. Rashi here says that hidden things were left out, for it could have taught that the ox is stricter.",
+   "fix": "hidden things\" - for it could have taught that the ox"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong English for the line, P7",
+   "quote": "for it could have taught that the ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ואין כאן שיור דהא כלים בבור וטמון"
+   },
+   "problem": "This is the English of entry 13. Rashi here says that according to Rabbi Yehudah nothing is left out.",
+   "fix": "and nothing is left out here, for with vessels in a pit and hidden things"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 196,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page, and Rashi's cross references to other folios, which are not in the packet."
+ ]
+}

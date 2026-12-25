@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-107a-c2",
+ "daf": "107a",
+ "pageReading": "Lines 1-2: the end of Rabbi Chiya bar Yosef's statement from 106b: the portions are mixed here, and 'ki hu zeh' is written about a loan. Line 2: the Gemara asks what is different about a loan. Lines 3-10: it answers with Rabbah: the oath of a partial admission exists because one is not brazen before his creditor; he wants to deny all but dares not, and wants to admit all but puts the creditor off until he has money, so the Torah imposed an oath so that he admit everything. Lines 10-11: the Gemara says this applies to a loan, but with a deposit one is brazen. Line 11: Rami bar Chama teaches that four bailees, continued on 107b. Line 12: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiya bar Yosef (continued from 106b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ומאי שנא מלוה כדרבה דאמר רבה"
+   },
+   "problem": "The answer 'as Rabbah said' is the Gemara's reply to its own question, not part of Rabbi Chiya bar Yosef's statement.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "why do we uproot the Mishnah from its place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דעקרינן לקרא מדוכתיה"
+   },
+   "problem": "Rashi speaks of uprooting the verse (kra), not a Mishnah.",
+   "fix": "why do we uproot the verse from its place and apply it to a loan?"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "all of it, the Merciful One placed an oath on him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דאמר רבה. אין אדם מעיז פניו"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 13.",
+   "fix": "as Rabbah said\" - a person does not act brazenly"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "as Rabbah said\" - a person does not act brazenly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בכוליה רמיא רחמנא שבועה עליה"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 5.",
+   "fix": "all of it, the Merciful One placed an oath on him."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "he is liable from an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "דכפר הכל פטור משבועה"
+   },
+   "problem": "Rashi says he is exempt from an oath, the reverse of liable.",
+   "fix": "he denied everything, he is exempt from an oath, for if it were not"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "one who denied everything is liable from an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "דכפר הכל פטור משבועה"
+   },
+   "problem": "Rashi says one who denies everything is exempt from an oath.",
+   "fix": "therefore one who denied everything is exempt from an oath"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he would have been able to deny",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "לא הוה מצי למכפר"
+   },
+   "problem": "The negative is dropped: Rashi says he would not have been able to deny it.",
+   "fix": "that the truth is with him, he would not have been able to deny"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "למימר הכי אבל גבי פקדון מעיז ומעיז"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "למימר הכי אבל גבי פקדון מעיז ומעיז"
+   },
+   "problem": "The page states no rule about doubts being treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "למימר הכי אבל גבי פקדון מעיז ומעיז"
+   },
+   "problem": "The page states no halachic ruling; the topic is analytical, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbah says three things about the same person that sound opposite",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ובכולי בעי דלודי ליה"
+   },
+   "problem": "Only two opposite wishes exist and are listed: to deny all of it (lines 5 to 6) and to admit all of it (line 7).",
+   "fix": "Rabbah says two things about the same person that sound opposite"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The borrower's three wishes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "ובכולי בעי דלודי ליה"
+   },
+   "problem": "There are two wishes, and the item itself lists two.",
+   "fix": "The borrower's two wishes: to deny the whole debt, and to admit the whole debt"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 14,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "The verse number Exodus 22:24 and the verse context were checked from memory, not from a source in the packet."
+ ]
+}

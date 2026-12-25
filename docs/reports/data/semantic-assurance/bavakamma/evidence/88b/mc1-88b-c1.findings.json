@@ -1,0 +1,240 @@
+{
+ "reviewId": "mc1-88b-c1",
+ "daf": "88b",
+ "pageReading": "Lines 1-6: Rav Shmuel bar Abba goes before Rabbi Yirmeya bar Abba, who confirms him in the property. Rabbi Abba tells Rav Hoshaya, who tells Rav Yehuda, who answers in Shmuel's name: if a woman sold usufruct property in her husband's lifetime and died, the husband takes it from the buyers.\nLines 7-18: told of this, Rabbi Yirmeya bar Abba cites a mishna. One who writes his property to his son for after his death: neither can sell; the father's sale lasts until he dies; the buyer from the son has nothing until the father dies. He infers that on the father's death the buyer has it, even if the son died first, like Reish Lakish.\nLines 18-34: the dispute itself. The son sold and died in the father's lifetime: Rabbi Yochanan says the buyer did not acquire (ownership of the produce is like ownership of the property itself), Reish Lakish says he did (it is not like it). No decision in the Gemara here.\nLines 34-41: both Rabbi Yirmeya bar Abba and Rav Yehuda hold like Reish Lakish; Rabbi Yirmeya bar Abba proves from the mishna that ownership of the produce is not like ownership of the property itself.\nLines 41-47: Rav Yehuda replies in Shmuel's name that this is not similar to our mishna. Rav Yosef explains: the mishna speaks of a son, who is fit to inherit. Abaye rejects: a father inherits a son too, and each writer means to keep the property from other heirs.\nLines 47-49: the difference is the ordinance of Usha, reported by Rabbi Yosei bar Chanina. Rashi: because of enmity the Rabbis strengthened the husband's claim.\nLines 49-51: Rav Idi bar Avin brings a support about witnesses to a divorce and payment of the ketubah, cut off at the foot of the page; line 51 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מכר האב מכורים עד"
+   },
+   "problem": "Nothing in the mishna, the Gemara or Rashi on these lines speaks of accepted practice in later generations. The claim is added.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "This part ends with the three sources side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "אנא מתניתא ידענא"
+   },
+   "problem": "Only two sources stand against each other here, Shmuel's statement and the mishna, and the sentence itself then lists only two.",
+   "fix": "This part ends with the two sources side by side"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states that the property itself is the son's from that day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שהגוף קנוי לבן מהיום"
+   },
+   "problem": "This explanation is Rashi's. The Gemara on these lines only quotes the mishna and does not say it. The topic's own learningBlocker credits it to Rashi.",
+   "fix": "Rashi explains that the property itself is the son's from that day"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rabbi Yochanan disagrees that the buyer has it when the father dies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וכי מיית האב אית ליה ללוקח"
+   },
+   "problem": "For Rabbi Yochanan, when the son did not die first the buyer does have the property once the father dies. The text says he disagrees with that.",
+   "fix": "Rabbi Yochanan agrees that the buyer has it when the father dies"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: bottom line where the topic decides nothing",
+   "quote": "The halacha follows this conclusion: The Gemara traces the dispute to one question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אלמא קא סבר"
+   },
+   "problem": "These lines set out two views and give no ruling, and the topic's own resolution says the Gemara does not decide between them. The field presents an analysis of the dispute as a halachic conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "וקאמר ר' ירמיה בר אבא"
+   },
+   "problem": "The Sage who holds like Reish Lakish along with Rav Yehuda, and who draws the inference from the mishna, is Rabbi Yirmeya bar Abba. No Rav Yosef bar Abba is on the page.",
+   "fix": "Rabbi Yirmeya bar Abba"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר רב יוסף בשלמא אי תני איפכא"
+   },
+   "problem": "The explanation that the son is fit to inherit is Rav Yosef's, and it is Rav Yosef whom Abaye answers. The page summary names Rav Yosef correctly, so the screen also contradicts itself.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "Where the son did die in the father's lifetime",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "דלא מת הבן בחיי האב"
+   },
+   "problem": "The Hebrew says the son did not die in the father's lifetime. The negative is missing, and the next line (it came into the son's hand) makes no sense with it.",
+   "fix": "Where the son did not die in the father's lifetime"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "it is like ownership of the property itself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לאו כקנין הגוף דמי"
+   },
+   "problem": "The Hebrew says ownership of the produce is not like ownership of the property itself. The negative was dropped, and Rashi's following lines say it is not like it.",
+   "fix": "it is not like ownership of the property itself"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "and this one who wrote property to his father comes to put it out of reach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "לאחר מיתה בלאו הכי הוה ירית ליה"
+   },
+   "problem": "This Hebrew line says that for the time after death he would have inherited it even without this. The English shown belongs to Rashi line 35.",
+   "fix": "[the time] after death, even without this he would have inherited it."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "after death, even without this he would have inherited it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "והאי דכתב נכסי לאבוה לאברוחינהו"
+   },
+   "problem": "This Hebrew line says that the one who wrote property to his father comes to put it out of reach (of his sons, next line). The English shown belongs to Rashi line 27.",
+   "fix": "and this one who wrote property to his father comes to put it out of reach"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 488,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Whether the source Rav Idi bar Avin cites (line 50) is a baraita, as the shown English says, or a mishna: the packet does not show it.",
+  "Whether the closing explanation from the ordinance of Usha (line 47) is Abaye's, as the shown English says, or the Gemara's, as the write-up says: the Hebrew names no speaker there and Rashi does not address it.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

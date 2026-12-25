@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-107b-c2",
+ "daf": "107b",
+ "pageReading": "Lines 1-3: end of Rami bar Chama's teaching (begun on 107a) that four guardians require partial denial and partial admission: unpaid guardian, borrower, paid guardian, renter. Lines 3-9: Rava gives the source for each (explicit 'this is it'; 'giving'; the vav of 'and if he borrows'; renter as paid or unpaid). Lines 9-14: Rabbi Chiya bar Yosef: one claiming theft is not liable until he misappropriates, from Exodus 22:7. Lines 14-20: Rabbi Chiya bar Abba in Rabbi Yochanan's name: taught about an animal at its trough; Rabbi Zeira asks whether specifically or even. Lines 20-25: Rabbi Chiya bar Abba cites Rabbi Asi in Rabbi Yochanan's name (lost, then stolen, exempt) and infers acquisition by the first oath; Rabbi Zeira rejects: he had discharged his duty to the owner. Lines 25-29: Rabbi Avin, Rabbi Ile'a, Rabbi Yochanan give that reason. Lines 29-33: Rav Sheshet: once he misappropriated it he is exempt. Lines 33-41: Rav Nachman objects from three oaths, comparing with the oath about possession. Lines 41-45: Rav Sheshet compares with the oath about negligence. Lines 45-48: Rami bar Chama asks whether the money or the oath exempts from the fifth; the case (stolen, then lost) is cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "שוכר אי למ\"ד כשומר"
+   },
+   "problem": "Nothing on the page or in its Rashi speaks of doubt or of treating a doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 single word reverses the statement",
+   "quote": "before they become exempt to take an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "קודם שיתחייבו שבועה"
+   },
+   "problem": "Rashi says before they become obligated to take an oath, not exempt.",
+   "fix": "Rashi explains: before they become obligated to take an oath."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiya bar Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "א\"ל לא הואיל ויצא ידי בעלים"
+   },
+   "problem": "The reply 'No' is Rabbi Zeira's answer to Rabbi Chiya bar Abba's proof; Rabbi Chiya bar Yosef is not in the exchange.",
+   "fix": "Rabbi Zeira"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: two sages exchanged through the whole topic",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     34
+    ],
+    "quote": "אמר רב ששת הטוען טענת גנב בפקדון"
+   },
+   "problem": "Rav Sheshet states that he is exempt and reads the verse; Rav Nachman objects from the three oaths (comparing to the oath about possession); Rav Sheshet answers (comparing to the oath about negligence). The topic has the two names exchanged throughout, contradicting the summary, the related-topic note on s02 and the shown English.",
+   "fix": "Exchange Rav Nachman and Rav Sheshet in every field of this topic."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "How he reads the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הכי קאמר רחמנא ונקרב בעל"
+   },
+   "problem": "The words being read are a verse of the Torah (Exodus 22:7), not a Mishnah.",
+   "fix": "How he reads the verse"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "ונשבע וחזר וטען טענת אבד ונשבע"
+   },
+   "problem": "The case has two claims and two oaths, and Rami bar Chama's question has two sides. These fields say three claims, three oaths and three sides, and contradict their own answers.",
+   "fix": "Two claims (stolen, then lost), two oaths, two sides of the question."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an open question",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "או דלמא שבועה המחייבתו כפל"
+   },
+   "problem": "The page only raises a dilemma and breaks off; it states no ruling and no conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "is liable for double payment, because of the oath that it is not in his possession.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "צריכין כפירה במקצת והודאה במקצת"
+   },
+   "problem": "The English does not translate this line (it is the text of entry 61): the line says they require partial denial and admission before they become obligated to take an oath.",
+   "fix": "\"Require denial of part and admission of part\" - before they become obligated to take an oath; and if"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "before they become obligated to take an oath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "חייב כפל משום שבועה שאין ברשותו"
+   },
+   "problem": "The English is the text of entry 1; this line is about double payment for the oath that it is not in his possession and exemption when he was negligent.",
+   "fix": "is liable for double payment, because of the oath that it is not in his possession. \"When the matter is revealed that he was negligent with it\" - and it was stolen. \"Exempt from double payment\" - for he is not a thief over it. \"So too, an oath that he laid his hand"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 single word reverses the statement",
+   "quote": "does not make him exempt for double payment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ולא מחייבתו כפל"
+   },
+   "problem": "Rashi says the oath does not make him liable for double payment.",
+   "fix": "does not make him liable for double payment,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 single word reverses the statement",
+   "quote": "\"He is liable\" - for double payment.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "אינו חייב. כפל"
+   },
+   "problem": "The lemma is 'he is not liable'; the negation is dropped.",
+   "fix": "\"He is not liable\" - for double payment."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Bava Metzia 41a",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "(ב\"מ מא:) דקמה ליה ברשותיה"
+   },
+   "problem": "The colon after the daf number marks amud b, as elsewhere on this page (57b, 65b).",
+   "fix": "Bava Metzia 41b"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The content of Bava Kamma 65b, 106a, 57b and Bava Metzia 41 cited by Rashi and the English was not checked, only the citation form.",
+  "Letters of the Hebrew against a printed Vilna page."
+ ]
+}

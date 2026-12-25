@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-18a-c2",
+ "daf": "18a",
+ "pageReading": "Line 1 ends the hopping baraita from 17b: it is where pebbles were propelled, a dispute of Sumakhos and the Rabbis. Lines 2-17: baraita of chickens pecking a rope; bucket breaks, full damage; inference that we follow the origin; answered by the rope (lines 4-5), rope is unusual, dough; but the bucket broke; Sumakhos; the later clause with half damage (8-11); force of force and Rav Ashi's question (11-15); so the Rabbis, follow the origin; Rav Beivai bar Abaye: it kept moving from it (16-17). Lines 17-26: Rava asks whether half damage for pebbles is from the body or best property; hopping baraita with two views; rejected: dispute of Sumakhos and Rabbis. Lines 26-42: dog and loaf, full for loaf, half for stack, from its body; objection from Rabbi Elazar; unusual act and Rabbi Tarfon; rejected (34), Rabbi Elazar like Sumakhos and Rabbi Yehuda; Rav Samma to Ravina, cut off at mu'ad from the start; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Beivai bar Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אלא לאו רבנן היא"
+   },
+   "problem": "The suggestion that the baraita follows the Rabbis is the Gemara's own. Rav Beivai bar Abaye speaks only afterwards, on line 16, to answer it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "הידוס אינו מועד ויש אומרים"
+   },
+   "problem": "The baraita has only two opinions (not mu'ad, and some say mu'ad), and Rava's question has only two sides.",
+   "fix": "two opinions (and, in coreMove, the two sides of Rava's question)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "read in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "מאן דאמר אינו מועד"
+   },
+   "problem": "Only two readings of mu'ad are given (paying from the best property in the proof, full damage in the rejection), and the sentence itself lists two.",
+   "fix": "The word mu'ad is read in two ways here."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts the need for this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ולא היא מאי טעמא מוקמת לה"
+   },
+   "problem": "The Gemara says ולא היא and denies that the unusual-act and Rabbi Tarfon reading is needed, then gives another explanation.",
+   "fix": "The Gemara rejects the need for this:"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that on this reading we follow the breaking of the vessel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ולעולם בתר תבר מנא אזלינן וצרורות הן"
+   },
+   "problem": "The Gemara does not say this; it is Rashi's explanation.",
+   "fix": "Rashi explains that on this reading we follow the breaking of the vessel, and it is a case of pebbles."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that \"not mu'ad\" means that its law is like a tam",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "והיינו אינו מועד דדינו כתם לכל מילי"
+   },
+   "problem": "The explanation of not mu'ad and mu'ad given here is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that \"not mu'ad\" means ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דקאזיל מיניה מיניה"
+   },
+   "problem": "Nothing on the page says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דקאזיל מיניה מיניה"
+   },
+   "problem": "The topic is analytical and states no ruling; Rav Beivai's line is only a way of explaining the baraita.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that reverses the meaning",
+   "quote": "to eat that which is fit for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לאכול את שאין ראוי לה"
+   },
+   "problem": "Rashi says it is not the way of shen to eat what is not fit for the animal; the English drops the negative.",
+   "fix": "to eat that which is not fit for it, and half the damage"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not say what the Hebrew says",
+   "quote": "stays in its place; further on, in the chapter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "מבעיא ליה אי הואי האי כשאר חצי"
+   },
+   "problem": "The English shown belongs to line 64 (apparently exchanged); line 37 says he asks whether this is like other cases of half.",
+   "fix": "he asks whether this is like other [cases of] half"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not say what the Hebrew says",
+   "quote": "he asks whether this is like other [cases of] half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "במקומה עומדת לקמן בפרק שור שנגח ארבעה"
+   },
+   "problem": "The English shown belongs to line 37; this line says the side of tam stays in its place, further on in the chapter An ox that gored four (45b).",
+   "fix": "stays in its place; further on, in the chapter \"An ox that gored four\" (page 45b). And therefore, regarding"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that reverses the meaning",
+   "quote": "everyone disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "בצרורות כאורחייהו דכולי עלמא"
+   },
+   "problem": "Rashi says that with pebbles in their usual way everyone agrees he pays from the best property; the English says everyone disagrees.",
+   "fix": "for if it is pebbles in their usual way, everyone [agrees]"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 negative dropped from the printed line",
+   "quote": "Rava himself asks about it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "רבא גופיה לא קמיבעי ליה"
+   },
+   "problem": "The line says Rava himself does not ask; the sense is kept only because line 36 renders אלא as only.",
+   "fix": "pebbles? Rava himself does not ask it",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-018a-l14].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 added gloss beyond the page",
+   "doubt": true,
+   "quote": "apparently, Sumakhos does not distinguish between the two types of force",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-018a-l14",
+    "quote": "תִּפְשׁוֹט לֵיהּ דְּלָאו כְּכֹחוֹ"
+   },
+   "problem": "The segment only says Rav Ashi's question would be settled; the Gemara then concludes the baraita is the Rabbis', not that Sumakhos makes no distinction. Rav Ashi's question stays open.",
+   "fix": "Since Rav Ashi treats the question as open, the baraita is apparently not in accordance with Sumakhos."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Mishnah 21b, 24b and Bava Kamma 45b references were not looked up; only this packet was read."
+ ]
+}

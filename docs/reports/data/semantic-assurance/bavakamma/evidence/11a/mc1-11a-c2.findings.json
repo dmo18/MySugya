@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-11a-c2",
+ "daf": "11a",
+ "pageReading": "Lines 1-2 end of the baraita: the Sages' witnesses reading and Abba Shaul (bring the torn carcass to court). Lines 2-5 Gemara proposes they differ on who bears depreciation, rejects: all say the injured party, they differ on the labour of retrieving the carcass. Lines 5-7 baraita of Others: the pit owner raises the ox. Lines 8-13 Abaye asks Rava when the labour matters; Rava: same price in pit and at edge; proven from the beam saying. Lines 14-18 Shmuel: no appraisal for thief or robber, only damages, also borrower, Abba concedes; dilemma on meaning. Lines 19-23 axe case before Rav, Rav Kahana and Rav Asi object, Rav silent. Lines 23-27 Ulla in R. Elazar's name vs Rav Pappi; halakha: no appraisal for thief or robber, yes for borrower. Lines 27-32 Ulla/R. Elazar: afterbirth over two days counts from the first; Rava: concern from first, count from second. Lines 32-36 what is new; Mishnah already says so; answer begun and cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Others, in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "והתניא אחרים"
+   },
+   "problem": "The source of Others is a baraita (introduced by התניא), not a Mishnah.",
+   "fix": "Others, in a baraita"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "כשורא במתא בזוזא"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "לא צריכא דבבירא"
+   },
+   "problem": "The lines give Rava's explanation of when the rule is needed; they state no halachic ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla and Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "רב כהנא ורב אסי"
+   },
+   "problem": "The ones who objected to Rav, and whom the law follows, are Rav Kahana and Rav Asi, not Ulla and Rav Asi.",
+   "fix": "Rav Kahana and Rav Asi"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר עולא א\"ר אלעזר"
+   },
+   "problem": "The one who reports Rabbi Elazar's view that one values for a thief and a robber is Ulla, not Rav Kahana.",
+   "fix": "Ulla"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ביום ראשון ומקצתה ביום שני"
+   },
+   "problem": "The afterbirth came out over two days, and Rava separates two things (concern and counting), not three.",
+   "fix": "over two days; Rava separates two things"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla, in the name of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אי ממתני' הוה אמינא"
+   },
+   "problem": "The answer starting אי ממתני' is the unnamed Gemara explaining what is new, not Ulla speaking in Rabbi Elazar's name.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since she would become impure earlier",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "דקא מטהרת"
+   },
+   "problem": "The leniency is that she becomes pure earlier, not impure earlier.",
+   "fix": "since she would become pure earlier."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (dropped negation)",
+   "quote": "for a paid guard is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "דאין שומר שכר חייב"
+   },
+   "problem": "The Hebrew says a paid guard is not liable (for accidents); the English drops the not.",
+   "fix": "he should be liable, for a paid guard is not liable"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en",
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, helper English exchanged between two lines",
+   "quote": "if there were part of an afterbirth without a child",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "דאי יש מקצת שליא בלא ולד"
+   },
+   "problem": "The English of Rashi 10 and Rashi 58 is exchanged: line 10 shows the afterbirth sentence and line 58 shows 'when it is not his fault ... if it was torn'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "on day fifteen is impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "ביום ט\"ו טהורין"
+   },
+   "problem": "Rashi says the blood seen on day fifteen is pure; the English says impure.",
+   "fix": "that she sees on day fifteen is pure"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-011a-l02].en"
+   ],
+   "severity": "S3",
+   "doubt": true,
+   "rule": "added gloss beyond the Hebrew",
+   "quote": "because the Torah granted him ownership of it",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-011a-l02",
+    "quote": "דְּמַזִּיק הָוֵי"
+   },
+   "problem": "The Hebrew gives no reason. The gloss says the one liable for the damage was granted ownership of the carcass, while the verse and-the-dead-shall-be-his was read on 10b as giving it to the injured party.",
+   "fix": "Remove the reason clause."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Nidda and Hullin citations in the shown English beyond what the page shows",
+  "Vocalization and printed letters against a scan"
+ ]
+}

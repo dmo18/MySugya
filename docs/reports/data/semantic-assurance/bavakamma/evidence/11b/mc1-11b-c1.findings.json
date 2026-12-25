@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-11b-c1",
+ "daf": "11b",
+ "pageReading": "Lines 1-2: end of the answer begun on 11a. From the Mishnah alone one might say that part of an afterbirth can be without a child and that part is forbidden as a decree because of all of it; Ulla teaches otherwise. Lines 2-4: Ulla in the name of Rabbi Elazar, a firstborn who was torn within thirty days is not redeemed. Lines 4-6: Rami bar Chama taught the same from 'but', which limits 'you shall surely redeem'. Rashi: he was killed, and we do not say he would have lived and was no nefel. Lines 6-9: Ulla in the name of Rabbi Elazar, a large animal is acquired by pulling. Objection from a Mishnah: by handing over. Answer: he follows the Sages of a baraita (both by pulling); Rabbi Shimon says both by lifting. Lines 9-12: Ulla in the name of Rabbi Elazar, brothers who divided value what they wear, not what their children wear. Lines 12-14: Rav Pappa, sometimes not even their own, in the case of the oldest brother, so that his words are heard. Lines 14-20: Ulla in the name of Rabbi Elazar, a guard who gave to a guard is free, even paid to unpaid, since he gave it to a person with understanding. Lines 20-25: Rava, he is liable, even unpaid to paid, since the owner trusts the first with an oath and not the second. Lines 25-32: Ulla in the name of Rabbi Elazar, one collects from slaves. Rav Nachman: even from orphans? No, from him. From him, even his cloak! The case is a slave made an apotiki, like Rava: slave sold, the creditor collects; ox sold, he does not, since one has a voice and the other has none. Line 33: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: An Amora who seems to go against a Mishnah may be following another Tanna.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הוא דאמר כי האי תנא"
+   },
+   "problem": "The lines state no halacha here. The Gemara only says which Tanna Rabbi Elazar follows; a general principle drawn by the write-up is presented as a halachic ruling.",
+   "fix": "Leave empty, or: Ulla says in the name of Rabbi Elazar that a large animal is acquired by pulling it."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "עולא אמר ר' אלעזר האחין שחלקו"
+   },
+   "problem": "The transmission is reversed. Ulla reports the law in the name of Rabbi Elazar, as everywhere else on the page.",
+   "fix": "Ulla, in the name of Rabbi Elazar (in all three fields)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ulla, in the name of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר רב פפא פעמים אף מה"
+   },
+   "problem": "The statement that sometimes even the brothers' own clothes are not valued is Rav Pappa's, not Ulla's or Rabbi Elazar's. The topic's own whats says Rav Pappa.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views look at different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רבא אמר שומר שמסר לשומר חייב"
+   },
+   "problem": "Only two views stand here, Rabbi Elazar (free) and Rava (liable). The sentence itself names only two.",
+   "fix": "The two views look at different things"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "את מהימנת לי בשבועה האי לא מהימן לי בשבועה"
+   },
+   "problem": "Nothing on these lines speaks of a rule about doubts. Rava's reason is only whom the owner trusts with an oath.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the first guard is free in the cases in which he would have been free had it stayed with him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הראשון בכל אותן דינים שהיה פטור אם היתה אצלו"
+   },
+   "problem": "This limit is Rashi's explanation. The Gemara says only that he is free.",
+   "fix": "Rashi explains that the first guard is free in the cases in which he would have been free had it stayed with him."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "A guard who gave to another guard is exempt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רבא אמר שומר שמסר לשומר חייב"
+   },
+   "problem": "Rava says the opposite: he is liable. The step's own label says so.",
+   "fix": "A guard who gave to another guard is liable."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "since a paid guard is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שהרי שומר שכר חייב בגניבה ואבידה"
+   },
+   "problem": "Rashi says a paid guard is liable for theft and loss. That is why his guarding is better.",
+   "fix": "than an unpaid guard, since a paid guard is liable"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "for until now it was good for the brothers that he should dress",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "דלא אמרינן אי לא איקטיל הוה חי"
+   },
+   "problem": "This English belongs to Rashi line 28 about the oldest brother. Line 15 is about the firstborn who was killed.",
+   "fix": "that we do not say: if he had not been killed he would have lived,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that we do not say: if he had not been killed he would have lived,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דעד השתא ניחא להו לאחין דליכסי"
+   },
+   "problem": "This English belongs to Rashi line 15 about the firstborn. Line 28 is about the oldest brother's clothes.",
+   "fix": "for until now it was good for the brothers that he should dress"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and he was a child unable to live",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ולא נפל הוה וליפרקיה"
+   },
+   "problem": "The Hebrew has a negative: he was NOT a nefel. This is the reason one might have thought to redeem him. The English drops the not and makes the sentence senseless.",
+   "fix": "and he was not a child unable to live, so let him be redeemed"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, person of the verb",
+   "quote": "let her not be concerned about part of it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לא ניחוש למקצת לטמא טהרות"
+   },
+   "problem": "The verb is first person plural: we need not be concerned. The woman is not its subject. The sense of the comment is hardly changed.",
+   "fix": "let us not be concerned about part of it, to make impure the pure things",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 127,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The related topic on 9a (sugyot[2].relatedSugyot[0]): its page is not in the packet.",
+  "The Kiddushin references in the shown English and in Rashi: that tractate is not in the packet."
+ ]
+}

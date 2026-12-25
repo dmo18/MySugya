@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-107b-c3",
+ "daf": "107b",
+ "pageReading": "Lines 1-3 finish Rami bar Chama's teaching from 107a: four guardians (unpaid, borrower, paid, renter) require partial denial and partial admission. Lines 3-9: Rava gives the sources: ki hu zeh for the unpaid, giving/giving for the paid, the vav of vekhi yishal for the borrower, and the renter follows the paid or the unpaid guardian according to two views. Lines 9-14: Rabbi Chiya bar Yosef: a false claimant of theft is liable (Rashi: for double payment) only if he misappropriated it, inferred from the verse. Lines 14-16: Rabbi Chiya bar Abba reports Rabbi Yochanan: taught of an animal at its trough. Lines 16-20: Rabbi Zeira asks him, specifically or even. Lines 20-24: Rabbi Chiya bar Abba offers Rabbi Asi in the name of Rabbi Yochanan: swore lost, then stolen, witnesses came, exempt; is it not because he acquired it with the first oath? Lines 24-25: Rabbi Zeira: no, since he had discharged his duty to the owner. Lines 25-29: Rabbi Avin, Rabbi Ile'a, Rabbi Yochanan state that reason. Lines 29-33: Rav Sheshet: once he misappropriated it he is exempt, from the same verse. Lines 33-41: Rav Nachman objects from three oaths, likening the second to the third (liable). Lines 41-45: Rav Sheshet likens it to the first (exempt from double payment). Lines 45-48: Rami bar Chama asks whether the money or the oath that brings double payment exempts from the fifth; the case (stolen and swore, then lost and swore) is cut off, and line 48 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three cases look alike ... Yet the exemption after three oaths ... The ruling about the three oaths ... What are the three ways in which",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     24
+    ],
+    "quote": "הטוען טענת אבד ונשבע וחזר וטען טענת גנב ונשבע"
+   },
+   "problem": "The guardian swears twice (lost, then stolen), there are two cases compared, and Rabbi Zeira's question has two sides (specifically, or even). The topic says three each time, and contradicts its own 'in both', 'swore twice' and the two part quiz answer.",
+   "fix": "The two cases look alike ... the exemption after two oaths ... The ruling about the two oaths ... What are the two ways in which"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "אמר רב ששת הטוען טענת גנב בפקדון"
+   },
+   "problem": "The statement that he is exempt once he misappropriated it is Rav Sheshet's. Rav Nachman is the one who objects to it.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "How he reads the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "הכי קאמר רחמנא ונקרב בעל הבית אל האלהים"
+   },
+   "problem": "Rav Sheshet is reading a Torah verse, introduced by 'the Merciful One says', not a Mishnah.",
+   "fix": "How he reads the verse"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     45
+    ],
+    "quote": "אמר ליה לא שבועה שלא שלחתי בה יד דומיא דשלא פשעתי בה"
+   },
+   "problem": "Nothing on the page speaks of later practice. The passage ends with Rav Sheshet's reply.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "היכי דמי כגון שטען טענת גנב ונשבע"
+   },
+   "problem": "The page has no rule about doubts. The lines only begin to describe a case for Rami bar Chama's question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the money that makes him exempt for double payment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "ממון המחייבו כפל פוטרו מן החומש"
+   },
+   "problem": "The Hebrew says the money that makes him liable for double payment.",
+   "fix": "the money that makes him liable for double payment"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rami bar Chama asks whether the money or the oath",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "בעי רמי בר חמא ממון המחייבו כפל"
+   },
+   "problem": "This is an open question that is cut off at the foot of the amud. No ruling is stated, and the topic's own resolution calls the question open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "lay my hand on it\" - when he is found to be a liar, then too he",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "אשר ירשיעון אלהים וגו': בששלח"
+   },
+   "problem": "The English belongs to Rashi 60. This line quotes the verse 'whom the judges convict' and begins the words about one who laid his hand on it.",
+   "fix": "\"whom the judges convict\", etc., is dealing with one who laid"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "\"whom the judges convict\", etc., is dealing with one who laid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     60
+    ],
+    "quote": "שלחתי בה יד. כי משתכח שקרן נמי"
+   },
+   "problem": "The English belongs to Rashi 10. This line finishes the lemma about the oath and says that when he is found to be a liar, then too he is liable.",
+   "fix": "lay my hand on it\" - when he is found to be a liar, then too he"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed term",
+   "quote": "\"But if he laid his hand, he is obligated\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "הא שלח יד פטור"
+   },
+   "problem": "Rashi's word is exempt: he is exempt from this whole law. The English says the opposite.",
+   "fix": "he is found to be wicked. \"But if he laid his hand, he is exempt\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 missing negative",
+   "quote": "because of the oath that it is in his possession",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "משום שבועה שאין ברשותו"
+   },
+   "problem": "The oath is that the deposit is NOT in his possession. The English drops the negative and reverses the content of the oath.",
+   "fix": "because of the oath that it is not in his possession"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 460,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi's references to other pages (57b, 65b, 106a, Bava Metzia 41b) and the shown English's mention of a baraita on 65b: those pages are not in the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "reviewId": "mc1-93b-c2",
+ "daf": "93b",
+ "pageReading": "93b. Lines 1-8 Mishna: robber of wood made into vessels or wool into garments pays as at the robbery; pregnant cow or laden ewe robbed: pays value of one about to give birth or be shorn; became pregnant or laden with him: as at robbery; all robbers pay as at robbery. Lines 8-12 Gemara: inference that planing and washing are not enough, against a baraita. Lines 12-20 Abaye: Mishna teaches rabbinic (reversible: boards, spun wool) change and all the more so Torah change; baraita teaches only Torah change. Lines 21-24 Rav Ashi: Mishna too teaches Torah change (pestles, felt). Lines 24-32: is washing a change? mishna on first fleece; Abaye: Rabbi Shimon vs Rabbis; Rava: both Rabbi Shimon, pulled apart vs combed; Rabbi Chiyya bar Avin: whitened vs bleached. Lines 33-44: Rabbi Shimon and dye; Abaye: two accounts; Rava: soap-removable dye differs, kala ilan in the mishna. Lines 44-51: Abaye lists five tannaim: a changed thing stays in place; Rabbi Shimon ben Yehuda as said; Beit Shammai from the harlot's fee wheat, olives, grapes; two baraitot; Rav Yosef: Guryon taught (cut off). Line 52 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (the two sages are exchanged through the topic)",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר אביי תנא דידן קתני"
+   },
+   "problem": "Abaye and Rav Ashi are exchanged. Abaye (line 12) gives the rabbinic-change answer with planed boards, spun wool and the baraita teaching only Torah-law change; Rav Ashi (line 21) says the Mishna also teaches a Torah-law change (pestles, felt).",
+   "fix": "Swap the two names in every listed field: the first answer (lines 12 to 20) is Abaye, the second (lines 21 to 24) is Rav Ashi."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "תנא דידן נמי שינוי דאורייתא קתני"
+   },
+   "problem": "The page states no halachic ruling; these are two explanations of the Mishna, and the write-up derives a bottom line itself.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In the other three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבא אמר"
+   },
+   "problem": "Three answers are given in all (Abaye, Rava, Rabbi Chiyya bar Avin), so besides Abaye there are two, not three.",
+   "fix": "In the other two answers, it depends on what was done to the wool."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הא דנפציה נפוצי הא דסרקיה סרוקי"
+   },
+   "problem": "Rava distinguishes two treatments (pulled apart, combed), and Rabbi Chiyya bar Avin two (whitened, bleached). Neither gives three, and Rava does not speak of three.",
+   "fix": "Rava and Rabbi Chiyya bar Avin say that the two sources speak of two different ways of treating the wool."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "הא והא רבי שמעון ולא קשיא"
+   },
+   "problem": "The contradiction is between two sources (the baraita on the robber and the mishna on the priest's wool), answered as \"this and that\"; there are not three sources or three opinions.",
+   "fix": "the two sources; Abaye gives them to two different opinions, Rabbi Shimon and the Rabbis."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable for exempt)",
+   "quote": "before he dyed it he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "עד שצבעו פטור ואוקימנא"
+   },
+   "problem": "The mishna says he is exempt, not liable.",
+   "fix": "before he dyed it he is exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states: but washing does not go back to how it was.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "אבל ליבון לא"
+   },
+   "problem": "The Gemara says nothing here about washing not reverting; that is Rashi's comment on tzafon.",
+   "fix": "Rashi explains: but washing does not go back to how it was."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Two baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "יהודה הא דאמרן"
+   },
+   "problem": "The words \"the view of Rabbi Shimon ben Yehuda is what we have said\" are the Gemara's own (continuing Abaye's list), not two baraitot.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "ותניא אידך מותר"
+   },
+   "problem": "Nothing on the page speaks of doubt or a rule of stringency; the two baraitot are brought to find Beit Shammai's view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "a change that does go back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דשינוי שאין חוזר הוא"
+   },
+   "problem": "Rashi says it is a change that does not go back.",
+   "fix": "that he washed [that he acquires], that being a change that does not go back, but"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for obligated)",
+   "quote": "to become exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "להתחייב דקננהו בשינוי"
+   },
+   "problem": "להתחייב means to become obligated.",
+   "fix": "and a half to become obligated, because he acquired them by the change."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "a second and so too a third, they do not combine to a maneh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לראשית הגז לכהן עד שצבעו"
+   },
+   "problem": "This English belongs to Rashi 52; line 42 reads \"as the first of the fleece to the priest, until he dyed it\".",
+   "fix": "as the first of the fleece, to the priest, until he dyed it."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "as the first of the fleece, to the priest, until he dyed it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "שניה וכן שלישית אין מצטרפות למנה"
+   },
+   "problem": "This English belongs to Rashi 42; line 52 speaks of the second and third not combining to a maneh.",
+   "fix": "a second and so too a third, they do not combine to a maneh"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "and Rava answers that dye can be removed with soap",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "אמר אביי לא קשיא"
+   },
+   "problem": "The summary gives only Rava's answer to the Rabbi Shimon question and leaves out Abaye's.",
+   "fix": "Abaye answers that there are two accounts of Rabbi Shimon, and Rava that dye can be removed with soap."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Rashi old French glosses (charpir, feltre) checked only for plausibility",
+  "Outside sources for the Sefaria English were not consulted"
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-96a-c1",
+ "daf": "96a",
+ "pageReading": "Lines 1-2: the end of Rav Ashi's reply begun on 95b: one case is a debt as large as land and gain, the other a debt as large as the land only. Lines 2-8: Ravina: fine for the view that a purchaser with money cannot remove the creditor, but on the view that he can, let him ask for a griva of land worth his gain. Lines 8-11: Rav Ashi: the land was made an apoteikei, no repayment except from this (Rashi: so even with money he could not remove him). Lines 11-13: Rava: a robber who improved and sold or bequeathed passed on the gain. Lines 13-14: Rava asks about a purchaser who improved, and resolves it: the first sold the second every right that would come to his hand (Rashi: a share as the robber would take, following Rabbi Shimon). Lines 14-17: Rava asks about a non-Jew who improved; Rav Acha of Difti to Ravina: an ordinance for a non-Jew? Ravina: he sold it to a Jew; but one who comes by way of a non-Jew is like him. Lines 17-21: the case is Jew robber, non-Jew improver, Jew buyer; teiku. Lines 21-25: Rav Pappa: palm cut down, not acquired; palm to logs, not; logs to beams, acquired; large to small beams, not; boards, acquired. Lines 25-28: Rava: frond to leaves, acquired; leaves to broom, acquired (Rashi: each leaf split in two); broom to rope, not, since it can be undone. Lines 28-29: Rav Pappa asks about a split twin-leaf; proof brought from Rabbi Matun in the name of Rabbi Yehoshua ben Levi: if it was removed, unfit. Line 30: catchword; the discussion is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that then the purchaser could not remove the creditor even if he had money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ואי נמי הוו ליה זוזי ללוקח לא מצי מסלק ליה"
+   },
+   "problem": "The Gemara only quotes the debtor's words. That the purchaser could not remove the creditor even with money is Rashi's explanation, as the topic's own resolution and step 4 say.",
+   "fix": "Rashi explains that then the purchaser could not remove the creditor even if he had money."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "לא יהא לך פרעון אלא מזה"
+   },
+   "problem": "Nothing on the page (Gemara or Rashi) mentions the Rambam or a ruling for either view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "לא עבדו ליה רבנן תקנתא תיקו"
+   },
+   "problem": "Teiku is the Gemara's own closing of the question. No line gives it to Ravina, whose only words here are the answer on line 16.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rabbi Matun ben Levi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "דאמר רבי מתון אמר רבי יהושע בן לוי"
+   },
+   "problem": "The names and the direction of the report are reversed. Rabbi Matun reports in the name of Rabbi Yehoshua ben Levi; there is no Rabbi Matun ben Levi.",
+   "fix": "Rabbi Matun in the name of Rabbi Yehoshua ben Levi (in display.whats: Rabbi Matun's statement in the name of Rabbi Yehoshua ben Levi)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "מעיקרא דיקלא מיקרי והשתא נמי דיקלא מיקרי"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "נחלקה התיומת מהו"
+   },
+   "problem": "The page states no halachic decision, and the topic's own resolution says the discussion is still open when the amud ends, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he splits each leaf in three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "וחולק כל הוצא לשנים"
+   },
+   "problem": "Rashi says each leaf is split in two, not three.",
+   "fix": "he splits each leaf in two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[2].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (number)",
+   "quote": "split in three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "נחלקה התיומת"
+   },
+   "problem": "The Gemara asks about a twin-leaf that was split and gives no number of parts. Nothing on the page has a split in three; the only number, in Rashi on the broom leaves, is two.",
+   "fix": "The middle, topmost palm leaf, split"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English says something the Hebrew line does not say",
+   "quote": "the palm tree itself, since there is no change of name",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "וכי היכי דגזלן אי אשבח הוה שקיל"
+   },
+   "problem": "The English belongs to Rashi line 10. This line says: and just as the robber, if he had improved it, would have taken.",
+   "fix": "and just as the robber, if he had improved it, would have taken"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English says something the Hebrew line does not say",
+   "quote": "He did acquire it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לא קני"
+   },
+   "problem": "The lemma is negative: he did not acquire it. The English says the opposite.",
+   "fix": "\"He did not acquire it\" - so as to pay money; rather, he gives him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English says something the Hebrew line does not say",
+   "quote": "and just as the robber, if he had improved it, would have taken",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "דיקלא גופיה דליכא שנוי השם"
+   },
+   "problem": "The English belongs to Rashi line 5. This line says: the palm tree itself, since there is no change of name.",
+   "fix": "the palm tree itself, since there is no change of name"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English says something the Hebrew line does not say",
+   "quote": "\"Sharshura\" - a rope. \"The twin-leaf\" - the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "למקנייה: גובי"
+   },
+   "problem": "The English belongs to Rashi line 16. This line ends the comment about change of name and explains logs with a foreign word.",
+   "fix": "by which to acquire it. \"Logs\" - in the foreign language, trinkiyesh."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English says something the Hebrew line does not say",
+   "quote": "by which to acquire it. \"Logs\" - in the foreign language, trinkiyesh.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "שרשרא. חבל: התיומת. כף"
+   },
+   "problem": "The English belongs to Rashi line 11. This line ends the comment on splitting the leaves, explains the rope, and opens the comment on the twin-leaf.",
+   "fix": "goes back [to what it was]. \"Sharshura\" - a rope. \"The twin-leaf\" - the"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 401,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Whether the foreign words in Rashi (lines 11 and 14) are transliterated as in the original language: the page does not show it."
+ ]
+}

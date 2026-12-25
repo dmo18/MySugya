@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-18a-c4",
+ "daf": "18a",
+ "pageReading": "L1: end of the 17b reply: the baraita on hopping is about propelled pebbles, and the two views are Sumakhos and the Rabbis (anonymous Gemara). L2-4: ta shma, chickens pecking at a bucket rope, rope broke and bucket broke, full damage: follow the origin? L4-5: apply it to the rope. L5-6: rope is unusual; soiled with dough; but it says the bucket broke; rather it is Sumakhos. L7-10: the later clause pays half for a second vessel, does Sumakhos hold half? L10-15: perhaps he distinguishes force from force of force, but then Rav Ashi's question would be settled. L15-16: rather the Rabbis, so follow the origin. L16-17: Rav Beivai bar Abaye: it kept moving from it. L17-21: Rava asks whether half damage for pebbles is from the body or the best property, with a reason for each. L21-25: baraita on hopping offered. L25-26: rejected, Sumakhos and Rabbis. L26-31: dog, loaf, stack; half is pebbles, taught from its body. L31-34: but for Rabbi Elazar full from body? Rather unusual act with the coal, like Rabbi Tarfon. L34-39: not so; he can hold like Sumakhos and Rabbi Yehuda, from its body is the tam side. L39-42: Rav Samma to Ravina: Rabbi Yehuda said it of a tam that became mu'ad; cut off, L42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Beivai bar Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "והא נשבר דלי קתני"
+   },
+   "problem": "The objection 'but it teaches the bucket broke' is the anonymous Gemara's. Rav Beivai bar Abaye speaks only on line 16.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[9].speaker",
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].argumentFlow[11].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (names exchanged)",
+   "quote": "But Rav Beivai bar Abaye asked: for Sumakhos, is the force of its force like its force or not like its force?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "אמר רב ביבי בר אביי דקאזיל מיניה"
+   },
+   "problem": "Rav Ashi and Rav Beivai bar Abaye are exchanged: line 13 says Rav Ashi asked about koach kocho, and line 16 says Rav Beivai bar Abaye gave the answer 'it kept moving from it'.",
+   "fix": "Rav Ashi asked the koach kocho question; Rav Beivai bar Abaye answers that the bucket kept moving from it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the bucket that rolled is its force",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     13
+    ],
+    "quote": "דלי שנתגלגל"
+   },
+   "problem": "The identification of the rolled bucket as its force and the other vessel as the force of its force is Rashi's; the Gemara does not say it.",
+   "fix": "Rashi explains that the bucket that rolled is its force..."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לא בפלוגתא דסומכוס"
+   },
+   "problem": "The amud leaves Rava's question unanswered and says nothing about any later accepted practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts the need for this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "נזק שלם משלם ולא היא"
+   },
+   "problem": "The Gemara says 'and it is not so': it rejects the need for the unusual-act and Rabbi Tarfon reading, the opposite of accepting it.",
+   "fix": "The Gemara rejects the need for this: ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "אימור דשמעת ליה לרבי"
+   },
+   "problem": "Rav Samma's statement is a challenge cut off at the foot of the amud; no ruling is stated and the matter is open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim; same screen contradiction",
+   "quote": "an ox that has not gored four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "צד תמות במקומה עומדת"
+   },
+   "problem": "The page gives no number, and the gloss conflicts with the previous topic on the same page, which defines tam as an ox that has not gored three times.",
+   "fix": "(an ox that has not gored three times), or drop the number",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "for with pebbles in their usual way everyone agrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "אלא סומכוס היא"
+   },
+   "problem": "The line reads 'Rather, it is Sumakhos: and really we follow the breaking of'; the English says something else entirely.",
+   "fix": "\"Rather, it is Sumakhos\" - and really we follow the breaking of"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "\"Rather, it is Sumakhos\" - and really we follow the breaking of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "דאי בצרורות כאורחייהו"
+   },
+   "problem": "The line reads 'for with pebbles in their usual way everyone agrees'; the English belongs to another line.",
+   "fix": "for with pebbles in their usual way everyone agrees"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "tam [an ox that has gored three times]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "דדינו כתם לכל מילי"
+   },
+   "problem": "A tam is an ox that has not gored three times; the gloss says the opposite (it describes a mu'ad).",
+   "fix": "tam [an ox that has not gored three times]"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he makes him exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "משום צרורות כי אורחייהו מחייב"
+   },
+   "problem": "מחייב means he makes him liable, not exempt.",
+   "fix": "he makes him liable"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S1/S2 speaker test, elaboration of a dilemma",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מגופו משלם או מעלייה משלם"
+   },
+   "problem": "The reasons for each side are the Gemara's elaboration of Rava's question (the shown English says 'The Gemara elaborates').",
+   "fix": "Gemara (explaining Rava)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Daf numbers cited in the shown English and Rashi (21b, 24b, 45b) were not checked against those pages",
+  "Rendered layout in the app"
+ ]
+}

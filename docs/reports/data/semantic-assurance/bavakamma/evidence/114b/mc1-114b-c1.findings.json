@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-114b-c1",
+ "daf": "114b",
+ "pageReading": "Line 1 ends the previous discussion: we hold like the robber of Rabbi Shimon. Lines 1-4: Rabbi says a thief is like a robber; like the Rabbis' robber (does not acquire) or Rabbi Shimon's (acquires)? Lines 4-10: proof from the customs collectors, deflected as an armed bandit following Rabbi Shimon, two kinds of robbers. Lines 11-17: proof from what a thief, robber and one who forces consecrate, deflected the same way. Lines 17-23: Rav Ashi to Rabbah, from what Rabbi taught his son: children return even a cow or donkey only for their father's honor, so Rabbi meant Rabbi Shimon's robber. Lines 23-28: why the Mishnah says 'and so' of bees: though only a Rabbinic acquisition, giving up hope is not assumed. Lines 28-41: woman and minor believed; Shmuel: owners were chasing and they spoke in passing. Rav Ashi: speaking in passing is valid only for testimony for a woman. Ravina objects from bees (Rabbinic). Rav Yehuda in Shmuel's name and Rabbi Chanina: the man who recalled immersion for terumah (Rabbinic terumah). Rav Dimi: the child and his captive mother (lenient with a captive). Lines 41-45: baraita of Rabbi Yishmael son of Rabbi Yochanan ben Beroka, three conditions of the court, on which Joshua gave the land. Lines 45-47: Mishnah on recognizing vessels and books held by a buyer. Lines 47-55: what the report of theft proves; Rav Yehuda in Rav's name rejected, Rav Kahana's fuller case, doubts about books, size and age answered by Rabbi Yochanan, Rabbi Yosei bar Chanina and Rav; Rav's tunnel exemption distinguished. Lines 55-56: Rava limits it to one who tends to sell his vessels; the other half is cut off, with the catchword on line 56.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds of robbers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "תרי גווני גזלן"
+   },
+   "problem": "The Gemara answers both times that these are two kinds of robbers, not three. The source notes on the same steps say two.",
+   "fix": "two kinds of robbers"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The first three proofs can be explained without Rabbi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ת\"ש דמתני רבי"
+   },
+   "problem": "Only two proofs (customs collectors, and what a thief consecrates) are deflected. The third is the decisive one, so the sentence is wrong and contradicts itself.",
+   "fix": "The first two proofs can be explained without Rabbi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ש\"מ רבי גזלן דר\"ש קאמר"
+   },
+   "problem": "Nothing on these lines speaks of a rule about doubts. The Gemara concludes only which robber Rabbi meant.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Speaking in passing is invalid only for testimony for a woman.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אין מסיח לפי תומו כשר אלא לעדות אשה בלבד"
+   },
+   "problem": "Rav Ashi says that it is valid only for testimony for a woman. The English says the reverse.",
+   "fix": "Speaking in passing is valid only for testimony for a woman."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Dimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "א\"ל רבינא לרב אשי"
+   },
+   "problem": "Ravina, not Rav Dimi, raises the swarm of bees against Rav Ashi.",
+   "fix": "Ravina, to Rav Ashi; and in whats: Ravina asks from the bees"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "והא כי אתא רב דימי אמר"
+   },
+   "problem": "The story of the captive mother was brought by Rav Dimi when he came, not by Ravina.",
+   "fix": "Gemara, citing Rav Dimi; and in the text: When Rav Dimi came, he said that Rav Chana of Kartigna"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: if his fellow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אם מת חמור חבירו הטעון פשתן בדרך"
+   },
+   "problem": "The case of the donkey that died on the road is Rashi's explanation. The Gemara lines do not state it.",
+   "fix": "Rashi explains: if his fellow's donkey, loaded with flax, died on the road"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Mishnah, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     45
+    ],
+    "quote": "תניא ר' ישמעאל בנו של רבי יוחנן בן ברוקה אומר"
+   },
+   "problem": "The sentence about Joshua closes the baraita of Rabbi Yishmael, son of Rabbi Yochanan ben Beroka. It is not a Mishnah quotation. The topic's own coreMove credits Rabbi Yishmael.",
+   "fix": "Rabbi Yishmael, son of Rabbi Yochanan ben Beroka (baraita)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "אמר רבא לא שנו אלא"
+   },
+   "problem": "No line states a halachic conclusion. The bottom line is the takeaway presented as a ruling, while the discussion is still being limited by Rava and is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "to touch creeping creatures and pure things",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "לטפח בשרצים ובטומאות"
+   },
+   "problem": "Rashi says impure things. That is why the child had to be immersed.",
+   "fix": "to touch creeping creatures and impure things. \"Kept apart"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "with flax, died on the road",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "היה ואיכא מ\"ד לא קידשה לעתיד"
+   },
+   "problem": "The English belongs to Rashi line 26. This line says that there is one who says the land was not made holy for the future.",
+   "fix": "and there is one who says that it [the sanctifying of the land] did not make it holy for the future"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "did not make it holy for the future",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "פשתן בדרך וחמורו של זה טעון עצים"
+   },
+   "problem": "The English belongs to Rashi line 18. This line is about the donkey loaded with flax and the other's donkey loaded with wood.",
+   "fix": "with flax, died on the road, and this one's donkey was loaded with wood."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed sense",
+   "quote": "for it is not only a doubt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דספיקא בעלמא היא"
+   },
+   "problem": "Rashi gives the reason for the leniency: it is only a doubt. The English says the opposite and contradicts the last step of the topic.",
+   "fix": "for it is only a doubt."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 690,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 38
+ },
+ "notChecked": [
+  "Quotations from other tractates and other amudim were not compared with their sources, because only the packet may be used.",
+  "The Hebrew letters were not compared with a printed page."
+ ]
+}

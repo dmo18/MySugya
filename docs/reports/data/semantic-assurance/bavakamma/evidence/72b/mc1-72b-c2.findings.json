@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-72b-c2",
+ "daf": "72b",
+ "pageReading": "Lines 1-2: end of Rav Chaviva's question from 72a (if de'oraita, after a little cut the rest is not the owner's). Lines 2-4: Rav Acha son of Rava: liable for that first bit. Lines 4-5: Rav Ashi rejects: all of 'and slaughters it' is required; difficulty. Lines 5-7: Rav Gamda in Rava's name: part of the simanim outside, finished inside. Lines 8-17: Mishnah: two witnesses to theft and slaughter/sale pay all; two and two others, first pay double, last three; only last, thief double and they three; one of last voids second testimony; one of first voids all, since without theft no slaughter or sale. Lines 18-19: Abaye retroactively, Rava from now on. Lines 20-22: Abaye's reason. Lines 22-24: Rava's reason, a novelty. Lines 24-26: another version: Rava holds like Abaye; his reason here is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "how Rabbi Yochanan would explain the baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "היכי מתרץ רבי יוחנן למתני'"
+   },
+   "problem": "Rashi asks how Rabbi Yochanan explains the Mishnah, not a baraita.",
+   "fix": "how Rabbi Yochanan would explain the Mishnah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chavivi of Mechoza (continued from 72a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "א\"ל רב"
+   },
+   "problem": "The proposal that he is liable for the first bit is said by Rav Acha son of Rava (lines 2 to 4), not by Rav Chavivi.",
+   "fix": "Rav Acha son of Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "before it became permitted for benefit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "קודם שנאסרה בהנאה"
+   },
+   "problem": "The Hebrew says before it became forbidden for benefit.",
+   "fix": "before it became forbidden for benefit."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If the same three testified to the theft and to the slaughter or sale",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "גנב על פי שנים"
+   },
+   "problem": "The Mishnah speaks of two witnesses (and two others), in two sets. Throughout the topic the text says three witnesses, three others, three pairs and three testimonies.",
+   "fix": "two witnesses, two others, two pairs, two testimonies (the payment of three stays)"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1; P7 wrong English for the line",
+   "quote": "for from the time he gave this testimony he is disqualified",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "והוא פטור והן פטורין"
+   },
+   "problem": "This line says 'all the testimony' and that he is exempt and they are exempt; the English shown is that of another line (entry 28).",
+   "fix": "is all the testimony\" - and he is exempt and they are exempt,"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1; P7 wrong English for the line",
+   "quote": "and he is exempt and they are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דמשעה שהעיד עדות זו נפסל"
+   },
+   "problem": "This line says that from the time he gave this testimony he is disqualified; the English shown is that of entry 15.",
+   "fix": "for from the time he gave this testimony he is disqualified. \"From now"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity; P7",
+   "quote": "for since he did steal, he did not slaughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "דכיון דלא גנב לא טבח"
+   },
+   "problem": "The Hebrew says since he did not steal, he did not slaughter.",
+   "fix": "and contradicted, for since he did not steal, he did not slaughter,"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains that he is obligated and they are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "והוא פטור והן פטורין"
+   },
+   "problem": "Rashi says that he (the alleged thief) is exempt and they are exempt.",
+   "fix": "Rashi explains that he is exempt and they are exempt."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "רבא אמר מכאן ולהבא"
+   },
+   "problem": "The position 'from now on' is Rava's, not Abaye's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "נמי כאביי סבירא ליה"
+   },
+   "problem": "Nothing on the page or in Rashi states how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אביי אמר למפרע"
+   },
+   "problem": "The amud decides nothing between Abaye and Rava (the takeaway is an open question), yet a bottom line announces a halachic conclusion and then states only a question.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker attribution",
+   "quote": "The other side of the exchange (not named)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "וליכא אלא קשיא"
+   },
+   "problem": "No new speaker formula stands between Rav Ashi's rejection and 'rather it is difficult', so the words most naturally close Rav Ashi's statement.",
+   "fix": "Rav Ashi",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-072b-l05].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker the Hebrew does not name",
+   "quote": "Rav Aḥa said to Rav Ashi:",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-072b-l05",
+    "quote": "אֶלָּא קַשְׁיָא! אֲמַר לֵיהּ"
+   },
+   "problem": "The English gives 'But it is difficult' to Rav Aha and the Rav Gamda report to Rav Ashi. The Hebrew has no speaker formula before 'it is difficult', so it reads more naturally as Rav Ashi's words, answered by the other party.",
+   "fix": "Rav Ashi: rather, it is difficult. Rav Aha said to Rav Ashi: This is what Rav Gamda said.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 30,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rambam's ruling (not on the page)",
+  "The attribution of 'rather it is difficult' cannot be settled from the page alone"
+ ]
+}

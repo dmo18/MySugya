@@ -1,0 +1,310 @@
+{
+ "module": "bavakamma",
+ "daf": "7b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-7b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[0].display.whats. The clean text there reads: \"The amud opens in the middle of the Master's question: then not even a little should be given to him. Rashi explains that his lands are worth two hundred zuz. The Master answers that it is about the t\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[1].argumentFlow[0].speaker. The clean text there reads: \"Rav Acha bar Yaakov\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (speaker-swap) at sugyot[2].argumentFlow[1].speaker. The clean text there reads: \"Rava\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[2].display.whats. The clean text there reads: \"The Gemara says that the difficulty is still there. Rashi explains: the contradiction between \"the best\" and \"he shall give back\", which includes bran. Rava says that whatever he gives, he must give f\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[3].display.whats. The clean text there reads: \"Rav Shmuel bar Abba of Akronya asks Rabbi Abba: when land is valued, is it by his own land or by the land of the whole world? For Rabbi Yishmael there is no question, since he values by the one who wa\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[3].argumentFlow[2].label. The clean text there reads: \"The two sides\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (beyond-page) at sugyot[3].learning.takeaway.text. The clean text there reads: \"Rabbi Abba says that \"the best\" is measured by the person's own land. The objection to him is still being brought at the foot of the amud.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-negation) at rashi[8].en. The clean text there reads: \"else too it is not worth two hundred now.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[28].en. The clean text there reads: \"to set it in this case, as we said, that in the end it will\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[41].en. The clean text there reads: \"for the poor until his lands become more expensive, so that he can\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-negation) at rashi[46].en. The clean text there reads: \"to the whole world, and he was not careless in any way:\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S1",
+    "reason": "Right: lines 54 and 55 together say ואי לא שקלת בינונית, and the added bracket turned the condition round. Corrected in the next version and read again by two readers."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Abaye is named on 7a and not on this amud, before והכא נמי גבי נזקין. The speaker is right; only the mark 'continued from 7a' was missing. Minor, added in the next version."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "שהלוקח ניר חורש אותן speaks of breaking up the ground, and 'left unplowed' was unclear. The price argument was right; minor, reworded in the next version."
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "מבי רב is the study hall, and Sefaria writes 'Rav's academy'. Nothing in the teaching depends on it, and the write-up has it right; minor."
+   }
+  },
+  "mc1-7b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[0].display.whats. The clean text there reads: \"The amud opens in the middle of the Master's question: then not even a little should be given to him. Rashi explains that his lands are worth two hundred zuz. The Master answers that it is about the t\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[0].argumentFlow[4].speaker. The clean text there reads: \"Abaye\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (beyond-page) at sugyot[0].learning.takeaway.text. The clean text there reads: \"Abaye says that today's low price goes with taking what the law gives. One who asks for something else takes it at the later, higher price.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rav Acha bar Yaakov objects to Abaye. If so, you have weakened those who were harmed when they take middle or poor land, though the Torah said that they are paid from the best. He says that if there i\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rav Acha bar Yaakov objects to Abaye. If so, you have weakened those who were harmed when they take middle or poor land, though the Torah said that they are paid from the best. He says that if there i\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[3].display.whats. The clean text there reads: \"Rav Shmuel bar Abba of Akronya asks Rabbi Abba: when land is valued, is it by his own land or by the land of the whole world? For Rabbi Yishmael there is no question, since he values by the one who wa\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[3].argumentFlow[2].label. The clean text there reads: \"The two sides\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (beyond-page) at sugyot[3].learning.ahaMoment. The clean text there reads: \"The baraita shows how the ranking moves: if he has only one kind of land, everyone collects from it.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[26].en. The clean text there reads: \"with it, he takes it at the later, expensive price, for it is\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[62].en. The clean text there reads: \"and since this poor land is worth as much as the best land of the one who was harmed, he gives him from poor land: \"To leave out that of the one who was harmed\" - that we do not go by the best of the \"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-negation) at rashi[46].en. The clean text there reads: \"to the whole world, and he was not careless in any way:\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-negation) at rashi[58].en. The clean text there reads: \"from this place to another place, are the best: \"For if it is not sold here\" - for so much: \"It is sold in another town\" - and this is why \"the best\" is written only about fields. And this is how\"."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S1",
+    "reason": "Right: lines 54 and 55 together say ואי לא שקלת בינונית, and the added bracket turned the condition round. Corrected in the next version and read again by two readers."
+   }
+  },
+  "mc1-7b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[0].argumentFlow[0].text. The clean text there reads: \"Then even a little they should not feed him. Rashi explains that his lands are worth two hundred zuz.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rav Acha bar Yaakov objects to Abaye. If so, you have weakened those who were harmed when they take middle or poor land, though the Torah said that they are paid from the best. He says that if there i\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].argumentFlow[0].speaker. The clean text there reads: \"Rav Acha bar Yaakov\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].argumentFlow[1].speaker. The clean text there reads: \"Rav Acha bar Yaakov\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[1].misconceptions[0].misconception. The clean text there reads: \"Rav Acha bar Yaakov agrees with Abaye that the rule applies to one who was harmed.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[1].argumentFlow[2].speaker. The clean text there reads: \"Rav Acha son of Rav Ika\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (layer-swap) at sugyot[1].learning.coreMove. The clean text there reads: \"Each objection shows why one claimant must not be weakened: the one who was harmed because of the verse, and the lender because the door would be locked in front of borrowers.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Gemara says that the difficulty is still there. Rashi explains: the contradiction between \"the best\" and \"he shall give back\", which includes bran. Rava says that whatever he gives, he must give f\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[3].display.whats. The clean text there reads: \"Rav Shmuel bar Abba of Akronya asks Rabbi Abba: when land is valued, is it by his own land or by the land of the whole world? For Rabbi Yishmael there is no question, since he values by the one who wa\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[15].en. The clean text there reads: \"from the lands of the one who did damage. And his law is from the best land,\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[41].en. The clean text there reads: \"for the poor until his lands become more expensive, so that he can\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-swap) at rashi[39].en. The clean text there reads: \"and vineyards and cannot find a buyer even\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-swap) at rashi[44].en. The clean text there reads: \"for more than half their value, let them feed him until\"."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-negation) at rashi[58].en. The clean text there reads: \"from this place to another place, are the best: \"For if it is not sold here\" - for so much: \"It is sold in another town\" - and this is why \"the best\" is written only about fields. And this is how\"."
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "מבי רב is the study hall, and Sefaria writes 'Rav's academy'. Nothing in the teaching depends on it, and the write-up has it right; minor."
+   }
+  },
+  "mc1-7b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rav Acha bar Yaakov objects to Abaye. If so, you have weakened those who were harmed when they take middle or poor land, though the Torah said that they are paid from the best. He says that if there i\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Rav Acha bar Yaakov objects to Abaye. If so, you have weakened those who were harmed when they take middle or poor land, though the Torah said that they are paid from the best. He says that if there i\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (beyond-page) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rashi explains the prices: a buyer in Nisan can plow in the summer and sow in the autumn. In Tishrei there is no time left to sow that year.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (speaker-swap) at sugyot[2].argumentFlow[3].speaker. The clean text there reads: \"Rav Pappa and Rav Huna son of Rav Yehoshua\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[3].argumentFlow[0].speaker. The clean text there reads: \"Rav Shmuel bar Abba of Akronya, to Rabbi Abba\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[3].display.whats. The clean text there reads: \"Rav Shmuel bar Abba of Akronya asks Rabbi Abba: when land is valued, is it by his own land or by the land of the whole world? For Rabbi Yishmael there is no question, since he values by the one who wa\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[3].argumentFlow[2].label. The clean text there reads: \"The two sides\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[3].quizSeeds[0].question. The clean text there reads: \"A person has the best land and middle land. From which does a creditor collect, in the baraita?\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-negation) at rashi[8].en. The clean text there reads: \"else too it is not worth two hundred now.\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-swap) at rashi[30].en. The clean text there reads: \"become expensive, why would the verse be needed? It is obvious that if\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-negation) at rashi[58].en. The clean text there reads: \"from this place to another place, are the best: \"For if it is not sold here\" - for so much: \"It is sold in another town\" - and this is why \"the best\" is written only about fields. And this is how\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "מבי רב is the study hall, and Sefaria writes 'Rav's academy'. Nothing in the teaching depends on it, and the write-up has it right; minor."
+   }
+  }
+ }
+}

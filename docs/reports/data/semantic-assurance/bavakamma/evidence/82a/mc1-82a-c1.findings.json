@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-82a-c1",
+ "daf": "82a",
+ "pageReading": "Lines 1-4: the question begun at the foot of 81b continues: Rabbi Avin in the name of Rabbi Yochanan says that for a tree leaning into another's field and for a tree near the boundary one brings and recites, since Joshua gave the land on that condition. Rashi: the baraita teaching ten and no more refutes this. Lines 4-6: who taught the ten? Rabbi Yehoshua ben Levi. Rashi: he is an amora, so it is not a baraita, and Rabbi Yochanan disagrees with him. Lines 6-9: Rav Geviha of Bei Katil teaches this openly through Rabbi Tanchum and Rabbi Berayes in the name of an elder. Lines 9-15: the ten ordinances of Ezra. Lines 16-17: Shabbat afternoon reading because of those who sit on corners. Lines 17-25: Monday and Thursday was already instituted; baraita: three days without water means without Torah, and prophets instituted Shabbat, Monday and Thursday so three days do not pass without Torah. Lines 25-27: at first one man with three verses or three men with three verses, for priests, Levites and Israelites; Ezra instituted three men and ten verses for the ten idlers. Lines 27-34: the Gemara's reasons for courts, laundry, garlic (verse, amoraic statement, baraita of five things, some say love and jealousy), early baking and the sinar. Lines 34-37: combing and immersion is Torah law, by a baraita on \"et his flesh\", which includes hair. Line 37: by Torah law one must look for a knot or dirt because of a barrier. Line 38 is the catchword, and what Ezra added is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four men",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "תלתא פסוקי אי נמי תלתא גברי"
+   },
+   "problem": "The Hebrew has three everywhere: three days in the wilderness (lines 19, 21, 25), three men and three verses at first (line 26), and three men with ten verses from Ezra (line 27). The topic says four throughout, against the Hebrew, the page summary, its own source notes and the shown English.",
+   "fix": "Change every \"four\" in this topic to \"three\": three days, three men, three verses."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Yochanan agrees with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ורבי יוחנן פליג עליה"
+   },
+   "problem": "Rashi says Rabbi Yochanan disagrees with Rabbi Yehoshua ben Levi, which is the whole point of the answer. The other fields of this topic say \"disagrees\".",
+   "fix": "and Rabbi Yochanan disagrees with him"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "אלא מאן תנא עשרה תנאין שהתנה יהושע"
+   },
+   "problem": "The lines only identify who taught the list of ten. No halacha is stated, and none follows on the page. The topic is analytical, so the bottom line must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "so the list is not a Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אמרינהו ולא מתניתא דרבי יהושע בן לוי אמורא הוה"
+   },
+   "problem": "The source under discussion is a baraita (Rashi: matnita), as the rest of the topic says. Nobody suggests that the list of ten is a Mishnah.",
+   "fix": "so the list is not a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that they are busy with trade in shops all week",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "יושבי חניות כל ימות החול עוסקין בסחורה"
+   },
+   "problem": "The Gemara says only \"because of those who sit on corners\" (lines 16 and 17). The shops, the trade and not reading on Monday and Thursday are Rashi's explanation.",
+   "fix": "Rashi explains that they are busy with trade in shops all week and do not read on Monday and Thursday."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "חוגרת בסינר משום צניעותא"
+   },
+   "problem": "Nothing on the page speaks about later generations or whether the practice was accepted. The lines give only the reasons for the ordinances.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "משכמת ואופה כדי שתהא פת מצויה לעניים"
+   },
+   "problem": "The Gemara is speaking here: it resumes the list and gives a reason, as in the steps before and after. The baraita about garlic ended with \"takes out jealousy\", and the topic's own misconception correction says \"The Gemara gives a different reason\".",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "on the day that she needs to bake, and she bakes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ומתניתא הויא תיובתא דקתני עשרה ותו לא"
+   },
+   "problem": "This English belongs to Rashi line 6. Line 1 says that the baraita is a refutation, since it teaches ten and no more.",
+   "fix": "\"But when he came\", etc. - And the baraita is a refutation, for it teaches ten and no more,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "And the baraita is a refutation, for it teaches ten and no more,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ביום שהיא צריכה לאפות ואופה"
+   },
+   "problem": "This English belongs to Rashi line 1. Line 6 says on which day the woman rises early.",
+   "fix": "on the day that she needs to bake, and she bakes"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "agrees with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "פליג עליה"
+   },
+   "problem": "The Hebrew says that Rabbi Yochanan disagrees with Rabbi Yehoshua ben Levi. The English says the opposite.",
+   "fix": "disagrees with him."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and they will be able,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "ולא יוכלו בני העיירות לעכב עליהם"
+   },
+   "problem": "The Hebrew says the people of the towns will not be able to stop the peddlers. The English drops the \"not\" and reverses the comment.",
+   "fix": "and they will not be able,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 409,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page: no scan in the packet.",
+  "Verse references in the shown English were checked from memory only, without opening a Bible text.",
+  "Whether the first named Sage on line 30 is Rav or Rabbi Yehuda in other witnesses: only the pointed text, the print abbreviation and Rashi were available."
+ ]
+}

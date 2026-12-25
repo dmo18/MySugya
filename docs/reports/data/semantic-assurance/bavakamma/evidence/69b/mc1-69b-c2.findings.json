@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-69b-c2",
+ "daf": "69b",
+ "pageReading": "69b. L1-4: the mishna on wine bought from Kutim (opened by 'as we learned' on 69a): the buyer declares 2 log terumah, 10 first tithe, 9 second tithe, redeems and drinks at once (Rabbi Meir); Rabbi Yehuda, Rabbi Yosei, Rabbi Shimon prohibit. L5-12: Gemara: the teaching was reversed because Rabbi Yehuda contradicted himself; now Rabbi Yochanan contradicts himself, since reading 'will be picked' implies bereirah, which he rejects (Rav Asi: brothers who divided are purchasers). So keep 'was picked'. L12-18: Rabbi Yochanan found another unattributed mishna (no double payment from one who steals from a thief); first thief excluded by the verse, owner because not in his possession. L18-21: why follow it and not the pious ones' mishna? A verse supports it (consecrating a house). L21-29: Abaye: without Rabbi Yochanan's statement, the pious ones accept Rabbi Dosa but not the reverse (thief vs poor). L29-40: Rava: would say the pious ones are Rabbi Meir; tithe is God's property yet placed in his possession for redemption, likewise fourth-year vineyard; gleanings are his own, so only when in his possession. L40-43: Ravina: would say the pious ones are Rabbi Dosa so the unattributed mishna does not trouble Rabbi Yochanan; page ends mid sentence.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that they do not accept bereirah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דלית להו ברירה"
+   },
+   "problem": "The Gemara on this amud does not say that the three Sages reject bereirah when it reports that they prohibit; that explanation is Rashi's (Rashi 6). The write-up's own step 2 says so.",
+   "fix": "Rashi explains that they do not accept bereirah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אלא לעולם כל הנלקט"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three unattributed mishnas.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "סתמא אחרינא אשכח"
+   },
+   "problem": "The page sets two unattributed mishnas against each other: the one of the pious ones and one other. The same field then describes only 'one' and 'the other'.",
+   "fix": "There are two unattributed mishnas."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "speaks of three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "זה לפי שאינו שלו וזה"
+   },
+   "problem": "The sentence 'this one ... and this one' speaks of two people, the first thief and the owner; the field itself names only two.",
+   "fix": "speaks of two people"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "צנועין אית להו דרבי דוסא ומה בגנב עבדו"
+   },
+   "problem": "Lines 25-28 are Abaye's explanation of his own statement begun on line 22. Ravina first speaks on line 40.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אמר רבינא אי"
+   },
+   "problem": "This statement is Ravina's, as the Hebrew, the title and the step's own source note say.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "הוה אמינא מאן תנא"
+   },
+   "problem": "The page states no halachic ruling. Rava's distinction is only what he would have said had Rabbi Yochanan not spoken.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "for they do accept bereirah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "אוסרין. דלית להו ברירה"
+   },
+   "problem": "Rashi says they do not accept bereirah; the English says the opposite.",
+   "fix": "for they do not accept bereirah"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "this is the reading here.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "של זה היה ראוי לזה והחליפו"
+   },
+   "problem": "The English does not translate this line; it is the English of Rashi 23.",
+   "fix": "of this one was fit for that one, and they traded, and so"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "of this one was fit for that one, and they traded, and so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "הכי גרסינן הכא"
+   },
+   "problem": "The English does not translate this line; it is the English of Rashi 12.",
+   "fix": "this is the reading here: \"Who is the Sage behind the pious ones?"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he would give a fifth, since no one adds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "הוא לא הוה יהיב חומש"
+   },
+   "problem": "The Hebrew says he would not give a fifth; the 'not' is missing.",
+   "fix": "he would not give a fifth, since no one adds"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "The '(62b)' location cited in the shown English of 69b-l12b could not be checked from the packet.",
+  "Rashi line breaks against a printed page were not checked."
+ ]
+}

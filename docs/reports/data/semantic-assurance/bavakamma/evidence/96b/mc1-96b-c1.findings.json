@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-96b-c1",
+ "daf": "96b",
+ "pageReading": "Lines 1-2: the suggestion that split is like removed is rejected, since a removed leaf is missing something. Lines 2-4: others report Rabbi Matun in the name of Rabbi Yehoshua ben Levi about a split leaf itself: like removed, unfit; learn from this. Lines 4-9 Rav Pappa: earth to brick not acquired, brick to earth acquired, since a new brick is a new face. Lines 9-13 Rav Pappa: silver to coins not acquired, coins to silver acquired. Lines 14-16: old coins made new not acquired, new made black acquired, since the blackness is known. Lines 16-21: the Mishnah's \"this is the principle\" adds Rabbi Ela's lamb that became a ram. Lines 21-28: a man robbed a pair of oxen, worked with them and returned them; Rav Nachman orders the gain estimated; Rava objects that the land gained too; Rav Nachman: I said half; Rava objects from the Mishnah; Rav Nachman: do not speak to me when I judge, and this is a long-time robber whom I want to penalize. Lines 28-33 Mishnah: aged animal and slaves, pays as at the robbery; Rabbi Meir differs about slaves; cracked coin, rotted produce, sour wine: pays; invalidated coin, impure terumah, chametz after Pesach, animal with a transgression, unfit for the altar or going to be stoned: here is what is yours. Lines 33-34 Rav Pappa: even weakened, limited to a weakening without recovery. Lines 35-38: Mar Kashisha tells Rav Ashi the lamb teaching in Rabbi Yochanan's name; Rav Ashi: it was said in Rabbi Ela's name. Lines 38-44: Rav rules like Rabbi Meir; a baraita has the opposite, and Rav taught the Mishnah in the opposite way; he was taught it so, or he reverses one in light of two. Lines 44-49: the baraita on the cow for a donkey and the maidservant; Rabbi Meir: the seller swears; the Sages: no oath about slaves or land. Lines 49-50: why not say the halakha follows the Rabbis? He spoke according to the way you reversed and taught it. Line 51: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "the Gemara accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "לא ניטלה שאני"
+   },
+   "problem": "The Gemara rejects the suggestion: no, removed is different, for something is missing. The text says it accepts it, against the Hebrew, its own next words and step 2.",
+   "fix": "the Gemara rejects it: when it was removed, something is missing"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "weighed differently in the three directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "זוזי ועבדינהו נסכא קני"
+   },
+   "problem": "Each pair has two directions (silver to coins, coins to silver), and the sentence that follows names exactly two. There are three pairs, not three directions.",
+   "fix": "The way back is weighed differently in the two directions."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "האי אינש גזלנא עתיקא הוא ובעינא דאיקנסיה"
+   },
+   "problem": "Nothing on the page speaks of later practice. Rav Nachman gives a reason about this one man only.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר מי קאמינא נשיימו כוליה פלגא קאמינא"
+   },
+   "problem": "These are the words of Rav Nachman, answering Rava's objection: did I say all of it? I said half. The page summary of the topic says so too.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי מאיר אומר בעבדים אומר לו הרי שלך לפניך"
+   },
+   "problem": "The view about slaves in the Mishnah is Rabbi Meir's, not Rav Ashi's.",
+   "fix": "Rabbi Meir (in whats: \"but Rabbi Meir says that with slaves he says\"; label \"Rabbi Meir about slaves\")"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר ליה מר קשישא בריה דרב חסדא לרב אשי"
+   },
+   "problem": "Mar Kashisha speaks to Rav Ashi, and it is Rav Ashi who answers that the names must not be exchanged and that it was said in Rabbi Ela's name. Rabbi Meir has no part in this exchange.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the crack is a noticeable change.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ונסדק. שינוי הניכר הוא"
+   },
+   "problem": "Only Rashi says that the crack is a noticeable change. The Gemara on this amud says nothing about it.",
+   "fix": "Rashi explains that the crack is a noticeable change."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "ורב שביק מתניתין ועביד כברייתא רב מתניתין נמי איפכא תני"
+   },
+   "problem": "The Gemara asks whether Rav would leave the Mishnah for a baraita, and the Gemara answers. The baraita is what is being discussed, not the speaker.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line's English",
+   "quote": "say: with slaves he says to him, \"Here is what is yours",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "חדשות דאין אדם מקפיד על רבועה"
+   },
+   "problem": "The English belongs to Rashi line 33. This line says: \"face\", for a person does not care about its being square.",
+   "fix": "face\", for a person does not care about its being square"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong line's English",
+   "quote": "for a person does not care about its being square",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אומרים בעבדים אומר לו הרי שלך"
+   },
+   "problem": "The English belongs to Rashi line 8. This line gives the Sages' words in the baraita: with slaves he says to him, here is what is yours.",
+   "fix": "say: with slaves he says to him, \"Here is what is yours"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "He does acquire",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לא קני. שסופן"
+   },
+   "problem": "The Hebrew says that he does not acquire, because in the end the coins go back to their old look. The English dropped the \"not\".",
+   "fix": "new\" - he whitened them. \"He does not acquire\" - for in the end they will"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, opposite of the Hebrew",
+   "quote": "he is not liable on account of \"here it is\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "ומשום הילך לא מפטר"
+   },
+   "problem": "The Hebrew says that he is not exempt (from the oath) on account of \"here it is\". The English says not liable, the reverse.",
+   "fix": "And he is not exempt on account of \"here it is\", since"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 666,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Tosefta reference in the English of segment l44 (Bava Metzia 8:23-24), because no outside source was open to me",
+  "The Hebrew letters against a printed Vilna page"
+ ]
+}

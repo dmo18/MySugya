@@ -1,0 +1,121 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "86a",
+ "candidateFingerprint": "435eaf4aa744e1af2290efa7124e3dd85a44088e0d057e9cc8603da21c14412a",
+ "layerFingerprints": {
+  "writeup": "9a3aa878f5eeac435910a85ee4dadebcb5ec8f29e0a156cd1eecbf4743680ff9",
+  "rashiEn": "70059ea7f2dd9fc105e3888cb0c963ec937e5e8069af86f8a0a144bd263d64f6",
+  "rashiLink": "3e8748de1f9b35887ad360401ad65de5d04dde6d6908b5edd34404a1c3bb25df",
+  "segmentEn": "30b67f241bdc00225a848102bac70a383ce4b5617ab7a5678cd38f54aacc34b4",
+  "layout": "543f62e447bfab9a54f6a6a746193d7d2c6c018a9a927e9cac441724d2414206",
+  "rashiHe": "024590c0fe3d9f5d33c43f8dd88b3b5e7a252582aa86cf833991da387a8c95fd"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-86a-c1",
+   "contextId": "a5f2207b6fbfbbc99",
+   "role": "confirmation",
+   "candidateFingerprint": "435eaf4aa744e1af2290efa7124e3dd85a44088e0d057e9cc8603da21c14412a",
+   "reviewerModel": "opus",
+   "agentId": "a5f2207b6fbfbbc99",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "6f241a2f3537cec2c55fa332597368ec3251c703f89e53ac1a9560151208f468",
+    "handback": "ef9f5e17d2bd7a2dd5a81787931bf28fdc914908b14dfb56bed3b1ea43d48dc8",
+    "key": "1e8203f149fc1e32da8eb9458b6bf0efc7ce9c7ecf7625a5b5368d6324fbeca9"
+   }
+  },
+  {
+   "reviewId": "mc1-86a-c2",
+   "contextId": "a10df2a61b231e072",
+   "role": "confirmation",
+   "candidateFingerprint": "435eaf4aa744e1af2290efa7124e3dd85a44088e0d057e9cc8603da21c14412a",
+   "reviewerModel": "sonnet",
+   "agentId": "a10df2a61b231e072",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F12"
+    ]
+   },
+   "evidence": {
+    "findings": "8d289449f51853574c2782893ba6f9fb99e5a5bd36bc557e5b0140c06e8e17e8",
+    "handback": "af1fd4a43ffca64b58f46867ab3833021687c7a13e013fcfc97d9ee8dcceff6f",
+    "key": "d9baa0e8883fa19d93580795ef7176e8db23c52dff61853a91c095caccbc4bd8"
+   }
+  },
+  {
+   "reviewId": "mc1-86a-l1",
+   "contextId": "ac30e503719d4f04c",
+   "role": "ledger",
+   "candidateFingerprint": "435eaf4aa744e1af2290efa7124e3dd85a44088e0d057e9cc8603da21c14412a",
+   "reviewerModel": "opus",
+   "agentId": "ac30e503719d4f04c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "ad5ef57de416005baf21180ad9a02cbaf817b45c41e86f6ac472ed0ab7d09976",
+    "handback": "46143d0fc4d6a817a64153e5a5cfaccc4e1dff8dbe68b420e2ff6215282a9363"
+   },
+   "ledgerEntries": 352,
+   "ledgerClaims": 545,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "26f977f865fd9be35c1ad08f8d68da12c389af79f88b2fa4b38968106758f23f",
+ "independentRulingsSha256": "1bc32f7b3c46b01b7278c0da8f5781c486677963101e8bc81746092a325c0357",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 0
+ },
+ "ownerFlaggedFindings": [
+  "mc1-86a-c1 F14",
+  "mc1-86a-c2 F12"
+ ],
+ "ownerLayerFlags": [
+  "mc1-86a-c1 F14 (Sefaria's English on l29 says baraita after דתנן): checked outside on 2026-12-24, the passage is in no Mishnah, so the wording stays. See docs/reports/sefaria-english-check-bavakamma-86a.md.",
+  "mc1-86a-c2 F12 (Sefaria's English on l29 says baraita after דתנן): checked outside on 2026-12-24, the passage is in no Mishnah, so the wording stays. See docs/reports/sefaria-english-check-bavakamma-86a.md."
+ ],
+ "limitations": [
+  "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
+  "Ids that point to topics on other amudim (relatedSugyot, requiresUnderstanding) were not checked against the final text of those topics.",
+  "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "The printed Hebrew was compared with scans of the Vilna page before measuring; no difference was found that needs a correction. One scan copy was used.",
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "One line where Sefaria says baraita after a Mishnah formula was checked outside after the reviews; the wording is right and stays (see the English report of this page)."
+ ]
+}

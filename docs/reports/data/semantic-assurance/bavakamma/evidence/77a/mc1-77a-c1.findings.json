@@ -1,0 +1,156 @@
+{
+ "reviewId": "mc1-77a-c1",
+ "daf": "77a",
+ "pageReading": "Lines 1-2: continuation of the baraita opened on 76b line 20 (דתניא רבי שמעון אומר): a heifer contracts food impurity, since it had a time of fitness. Rashi 1-3: the red heifer; fit to be eaten, once slaughtered, when the law of food came upon it. Line 3 (ואמר) and Rashi 4 are only the catchword of 77b. The page does not say what follows, does not dispute the statement and rules no halacha.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "Rabbi Shimon, in a Mishnah (continued from 76b)",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "דתניא רבי שמעון אומר"
+   },
+   "problem": "The statement is introduced on 76b line 20 with דתניא, so it is a baraita, not a Mishnah. The page's own background item also calls it a baraita, so the screen contradicts itself.",
+   "fix": "Rabbi Shimon, in a baraita (continued from 76b)"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הואיל והיתה לה שעת הכושר"
+   },
+   "problem": "The reason 'since it had a time when it was fit' is in the Gemara's own lines and belongs to Rabbi Shimon's baraita. It is not Rashi's statement.",
+   "fix": "Rabbi Shimon, in a baraita (continued from 76b)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon, in a baraita (continued from 76b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לאכול משנשחטה וירדה לה תורת אוכל"
+   },
+   "problem": "This step reports Rashi's explanation, which stands only in Rashi, and its own text says 'Rashi explains'. The baraita does not say what the heifer was fit for.",
+   "fix": "Rashi"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "הואיל והיתה לה שעת הכושר"
+   },
+   "problem": "Nothing in the Gemara or Rashi speaks of a doubt or of stringency. The only reason given is a past time of fitness.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "פרה מטמא טומאת אוכלין הואיל והיתה לה שעת הכושר"
+   },
+   "problem": "The page has only the baraita's statement and Rashi. It says nothing about the Rambam or any later ruling.",
+   "fix": "Delete the sentence in both fields."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Gemara for Rashi)",
+   "quote": "The Gemara states: fit to be eaten, once it was slaughtered.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לאכול משנשחטה וירדה לה תורת אוכל"
+   },
+   "problem": "The words about being eaten once slaughtered are Rashi's. The Gemara line says only that it had a time of fitness, as the learningBlocker field itself says.",
+   "fix": "Rashi explains: fit to be eaten, once it was slaughtered."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The heifer can receive food impurity",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "פרה מטמא טומאת אוכלין הואיל והיתה לה שעת הכושר"
+   },
+   "problem": "The page does not decide the halacha. It has one tanna's statement in a baraita, quoted in the middle of a discussion, and the field neither names him nor stays within what the lines say.",
+   "fix": "Leave the field empty, or name it only as Rabbi Shimon's ruling in the baraita, with no claim about the halacha."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 47,
+  "rashiLinesChecked": 4,
+  "segmentsChecked": 2
+ },
+ "notChecked": [
+  "The wording of the baraita outside this packet, and the Hebrew letters against a printed Vilna page."
+ ]
+}

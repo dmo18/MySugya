@@ -1,0 +1,413 @@
+{
+ "reviewId": "mc1-8b-c3",
+ "daf": "8b",
+ "pageReading": "Lines 1-4: the Gemara asks why the buyer cannot use his threat against the injured party too, and first sets the case with orphans, who do not pay, so the claim is on the buyer and the threat cannot be the reason. Lines 4-7: rather, the buyer says that the rule against collecting from pledged land while there is free land was made for him and he does not want it. Lines 7-11: this is like Rava (one who refuses such a rule is listened to), explained by Rav Huna's wife who says I will not be supported and will not work. Lines 11-16: obvious: a buyer who sold middle and poor and kept the best pays from the best. Lines 16-18: if he sold the best and kept the others, Abaye thought all collect from the best. Lines 18-27: Rava answers that the second buyer got every right of the first, so he can send them to the middle and poor land. Lines 27-31: Rava: Reuven sold all to Shimon, who sold one field to Levi; the creditor collects from either. Lines 31-38: limited to where Levi bought middle land and left none like it with Shimon. Lines 38-43: Abaye: Reuven who sold with a guarantee may argue with the creditor. Lines 43-45: some say even without one, because of the complaint. Lines 45-47: Abaye opens a case without a guarantee, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the seller died and left no land.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "כגון שמת המוכר וכיון שלא הניח קרקע"
+   },
+   "problem": "The Gemara says only that the case is orphans. That the seller died and left no land is said by Rashi.",
+   "fix": "Rashi explains that the seller died and left no land."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אלא משום דאמר להו טעמא מאי אמור רבנן"
+   },
+   "problem": "This reason is given by the anonymous Gemara in the name of the buyer. Rava is quoted only afterwards, on line 7, as support (כדרבא).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava thought",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "סבר אביי למימר אתו כולהו גבו מעידית"
+   },
+   "problem": "It is Abaye who thought to say that all collect from the best land, not Rava. The two names are exchanged through the topic.",
+   "fix": "Abaye thought (and Rava answers him), in every listed field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "סבר אביי למימר אתו כולהו"
+   },
+   "problem": "The speaker of this proposal is Abaye.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "א\"ל רבא מה מכר ראשון לשני"
+   },
+   "problem": "The argument from \"every right that comes to his hand\" and its application to the second buyer are said by Rava to Abaye.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye told him: what the first buyer sold to the second is every right",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "א\"ל רבא מה מכר ראשון לשני"
+   },
+   "problem": "Rava told Abaye this, not the reverse. It also contradicts the page summary.",
+   "fix": "Rava told him: what the first buyer sold to the second is every right"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye treats the first buyer's right",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "א\"ל רבא מה מכר ראשון לשני"
+   },
+   "problem": "The move is Rava's.",
+   "fix": "Rava treats the first buyer's right"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "According to Abaye, the second buyer can send the claimants",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "א\"ל רבא מה מכר ראשון לשני"
+   },
+   "problem": "This is Rava's view. Abaye thought the opposite.",
+   "fix": "According to Rava, the second buyer can send the claimants"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye says that a second buyer gets every right",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "א\"ל רבא מה מכר ראשון לשני"
+   },
+   "problem": "Rava says this. The topic's own bottom line and the summary credit Rava.",
+   "fix": "Rava says that a second buyer gets every right"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "סבר אביי למימר אתו כולהו גבו מעידית"
+   },
+   "problem": "Abaye and Rava are exchanged. Abaye thought that all collect from the best land, and Rava says that the second buyer can send them to the middle and poor land.",
+   "fix": "Exchange the two names in the misconception and its correction, and ask \"Why does Rava say\" in the quiz question."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (P3)",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "א\"ל רבא מה מכר ראשון לשני"
+   },
+   "problem": "The amud gives Rava's answer and never says that the halacha follows it.",
+   "fix": "Delete these words and begin with \"Rava says\"."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "דהא אחרונה היא ובינונית וזיבורית ליתנהו גביה"
+   },
+   "problem": "Nothing on the amud speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "הנחתי לך מקום לגבות ממנו"
+   },
+   "problem": "Nothing on the amud speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אבל שייר בינונית דכוותיה גבי שמעון לא גבי מיניה"
+   },
+   "problem": "This is the second half of the limitation that opens with \"we said this only\" (לא אמרן אלא). The previous step, the core move and the bottom line give that limitation to the Gemara, so the label is wrong and the screen contradicts itself.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 (P7)",
+   "quote": "he collects that field from Levi, for he says to him,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ואע\"פ שמחזיר להם קרקע הוו להו"
+   },
+   "problem": "The English belongs to Rashi line 51, on a different case. This line says that even though he returns land to the orphans, they are like orphans who bought land.",
+   "fix": "And even though he returns land to them, they are"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 (P7)",
+   "quote": "And even though he returns land to them, they are",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "מלוי גובה אותה שדה"
+   },
+   "problem": "The English belongs to Rashi line 6. This line explains \"if he wants\": he collects that field from Levi.",
+   "fix": "\"If he wants\" - he collects that field from Levi, for he says to him,"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 (P7)",
+   "quote": "and poor land, and kept the best for himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "האי לכשתחזיר דהא השתא נמי"
+   },
+   "problem": "The English belongs to Rashi line 31. This line is the creditor's reply about returning the deed.",
+   "fix": "say to him, \"When you return it, for now too"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 (P7)",
+   "quote": "When you return it, for now too",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "וזיבורית ושייר עידית לפניו"
+   },
+   "problem": "The English belongs to Rashi line 12. This line quotes the Gemara: and poor land, and kept the best.",
+   "fix": "and poor land, and kept the best for himself\" etc.:"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 (P7), negative dropped",
+   "quote": "I will be supported",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "איני ניזונית"
+   },
+   "problem": "The Hebrew says \"I will not be supported\". The English drops the negative and says the opposite.",
+   "fix": "\"I will not be supported\" - from what is yours: \"And I will not do\" -"
+  },
+  {
+   "id": "F20",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-008b-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail left out",
+   "quote": "if the intermediate-quality and inferior quality land were in his possession",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-008b-l13",
+    "quote": "דְּהָא אַחֲרוֹנָה הִיא"
+   },
+   "problem": "The shown English leaves out the stated reason \"for it is the last\" and turns the plain statement that he does not have the other land into a condition.",
+   "fix": "For it is the last, and he does not have intermediate-quality and inferior-quality land, so that he could say to them"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 258,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Shevuot 41a reference in Rashi 60 to 62 and the Ketubot reference in Rashi 21 were not looked up in those tractates.",
+  "The Hebrew letters were not compared with a printed Vilna page.",
+  "writeupFieldsChecked counts every text value of the write-up, source link notes included."
+ ]
+}

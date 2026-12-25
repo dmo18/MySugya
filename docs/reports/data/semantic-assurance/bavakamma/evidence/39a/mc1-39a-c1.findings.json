@@ -1,0 +1,321 @@
+{
+ "reviewId": "mc1-39a-c1",
+ "daf": "39a",
+ "pageReading": "Lines 1-2: end of Abaye's sentence begun on 38b (a sinner should not be rewarded); the Gemara asks to give the money to the poor; Rav Mari: it would have no claimants (Rashi: he can put off each poor person who sues). Lines 3-11 Mishnah: competent person's ox that gored the ox of a deaf-mute, mentally incompetent person or minor, liable; reverse case, exempt; when their ox gored, the court appoints a steward and warning is given before him; after recovery or majority Rabbi Meir says the ox returns to tam status, Rabbi Yosei says it keeps its status; a stadium ox is not liable to death, 'if it gores' and not when made to gore. Lines 12-18 Gemara: the first part implies no steward for a tam to collect from its body, the later part implies there is one. Lines 18-22 Rava: the Mishnah means that if they are known as gorers a steward is appointed and warned, making them mu'ad, so that the next goring is paid from the best property. Lines 22-24: whose? Rabbi Yochanan, the orphans'; Rabbi Yosei bar Chanina, the steward's. Lines 24-28: objection from Rav Asi (only where interest eats the property) and from Rabbi Yochanan (two debts: a document with interest, or a ketubah because of food). Lines 28-30: suggestion to reverse. Lines 30-33 Rava: that makes Rabbi Yosei bar Chanina, a judge, mistaken. Lines 33-36: do not reverse, one who causes damage is different; Rabbi Yochanan's reason is cut off, line 36 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei says that",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "חזר לתמותו דברי ר\"מ רבי יוסי אומר הרי הוא בחזקתו"
+   },
+   "problem": "The two sages are exchanged through the topic. Rabbi Meir says that the ox goes back to being a tam; Rabbi Yosei says that it keeps its status. Rashi's comment about a change of domain explains Rabbi Meir.",
+   "fix": "Rabbi Meir says that the ox goes back to the status of a tam. Rabbi Yosei says that it keeps the status it had. Exchange the names in every listed field, both step speakers included."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בית דין מעמידין להן אפוטרופוס"
+   },
+   "problem": "Nothing on the page speaks of the practice of later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "How can the Mishnah liable these owners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שור של חרש שוטה וקטן שנגח שור של פקח פטור"
+   },
+   "problem": "The Mishnah exempts these owners. The question states the opposite.",
+   "fix": "How can the Mishnah exempt these owners and also have the court appoint a steward for them?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "This is what the baraita teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר רבא הכי קתני ואם הוחזקו נגחנין"
+   },
+   "problem": "Rava is explaining the Mishnah whose two parts were just contrasted. No baraita is quoted.",
+   "fix": "This is what the Mishnah teaches: if they have become known as gorers..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "אמר רבא הכי קתני"
+   },
+   "problem": "Rava explains what the Mishnah means. No line of the topic says that the halacha follows this.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three debts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "או לשטר שיש בו רבית או לכתובת אשה משום מזוני"
+   },
+   "problem": "Rabbi Yochanan names two debts: a document with interest, and a woman's ketubah. The number is wrong in every listed field.",
+   "fix": "two debts"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "רבי יוחנן אמר מעליית יתומין רבי יוסי בר חנינא אמר מעליית אפוטרופוס"
+   },
+   "problem": "There are two opinions, Rabbi Yochanan's and Rabbi Yosei bar Chanina's.",
+   "fix": "the two opinions"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three statements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דקשיא דרבי יוחנן אדרבי יוחנן"
+   },
+   "problem": "The difficulty is between two statements of Rabbi Yochanan, not three.",
+   "fix": "two statements"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan; Rabbi Yosei bar Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רבא משום דקשיא דרבי יוחנן"
+   },
+   "problem": "Rava makes this objection. The two named sages are those he speaks about.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שור של חרש שנגח לשור של פקח פטור"
+   },
+   "problem": "The Hebrew says exempt (פטור).",
+   "fix": "\"The ox of a deaf-mute that gored the ox of a competent person, he is exempt\" - in the Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "from the best property. \"We do not deal\" - the court [does not deal] with the property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "חזר לתמותו דקסבר רשות משנה"
+   },
+   "problem": "This is the English of Rashi line 40, not of this line.",
+   "fix": "\"It goes back to its status as a tam\" - for he holds that a [change of] domain changes [the law]:"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"It goes back to its status as a tam\" - for he holds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "מעלייה אין נזקקין"
+   },
+   "problem": "This is the English of Rashi line 27, not of this line.",
+   "fix": "from the best property. \"We do not deal\" - the court [does not deal] with the property"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negative dropped",
+   "quote": "that orphans are obligated to perform a mitzvah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דיתמי לאו בני מעבד מצוה נינהו"
+   },
+   "problem": "The Hebrew says that orphans are not subject to performing a mitzvah (here, paying the debt), so the creditor waits until they grow up. The English drops the negative.",
+   "fix": "Arakhin: that orphans are not obligated to perform a mitzvah;"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "The amud opens with the end of an answer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שלא יהא חוטא נשכר"
+   },
+   "problem": "This places the text by reference to the previous amud, in a field that is not a background item. It states no content of 38b.",
+   "fix": "The amud opens mid-sentence: so that a sinner should not be rewarded.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-039a-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "the owner of a stadium ox, which is trained to gore, is exempt from liability",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-039a-l10",
+    "quote": "אֵינוֹ חַיָּיב מִיתָה"
+   },
+   "problem": "The Mishnah speaks only of the ox not being liable to death. The added gloss speaks of the owner's liability in general, which these words do not state.",
+   "fix": "Therefore, a stadium ox, which is trained to gore, is not put to death if it does.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 229,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Rashi's references to 14b and to tractate Arakhin, and the later discussion he cites, are not in the packet.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

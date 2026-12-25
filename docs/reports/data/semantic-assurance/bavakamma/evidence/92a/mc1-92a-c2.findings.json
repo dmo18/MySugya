@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-92a-c2",
+ "daf": "92a",
+ "pageReading": "Line 1: end of the baraita from 91b: even if the fruit tree is worth more? 'Only'. Lines 1-5: Shmuel's sharecropper brings dates tasting of wine; palms stand among vines; bring me from their roots. Lines 5-7: Rav Chisda tells his sharecropper to uproot young palms among vines. Lines 8-17: Mishnah: payment does not bring forgiveness until he asks; not forgiving is cruel; permission to injure body or damage property. Lines 17-22: baraita on shame and pain. 22-28: Gemara question, Rabbi Yonatan's answer, a Noahide is killed for not learning. 28-33: Rabbi Elazar's two closings, a baraita, Ravina, school of Rabbi Yannai on the hen. 33-42: Rava and Rabba bar Mari: praying for another (Job; Rava: Avimelech and Sarah); thorn and cabbage (Jeremiah; Rava: Exodus 16). 42-52: the five brothers, Judah's doubled name, Moshe's prayer in four verse phrases. 52-55: poverty follows the poor, mishna of first fruit baskets; Rava's source begins only with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "עקרינהו גופני קני דקלי"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אפילו מעולה בדמים"
+   },
+   "problem": "The page never states that the halacha follows these statements; the bottom line adds a ruling of its own.",
+   "fix": "State the baraita's rule and Rav Chisda's instruction as theirs, without 'The halacha follows this conclusion'."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "On condition to be obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "על מנת לפטור"
+   },
+   "problem": "Rashi's heading words are 'on condition to be exempt', the opposite of 'obligated'.",
+   "fix": "\"On condition to be exempt\" - in the Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (dropped 'not')",
+   "quote": "\"and he did learn\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ולא למד"
+   },
+   "problem": "Rashi's words are 'and he did not learn'.",
+   "fix": "\"and he did not learn\""
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "my bones from here with you\" (Exodus 13).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "עמו ונמצא לוקה בשבילו"
+   },
+   "problem": "This English translates a different line (the verse on Yosef's bones), not this line about the cabbage being struck with the thorn.",
+   "fix": "with it, and so it is struck on its account. That is to say:"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "with it, and so it is struck on its account. That is to say:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "את עצמותי מזה אתכם"
+   },
+   "problem": "This English translates a different line; this line quotes the verse about bringing up the bones (Exodus 13).",
+   "fix": "my bones from here with you\" (Exodus 13)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אמר ר' אלעזר שתי עצירות"
+   },
+   "problem": "The one-and-two count of the closings is Rabbi Elazar's, not Rabbi Yannai's.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "school of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אמרי דבי ר' ינאי"
+   },
+   "problem": "The hen statement is from the school of Rabbi Yannai, not of Rabbi Elazar.",
+   "fix": "the school of Rabbi Yannai"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "cuts the Mishnah in two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "השב אשת האיש מכל מקום"
+   },
+   "problem": "Rabbi Yonatan divides the verse (Genesis 20:7), not the Mishnah.",
+   "fix": "Rabbi Yonatan cuts the verse in two"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "his learning disagrees with the halacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "אליבא דהלכתא ועזר מצריו תהיה"
+   },
+   "problem": "The verse phrase answers that lack: after Moshe's prayer his learning comes to agree with the halacha. The sentence lists it as what the blessing brings.",
+   "fix": "his learning comes to agree with the halacha"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S1 test, wrong number",
+   "quote": "five steps in one blessing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     52
+    ],
+    "quote": "שמע ה' קול יהודה"
+   },
+   "problem": "The Gemara reads four phrases of the blessing (voice, bring him to his people, his hands, a help against his foes), matching the four items the same fields list, not five.",
+   "fix": "four steps; the four phrases"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S1 test, wrong number",
+   "quote": "The five phrases of Yehuda's blessing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     52
+    ],
+    "quote": "שמע ה' קול יהודה"
+   },
+   "problem": "The Gemara reads four phrases of the blessing (voice, bring him to his people, his hands, a help against his foes), matching the four items the same fields list, not five.",
+   "fix": "four steps; the four phrases"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 778,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Old French gloss in Rashi 52 and the Tanchuma and Makkot references were not checked against outside sources."
+ ]
+}

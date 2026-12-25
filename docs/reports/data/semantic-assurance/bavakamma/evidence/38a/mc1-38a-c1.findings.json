@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-38a-c1",
+ "daf": "38a",
+ "pageReading": "Line 1 ends Reish Lakish's argument from 37b: if so, the verse should have written 'his fellow' about a mu'ad. Lines 2-6: the Mishnah's rule that a Jew's ox that gored a non-Jew's ox is exempt is quoted and questioned both ways: if 'his fellow' is exact, the non-Jew should be exempt too; if not, the Jew should be liable too. Lines 6-9: Rabbi Abbahu, from 'He stood and shook the earth': He saw the seven mitzvot the descendants of Noah accepted, and as they did not keep them He permitted their money to Israel. Lines 9-11: Rabbi Yochanan, from 'He appeared from Mount Paran' (Rashi: He revealed their money and permitted it, when He took the Torah round the nations and they did not accept it). Lines 11-14: a baraita states the full rule with both verses. Lines 15-16: why the second verse? The first may be needed for Rav Mattana and Rav Yosef. Lines 16-20: Rav Mattana, He exiled them, with the proof from lenatter. Lines 20-22: Rav Yosef, He permitted the mitzvot to them. Lines 22-24: is a sinner rewarded? Mar son of Rabbana: even if they keep them they receive no reward (Rashi: they are not commanded, but He did not exempt them from punishment). Lines 24-26: objection from Rabbi Meir's baraita, a non-Jew who engages in Torah is like a High Priest. Lines 27-28: they are rewarded like one not commanded; Rabbi Chanina: the commanded one is greater. Lines 28-34: a baraita: Rome sent two officials, who studied three times and found all true except this rule, questioned it both ways, and said they would not tell the kingdom (Rashi: the Sages did not reveal the reason because of the danger). Lines 34-37: Rav Shmuel bar Yehuda's daughter died; the Rabbis invite Ulla, who refuses the comfort of the Babylonians as blasphemy. Lines 37-40: Ulla goes alone and speaks of Moab: Moses made a kal vachomer from the Midianites, who only came to help Moab. The argument is cut off. Line 41 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara, quoting the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שור של ישראל שנגח שור של כנעני"
+   },
+   "problem": "The line the Gemara quotes here is the Mishnah (it stands in the Mishnah on 37b, lines 32 to 33, and is taken up as a heading). The baraita comes only later, at line 11, introduced by its own formula as support.",
+   "fix": "Gemara, quoting the Mishnah"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, Rashi says the opposite",
+   "quote": "He revealed their money and forbidden it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "גילה ממונן והתירו"
+   },
+   "problem": "Rashi says that He revealed their money and permitted it. The text says forbidden, the reverse.",
+   "fix": "Rashi explains that He revealed their money and permitted it"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "גדול המצווה ועושה יותר ממי שאינו מצווה ועושה"
+   },
+   "problem": "Nothing on the page speaks of cases of doubt or of stringency. Rabbi Chanina's statement only compares one who is commanded with one who is not.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three officials",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "שני סרדיוטות"
+   },
+   "problem": "The Hebrew says two officials. The step label, its note, the scene item and the page summary also say two, so the screen contradicts itself.",
+   "fix": "two officials"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The officials call the whole Torah true except for this one matter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ודבר זה אין אנו מודיעים אותו למלכות"
+   },
+   "problem": "The topic is a story. It states no ruling, and nothing on its lines says that the halacha follows anything. What stands here is only what the officials said and did.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, two sages exchanged",
+   "quote": "Rav Shmuel bar Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "שמואל בר יהודה שכיבא ליה ברתא אמרו ליה רבנן לעולא"
+   },
+   "problem": "The two sages are exchanged through the whole topic. The daughter of Rav Shmuel bar Yehuda died, the Rabbis spoke to Ulla, and it is Ulla who refuses to join them, goes alone and speaks about Moses and Moab. The page summary has it right.",
+   "fix": "Exchange the two names in every listed field: Ulla refuses, goes alone and speaks; Rav Shmuel bar Yehuda is the mourner."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong English for the line",
+   "quote": "that even if they keep them, etc.\" - since they are not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "כשסיבב והחזיר התורה על כל"
+   },
+   "problem": "This English belongs to Rashi line 7. Line 2 says: when He went around and brought the Torah to all.",
+   "fix": "when He went around and brought the Torah to all"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong English for the line",
+   "quote": "when He went around and brought the Torah to all",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שאפי' מקיימין אותן כו'. שהרי אינם"
+   },
+   "problem": "This English belongs to Rashi line 2. Line 7 says: that even if they keep them, etc., since they are not.",
+   "fix": "that even if they keep them, etc.\" - since they are not"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, Rashi English says the opposite",
+   "quote": "they did accept it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "האומות ולא קיבלוה"
+   },
+   "problem": "Rashi says that the nations did not accept the Torah. The English drops the negative.",
+   "fix": "the nations and they did not accept it."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, Rashi English says the opposite",
+   "quote": "He did not obligated them from punishments",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "אבל מעונשין לא פטרן"
+   },
+   "problem": "Rashi says that He did not exempt them from punishments. The English has obligated in place of exempt, which reverses the sense.",
+   "fix": "but He did not exempt them from punishments."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-038a-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "Brief step 6, bold words that differ from the Hebrew",
+   "quote": "And the Lord said to me, do not be at enmity",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-038a-l37",
+    "quote": "וַיֹּאמֶר ה׳ (אֶל\nמֹשֶׁה)"
+   },
+   "problem": "The Hebrew shown has \"to Moses\" in parentheses, and the bold English has \"to me\". The English follows the wording of Deuteronomy 2:9 itself, so the sense is not harmed.",
+   "fix": "And the Lord said (to Moses): do not be at enmity",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 497,
+  "rashiLinesChecked": 13,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Verses were checked from memory, since no text of Tanach is in the packet",
+  "The end of the kal vachomer, which stands on 38b"
+ ]
+}

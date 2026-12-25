@@ -1,0 +1,358 @@
+{
+ "reviewId": "mc1-75b-c2",
+ "daf": "75b",
+ "pageReading": "L1-19: Rav Ashi's inferences (continued from 75a): his own word about slaughter is like one witness only where he does not owe the principal by it (L1-9); baraita 'I stole but did not slaughter' and why its long wording (L9-16); the Gemara rejects: the baraita teaches its own case, since only four and five payments exist (L16-19). L19-33: proposal of a tannaitic dispute; baraita of two theft and two slaughter witnesses, Sumakhos (L19-23); neither clause fits (L23-26); another case: thief admits, has witnesses refuted, owner brings witnesses; Rabbis: slaughter admission valid, exempt; Sumakhos: not (L26-33). L33-43: Rav Acha son of Rav Ika: they dispute testimony that cannot be refuted (L33-40); objection and answer (L40-42); why do witnesses pay double: R. Elazar in Rav's name, 'teach:' cut off (L42-44).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that we would then have learned",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ניתני או גנבתי או טבחתי ומכרתי"
+   },
+   "problem": "The Gemara only asks why it does not teach the shorter case. That we would then have learned that admitting only the slaughter is an admission is Rashi's explanation (Rashi 3-4).",
+   "fix": "Rashi explains that we would then have learned that admitting only the slaughter is an admission, even though he exempted himself from everything."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לא היא גופה קמ\"ל"
+   },
+   "problem": "Nothing on the page says anything about the Rambam's ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לא היא גופה קמ\"ל"
+   },
+   "problem": "The page states no ruling; the Gemara only rejects an inference and the matter goes on to a dispute. The finalRuling is derived by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שנים מעידין שגנב והיו שנים מעידים"
+   },
+   "problem": "The baraita has two witnesses to the theft and two to the slaughter and sale, and in the new case two witnesses accuse the thief, not three. The fields say three (in argumentFlow[1]: 'three were testifying that he slaughtered and sold').",
+   "fix": "two witnesses (two were testifying that he slaughtered and sold)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three sets of witnesses to the theft",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ואייתי בעל הבית סהדי"
+   },
+   "problem": "In the new case there are two sets of witnesses to the theft: the first pair and the owner's witnesses.",
+   "fix": "There are two sets of witnesses to the theft in the new case."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 wrong number in wording",
+   "quote": "for the Rabbis the three differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הודאה דטביחה הודאה היא"
+   },
+   "problem": "Two admissions are compared, so 'the three differ' is wrong.",
+   "fix": "for the Rabbis the two differ"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three for a ram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "שלשה לפר ושנים לאיל"
+   },
+   "problem": "Sumakhos' thief pays three for an ox and two for a ram, not three for a ram.",
+   "fix": "three for an ox and two for a ram"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, in the name of Sumakhos",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "שפיר קאמרי רבנן"
+   },
+   "problem": "The rejection of the second clause is the Gemara's own analysis, not the baraita or Sumakhos.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "The Rabbis say that it is an admission and he is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הודאה היא ופטור"
+   },
+   "problem": "For the Rabbis the admission stands and he is exempt, not liable.",
+   "fix": "The Rabbis say that it is an admission and he is exempt."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong speaker",
+   "quote": "Rabbi Elazar son of Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אמר רב אחא בריה דרב איקא"
+   },
+   "problem": "The alternative explanation is Rav Acha son of Rav Ika's, not Rabbi Elazar's.",
+   "fix": "Rav Acha son of Rav Ika"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong speaker",
+   "quote": "Rav Acha, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רבי אלעזר משמיה דרב"
+   },
+   "problem": "The last answer is Rabbi Elazar's in the name of Rav, not Rav Acha's.",
+   "fix": "Rabbi Elazar, in the name of Rav"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong speaker",
+   "quote": "Rav Acha's answer in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רבי אלעזר משמיה דרב"
+   },
+   "problem": "The answer cut off at the foot is Rabbi Elazar's in the name of Rav.",
+   "fix": "Rabbi Elazar's answer in the name of Rav"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "to obligated him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בקרן לפוטרו"
+   },
+   "problem": "The Hebrew לפוטרו means to exempt him, not to obligate him.",
+   "fix": "to exempt him"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi English",
+   "quote": "Instead he pays the owner the principal alone",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "וקאמר להו סומכוס"
+   },
+   "problem": "The English does not translate this line; it belongs to a different line about the Rabbis.",
+   "fix": "for the principal. And Sumakhos says to them: they pay"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong Rashi English",
+   "quote": "for the principal. And Sumakhos says to them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "אלא משלם לבעלים קרן לבדו"
+   },
+   "problem": "The English does not translate this line, which says that he pays the owner the principal alone, takes the double payment from the first witnesses and pays no fine.",
+   "fix": "and fivefold payment. Instead he pays the owner the principal alone, and he takes the double payment from the first ones, who wanted to make him lose the double payment, and he does not pay a fine. What is the reason? Because these"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "is like one who said \"I did steal\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "כמאן דאמר לא גנבתי"
+   },
+   "problem": "Rashi says the admission is like one who said 'I did not steal'.",
+   "fix": "is like one who said \"I did not steal\""
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-075b-l31].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "because it does not obligate him to pay a fine",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-075b-l31",
+    "quote": "דִּטְבִיחָה לָאו הוֹדָאָה"
+   },
+   "problem": "The reason an admission of slaughter fails here is that it does not make him owe any money (the principal); an admission to slaughter never obligates a fine, so this gloss misstates the reason.",
+   "fix": "because it does not obligate him to pay anything",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Printed Vilna against a scan",
+  "Exodus verse wording was not looked up beyond the citation"
+ ]
+}

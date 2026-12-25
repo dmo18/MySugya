@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-65a-c1",
+ "daf": "65a",
+ "pageReading": "Lines 1-2: end of the baraita begun on 64b: from \"his hand\" I know only his hand; roof, courtyard and enclosure come from \"im himmatze timmatze\", any place. Lines 2-4: Gemara: the verse could have doubled one form; since it changed, learn two things. Lines 4-6: Rav: principal as when he stole; kefel and fourfold or fivefold as at standing in court. Lines 6-8: reason: \"theft\" and \"alive\", revive the principal. Lines 8-12: Rav Sheshet objects from a baraita, lean and he fattened it, pays as when he stole. Lines 12-13: answer: I fattened it and you take? Lines 13-15: second baraita, fat and he made it lean, as when he stole. Lines 15-17: answer: what is it to me if he killed all or half; Rav spoke of a rise and fall in price. Lines 17-23: which case? If from one zuz to four, Rav would disagree with Rabbah on the barrel (broke or drank it, four; broke by itself, one). Lines 23-24: Rav spoke of a fall from four to one. Lines 24-27: Rabbi Chanina teaches a baraita supporting Rav: a householder falsely claimed theft of a deposit, swore, admitted, witnesses came; admitted before them: principal, fifth, guilt offering; after them: kefel and guilt offering, the fifth covered by the kefel; words of Rabbi Yaakov. Line 28: catchword, \"and the Sages\". Left open: the Sages' view and how the baraita supports Rav.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "page 43a) it explains the reason: as long as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בשוק או שנתפטמה מאליה משלם כפל כי השתא"
+   },
+   "problem": "The English is that of Rashi line 11. This line says: in the market, or if it was fattened by itself, he pays the kefel as it is now; then the lemma \"and he made it lean\".",
+   "fix": "in the market, or if it was fattened by itself, he pays the kefel as it is now. \"And he made it lean\" -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 mistranslation",
+   "quote": "in the market, or if it was fattened by itself, he pays the kefel as it is now. \"And he made it lean\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "מפרש טעמא דכל כמה"
+   },
+   "problem": "The English is that of Rashi line 4. This line gives the page number in Bava Metzia and says that it explains the reason, that as long as (the barrel exists).",
+   "fix": "page 43a) it explains the reason: as long as"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "one who admits to a fine is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דמודה בקנס פטור"
+   },
+   "problem": "Rashi says that one who admits to a fine is exempt, which is why there is no kefel. The English says the opposite.",
+   "fix": "since one who admits to a fine is exempt. \"And if after the witnesses"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "the kefel were more than the fifth, it would be a fifth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "לאו חומשא הוי"
+   },
+   "problem": "Rashi says that if the kefel were more than the fifth, it would NOT be a fifth, so he would not be exempt until he pays a fifth. The negative (לאו) is dropped and the comment is reversed.",
+   "fix": "the kefel were more than the fifth, it would not be a fifth,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ת\"ש שמינה והכחישה"
+   },
+   "problem": "The topic has two baraitas: the lean animal that he fattened (line 10) and the fat animal that he made lean (line 13). There is no third, and other fields of the topic say two.",
+   "fix": "two baraitas"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav uses three different moments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "קרן כעין שגנב תשלומי כפל ותשלומי ארבעה וחמשה כשעת העמדה בדין"
+   },
+   "problem": "Rav names two moments: when he stole, and the time of standing in court. The same sentence goes on to list only two.",
+   "fix": "Rav uses two different moments, one for the principal and one for the added payments."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "כי קאמר רב ביוקרא וזולא הוא דקאמר"
+   },
+   "problem": "The lines only explain what case Rav spoke about. Nothing on them says that the halacha follows this, so a bottom line is made up from the Gemara's answer.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is then exempt for the time when he robbed it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמאי מחייבת ליה אההיא שעתא דגזלה"
+   },
+   "problem": "Rashi says that when it broke by itself he is made liable for the time when he robbed it, when it was worth one zuz. The text says exempt, which also contradicts his paying one zuz.",
+   "fix": "Rashi explains that he is then liable for the time when he robbed it, and at that time it was worth one zuz."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דברי רבי יעקב וחכמים"
+   },
+   "problem": "Nothing in these lines or in Rashi speaks of a doubt or of a rule of stringency. The baraita ends with Rabbi Yaakov's words and the first word of the Sages' view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "הודה משלם תשלומי כפל ואשם וחומשו עולה לו בכפילו דברי רבי יעקב"
+   },
+   "problem": "The ruling about admitting before the witnesses came is part of the baraita, closed by \"these are the words of Rabbi Yaakov\". It is not the Gemara's own statement; the steps on both sides are labelled with Rabbi Yaakov.",
+   "fix": "Baraita, Rabbi Yaakov"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is because of the oath, and that there is no kefel here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "משום שבועה ואין כאן כפל דמודה בקנס פטור"
+   },
+   "problem": "The reason (the oath) and the remark that there is no kefel because one who admits to a fine is exempt are Rashi's words. The Gemara lines do not say them.",
+   "fix": "Rashi explains that this is because of the oath, and that there is no kefel here, since one who admits to a fine is exempt."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-065a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "because we say of</b> the thief",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-065a-l15",
+    "quote": "מִשּׁוּם דְּאָמְרִינַן לֵיהּ"
+   },
+   "problem": "The Hebrew is \"we say to him\", words addressed to the thief, as our write-up has it. \"Say of\" makes it a remark about him. The sense of the answer does not change.",
+   "fix": "because we say to the thief",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 451,
+  "rashiLinesChecked": 30,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "The Bava Metzia page that Rashi line 11 cites was checked only against the printed reference, not looked up.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

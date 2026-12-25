@@ -1,0 +1,1322 @@
+{
+ "daf": "103a",
+ "canonicalRef": "Bava Kamma 103a",
+ "summary": "The amud opens with the rule that the seller of a field bought in another person's name is not compelled to sell it another time, unless the buyer told him \"on condition\". Rashi explains that this means writing another deed for the buyer. The Gemara shows why each half of the rule needs to be said. It then tells of Rav Kahana, who paid for flax that went up in price and was sold by its owners. Rav told him not to take the money unless they had said that the flax was his, and the Gemara explains this by Rav's view that one may make a trust (paying in advance) with produce but not with money. A new Mishnah teaches that one who robbed another and swore to him must take the payment after him as far as Media, and lists when he must go after him for what is still owed. The amud ends in the middle of a case about an oath on the added fifth.",
+ "review": {
+  "learning": "ai_generated",
+  "argumentFlow": "ai_generated",
+  "sourceRefs": "ai_generated"
+ },
+ "glossary": [
+  {
+   "he": "פנחיא",
+   "translit": "panchaya",
+   "en": "Protection. Rashi: a term for strength; the buyer meant the other person's name to keep him safe."
+  },
+  {
+   "he": "אמנה",
+   "translit": "amanah",
+   "en": "Trust: here, money given in advance for goods to be received later."
+  },
+  {
+   "he": "הקרן",
+   "translit": "hakeren",
+   "en": "The principal: the value of what was robbed, without the added fifth."
+  },
+  {
+   "he": "החומש",
+   "translit": "hachomesh",
+   "en": "The fifth. Rashi: the robber who swore and admitted owes it along with the principal."
+  },
+  {
+   "he": "פרוטה",
+   "translit": "perutah",
+   "en": "A coin. In the Mishnah, a perutah's worth of the principal still owed makes the robber go after the owner."
+  },
+  {
+   "he": "שליח בית דין",
+   "translit": "sheliach beit din",
+   "en": "An agent of the court, to whom the robber may give the payment."
+  }
+ ],
+ "sugyot": [
+  {
+   "sugyaNumber": 1,
+   "id": "bavakamma-103a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 17
+   },
+   "lines": [
+    {
+     "vilnaLine": 1,
+     "sefariaRef": "Bava_Kamma.103a.1"
+    },
+    {
+     "vilnaLine": 3,
+     "sefariaRef": "Bava_Kamma.103a.2"
+    },
+    {
+     "vilnaLine": 10,
+     "sefariaRef": "Bava_Kamma.103a.3"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.103a.1",
+    "Bava_Kamma.103a.2",
+    "Bava_Kamma.103a.3"
+   ],
+   "display": {
+    "title": "Buying a field in another person's name: must the seller write a second deed?",
+    "whats": "The seller of a field bought in another person's name is not compelled to sell it another time, but if the buyer told him \"on condition\", he is compelled. Rashi explains that selling another time means writing another deed of sale for the buyer. The Gemara asks why each half needs to be said. Without the first half, one might think the buyer can claim that the seller knew he was buying for himself and that he used the other name only for protection. The seller can answer that the buyer should get the other deed from the person in whose name he bought. The second half is needed where the buyer spoke to witnesses in front of the seller and said that he wants another deed. The seller cannot say that he thought the buyer meant a deed from that other person.",
+    "hint": "If a buyer puts another person's name on the deed, when can he make the seller write him a second one?"
+   },
+   "learning": {
+    "learnerQuestion": "When must a seller write another deed for someone who bought a field in another person's name?",
+    "coreTension": "The buyer says that the seller knew the field was for him. The seller says that the other deed should come from the person whose name was used.",
+    "coreMove": "The Gemara asks \"obvious!\" about each half and answers by giving the claim that someone might have made.",
+    "resolution": "Without a condition the seller is not compelled. With a condition he is compelled, even when the buyer said it to the witnesses in front of the seller.",
+    "takeaway": {
+     "type": "legal_principle",
+     "text": "A buyer who used another person's name can compel the seller to write another deed if he made that a condition, and not by claiming that the seller knew the field was for him."
+    },
+    "ahaMoment": "Words said to the witnesses in front of the seller count against the seller: the buyer says that this is why he took the trouble to say them there.",
+    "learningBlocker": "\"To sell another time\" can sound like a second sale of the field. Rashi explains it as going back and writing another deed of sale for the buyer.",
+    "memoryAnchor": "\"It is from you that I want it.\""
+   },
+   "argumentFlow": [
+    {
+     "id": "s01-step-01",
+     "type": "ruling",
+     "label": "No condition, no compulsion",
+     "speaker": "Abaye (continued from 102b)",
+     "text": "The seller is not compelled to sell another time. Rashi explains: to go back and write another deed of sale for the buyer.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l01",
+       "vilnaLine": 1,
+       "note": "The seller is not compelled"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-02",
+     "type": "ruling",
+     "label": "\"On condition\"",
+     "speaker": "Abaye (continued from 102b)",
+     "text": "If the buyer said to him \"on condition\", the seller is compelled to sell.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l01",
+       "vilnaLine": 2,
+       "note": "\"On condition\": he is compelled"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-03",
+     "type": "question",
+     "label": "The first half is obvious",
+     "speaker": "Gemara",
+     "text": "The Master said: if one buys a field in the name of another, the seller is not compelled to sell another time. This is obvious!",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l03",
+       "vilnaLine": 3,
+       "note": "Buys a field in another's name"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l03",
+       "vilnaLine": 5,
+       "note": "This is obvious"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-04",
+     "type": "proposal",
+     "label": "What one might have said",
+     "speaker": "Gemara, giving the buyer's possible claim",
+     "text": "You might have said that the buyer can tell the seller: You surely knew that I was taking the field for myself and wanted only protection. I do not throw money away for nothing, but paid on the understanding that another deed would be written.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l03",
+       "vilnaLine": 5,
+       "note": "\"You surely knew\""
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l03",
+       "vilnaLine": 6,
+       "note": "For myself, and only protection"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l03",
+       "vilnaLine": 8,
+       "note": "Another deed"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-05",
+     "type": "answer",
+     "label": "The seller's reply",
+     "speaker": "Gemara, giving the seller's reply",
+     "text": "It teaches us that the seller can tell him: I made an arrangement for you with the one in whose name you bought. Let him write you another deed.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l03",
+       "vilnaLine": 9,
+       "note": "An arrangement with that person"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l03",
+       "vilnaLine": 10,
+       "note": "Let him write you another deed"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-06",
+     "type": "question",
+     "label": "The second half is obvious",
+     "speaker": "Gemara",
+     "text": "If he said to him \"on condition\", the seller is compelled to sell. This is obvious!",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l10",
+       "vilnaLine": 11,
+       "note": "\"On condition\": he is compelled"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l10",
+       "vilnaLine": 12,
+       "note": "This is obvious"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-07",
+     "type": "case",
+     "label": "Said to the witnesses",
+     "speaker": "Gemara",
+     "text": "It is needed for a case where the buyer said to the witnesses in front of the seller, \"See that I want another deed\". Rashi explains that he did not make the condition with the seller himself.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l10",
+       "vilnaLine": 12,
+       "note": "He said to the witnesses"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l10",
+       "vilnaLine": 13,
+       "note": "\"See that I want another deed\""
+      }
+     ]
+    },
+    {
+     "id": "s01-step-08",
+     "type": "proposal",
+     "label": "The seller's possible claim",
+     "speaker": "Gemara, giving the seller's possible claim",
+     "text": "You might have said that the seller can tell him: I thought you were speaking of a deed from the one in whose name you were buying.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l10",
+       "vilnaLine": 14,
+       "note": "A deed from that other person"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l10",
+       "vilnaLine": 15,
+       "note": "In whose name you bought"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-09",
+     "type": "answer",
+     "label": "\"It is from you\"",
+     "speaker": "Gemara, giving the buyer's reply",
+     "text": "It teaches us that the buyer can tell him: This is why I took the trouble and spoke to the witnesses in front of you, because it is from you that I want it.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l10",
+       "vilnaLine": 16,
+       "note": "This is why I took the trouble"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l10",
+       "vilnaLine": 17,
+       "note": "It is from you that I want it"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [
+    "Background from the previous amud (102b): the Gemara discusses a baraita (a teaching of the early Sages not in the Mishnah) about one who buys a field in the name of another. Rav Sheshet explained it as a field bought in the name of the Exilarch (the head of the exile), where the Exilarch is not compelled to sell. The Gemara raised a difficulty, and Abaye began his own explanation of the baraita."
+   ],
+   "misconceptions": [
+    {
+     "misconception": "The seller must write another deed whenever he knew that the buyer was really buying for himself.",
+     "correction": "The Gemara raises that claim and says that the seller can answer: let the one in whose name you bought write you another deed."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "scene",
+     "item": "A buyer telling witnesses, in front of the seller, that he wants another deed"
+    },
+    {
+     "type": "contrast",
+     "item": "A deed in another person's name beside a second deed in the buyer's own name"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "The buyer made no condition and says, \"You surely knew that I was buying for myself.\" What can the seller answer?",
+     "answer": "\"I made an arrangement for you with the one in whose name you bought. Let him write you another deed.\"",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l03",
+       "vilnaLine": 9,
+       "note": "An arrangement with that person"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l03",
+       "vilnaLine": 10,
+       "note": "Let him write you another deed"
+      }
+     ]
+    },
+    {
+     "question": "In what case does the Gemara say that the rule about \"on condition\" is needed?",
+     "answer": "Where the buyer told the witnesses, in front of the seller, that he wants another deed. The seller cannot claim he thought that the deed was to come from the other person.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l10",
+       "vilnaLine": 12,
+       "note": "He said to the witnesses"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l10",
+       "vilnaLine": 13,
+       "note": "\"See that I want another deed\""
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "buying-in-anothers-name",
+    "deed-of-sale",
+    "making-a-condition",
+    "witnesses",
+    "seller-and-buyer"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 2,
+   "id": "bavakamma-103a-s02",
+   "lineRange": {
+    "startVilnaLine": 17,
+    "endVilnaLine": 29
+   },
+   "lines": [
+    {
+     "vilnaLine": 17,
+     "sefariaRef": "Bava_Kamma.103a.4"
+    },
+    {
+     "vilnaLine": 22,
+     "sefariaRef": "Bava_Kamma.103a.5"
+    },
+    {
+     "vilnaLine": 24,
+     "sefariaRef": "Bava_Kamma.103a.6"
+    },
+    {
+     "vilnaLine": 27,
+     "sefariaRef": "Bava_Kamma.103a.7"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.103a.4",
+    "Bava_Kamma.103a.5",
+    "Bava_Kamma.103a.6",
+    "Bava_Kamma.103a.7"
+   ],
+   "display": {
+    "title": "Rav Kahana's flax: may he take the higher price?",
+    "whats": "Rav Kahana gave money for flax. The flax went up in price, and its owners sold it. He asked Rav whether he should go and take his money. Rav told him to take it if they said at the sale, \"This flax is Kahana's\", and otherwise not to take it; Rashi explains that this is because of interest. The Gemara asks whether this follows the people of the West, who say, \"Who informed the owner of the wheat that he should transfer the wheat to the owner of the money?\" It then objects that the flax went up by itself, that those who sold it robbed him, and that robbers pay according to the time of the robbery. The answer is that this was a purchase on trust and Rav Kahana had not pulled the flax. Rav follows his own view that one may make a trust with produce but not with money. Rashi explains that a buyer may pay in advance and receive produce, but may not be given its present value in money.",
+    "hint": "If the flax you paid for rises in price and is sold by its owners, is the higher price yours to take?"
+   },
+   "learning": {
+    "learnerQuestion": "Why did Rav tell Rav Kahana not to take the money unless the sellers had said that the flax was his?",
+    "coreTension": "The flax went up by itself, and Rav Kahana did not give four and take eight. Yet Rav told him not to take the money, and Rashi explains that this is because of interest.",
+    "coreMove": "The Gemara objects that the sellers robbed him of flax that was his. It answers that he had paid on trust and had not pulled the flax.",
+    "resolution": "The Gemara explains Rav by his own statement: one may make a trust with produce, but one may not make a trust with money.",
+    "takeaway": {
+     "type": "legal_principle",
+     "text": "According to Rav, one may make a purchase on trust with produce but not with money. Rashi explains that taking money at the later, higher price looks like interest."
+    },
+    "ahaMoment": "The objection and the answer see the flax differently. The objection speaks of robbing him of it, and the answer says that he had not pulled it.",
+    "learningBlocker": "The objection sounds as if Rav's ruling cannot stand, since robbers must pay the value at the time of the robbery. The answer changes the picture of the case: money had been given on trust, and the flax had not been pulled.",
+    "memoryAnchor": "\"One may make a trust with produce, but one may not make a trust with money.\""
+   },
+   "argumentFlow": [
+    {
+     "id": "s02-step-01",
+     "type": "case",
+     "label": "The flax goes up in price",
+     "speaker": "Gemara",
+     "text": "Rav Kahana gave money for flax. In the end the flax went up in price, and the owners of the flax sold it. Rashi explains that they meant to give the money to Rav Kahana.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l17",
+       "vilnaLine": 17,
+       "note": "Rav Kahana gave money"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l17",
+       "vilnaLine": 18,
+       "note": "The flax went up and was sold"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-02",
+     "type": "question",
+     "label": "May I take my money?",
+     "speaker": "Rav Kahana",
+     "text": "He came before Rav and said: What should I do? Should I go and take my money?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l17",
+       "vilnaLine": 19,
+       "note": "What should I do?"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l17",
+       "vilnaLine": 20,
+       "note": "Should I go and take my money?"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-03",
+     "type": "ruling",
+     "label": "It depends on what they said",
+     "speaker": "Rav",
+     "text": "If they said when they sold it, \"This flax is Kahana's\", go and take. If not, do not take. Rashi explains: because of interest.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l17",
+       "vilnaLine": 21,
+       "note": "\"This flax is Kahana's\": take"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l17",
+       "vilnaLine": 22,
+       "note": "Do not take"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-04",
+     "type": "question",
+     "label": "Like the people of the West?",
+     "speaker": "Gemara",
+     "text": "Like whom is this? Like the people of the West, who say: Who informed the owner of the wheat that he should transfer the wheat to the owner of the money? Rashi explains the comparison: who informed the buyers of the flax that they should transfer their money to Rav Kahana?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l22",
+       "vilnaLine": 22,
+       "note": "Like the people of the West"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l22",
+       "vilnaLine": 23,
+       "note": "Who informed the wheat's owner?"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-05",
+     "type": "objection",
+     "label": "He did not give four to take eight",
+     "speaker": "Gemara",
+     "text": "Did Rav Kahana give four and take eight? The flax went up by itself.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l24",
+       "vilnaLine": 24,
+       "note": "Give four and take eight?"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l24",
+       "vilnaLine": 25,
+       "note": "The flax went up by itself"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-06",
+     "type": "support",
+     "label": "They robbed him",
+     "speaker": "Gemara, quoting a mishnah",
+     "text": "They robbed him of it, and we learned in a mishnah: all robbers pay according to the time of the robbery. Rashi explains that at the time of the robbery the price had already gone up.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l24",
+       "vilnaLine": 25,
+       "note": "They robbed him"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l24",
+       "vilnaLine": 26,
+       "note": "As at the time of the robbery"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-07",
+     "type": "answer",
+     "label": "It was a purchase on trust",
+     "speaker": "Gemara",
+     "text": "They say: there it was a matter of trust, and Rav Kahana had not pulled the flax. Rashi explains that he gave them money on trust when they had no flax, and they agreed to supply it at the low price.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l27",
+       "vilnaLine": 27,
+       "note": "It was a matter of trust"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l27",
+       "vilnaLine": 28,
+       "note": "The flax he had not pulled"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-08",
+     "type": "reason",
+     "label": "Rav follows his own view",
+     "speaker": "Gemara, quoting Rav",
+     "text": "Rav follows his own reasoning, for Rav said: One may make a trust with produce, but one may not make a trust with money. Rashi explains that the buyer may receive produce when the price is high, but the seller may not give him its present value in money, since this looks like interest.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l27",
+       "vilnaLine": 28,
+       "note": "Rav follows his own reasoning"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l27",
+       "vilnaLine": 29,
+       "note": "With produce, but not with money"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "Rav holds that one may not pay in advance for goods to be received later.",
+     "correction": "Rav says that one may make a trust with produce. What he does not allow is a trust with money. Rashi explains that the seller may not give the buyer the produce's present, higher value in money."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "contrast",
+     "item": "A buyer receiving produce when its price is high, beside a buyer receiving money in place of the produce"
+    },
+    {
+     "type": "scene",
+     "item": "Rav Kahana asking Rav whether to take the money after the flax he paid for was sold"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "What did the owners of the flax have to say at the sale for Rav to let Rav Kahana take the money?",
+     "answer": "\"This flax is Kahana's.\" If they did not say it, Rav told him not to take the money.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l17",
+       "vilnaLine": 21,
+       "note": "\"This flax is Kahana's\": take"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l17",
+       "vilnaLine": 22,
+       "note": "Do not take"
+      }
+     ]
+    },
+    {
+     "question": "How does the Gemara answer the claim that the sellers robbed Rav Kahana of his flax?",
+     "answer": "It was a purchase on trust, and Rav Kahana had not pulled the flax. Rav holds that one may not make a trust with money.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l27",
+       "vilnaLine": 27,
+       "note": "It was a matter of trust"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l27",
+       "vilnaLine": 29,
+       "note": "Not with money"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "advanced",
+   "alternateAngles": [],
+   "topicTags": [
+    "rav-kahana",
+    "flax",
+    "interest",
+    "purchase-on-trust",
+    "paying-in-advance",
+    "rise-in-price"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 3,
+   "id": "bavakamma-103a-s03",
+   "lineRange": {
+    "startVilnaLine": 30,
+    "endVilnaLine": 42
+   },
+   "lines": [
+    {
+     "vilnaLine": 30,
+     "sefariaRef": "Bava_Kamma.103a.8"
+    },
+    {
+     "vilnaLine": 33,
+     "sefariaRef": "Bava_Kamma.103a.9"
+    },
+    {
+     "vilnaLine": 41,
+     "sefariaRef": "Bava_Kamma.103a.10"
+    },
+    {
+     "vilnaLine": 42,
+     "sefariaRef": "Bava_Kamma.103a.11"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.103a.8",
+    "Bava_Kamma.103a.9",
+    "Bava_Kamma.103a.10",
+    "Bava_Kamma.103a.11"
+   ],
+   "display": {
+    "title": "Mishnah: a robber who swore must take the payment after the owner, as far as Media",
+    "whats": "The Mishnah speaks of one who robbed another of a perutah's worth and swore to him; Rashi explains that he swore falsely and then admitted it. He must take it after the owner as far as Media. He may not give it to the owner's son or to his agent, but he may give it to an agent of the court. If the owner died, he returns it to his heirs. If only the added fifth is still owed, or less than a perutah's worth of the principal, he does not have to go after him. If the principal is still owed, or a perutah's worth of it, he must go after him. The amud ends in the middle of the next case, where he gave the principal and swore about the fifth.",
+    "hint": "How much must a robber still owe before he has to travel after the person he robbed?"
+   },
+   "learning": {
+    "learnerQuestion": "When must a robber who swore travel after the person he robbed in order to pay him?",
+    "coreTension": "The robber must bring the payment to the owner himself, as far as Media. Yet not everything that he still owes makes him travel.",
+    "coreMove": "The Mishnah sets three cases where he need not go after the owner opposite three cases where he must, and the difference lies in what is left of the principal.",
+    "resolution": "He must go after the owner when the principal, or a perutah's worth of it, is still owed. When only the fifth or less than a perutah's worth of the principal remains, he does not have to go.",
+    "takeaway": {
+     "type": "legal_principle",
+     "text": "The Mishnah makes the robber go after the owner for a perutah's worth of the principal, and not for the fifth alone or for less than a perutah's worth of the principal."
+    },
+    "ahaMoment": "Forgiving has the same effect here as paying: in both lists, the principal or the fifth may have been either given or forgiven.",
+    "learningBlocker": "The owner's own agent and the agent of the court are treated differently. Rashi explains that the court's agent is an enactment of the Sages for the sake of those who repent, so that the robber need not spend a maneh (a sum of money) on the road.",
+    "memoryAnchor": "\"He must take it after him as far as Media.\""
+   },
+   "argumentFlow": [
+    {
+     "id": "s03-step-01",
+     "type": "case",
+     "label": "He robbed and swore",
+     "speaker": "Mishnah",
+     "text": "One robbed another of a perutah's worth and swore to him. Rashi explains that he swore falsely and then admitted it.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l30",
+       "vilnaLine": 30,
+       "note": "A perutah's worth"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l30",
+       "vilnaLine": 31,
+       "note": "And swore to him"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-02",
+     "type": "ruling",
+     "label": "As far as Media",
+     "speaker": "Mishnah",
+     "text": "He must take it after him as far as Media. Rashi explains that he has no atonement until he returns it to the person he robbed.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l30",
+       "vilnaLine": 31,
+       "note": "After him as far as Media"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-03",
+     "type": "ruling",
+     "label": "To whom he may give it",
+     "speaker": "Mishnah",
+     "text": "He may not give it to the owner's son or to his agent, but he may give it to an agent of the court.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l30",
+       "vilnaLine": 32,
+       "note": "Not to his son or his agent"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l30",
+       "vilnaLine": 32,
+       "note": "An agent of the court"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-04",
+     "type": "ruling",
+     "label": "If the owner died",
+     "speaker": "Mishnah",
+     "text": "If he died, the robber returns it to his heirs.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l30",
+       "vilnaLine": 33,
+       "note": "He returns it to his heirs"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-05",
+     "type": "ruling",
+     "label": "When he need not go",
+     "speaker": "Mishnah",
+     "text": "He gave the principal and not the fifth, or the owner forgave him the principal and not the fifth, or forgave him both except for less than a perutah's worth of the principal: he does not have to go after him.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l33",
+       "vilnaLine": 34,
+       "note": "The principal and not the fifth"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l33",
+       "vilnaLine": 36,
+       "note": "Except less than a perutah's worth"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l33",
+       "vilnaLine": 37,
+       "note": "He need not go after him"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-06",
+     "type": "distinction",
+     "label": "When he must go",
+     "speaker": "Mishnah",
+     "text": "He gave the fifth and not the principal, or the owner forgave him the fifth and not the principal, or forgave him both except for a perutah's worth of the principal: he must go after him.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l33",
+       "vilnaLine": 37,
+       "note": "He gave the fifth"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l33",
+       "vilnaLine": 38,
+       "note": "But not the principal"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l33",
+       "vilnaLine": 40,
+       "note": "He must go after him"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-07",
+     "type": "case",
+     "label": "An oath about the fifth",
+     "speaker": "Mishnah",
+     "text": "He gave him the principal and swore to him about the fifth. Rashi explains that this is a second oath, that he had given the fifth, and that he then admitted. The ruling is cut off at the end of the amud.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l41",
+       "vilnaLine": 41,
+       "note": "The principal given, the fifth sworn"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "Once the owner forgives nearly the whole debt, the robber never has to go after him.",
+     "correction": "If a perutah's worth of the principal was not forgiven, the Mishnah says that he must go after him. If less than that remains, he does not have to."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "journey",
+     "item": "A robber traveling to Media to bring the payment to the person he robbed"
+    },
+    {
+     "type": "contrast",
+     "item": "Principal paid and fifth still owed, beside fifth paid and principal still owed"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "The robber paid the principal but still owes the fifth. Must he go after the owner?",
+     "answer": "No. He must go after him if the principal, or a perutah's worth of it, is still owed.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l33",
+       "vilnaLine": 34,
+       "note": "The principal and not the fifth"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l33",
+       "vilnaLine": 37,
+       "note": "He need not go after him"
+      }
+     ]
+    },
+    {
+     "question": "To which agent may the robber give the payment?",
+     "answer": "To an agent of the court, but not to the agent of the person he robbed.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103a-l30",
+       "vilnaLine": 32,
+       "note": "An agent of the court"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "The Mishnah rules that one who robbed another of a perutah's worth and swore to him must take it after him as far as Media, or give it to an agent of the court. He does not have to go after him if only the fifth, or less than a perutah's worth of the principal, is still owed.",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "robbery",
+    "returning-what-was-robbed",
+    "oath",
+    "principal-and-fifth",
+    "perutah",
+    "agent-of-the-court"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  }
+ ],
+ "rashiTranslations": [
+  {
+   "vilnaLine": 1,
+   "en": "\"The seller is not compelled\" - to go back and write another deed of sale for the buyer, who should",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l01"
+   ]
+  },
+  {
+   "vilnaLine": 2,
+   "en": "have made a condition and informed him: Write my deed in the name of the Exilarch, so that if challengers come forward",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l01"
+   ]
+  },
+  {
+   "vilnaLine": 3,
+   "en": "I can show them that it is the Exilarch's, and write me another deed in my name, lest",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l01"
+   ]
+  },
+  {
+   "vilnaLine": 4,
+   "en": "the heirs of the Exilarch come, today or tomorrow, to claim it from me. \"And it was only protection",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l01",
+    "bavakamma-103a-l03"
+   ]
+  },
+  {
+   "vilnaLine": 5,
+   "en": "that I wanted\" - that is to say, I meant it",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l03"
+   ]
+  },
+  {
+   "vilnaLine": 6,
+   "en": "for safety. \"Panchaya\" is a term for strength, and another like it",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l03"
+   ]
+  },
+  {
+   "vilnaLine": 7,
+   "en": "is in [the chapter] \"HaIsha Shalom\" in Yevamot (115b):",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l03"
+   ]
+  },
+  {
+   "vilnaLine": 8,
+   "en": "\"he left it for protection [panchaya]\", about one who found a vessel with written",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l03"
+   ]
+  },
+  {
+   "vilnaLine": 9,
+   "en": "on it [the letter] kof, [for] korban; mem, [for] maaser [tithe]; tav, [for]",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l03"
+   ]
+  },
+  {
+   "vilnaLine": 10,
+   "en": "terumah. \"An arrangement\" - a condition. \"Where he said to them\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l03",
+    "bavakamma-103a-l10"
+   ]
+  },
+  {
+   "vilnaLine": 11,
+   "en": "the buyer, to the witnesses in front of the seller: \"See\", etc. But with",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l10"
+   ]
+  },
+  {
+   "vilnaLine": 12,
+   "en": "the seller himself he did not make a condition. \"I thought: another deed",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l10"
+   ]
+  },
+  {
+   "vilnaLine": 13,
+   "en": "from that one\", etc. - I thought",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l10"
+   ]
+  },
+  {
+   "vilnaLine": 14,
+   "en": "that you were saying to the witnesses: I want there to be written",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l10"
+   ]
+  },
+  {
+   "vilnaLine": 15,
+   "en": "for me another deed by the Exilarch.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l10"
+   ]
+  },
+  {
+   "vilnaLine": 16,
+   "en": "\"The owners of the flax sold it\" - in order",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l17"
+   ]
+  },
+  {
+   "vilnaLine": 17,
+   "en": "to give the money that they take for it to Rav Kahana.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l17"
+   ]
+  },
+  {
+   "vilnaLine": 18,
+   "en": "\"Do not take\" - because of interest. \"Like whom?",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l17",
+    "bavakamma-103a-l22"
+   ]
+  },
+  {
+   "vilnaLine": 19,
+   "en": "Like the people of the West\" - in astonishment, meaning",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l22"
+   ]
+  },
+  {
+   "vilnaLine": 20,
+   "en": "that we say: Who informed the buyers that they should transfer",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l22"
+   ]
+  },
+  {
+   "vilnaLine": 21,
+   "en": "their money to Rav Kahana? Therefore he did not acquire",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l22"
+   ]
+  },
+  {
+   "vilnaLine": 22,
+   "en": "it. \"Is that to say\" - what do we care about their transfer?",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l22",
+    "bavakamma-103a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 23,
+   "en": "Was Rav Kahana about to take money,",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 24,
+   "en": "so that he would be taking interest, having given him four and taking",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 25,
+   "en": "eight? Surely it was his flax that he was taking, and in any place",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 26,
+   "en": "where it was, it was his; and these people who sold it",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 27,
+   "en": "robbed it from him, and they pay its full value",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 28,
+   "en": "at the high price, as at the time of the robbery; and at the time of the robbery",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l24"
+   ]
+  },
+  {
+   "vilnaLine": 29,
+   "en": "it had already gone up. \"It was a matter of trust\" - for he gave them",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l24",
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 30,
+   "en": "money on trust, and they had no flax",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 31,
+   "en": "when they received the money, and they agreed with him, at the rate",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 32,
+   "en": "of the low price, to give him [flax] all year at this price,",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 33,
+   "en": "as we learned in Bava Metzia (72b): Once the market price has come out,",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 34,
+   "en": "one may agree on a price, even though this one does not have it, that one has it.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 35,
+   "en": "\"And Rav\" - who forbade him to take the money.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 36,
+   "en": "\"To his reasoning, as Rav said\" - in [the chapter] \"Eizehu Neshech\" (Bava Metzia 63a).",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 37,
+   "en": "\"One may make a trust\" - to give money at the rate",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 38,
+   "en": "of the present low price. \"With produce\" - to receive",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 39,
+   "en": "produce when the price is high. \"But one may not make",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 40,
+   "en": "a trust with money\" - when he comes, at the time of the high price,",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 41,
+   "en": "to receive his produce, the seller is forbidden to give him",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 42,
+   "en": "money at the present value, for it looks like interest, since he gave",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 43,
+   "en": "him two sela coins and takes four.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l27"
+   ]
+  },
+  {
+   "vilnaLine": 44,
+   "en": "Mishnah. \"And swore to him\" - falsely, and [then] admitted.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 45,
+   "en": "\"He must take it after him even to Media\" - for he has no",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 46,
+   "en": "atonement until he returns it to the very person who was robbed, as it is written:",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 47,
+   "en": "\"to the one whose it is\", etc. (Leviticus 5), and it is about",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 48,
+   "en": "one who swears falsely that this is written. \"He may not give it to his son\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 49,
+   "en": "[the son] of the one who was robbed, to take it to the one who was robbed; for if it is taken from him by force,",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 50,
+   "en": "[the robber] is obligated to return it, for it is not a return until",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 51,
+   "en": "it reaches his hand, as we have said. \"To an agent of the court\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 52,
+   "en": "it is an enactment that the Sages made, because of",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 53,
+   "en": "the enactment for those who repent, so that we do not oblige this one to spend",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 54,
+   "en": "a maneh on the cost of the road. \"And if he died\" - the one who was robbed; the robber returns it to the heirs of the one who was robbed.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l30"
+   ]
+  },
+  {
+   "vilnaLine": 55,
+   "en": "\"But did not give him the fifth\", or the one who was robbed forgave him the principal after",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l33"
+   ]
+  },
+  {
+   "vilnaLine": 56,
+   "en": "he admitted to him, but did not forgive him the fifth, or he forgave him this and",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l33"
+   ]
+  },
+  {
+   "vilnaLine": 57,
+   "en": "that, etc. \"He gave him the principal\" - after he had sworn and admitted and become liable for the principal",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l33",
+    "bavakamma-103a-l41"
+   ]
+  },
+  {
+   "vilnaLine": 58,
+   "en": "and the fifth, he swore to him a second oath about the fifth, that he had given it to him, and [then] admitted.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l41"
+   ]
+  },
+  {
+   "vilnaLine": 59,
+   "en": "This is",
+   "linkedGemaraLineIds": [
+    "bavakamma-103a-l42"
+   ]
+  }
+ ]
+}

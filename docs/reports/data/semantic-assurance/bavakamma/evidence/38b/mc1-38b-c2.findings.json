@@ -1,0 +1,244 @@
+{
+ "reviewId": "mc1-38b-c2",
+ "daf": "38b",
+ "pageReading": "Lines 1-8: continuing Ulla (from 38a), Moses's a fortiori about the Moabites; God answers that two good fledglings, Ruth and Naamah, will come from them; Ulla infers that had Rav Shmuel bar Yehuda's daughter been worthy of good offspring she would have lived. Lines 9-17: R. Chiyya bar Abba in the name of R. Yochanan: God withholds no creature's reward, even for refined speech: the elder said Moab (war forbidden, forced service allowed), the younger said Ben Ammi (even forced service forbidden). Lines 17-23: R. Chiyya bar Abba in the name of R. Yehoshua ben Korcha: hasten to a mitzvah; one night gave the elder four generations (Obed, Yishai, David, Solomon), the younger only from Rehoboam. Lines 23-28: baraita on Jew's and Samaritan's ox; R. Meir: Samaritan pays full damage, tam or mu'ad. Lines 29-35: Gemara asks whether R. Meir holds Samaritans are lion converts; contradicts from Niddah mishna on stains, showing he holds them true converts. Lines 35-36: R. Abbahu: a fine so Jews not assimilate. Lines 37-40: R. Zeira objects from the fine for a Samaritan girl. Lines 40-41: Abaye begins 'in order that not', cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "in the name of Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אמר ר' יהושע בן קרחה"
+   },
+   "problem": "The two names are exchanged throughout the topic. The reward teaching is Rabbi Chiyya bar Abba in the name of Rabbi Yochanan (line 9), and the mitzvah teaching is in the name of Rabbi Yehoshua ben Korcha (line 18); there is no 'Yochanan ben Korcha'.",
+   "fix": "Steps 1 to 3 and the first teaching: Rabbi Yochanan. Steps 4 to 6 and the second teaching: Rabbi Yehoshua ben Korcha."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "לעולם יקדים אדם לדבר מצוה"
+   },
+   "problem": "The page states no halachic ruling or conclusion that the halacha follows; these are aggadic teachings.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "חס הקב\"ה על ב' אומות"
+   },
+   "problem": "Nothing on the page speaks of any practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states the word as young birds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "פרידות. גוזלות"
+   },
+   "problem": "It is Rashi, not the Gemara, who explains peridot as young birds.",
+   "fix": "Rashi explains the word as young birds, and the Gemara names who is meant: Ruth and Naamah."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "The verse about Moab also permits something: war",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מלחמה הוא דלא הא אנגריא עביד בהו"
+   },
+   "problem": "The verse forbids war against Moab; what it leaves permitted is forced service.",
+   "fix": "The verse about Moab also leaves something permitted: forced service."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Abbahu separates the three rulings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "קנס הוא שקנס ר\"מ בממונם"
+   },
+   "problem": "Rabbi Abbahu deals with two rulings of Rabbi Meir (the ox and the bloodstains), and the word 'fine' is used for two things; the fields themselves list only two.",
+   "fix": "two rulings / two things"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "א\"ר אבהו קנס הוא"
+   },
+   "problem": "The answer that it is a fine is Rabbi Abbahu's, not Rabbi Zeira's, and it cites no Mishnah.",
+   "fix": "Rabbi Abbahu"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (negative dropped)",
+   "quote": "Jews should assimilate with their daughters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שקנסו שלא יטמעו ישראל בבנותיהם"
+   },
+   "problem": "The 'not' of שלא at the end of entry 9 is missing in both lines, so the comment reads that the fine is so that Jews should assimilate.",
+   "fix": "Entry 9: '...a fine that they imposed on them, so that' ; entry 10: 'Jews should not assimilate with their daughters. And it is enough with this' (or put 'not' in entry 9)."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not match its line",
+   "quote": "From among Jews\", etc. - in tractate Niddah (56b)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "דם נכרית טומאה אלא בעודו לח"
+   },
+   "problem": "The English of entries 30 and 38 is exchanged.",
+   "fix": "Entry 30: 'the blood of a non-Jewish woman any impurity except while it is still moist,' ; entry 38: '\"From among Jews\", etc. - in tractate Niddah (56b)'."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "are pure? And we answer it this way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "טמאין ותרצינן לה הכי"
+   },
+   "problem": "טמאין means impure; the question is whose stains are impure.",
+   "fix": "are impure? And we answer it this way: [Stains] from among Jews"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-038b-l40].en"
+   ],
+   "severity": "S3",
+   "rule": "P1: added gloss about a cut-off sentence",
+   "quote": "the reason the Sages did not revoke this fine is",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-038b-l40",
+    "quote": "אָמַר אַבָּיֵי"
+   },
+   "problem": "The amud has only 'Abaye said: In order'; the gloss that Abaye explains why the Sages did not revoke the fine comes from the next amud.",
+   "fix": "Abaye said: In order",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse citations outside the page were checked from memory only (II Kings 17, Leviticus 12 and 15, Deuteronomy 2:19, I Kings 14:31), and the Niddah and Ketubot folio references were not checked against those pages."
+ ]
+}

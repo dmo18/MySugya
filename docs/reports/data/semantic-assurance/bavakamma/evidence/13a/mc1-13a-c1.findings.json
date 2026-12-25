@@ -1,0 +1,287 @@
+{
+ "reviewId": "mc1-13a-c1",
+ "daf": "13a",
+ "pageReading": "Lines 1-3: finishing an objection from 12b, the Gemara asks \"let him answer: this is Rabbi Yosei HaGelili, this is the Rabbis\", and replies that priestly gifts differ, since priests receive them from the table of the Most High. Rashi: Rabbi Yosei HaGelili agrees about a firstborn in Temple times; \"owners' property\" is about peace offerings.\nLines 4-8: baraita. Rabbi Yosei HaGelili includes offerings of lesser sanctity which are his property; Ben Azzai includes peace offerings; Abba Yosei ben Dostai: Ben Azzai said it only about a firstborn.\nLines 8-17: what does \"peace offerings\" exclude? Not a firstborn, by an a fortiori from peace offerings; Rabbi Yochanan: the tithe, supported by a baraita on sale.\nLines 17-25: Ravina teaches the same on the last clause; not peace offerings, Rabbi Yochanan: the tithe, same baraita; objection from \"only\", left difficult.\nLines 26-28: Rava: property with no law of misuse, that is an ordinary person's; then let it say so; difficult.\nLines 28-31: Rabbi Abba: peace offerings that damaged, one collects from the meat and not the sacrificial portions. Obvious; needed for the meat corresponding to the portions.\nLines 32-35: whose view? For the Rabbis obvious, for Rabbi Natan it does not fit.\nLines 35-42: either. Rabbis: only with two bodies; with one body he could claim from wherever he wants (Rashi: so we would have thought). Rabbi Natan: there the ox owner says \"I found my ox in your pit\". Cut off; line 43 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].label",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Natan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר רבי אבא שלמים שהזיקו"
+   },
+   "problem": "Rabbi Abba and Rabbi Natan are exchanged throughout the topic. The Hebrew has Rabbi Abba state the ruling about peace offerings, and Rabbi Natan (lines 34, 36, 39) is the one who holds that what cannot be collected from one is collected from the other. The source notes of the same topic still name them correctly, so the screen contradicts itself.",
+   "fix": "Exchange the two names back in every listed field: Rabbi Abba says the ruling; Rabbi Natan holds that it is collected from the other."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אי בעית אימא רבי נתן איבעית אימא רבנן"
+   },
+   "problem": "The \"if you wish, say\" answer is the anonymous Gemara explaining whose view the ruling follows. It is not spoken by Rabbi Abba (nor by Rabbi Natan).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "מאי דלית לי לאשתלומי מהיאך משתלימנא מינך"
+   },
+   "problem": "No line on the page says the halacha follows this. The topic resolution says the discussion is cut off at the end of the amud, so P3 requires an empty ruling.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "נכסים שאין בהן דין מעילה"
+   },
+   "problem": "Nothing in Rava's words, the objection or Rashi speaks about doubts or stringency. The sentence is invented.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "here even Rabbi Yosei HaGelili disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "דאיהו נמי מודה בהא"
+   },
+   "problem": "Rashi says that Rabbi Yosei HaGelili too agrees that the priests received a firstborn from the table of the Most High while the Temple stands. The text says the opposite, and contradicts the topic's own aha moment and quiz.",
+   "fix": "here even Rabbi Yosei HaGelili agrees"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "as The Gemara states",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ממון בעלים הן בשלמים קאמר דבעלים ישראל"
+   },
+   "problem": "The contrast between a firstborn and a peace offering belonging to an Israelite is made by Rashi. The Gemara lines 1 to 3 mention only gifts of the priesthood.",
+   "fix": "as Rashi explains"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "comparing the three offerings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     12
+    ],
+    "quote": "ומה שלמים שטעונים סמיכה ונסכים ותנופת חזה ושוק אמרת ממון בעלים הוא בכור מבעיא"
+   },
+   "problem": "The rejection compares two offerings only, peace offerings and a firstborn. The tithe is not part of the comparison; it is named only afterwards by Rabbi Yochanan.",
+   "fix": "comparing the two offerings"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "another into a pit, [and we say]: with a tam",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "הגלילי ממון בעלים הן בשלמים"
+   },
+   "problem": "The English belongs to Rashi line 56 (the ox pushed into a pit), not to this line.",
+   "fix": "HaGelili says that they are the owners' property, it is about peace offerings"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "HaGelili says that they are the owners' property, it is about peace offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "חבירו לבור [ואמרינן] בתם בעל השור משלם רביע"
+   },
+   "problem": "The English belongs to Rashi line 6, not to this line about an ox that pushed another into a pit.",
+   "fix": "another into a pit, [and we say]: with a tam, the owner of the ox pays a quarter and the owner of the pit"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it is collected from the owner",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "לא משתלם מבעל"
+   },
+   "problem": "The Hebrew has \"not\": for the Rabbis, when it cannot be collected from the owner of the ox, it is not collected from the owner of the pit. The negative is dropped, giving Rabbi Natan's view.",
+   "fix": "it is not collected from the owner"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "just as there selling is [permitted] along with it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "לא ימכר ולא יגאל מה להלן מכירה עמו"
+   },
+   "problem": "Rashi has just quoted \"it shall not be sold\" about devoted property, so selling there is forbidden together with redemption. The bracket says the opposite and breaks the comparison with the tithe.",
+   "fix": "be redeemed\": just as there selling is [forbidden] along with it, so here"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-013a-l32b].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that disagrees with Rashi on the page",
+   "quote": "recovered only half its value from the owner of the ox",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-013a-l32b",
+    "quote": "כִּי לֵיכָּא לְאִשְׁתַּלּוֹמֵי מֵהַאי"
+   },
+   "problem": "Rashi on this page (entries 56 to 58) says that for the Rabbis, with a tam, the owner of the ox pays a quarter and the owner of the pit is exempt (בתם בעל השור משלם רביע ובעל הבור פטור). The gloss gives half. The amount is an added explanation and does not affect the argument.",
+   "fix": "recovered only part of its value from the owner of the ox",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-013a-l32a].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that disagrees with Rashi on the page",
+   "quote": "the Rabbis rule that liability is incurred exclusively by the owner of the ox",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-013a-l32a",
+    "quote": "אַלִּיבָּא דְּמַאן"
+   },
+   "problem": "Rashi on this page (entries 56 to 58) says that for the Rabbis, with a tam, the owner of the ox pays a quarter and the owner of the pit is exempt (בתם בעל השור משלם רביע ובעל הבור פטור). The gloss implies that for the Rabbis the ox owner pays the full half damages.",
+   "fix": "Do not state or imply the amount for the Rabbis, or give Rashi's amount.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 484,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The Hebrew was not compared with a printed Vilna.",
+  "Cross references (Menachot 61, Bechorot 32 and 60, Bava Kamma 53) were not opened. Whether the printed quarter in Rashi entry 56 is the right reading for the Rabbis cannot be decided from this page."
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-6a-c1",
+ "daf": "6a",
+ "pageReading": "Line 1: end of the answer on what fire includes: it scorched his plowed field and singed his stones. Lines 1-4: what does 'the common side' of the Mishnah include? Abaye: his stone, knife or load put on his roof that fell in an ordinary wind and did damage. Lines 4-8: if they damage while moving, that is fire. Lines 8-13: after they rest, if ownerless it is the pit for both Rav and Shmuel; if not ownerless, for Shmuel, who learns all from his pit, it is the pit. Lines 13-17: they are ownerless, unlike the pit since another force is involved; fire proves; fire goes and damages; the pit proves; the argument goes around. Lines 17-28: Rava: a pit rolled by feet of people and animals (Rashi: a stone put in the public domain); the Gemara asks the same questions; unlike the pit since his act did not cause it; the ox proves, the pit proves, the argument goes around. Lines 28-32: Rav Adda bar Ahava: the baraita on those who open gutters and clear caves, no permission in summer, permission in the rainy season, and liable to pay in any case. Lines 32-41: while moving it is his own force (Rashi: a person); after rest it is the pit; answer: ownerless, and unlike the pit since this is with permission. Line 42: catchword 'ox'; the argument is left open here.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel on objects blown off a roof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "אמר אביי לאתויי"
+   },
+   "problem": "Abaye gives the case of objects on a roof, not Shmuel. The two names are exchanged through the whole topic: the view that all are learned from his pit is also given to Abaye (steps 5 and 6, whats), although lines 8 to 9 and 12 to 13 say Rav and Shmuel, and Shmuel who says all are learned from his pit. This also contradicts the page summary and topics 2 and 3.",
+   "fix": "Name Abaye as the one who gives the roof case (title, whats, step 3 speaker, resolution, misconception and correction), and write 'for both Rav and Shmuel' in step 5 and 'for Shmuel' in step 6 and in whats for the not ownerless case."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of the three answers the objection to the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בור תוכיח וחזר הדין"
+   },
+   "problem": "Only two categories stand in this argument, fire and the pit. There is no third.",
+   "fix": "\"The argument goes around\" means that each of the two answers the objection to the other."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "speaker: Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אי דאפקרינהו בין לרב בין לשמואל היינו בור"
+   },
+   "problem": "The question 'What is the case?' and the objection that it is simply the pit are the anonymous Gemara's challenge to Rava's case, not Rava's own words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he put a stone in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "כגון הניח אבן ברה\"ר"
+   },
+   "problem": "The stone put down in the public domain is Rashi's example. The Gemara says only 'a pit that rolls by the feet of people and the feet of animals'.",
+   "fix": "Rashi explains that he put a stone in the public domain, and people and animals rolled it to another place, where it did damage."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, reversed term",
+   "quote": "The baraita holds them exempt even though they had permission",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אם הזיקו חייבים לשלם"
+   },
+   "problem": "The baraita says the opposite: they are liable to pay if they did damage.",
+   "fix": "The baraita holds them liable even though they had permission."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "אע\"פ שברשות אם הזיקו חייבים לשלם"
+   },
+   "problem": "Neither the Gemara nor Rashi on this page says anything about the Rambam or a later ruling.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "לעולם דאפקרינהו ולא דמי לבור"
+   },
+   "problem": "No ruling is stated on the page, and the discussion is cut off at the foot of the amud, as the topic's own resolution says. The bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "that it is notched all the way on both sides",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "שלא נפגמה מב' צדדין לגמרי"
+   },
+   "problem": "The negative is dropped. Rashi says the knife was not notched completely on both sides, which is his proof that the word means a partial effect.",
+   "fix": "about a notch in a knife, \"mesuchsechet\" on one side, that it is not notched all the way on both sides."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "that he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "הא מילתא דליחייב"
+   },
+   "problem": "The Hebrew says that he is liable: from the Mishnah's other cases we would not have learned liability for a thing not fit for fire.",
+   "fix": "from those of our Mishnah, that he is liable"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "tripped over them: \"And the argument goes around\" - for one can",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "דתרוייהו אמרי כל תקלה שהפקיר"
+   },
+   "problem": "This English belongs to Rashi 31. The Hebrew here says that both of them (Rav and Shmuel) say that any hazard he made ownerless.",
+   "fix": "for both of them say that any hazard that he made ownerless,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "for both of them say that any hazard that he made ownerless",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "נתקל בהן וחזר בהן הדין דאיכא"
+   },
+   "problem": "This English belongs to Rashi 19. The Hebrew here ends the comment about the ox and donkey that tripped, and opens the comment on 'the argument goes around'.",
+   "fix": "tripped over them: \"And the argument goes around\" - for one can"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-006a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, gloss does not fit Rashi",
+   "quote": "i.e., when they are placed in the public domain,",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-006a-l09",
+    "quote": "הָנֵי נָמֵי, תְּחִילַּת עֲשִׂיָּיתָן לְנֵזֶק"
+   },
+   "problem": "He placed the objects on the roof, not in the public domain. Rashi 25 to 27 explains that they are made for damage from the start because he should have had in mind that they would fall in an ordinary wind, so the moment meant is the placing on the roof.",
+   "fix": "i.e., when he placed them on the roof, where he should have expected them to fall in a common wind,",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 339,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The content of works Rashi cites on other pages (Chullin 17b, Bava Kamma 28b and 49b), which are not in the packet.",
+  "The printed Hebrew letters against a scan of the Vilna page."
+ ]
+}

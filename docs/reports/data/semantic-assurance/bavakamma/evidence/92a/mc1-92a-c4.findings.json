@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-92a-c4",
+ "daf": "92a",
+ "pageReading": "L1 end of a baraita from 91b: even if worth more money, the verse says only. L1-5 Shmuel tastes wine in dates from palms among vines and asks for their roots. L5-7 Rav Chisda has young palms uprooted: vines buy palms, not the reverse. L8-17 Mishnah: payment does not bring forgiveness until he asks; one who does not forgive is cruel (Avraham prayed); injure my body: liable even on condition of exemption; damage my property: exempt only with the condition; harm another: liable. L17-22 baraita: the sums are for shame, pain needs asking. L22-28 Gemara asks about a prophet's wife; R. Shmuel bar Nachmani in name of R. Yonatan answers; a non-Jew who should have learned. L28-33 closings: R. Elazar, a baraita, Ravina; school of R. Yannai on the hen. L33-39 Rava asks Rabbah bar Mari about one who prays for another: Iyov, then Avraham and Sarah. L39-42 thorn and cabbage, two verses. L42-52 Rava asks about the five brothers; answer in name of R. Yochanan; Yehuda objection; teaching of R. Yonatan on Yehuda's bones and Moshe's prayer. L52-55 poverty follows the poor: mishnah of the bikkurim baskets; Rava's own source is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for shame. \"But his pain\" - that he is distressed over",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "קני גופני אין שבחן"
+   },
+   "problem": "This English does not translate the line, which is about palms not buying vines and their small gain. It is the English of the line about shame and pain.",
+   "fix": "buy vines\" - their gain amounts only to something"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "buy vines\" - their gain amounts only to something",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "בושת הן: אבל צער"
+   },
+   "problem": "This English does not translate the line, which says these are for shame, and then explains the pain as worry over it.",
+   "fix": "for shame. \"But his pain\" - that he is distressed over"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "On condition to be obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "על מנת לפטור"
+   },
+   "problem": "The Hebrew says on condition to exempt, and the English reverses it to obligated.",
+   "fix": "\"On condition to be exempt\" - in the Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "\"if I do bring him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "אם לא אביאנו"
+   },
+   "problem": "Yehuda says \"if I do not bring him\". The \"not\" is dropped, which reverses the oath.",
+   "fix": "since he said to Yaakov, \"if I do not bring him"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "liable even on condition that he be obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "ע\"מ לפטור חייב"
+   },
+   "problem": "The Mishnah says one is liable even on condition that he be exempt, not obligated.",
+   "fix": "liable even on condition that he be exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yonatan, to Rabbah bar Mari",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אמר ליה רבא לרבה בר מרי"
+   },
+   "problem": "The one who asks about the five brothers, and who objects about Yehuda, is Rava. The write-up gives both to Rabbi Yonatan, also in display.whats.",
+   "fix": "Rava, to Rabbah bar Mari; and Rava as the objector"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[5].speaker",
+    "sugyot[4].argumentFlow[6].speaker",
+    "sugyot[4].argumentFlow[7].speaker",
+    "sugyot[4].argumentFlow[8].speaker",
+    "sugyot[4].argumentFlow[9].speaker",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אמר ר' שמואל בר נחמני אמר רבי יונתן"
+   },
+   "problem": "The teaching about Yehuda is said by Rabbi Shmuel bar Nachmani in the name of Rabbi Yonatan, not Rava.",
+   "fix": "in the name of Rabbi Yonatan; Rabbi Yonatan's teaching"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "אליבא דהלכתא"
+   },
+   "problem": "Nothing on the page states or derives any rule that a doubt is treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each saying is given three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "את אמרת מהתם ואנא"
+   },
+   "problem": "Each saying gets two sources, one from Rabbah bar Mari and one from Rava. The same topic's resolution says two.",
+   "fix": "each saying is given two sources"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah says that the sums named are for the shame",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ת\"ר כל"
+   },
+   "problem": "This statement is a baraita (tanu rabbanan) in the Gemara, not a Mishnah. Step 1 of the topic says Baraita.",
+   "fix": "A baraita says that the sums named are for the shame"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אשת האיש מכל מקום"
+   },
+   "problem": "The page states no halachic ruling here. This is an interpretation of verses in an aggadic passage, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "רבינא אמר שלש באיש"
+   },
+   "problem": "The count of three and four is Ravina's, not Rabbi Elazar's.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-092a-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor, verse placement",
+   "quote": "<b>and it is written</b> immediately following that",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-092a-l36",
+    "quote": "וּכְתִיב: ״וַה׳ פָּקַד"
+   },
+   "problem": "Genesis 21:1 does not immediately follow 20:17, because 20:18 stands between them. The Hebrew says only that it is written.",
+   "fix": "and it is written shortly afterward"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Whether the words וכבר לימד (line 25-26) mean taught or learned: the write-up says taught, the shown English says learned, and no Rashi on this page decides it.",
+  "Outside verse texts were checked from memory only."
+ ]
+}

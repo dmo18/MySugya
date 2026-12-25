@@ -1,0 +1,349 @@
+{
+ "reviewId": "mc1-30b-c1",
+ "daf": "30b",
+ "pageReading": "Line 1: end of the answer begun on 30a (Rav Ashi): the Mishnah says straw and stubble because they are slippery. Lines 1-3: on 'whoever comes first acquires', Rav says the things and their gain, Zeiri the gain only. Lines 4-5: they dispute whether the things were penalized because of the gain. Lines 6-7: objection to Rav from the Mishnah's dung clause, which lacks the rule. Line 8: taught in the first clause, true of the last. Lines 8-9: but it was taught about it, forbidden because of robbery. Lines 9-10: that is about robbing the one who already acquired. Lines 10-15: but another teaching permits straw and forbids dung. Lines 15-18: Rav Nachman bar Yitzchak: a penalty on the thing only where there is a gain. Lines 18-20: is the penalty immediate or when the gain comes? Lines 20-23: a proof from dung is rejected, as it was raised before Rav Nachman's answer; the question stays open. Lines 23-27: is this the dispute of Rabbi Meir (neither principal nor interest) and the Sages (principal only)? Lines 27-30: Rav fits even the Sages, since there the principal is permitted and here it does the damage. Lines 30-32: Zeiri fits even Rabbi Meir, since there the interest was set at the writing and here who says it will damage. Lines 32-35: a baraita: first opinion, acquired and forbidden as robbery; Rabban Shimon ben Gamliel, acquired and permitted. Lines 35-38: explained as the gain against the things themselves. Line 38: for Zeiri surely a Tannaitic dispute; for Rav? Lines 38-41: Rav: all agree the things were penalized, and they dispute whether it is taught; Rav Huna in the name of Rav: halacha but not taught; Rav Adda bar Ahava: halacha and taught. Lines 41-42: is that so? Rav Huna declared chushlei ownerless, Rav Adda bar Ahava declared ... (cut off; line 42 is the catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "a gain in value. \"In which there is interest\" - in which it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "להחליק כל כך: משרקי. מחליקין"
+   },
+   "problem": "The English belongs to Rashi entry 22 (the interest document). This line is about slipping and the gain in the public domain.",
+   "fix": "to make people slip. \"Slippery\" - they make people slip. \"In their gain\" - in the value he added to them in the public domain."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "to make people slip. \"Slippery\" - they make people slip. \"In their gain\" - in the value he added to them in the public domain.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "שיש בו רבית. שכתוב בו"
+   },
+   "problem": "The English belongs to Rashi entry 3. This line ends the comment on when the gain comes and opens the comment on the document with interest.",
+   "fix": "a gain in value. \"In which there is interest\" - in which it is written"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "this \"permitted because of robbery\", and even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "האי אסורין משום גזל ואפילו"
+   },
+   "problem": "Rashi says forbidden; the English says permitted, the reverse.",
+   "fix": "to the whole Mishnah\" - this \"forbidden because of robbery\", and even"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "for it is possible to say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "דליכא למימר"
+   },
+   "problem": "Rashi says that it is NOT possible to say that all agree they did not penalize, since Rabban Shimon penalizes. The English reverses this.",
+   "fix": "for it is not possible to say"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's case of dung",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "תנן ההופך את הגלל"
+   },
+   "problem": "The dung case quoted here is the Mishnah's own last clause (the Gemara contrasts its first and last clauses, and line 10 calls it our Mishnah), not a baraita. The topic's own summary says the Mishnah's case of dung.",
+   "fix": "The Mishnah's case of dung"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav; Zeiri",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "והא תני עלה"
+   },
+   "problem": "The anonymous Gemara raises this objection from a baraita. Neither Rav nor Zeiri speaks here, and it is in fact an objection to Rav.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "It accepts the proof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "ותסברא כי איירינן גלל מיקמי דלשני רב נחמן"
+   },
+   "problem": "The Gemara rejects the proof from dung (Is that reasonable?). The topic's own resolution says it is rejected.",
+   "fix": "It rejects the proof"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three possibilities in the Gemara's question?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לאלתר קנסינן או לכי מייתי שבחא קנסינן"
+   },
+   "problem": "The question has two possibilities, immediately or when the gain comes, and the answer lists only two.",
+   "fix": "What are the two possibilities in the Gemara's question?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "with a question mark at each of the three moments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לאלתר קנסינן או לכי מייתי שבחא קנסינן"
+   },
+   "problem": "Only two moments are in question: when the straw is put out and when it gains in value.",
+   "fix": "with a question mark at each of the two moments"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For the one who says that they penalized the things themselves",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     20
+    ],
+    "quote": "לאלתר קנסינן או לכי מייתי שבחא קנסינן"
+   },
+   "problem": "The question is left without an answer in these lines, so there is no ruling. The field presents an open question as a halachic conclusion.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אבל הכא מי יימר דמזיק"
+   },
+   "problem": "Nothing on the amud speaks of later practice. The unit ends with Zeiri's answer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רב הונא אמר רב הלכה ואין מורין כן רב אדא בר אהבה אמר הלכה"
+   },
+   "problem": "The two sages are exchanged. Rav Huna says in the name of Rav that it is the halacha but we do not teach so; Rav Adda bar Ahava says that it is the halacha and we teach so.",
+   "fix": "Rav Huna in the name of Rav, and Rav Adda bar Ahava"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava said in the name of Rav that it is the halacha, but we do not teach so. Rav Huna said that it is the halacha, and we teach so.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רב הונא אמר רב הלכה ואין מורין כן רב אדא בר אהבה אמר הלכה"
+   },
+   "problem": "The two sages are exchanged. Rav Huna says in the name of Rav that it is the halacha but we do not teach so; Rav Adda bar Ahava says that it is the halacha and we teach so.",
+   "fix": "Rav Huna said in the name of Rav that it is the halacha, but we do not teach so. Rav Adda bar Ahava said that it is the halacha, and we teach so."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava in the name of Rav says that we do not teach so, and Rav Huna says that we teach so.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רב הונא אמר רב הלכה ואין מורין כן רב אדא בר אהבה אמר הלכה"
+   },
+   "problem": "The two sages are exchanged. Rav Huna says in the name of Rav that it is the halacha but we do not teach so; Rav Adda bar Ahava says that it is the halacha and we teach so.",
+   "fix": "Rav Huna in the name of Rav says that we do not teach so, and Rav Adda bar Ahava says that we teach so."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava says in the name of Rav that it is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "רב הונא אמר רב הלכה ואין מורין כן רב אדא בר אהבה אמר הלכה"
+   },
+   "problem": "The two sages are exchanged. Rav Huna says in the name of Rav that it is the halacha but we do not teach so; Rav Adda bar Ahava says that it is the halacha and we teach so.",
+   "fix": "Rav Huna says in the name of Rav that it is the halacha."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav Adda bar Ahava declared chushlei ownerless",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "רב הונא אפקר חושלי"
+   },
+   "problem": "Rav Huna declared the chushlei ownerless, and Rashi (entries 35 and 36) says Rav Huna ruled that whoever comes first acquires it. Rav Adda bar Ahava is the one whose sentence is cut off. The step has both names exchanged.",
+   "fix": "But Rav Huna declared chushlei ownerless. Rashi explains that this was peeled barley that a man had spread out in the public domain to dry, and Rav Huna ruled that whoever comes first acquires it. The Gemara adds that Rav Adda bar Ahava declared something ownerless, and the sentence is cut off at the foot of the amud."
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rashi explains that this means that the lender set interest on the borrower",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "שם עליו נשך"
+   },
+   "problem": "\"This\" follows directly after \"who says that it will cause damage?\", so it seems to refer to that sentence. Rashi is explaining \"made a setting upon him\".",
+   "fix": "Rashi explains the setting: the lender set interest on the borrower, and transgressed \"you shall not set\"."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 521,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Whether the teaching opened with the formula 'as we learned' on line 10, which the shown English calls a baraita, is a baraita by an outside source (P19). The Mishnah lines of 30a in the packet lack its words about robbery, which supports the gloss, so it is not filed.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

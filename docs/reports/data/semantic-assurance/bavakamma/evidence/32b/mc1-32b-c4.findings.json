@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-32b-c4",
+ "daf": "32b",
+ "pageReading": "L1-3: end of the Friday greeting saying begun on 32a (Rabbi Chanina: Come and let us go out to greet the bride the queen; some say: to greet Shabbat); Rabbi Yannai wraps himself, stands and says Come bride. L4-5 Mishnah: chopping in public and damaging in private, private to public, private to another private: liable. L6-14 Gemara: all cases needed (one, one, then these two). L15-17 baraita: carpenter's shop, chip kills: without permission exempt, with permission liable. L17-18 what liable: Rabbi Yosei bar Chanina: four things, exempt from exile. L19-20 not like a forest. L21-23 Rava objects a fortiori. L24-26 Rava: exile not enough, close to intentional. L26-28 Rava objects from added lash; L28-29 Rav Shimi: erred in count; L29-31 Rava: he does not count (baraita: judges); Rav Shimi: the judge erred. L31-33 objection from stone into public domain; L33-36 Rav Shmuel bar Yitzchak: demolishing wall; at night; by day into dump; what dump. L36-39 Rav Pappa: dump used at night not by day, some sit. L39-42 Rav Pappa in Rava's name applies Rabbi Yosei bar Chanina to the first clause; L42-43 comparison of versions. L43-46 objection from blacksmith's shop; apprentice; master urging; thought he left; then another too. L47 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If one or three were taught",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "ואי תנא הנך תרתי"
+   },
+   "problem": "The Gemara supposes the Mishnah taught one case, or these two (תרתי), never three; there are also only two reasons for liability, not three. The same wrong number appears as 'If it taught these three', 'If it had taught these three' and 'Which three reasons'.",
+   "fix": "'If one or two were taught'; 'If it taught these two'; 'If it had taught these two'; 'Which two reasons for liability are missing'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 single word that reverses a statement",
+   "quote": "What does \"exempt\" mean?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "מאי חייב"
+   },
+   "problem": "The Gemara asks what 'liable' means, not what 'exempt' means; the step label itself says 'liable'.",
+   "fix": "What does \"liable\" mean?"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei bar Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "אמר רבא ק\"ו ומה יער"
+   },
+   "problem": "The a fortiori objection from the forest is said by Rava, not by Rabbi Yosei bar Chanina.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "since a Mishnah gives that task to the second judge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "והתניא גדול שבדיינין קורא והשני מונה"
+   },
+   "problem": "Rava's proof is introduced by והתניא, a baraita, not a Mishnah; step 3 and the quiz of the same topic say baraita.",
+   "fix": "since a baraita gives that task to the second judge"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ואיכא דמיקרי ויתיב מזיד לא הוי"
+   },
+   "problem": "Nothing on the page speaks of doubt or of any general rule of stringency; Rav Pappa only defines when this killing is neither intentional nor beyond control.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the lines",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב פפא [לא צריכא אלא] באשפה העשויה להפנות בלילה"
+   },
+   "problem": "The page states no halachic ruling here; Rav Pappa's answer only explains the case of the teaching, and the write-up derives a ruling itself.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.title",
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8 names",
+   "quote": "Rav Pappa bar Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "רב פפא משמיה דרבא מתני לה ארישא"
+   },
+   "problem": "The two names are exchanged: it is Rav Pappa, in the name of Rava, who teaches the words of Rabbi Yosei bar Chanina about the first clause. The text has 'Rabbi Yosei, in the name of Rava' teaching the words of a 'Rav Pappa bar Chanina'.",
+   "fix": "Rav Pappa, in the name of Rava, teaches Rabbi Yosei bar Chanina's words about the first clause (and 'Rav Pappa's version' in coreTension)."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "if he did die but was injured",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "אם לא מת אלא הוזק"
+   },
+   "problem": "Rashi says 'if he did not die but was injured'; the 'not' is dropped.",
+   "fix": "for four things\" - if he did not die but was injured,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en",
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of the wrong line",
+   "quote": "because it is not like a forest, all the more so the first clause.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "כרצון: לדעתו. שלא נטל רשות"
+   },
+   "problem": "The helper English of entries 12 and 29 is exchanged: entry 12 reads 'as willingly; of his own accord, he did not take permission', and entry 29 (שאינו דומה ליער כ\"ש ארישא) reads 'because it is not like a forest, all the more so the first clause'.",
+   "fix": "rashi[12]: 'as what he did willingly. \"Of his own accord\" - he did not take permission'; rashi[29]: 'because it is not like a forest, all the more so the first clause.'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "who is exempt to lashes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "שחייב מלקות"
+   },
+   "problem": "Rashi speaks of one who is liable to lashes, not exempt.",
+   "fix": "who is liable to lashes. \"One lash\" - more"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 617,
+  "rashiLinesChecked": 32,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Deuteronomy verse citations checked from memory only (no outside text).",
+  "Whether the stone teaching at line 31 is a Mishnah or a baraita (shown English says mishna) cannot be decided from the page."
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "reviewId": "mc1-112b-c1",
+ "daf": "112b",
+ "pageReading": "Lines 1 to 14: the amud opens with the end of Rabbi Avin's question from 112a, whether witnesses are accepted without the litigant (Rashi: a minor is like one who is absent). Rabbi Yirmeya objects from the baraita that adults and minors alike are liable (1 to 2). Rabbi Avin: Sumakhos's dispute is at your side (2 to 3). Rabbi Yirmeya protests: has everyone lined up with Sumakhos to take away what is mine (3 to 4)? The matter reaches Rabbi Abbahu, who cites Rav Yosef bar Chama from Rabbi Oshaya: a child who seized with his slaves and entered another's field is removed at once, and brings witnesses when grown (4 to 11). The Gemara rejects the comparison: there he has no holding from his father; where he has one, no (11 to 14).\nLines 14 to 27: Rav Ashi from Rabbi Shabtai: witnesses are accepted without the litigant. Rabbi Yochanan wonders at it. Rabbi Yosei bar Chanina received it from him for illness or travel, where he was sent for and did not come (14 to 19). Rav Yehuda from Shmuel says the same ruling; Mar Ukva limits it to a case that was opened, sent for, did not come; if not opened he can say he goes to the great court (20 to 24). Objection: also after opening; Ravina: the opponent holds a letter from the great court (25 to 27).\nLines 27 to 43: Rav confirms a document without the litigant, Rabbi Yochanan does not; Rav Sheshet explains from the ox owner's verse (27 to 33). Rava: the halacha is to confirm, even if he screams; time is given on request, then Monday, Thursday, Monday (33 to 37), then a peticha for ninety days in three thirties: borrowing, selling, the buyer getting money (37 to 41), then an adrachta (41). If he says he is not coming, or for a deposit, it is written at once (41 to 43).\nLines 43 to 54: the adrachta is on land, not movables, lest the lender use them up (43 to 45). If the lender has land it is written; rejected, lest it lose value (45 to 47). He is informed if near, not if far (47 to 48). Far with relatives or caravans: twelve months, like Ravina with Mar Acha (48 to 51); rejected, he was a forceful man; here only until an agent goes Tuesday, comes Wednesday, judgment Thursday (51 to 54).\nLines 54 to 58: Ravina: the agent of the Sages is believed like two, for excommunication and not for a peticha, which costs money (54 to 56). Ravina: a time is given through a woman or neighbors, only if he is not in the town (56 to 57). Line 58 is the catchword; the unit continues.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אבל היכא דאית ליה חזקה דאבוה לא"
+   },
+   "problem": "The page only separates a child with a holding from his father from one without. No general rule about doubts being treated stringently is stated here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     14
+    ],
+    "quote": "מי דמי התם הוא דמפקינן מיניה דלא קיימא ליה אחזקה דאבוה"
+   },
+   "problem": "The lines are the Gemara's rejection of a comparison. Nothing in them says that the halacha follows it, so a bottom line ruling is claimed that the page does not state.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8): two sages exchanged",
+   "quote": "Rabbi Shabtai wonders at it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "אמר רב אשי א\"ר שבתאי מקבלין עדים שלא בפני בעל דין תהי בה ר' יוחנן"
+   },
+   "problem": "The names are exchanged through the topic. Rav Ashi reports the ruling from Rabbi Shabtai, and Rabbi Yochanan is the one who wonders at it.",
+   "fix": "Rav Ashi reports Rabbi Shabtai's ruling, and Rabbi Yochanan wonders at it. Exchange the two names back in every listed field (step 1 speaker: Rav Ashi, in the name of Rabbi Shabtai; step 2 speaker: Rabbi Yochanan)."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav and Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     38
+    ],
+    "quote": "אמר רבא הלכתא"
+   },
+   "problem": "The peticha step continues Rava's halacha. Rav and Rabbi Yochanan spoke only about confirming the document (lines 27 to 29) and say nothing about a peticha.",
+   "fix": "Gemara, continuing from Rava's ruling"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In which three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אבל אמר לא אתינא לאלתר כתבינן והני מילי במלוה אבל בפקדון לאלתר כתבינן"
+   },
+   "problem": "The page gives two cases of immediate writing: one who says \"I am not coming\", and a deposit. The answer below the question also lists two.",
+   "fix": "In which two cases is the adrachta written immediately?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the lender's land may lie untilled and be worth less.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "קרקעות של מלוה תבור ותפחות מדמיה"
+   },
+   "problem": "The Gemara says only \"lest it lose value\". That it is the lender's land, lying untilled, is Rashi's explanation.",
+   "fix": "Rashi explains that the lender's land may lie untilled and be worth less."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara brings this and accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "ולא היא אדרכתא אמטלטלי לא כתבינן"
+   },
+   "problem": "The Gemara rejects the suggestion with \"that is not so\". The sentence says the opposite and contradicts its own next words.",
+   "fix": "The Gemara brings this and rejects it: \"that is not so\"."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: helper English of two lines exchanged",
+   "quote": "We believe him like two",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "חבירו דלית ליה להך תינוק בהך שדה חזקה דאבוה"
+   },
+   "problem": "The English of entries 4 and 33 is exchanged. Entry 4 speaks of the child who has no holding from his father in the field; entry 33 speaks of the agent who is believed like two because he does not lie.",
+   "fix": "rashi[4]: another person, where this child has no holding from his father in that field. But where. rashi[33]: \"We believe him like two\" - for he does not lie"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: English says the opposite of the Hebrew",
+   "quote": "we do take it away from him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "חזקה דאבוה לא מפקינן ליה מיניה"
+   },
+   "problem": "The Hebrew has \"not\": where the child has a holding from his father, it is not taken from him.",
+   "fix": "a holding from his father, we do not take it away from him,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "P7: helper English of two lines exchanged",
+   "quote": "When so-and-so returns, tell him to come.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "ידן ובית דין כותבין תחתיו במותב"
+   },
+   "problem": "The English of entries 16 and 44 is exchanged. Entry 16 is about the court writing its confirmation below the signatures; entry 44 is the message given to the neighbors (כשישוב פלוני אמרו לו לבא).",
+   "fix": "rashi[16]: of their hand, and the court writes below it: \"In a session. rashi[44]: \"When so-and-so returns, tell him to come.\""
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-112b-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss credits the reporter; P8",
+   "quote": "statement of Rav Ashi, and said:",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-112b-l14",
+    "quote": "אָמַר רַב אָשֵׁי אָמַר רַבִּי שַׁבְּתַאי"
+   },
+   "problem": "The added gloss calls the ruling Rav Ashi's, but Rav Ashi only reports it. The ruling Rabbi Yochanan wonders at is Rabbi Shabtai's.",
+   "fix": "wondered at this statement of Rabbi Shabbtai, and said:",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 715,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi 28 to 30 (Monday and Thursday) are printed after the Mar Acha comment, although their opening words stand on line 37 (segment l33), where they are linked. The opening words match that segment, so the placement is not filed; whether Rashi meant line 54 (judgment on Thursday) cannot be settled from the page.",
+  "The Hebrew letters were not compared with a printed Vilna page.",
+  "writeupFieldsChecked counts every stored value, ids and link coordinates included."
+ ]
+}

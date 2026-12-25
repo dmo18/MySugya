@@ -1,0 +1,316 @@
+{
+ "reviewId": "mc1-119b-c1",
+ "daf": "119b",
+ "pageReading": "Lines 1-4: the baraita begun on 119a continues: no more than three chubin, card along the weft and not the warp, even along the length and not the width, up to a handbreadth is allowed. Lines 4-5: two threads against the Mishnah's three; thick and thin. Lines 5-7: the opposite is taught about carding; cloak and sarbala. Lines 7-9: Rabbi Yirmeya asks if there and back is one or two; teiku. Lines 10-11: the opposite is taught about evening; cloak and belt.\nLines 12-15: baraita, no tufts from a carder unless custom makes them his; a stuffed cushion or pillow everywhere, acquired through a change. Lines 15-19: baraita on the weaver; woven means chains. Lines 19-23: baraita on the dyer; garments means felt. Lines 23-25: baraita on the tanner; trimmings and detached pieces to the owner, what is rinsed off to the tanner.\nLines 26-28: Rav Yehuda on katzra, then Rav Yehuda that all count toward techelet, but Yitzchak his son is particular. Lines 29-32: how much to sew; Rav Asi: a needle's length outside the needle; two readings. Lines 33-40: baraita on a shorter thread; the conclusion is as much again as a needle beyond the needle.\nLines 41-44: contradiction about the ma'atzad; Rava: two blades in our tanna's place, one in the baraita's. Lines 44-46: baraita on stonecutters, pruners, weeders and hoers; the test is whether the owner is particular. Lines 46-47: Rav Yehuda on dodder and chaziz; Ravina on Mata Mechasya. Line 48: end of chapter and tractate.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "לא קשיא הא בגלימא הא בהמיוני"
+   },
+   "problem": "Nothing on the page speaks of the practice of later generations. The unit ends with the answer about a cloak and a belt.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     11
+    ],
+    "quote": "הא בגלימא הא"
+   },
+   "problem": "The Gemara only reconciles sources here. It states no halachic ruling, and Rabbi Yirmeya's question stays unresolved. The bottom line is the takeaway dressed up as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita (continued from 119a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "והתניא איפכא"
+   },
+   "problem": "The step is the objection \"but the opposite is taught\", which the Gemara raises against the baraita. The baraita does not object to itself; the parallel carding objection is labelled Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that there are no garments unless he spun the wool.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "הא אין בגדים אא\"כ טוואן"
+   },
+   "problem": "This explanation is Rashi's comment. The Gemara only asks: now that one may buy spun, is it necessary to mention garments?",
+   "fix": "Rashi explains that there are no garments unless he spun the wool."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "The baraita forbids it in a place where the custom is that the tufts are his.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ובמקום שנהגו להיות שלו לוקחין"
+   },
+   "problem": "The baraita permits buying where the custom is that the tufts are his. The correction says the opposite, and contradicts step 1 and the bottom line of the same topic.",
+   "fix": "The baraita permits it in a place where the custom is that the tufts are his."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "א\"ר יהודה קצרא"
+   },
+   "problem": "The statements about the katzra, about all counting for techelet and about \"my son Yitzchak\" are Rav Yehuda's, not Rav Asi's. Yitzchak is therefore Rav Yehuda's son. The page summary names Rav Yehuda correctly, so the screen also contradicts itself.",
+   "fix": "Rav Yehuda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אמר רב אסי מלא מחט"
+   },
+   "problem": "The measure \"a needle's length outside the needle\" is stated by Rav Asi, not Rav Yehuda.",
+   "fix": "Rav Asi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three blades",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "איכא תרתי חציני"
+   },
+   "problem": "Rava says that in the place of our tanna there are two blades, the large kashil and the small ma'atzad. The step label and source notes also say two.",
+   "fix": "two blades"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sources use the word ma'atzad for different tools",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "באתרא דתנא ברא חד הוא דאיכא"
+   },
+   "problem": "Rava reconciles two sources, the Mishnah of our tanna and the one baraita. There is no third source about the ma'atzad.",
+   "fix": "the two sources use the word ma'atzad for different tools"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "so that the weft will come out of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "כדי שלא יצא הערב"
+   },
+   "problem": "The negative is missing. The wool is put in the reed so that the weft will NOT come out of it.",
+   "fix": "of the weft, so that the weft will not come out of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he did steal, and also",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "לא גנב ואי נמי גנבו"
+   },
+   "problem": "Rashi says that a whole garment he did not steal, and that even if he did steal it he acquired it through a change. The English drops the \"not\".",
+   "fix": "he did not steal, and also, if he did steal it, he acquired it through a change."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line, P7",
+   "quote": "\"Hadran alach Hagozel Batra\" [we will return to you, chapter Hagozel Batra], \"and completed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "קצרי בלשון ארמי וקצרא"
+   },
+   "problem": "The English is the closing formula of the chapter. The Hebrew line says that the launderer is called katzri in Aramaic. The English of lines 60 and 97 is exchanged.",
+   "fix": "katzri in the Aramaic language, and the katzra, which is what"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[97].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line, P7",
+   "quote": "katzri in the Aramaic language, and the katzra, which is what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     97
+    ],
+    "quote": "הדרן עלך הגוזל בתרא"
+   },
+   "problem": "The Hebrew line is the closing formula of the chapter. The English is the translation of line 60 about the launderer.",
+   "fix": "\"Hadran alach Hagozel Batra\" [we will return to you, chapter Hagozel Batra], \"and completed"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "two threads that come out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמר מר שני חוטין"
+   },
+   "problem": "The clause cited says only \"two threads\", and the baraita on 119a calls them the two upper threads that the launderer takes. \"That come out\" is not in the baraita.",
+   "fix": "The baraita lets a launderer take two threads",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-119b-l46].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 added gloss that fits Rashi poorly",
+   "quote": "as they grow on their own and no one tends to them",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-119b-l46",
+    "quote": "כְּשׁוּת וַחֲזִיז"
+   },
+   "problem": "The Hebrew gives no reason. Rashi explains chaziz as the young stalks of wheat and barley, which are ordinary sown crops, so \"grow on their own and no one tends to them\" does not fit it.",
+   "fix": "Omit the added reason.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 518,
+  "rashiLinesChecked": 98,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Rashi's Old French words: checked only against the surrounding Hebrew.",
+  "Tosefta references in the shown English: not in the packet.",
+  "The hadran segment (l48) has no shown English; there was nothing to compare."
+ ]
+}

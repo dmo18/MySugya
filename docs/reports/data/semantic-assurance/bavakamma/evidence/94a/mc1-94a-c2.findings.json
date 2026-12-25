@@ -1,0 +1,258 @@
+{
+ "reviewId": "mc1-94a-c2",
+ "daf": "94a",
+ "pageReading": "Lines 1-8: Beit Shammai forbid and Beit Hillel permit (opening words continued from 93b, taught by Guryon); Beit Shammai learn changed items from 'gam' and exclude offspring from 'hem'; Beit Hillel learn two exclusions from 'hem'; 'gam' is difficult for them. 8-26: baraitot of R. Eliezer ben Yaakov (challah from stolen wheat, lines 8-13), R. Shimon ben Elazar (gain in value, explained by Rav Sheshet, takanat hashavim, 13-20), R. Yishmael (pe'ah up to the pile, after smoothing tithe first, even from dough, 20-26). 26-39: Rav Pappa asks Abaye, Abaye says Beit Shammai and Beit Hillel did not disagree; Rava gives each statement a special reason. 39-49: Rabbi Yonatan's dilemma on R. Yishmael; extra 'taazov' needed for one who declared his vineyard ownerless. 49-58: Rav Yehuda in Shmuel's name rules like R. Shimon ben Elazar; contradiction with 'one does not appraise'; resolved for Rava; for Abaye another version of Shmuel begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yishmael ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ר' שמעון בן אלעזר מאי היא"
+   },
+   "problem": "The baraita on the gain in value is Rabbi Shimon ben Elazar's, not Rabbi Yishmael ben Elazar's.",
+   "fix": "Rabbi Shimon ben Elazar"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "משום ר' ישמעאל אמרו"
+   },
+   "problem": "The pe'ah baraita and the statement about the dough are Rabbi Yishmael's, not Rabbi Shimon's.",
+   "fix": "Rabbi Yishmael"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "תרתי שמעת מינה"
+   },
+   "problem": "Beit Hillel learn two things from the word 'they', not three; only two are listed, and the step label itself says Two.",
+   "fix": "two"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "הרי שלך לפניך דשינוי"
+   },
+   "problem": "Nothing on the amud speaks of practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (argumentFlow speaker)",
+   "quote": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "כדבעי ר' יונתן דבעי ר' יונתן"
+   },
+   "problem": "This step is the Gemara citing Rabbi Yonatan's question; no baraita is quoted on these lines.",
+   "fix": "Gemara, citing Rabbi Yonatan"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (obligated / exempt)",
+   "quote": "the tithe from which he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "ופטור מן המעשר"
+   },
+   "problem": "He is exempt from the tithe, not obligated.",
+   "fix": "Gifts to the poor that he owes, beside the tithe from which he is exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     57
+    ],
+    "quote": "אביי מתני הכי אמר רב יהודה"
+   },
+   "problem": "The bottom line states a ruling built from an open, cut-off question; it must be empty.",
+   "fix": "Empty string"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the prohibition in the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דמאספורק בית שמאי אוסרין"
+   },
+   "problem": "The prohibition discussed comes from the verse and from a baraita (taught by Guryon); no Mishnah on this page or the previous lines states it.",
+   "fix": "Does the verse's prohibition stay on the items after they have been changed?",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"after yourself\" is forgotten produce",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כדי שלא יפסיד עני"
+   },
+   "problem": "The English belongs to another line; the Hebrew says pe'ah, so that the poor person should not lose, for if.",
+   "fix": "pe'ah, so that the poor person should not lose. For if"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "pe'ah, so that the poor person should not lose",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "אחריך זו שכחה ולא"
+   },
+   "problem": "The English belongs to another line; the Hebrew says: of Chullin (there), 'after yourself' is forgotten produce, and it was not.",
+   "fix": "of Chullin (there): \"after yourself\" is forgotten produce. And it was not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "ownerless to be liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "הפקר לפטור ואע\"ג שפטור"
+   },
+   "problem": "Rashi says it is not considered ownerless so as to exempt (lifetor), not to be liable.",
+   "fix": "ownerless so as to exempt, even though he is exempt from the"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "that you should take its glory",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שלא תטול תפארתו"
+   },
+   "problem": "The Hebrew says you should not take its glory from it.",
+   "fix": "131a): that you should not take its glory [tif'arto] from it."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 725,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Rashi verse and tractate references checked only as far as the page and general verse knowledge allow",
+  "The printed Vilna layout against a scan"
+ ]
+}

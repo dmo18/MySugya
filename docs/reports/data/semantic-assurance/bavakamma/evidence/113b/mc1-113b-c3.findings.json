@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-113b-c3",
+ "daf": "113b",
+ "pageReading": "Lines 1-12: end of Rabbi Akiva's derivation (not pull the slave away; yikhol yiglom; be exact with the buyer); Rav Yosef: non-Jew vs ger toshav; Abaye: both in one verse; Rava: robbery vs canceling a loan; Abaye: Hebrew slave is a loan; Rava holds the body is owned. Lines 12-35: Rav Beivai bar Giddel for Rabbi Shimon Chasida (robbery forbidden, lost item permitted), verses via Rav Huna and Rav Chama bar Gurya for Rav; lost item in hand, Ravina; Pinchas ben Yair on desecration; Shmuel on error; incidents of Shmuel, Rav Kahana, Ravina, Rav Ashi. Lines 35-44: dina demalchuta, Rava's bridges, Abaye, Rava; king's agent; Rava on the granary partner and sharecropper, townsman for townsman, this year's tax. Lines 44-47: Rava on pens, Ravina on owners pursuing. Lines 47-50: Rava, some say Rav Huna, announces a ban on unasked testimony in a non-Jewish court; reason begins and breaks off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna, and some say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "מכריז רבא ואיתימא רב הונא"
+   },
+   "problem": "The print says Rava announced, and some say Rav Huna. The order of the primary and alternative attribution is reversed.",
+   "fix": "Rava, and some say Rav Huna"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is forbidden, when there is no desecration",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "גזל ממש שרי"
+   },
+   "problem": "Rashi says it is permitted (shari) when there is no desecration of God's name.",
+   "fix": "actual robbery, is permitted, when there is no desecration"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (text of another line)",
+   "quote": "fellows come, they cannot say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "הפקעת הלואתו הוא. שהלוהו"
+   },
+   "problem": "The English belongs to entry 49. This line reads 'his loan. It is canceling his loan, for he lent to him'.",
+   "fix": "his loan. \"Is canceling his loan\" - for he lent to him"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (text of another line)",
+   "quote": "for he lent to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "חביריו אין יכולין לומר"
+   },
+   "problem": "The English belongs to entry 14. This line reads 'his fellows cannot say, It was yours'.",
+   "fix": "fellows come, they cannot say, \"It was yours"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he does have to pay",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "ואין עליו לפרוע"
+   },
+   "problem": "Rashi says the sharecropper does not have to pay.",
+   "fix": "in the land itself, and he does not have to pay"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four took their shares home",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "והביאו שלשה חלקן"
+   },
+   "problem": "Rashi says three partners brought their shares home and the fourth was at the granary, not four.",
+   "fix": "three took their shares home and the fourth was found at the granary"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four have taken theirs home",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "והביאו שלשה חלקן"
+   },
+   "problem": "Only three partners took their shares home.",
+   "fix": "three have taken theirs home, and the fourth stands at the granary"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר רבא מאן דמשתכח"
+   },
+   "problem": "The statement about the one found at the granary is Rava's, not the unnamed Gemara's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rava accepts it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אי לא דינא דמלכותא"
+   },
+   "problem": "Rava rejects Abaye's suggestion: without the law of the kingdom the owners would not be giving up effectively.",
+   "fix": "Rava rejects it: without the law of the kingdom, how would they give up?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah speaks of an item",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ומצאתה דאתאי לידיה משמע"
+   },
+   "problem": "Ravina reads the verse 'and you found it'; no Mishnah is involved.",
+   "fix": "That the verse speaks of an item that has already come into one's hand, so the rule applies there too."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "הני דדיירי דרי בתוך התחום"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 / S2 added later practice",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "משמתינן ליה"
+   },
+   "problem": "The lines state the ban but do not say the halacha follows any conclusion.",
+   "fix": "A Jew who was not asked, and went and testified for a non-Jew in a non-Jewish court against a fellow Jew, is put under a ban."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-113b-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "to Babylonia agree that in the case of",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-113b-l47",
+    "quote": "דְּסָלְקִין לְעֵילָּא וּדְנָחֲתִין לְתַתָּא"
+   },
+   "problem": "The Hebrew announces to those who go up and those who go down; it does not say they agree.",
+   "fix": "Let those who ascend and those who descend know that...",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 175,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The cross references Kiddushin 20a and Arachin 30b in Rashi 4 were not looked up.",
+  "Verse wording and numbers were checked from memory only."
+ ]
+}

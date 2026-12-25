@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-101a-c1",
+ "daf": "101a",
+ "pageReading": "Line 1: כפרא דודי ends the explanation from 100b (Rashi: remains of dye left in the cauldron). Lines 1-6: baraita on wood given for a chair and made into a bench or the reverse; Rabbi Meir: the carpenter gives the value of the wood (Rashi: acquired by change); Rabbi Yehuda: the owner gives the lesser of expense and gain. Lines 6-11: Rabbi Meir concedes when an ugly chair or bench was made for a beautiful one. Lines 11-13: question, is there a gain of the dyes on the wool (Rashi: is appearance a significant matter). Lines 13-15: ground and soaked stolen dyes, rejected since acquired by change. Lines 15-19: dyes stolen already soaked; lines 19-22: rejected, the owner can claim the ruined dyes. Lines 22-26: the other side, the robber says take them; rejected, soap removes but makes no return. Lines 26-31: wool and dyes of one person; lines 31-32: objection, the wool rose in value; lines 32-33: dyed goods became cheap, or a kofa was dyed (Rashi: monkey, some say basket). Lines 33-36: Ravina, wool of one and dyes of another, dyed by a monkey. Lines 36-37: proof from a garment dyed with orla peels, burned. Lines 37-40: Rava, the Torah forbade benefit visible to the eyes, with a baraita deriving it from the verse. Lines 40-41: proof from seventh-year peels, answered from the word tihyeh. Line 42: catchword. The question is left open on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (reversed term)",
+   "quote": "Rabbi Meir disagrees to this reckoning",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ומודה רבי מאיר"
+   },
+   "problem": "The baraita says Rabbi Meir concedes in the case of the ugly chair or bench. The write-up says the opposite, and contradicts the other fields of the topic.",
+   "fix": "The baraita adds that Rabbi Meir concedes to this reckoning when a beautiful chair was ordered and an ugly chair was made"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The baraita sets three cases side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לעשות מהן כסא נאה ועשה מהן כסא כעור"
+   },
+   "problem": "The baraita sets two kinds of case side by side: a different item, and the ordered item made ugly. The sentence itself lists only two and then speaks of the first and the second.",
+   "fix": "The baraita sets two cases side by side"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואם היציאה יתירה על השבח נותן לו דמי השבח"
+   },
+   "problem": "Nothing on the page speaks of accepted practice in later generations. The baraita ends with Rabbi Meir's concession and the Gemara goes on to a new question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ר' מאיר אומר נותן לו דמי עציו"
+   },
+   "problem": "The position that the carpenter gives the value of the wood is Rabbi Meir's, named on the line. The next step names Rabbi Yehuda, so with this label the screen never says at this step whose view it is and it reads as the undisputed view of the baraita.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states the question as whether appearance counts as something.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "כלומר חזותא מילתא היא או לאו מילתא"
+   },
+   "problem": "The Gemara asks only whether there is a gain of the dyes on the wool. The restatement as whether appearance is a significant matter is Rashi's, as the summary, step 1 and the background item of this topic say.",
+   "fix": "Rashi explains the question as whether appearance counts as something."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "learns from the Mishnah that one may not eat the fruit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "תלמוד לומר וערלתם ערלתו את פריו"
+   },
+   "problem": "The baraita derives the prohibitions from the verse, not from a Mishnah. The derivation step and the misconception correction of this topic say so too.",
+   "fix": "a baraita is brought that learns from the verse that one may not eat the fruit, benefit from it, dye with it or light a lamp with it"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "שאני התם דאמר קרא תהיה בהויתה תהא"
+   },
+   "problem": "The lines state no halachic ruling of this kind. They answer two attempted proofs, and the topic's own resolution says neither one settles the question. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7 (English of another line)",
+   "quote": "he is returning [the dyes]. \"The dyed item became cheap\" - dyed wool",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לצמר כשהוא צבוע מאי: יש שבח"
+   },
+   "problem": "The English belongs to Rashi line 20 (קמהדר: דזול ציבעא. צמר צבוע). This line says: the wool when it is dyed, what is the law; and opens the comment \"There is a gain\".",
+   "fix": "the wool when it is dyed, what [is the law]? \"There is a gain"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7 (English of another line)",
+   "quote": "the wool when it is dyed, what [is the law]? \"There is a gain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "קמהדר: דזול ציבעא. צמר צבוע"
+   },
+   "problem": "The English belongs to Rashi line 16. This line ends the previous comment (he is returning) and opens the comment on the dyed item becoming cheap.",
+   "fix": "he is returning [the dyes]. \"The dyed item became cheap\" - dyed wool"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "It is permitted to do business with its fruits.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אסור לעשות סחורה בפירותיה"
+   },
+   "problem": "Rashi says it is forbidden to do business with seventh-year fruits.",
+   "fix": "It is forbidden to do business with its fruits."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "for the seventh year does apply to wood,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דעצים אין שביעית חלה עליהן"
+   },
+   "problem": "The negative is dropped. Rashi says the seventh year does not apply to wood, which is why peels of fruits are meant and not bark; the next line gives the reason, that wood is meant for fuel.",
+   "fix": "for the seventh year does not apply to wood,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 486,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The outside references in the shown English and in Rashi (Tosefta 10:8, Orla 3:1, Chullin 8a) and the source of the seventh-year statement, which the packet does not show"
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-7a-c2",
+ "daf": "7a",
+ "pageReading": "Lines 1-4: close of the objection from 6b (a creditor collects from middle land); if Rabbi Akiva holds a creditor too takes best land, one can refute: a creditor is strong in damages, the Temple weak. Lines 4-10: rather our ox gored a consecrated ox; 'his fellow' is no difficulty since Rabbi Akiva holds like Rabbi Shimon ben Menasya (baraita: Temple ox goring ordinary is exempt, ordinary goring Temple pays full, tam or muad). Lines 11-15: if so, perhaps everyone appraises by the injured party and Akiva and Yishmael differ only as RShbM vs Rabbis. Lines 15-20: rejected: what of 'the verse comes only', what of 'all the more so', and Rav Ashi: a baraita says it openly (Yishmael: injured party's best; Akiva: damager's best). Lines 21-24: Abaye asks Rava: 'best' only, yet a baraita includes anything worth money, even bran; answer: willingly vs against his will. Lines 25-27: Ulla b. Rav Ilai supports from yeshalem; Abaye: it does not say yeshulam, it can mean willingly. Lines 27-34: Abaye: rather as the Master (Rabba): baraita, owner of houses and fields with no buyer is fed poor man's tithe up to half; Master asks the case: if all land fell, feed him even much; rather all rose and his fell because he is pressed for money. Line 35: catchword, continues on 7b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava asks Abaye about a contradiction",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "רמי ליה אביי לרבא"
+   },
+   "problem": "Abaye and Rava are exchanged through the topic: Abaye puts the contradiction to Rava (steps 1 and 2), and it is Abaye (line 26) who objects that it does not say yeshulam, not Rava. The page summary says the opposite of these fields.",
+   "fix": "Abaye asks Rava; speakers of steps 1 and 2 are 'Abaye, to Rava'; the objection to the proof (step 5, whats, coreMove, resolution, takeaway, misconception, quiz) is Abaye's."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "the one who did damage pays the full damage, even for a tam.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "וחמשה]: משלם נזק שלם. וקדריש"
+   },
+   "problem": "Line 7 says 'and five]: pays full damages. And he expounds'; it has no 'even for a tam' and the English drops 'five' and 'and he expounds'. It carries the English of line 11.",
+   "fix": "and five]: \"He pays the full damage\" - and he expounds"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation / P7",
+   "quote": "and five]\": \"He pays the full damage\" - and he explains",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "משלם מזיק נזק שלם ואפילו תם"
+   },
+   "problem": "Line 11 says the one who did damage pays full damages, even a tam; the English shown is that of line 7 and loses 'even a tam'.",
+   "fix": "the one who did damage pays the full damage, even for a tam."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "it comes to be stringent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ולאקולי אתא"
+   },
+   "problem": "לאקולי means to be lenient, not stringent; the English reverses Rashi's point.",
+   "fix": "refers to the one who was harmed, and it comes to be lenient, that the one who did damage"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong polarity",
+   "quote": "for now it is worth two hundred zuz",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "אין שוה מאתים זוז"
+   },
+   "problem": "Rashi says that now it is NOT worth two hundred zuz; the English says it is.",
+   "fix": "him\" - for now it is not worth two hundred zuz, and we learned (there), \"If he had"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "obligated when it gores",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "של הדיוט פטור"
+   },
+   "problem": "A consecrated ox that gores an ordinary person's ox is exempt, not obligated.",
+   "fix": "A Temple ox: exempt when it gores, paid in full when it is gored."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "סבר לה כר\"ש בן מנסיא"
+   },
+   "problem": "The page gives no halachic ruling; it only explains Rabbi Akiva by the view of Rabbi Shimon ben Menasya.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "משלם נזק שלם"
+   },
+   "problem": "Neither the Gemara nor Rashi says anything about doubts or a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Sages who seem to argue about land",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ר' ישמעאל ור\"ע"
+   },
+   "problem": "The dispute about land is between two Sages, Rabbi Yishmael and Rabbi Akiva.",
+   "fix": "Could two Sages who seem to argue about land really be arguing only about the Temple?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Why does the Mishnah say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "כדמר דתניא"
+   },
+   "problem": "The source of the up-to-half rule is a baraita (dtanya), not a Mishnah.",
+   "fix": "Why does the baraita say that a landowner may be fed from the tithe for the poor only up to half?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S3 attribution of a quoted baraita",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דתניא ר\"ש"
+   },
+   "problem": "This step's words are the baraita of Rabbi Shimon ben Menasya, but the speaker is given only as the Gemara.",
+   "fix": "Baraita (Rabbi Shimon ben Menasya)",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "from a creditor all the more so",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "איכא למיפרך מה"
+   },
+   "problem": "The Gemara refutes learning the Temple from a creditor; it does not frame that learning as an all the more so inference.",
+   "fix": "Why can the Temple not be learned from a creditor?",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Exodus verse numbers were checked from memory only",
+  "Diagrams or images and layout were not checked",
+  "Vilna letters against a printed page"
+ ]
+}

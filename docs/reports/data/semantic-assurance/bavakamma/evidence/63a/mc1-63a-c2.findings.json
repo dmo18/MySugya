@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-63a-c2",
+ "daf": "63a",
+ "pageReading": "Lines 1-2 (continued from 62b): each specific word is expounded as general and specific by itself, but birds are not included. Lines 2-7: objection that one specific word would suffice; which one? Ox alone would give only altar animals, donkey alone only animals with firstborn sanctity. Lines 7-8: ox and donkey would suffice, so sheep includes birds. Lines 9-12: perhaps only kosher birds, which defile garments in the throat; answer: kol includes. Lines 13-20: objection from the tithe, where kol is expounded as general and specific; a baraita: produce from produce and grown from the ground. Lines 20-22: two answers, bakol general and kol including, or this kol includes. Lines 22-29: the passage already has a general, specific, general (guardians), so al kol devar pesha is including. Lines 29-32: why the specifics: exclude land, slaves, documents, and (garment) a non-distinct item. Lines 32-34: 'every lost item' for Rabbi Chiya bar Abba in the name of Rabbi Yochanan, cut off; line 35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "לאתויי עופות"
+   },
+   "problem": "The page says nothing about later generations or accepted practice; it only learns from 'sheep' that birds are included.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three answers.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ואיבעית אימא כל כללא הוא"
+   },
+   "problem": "The Gemara gives two answers (bakol against kol, or this kol is different), and the text itself lists only two.",
+   "fix": "The Gemara gives two answers."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three features does the baraita find",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "פרי מפרי וגידולי קרקע"
+   },
+   "problem": "The baraita names two features, produce from produce and grown from the ground, as the answer itself shows.",
+   "fix": "What two features does the baraita find in \"cattle, sheep, wine and strong drink\"?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "על כל דבר פשע למה לי ש\"מ ריבויא הוא"
+   },
+   "problem": "The page states no halachic ruling here; this is an exegetical discussion and the write-up adds that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8 names",
+   "quote": "Rabbi Yochanan bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לכדר' חייא בר אבא דאמר ר' חייא בר אבא אמר ר' יוחנן"
+   },
+   "problem": "The two sages are exchanged: the teaching is of Rabbi Chiya bar Abba in the name of Rabbi Yochanan.",
+   "fix": "Rabbi Chiya bar Abba, in the name of Rabbi Yochanan (speaker), and 'the teaching of Rabbi Chiya bar Abba' in the text, whats and question."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chiya bar Abba, in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "שלמה למעוטי דבר שאינו מסויים"
+   },
+   "problem": "The exclusion learned from 'garment' is the Gemara's own answer; Rabbi Chiya bar Abba is cited only afterwards, for 'for every lost item'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable for exempt)",
+   "quote": "is liable from kefel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "שאין לבעלים סימן בו שפטור מכפל"
+   },
+   "problem": "Rashi says an item with no identifying mark is exempt from kefel, the opposite of the text.",
+   "fix": "is exempt from kefel (double payment)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "why does the Mishnah go on to list specific things?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "כל הני פרטי למה לי"
+   },
+   "problem": "The specific words being asked about are in the verse (Exodus 22:8), not in any Mishnah.",
+   "fix": "why does the verse go on to list specific things?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another line)",
+   "quote": "by itself, as you said, since in the first verse too kefel is written. Rather, learn from this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "נכתוב אלא חד מהני פרטי דבעלי"
+   },
+   "problem": "The English shown is that of Rashi line 46; this line says to write only one of these specific words of living (creatures).",
+   "fix": "write only one of these specific words of living"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English belongs to another line)",
+   "quote": "only one of these specific words of living",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "בקרא קמא נמי כפילא כתיב"
+   },
+   "problem": "The English shown is that of Rashi line 9; this line says 'by itself, as you said, since in the first verse too kefel is written; rather, learn from this'.",
+   "fix": "by itself, as you said, since in the first verse too kefel is written. Rather, learn from this"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "for kefel we do expound a general term",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ולענין כפל [לא] דרשינן כלל"
+   },
+   "problem": "Rashi (with the bracketed לא) says that for kefel we do not expound it as a general and specific term.",
+   "fix": "and for kefel we do not expound a general term"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (obligated for exempt)",
+   "quote": "for it is obligated from kefel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "סימן בו שפטור מכפל"
+   },
+   "problem": "שפטור means that one is exempt from double payment, not obligated.",
+   "fix": "for which one is exempt from kefel"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis: one of two answers",
+   "quote": "Bakol is a general term; kol is an including word.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ואיבעית אימא כל כללא הוא"
+   },
+   "problem": "The anchor keeps only the first answer; the second holds that kol is generally a general term.",
+   "fix": "This \"every\" is an including word.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-063a-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss runs ahead of the argument",
+   "quote": "Since the Torah listed several animals, birds are included.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-063a-l02",
+    "quote": "אִם כֵּן, נִכְתּוֹב"
+   },
+   "problem": "The gloss states the conclusion inside the objection; the Gemara reaches it only after testing 'ox' and 'donkey', from the extra word 'sheep'.",
+   "fix": "Delete the gloss sentence.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Printed Hebrew against a scan of the page",
+  "Rashi quotations from Chullin 100b and Bava Metzia 27a beyond what stands on this page"
+ ]
+}

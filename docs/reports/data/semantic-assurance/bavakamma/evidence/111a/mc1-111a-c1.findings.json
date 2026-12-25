@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-111a-c1",
+ "daf": "111a",
+ "pageReading": "Lines 1-2: end of the answer begun on 110b: she is content with anything, as in Reish Lakish's saying, better to sit as two bodies than as a widow. Lines 2-6: baraita on guilt offering to Yehoyariv and money to Yedaya: Rabbi Yehuda sends the money to the offering, the Sages the offering to the money. Lines 6-9: if each received in its own watch, each acquired. Lines 9-16: Rava: both were given in Yehoyariv's watch; Rabbi Yehuda penalizes Yedaya, the Sages penalize Yehoyariv for taking the offering before the money. Lines 16-21: Rabbi on Rabbi Yehuda's view: if Yehoyariv already offered it, another is brought and Yedaya offers it; what Yehoyariv acquired is the hide (Rava). Lines 21-26: Rabbi: if it exists, offering to money; the Gemara: Yehoyariv's watch left without claiming and so waived. Lines 26-31: another baraita: money to offering; the Gemara: both watches left without claiming, so back to the first rule. Lines 31-36: source that money comes first: Rava cites Numbers 5:8; a Sage objects from 'besides the burnt offering of the morning', a baraita and Rava's own reading; Rava answers that his source is 'with which he will atone'. Lines 36-41: baraita on misuse: ram and principal both hold back, principal comes first, the fifth does not hold back; consecrated and ordinary property teach each other. Line 42: end of the chapter. The dispute of Rabbi Yehuda and the Sages is left undecided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "when she rejects a betrothal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דמינח ניחא לה בכל דהו"
+   },
+   "problem": "The Gemara and Rashi speak of a woman who is content to be betrothed. Nobody here rejects a betrothal.",
+   "fix": "What does the Gemara assume a woman has in mind when she accepts a betrothal?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "כריש לקיש דאמר"
+   },
+   "problem": "The comparison to Reish Lakish and his saying are the Gemara's own words on lines 1 and 2. Rashi only explains the words tan du.",
+   "fix": "Gemara, citing Reish Lakish"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "נתן אשם ליהויריב וכסף לידעיה"
+   },
+   "problem": "There are two watches, Yehoyariv and Yedaya, and two sides in the dispute, Rabbi Yehuda and the Sages. The text says 'the three sides differ', 'three priestly watches', 'how are the three brought together' and 'Yehoyariv and Yedaya are three priestly watches'. (The 'three baraitot' of Rabbi Yehuda HaNasi in whats is correct.)",
+   "fix": "the two sides differ; When two priestly watches; how are the two brought together; are two priestly watches"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "כגון דנפק משמרתו דיהויריב ולא תבעו"
+   },
+   "problem": "Only two baraitot are explained by which watch left without a claim (lines 21 to 26 and lines 26 to 31), and only two cases of silence exist. The first baraita of Rabbi Yehuda HaNasi is about an offering already brought. The text says 'each of the last three baraitot' and 'the three cases'.",
+   "fix": "each of the last two baraitot; Silence works differently in the two cases"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר רבי לדברי רבי יהודה"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or a ruling for Rabbi Yehuda, and the topic's own resolution says the dispute is not decided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Rabbi Yehuda HaNasi, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "הכא במאי עסקינן כגון דנפק"
+   },
+   "problem": "This step is the Gemara's answer to its own objection, in the Gemara's formula. It is not the wording of the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah is written in the future tense",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "דכתיב בלשון עתיד מדלא כתיב אשר כיפר"
+   },
+   "problem": "Rashi speaks of the words of the verse (Numbers 5:8), 'with which he will atone', not of the Mishnah.",
+   "fix": "Rashi explains that the verse is written in the future tense"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אנא מאשר יכפר בו נפקא ליה"
+   },
+   "problem": "The lines only give Rava's source in the verse. They do not state a halachic ruling or say that the halacha follows him.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "is the principal, as was said above (page 110a), so too \"guilt\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "לקמן ינתן אשם השני לידעיה"
+   },
+   "problem": "This is the English of Rashi line 37. Line 11 says that the second guilt offering is given to Yedaya, and opens the next comment.",
+   "fix": "further on, the second guilt offering is to be given to Yedaya. \"For what"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English belongs to another line",
+   "quote": "further on, the second guilt offering is to be given to Yedaya. \"For what",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "קרן הוא כדאמר לעיל"
+   },
+   "problem": "This is the English of Rashi line 11. Line 37 says that the guilt written about robbing a convert is the principal, as said above on 110a.",
+   "fix": "is the principal, as was said above (page 110a), so too \"guilt\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed negative",
+   "quote": "but where they did make a claim, they waived it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אבל היכא דלא תבעו מחלו"
+   },
+   "problem": "The Hebrew says that they did not claim. The mistaken thought is that failing to claim is a waiver.",
+   "fix": "but where they did not make a claim, they waived it in favor of the sons of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed negative",
+   "quote": "also did claim the guilt offering during their watch",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "נמי לא תבעו לאשם במשמרתן"
+   },
+   "problem": "The Hebrew says that the sons of Yedaya also did not claim the guilt offering, which is why the money goes back to it.",
+   "fix": "also did not claim the guilt offering during their watch, there goes back"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 576,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "The Tosefta reference numbers in the shown English, which the packet does not show.",
+  "Whether lines 40 and 41 (each teaches the other) are the baraita's own continuation or the Gemara's: the page does not mark it.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

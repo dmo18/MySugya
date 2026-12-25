@@ -1,0 +1,295 @@
+{
+ "reviewId": "mc1-116a-c1",
+ "daf": "116a",
+ "pageReading": "Lines 1 to 5: the end of a baraita begun on 115b. All poured out; Beit Hillel: sprinkling. Rabbi Yishmael son of Rabbi Yosei decides: house, sprinkling; field, poured out; another version: old, sprinkling; new, poured out. He is told that a third decision does not decide. Rashi: neither side mentioned house and field, so the reason is his own. Lines 6 to 16: the Mishnah's 'I will save yours'. Why can the other not say 'I was joking with you'? A baraita: one fleeing prison who says 'take a dinar and take me across' owes only the wage. Answer: our case is like its latter part, 'take this dinar as your wage', paid in full. Rami bar Chama: a fisherman who loses fish worth a zuz. Rashi: in our Mishnah too the loss is evident. Lines 16 to 23: the river and two donkeys; both cases are needed, loss by hand and loss by itself. Lines 24 to 25: Rav Kahana asks Rav about one who went down to save and whose own came up by itself; from Heaven they had mercy on him. Lines 26 to 29: Rav Safra, the caravan and the lion; he went ahead and acquired his uneaten donkey. Lines 29 to 32: Rav Acha of Difti asks Ravina why he needed to acquire it; Ravina: to be on the safe side. Lines 32 to 33: Rav asks Rabbi about one who did not save; only his wage. Line 33: an objection from one who hires a worker opens and is cut off; line 34 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "אין הכרעה שלישית מכרעת"
+   },
+   "problem": "Nothing on the amud speaks of later practice. The lines end with the reply that a third decision does not decide.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "אמרו לו אין הכרעה שלישית מכרעת"
+   },
+   "problem": "The page states no halachic ruling between Beit Shammai and Beit Hillel here, only a reply rejecting the deciding view. The topic's own resolution says these lines do not say which view is followed.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rashi explains that in our baraita too, the loss is evident",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ומתני' נמי הרי הפסידו ניכר"
+   },
+   "problem": "Rashi says this of our Mishnah, not of the baraita. The point is that the Mishnah's case resembles the baraita's fisherman. Step 6 of the same topic says Mishnah, so the screen also contradicts itself.",
+   "fix": "Rashi explains that in our Mishnah too, the loss is evident."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "והיינו בשכרו דקתני טול דינר בשכר שאתה מפסיד כאן"
+   },
+   "problem": "Neither the Gemara nor Rashi on this amud mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Rashi explains that there too the loss is evident.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ומתני' נמי הרי הפסידו ניכר"
+   },
+   "problem": "'There too' follows directly on 'the end of the baraita', so it can be read as the baraita. Rashi's 'too' is about our Mishnah.",
+   "fix": "Rashi explains that in our Mishnah too the loss is evident.",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of its three cases ... The three cases differ ... the same three cases ... The three donkeys ... a river sweeping away three donkeys",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "שטף נהר חמורו וחמור חבירו"
+   },
+   "problem": "The Mishnah line names two donkeys, his and his fellow's, and the Gemara compares two cases, the first and the latter (קמייתא and סיפא). The other fields of the topic say both cases.",
+   "fix": "Say two in every place: one of its two cases; the two cases differ; the same two cases; the two donkeys; two donkeys."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Safra asks Rav ... Rav Safra's question ... Rav answers Rav Safra ... Rav Safra, asking Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "בעא מיניה רב כהנא מרב"
+   },
+   "problem": "The one who asks Rav is Rav Kahana. Rav Safra is the man of the lion story. The two names are exchanged through the topic, against the summary and the Hebrew.",
+   "fix": "Rav Kahana asks Rav; Rav Kahana's question; Rav answers Rav Kahana; speaker: Rav Kahana, asking Rav."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person, P8",
+   "quote": "The Gemara compares this to Rav Kahana ... Rav Kahana gave up the donkey ... the lion did not eat Rav Kahana's donkey ... Rav Kahana and the lion ... the case of Rav Kahana ... When Rav Kahana's time came ... Rav Kahana did it to be on the safe side ... Rav Kahana had to acquire the donkey ... Rav Kahana acted to be on the safe side ... why Rav Kahana needed to acquire the donkey ... Rav Kahana made it ownerless",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     29
+    ],
+    "quote": "דרב ספרא הוה קא אזיל בשיירתא"
+   },
+   "problem": "The man in the caravan whose donkey the lion did not eat, and who went ahead and acquired it, is Rav Safra, not Rav Kahana. The step source notes and the summary say Rav Safra.",
+   "fix": "Replace Rav Kahana with Rav Safra in every one of these places."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "א\"ל רב ספרא לרווחא דמילתא הוא דעבד"
+   },
+   "problem": "The reply is Ravina's: Rav Acha of Difti addressed Ravina, and he said to him. The topic's own overview and first misconception also say that Ravina answers.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "if it became pure in the field",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "נטמא בשדה תשפך"
+   },
+   "problem": "The Hebrew says it became impure. The English says the opposite.",
+   "fix": "sprinkling; Rabbi Shimon says, if it became impure in the field, it must be poured out,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "evident. \"He loses it by hand\" - he pours out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "הכל בבית תעשה זילוף דטעמא"
+   },
+   "problem": "This is the English of Rashi line 23. Line 8 finishes Rabbi Shimon's example: all of it; in the house, it should be used for sprinkling; for the reasoning.",
+   "fix": "all of it; in the house, it should be used for sprinkling. For [there, with] the reasoning"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "all of it; in the house, it should be used for sprinkling. For [there, with] the reasoning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "ניכר: דבידים קא פסיד. שופך את"
+   },
+   "problem": "This is the English of Rashi line 8. Line 23 says that the loss is evident, and then opens the comment on losing it by hand.",
+   "fix": "evident. \"He loses it by hand\" - he pours out"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "here, where they did reveal their view that there should be",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "הכא דאינהו לא גלו דעתייהו דליהוי שום מידי חילוק"
+   },
+   "problem": "The Hebrew has לא: they did not reveal any view that there should be a distinction between house and field. That is why his reason is his own. The English says the opposite.",
+   "fix": "here, where they did not reveal their view that there should be"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 514,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Whether the baraita text and the Exodus and Shabbat references in Rashi match their sources beyond what the packet shows.",
+  "The end of the objection in line 33, which stands on the next amud."
+ ]
+}

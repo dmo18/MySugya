@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-41a-c3",
+ "daf": "41a",
+ "pageReading": "Lines 1-9: The amud opens inside Abaye's words from 40b: one might think the ox is like one that killed her, and the teaching says not. Rava: it had relations with her and did kill her; the horn means harm, this act means its own pleasure. They differ on an ox that trampled a child in the injured party's courtyard: Abaye, kofer; Rava, none. A baraita supports Rav: the stadium ox is not liable to death and is fit for the altar, as if compelled.\nLines 9-14: Mishnah: ox that killed a person, mu'ad pays kofer, tam exempt, both liable to death; same for boy and girl; slave or maidservant thirty sela whatever the worth.\nLines 14-34: Gemara: if a tam is killed, how is there a mu'ad? Rabbah: assessed for three people. Rav Ashi: assessment is nothing; it endangered three. Rav Zevid: three animals (challenged). Rav Shimi: three non-Jews (challenged). Reish Lakish: three tereifah people (challenged). Rav Pappa: killed and fled to the marsh. Rav Acha son of Rav Ika: the refuting witnesses were refuted; well if the ox must be made mu'ad, but if the man must be warned he can say he did not know; answer, they say he stood by it each time. Ravina: they recognize the owner and not the ox; he should have guarded the whole herd.\nLines 34-56: Baraita: a stoned ox is a nevelah anyway, so 'its flesh shall not be eaten' forbids it even if slaughtered after the verdict; benefit is learned from 'the owner shall be clear', explained by Shimon ben Zoma. Gemara: perhaps slaughtered it is permitted and the verse bans benefit from a stoned ox, as Rabbi Abbahu said in the name of Rabbi Elazar. Reply: then it should say 'shall not benefit', or omit 'its flesh'; so it forbids even a slaughtered ox. Mar Zutra's objection is cut off; line 56 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a stadium ox is not exempt to death",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שור האיצטדין אינו חייב מיתה"
+   },
+   "problem": "The baraita says the stadium ox is not liable to death. 'Not exempt' says the opposite.",
+   "fix": "a stadium ox is not liable to death"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "forty sela",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "נותן שלשים סלעים"
+   },
+   "problem": "The Mishnah gives thirty sela for a slave or a maidservant, not forty. The topic's own notes, tag and quiz say thirty.",
+   "fix": "thirty sela, in every one of these fields"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "מועד משלם כופר ותם פטור מן הכופר וזה וזה חייבין מיתה"
+   },
+   "problem": "Nothing on the page speaks of later practice. The lines only state the Mishnah's rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "for a tam too the Mishnah says \"it shall surely be stoned\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דבתם נמי כתיב סקל יסקל"
+   },
+   "problem": "Rashi cites what is written in the Torah. The words are a verse, not the Mishnah.",
+   "fix": "Rashi explains that for a tam too it is written, \"it shall surely be stoned\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shimon ben Zoma",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     45
+    ],
+    "quote": "וממאי דלא יאכל את בשרו להיכא דשחטו אחר שנגמר דינו"
+   },
+   "problem": "The challenge is the Gemara's own question about the baraita. Shimon ben Zoma's words end with 'no benefit at all' on line 43.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar ... in the name of Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דאמר רבי אבהו אמר ר' אלעזר"
+   },
+   "problem": "The two sages are exchanged. Rabbi Abbahu reports the rule in the name of Rabbi Elazar.",
+   "fix": "Rabbi Abbahu, in the name of Rabbi Elazar"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong name credited, P8",
+   "quote": "This would follow Rabbi Elazar.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "דאסור בהנאה הוא כדר' אבהו"
+   },
+   "problem": "The Gemara names Rabbi Abbahu here ('in accordance with Rabbi Abbahu'). Rabbi Elazar is named only afterwards as his source. Same exchange of names as F6.",
+   "fix": "This would follow Rabbi Abbahu.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "מתקיף לה מר זוטרא אימא הני מילי"
+   },
+   "problem": "The page states no halachic conclusion. The discussion is cut off in Mar Zutra's objection, and the topic's own resolution and takeaway call it open, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation, English of another line",
+   "quote": "and when it gored a third goring, and they testified against it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בבן וכן בבת. בן קטן ותינוקת"
+   },
+   "problem": "The English belongs to Rashi line 21. This line explains the Mishnah's boy and girl as a small boy and a small girl.",
+   "fix": "for a boy and so it is for a girl\" - a small boy and a small"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation, English of another line",
+   "quote": "for a boy and so it is for a girl\" - a small boy and a small",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "וכשנגח נגיחה שלישית והעידו בו"
+   },
+   "problem": "The English belongs to Rashi line 5. This line speaks of the third goring and the testimony about it.",
+   "fix": "and when it gored a third goring, and they testified against it,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "when the witnesses who testify about it do recognize",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אין מכירין את השור ובג' הוכר"
+   },
+   "problem": "Rashi says the witnesses do not recognize the ox; only at the third was it recognized. The negative is lost.",
+   "fix": "when the witnesses who testify about it do not recognize"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "that it is permitted if he slaughtered it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "דאסור אם שחטו"
+   },
+   "problem": "Rashi says 'that it is forbidden if he slaughtered it'. The English says permitted.",
+   "fix": "\"Say that these words\" - that it is forbidden if he slaughtered it."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-041a-l48].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 English beyond its own segment",
+   "quote": "are indicated. This is so unless the verse specifies for you",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-041a-l48",
+    "quote": "וְאֶחָד אִיסּוּר הֲנָאָה בַּמַּשְׁמָע"
+   },
+   "problem": "This segment's Hebrew ends at 'are indicated'. The 'unless the verse specifies' sentence, with its bold words, translates the next segment and is shown there again, so the learner reads it twice.",
+   "fix": "End this segment's English at 'are indicated.'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 654,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Verse citations were checked from memory only, since no outside source was allowed.",
+  "Statements about 40b were checked only against the 40b lines in the packet context."
+ ]
+}

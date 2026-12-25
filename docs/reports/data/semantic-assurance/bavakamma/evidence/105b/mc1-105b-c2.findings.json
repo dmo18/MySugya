@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-105b-c2",
+ "daf": "105b",
+ "pageReading": "Lines 1-4: end of Rava's question begun on 105a: if the robber of chametz (Rashi) swore about it, is it a denial of money since he would pay if it were stolen, or is it mere dust. Lines 4-15: the Gemara says it is obvious to Rabba: one accused of stealing an ox who claims to be unpaid guardian, paid guardian or borrower is liable as he exempted himself from certain losses, so denial counts even while the ox stands there; the same for the chametz. Lines 15-21: Rav Amram objects to Rava from a baraita on 'and he denied it' which leaves out one who admits the main point, listing claims of sale, gift, finding and guardianship. Lines 21-26: Rava: the baraita is when he says 'here it is for you', his teaching when it is in a swamp; the Gemara explains the sale, gift and straying claims (Shmuel's father for the last). Lines 26-32: ben Azzai's three oaths of a witness; the Gemara corrects the third case; Rav Ami in the name of Rabbi Chanina: to exempt, Shmuel: to make liable; linked to the Tannaim on a single witness and on whether something that causes money is like money, undecided. Lines 32-38: Rav Sheshet: one who denies a deposit becomes a robber and is liable for accidents; a baraita support is rejected (oath), the inference from the latter clause answered (admission versus witnesses). Lines 38-42: Rami bar Chama objects from the mishna on a suspected oath taker; answered that the item is in a swamp. Lines 42-43: proof from Rav Idi bar Avin that one who denies a loan is fit to testify; continues on 106a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Idi bar Avin",
+   "problem": "Rav Sheshet and Rav Idi bar Avin are exchanged through the whole topic. Rav Sheshet says that one who denies a deposit becomes a robber (line 32); Rav Idi bar Avin says that one who denies a loan is fit to testify (line 42).",
+   "fix": "Give the deposit ruling to Rav Sheshet and the loan statement to Rav Idi bar Avin in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר רב ששת הכופר בפקדון"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ami, quoting Rabbi Chanina",
+   "problem": "The objection that he swore truthfully is the anonymous Gemara. Rav Ami in the name of Rabbi Chanina speaks only later, saying 'to exempt'.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לא בה ולא במוצאה קושטא אשתבע"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "what the three sides hold",
+   "problem": "There are two readings of ben Azzai (to exempt, to make liable) and two sides in the Tannaim's dispute, not three ('the three readings', 'the three sides').",
+   "fix": "'the two readings of ben Azzai'; 'what the two sides hold'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "לפטור ושמואל אמר לחיוב"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling here; the dispute of Rav Ami and Shmuel and of the Tannaim is left undecided, and the field presents a derived statement as halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "ובפלוגתא דהני תנאי דתניא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "after the chametz became permitted",
+   "problem": "Rashi says that he swore after the chametz became forbidden, not permitted.",
+   "fix": "after the chametz became forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "לאחר שנאסר נשבע"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that he swore and then admitted",
+   "problem": "That he swore and then admitted, that 'liable' means the offering for an oath, and that he himself stole the ox are Rashi's words, not the Gemara's.",
+   "fix": "Rashi explains that he swore and then admitted, ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ונשבע והודה חייב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "השתא נמי ממונא קא כפר ליה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines exchanged)",
+   "quote": "I swear that I do not know any testimony for you",
+   "problem": "The English of Rashi lines 14 and 39 is exchanged: line 14 should read 'since perhaps in the end the oath will come to be' and line 39 should read 'I swear that I do not know any testimony for you. Exempt'.",
+   "fix": "Swap the two English lines back.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "כיון דשמא סוף השבועה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a denial of money, he is exempt",
+   "problem": "Rashi says that it is a denial of money and he is liable, not exempt.",
+   "fix": "a denial of money, he is liable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "כפירת ממון חייב"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "that perhaps he would swear [and would pay]",
+   "problem": "The Hebrew says that perhaps he would not swear (and so would pay). The 'not' is missing, which reverses the argument.",
+   "fix": "that perhaps he would not swear [and would pay], [still] he is exempt for something that causes money.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "דלמא לא משתבע"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-105b-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "he is <b>liable</b> only <b>for</b> damage",
+   "problem": "The Hebrew has no 'only'; where witnesses came he is liable for accidents as well as the principal.",
+   "fix": "he is liable for damage that is a result of accidents",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-105b-l37",
+    "quote": "עֵדִים – חַיָּיב בְּאוּנְסִין"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 637,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Verse numbers were checked from memory of the text of Leviticus 5 and 19, not against an outside copy.",
+  "Vilna page layout of line breaks was not compared with a scan."
+ ]
+}

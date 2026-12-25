@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-76b-c1",
+ "daf": "76b",
+ "pageReading": "Line 1: Reish Lakish sets the case as slaughtering blemished animals outside. Lines 2-4: Rabbi Elazar wonders: for Rabbi Yochanan (Rashi: Ravin's version) the sprinkling permits, not the slaughter; for Reish Lakish the redemption permits. Lines 4-6: the Gemara answers that Rabbi Shimon's statement escaped him: what stands to be sprinkled is as sprinkled and what stands to be redeemed is as redeemed. Rashi: this is about animals blemished from the start. Lines 6-11: a baraita of Rabbi Shimon: leftover that stayed overnight before sprinkling cannot receive food impurity, after sprinkling it can. Lines 11-13: the Gemara explains before and after as before and after it was fit for sprinkling. Lines 13-18: before means no time in the day, slaughtered close to sunset; after means there was time. Lines 18-19: conclusion, what stands to be sprinkled is as sprinkled. Lines 19-20: for redemption another baraita of Rabbi Shimon opens and is cut off. Line 21: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the sprinkling forbids in one case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "והלא זריקה מתרת"
+   },
+   "problem": "Rabbi Elazar says that the sprinkling permits. The write-up says that it forbids.",
+   "fix": "the sprinkling permits in one case"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Elazar asks three separate questions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "לר' יוחנן שחיטה מתרת והלא זריקה מתרת לריש לקיש שחיטה מתרת והלא פדייה מתרת"
+   },
+   "problem": "He asks two questions, one on Rabbi Yochanan and one on Reish Lakish. Three also does not fit a statement with a half for each.",
+   "fix": "Rabbi Elazar asks two separate questions"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he asks this about Ravin's version of Rabbi Yochanan's view",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לרבין אליבא דרבי יוחנן"
+   },
+   "problem": "Only Rashi says that the question is about Ravin's version and that the slaughter was not fit at the time. The Gemara says only 'for Rabbi Yochanan'.",
+   "fix": "Rashi explains that he asks this about Ravin's version of Rabbi Yochanan's view"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אישתמיטתיה הא דרבי שמעון כל העומד לזרוק כזרוק דמי"
+   },
+   "problem": "The page only cites Rabbi Shimon's view to answer Rabbi Elazar. Nothing on these lines says that the halacha follows it.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "וכל העומד לפדות כפדוי דמי דתניא רבי שמעון אומר"
+   },
+   "problem": "The amud ends as the second baraita opens. It says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "וקיימא לן מאי לפני זריקה"
+   },
+   "problem": "The words 'and we hold: what is before sprinkling' are the Gemara explaining the baraita, not Rabbi Shimon's words in it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "קודם שנראה לזריקה לן מאי היא"
+   },
+   "problem": "The Aramaic question and its answer, no time in the day because he slaughtered close to sunset, are the Gemara's own explanation, not the baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "once it was slaughtered, the law of receiving impurity came upon it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "והערכה ומשנשחטה אינה יכולה"
+   },
+   "problem": "The English belongs to Rashi line 23. This line speaks of valuing the animal, and says that once slaughtered it cannot (be stood up).",
+   "fix": "and valuing it, and once it has been slaughtered it cannot"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and valuing it, and once it has been slaughtered it cannot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "משנשחטה ירדה עליו דין קבלת טומאה"
+   },
+   "problem": "The English belongs to Rashi line 14. This line says that once it was slaughtered the law of receiving impurity came upon it.",
+   "fix": "once it was slaughtered, the law of receiving impurity came upon it,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "things from which benefit is permitted cannot receive",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "איסורי הנאה אין מטמאין"
+   },
+   "problem": "The Hebrew speaks of things from which benefit is forbidden. The English says the opposite.",
+   "fix": "Shimon, things from which benefit is forbidden cannot receive"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "their blood was sprinkled and [the meat] was not permitted for eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "לא נזרק דמן ולא ניתר באכילה"
+   },
+   "problem": "Rashi says that their blood was not sprinkled. The English drops the negative.",
+   "fix": "their blood was not sprinkled and [the meat] was not permitted for eating, it cannot"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-076b-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "S3, added gloss wider than Rashi",
+   "quote": "the explanations attributed to",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-076b-l02",
+    "quote": "שְׁחִיטָה מַתֶּרֶת"
+   },
+   "problem": "The gloss applies the question to more than one explanation of Rabbi Yochanan. Rashi lines 2 and 3 apply it to Ravin's version only. The Hebrew itself says just 'for Rabbi Yochanan'.",
+   "fix": "the explanation attributed to",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "The tractate references in Rashi and in the shown English (Bava Batra 22a, Temurah 32b, Bekhorot 9b, Menachot 101b) could not be opened from the packet.",
+  "The printed Hebrew was not compared with a scan of the page."
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-97a-c2",
+ "daf": "97a",
+ "pageReading": "Lines 1-5: the Gemara asks how Rav can hold a slave is like land when Rav Daniel bar Rav Ketina cites Rav that one who seizes another's slave and works him is exempt. 5-10: answer, not at a time of work, like Rabbi Abba's question (via Mari bar Mar to Rav Huna) about living in another's courtyard: no rent. 10-14: objection that a house owner is pleased (both reasons) but a master is not; answer, he too is pleased so the slave is not spoiled. 15-30: Rav Yosef bar Chama seizes debtors' slaves; Rabbah questions; Rav Nachman's saying, limited to Daru; Rav Daniel; Rabbah: owed money looks like interest, as Rav Nachman on a lender in the borrower's courtyard; he retracts. 30-36: ship: Rav (rent or loss, his choice), Shmuel (loss only); Rav Pappa by whether usually rented; or by intent. 36-44: Rav Huna (cracked is literal, invalidated is by the government), Rav Yehuda (government invalidation is like cracked; invalidated means by one province); Rav Chisda objects to Rav Huna (fruit, wine; taste and smell changed); Rava objects to Rav Yehuda (terumah; damage not visible). 44-45: loan on a coin that was invalidated; Rav begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "does work with him is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ועשה בו מלאכה פטור"
+   },
+   "problem": "The Hebrew says he is exempt, not liable; the sentence also contradicts the Rashi gloss that follows it.",
+   "fix": "does work with him is exempt."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added later practice beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמרי ה\"נ ניחא ליה"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הכא במאי עסקינן שלא בשעת מלאכה"
+   },
+   "problem": "The page states no such halakhic decision; the bottom line is derived by the write-up, and the next unit goes on to limit the exemption for a creditor.",
+   "fix": "Leave empty, or state only Rav's ruling as Rav's."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing the sense",
+   "quote": "and he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אין חסר הוא ופטור"
+   },
+   "problem": "Rashi says he is exempt (ופטור).",
+   "fix": "benefits and that one does not lose, and he is exempt."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "it is ruined, because the one who lives in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אין חרב לפי שהדר"
+   },
+   "problem": "Rashi says the house is not ruined (אין חרב).",
+   "fix": "it is not ruined, because the one who lives in it"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines' English exchanged)",
+   "quote": "in its appearance from other wheat.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דר בתוכה: דלא נסתרי"
+   },
+   "problem": "The English of entries 11 and 37 is exchanged: entry 11 is about a lived-in house and the slave not being spoiled, while entry 37 is about the appearance of the wheat and the visible damage.",
+   "fix": "Swap back: rashi[11] 'lives. \"That he should not be spoiled\" - that he should not' and rashi[37] 'in its appearance from other wheat. \"Here its damage'."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef bar Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "הני מילי היכא דלא"
+   },
+   "problem": "The courtyard proof is part of Rabbah's reply (it continues his אמר ליה, citing Rav Yosef bar Minyumi in Rav Nachman's name), not his father's.",
+   "fix": "Rabbah, citing Rav Yosef bar Minyumi in the name of Rav Nachman"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What is different between the three cases?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "הא והא דעבידא לאגרא"
+   },
+   "problem": "The second explanation has two cases (rent in mind, robbery in mind), not three.",
+   "fix": "What is different between the two cases?"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[6].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rav Chisda and Rav Yehuda exchanged)",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ורב יהודה אמר פסלתו מלכות"
+   },
+   "problem": "The two names are exchanged through the topic: Rav Yehuda holds that government invalidation is also 'cracked', receives Rava's objection and answers about terumah; Rav Chisda is the one who objects to Rav Huna from fruit and wine.",
+   "fix": "Replace Rav Chisda with Rav Yehuda as Rav Huna's disputant, Rava's addressee and the terumah answerer; name Rav Chisda as the objector to Rav Huna."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that he lent him some merchandise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "שום פרגמטיא: על המטבע"
+   },
+   "problem": "The Gemara says only המלוה את חבירו על המטבע; the merchandise and price in coins are Rashi's explanation.",
+   "fix": "Rashi explains that he lent him some merchandise and set the price in coins."
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-097a-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "bold marks translated words; bold words the Hebrew does not have",
+   "quote": "Rav Yosef <b>bar Ḥama said to him: I retract</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-097a-l24",
+    "quote": "אֲמַר לֵיהּ: הֲדַרִי בִּי"
+   },
+   "problem": "The words bar Hama are bold though the Hebrew has only אמר ליה with no name.",
+   "fix": "Rav Yosef bar Ḥama <b>said to him: I retract</b>",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15/P16",
+   "quote": "continued from 96b",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ומי אמר רב"
+   },
+   "problem": "The question opens on this amud; 96b carries only the catchword ומי, so nothing is continued.",
+   "fix": "Gemara",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 569,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Rashi's source reference to 21a was not looked up.",
+  "Rashi entries 29 to 30 (דכיון דלא / נסדק לגמרי) read oddly in the Hebrew itself; the line-by-line English follows the print and was not filed.",
+  "The background statement about 96b was checked only against the context lines in the packet."
+ ]
+}

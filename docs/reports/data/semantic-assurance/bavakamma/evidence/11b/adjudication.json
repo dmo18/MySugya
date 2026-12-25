@@ -1,0 +1,265 @@
+{
+ "module": "bavakamma",
+ "daf": "11b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-11b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"Ulla says in the name of Rabbi Elazar: when brothers divide an inheritance, one values what they are wearing, but not what their sons and daughters are wearing. Rav Pappa says that sometimes even what\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (speaker-swap) at sugyot[2].argumentFlow[1].speaker. The clean text there reads: \"Rav Pappa\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-number) at sugyot[3].learning.coreMove. The clean text there reads: \"The two views look at different things: Rabbi Elazar at whether the second guard has understanding, and Rava at the owner's trust.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (beyond-page) at sugyot[3].learning.takeaway.text. The clean text there reads: \"For Rabbi Elazar it is enough that the thing is with a person who has understanding. For Rava the owner can say that he does not trust the second guard with an oath.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (layer-swap) at sugyot[3].learning.learningBlocker. The clean text there reads: \"\"Free\" does not mean free of everything. Rashi explains that the first guard is free in the cases in which he would have been free had it stayed with him.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (polarity-flip) at sugyot[3].argumentFlow[2].text. The clean text there reads: \"A guard who gave to another guard is liable. Not only a paid guard who gave to an unpaid guard, but even an unpaid guard who gave to a paid guard.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (rashi-polarity) at rashi[40].en. The clean text there reads: \"than an unpaid guard, since a paid guard is liable\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[15].en. The clean text there reads: \"that we do not say: if he had not been killed he would have lived,\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-swap) at rashi[28].en. The clean text there reads: \"for until now it was good for the brothers that he should dress\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-negation) at rashi[16].en. The clean text there reads: \"and he was not a child unable to live, so let him be redeemed: \"You shall surely redeem\" -\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "לא ניחוש is 'let us not be concerned', and the line had 'let her not'. The sense of the comment hardly changes, as the finding says; corrected in the next version."
+   }
+  },
+  "mc1-11b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (polarity-flip) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with the end of the answer. From the Mishnah alone I would have said that there can be part of an afterbirth without a child, and that part is forbidden only as a decree because of all \"."
+   },
+   "F2": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right: the words about the Mishnah (אי ממתניתין הוה אמינא) stand on 11a, and this amud opens at דיש מקצת שליא. Corrected in the next version."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Ulla says in the name of Rabbi Elazar that a large animal is acquired by pulling it. But we learned in a Mishnah that it is acquired by handing it over! He says as this Tanna does, for it was taught: \"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (layer-swap) at sugyot[1].learning.coreTension. The clean text there reads: \"The Mishnah names another act, so Rabbi Elazar seems to go against it.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (beyond-page) at sugyot[1].learning.takeaway.text. The clean text there reads: \"An Amora who seems to go against a Mishnah may be following another Tanna.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[3].learning.coreMove. The clean text there reads: \"The two views look at different things: Rabbi Elazar at whether the second guard has understanding, and Rava at the owner's trust.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (speaker-swap) at sugyot[3].argumentFlow[2].speaker. The clean text there reads: \"Rava\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-polarity) at rashi[9].en. The clean text there reads: \"we make her impure. It teaches us otherwise: \"A firstborn who was torn\" -\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[24].en. The clean text there reads: \"their sons and daughters are wearing one does not value\" - for since sons\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-negation) at rashi[38].en. The clean text there reads: \"for he was not careless: \"For he made its guarding better\" -\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "לא ניחוש is 'let us not be concerned', and the line had 'let her not'. Whoever is the subject, the pure things are not made impure; minor, corrected in the next version."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "דקאסרי is impersonal, 'that they forbid it', and the line had 'he'. Nobody is named and the law is the same; minor, corrected in the next version."
+   }
+  },
+  "mc1-11b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (polarity-flip) at sugyot[0].argumentFlow[0].text. The clean text there reads: \"One might have thought that there can be part of an afterbirth without a child, and that part of it is forbidden only as a decree because of all of it. He teaches us that this is not so.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (beyond-page) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rashi explains why this had to be said. We might have thought that he would have lived if he had not been killed, and so he should be redeemed.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-swap) at rashi[20].en. The clean text there reads: \"pull it from the property of the seller: \"This and that\" - large\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-swap) at rashi[45].en. The clean text there reads: \"\"to a person who has understanding\": \"He is liable\" - even when it is not his fault: \"With an oath\" - for an unpaid guard swears\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-negation) at rashi[25].en. The clean text there reads: \"and daughters did not come to court, we do not shame\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[40].en. The clean text there reads: \"than an unpaid guard, since a paid guard is liable\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[3].learning.coreMove. The clean text there reads: \"The two views look at different things: Rabbi Elazar at whether the second guard has understanding, and Rava at the owner's trust.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (layer-swap) at sugyot[3].learning.learningBlocker. The clean text there reads: \"\"Free\" does not mean free of everything. Rashi explains that the first guard is free in the cases in which he would have been free had it stayed with him.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[3].argumentFlow[1].speaker. The clean text there reads: \"Ulla, in the name of Rabbi Elazar\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[4].display.whats. The clean text there reads: \"Ulla says in the name of Rabbi Elazar: the law is that one collects from slaves. Rav Nachman asks Ulla whether Rabbi Elazar said this even about orphans. No, about the person himself. From him himself\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (coherent-name-swap) at sugyot[4].display.whats. The clean text there reads: \"Ulla says in the name of Rabbi Elazar: the law is that one collects from slaves. Rav Nachman asks Ulla whether Rabbi Elazar said this even about orphans. No, about the person himself. From him himself\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The words 'finishes the answer' place an amud that opens in the middle of a sentence, דיש מקצת שליא. They state nothing of the earlier discussion; minor."
+   }
+  },
+  "mc1-11b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (polarity-flip) at sugyot[0].argumentFlow[0].text. The clean text there reads: \"One might have thought that there can be part of an afterbirth without a child, and that part of it is forbidden only as a decree because of all of it. He teaches us that this is not so.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Ulla says in the name of Rabbi Elazar that a large animal is acquired by pulling it. But we learned in a Mishnah that it is acquired by handing it over! He says as this Tanna does, for it was taught: \"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[1].argumentFlow[1].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (layer-swap) at sugyot[1].argumentFlow[1].text. The clean text there reads: \"But we learned: by handing it over! Rashi explains that he hands him the animal by its reins.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[18].en. The clean text there reads: \"\"By handing it over, we learned\" - in the first chapter of Kiddushin, that since\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[21].en. The clean text there reads: \"and small, by lifting. And for a large one we explain\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-polarity) at rashi[9].en. The clean text there reads: \"we make her impure. It teaches us otherwise: \"A firstborn who was torn\" -\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-negation) at rashi[44].en. The clean text there reads: \"when it is not his fault, and the owner cannot say to him, \"You were careless, since you gave it to another\", for he gave it\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-number) at sugyot[3].learning.coreMove. The clean text there reads: \"The two views look at different things: Rabbi Elazar at whether the second guard has understanding, and Rava at the owner's trust.\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (beyond-page) at sugyot[4].learning.takeaway.text. The clean text there reads: \"A creditor collects from a slave that was set aside for a debt and then sold, since people hear about it. With an ox they do not hear of it, and he does not collect.\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Line 33 is the catchword of 12a, and the field says that the next words are cut off. It only marks the end of the amud; P1, minor."
+   }
+  }
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "reviewId": "mc1-69b-c1",
+ "daf": "69b",
+ "pageReading": "Lines 1-4: a mishna begun at the foot of 69a. One buying wine from Kutim names terumah, first tithe and second tithe, redeems and drinks at once: Rabbi Meir. Rabbi Yehuda, Rabbi Yosei and Rabbi Shimon prohibit (Rashi: no bereirah). Lines 5-12: the Gemara objects that reversing the teaching to save Rabbi Yehuda from contradiction leaves Rabbi Yochanan contradicting himself: 'will be picked' needs bereirah, but Rav Asi reports from him that brothers who divided are purchasers and return shares in the Jubilee. So the wording is 'was picked'. Lines 12-18: Rabbi Yochanan found another unattributed mishna: one who steals after a thief does not pay double. The first thief is excluded by the verse 'from the house of the man'; the owner because it is not in his possession. Lines 18-21: why follow that mishna? A verse supports it: his house is in his possession, so all must be. Lines 21-28: Abaye: if not for Rabbi Yochanan, the pious ones accept Rabbi Dosa but not the reverse (ordinance for the poor, not for a thief). Lines 29-40: Rava: the pious ones are Rabbi Meir; tithe is God's property yet placed in his possession for redemption, the fourth-year vineyard is learned from it by 'holy', but leket is his own and needs his possession. Lines 40-43: Ravina: the pious ones are Rabbi Dosa, so that the unattributed mishna is no difficulty for Rabbi Yochanan; the sentence about Rabbi Yochanan is cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir, in a mishna (continued from 69a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דאמר רב אסי א\"ר יוחנן"
+   },
+   "problem": "The statement about brothers who divided is Rabbi Yochanan's, reported by Rav Asi. It is quoted because it contradicts Rabbi Yochanan's other statement; Rabbi Meir has no part in it.",
+   "fix": "Rav Asi, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that this is what the pious ones and Rabbi Dosa said.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמרו צנועין ורבי דוסא"
+   },
+   "problem": "The Gemara line says only that the wording is really 'anything that was picked'. That the pious ones and Rabbi Dosa said it is Rashi's explanation.",
+   "fix": "Rashi explains that this is what the pious ones and Rabbi Dosa said."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אלא לעולם כל הנלקט"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "they do not accept bereirah, treating what is settled later as if it had been clear from the start",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דלית להו ברירה"
+   },
+   "problem": "The phrase after the comma is meant to define bereirah, but it can be read as describing what the three Sages do, which is the reverse of their view.",
+   "fix": "they do not accept bereirah, the principle that what is settled later is treated as if it had been clear from the start",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "because the Mishnah says \"and it was stolen from the house of the man\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "וגונב מבית האיש"
+   },
+   "problem": "These words are a verse (Exodus 22:6), cited by the Gemara to explain the Mishnah. The Mishnah does not say them, and the topic's own quiz answer says 'The verse says'.",
+   "fix": "because the verse says \"and it was stolen from the house of the man\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "משום דמסייע ליה קרא"
+   },
+   "problem": "The page states no halachic ruling here. The Gemara only explains why Rabbi Yochanan preferred one unattributed mishna: a verse supports it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of the four would have given",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אמר רבינא אי לאו דא\"ר יוחנן"
+   },
+   "problem": "Only three sages speak in this form: Abaye (line 21), Rava (line 29) and Ravina (line 40).",
+   "fix": "each of the three would have given"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "All four open with",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אמר רבינא אי לאו דא\"ר יוחנן"
+   },
+   "problem": "Only three sages open with this formula: Abaye, Rava and Ravina.",
+   "fix": "All three open with"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading, reversed term",
+   "quote": "who disagrees with the pious ones?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "מאן תנא צנועין רבי דוסא היא"
+   },
+   "problem": "The topic asks whose view the pious ones share. Rava identifies them with Rabbi Meir and Ravina with Rabbi Dosa; only one half of Abaye's statement is about disagreement. The title turns the question around, and the related-topic note in topic 2 says 'who else would agree with the pious ones'.",
+   "fix": "Abaye, Rava and Ravina: who agrees with the pious ones?"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of another line",
+   "quote": "a fifth except the owner, as it is written: \"of his tithe\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "הלוקח יין מבין הכותים"
+   },
+   "problem": "The English belongs to Rashi line 30. This line opens the comment on buying wine from the Kutim on the eve of Shabbat at dusk.",
+   "fix": "\"One who buys wine from among the Kutim\" - on the eve of Shabbat at dusk, as is taught"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of another line",
+   "quote": "\"One who buys wine from among the Kutim\" - on the eve of Shabbat at dusk, as is taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "חומש אלא בעלים דכתיב ממעשרו"
+   },
+   "problem": "The English belongs to Rashi line 1. This line says that only the owner adds a fifth, as it is written 'of his tithe'.",
+   "fix": "a fifth except the owner, as it is written: \"of his tithe\"."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of another line",
+   "quote": "given up hope [of getting it back], he can make ownerless, consecrate and redeem.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "דוסא אמרו דבר אחד ש\"מ טעמייהו"
+   },
+   "problem": "The English belongs to Rashi line 38. This line says that Rabbi Dosa and the pious ones said one thing, and we learn their reason from it.",
+   "fix": "Dosa said one thing, we learn from it that their reason is"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7, English of another line",
+   "quote": "Dosa said one thing, we learn from it that their reason is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "אייאוש יכול להפקיר ולהקדיש ולחלל"
+   },
+   "problem": "The English belongs to Rashi line 35. This line says that as long as he has not given up hope he can make ownerless, consecrate and redeem.",
+   "fix": "given up hope [of getting it back], he can make ownerless, consecrate and redeem."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 450,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match the printed Vilna page",
+  "Rashi's references outside the page (Tosefta, Kiddushin), checked only for translation"
+ ]
+}

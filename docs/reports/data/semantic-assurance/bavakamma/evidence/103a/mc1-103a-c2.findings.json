@@ -1,0 +1,251 @@
+{
+ "reviewId": "mc1-103a-c2",
+ "daf": "103a",
+ "pageReading": "Lines 1-3: end of Abaye's reading of the baraita (begun on 102b): the seller is not compelled to sell again unless told 'on condition'. Lines 3-10: Gemara asks why the first half is needed; buyer's possible claim and seller's reply. Lines 10-17: why the second half is needed (condition told to witnesses before the seller), seller's possible claim and buyer's reply. Lines 17-22: Rav Kahana's flax; Rav rules it depends on whether they said at the sale it was Kahana's. Lines 22-29: Gemara asks whether this is like the Sages of the West, objects that he did not give four to take eight and the sellers robbed him, and answers it was a trust without pulling; Rav follows his view. Lines 30-42: Mishnah on a robber who swore: to Media, to whom he may give, heirs, three cases where he need not go and three where he must, then a case of an oath about the fifth, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רב כהנא יהב זוזא אכיתנא"
+   },
+   "problem": "The story of Rav Kahana paying for flax is told by the anonymous Gemara. Rav does not speak until Rav Kahana comes before him.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מיגזל גזלוה ותנן כל הגזלנין"
+   },
+   "problem": "The claim that the sellers robbed him, with the Mishnah quoted in support, is the anonymous Gemara's objection to Rav's ruling, not Rav's words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "נתן לו את הקרן ולא נתן לו את החומש"
+   },
+   "problem": "These lines are part of the Mishnah that opens at line 30, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four cases where he need not go after the owner opposite four cases where he must",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "הקרן ולא נתן לו את החומש מחל לו על הקרן ולא מחל לו על החומש"
+   },
+   "problem": "The Mishnah lists three cases on each side: gave one and not the other, forgave one and not the other, and forgave both except for a remainder of the principal.",
+   "fix": "The Mishnah sets three cases where he need not go after the owner opposite three cases where he must"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "עושין אמנה בפירות ואין עושין אמנה בדמים"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of doubts or states a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ורב לטעמיה דאמר רב עושין אמנה בפירות"
+   },
+   "problem": "The page only explains Rav's ruling by his own view. It states no final halachic ruling.",
+   "fix": "Leave finalRuling empty, or name it only as Rav's statement."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and beyond the page",
+   "quote": "The Gemara states that the court's agent is an enactment of the Sages",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "תקנתא הוא דעבוד רבנן מפני תקנת השבים"
+   },
+   "problem": "The enactment for those who repent and the maneh spent on the road are stated by Rashi on this page. The Gemara of this amud says neither.",
+   "fix": "Rashi explains that the court's agent is an enactment of the Sages for the sake of those who repent"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "And it was not only protection",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ופנחיא בעלמא הוא דבעינא"
+   },
+   "problem": "The lemma says it was merely protection that he wanted. The added 'not' reverses it.",
+   "fix": "\"And it was merely protection"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "it reaches his hand, as we have said.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "הזול ליתן לו כל השנה בשער זה"
+   },
+   "problem": "This English belongs to Rashi line 51. The Hebrew says: of the low price, to give him all year at this price.",
+   "fix": "of the low price, to give him [flax] all year at this price,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "of the low price, to give him [flax] all year at this price,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "דמטי לידיה כדאמרן"
+   },
+   "problem": "This English belongs to Rashi line 32. The Hebrew says: it reaches his hand, as we said; to an agent of the court.",
+   "fix": "it reaches his hand, as we have said. \"To an agent of the court\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 obligated and exempt reversed",
+   "quote": "[the robber] is exempt to return it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "חייב להחזיר דלא הוי השבה"
+   },
+   "problem": "Rashi says the robber is obligated (liable) to return it, not exempt.",
+   "fix": "[the robber] is liable to return it"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-103a-l03].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 confused added gloss",
+   "quote": "write another document for him,",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-103a-l03",
+    "quote": "דְּכָתֵב לֵיהּ שְׁטָרָא אַחֲרִינָא"
+   },
+   "problem": "The words are the purchaser's own, about a deed for himself, but the English has him speak of 'him, i.e., the purchaser' and then say 'I purchased'.",
+   "fix": "that you will write me another document",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Verse citations inside Rashi (Leviticus 5) checked only from knowledge of the verse, not against a separate text",
+  "Bold markup of the Sefaria English not checked word by word beyond reading it against the Hebrew"
+ ]
+}

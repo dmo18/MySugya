@@ -1,0 +1,210 @@
+{
+ "reviewId": "mc1-66a-c2",
+ "daf": "66a",
+ "pageReading": "Line 1-3: (continuing 65b, for Beit Shammai) 'them' excludes offspring; Beit Hillel learn both not their changes and not their offspring. 3-4: 'also' is difficult for Beit Hillel. 4-8: the dispute is only whether change acquires; on payment all agree he pays as at the start, as taught. 8-12: challenge to Rav (principal as stolen, kefel and 4/5 as at trial); Rava: lambs as at start, money as now. 12-15: Rabbah: change acquires, written (verse 'that he robbed'). 15-18: taught: wood to vessels, wool to garments; or dyed first shearing is exempt. 18-20: ye'ush: the Sages said it acquires, unknown whether Torah or rabbinic. 20-24: like finder of lost item. 24-28: or different since it came in prohibition, so rabbinic, for the penitent. 28-29: Rav Yosef: does not acquire even rabbinically. 29-31: Rav Yosef objects to Rabbah from robbed chametz over Pesach; cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "everyone disagrees that the thief pays as at the start",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "כ\"ע כדמעיקרא משלם"
+   },
+   "problem": "The Gemara says that everyone agrees on payment as at the start; the text says the opposite and contradicts the other fields of the topic.",
+   "fix": "everyone agrees that the thief pays as at the start"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states the first part",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "כלומר בא לשלם"
+   },
+   "problem": "The explanation that he comes to pay lambs, for he stole a lamb and pays a lamb, is Rashi's, not the Gemara's. The quiz answer of the same topic credits Rashi.",
+   "fix": "Rashi explains the first part"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "שינוי קונה ומ\"ס אין שינוי קונה"
+   },
+   "problem": "The topic is analytical and leaves the dispute about change open; no halacha is stated on these lines.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added rule beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אם כעין שגזל יחזיר"
+   },
+   "problem": "Nothing on the page speaks of doubts or of treating them stringently; the verse is used only for the rule about a changed item.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "makes the three cases different",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "לא דמיא לאבידה אבידה"
+   },
+   "problem": "Only two cases are compared, the lost item and the robbed item.",
+   "fix": "makes the two cases different"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 later ruling added beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ורב יוסף אמר יאוש"
+   },
+   "problem": "The page says nothing about the Rambam, and 'this view' has no clear referent after an undecided question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ורב יוסף אמר יאוש"
+   },
+   "problem": "The statement that ye'ush does not acquire is Rav Yosef's, not Rabbah's.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two lines exchanged)",
+   "quote": "about a lost item that a river swept away, that since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "להו בידים פשיטא ליה"
+   },
+   "problem": "The English of Rashi 11 and Rashi 30 is exchanged: 11 shows the lost item swept by a river, and 30 shows 'them with his hands, it is plain to him that by Torah law'.",
+   "fix": "rashi[11]: \"them with his hands, it is plain to him that by Torah law\"; rashi[30]: \"about a lost item that a river swept away, that since\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "when he gives back, he does need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "וכי מהדר לא בעי"
+   },
+   "problem": "Rashi says he does not need to return the things themselves; the 'not' is missing.",
+   "fix": "he certainly acquired them, and when he gives back, he does not need"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "it is forbidden? The verse says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שהיא מותרת"
+   },
+   "problem": "Rashi says the item is permitted, not forbidden.",
+   "fix": "the owner gave up hope of it, it is permitted? The verse says: \"that"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 370,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Rambam citation could not be checked from the packet (filed as beyond the page).",
+  "Leviticus 5:23 and Deuteronomy 18:4 references checked from memory only, not against a source text."
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-102b-c1",
+ "daf": "102b",
+ "pageReading": "Lines 1-4: continuing from 102a, an agent told to buy wheat bought barley or the reverse. One baraita gives loss and profit to the agent; another gives him the loss and sends the profit to the middle. Lines 5-7: Rabbi Yochanan: the first is Rabbi Meir (a change acquires), the second Rabbi Yehuda (it does not). Lines 7-11: Rabbi Elazar objects that Rabbi Meir may have spoken only of what is fit for the person himself, not of trade; rather both are Rabbi Meir, one for eating and one for trade. Lines 11-14: in the West they laughed at Rabbi Yochanan on Rabbi Yehuda: who told the wheat seller to transfer to the owner of the money? Lines 14-17: Rav Shmuel bar Sasrati: then even wheat for wheat should fail; Rabbi Abbahu: there he does his errand and is like the householder. Lines 17-25: his support is the mishnah on one who consecrates or valuates himself, no claim on wife's and children's clothing, dye or new sandals: who told the dyer? Lines 25-26: Rabbi Abba: No, he does not have their clothing in mind. Lines 26-31: Rabbi Zeira objects from tefillin; Abaye answers: a mitzvah, against ill feeling. Lines 31-34: Rav Oshaya objects from those who owe valuations, from whom a pledge is taken. Lines 34-35: Rabbi Abba: as if he had transferred the clothing to them from the start. Lines 36-39: baraita on buying a field in another's name; Rav Sheshet reads it of the Exilarch. Lines 39-42: does it disagree with the West? No, he informed the owner of the field and the witnesses. Lines 42-44: but why is the Exilarch compelled in the second part? Lines 44-45: Abaye begins another reading, cut off at the catchword. No ruling is given on the page.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[3].text",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda says that a change acquires, and Rabbi Meir says that a change does not acquire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "הא ר\"מ דאמר שינוי קונה והא רבי יהודה דאמר שינוי אינו קונה"
+   },
+   "problem": "Rabbi Meir and Rabbi Yehuda are exchanged through the whole first topic. The Gemara says Rabbi Meir holds that a change acquires and Rabbi Yehuda that it does not; Rabbi Elazar speaks of Rabbi Meir only (lines 8 and 10), and Rashi says the first baraita is Rabbi Meir and the last Rabbi Yehuda. The summary and glossary have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names in every listed field: Rabbi Meir says that a change acquires, Rabbi Yehuda says that a change does not acquire; the first baraita is Rabbi Meir and the second Rabbi Yehuda; for Rabbi Elazar both baraitot are Rabbi Meir."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "הא והא ר' מאיר ולא קשיא כאן לאכילה כאן לסחורה"
+   },
+   "problem": "The page gives no ruling here. Rabbi Elazar only offers an alternative explanation of the two baraitot, beside that of Rabbi Yochanan, and nothing says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rabbi Abba accepts this support",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "א\"ר אבא לא כל המקדיש נכסיו אין דעתו על כסות אשתו ובניו"
+   },
+   "problem": "Rabbi Abba says \"No\" and gives another reason for the mishnah, so he rejects the support. The resolution and step 6 of the same topic say so.",
+   "fix": "Rabbi Abba rejects this support"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Abba gives three different reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אלא אמר רבי אבא כל המקדיש נכסיו נעשה כמי שהקנה להן"
+   },
+   "problem": "Rabbi Abba gives two reasons: what the man had in mind (line 25), and, after the objection, that it is as if he had transferred the clothing from the start (lines 34 to 35). There is no third.",
+   "fix": "Rabbi Abba gives two different reasons for the mishnah."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that Rabbi Yochanan holds that the agent made a change and this is not agency",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אלא לר' יוחנן דאמר משנה הוא ולא הוי שליחות"
+   },
+   "problem": "This explanation is in Rashi, not in the Gemara, which only asks who told the owner of the wheat.",
+   "fix": "Rashi explains that for Rabbi Yochanan the agent made a change and this is not agency"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אלא אמר רבי אבא כל המקדיש נכסיו נעשה כמי שהקנה"
+   },
+   "problem": "The explanation that it is as if he had transferred the clothing is said by Rabbi Abba, in reply to the objection of Rav Oshaya.",
+   "fix": "Rabbi Abba"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אלא אמר אביי ה\"ק הלוקח שדה בשם חבירו"
+   },
+   "problem": "Nothing on the page speaks of later practice. The amud ends in the middle of the explanation of Abaye.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "householder he is doing, and the owner of the money acquires half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ליקח בהן חטין. למחצית שכר"
+   },
+   "problem": "The English belongs to another Rashi line (line 11). This line reads \"to buy wheat with it, for half the profit; this is Rabbi Meir; the first is Rabbi Meir, who said\".",
+   "fix": "\"To buy wheat with it\" - for half the profit. [\"This is Rabbi Meir\"] - the first is Rabbi Meir, [who said]"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"To buy wheat with it\" - for half the profit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "הבית קעביד וקני בעל מעות מחצית"
+   },
+   "problem": "The English belongs to Rashi line 1. This line says that he does the errand of the householder and the owner of the money acquires half.",
+   "fix": "householder he is doing, and the owner of the money acquires half"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the seller wrote the deed of sale in the name of the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "בעל המעות הן שיקנה לו דקתני"
+   },
+   "problem": "The English belongs to Rashi line 32. This line speaks of the owner of the money and of transferring the wheat to him, with no deed of sale.",
+   "fix": "the owner of the money, that he should transfer it to him, seeing that it teaches"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the owner of the money, that he should transfer it to him, seeing that it teaches",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "המוכר שטר המכירה בשם ריש"
+   },
+   "problem": "The English belongs to Rashi line 7. This line says that the seller wrote the deed of sale in the name of the Exilarch.",
+   "fix": "the seller wrote the deed of sale in the name of the"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed meaning",
+   "quote": "he is one who made a change, and the errand of the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "ליה לאו משנה הוא ושליחותיה דבעל"
+   },
+   "problem": "The word לאו is lost. Rashi says that for Rabbi Elazar the agent is NOT one who made a change, because in trade the owner is pleased with anything, so he is doing the errand of the householder. The English says the opposite and removes the contrast with Rabbi Yochanan in Rashi line 12.",
+   "fix": "pleased: he is not one who made a change, and the errand of the"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 484,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "The Tosefta reference in the shown English of the first segment, which cannot be shown from the packet.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

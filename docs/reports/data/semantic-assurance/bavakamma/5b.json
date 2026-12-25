@@ -1,0 +1,112 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "5b",
+ "candidateFingerprint": "671bdb1481bf481b55b82d3e8a2d9cfd80d41f743dbd2929587931adc037077e",
+ "layerFingerprints": {
+  "writeup": "6f0ff268021ef5bcde2f4059e83dbb7cc081ef09a0080fc78edb59eb7ded4a7b",
+  "rashiEn": "a7d26079e2ca6330395b7f7c0d8045c036554349a914d6a006b8dba66d9a5de6",
+  "rashiLink": "a75e8bc810ad0362154490b9c3dd4824e3156a910f03a5dbf3ae722341d2764b",
+  "segmentEn": "89b97520e566fe9cd66c06dd9cc33bd67ec8c33e8d6ffda77df00031c2727a57",
+  "layout": "9ddf08cd825405745935b709c62330c467eee4c63e1818a0c73fe4316a4150a6",
+  "rashiHe": "ea8fe19604f56f736321a8ac1496a93b8cd1f99c5b43091a1b8f63e3208bf76e"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-5b-c1",
+   "contextId": "a57bbe310f38a4bb5",
+   "role": "confirmation",
+   "candidateFingerprint": "671bdb1481bf481b55b82d3e8a2d9cfd80d41f743dbd2929587931adc037077e",
+   "reviewerModel": "opus",
+   "agentId": "a57bbe310f38a4bb5",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "eb619d033d12533fb91a61eaa6a8dbce6e5ad224322cbb640134506ab2e27906",
+    "handback": "01f28ce4a6d74583170f0635e7e4b3aa1439f01cd93273d60676bb16dd797af5",
+    "key": "d86ed487ff9baeb542bbbe796b5880122e6c52730c33161f5c65283e49985cdf"
+   }
+  },
+  {
+   "reviewId": "mc1-5b-c2",
+   "contextId": "abb3963b51b709234",
+   "role": "confirmation",
+   "candidateFingerprint": "671bdb1481bf481b55b82d3e8a2d9cfd80d41f743dbd2929587931adc037077e",
+   "reviewerModel": "sonnet",
+   "agentId": "abb3963b51b709234",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F11"
+    ]
+   },
+   "evidence": {
+    "findings": "2f6a6a2b2e559ee7b136b47627d0c175c0a2c58e8b7bdbba094c34a42317dfe6",
+    "handback": "fb6eb7a55b167541ac7f4f4e482159fc9ab771b9c9da1f2f3333ea77bda58ee0",
+    "key": "5f10c4c725ba355299a874dc8d4c1f00db8388e9d634b3a78e6843f3492862e3"
+   }
+  },
+  {
+   "reviewId": "mc1-5b-l1",
+   "contextId": "ac02f08887e5b0f53",
+   "role": "ledger",
+   "candidateFingerprint": "671bdb1481bf481b55b82d3e8a2d9cfd80d41f743dbd2929587931adc037077e",
+   "reviewerModel": "opus",
+   "agentId": "ac02f08887e5b0f53",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "aaaeadcc044c235c6455651b9bda8bb93fa8cb988c4c41db72ba58f42095c270",
+    "handback": "c8b0f412119c2575dec0988afec3c3041197b3c8516aa6e7b942701e6df2d09c"
+   },
+   "ledgerEntries": 130,
+   "ledgerClaims": 197,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "cbfb805e2ff832d0fde42a9d088875aea1ae9d9204a2b694107d8c24d4af8719",
+ "independentRulingsSha256": "bbc7da5796f8a5b82e1c70b03147b65d42a24cb869124a4b0fae960e64e04709",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerFlaggedFindings": [
+  "mc1-5b-c2 F11"
+ ],
+ "ownerLayerFlags": [
+  "mc1-5b-c2 F11: segments[bavakamma-005b-l10].en: The Hebrew gives no reason; Rashi (entry 64) bases the exemption of a person on the verse reading 'an ox and not a person', not on the person's ability to avoid the pit. (left as Sefaria has it: a commonly given reason, not on the page, and the law is unchanged)"
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with scans of two Vilna copies by a reader and by program, with every flagged spot looked at; this is not a letter by letter proofreading by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
+ ]
+}

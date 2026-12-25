@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-20a-c2",
+ "daf": "20a",
+ "pageReading": "Lines 1-5: a goat climbed to a turnip on a barrel and broke it; Rava: full damage for both, since eating a turnip being usual, climbing is too. Lines 5-8: Ilfa: eating off another animal's back in the public domain is liable, the back being like the victim's courtyard. Lines 8-11: proposed support from a basket slung behind a man; answered with jumping, as Rava said. Lines 11-15: Rava said it on R. Oshaya (walking exempt, standing liable). Lines 15-18: R. Zeira asks about a rolling sheaf from private to public. Lines 18-24: R. Chiyya's teaching of a load partly inside; two deflections (inside and outside parts; a stalk of fodder); not decided. Lines 24-28: ate a garment: Rav all cases, since one who deviates and another deviates against him is exempt; Shmuel only fruit and vegetables. Lines 28-35: Reish Lakish like Rav, with two cows; R. Yochanan like Shmuel, and can still accept the cows. Lines 35-40: benefit: Rabbah stalks, Rava cheap barley; baraita for each; wheat or harmful food exempt. Lines 41-47: R. Chisda to Rami bar Chama: squatter owes rent? Case narrowed to courtyard not for rent and man who usually rents; the owner's claim cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Chiyya asks about food that is rolling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בעי ר' זירא מתגלגל מהו"
+   },
+   "problem": "Rabbi Zeira and Rabbi Chiyya are exchanged through the whole topic: Rabbi Zeira asks the question and Rabbi Chiyya taught the teaching about the load (lines 18-19, דתני רבי חייא; line 23, כי קאמר רבי חייא).",
+   "fix": "Rabbi Zeira asks the question; the teaching (and the stalk of fodder) is Rabbi Chiyya's."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "לא אימא אכלה על מה"
+   },
+   "problem": "A bottom line is filled in for a topic left undecided on these lines; no halacha or ruling is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "רבא אליפתא ואדנא נזק שלם"
+   },
+   "problem": "Nothing on the page speaks of doubt or a general rule of stringency; Rava's ruling rests on the goat's usual behaviour.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three cows in the public domain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "שתי פרות"
+   },
+   "problem": "Reish Lakish speaks of two cows, not three.",
+   "fix": "two cows"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Reish Lakish disagrees with Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "וכן אמר ריש לקיש אכולהו"
+   },
+   "problem": "Reish Lakish agrees with Rav; the step's own text says so.",
+   "fix": "Reish Lakish agrees with Rav"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi as Gemara)",
+   "quote": "The Gemara states that he does not pay the market price, and that a cheap price is two thirds of the price",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רבא אמר דמי שעורים בזול"
+   },
+   "problem": "The Gemara says only 'at a cheap price'; the market price point and the two thirds come from Rashi.",
+   "fix": "Rashi explains that he does not pay the market price, and that a cheap price is two thirds of the price."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rami bar Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "א\"ל הדר בחצר חבירו שלא מדעתו"
+   },
+   "problem": "The question about the courtyard is put by Rav Chisda to Rami bar Chama, in answer to Rami's 'what are the excellent matters'.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "private domain: if we follow the eating, it is liable,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "אי בתר אכילה אזלינן חייבת"
+   },
+   "problem": "The helper English of Rashi 8 and Rashi 44 is exchanged: entry 44 (בהמה לאו אורחה) shows entry 8's text and entry 8 shows entry 44's.",
+   "fix": "Rashi 8: private domain: if we follow the eating, it is liable. Rashi 44: \"For an animal, it is not its way\" - to lie down. \"The value of stalks\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "and it ate inside: exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ואכלה בפנים חייבת"
+   },
+   "problem": "Rashi says liable, the English says exempt.",
+   "fix": "and it ate inside: liable. \"What, is it not\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "\"This one does benefit\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "זה לא נהנה"
+   },
+   "problem": "Rashi's lemma is 'this one does not benefit'; the English reverses it.",
+   "fix": "\"This one does not benefit\""
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-020a-l15].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 English says what the page does not (who is rolling)",
+   "quote": "If an animal was <b>rolling, what is</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-020a-l15",
+    "quote": "מִתְגַּלְגֵּל מַהוּ"
+   },
+   "problem": "The Hebrew asks about food that is rolling (a sheaf rolled into the public domain), not about an animal that is rolling; the same segment goes on to say the sheaf was rolled.",
+   "fix": "If the food was rolling, what is the halakha?"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 180,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Tosefta 1:7 citations in the shown English: cannot be verified from the packet.",
+  "Sugya source link notes were checked against Vilna lines only."
+ ]
+}

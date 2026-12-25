@@ -1,0 +1,227 @@
+{
+ "reviewId": "mc1-106b-c1",
+ "daf": "106b",
+ "pageReading": "Lines 1-8: Rav Acha Saba's words to Rav Ashi continue from 106a. If he is liable when witnesses come, the offering for the last oath is clear, since he could go back and admit; if he is exempt, it is hard, since as of now he did not admit. Two sides only.\nLines 8-24: Rabbi Chiya bar Abba in the name of Rabbi Yochanan: one who claims theft of a deposit pays double, and four or five if he slaughtered or sold. Comparison to a thief; objection (a thief pays without an oath); it is a heikesh and is not refuted; for the view that both verses are about the claimant, the source is \"thief, the thief\".\nLines 24-35: Rabbi Chiya bar Abba objects to Rabbi Yochanan from the ox that was eaten, only double. Answer: nevelah. Why not tereifah or ben pekuah (both answered by Rabbi Meir), or after \"go, give it to him\" (Rava: exempt, a robber; after \"you are obligated to give\" he is liable, still a thief)? By that reasoning a partner too; he chose one of two or three.\nLines 35-45: same reporter and Sage: double for a lost item, from \"over every lost item\". Rabbi Abba bar Memel objects to Rabbi Chiya bar Abba from the minor's deposit; answer: eaten while the owner was a minor, and the wording is changed to eating and claim. Rav Ashi: a lost item comes from a person of sound mind, this does not.\nLines 45-48: same reporter and Sage: not liable until he denies part and admits part, from \"that this is it\". It disagrees with Rabbi Chiya bar Yosef, whose words are cut off. Line 48 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The argument sets three possibilities side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     4
+    ],
+    "quote": "אלא אי אמרת כי אתו עדים פטור"
+   },
+   "problem": "The lines set out two possibilities (liable, or exempt, when witnesses come), and the sentence itself lists only two.",
+   "fix": "The argument sets two possibilities side by side"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan bar Abba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר רבי חייא בר אבא א\"ר יוחנן"
+   },
+   "problem": "The two names are exchanged through the topic. The Hebrew has Rabbi Chiya bar Abba reporting in the name of Rabbi Yochanan, so the ruling is Rabbi Yochanan's. The fields that say \"Rabbi Chiya's ruling\" or \"Rabbi Chiya speaks\" credit the wrong Sage, and the page summary and the next topic contradict them.",
+   "fix": "Rabbi Chiya bar Abba, in the name of Rabbi Yochanan; and \"Rabbi Yochanan's ruling\", \"Rabbi Yochanan speaks of four or five times\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "היקישא היא ואין משיבין על היקישא"
+   },
+   "problem": "The page says only that one does not raise objections against such a comparison. Nothing here speaks of doubt or of treating it stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is one found inside its mother",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "שנמצא במעי אמו"
+   },
+   "problem": "The Gemara says only \"let him answer with a ben pekuah\". The definition, and the view that permits it without slaughter, are Rashi's.",
+   "fix": "Rashi explains that this is one found inside its mother and taken out after she was slaughtered, and that there is one who permits it without slaughter."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "you are exempt to give it to him",
+   "hebrew": {
+    "src": "g",
+    "lines": 33,
+    "quote": "חייב אתה ליתן לו"
+   },
+   "problem": "The court's words are \"you are obligated to give it to him\", the opposite of exempt.",
+   "fix": "\"you are obligated to give it to him\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "א\"ר יוחנן הטוען טענת גנב באבידה משלם תשלומי כפל מאי טעמא"
+   },
+   "problem": "The reason and verse belong to the ruling reported by Rabbi Chiya bar Abba in the name of Rabbi Yochanan. Rav Ashi speaks only on lines 44 to 45.",
+   "fix": "Rabbi Chiya bar Abba, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": 47,
+    "quote": "ופליגא דר' חייא בר יוסף"
+   },
+   "problem": "The page gives no halachic decision. The Gemara says the statement is disputed, and the other view is cut off at the foot of the amud, as the topic's own resolution says. The bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "the thief is found\", as he said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ואם לא ימצא הגנב כמו שאמר"
+   },
+   "problem": "The \"not\" is missing. The verse quoted is \"and if the thief is not found\"; without it both verses read the same and the comparison is lost.",
+   "fix": "the thief is not found\", as he said, but rather he"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line",
+   "quote": "an animal and found in it a live nine-month offspring, etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": 22,
+    "quote": "מרבוייא דה\"א דאתרבאי"
+   },
+   "problem": "This English belongs to Rashi line 40. Line 22 says \"the thief\": from the extra letter heh, which is an inclusion.",
+   "fix": "\"the thief\" - from the extra letter heh, which is an inclusion"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong line",
+   "quote": "from the extra letter heh, which is an inclusion",
+   "hebrew": {
+    "src": "r",
+    "lines": 40,
+    "quote": "הבהמה ומצא בה בן ט' חי"
+   },
+   "problem": "This English belongs to Rashi line 22. Line 40 continues the Mishnah about one who slaughters an animal and finds a live nine-month offspring in it.",
+   "fix": "an animal and found in it a live nine-month offspring, etc."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "after the thief, who is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": 54,
+    "quote": "אחר הגנב דפטור"
+   },
+   "problem": "Rashi says such a person is exempt, which is why the partner does not pay four and five. The English says liable.",
+   "fix": "he was one who slaughters or sells after the thief, who is exempt."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 633,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page.",
+  "Outside sources that Rashi cites (Chullin 74b, Bava Kamma 63b, 70a, 78b) are not in the packet.",
+  "writeupFieldsChecked counts every stored value in the write-up, ids and line numbers included."
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "module": "bavakamma",
+ "daf": "9b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-9b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rashi gives the numbers. If the plain one costs six, a third from inside means adding two, and a third from outside means adding three.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[0].argumentFlow[1].text. The clean text there reads: \"To make a mitzvah more beautiful, up to a third in the mitzvah. Rashi explains that if he finds two Torah scrolls to buy and one is more beautiful, he adds a third of the price and takes the beautiful\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (speaker-swap) at sugyot[0].argumentFlow[2].speaker. The clean text there reads: \"Rav Ashi\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[0].misconceptions[0].correction. The clean text there reads: \"The Gemara rejects this. Rabbi Zeira speaks of up to a third in the mitzvah, to make it more beautiful.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (layer-swap) at sugyot[1].display.whats. The clean text there reads: \"The new Mishnah gives general rules. Anything that I must guard, I prepared its damage. Rashi explains that if it did damage, I set up that damage, since I did not guard it well. If I prepared part of\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (beyond-page) at sugyot[1].learning.takeaway.text. The clean text there reads: \"If I must guard something, I am responsible for the damage it does, and even one who prepared only part of the damage pays for all of it.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (beyond-page) at sugyot[1].learning.ahaMoment. The clean text there reads: \"Rashi gives two meanings of \"I prepared its damage\". One is that I set up the damage by not guarding well. The other is that it is on me to repair it, which means to pay.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"A baraita explains the Mishnah's first rule. If one gave an ox or a pit to a deaf-mute, a person of unsound mind or a child, and they did damage, he must pay, which is not so with fire. The Gemara ask\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[27].en. The clean text there reads: \"its damage, that is to say, I must pay. From the mouth of\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[59].en. The clean text there reads: \"and he should have thought of it, that even if the deaf-mute does not untie it, in the end it will untie\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-polarity) at rashi[40].en. The clean text there reads: \"to leave out a non-Jew, for one is not liable for damage done to him:\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-negation) at rashi[70].en. The clean text there reads: \"went out clean of his property, and he has no benefit from it\": \"Which is not so with a pit\" - that the owner of the pit does not have to pay for the death of a person, as we say, \"An ox, and not a pe\"."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Only the last word of the comment before, בעי, stands on this printed line; the comment that the line opens, ורשות הניזק והמזיק, is linked rightly. P2, minor."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Rashi has שקורין טניילא\"ש, and the note adds 'in French' outside the brackets. The addition is correct; minor."
+   }
+  },
+  "mc1-9b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"A baraita explains the Mishnah's first rule. If one gave an ox or a pit to a deaf-mute, a person of unsound mind or a child, and they did damage, he must pay, which is not so with fire. The Gemara ask\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[0].argumentFlow[2].speaker. The clean text there reads: \"Rav Ashi\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (beyond-page) at sugyot[0].learning.takeaway.text. The clean text there reads: \"To make a mitzvah more beautiful one goes up to a third in the mitzvah. In Eretz Yisrael they add that what one spends beyond that comes from God.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[0].misconceptions[0].correction. The clean text there reads: \"The Gemara rejects this. Rabbi Zeira speaks of up to a third in the mitzvah, to make it more beautiful.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (layer-swap) at sugyot[1].learning.learningBlocker. The clean text there reads: \"Property that has no me'ilah means property that is not hekdesh (given to the Temple). Rashi explains that one who damaged hekdesh does not pay.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (layer-swap) at sugyot[2].learning.coreTension. The clean text there reads: \"The baraita treats three dangerous things in different ways, though in each one the guard cannot guard.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[3].learning.coreMove. The clean text there reads: \"The baraita goes both ways: first four points for the ox, then two for the pit.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (coherent-number) at sugyot[3].learning.learnerQuestion. The clean text there reads: \"In what way is each of the two stricter than the other?\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[26].en. The clean text there reads: \"its damage\" - it is on me to prepare and repair\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[40].en. The clean text there reads: \"to leave out a non-Jew, for one is not liable for damage done to him:\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-polarity) at rashi[38].en. The clean text there reads: \"of hekdesh, I am not liable, for we learn all\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-negation) at rashi[62].en. The clean text there reads: \"the deaf-mute uncovered it, the owner of the pit must pay, for he did not guard it properly: \"Goes on\"."
+   }
+  }
+ }
+}

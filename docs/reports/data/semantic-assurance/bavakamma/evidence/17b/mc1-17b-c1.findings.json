@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-17b-c1",
+ "daf": "17b",
+ "pageReading": "Lines 1-2: Ravina to Rava: foot is the same as animal; Rava: the tanna taught primary categories and then subcategories. 2-6: Ravina: then in the later clause (tooth, animal) what primary and subcategory are there? Rava in jest: I explained one, you explain one. 6-9: Rav Ashi: tooth of a wild animal, then of a domesticated animal, since the verse says be'iro and one might exclude a wild animal. 9-11: why not the domesticated first? What comes from interpretation is dear. 11-15: then in the first clause too? There both are primary; here he would leave a primary for a subcategory. 15-16: or, he ended with foot and opened with foot. 16-24: baraita on damage in walking, full damage; Sumakhos on pebbles and the pig; the pig propelled. 24-29: missing words: half for pebbles and the pig, Sumakhos full. 30-33 chickens flying, wings full, wind half, Sumakhos full. 33-35 hopping on dough: soiling or pecking full, dust or pebbles half, Sumakhos full. 35-37 wind of the wings half, unnamed, like the Rabbis. 37-40 Rava: Sumakhos holds force is like body; the Rabbis are hard either way; answer: like the body, and half for pebbles is a halakha by tradition. 40-42 Rava: impure with a zav is full, pure is half; this teaches a calf pulling a cart. 42-46 a baraita supports him. 46-47 baraita: chickens pecking a bucket rope, full. 47-49 Rava asks: a vessel trodden on that rolled and broke, by the beginning or by the breaking? 49-51 try from Rabbah (the one who breaks a thrown vessel with a stick is exempt); clear to Rabbah, a question to Rava. 52-53 try from the dispute on hopping, read as hopped and propelled; No; cut off. Line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "we did learn \"the animal\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ולא תנן הבהמה"
+   },
+   "problem": "Rashi says the first chapter did NOT teach \"the animal\". The English drops the negative and reverses his point, which also contradicts argument step s01-step-11.",
+   "fix": "is mu'ad\", and we did not learn \"the animal\". \"Saddle\" [ukaf] -"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line, P7",
+   "quote": "for something unusual, but for something that is its usual way, no.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "כצרורות דרגל דכל מה שהוא כחו"
+   },
+   "problem": "This is the English of Rashi line 46, not of this line. Joined with lines 37 and 39 it makes Rashi say that the pig case is for something unusual, when he says it is like the pebbles of foot.",
+   "fix": "like the pebbles of foot, for anything that is its force"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line, P7",
+   "quote": "like the pebbles of foot, for anything that is its force",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "במשונה אבל במידי דאורחיה לא"
+   },
+   "problem": "This is the English of Rashi line 38. Rashi here says that half the damage is found only for something unusual, and not for what is the usual way; the shown English says it is found for pebbles of foot.",
+   "fix": "for something unusual, but for something that is its usual way, no."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "the one who threw it is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "וחייב הזורק"
+   },
+   "problem": "Rashi says that the thrower is liable, and that is what proves that we go by the beginning. The English says exempt.",
+   "fix": "and the one who threw it is liable. So we see that by the beginning"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line of an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "סומכוס אומר צרורות וחזיר שהיה נובר"
+   },
+   "problem": "No line of the topic rules between the first opinion and Sumakhos, and the topic's own resolution says the Gemara does not decide here. The field presents an undecided dispute as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "ואם התיז צרורות מתחת הקרון"
+   },
+   "problem": "Neither the Gemara nor Rashi on these lines says anything about practice in later generations.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "לרבה פשיטא ליה לרבא מבעיא ליה"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the Gemara leaves the matter clear to Rabbah but a question to Rava.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sources",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     52
+    ],
+    "quote": "ת\"ש הידוס אינו מועד"
+   },
+   "problem": "The Gemara brings two sources: the statement of Rabbah and the dispute about hopping. The sentence itself lists two and says \"both proofs\".",
+   "fix": "The Gemara tries to answer from two sources, a statement of Rabbah and a dispute about hopping chickens, and turns back both proofs."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three sides of Rava's question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "או דלמא בתר תבר מנא אזלינא"
+   },
+   "problem": "Rava's question has two sides, the beginning or the breaking, and the answer given lists only two.",
+   "fix": "What are the two sides of Rava's question about a vessel that rolled away and broke?"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "he is obligated, for we say to him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "פטור דאמרינן ליה מנא תבירא תבר"
+   },
+   "problem": "Rabbah says that the one who broke the vessel with the stick is exempt. The step says obligated, against its own next sentence and the topic's misconception entry.",
+   "fix": "and another came and broke it with a stick, he is exempt, for we say to him, \"You broke a broken vessel.\""
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "ת\"ש הידוס אינו מועד וי\"א ה\"ז מועד"
+   },
+   "problem": "Rava asked the question; the \"come and hear\" that tries to answer it is the unnamed Gemara bringing a dispute about hopping. The Hebrew does not name Rava here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "so that we do not think the Mishnah speaks of domesticated animals alone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ושלח את בעירה כתיב בהמה אין"
+   },
+   "problem": "The mistaken thought in the Gemara is about the verse \"and he set his animal loose\", not about what the Mishnah speaks of; the Mishnah is what corrects it. Step s01-step-06 has it right.",
+   "fix": "so that we do not think that the verse \"and he set his animal loose\" covers domesticated animals alone",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 688,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The Mishnah on 19b and the first chapter Mishnah on 15b, and the Tosefta reference in the shown English, which are not in the packet",
+  "The spelling of the Old French words in Rashi beyond their plain sense"
+ ]
+}

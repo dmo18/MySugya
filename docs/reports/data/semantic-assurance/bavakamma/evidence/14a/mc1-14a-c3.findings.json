@@ -1,0 +1,294 @@
+{
+ "reviewId": "mc1-14a-c3",
+ "daf": "14a",
+ "pageReading": "Lines 1-6: the end of 13b's explanation (he did not accept guarding against its damage). Objection from the baraita's end: exempt at night or by robbers implies liable by day, yet he did not accept this. Answer: if he accepted, he is liable; broken open at night or by robbers, exempt.\nLines 6-29: Rav Yosef's baraita (partners' courtyard and inn: liable for shen and regel) is raised against Rabbi Elazar. Reply for him: Rabbi Shimon ben Elazar's four rules (damaged one's place: liable in everything; damager's: exempt from everything; both: exempt for shen and regel, keren half for a tam and full for a mu'ad; neither: liable for shen and regel, keren half or full). The contradiction is resolved (22-25): that one is for produce and oxen, Rav Yosef's for produce only, supported by the comparison to a valley and an inn. Rabbi Zeira objects from the field of another, Abaye answers (25-27). Rav Acha of Difti asks Ravina whether the Amoraim also do not disagree; yes, and if they do it is over Rabbi Zeira's objection and Abaye's answer (27-29).\nLines 30-42: the four rules again. Liable in everything means the whole damage, which is Rabbi Tarfon. The last rule cannot be a third person's place, so it is one of theirs, and half damage there is the Rabbis. First clause Rabbi Tarfon and last the Rabbis? Yes, as Shmuel told Rav Yehuda. Ravina in the name of Rava: all Rabbi Tarfon; one for produce, both for oxen. If so there are three rules, not four. Rav Nachman bar Yitzchak said: cut off. Line 43 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "It is Rav Yehuda's, who says that unusual damage, keren",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "מני רבי טרפון היא דאמר משונה קרן בחצר הניזק"
+   },
+   "problem": "Throughout topic 3 the two names are exchanged. The view that keren in the damaged one's courtyard pays full damage is Rabbi Tarfon's, and it was Rav Yehuda to whom Shmuel spoke and whom he called Shinnana (lines 38-39). The topic's own source notes, tag and the page summary say Rabbi Tarfon.",
+   "fix": "Exchange the names back in every listed field: the view is Rabbi Tarfon's; Shmuel spoke to Rav Yehuda."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shimon ben Elazar, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "מני רבי טרפון היא"
+   },
+   "problem": "The question 'whose view is it?' and its answer are the Gemara's analysis of the baraita, not words of Rabbi Shimon ben Elazar.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a courtyard that does not belong to the three of them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "כגון חצר שאינו של שניהם"
+   },
+   "problem": "The Hebrew says a courtyard that is not of the two of them.",
+   "fix": "a courtyard that does not belong to the two of them"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One place, three kinds of damage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "דלגבי שן הויא לה חצר הניזק לגבי קרן הויא לה רשות הרבים"
+   },
+   "problem": "The lines, and the step itself, distinguish two kinds of damage, shen and keren, not three.",
+   "fix": "One place, two kinds of damage"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three people bring their oxen",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "לזה ולזה לשוורים"
+   },
+   "problem": "Ravina says the place is for this one and that one for oxen: two people, not three.",
+   "fix": "One courtyard where one person keeps produce and two people bring their oxen, as Ravina explains the last rule"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited as Gemara)",
+   "quote": "The Gemara states that the last rule is already heard from the earlier ones",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "דהאי כללא בתרא שמעינן ליה מקמאי"
+   },
+   "problem": "The Gemara only says 'if so, are there four? There are three'. The explanation of which earlier rules already teach the last one is Rashi's.",
+   "fix": "Rashi explains that the last rule is already heard from the earlier ones"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "א\"ה ארבעה שלשה הוו"
+   },
+   "problem": "No ruling is stated in these lines. This is one of two explanations of a baraita, it is challenged at once, and the reply is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ואם תמצא לומר פליגי בקושיא דרבי זירא ובפירוקא דאביי פליגי"
+   },
+   "problem": "The topic ends with what the Amoraim would disagree about. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "one is liable for shen and regel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "פטור בה על השן ועל הרגל"
+   },
+   "problem": "The third rule says one is exempt for shen and regel in a place that belongs to both. The step's own source note and the rest of the topic say exempt.",
+   "fix": "one is exempt for shen and regel"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew / P7",
+   "quote": "if one damaged the other he is exempt for shen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "ואם הזיק זה את זה חייב אשן ורגל"
+   },
+   "problem": "Rashi says that in an inn one who damaged the other is liable for shen and regel.",
+   "fix": "if one damaged the other he is liable for shen [damage by eating] and regel [damage by walking],"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line / P7",
+   "quote": "And keren in a partners' courtyard he already taught in the first clause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "המיוחדת כו'. דהויא חצר הניזק"
+   },
+   "problem": "This English belongs to Rashi line 62. Line 32 says only: set aside, etc., so that it is the courtyard of the one who was damaged.",
+   "fix": "set aside, etc.\" - so that it is the courtyard of the one who was damaged,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line / P7",
+   "quote": "so that it is the courtyard of the one who was damaged",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "חייב בכל וקרן בחצר השותפין הא תנא ליה רישא"
+   },
+   "problem": "This English belongs to Rashi line 32. Line 62 says that the first clause already taught keren in a partners' courtyard, where a tam pays half the damage.",
+   "fix": "one is liable in everything\". And keren in a partners' courtyard he already taught in the first clause: \"such as a partners' courtyard and a valley, for goring and for pushing, a tam pays half the damage\"."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew / P7",
+   "quote": "and it is similar to a public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ולא דמי לרה\"ר"
+   },
+   "problem": "The Hebrew says it is not similar to a public domain; the negative is dropped.",
+   "fix": "and it is not similar to a public domain. An inn is not set aside"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-014a-l17].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording order",
+   "quote": "<b>for goring, and for pushing, and for biting, and for crouching</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-014a-l17",
+    "quote": "הַנְּגִיחָה וְעַל הַנְּשִׁיכָה וְעַל הַנְּגִיפָה"
+   },
+   "problem": "In this rule the Hebrew lists biting before pushing; the English keeps the order of the third rule. No change of meaning.",
+   "fix": "for goring, and for biting, and for pushing, and for crouching"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 487,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "The Tosefta number (1:9) and the mishna page (15b) named in the shown English: they need sources outside the packet.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

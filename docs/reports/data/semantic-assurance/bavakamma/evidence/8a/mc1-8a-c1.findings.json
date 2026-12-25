@@ -1,0 +1,329 @@
+{
+ "reviewId": "mc1-8a-c1",
+ "daf": "8a",
+ "pageReading": "Lines 1-2 end the baraita begun on 7b: best and poor land, damages from best, creditor and ketubah from poor. Lines 2-6: objection from the middle case to valuing by his own land. Lines 6-8: answer, he had best land and sold it; Rav Chisda says the same. Lines 8-12: support from another baraita that gives the creditor poor land; the two contradict, so one is where he had best land and sold it and the other is not. Lines 12-16: or neither had and sold best land, and the difference is whether his middle land equals the world's best. Lines 16-19: or both have middle land like the world's middle, and they dispute whether to value by his own or the world's. Lines 19-26: Ravina says they dispute Ulla's rule: Torah law gives a creditor poor land (Deuteronomy 24:11), the Sages gave middle land so as not to lock the door before borrowers; one accepts this and one does not. Lines 26-30: baraita on selling to one or to three at once (they take the owner's place) or one after another (collect from the last, then back). Lines 30-37: the sale to one cannot be all at once, which is obvious, so it is in stages; then why can he not say 'I left you a place' as the three can? Lines 37-39: he bought the best land last, and so said Rav Sheshet. Lines 40-43: then let all collect from the best; he can threaten to return the deed of the poor land. Line 43: 'If so' opens an objection, cut off; line 44 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three contradict each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "קשיין אהדדי"
+   },
+   "problem": "Only two baraitas contradict: the one from 7b/8a and the other one brought on lines 8 to 10.",
+   "fix": "The two contradict each other"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three are difficult against each other.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "קשיין אהדדי"
+   },
+   "problem": "Two baraitas are set against each other, not three.",
+   "fix": "The two are difficult against each other."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three baraitas disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מדקתני אחריתי"
+   },
+   "problem": "There are two baraitas, the first and one other. The topic's own tag says two-baraitas.",
+   "fix": "The two baraitas disagree"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "they speak of three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "כאן שהיתה לו עידית ומכרה כאן שלא היתה לו"
+   },
+   "problem": "The answer gives two cases (here, and here), as the rest of the same sentence shows.",
+   "fix": "they speak of two cases"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a person who only ever had three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "שלא היתה לו עידית ומכרה"
+   },
+   "problem": "The second person never had the best land, so he only ever had two kinds of field, middle and poor. With three the contrast is lost.",
+   "fix": "a person who only ever had two"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ואי בעית אימא אידי ואידי שלא היתה לו עידית"
+   },
+   "problem": "The lines state no halacha. This is one explanation of the baraitas, and the Gemara goes on to offer others without choosing.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "דרכו של אדם להוציא לחוץ פחות שבכלים"
+   },
+   "problem": "Nothing on the page speaks of the practice of later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "One rejects Ulla's rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מר אית ליה תקנתא דעולא"
+   },
+   "problem": "The Hebrew says that one accepts Ulla's rule and the other does not. As written both reject it and there is no dispute.",
+   "fix": "One accepts Ulla's rule"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited, P10",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "רבינא אמר בדעולא פליגי"
+   },
+   "problem": "These words finish Ravina's own explanation: he says that the baraitas disagree about Ulla's rule, and one accepts it and one does not. No new speaker comes in between, and the English shown says \"Ravina explains\".",
+   "fix": "Ravina",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "לימא ליה הנחתי לך מקום לגבות ממנו"
+   },
+   "problem": "The page says nothing about a rule for doubts. The question is only why the one buyer cannot use the argument of the three.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that \"they take the place of the owner\" means",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "הלקוחות כדין המוכר ומי שלקח עידית יפרע לניזק"
+   },
+   "problem": "This explanation, with the buyer of the best land paying the one who was harmed, is Rashi's. The baraita says only that they take the owner's place.",
+   "fix": "Rashi explains that \"they take the place of the owner\" means"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "in the evening, and he could claim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "וכתובת אשה בזיבורית דשויא בינונית"
+   },
+   "problem": "The English belongs to Rashi line 54. This line says: and a woman's ketubah are from poor land, where the middle land.",
+   "fix": "and a woman's ketubah collect from poor land is where his middle land"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and a woman's ketubah collect from poor land is where his middle land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "בערב ומצי למיטען הנחתי לך מקום"
+   },
+   "problem": "The English belongs to Rashi line 10. This line is about buyers in the evening and the claim \"I left you a place\".",
+   "fix": "in the evening, and he could claim, \"I left you a place\":"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and he did have the best land from the beginning",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ולא היתה לו עידית מתחילה"
+   },
+   "problem": "The \"not\" is missing. Rashi says that he did not have the best land from the beginning.",
+   "fix": "of the world\" - and he did not have the best land from the beginning,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "so that all of them will go after the poor land: \"That he bought the best land last\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "קמאי עידית ובינונית מצי מדחן להו"
+   },
+   "problem": "The English belongs to Rashi line 58. This line says that the first ones bought best and middle land and can push the claimants away.",
+   "fix": "the best and the middle land, the buyers can push"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the best and the middle land, the buyers can push",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "כי היכי דניזלו כולהו בתר זיבורית"
+   },
+   "problem": "The English belongs to Rashi line 40. This line ends the comment on the one buyer's claim and opens the comment on buying the best land last.",
+   "fix": "so that all of them will go after the poor land: \"That he bought the best land last\" -"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 479,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The outside references in the shown English (Tosefta Ketubot 12:3, Gittin 48b) were not looked up; Rashi on the page also names Gittin 48b.",
+  "Hebrew letters were not compared with a printed Vilna page.",
+  "The shown English of segment l31 has the misprint 'proceeded' for 'preceded'; this is wording in Sefaria's text and is not filed."
+ ]
+}

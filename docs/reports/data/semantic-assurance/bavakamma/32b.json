@@ -1,0 +1,181 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "32b",
+ "candidateFingerprint": "bc012c028932fe48ea46fe60e983283465e1fefaaf884afdd5a92f569b3f64d7",
+ "layerFingerprints": {
+  "writeup": "3a7bb3acf26d19e0707247dc2c384c6478d3a324e6a745075a0f6f6acb99a2cb",
+  "rashiEn": "f27f6971b65f33dc84968f654d387633533014995c9b6abf1c04ac4bc1f77b44",
+  "rashiLink": "b0ea9573954d757cabee42e6bafb3c9baecbd5a5286a456ba12f606e25d88009",
+  "segmentEn": "1bf5e3b0ae1a5ae334a1b9bc1c26a50a8a400db16a3f324807faadf0c31bd12f",
+  "layout": "ad2411702876992a68192258890826fed42516681262c333d3d1b9c554da39ac",
+  "rashiHe": "deed53aa3da9f6177cd99c980f366de0db8d02a45d0be8f8947d9ca98fd3b0bd"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-32b-c1",
+   "contextId": "a9e8c20ea4ce65a52",
+   "role": "discovery",
+   "candidateFingerprint": "f8823fe0ec85745bb22be265c88b8ec118b7ef4c9cc467cf205efa285a0d8990",
+   "reviewerModel": "opus",
+   "agentId": "a9e8c20ea4ce65a52",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "babfacb490baff411eb392dae516be8f624a80fb951eb06370c418b482aceb0b",
+    "handback": "5de0d442d693561e98c69e0913e7c098123d4f030cb3c8126dde92bfba2cf2f9",
+    "key": "0500de5dc1b0b18d5cfc5e5fe85f589441c398161e80e5473223e3723635a175"
+   }
+  },
+  {
+   "reviewId": "mc1-32b-c2",
+   "contextId": "ad9ea869812d70a1d",
+   "role": "discovery",
+   "candidateFingerprint": "f8823fe0ec85745bb22be265c88b8ec118b7ef4c9cc467cf205efa285a0d8990",
+   "reviewerModel": "sonnet",
+   "agentId": "ad9ea869812d70a1d",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ee5dc17e77f19a284d9067324413d7f3e13e4d16e8ff831ba58acd5e83d26e1f",
+    "handback": "42592b07efd0a8d40e26636dd72624993756cd0661fc8ec98602499fc4356a20",
+    "key": "16774c7f421e7e259f014409abeaa787e20aa6ee035a2a424e0819b1c48e9b41"
+   }
+  },
+  {
+   "reviewId": "mc1-32b-l1",
+   "contextId": "a5e9b879f793f7efd",
+   "role": "ledger",
+   "candidateFingerprint": "f8823fe0ec85745bb22be265c88b8ec118b7ef4c9cc467cf205efa285a0d8990",
+   "reviewerModel": "sonnet",
+   "agentId": "a5e9b879f793f7efd",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "3e0f3f903222dcbe693576c43b3df90f9e17771c4764a02555afbb42048dc3b8",
+    "handback": "9f0f90c22071ef1fb8a057e731285bcdd2564c0cbd4c5ffcc864d722e29f1ffb"
+   },
+   "ledgerEntries": 371,
+   "ledgerClaims": 468
+  },
+  {
+   "reviewId": "mc1-32b-c3",
+   "contextId": "a98a05ccedf26b1c8",
+   "role": "confirmation",
+   "candidateFingerprint": "bc012c028932fe48ea46fe60e983283465e1fefaaf884afdd5a92f569b3f64d7",
+   "reviewerModel": "opus",
+   "agentId": "a98a05ccedf26b1c8",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "6145c134f59aa902ef64f90ed4e5fa7ec8249d5410fb7085fb78c00761ce6bae",
+    "handback": "b69807cac20f08fdf6c02b569158a2dea77054b3424099a48dd36db08ae3d61e",
+    "key": "2b3f12442ab8e92f44428821dbf81f1d9fd0163786f8d3e890bed051a7e104d9"
+   }
+  },
+  {
+   "reviewId": "mc1-32b-c4",
+   "contextId": "a87ed4ab1f6111d5b",
+   "role": "confirmation",
+   "candidateFingerprint": "bc012c028932fe48ea46fe60e983283465e1fefaaf884afdd5a92f569b3f64d7",
+   "reviewerModel": "sonnet",
+   "agentId": "a87ed4ab1f6111d5b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "33fb1c9dfbf016298656bba3c754b09a4c0856ec8abe6245cdeb3e655456263f",
+    "handback": "50e9c3b2d4470bec20e1e7d22d3cfe6a97a10247b2e223fc06d9344eb85d6bbb",
+    "key": "f19efe5ad99205c910262c81d60841474bd504b760616f1bf714783af00fa4d6"
+   }
+  },
+  {
+   "reviewId": "mc1-32b-l2",
+   "contextId": "ace108461e02b1f8c",
+   "role": "ledger",
+   "candidateFingerprint": "bc012c028932fe48ea46fe60e983283465e1fefaaf884afdd5a92f569b3f64d7",
+   "reviewerModel": "sonnet",
+   "agentId": "ace108461e02b1f8c",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f13d66fc55e33858fbee0adc16bbc40e600ffe1db09d7215b286800e3f121c3c",
+    "handback": "1588ef5bea7f28aa71461641f2f7dc1973f3fca74a7a472d7ae0271ef1083233"
+   },
+   "ledgerEntries": 371,
+   "ledgerClaims": 485,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "01b678aefb745a163268f0b5f506dd16ba4003e5d363573124a6205ab3f4c29a",
+ "independentRulingsSha256": "8ff9bdb58d041c7173d3c5941ad655428a1d992c697f01805200d7a4bf3ac2fc",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerFlaggedFindings": [
+  "mc1-32b-c1 F13"
+ ],
+ "ownerLayerFlags": [
+  "mc1-32b-c1 F13 (Sefaria's English, segments[bavakamma-032b-l26].en): The added gloss credits the estimate to doctors. Rashi line 16 says the court estimated what he could bear, as the write-up says. Corrected in the second version."
+ ],
+ "limitations": [
+  "The Sefaria English shown and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
+  "The Hebrew letters were compared with one scan by program and by eye at the flagged spots, not letter by letter by a person.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "The printed Hebrew was compared with a scan of the Vilna page by program, and every flagged spot was looked at. No wrong letter was found.",
+  "Second version: Sefaria's added words on l26 name the court, as Rashi does, after two outside checkers agreed."
+ ]
+}

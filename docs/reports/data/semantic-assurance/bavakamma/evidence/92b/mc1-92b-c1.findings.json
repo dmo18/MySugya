@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-92b-c1",
+ "daf": "92b",
+ "pageReading": "Line 1: end of Rava's statement from 92a, the verse 'impure, impure'. Lines 1-6: Rava asks Rabbah bar Mari for the source of eating early and of the sixty runners; answer from 'they shall not hunger'. Lines 6-10: Rava's own source, 'you shall serve': Shema and prayer, bread with salt and a jug of water, then removal of illness. Lines 10-14: baraita, illness is bile, 83 illnesses by numerical value, cancelled by bread with salt in the morning and water. Lines 14-18: called a donkey, Hagar. Lines 19-22: say your shame first, Avraham's servant. Lines 22-25: the stooped goose, Avigayil. So three sayings in topic 2. Lines 25-29: sixty pains in the tooth, 'he did not call'. Lines 29-32: Rava's own source, Yitzchak and then Avraham and Keturah. Lines 32-36: wine and thanks, Moshe and Yehoshua, answered by Rabbah bar Mari; Rashi says the wisdom is from God. Lines 36-38: hungry dog; Rashi prefers stones to dung. Lines 38-45: Rava asks about the bad palm; Rabbah bar Mari gives Torah, Prophets, Writings, mishna, and a baraita of Rabbi Eliezer on the starling and the raven. Lines 45-47: friend who did not answer. Lines 47-50: the well, Edomite and Egyptian. Lines 50-52: shared load, Barak. Lines 53-55: small as men, old as children; first verse given, and the verse for the end is cut off. Line 56: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Impure, pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "וטמא טמא יקרא"
+   },
+   "problem": "The verse has the stricken person call out 'impure' twice. The text makes the second word its opposite.",
+   "fix": "\"and he shall call out: Impure, impure\""
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "זו פת במלח וקיתון של מים"
+   },
+   "problem": "The page gives Rava's reading of a verse and states no halacha. The write-up turns an explanation into a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "four",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     25
+    ],
+    "quote": "שפיל ואזיל בר אווזא"
+   },
+   "problem": "This topic (lines 14 to 25) has three sayings: called a donkey, say a shameful thing first, and the goose. It has three speakers in the verses. The write-up says four, against its own list, its coreTension and its six steps.",
+   "fix": "three sayings; these three speakers; Each of the three sayings"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אמר ליה דכתיב"
+   },
+   "problem": "Rava asks about the wine and Rabbah bar Mari is the one who answers him with the verses.",
+   "fix": "Rabbah bar Mari"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the wisdom and greatness come from God",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "תלה החכמה והגדולה במשה כאילו הוא נותנה ליהושע והיא אינה אלא מפי הקב\"ה"
+   },
+   "problem": "The Gemara only quotes the verses. This explanation is Rashi's, as the takeaway and the step on the same screen say.",
+   "fix": "Rashi explains that the wisdom and greatness come from God"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "א\"ל רבא לרבה בר מרי מנא הא מילתא דאמרי אינשי"
+   },
+   "problem": "Rava, not Rabbi Eliezer, asks for the source of the saying about the bad palm tree.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "רבי אליעזר אומר לא לחנם הלך"
+   },
+   "problem": "The baraita about the starling is said by Rabbi Eliezer, and Rashi says it is Rabbi Eliezer who holds that the starling is an impure bird. The write-up names Rava.",
+   "fix": "Rabbi Eliezer (step speaker: Rabbi Eliezer, in a baraita)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "אם תלכי עמי והלכתי ואם לא תלכי עמי לא אלך"
+   },
+   "problem": "Nothing on the page speaks of doubt or stringency. The verse is brought only for the saying about lifting a load together.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in Shechitat Chullin [tractate Chullin], in the chapter \"These are the tereifot\" (page 65a).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "מתנבאה שימות נבל בעלה ובתוך"
+   },
+   "problem": "The English belongs to Rashi line 52. This line says that Avigayil was prophesying that her husband Naval would die.",
+   "fix": "prophesying that Naval her husband would die, and within"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "prophesying that Naval her husband would die, and within",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "בשחיטת חולין באלו טריפות"
+   },
+   "problem": "The English belongs to Rashi line 16. This line gives the place in Chullin where the Rabbis disagree about the starling.",
+   "fix": "in Shechitat Chullin [tractate Chullin], in the chapter \"These are the tereifot\" (page 65a)."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "which can become pure themselves",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "שמקבלין טומאה הן"
+   },
+   "problem": "The Hebrew says that a couch and a table can become impure. The English says pure.",
+   "fix": "which can become impure themselves"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "do afterwards",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     60
+    ],
+    "quote": "שוב לא תבזהו"
+   },
+   "problem": "The negative is dropped. Read with line 60 the English tells the learner to despise the thing he once needed, and Rashi says not to.",
+   "fix": "that you needed one time, do not afterwards"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-092b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "and they went out with him",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-092b-l41",
+    "quote": "וַיִּהְיוּ עִמּוֹ"
+   },
+   "problem": "The Hebrew on the page reads 'and they were with him'. The bold English translates a different verb, 'went out'. The point of the proof does not change.",
+   "fix": "and they were with him"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 633,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Old French words in Rashi 53 and 58, the wording of Chullin 65a, Ketubot 60a, Pesachim 64a and Kelim, and the printed letters: these need sources outside the packet.",
+  "Verse references were checked from general knowledge only, without opening a text."
+ ]
+}

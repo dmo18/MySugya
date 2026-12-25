@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-11b-c3",
+ "daf": "11b",
+ "pageReading": "Lines 1-2: end of the Gemara's answer from 11a: one might have thought there can be part of an afterbirth without a child and that part is forbidden only as a decree because of all of it; Ulla teaches otherwise. Lines 2-3: Ulla in the name of Rabbi Elazar: a firstborn torn (Rashi: killed) within thirty days is not redeemed. Lines 4-6: Rami bar Chama taught the same from the word \"but\". Lines 6-7: Ulla in the name of Rabbi Elazar: a large animal is acquired by pulling. Lines 7-9: objection from the Mishnah (handing over); he follows the Sages of a baraita (both by pulling), while Rabbi Shimon says both by lifting. Lines 9-12: brothers who divided: what they wear is valued, what their sons and daughters wear is not. Lines 12-14: Rav Pappa: sometimes not even theirs, in the case of the oldest brother. Lines 14-20: Ulla in the name of Rabbi Elazar: a guard who gave to a guard is free, even paid to unpaid, since he gave to a person with understanding. Lines 20-25: Rava: liable, even unpaid to paid, because the owner trusts only the first with an oath. No decision is given. Lines 25-26: Ulla in the name of Rabbi Elazar: the law is that one collects from slaves. Lines 26-28: Rav Nachman asks: even from orphans? No, from him. From him, even the cloak on his shoulders! Lines 28-31: the case is a slave made an apotiki, like Rava, who says a sold slave is collected and a sold ox is not. Line 32: the slave has a voice and the ox does not. Line 33: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "part of it is permitted only as a decree because of all of it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וגזירה מקצתה אטו כולה"
+   },
+   "problem": "A decree forbids. The thought was that part of the afterbirth is forbidden (Rashi: ודקאסרי לה באכילה) as a decree because of all of it, not permitted.",
+   "fix": "part of it is forbidden only as a decree because of all of it"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "אין פודין אותו"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"to a person who has understanding\": \"He is liable\" - even when it is not his fault: \"With an oath\" - for an unpaid guard swears",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "משכה מרשות מוכר"
+   },
+   "problem": "This is the English of Rashi line 45. Line 20 says that he did not pull it from the property of the seller, and opens the comment on \"this and that\", a large animal.",
+   "fix": "pull it from the property of the seller: \"This and that\" - large"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "pull it from the property of the seller: \"This and that\" - large",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "לבן דעת: חייב. אפי' באונסין"
+   },
+   "problem": "This is the English of Rashi line 20. Line 45 speaks of a person with understanding, liability even for accidents, and the oath of an unpaid guard.",
+   "fix": "\"to a person who has understanding\": \"He is liable\" - even when it is not his fault: \"With an oath\" - for an unpaid guard swears"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation dropped",
+   "quote": "and daughters did come to court",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ובנות לא אתו לבי דינא"
+   },
+   "problem": "Rashi says the sons and daughters did not come to court. The English says the opposite and breaks the reason.",
+   "fix": "and daughters did not come to court, we do not shame"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "since a paid guard is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שהרי שומר שכר חייב בגניבה ואבידה"
+   },
+   "problem": "Rashi says that a paid guard is liable for theft and loss, which is why he guards more carefully. The English says the opposite.",
+   "fix": "than an unpaid guard, since a paid guard is liable"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views look at different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רבא אמר שומר שמסר לשומר חייב"
+   },
+   "problem": "Only two views stand in this topic, that of Rabbi Elazar (reported by Ulla) and that of Rava, and the sentence itself lists two.",
+   "fix": "The two views look at different things"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the first guard is free in the cases in which he would have been free had it stayed with him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "הראשון בכל אותן דינים שהיה פטור אם היתה אצלו פטור נמי השתא"
+   },
+   "problem": "This limit is stated by Rashi, not by the Gemara, which says only that he is free.",
+   "fix": "Rashi explains that the first guard is free in the cases in which he would have been free had it stayed with him."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "אלא אפילו שומר שכר שמסר לשומר חנם"
+   },
+   "problem": "Lines 17 to 20 continue the statement of Ulla in the name of Rabbi Elazar that the guard is free. Rava speaks only from line 20 and says the opposite.",
+   "fix": "Ulla, in the name of Rabbi Elazar"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: For Rabbi Elazar it is enough that the thing is with a person who has understanding.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רבא אמר שומר שמסר לשומר חייב"
+   },
+   "problem": "The page leaves Rabbi Elazar and Rava in dispute and gives no halacha. The text even sets out both opposing views as one conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].display.whats",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר ליה ר\"נ לעולא"
+   },
+   "problem": "The one who questions Ulla about orphans and the cloak is Rav Nachman, not Rava. The summary of the page also says Rav Nachman.",
+   "fix": "Rav Nachman (and \"Rav Nachman and Ulla\" as the speaker of the step)"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "כדרבא דאמר רבא עשה עבדו אפותיקי"
+   },
+   "problem": "The law about a slave or an ox made an apotiki and then sold is said by Rava, not by Rav Nachman.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "P16",
+   "quote": "The amud finishes the answer about the afterbirth",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דיש מקצת שליא בלא ולד"
+   },
+   "problem": "A field outside the background item mentions the discussion of the previous amud. It only places the text. The same wording opens sugyot[0].display.whats.",
+   "fix": "The amud opens with words about part of an afterbirth",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 336,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The related topic bavakamma-009a-s03: its content is not in the packet.",
+  "The reply on line 28 (הכא במאי עסקינן) names no speaker. The write-up gives it to the Gemara and the shown English to Ulla. The page alone does not decide, so it is not filed as a finding."
+ ]
+}

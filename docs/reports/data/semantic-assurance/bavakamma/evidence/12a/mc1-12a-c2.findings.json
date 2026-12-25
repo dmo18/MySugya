@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-12a-c2",
+ "daf": "12a",
+ "pageReading": "Lines 1-3: after Rav Nachman left, Ulla told those present that Rabbi Elazar said even from orphans; Rav Nachman: Ulla evaded me. Lines 3-6: judges of Neharde'a collected; in Pumbedita Rav Chana bar Bizna collected; Rav Nachman told them to return it or their mansions would be taken. Lines 6-9: Rava asks Rav Nachman whose view he follows. Lines 9-12: Rav Nachman cites Avimi's baraita (prozbul on land not slaves; movables acquired with land not slaves). Lines 12-18: suggestion of a tannaitic dispute; baraita of possession of slaves, land, movables. Lines 18-21: a baraita says possession of slaves acquires movables; do they disagree whether slaves are like land? Lines 21-30: Rav Ika: all say like land, but land like fortified cities is needed (Mishnah, Chizkiyah's verse). Lines 30-35: other version: all say like movables; acquired when still on him; moving courtyard; Rava on standing or sitting; the halakha is when bound. Lines 36-37: baraita that possession of land acquires slaves; slaves standing on it, so the other is when not. Lines 37-42: works for the movables version; for the land version why standing (Shmuel, ten fields)? By your reasoning, why standing for the movables version either? Cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava in Pumbedita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "רבא לר\"נ הא עולא"
+   },
+   "problem": "Rava and Rav Chana bar Bizna are exchanged through the topic. The Hebrew (lines 4 to 5) says Rav Chana bar Bizna collected in Pumbedita, and Rava (lines 6 to 8) asks Rav Nachman, naming Rav Chana bar Bizna in the list.",
+   "fix": "Rav Chana bar Bizna collected in Pumbedita; Rava asks Rav Nachman whose view he follows and names Rav Chana bar Bizna among the others."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line derived by the write-up",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אנא מתניתא ידענא"
+   },
+   "problem": "No line states that the halakha follows Avimi's baraita; Rav Nachman only cites it as his source, and the topic's own resolution says no final decision is stated.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of an argument",
+   "quote": "Rav Ika son of Rav Ami accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "דכ\"ע עבדים כמקרקעי דמי"
+   },
+   "problem": "Rav Ika rejects the suggestion that the baraitot disagree about the status of slaves: he says all agree and explains the difference otherwise.",
+   "fix": "Rav Ika son of Rav Ami rejects this"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Mishna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "והתניא החזיק בעבדים קנה"
+   },
+   "problem": "The objection is brought from a baraita (והתניא), not a Mishnah.",
+   "fix": "Baraita, cited by the Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped, meaning reversed",
+   "quote": "\"And is acquired together with slaves\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "ואין נקנין עם העבדים"
+   },
+   "problem": "The Hebrew quotes the baraita's words that movable property is not acquired together with slaves; the English drops the not.",
+   "fix": "pull it. \"And is not acquired together with slaves\" - for if"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of one line given for another",
+   "quote": "that slaves are like movable property, even so he did not acquire [them]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "החזיק בעבדים לא קנה מטלטלין"
+   },
+   "problem": "The helper English of Rashi 19 and Rashi 23 is exchanged: line 19 says he took possession of the slaves and did not acquire the movable property, and line 23 says that slaves are like movable property, even so he did not acquire.",
+   "fix": "rashi[19]: he took possession of slaves, he did not acquire movable property, ; rashi[23]: that slaves are like movable property, even so he did not acquire [them]"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions of Rav Ika",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "להך לישנא דאמר עבדי כמטלטלין"
+   },
+   "problem": "There are two versions of Rav Ika's answer (lines 21 and 30), and two baraitot about acquiring slaves with land, not three; the resolution also says \"The three baraitot\".",
+   "fix": "two versions of Rav Ika; The two baraitot"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "למה לי עומד בתוכה"
+   },
+   "problem": "Nothing on the page speaks of doubt or of stringency; the amud ends in an unanswered question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15 continued-speaker mark used where the speaker formula is on this amud",
+   "quote": "(continued from 11b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר להו עולא"
+   },
+   "problem": "Ulla's statement opens on this amud with its own speaker formula, so it is not a statement continued from 11b.",
+   "fix": "Ulla, in the name of Rabbi Elazar"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The baraita's \"did not acquire\" and \"acquired\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "והתניא החזיק בעבדים קנה"
+   },
+   "problem": "The two results come from two different baraitot, but the field speaks of one baraita.",
+   "fix": "The two baraitot's \"did not acquire\" and \"acquired\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The verse reference II Chronicles 21:3 was checked from memory only; no other source was opened",
+  "The answer to the last question, which stands on 12b beyond the context lines given"
+ ]
+}

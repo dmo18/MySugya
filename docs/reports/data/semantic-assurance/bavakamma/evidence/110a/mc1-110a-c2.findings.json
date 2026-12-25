@@ -1,0 +1,224 @@
+{
+ "reviewId": "mc1-110a-c2",
+ "daf": "110a",
+ "pageReading": "Lines 1-2: baraita continued from 109b: an old or sick priest gives his offering to any priest; service and hide to the watch. 2-5: Gemara asks what case. 5-11: Rav Pappa: he can serve with difficulty; such service counts, such eating is excessive eating. 11-16: Rav Sheshet: impure priest, communal offering; Gemara objects (pure present or not). 16-17: Rava: pure blemished priests of that watch. 17-20: Rav Ashi: High Priest onen. 20-24: Gemara: already taught; answer: he may also appoint an agent. 24-39: Mishnah on robbing a convert: principal and fifth to priests, guilt offering; robber dies on the way or after giving the money; order between Yehoyariv and Yedaya; fifth does not hold back. 39-42: baraita 1 (guilt is principal; ram rejected; Rava's rule). 42-46: baraita 2 (fifth rejected; Mishnah). 46-49: baraita 3 (double payment and theft rejected). 49-52: Rava: night, halves, perutah per priest. 52-53: Rava asks about an amount insufficient for Yehoyariv; cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet answers that he can do it with difficulty",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמר רב פפא שיכול לעשות על ידי הדחק"
+   },
+   "problem": "Rav Pappa and Rav Sheshet are exchanged through the topic. Rav Pappa gives the answer of doing the service with difficulty (lines 5-6); Rav Sheshet states the case of the impure priest with a communal offering (line 11).",
+   "fix": "Exchange the two names: Rav Pappa answers about the old or sick priest, Rav Sheshet states the impure priest case (and Rava explains Rav Sheshet's case)."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he shall not become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "לאביו ולאמו לא יטמא"
+   },
+   "problem": "Rashi quotes the verse that he shall not become impure; the English says the opposite.",
+   "fix": "\"for his father and for his mother he shall not become impure,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "that he does while he is an onen will be profaned",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "באנינות לא תתחלל"
+   },
+   "problem": "Rashi says the service he does while an onen will not be profaned; the English drops the negation.",
+   "fix": "that he does while he is an onen will not be profaned. But another [priest],"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en",
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines' English exchanged)",
+   "quote": "(Leviticus 7[:38]) \"on the day He commanded\", and does not come in halves,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "אשם מקמי כסף ולידעיה ליכא"
+   },
+   "problem": "The English of Rashi 52 and Rashi 64 is exchanged: each line shows the other line's text.",
+   "fix": "Rashi 52: \"the guilt offering before the money; and as for Yedaya, there is nothing\". Rashi 64: \"(Leviticus 7[:38]) 'on the day He commanded', and does not come in halves,\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that \"his sons\" are the robber's sons",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "הכסף ינתן לבניו. של גזלן"
+   },
+   "problem": "The Gemara on this page says nothing about whose sons these are; it is Rashi who says they are the robber's sons.",
+   "fix": "Rashi explains that \"his sons\" are the robber's sons."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (accepts for rejects)",
+   "quote": "each one accepts a different reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "או אינו אלא אשם זה איל"
+   },
+   "problem": "Each baraita raises a different alternative reading and rejects it (lines 39-49); none accepts a different reading, and all three reach the same one.",
+   "fix": "each one rejects a different reading."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Another baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     49
+    ],
+    "quote": "או אינו אלא המושב זה כפל ובגניבת הגר הכתוב"
+   },
+   "problem": "The proof from the verse on lines 47-49 is the third baraita's own rejection; no further baraita is introduced there.",
+   "fix": "The same baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "אשם זה קרן תניא אידך"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "בעי רבא אין בו למשמרת יהויריב"
+   },
+   "problem": "The page states no halakhic conclusion, and the topic ends in a question cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number; same-screen contradiction",
+   "quote": "There are three separate reasons here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "מ\"ט דכתיב האשם המושב"
+   },
+   "problem": "Rava gives two reasons: \"guilt\" (for night and halves) and \"the guilt that is returned\" (for the perutah). The next sentence itself lists only two.",
+   "fix": "There are two separate reasons here.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Printed talmudic cross references (Zevachim 98b, Pesachim 76b) were not looked up; only this page was available.",
+  "The Hebrew letters were not compared with a printed Vilna."
+ ]
+}

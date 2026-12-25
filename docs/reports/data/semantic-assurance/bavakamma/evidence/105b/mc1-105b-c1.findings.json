@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-105b-c1",
+ "daf": "105b",
+ "pageReading": "Lines 1-4: Rava's question, begun at the foot of 105a, about one who swore over robbed chametz after Pesach: is it a denial of money because he would owe if it were stolen, or is it mere dust. Lines 4-15: it is obvious to Rabbah, who makes liable the accused man who says he is an unpaid guardian, a paid guardian or a borrower; the Gemara infers that a potential debt already makes it a denial of money, and applies it to the dust. Lines 15-21: Rava says this teaching; Rav Amram objects from a baraita that excludes one who admits the main point; Rava answers that the baraita is where he says here it is, and his own case is an ox in a swamp. Lines 22-26: how the claims of sale, gift and finding admit the main point; Shmuel's father on finding. Lines 26-32: ben Azzai's three oaths, corrected to both it and its finder; Rav Ami in the name of Rabbi Chanina exempts, Shmuel makes liable; tied to the first Tanna and Rabbi Elazar son of Rabbi Shimon on a single witness, over whether what causes money is like money. Lines 32-38: Rav Sheshet, one who denies a deposit is a robber and liable for accidents; support from a baraita is turned aside, since both parts can be where he swore, one with witnesses and one with admission. Lines 38-42: Rami bar Chama objects from the Mishnah on one suspected about oaths; answer, it is standing in a swamp and he is only putting the owner off; support from Rav Idi bar Avin on one who denies a loan. Line 43 is the catchword, and Rav Idi's statement is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "הכא נמי אף על גב דעפרא בעלמא הוא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The Gemara only applies Rabbah's reasoning to the item that is mere dust.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he is exempt, for he exempted himself from a case where it died because of work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "שואל אני עליו חייב שהרי פטר עצמו ממתה מחמת מלאכה"
+   },
+   "problem": "The Hebrew says that he is liable (חייב) when he claims to be a borrower, as in the other two cases. The step says exempt.",
+   "fix": "he is liable, for he exempted himself from a case where it died because of work"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon son of Rabbi Elazar",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-105b-l29",
+    "quote": "וְרַבִּי אֶלְעָזָר בְּרַבִּי שִׁמְעוֹן מְחַיֵּיב"
+   },
+   "problem": "The Tanna who makes him liable is Rabbi Elazar son of Rabbi Shimon. Father and son are exchanged.",
+   "fix": "Rabbi Elazar son of Rabbi Shimon"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It explains what the three sides hold",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מר סבר דבר הגורם לממון כממון דמי ומר סבר לאו כממון דמי"
+   },
+   "problem": "There are two sides, one master and the other master, as the rest of the same sentence shows.",
+   "fix": "It explains what the two sides hold"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three readings of ben Azzai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "רב אמי אמר רבי חנינא לפטור ושמואל אמר לחיוב"
+   },
+   "problem": "Ben Azzai's words get two readings, to exempt and to make liable. Three is the number of oaths, not of readings.",
+   "fix": "the two readings of ben Azzai"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "One short Mishnah is read in opposite ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "תניא אמר בן עזאי"
+   },
+   "problem": "Ben Azzai's statement is introduced with תניא, so it is a baraita, not a Mishnah.",
+   "fix": "One short baraita is read in opposite ways"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "במאי קא מיפלגי מר סבר דבר הגורם לממון כממון דמי"
+   },
+   "problem": "The page only explains an undecided dispute and states no halacha. The topic's own resolution says that the Gemara does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, quoting Rav Idi bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "מתיב רמי בר חמא ושכנגדו חשוד על השבועה"
+   },
+   "problem": "The objection from the teaching about one suspected about oaths is raised by Rami bar Chama. Rav Idi bar Avin appears only on line 42.",
+   "fix": "Rami bar Chama, quoting a Mishnah"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "the witness, from the offering for an oath of testimony, for if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "עפרא בעלמא הוא כיון דשמא יאבד"
+   },
+   "problem": "The English belongs to another Rashi line (40). This line says that the chametz is mere dust, since perhaps it will be lost.",
+   "fix": "is mere dust, since perhaps it will be lost"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "is mere dust, since perhaps it will be lost",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "העד מקרבן שבועת העדות דהא אי"
+   },
+   "problem": "The English belongs to another Rashi line (17). This line says that the witness is exempt from the offering for an oath of testimony.",
+   "fix": "the witness, from the offering for an oath of testimony, for if"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "he is obligated for something that causes money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "דלמא לא משתבע גורם לממון פטור"
+   },
+   "problem": "Rashi says exempt (פטור). He is explaining the opinion that exempts the witness. The English says obligated.",
+   "fix": "[still] he is exempt for something that causes money"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed, P7",
+   "quote": "But he does make him lose actual money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "ומיהו ממון ממש לא מפסדו"
+   },
+   "problem": "The Hebrew has לא: the witness does not make him lose actual money. The next lines give the reason, that the finder could have claimed an accident.",
+   "fix": "But he does not make him lose actual money"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 625,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Wording of the Mishnah in Shevuot 44b beyond what the page and Rashi quote"
+ ]
+}

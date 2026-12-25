@@ -1,0 +1,282 @@
+{
+ "reviewId": "mc1-80a-c1",
+ "daf": "80a",
+ "pageReading": "Lines 1-2: the baraita from 79b continues: a butcher may buy and slaughter or buy and keep, but not keep the last one thirty days. 2-4: Rabban Gamliel's students ask about raising, he permits; the Gemara objects from the Mishnah. 4-7: the question is corrected to keeping for a while; permitted if the animal does not graze in the herd but is tied to the bed (Rashi: the Rabbis disagree). 7-18: baraita of the pious man told to suckle warm milk; a goat is tied to his bed; friends call it an armed bandit and turn back; they find no other sin in him, and he says the same at his death. 18-23: Rabbi Yishmael gives two reasons for the destruction of his father's household: grazing in forests (with a small field crossed on the way; Rashi: it belonged to others) and judging money cases with a single judge. 23-34: baraita: a repentant shepherd and a convert who inherited dogs and pigs sell gradually; one who vowed to buy a house and marry in Eretz Yisrael waits for what suits him; a woman's oath to accept whoever comes meant only someone suitable. 34-37: small wild animals may not be raised either; Rabbi Yishmael permits kufri dogs, cats, monkeys and chuldot sena'im because they clean the house. 37-39: identification: Rav Yehuda, shirtza chartza; some say charza, with thin legs, among thornbushes; shirtza because its legs are low. 39-42: Rav Yehuda in the name of Rav: in Babylonia we made ourselves like Eretz Yisrael for small domestic animals; Rav Adda bar Ahava challenges Rav Huna; Chova guards them; may Chova bury her sons; no children of Rav Huna from Chova survived in his years. 42-43: another version, Rav Huna in the name of Rav, since Rav came to Babylonia. 43-45: Rav, Shmuel and Rav Asi come to a circumcision, or a redemption feast; Rav did not enter before Shmuel; cut off at the catchword Shmuel.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabban Gamliel tells his students that raising is forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "מהו לגדל אמר להן מותר"
+   },
+   "problem": "In the text as first quoted he answers that raising is permitted. That is exactly why the Mishnah is an objection; as written there is no tension at all.",
+   "fix": "Rabban Gamliel tells his students that raising is permitted, but the Mishnah says that one may not raise."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the baraita says one may not raise them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "והתנן אין מגדלין"
+   },
+   "problem": "On this topic's lines the rule against raising is quoted with והתנן, from the Mishnah. Every other field of the topic credits the Mishnah, so the screen also disagrees with itself. The baraita with the same rule stands only on 79b.",
+   "fix": "the Mishnah says one may not raise them, and Rabban Gamliel permits keeping them under a condition."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     23
+    ],
+    "quote": "ומעבירין דרך עליה"
+   },
+   "problem": "Nothing in the Gemara or Rashi here mentions the Rambam or a ruling, and the passage is a narrative.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The passage places three accounts side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     19
+    ],
+    "quote": "מעשה בחסיד אחד"
+   },
+   "problem": "There are two accounts: the pious man (line 7) and Rabbi Yishmael's father's household (line 18). The sentence itself lists only two.",
+   "fix": "The passage places two accounts side by side"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yishmael gives three reasons for the destruction of his father's household",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "שהיו מרעין בחורשין ודנין דיני ממונות ביחיד"
+   },
+   "problem": "Rabbi Yishmael names two things: grazing in the forests and judging money cases with a single judge. The small field explains the grazing. The quiz question asks for \"three things\" while its own answer gives two.",
+   "fix": "Rabbi Yishmael gives two reasons ...; quiz: Which two things does Rabbi Yishmael name ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].text",
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "Rav did not enter before Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "רב לא עייל קמיה דשמואל"
+   },
+   "problem": "The Hebrew says that Rav did not enter before Shmuel. Shmuel and Rav Asi have been exchanged. The step's own source note says Shmuel.",
+   "fix": "Rav did not enter before Shmuel"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].text",
+    "sugyot[4].display.whats",
+    "sugyot[4].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 order of names (same exchange of Shmuel and Rav Asi as F6)",
+   "quote": "Rav, Rav Asi and Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "רב ושמואל ורב אסי איקלעו"
+   },
+   "problem": "The Hebrew lists Rav, Shmuel and Rav Asi, as the page summary does. The three guests are right but the two names are exchanged.",
+   "fix": "Rav, Shmuel and Rav Asi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rav Huna relied on Chova to guard his animals",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "דידן קא מינטרא להו חובה"
+   },
+   "problem": "The page states no halachic conclusion here. This is a retelling of the exchange between Rav Huna and Rav Adda bar Ahava, worded as a ruling, and the topic itself is cut off on this amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negation",
+   "quote": "he was able",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "לא היה יכול להשיב רוחו"
+   },
+   "problem": "Rashi says that he was not able to catch his breath. The negative is missing, so read with the next line the English says the opposite.",
+   "fix": "crying out from the pain of the heart; he was not able"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "it is permitted to raise them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "תנן במתניתין דאסור לגדלן"
+   },
+   "problem": "Rashi says that the Mishnah teaches that it is forbidden to raise dogs and pigs. The English says permitted.",
+   "fix": "in our Mishnah that it is forbidden to raise them. \"Small wild animals\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "its legs are short. \"In Babylonia like Eretz Yisrael\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "סנאין גדילות בסנה לנקר את"
+   },
+   "problem": "This is the English of Rashi line 29. The Hebrew here explains sena'im as growing up in the thornbush and opens the comment on cleaning the house.",
+   "fix": "sena'im\" - that grow up in the thornbush [sneh]. \"To clean"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that grow up in the thornbush [sneh]. \"To clean",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "שוקיה גוצין בבבל כארץ ישראל"
+   },
+   "problem": "This is the English of Rashi line 26. The Hebrew here says that its legs are short and opens the comment on Babylonia being like Eretz Yisrael.",
+   "fix": "its legs are short. \"In Babylonia like Eretz Yisrael\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "for he saw there most of Israel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "שראה שם רוב ישראל וישוב קבוע"
+   },
+   "problem": "In this comment, beside \"many people came to settle there\", רוב ישראל most naturally means a great number of Jews. \"Most of Israel\" can be taken as a claim that the majority of the people lived in Babylonia.",
+   "fix": "for he saw there a multitude of Israel and a permanent settlement.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 544,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Printed letters against a scan of the Vilna page",
+  "The Old French word in Rashi line 7",
+  "Zoological identification of chuldot sena'im and whether kufri means village dogs, as the shown English has it; Rashi gives two other explanations"
+ ]
+}

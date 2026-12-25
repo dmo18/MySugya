@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-33a-c1",
+ "daf": "33a",
+ "pageReading": "Lines 1-2: end of the answer about the apprentice: another person has no awe of the master, this one does. Lines 2-7: Rav Zevid in the name of Rava attaches Rabbi Yosei bar Chanina's statement (exempt from exile, liable for four things) to the baraita on \"and finds\", where Rabbi Eliezer ben Yaakov exempts one whose stone left his hand before the other put out his head. Lines 7-9: who teaches it here teaches it all the more about the first case; who teaches it there exempts completely here. Lines 10-13: baraita on workers gored or bitten when claiming wages: exempt; Others: workers may claim their wages. Lines 14-18: the case is a man sometimes found and sometimes not who answered \"yes\" to a call at the gate; the dispute is whether \"yes\" means come in or stay in your place. Lines 18-23: a baraita supports stay in your place. Lines 24-35: Mishnah, payment on the difference: two tam half, two mu'ad full, mu'ad against tam full, tam against mu'ad half, two people full, person and mu'ad full, person against tam full, tam against person half; Rabbi Akiva: full there too. Lines 35-38: baraita, \"according to this judgment\": ox against person is like ox against ox. Lines 38-40: Rabbi Akiva: like the lower verse (mu'ad), not the upper, but paid from the body of the ox. Lines 40-44: the Rabbis use \"this\" to exempt from the four payments; Rabbi Akiva learns that from \"a man against his fellow\"; the Rabbis answer that that verse alone could be limited to pain. Lines 44-45: Mishnah, ox worth a maneh gored one worth two hundred, worthless carcass: he takes the ox. Lines 45-50: this is Rabbi Akiva (assigned outright, partners, the verse addresses the parties) against Rabbi Yishmael (appraised in court, creditor, the verse addresses the court); the difference is when the injured party consecrated it. Lines 50-52: Rava asks Rav Nachman about a sale by the one who did the damage according to Rabbi Yishmael; the question is open at the foot of the page, and line 52 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he did leave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שמא לא יצא"
+   },
+   "problem": "Rashi says the smith should have considered that perhaps he did NOT leave. The English drops the negative and reverses the comment.",
+   "fix": "he did not leave. \"And liable for the four payments\" - because he was negligent, for he threw to a place where"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line, P7",
+   "quote": "it is not worth as much as the whole injury, the injured party",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אדם מצויים: מאן דמתני אהא"
+   },
+   "problem": "The English belongs to Rashi line 22 (the ox not worth the whole injury). This line says that people are found there, and opens the comment on the one who teaches it about this.",
+   "fix": "people are found. \"The one who teaches it about this\" - liable for the four payments. \"All the more so"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate this line, P7",
+   "quote": "people are found. \"The one who teaches it about this\" - liable for the four payments.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "אינו שוה כנגד כל החבלה יפסיד"
+   },
+   "problem": "The English belongs to Rashi line 3. This line says that if the ox is not worth as much as the whole injury, the injured party loses.",
+   "fix": "it is not worth as much as the whole injury, the injured party"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "To obligated him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "לפוטרו מארבעה דברים"
+   },
+   "problem": "The Hebrew says \"to exempt him\" from the four payments. The English says the opposite.",
+   "fix": "loses, and he takes only the ox. \"To exempt him"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: In the version of Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ומאן דמתני לה אקמייתא אבל אהא פטור לגמרי"
+   },
+   "problem": "The Gemara gives two versions and does not decide between them. No line states a halacha, and the topic's own resolution says the Gemara does not choose.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading: the direction of the support is reversed, and the label contradicts the step type and text",
+   "quote": "A baraita disagrees with one side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "תניא כמ\"ד אין קום אדוכתך משמע"
+   },
+   "problem": "The Gemara brings the baraita as agreeing with the one who says that \"yes\" means \"stay where you are\". The label presents it as a disagreement, against the step's own type (support) and text.",
+   "fix": "A baraita agrees with one side",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "ר' עקיבא אומר אף תם שחבל באדם משלם במותר נזק שלם"
+   },
+   "problem": "The Mishnah lists payments on the difference and ends with Rabbi Akiva. Nothing on these lines, or in Rashi, speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "אחד תם ואחד מועד מועד בתם משלם במותר נ\"ש"
+   },
+   "problem": "These are the words of the anonymous Mishnah. Rabbi Akiva speaks only from line 33, about a tam that injured a person.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source: a verse called a Mishnah",
+   "quote": "A baraita reads the Mishnah \"according to this judgment shall it be done to him\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ת\"ר כמשפט הזה יעשה לו"
+   },
+   "problem": "The words the baraita expounds are a verse (Exodus 21:31), not a Mishnah. The rest of the topic treats them as a verse.",
+   "fix": "A baraita reads the verse \"according to this judgment shall it be done to him\""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "ר' עקיבא אומר כמשפט הזה כתחתון ולא כעליון"
+   },
+   "problem": "There are two sides, the first opinion (the Rabbis) and Rabbi Akiva. The topic itself speaks of \"both sides\".",
+   "fix": "From where do the two sides learn what a tam pays when it injured a person?"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.memoryAnchor",
+    "sugyot[4].argumentFlow[1].text",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[4].text",
+    "sugyot[4].argumentFlow[5].text",
+    "sugyot[4].argumentFlow[7].text",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].quizSeeds[0].question",
+    "sugyot[4].quizSeeds[0].answer",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     47
+    ],
+    "quote": "מתניתין מני רבי עקיבא היא"
+   },
+   "problem": "Throughout the topic the opinion that the ox is assigned outright and that the two are partners is given to Rav Nachman. The Hebrew and Rashi name Rabbi Akiva. Rav Nachman appears only on line 50, as the one Rava asks. The topic also contradicts the summary and its own source notes (\"It is Rabbi Akiva\").",
+   "fix": "Replace \"Rav Nachman\" with \"Rabbi Akiva\" in every listed field."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person asked, P8",
+   "quote": "Rava then asks Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "בעא מיניה רבא מר\"נ"
+   },
+   "problem": "Rava asks Rav Nachman, not Rabbi Akiva.",
+   "fix": "Rava then asks Rav Nachman"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person asked, P8",
+   "quote": "Rava, to Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "בעא מיניה רבא מר\"נ"
+   },
+   "problem": "Rava asks Rav Nachman, not Rabbi Akiva. The step's own source note says \"Rava asked Rav Nachman\".",
+   "fix": "Rava, to Rav Nachman"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 602,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: only the packet text was available.",
+  "Verse references in the shown English were checked from general knowledge of the verses, with no outside lookup."
+ ]
+}

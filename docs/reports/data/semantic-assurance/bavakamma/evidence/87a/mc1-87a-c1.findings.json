@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-87a-c1",
+ "daf": "87a",
+ "pageReading": "Lines 1-6: end of a baraita begun on 86b: Rabbi Yehuda exempted him (a blind person) from all laws in the Torah. The Gemara asks why and cites 'and the congregation shall judge between the one who struck and the avenger of blood by these laws': one not included in the striker and the avenger is not included in laws. Rashi 1: a blind person was already removed from the court's death penalty. Lines 6-12: another baraita: Rabbi Yehuda says a blind person has no humiliation, and exempted him from all mitzvot. Rav Sheisha son of Rav Idi derives it from 'and these are the commandments, the statutes and the laws'. Lines 12-20: Rav Yosef (blind, Rashi 2-3) would first have made a festive day if told the halakha follows Rabbi Yehuda, since he is not commanded and does mitzvot; having heard Rabbi Chanina, that the commanded doer is greater, he would do so if told it does not, since he then has more reward. No ruling is given. Lines 20-30: Mishnah, unnamed except for Rabbi Yehuda on lines 24-25: a person pays five payments and offspring, an ox only damage; striking parents without a bruise or injuring on Yom Kippur, liable for all; Hebrew slave, all but loss of work when his own; Canaanite slave of others, all, Rabbi Yehuda: slaves have no humiliation; deaf-mute, unsound mind, minor, slave and woman, liable if one injures them and exempt if they injure, but slave and woman pay later; bruising parents or injuring on Shabbat, exempt since judged for his life; own Canaanite slave, exempt. Lines 30-34: Rabbi Elazar asks Rav who receives payment for injury to a minor daughter: the father, as with profits of youth, since her money value was lowered, or not, since he may give her to a man afflicted with boils but may not injure her. Line 35: catchword only; no answer on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "וכל שאינו במשפטים אינו במצות וחקים"
+   },
+   "problem": "Nothing on the amud mentions the Rambam or any later ruling. The lines end with Rav Sheisha's derivation, and no halakha is decided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a blind person is obligated from the mitzvot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "דאמר סומא פטור מן המצות"
+   },
+   "problem": "The Hebrew says a blind person is exempt from the mitzvot. The text says obligated, the opposite.",
+   "fix": "a blind person is exempt from the mitzvot"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rabbi Chanina says that one who is commanded and does is greater",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מאן דאמר לי אין הלכה כרבי יהודה עבדינא יומא טבא לרבנן"
+   },
+   "problem": "The lines state no halakha. Rav Yosef only says what he would do if someone told him the ruling, and the topic's own resolution and misconceptions say the halakha is not stated here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker or layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מתני' זה חומר באדם מבשור"
+   },
+   "problem": "These words are the opening of the Mishnah, marked by the printed heading. They are not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "המכה את אביו ואת אמו ולא עשה בהן חבורה וחובל בחבירו ביום הכפורים חייב בכולן"
+   },
+   "problem": "This is the unnamed Mishnah. Rabbi Yehuda speaks only on lines 24 to 25, about humiliation for slaves.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "החובל בעבד עברי חייב בכולן חוץ מן השבת"
+   },
+   "problem": "The rule about a Hebrew slave is the unnamed Mishnah. Rabbi Yehuda is named only afterwards, for the statement that slaves have no humiliation.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Elazar's second side compares three things.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "דאי בעי לממסר לה למוכה שחין מצי מסר אבל חבלה כיון דאי בעי מתחבל בה לא מצי חביל"
+   },
+   "problem": "The second side sets two things against each other: giving her in marriage, which he can do, and injuring her, which he cannot. The field itself lists only two.",
+   "fix": "Rabbi Elazar's second side compares two things."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "his father and his mother\" - he is not liable [to death] until he makes in them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "וסומא הא אפיקתיה מדין מיתת בית דין"
+   },
+   "problem": "The English is that of Rashi line 7, about striking parents. This line says that whoever is not included in the one who struck is excluded, and that a blind person was already removed from the court's death penalty.",
+   "fix": "\"Anyone who is not included in the one who struck, etc.\" - and a blind person, you have already removed him from the law of the court's death penalty:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"Anyone who is not included in the one who struck, etc.\" - and a blind person, you have already removed him from the law of the court's death penalty:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "אביו ואמו אין חייב עד שיעשה בהן"
+   },
+   "problem": "The English is that of Rashi line 1, about a blind person. This line says that one who strikes his father and mother is not liable until he makes a bruise in them.",
+   "fix": "his father and his mother\" - he is not liable [to death] until he makes in them"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "are obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "פטורים. שאין להם מה לשלם"
+   },
+   "problem": "The Hebrew says they are exempt, because they have nothing to pay with. The English says obligated.",
+   "fix": "are exempt\" - because they have nothing to pay with:"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "is also her father's. \"He cannot injure her\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שלו: דאי בעי מסר לה אביה"
+   },
+   "problem": "The English is that of Rashi line 24. This line ends the comment on betrothal money with \"is his\" and opens the comment on the father giving her if he wishes; it does not say that he cannot injure her.",
+   "fix": "is his. \"For if he wishes, her father gives her"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "is his. \"For if he wishes, her father gives her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "נמי לאביה: לא מצי חביל בה"
+   },
+   "problem": "The English is that of Rashi line 20. This line says \"is also her father's\" and opens the comment on \"He cannot injure her\".",
+   "fix": "is also her father's. \"He cannot injure her\" -"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-087a-l06].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of a quoted verse",
+   "quote": "And this is the commandment, statutes, and laws",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-087a-l06",
+    "quote": "וְאֵלֶּה הַמִּצְוֹת הַחֻקִּים וְהַמִּשְׁפָּטִים"
+   },
+   "problem": "The Gemara's Hebrew is plural, \"And these are the commandments\". The bold English gives the singular wording of Deuteronomy 6:1 in place of the words printed here. The argument is not affected.",
+   "fix": "And these are the commandments, the statutes and the laws",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 302,
+  "rashiLinesChecked": 25,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Cross-references Rashi gives to other pages (26a, 42a, Sanhedrin 85b), checked only as translations of the printed references",
+  "Verse references checked from memory, since no Bible text is in the packet"
+ ]
+}

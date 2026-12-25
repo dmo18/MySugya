@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-94b-c4",
+ "daf": "94b",
+ "pageReading": "Lines 1-2 close Abaye's version of Shmuel: some said halakha like R. Shimon ben Elazar, he does not hold so. Lines 2-6 R. Chiya bar Abba in R. Yochanan's name: by Torah law a changed stolen item returns as is; our Mishnah is an ordinance for penitents. Lines 6-8 objection from unattributed Mishnah (dyed wool exempt). Lines 8-11 R. Yaakov: planed wood made into vessels, a reversible change. Lines 11-20 baraita not to accept from robbers and usurers; R. Yochanan dates it to Rabbi, with the story of the belt. Lines 20-29 objection from interest money left to children; father also exempt; latter clause about specific items and father's honor. Lines 29-32 Gemara challenges honor, answers he repented (Rav Pinchas) and died before returning. Lines 32-35 baraita they return though collected; corrected to usurers; return but not accepted, to satisfy Heaven. Lines 35-39 shepherds and collectors; same answer, two difficulties (Rav Chisda pits), answer: before vs after ordinance. Lines 39-41 per Rav Nachman (item not extant) both may be after ordinance; cut off with catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer; P16",
+   "quote": "The Gemara states that this is about Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמרו הלכה כרבי שמעון בן אלעזר וליה לא"
+   },
+   "problem": "The Gemara on this amud names no one here. That the speaker is Shmuel comes from the previous amud and from Rashi on this amud (כלומר הכי אמר שמואל).",
+   "fix": "Rashi explains that this is Shmuel speaking (continued from 94a)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     11
+    ],
+    "quote": "לדידי מפרשא לי מיניה דרבי"
+   },
+   "problem": "No line of the topic states a halachic ruling; Rabbi Yaakov only reports which case Rabbi Yochanan meant.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "הספיק להחזיר עד שמת"
+   },
+   "problem": "Nothing on the amud speaks of doubt or derives any general rule about stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the Sages are not pleased with one who rejects it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מהם אין רוח חכמים נוחה הימנו"
+   },
+   "problem": "The Hebrew says והמקבל, the one who accepts it, not one who rejects it.",
+   "fix": "and the Sages are not pleased with one who accepts it from them."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אקרי כאן ונשיא בעמך לא תאור"
+   },
+   "problem": "The challenge from the verse is the Gemara's own question, not part of a baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "before he dyed it, he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "עד שצבעו פטור"
+   },
+   "problem": "פטור means exempt, not obligated.",
+   "fix": "before he dyed it, he is exempt\" - entirely,"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and they do have to honor him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ואינן חייבין בכבודו"
+   },
+   "problem": "Rashi says the children are not obligated to honor him.",
+   "fix": "and they do not have to honor him."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of entries 22 and 26 exchanged)",
+   "quote": "in the fields of others",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "ואי לא גזול לא גזול"
+   },
+   "problem": "The English under entry 22 belongs to entry 26; the Hebrew here is the Chagigah reference and the lemma about not having robbed.",
+   "fix": "BaKodesh (Chagigah 26a). \"And if they did not rob, they did not rob\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of entries 22 and 26 exchanged)",
+   "quote": "BaKodesh (Chagigah 26a)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "בשדות אחרים: גבאים. של מלך"
+   },
+   "problem": "The English under entry 26 belongs to entry 22; the Hebrew here says fields of others and the king's collectors.",
+   "fix": "in the fields of others. \"Collectors\" - of the king,"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ואמר רב חסדא בורות שיחין"
+   },
+   "problem": "The explanation pits, ditches and caves is Rav Chisda's, not Rav Nachman's.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "והשתא דאמר רב נחמן בשאין גזילה קיימת"
+   },
+   "problem": "The statement about a stolen item that no longer exists is Rav Nachman's, not Rav Chisda's.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three difficulties",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אי הכי אמאי תשובתן קשה ועוד אימא"
+   },
+   "problem": "The Gemara raises two difficulties here: why their repentance is difficult, and (ועוד) the latter clause.",
+   "fix": "two difficulties"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 actor of the verb",
+   "quote": "to one who recognizes what is his",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "למי שמכיר שלו שגזלוהו"
+   },
+   "problem": "The recognizing is most naturally done by the robbers (to one whom he knows it belongs to, having robbed him), matching אין יודעים למי להחזיר; the English makes the victim the one who recognizes.",
+   "fix": "to one whom he knows to be its owner, whom he robbed",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 36,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse numbering and the Tosefta and Hullin references in the shown English were not looked up outside the packet."
+ ]
+}

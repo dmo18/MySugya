@@ -1,0 +1,266 @@
+{
+ "reviewId": "mc1-36b-c1",
+ "daf": "36b",
+ "pageReading": "Lines 1-10: the end of the objection begun on 36a, that a partner's view should say return it to all of them. Rava (1-6): it is Rabbi Yishmael, creditors, and the latest gains because each injured party seized the ox and became like a paid guardian for damages. Objection (6-7): the surplus should return to the owner. Ravina (7-8): it means a surplus in his damages. Ravin in the name of Rabbi Yochanan (9-10): likewise, the negligence of guardians. Lines 10-24: the latter clause, Rabbi Shimon, with shares of 100/100, 100/50/50 and 100/50/25/25, is Rabbi Akiva's view of partners (18-19). Can the clauses be split? Yes, as Shmuel told Rav Yehuda (20-23). Rabbi Yochanan: consecration by the injured party is the difference between them (23-24). Lines 24-35: one who slaps gives a sela, or one hundred per Rabbi Yehuda in the name of Rabbi Yosei HaGelili. Rav Toviya bar Matna asks Rav Yosef: Tyrian or provincial? Rav Yosef proves from the first two a gold dinar that it is not provincial. Rejected: a Tanna is not a peddler. Resolved from Rav Yehuda in the name of Rav: the Torah's silver is Tyrian, the Sages' is provincial. Lines 35-41: the man gives up the half zuz to the poor, then wants it back. Rav Yosef: the poor already acquired it, we are the hand of the poor, for Rav Yehuda said in the name of Shmuel: orphans... cut off, with the catchword on line 41.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רבא לעולם כר' ישמעאל"
+   },
+   "problem": "The Hebrew names Rava as the one who explains the Mishnah according to Rabbi Yishmael and the seizure of the ox. The topic credits Rabbi Yochanan throughout. The page summary and the English shown correctly say Rava.",
+   "fix": "Rava, in every one of these fields"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "וכן כי אתא רבין אמר ר' יוחנן"
+   },
+   "problem": "Ravin's report about the negligence of guardians is in the name of Rabbi Yochanan. The topic gives it in the name of Rava.",
+   "fix": "Ravin, in the name of Rabbi Yochanan (and in the text, whats and resolution: Rabbi Yochanan)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר ר' יוחנן הקדישו ניזק איכא בינייהו"
+   },
+   "problem": "Nothing on the page speaks of accepted practice in later generations. The unit ends with Rabbi Yochanan's statement about the ox that was consecrated.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara rejects the split",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "וסיפא ר' עקיבא אמרי אין"
+   },
+   "problem": "The Gemara answers yes: it accepts that the two clauses follow two Sages. The field says the opposite and contradicts its own resolution.",
+   "fix": "The Gemara accepts the split"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: do not trouble to fit the dispute of Rabbi Meir and Rabbi Shimon to one view.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ולא תטרח לאוקמי פלוגתא דר\"מ ור\"ש"
+   },
+   "problem": "These words are Rashi's explanation of \"leave the Mishnah\", not a statement of the Gemara.",
+   "fix": "Rashi explains: do not trouble to fit the dispute of Rabbi Meir and Rabbi Shimon to one view."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רישא ר' ישמעאל וסיפא ר' עקיבא"
+   },
+   "problem": "The lines identify whose view each clause follows. They state no halacha, and the topic is analytical, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the first three a gold dinar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "ושנים הראשונים דינר זהב"
+   },
+   "problem": "The Mishnah quoted says the first two, not three. Rashi names them as the owner and the first injured party, and the step's own source note says \"The first two\".",
+   "fix": "the first two a gold dinar"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "That man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "א\"ל רב יוסף כבר זכו ביה עניים"
+   },
+   "problem": "The support from Rav Yehuda in the name of Shmuel continues Rav Yosef's own reply (\"we are the hand of the poor, for Rav Yehuda said...\"). The man who was slapped does not say it.",
+   "fix": "Rav Yosef, citing Rav Yehuda in the name of Shmuel"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "in that the owner did make it flee from them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דלא אעריקו ליה בעלים"
+   },
+   "problem": "The Hebrew is negative: the benefit is that the owner did not make the ox flee to the marsh. The English drops the \"not\".",
+   "fix": "from the ox, in that the owner did not make it flee from them"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "to make the first injured parties exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "לחייב את הנזקין הראשונים"
+   },
+   "problem": "The Hebrew says to make them liable, not exempt.",
+   "fix": "to make the first injured parties liable,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7 (English of another line)",
+   "quote": "if it then gored another ox worth two hundred,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "תטרח לאוקמי פלוגתא דר\"מ ור\"ש"
+   },
+   "problem": "The Hebrew says not to trouble to explain the dispute of Rabbi Meir and Rabbi Shimon. The English shown belongs to Rashi 49.",
+   "fix": "trouble to explain the dispute of Rabbi Meir and Rabbi Shimon"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7 (English of another line)",
+   "quote": "trouble to explain the dispute of Rabbi Meir and Rabbi Shimon",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "חזר ונגח לשור אחר שוה מאתים"
+   },
+   "problem": "The Hebrew describes one more goring. The English shown belongs to Rashi 22.",
+   "fix": "if it then gored another ox worth two hundred,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 527,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "The page references to other parts of the tractate (90a in the shown English, 93a in Rashi 59), which are not in the packet",
+  "The bracketed words on lines 23 and 24 and the variant reading Rashi 37 rejects, against other editions"
+ ]
+}

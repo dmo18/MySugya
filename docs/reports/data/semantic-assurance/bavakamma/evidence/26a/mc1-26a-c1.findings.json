@@ -1,0 +1,275 @@
+{
+ "reviewId": "mc1-26a-c1",
+ "daf": "26a",
+ "pageReading": "Lines 1-3: continuing 25b, the Gemara says it asked only for half damage for shen and regel in the public domain; 'its money' limits half damage to this one (keren, Rashi). Lines 3-9: let shen and regel pay only half on the injured party's property, a kal vachomer from keren; 'he shall pay' means proper payment. Lines 9-12: let keren be exempt in the public domain, a kal vachomer from shen and regel. Lines 12-14: Rabbi Yochanan answers, 'they shall divide', half damage does not differ by place. Lines 14-18: let a person be liable for kofer; 'upon him' and not upon a person. Lines 18-22: let an ox be liable for the four things; 'a man to his fellow' and not an ox. Lines 22-27: does regel that trampled a child pay kofer, like keren, or is keren different since it intends damage? Lines 27-34: baraita, Rabbi Tarfon has full kofer for tam and mu'ad in the injured party's courtyard; he seems to hold like Rabbi Yosei HaGelili and to learn from regel, so there is kofer for regel. Lines 34-39: Rav Shimi says he learned from damages of regel; refuted through fire, hidden things, pit, vessels, fire, hidden vessels, person. Lines 39-41: so it is from the kofer of regel. Lines 41-46: Rav Acha of Difti tells Ravina a supporting argument with the same conclusion. Lines 47-50: Mishnah, a person is always mu'ad and pays full damage for an eye or vessels. Lines 50-52: Gemara, the eye is like vessels, damage yes and the four things no (Rashi: when unintentional). Line 53: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "problem": "This anonymous challenge is raised by the Gemara. Rabbi Yochanan speaks only from line 12, where he answers a different challenge.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "ולא תהא שן ורגל חייבת ברשות הניזק"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines derive points from verses and never say that the halacha follows a conclusion. The ruling is the write-up's own summary (it repeats the takeaway) presented as decided halacha.",
+   "fix": "Leave the field empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אין חצי נזק חלוק"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three arguments are mirror images",
+   "problem": "The topic has two a fortiori arguments, not three: ox to person for kofer (line 14) and person to ox for the four things (line 18).",
+   "fix": "The two arguments are mirror images",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ויהא שור חייב בארבעה דברים מק\"ו"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Two verses keep the three liabilities apart",
+   "problem": "Only two liabilities are discussed, kofer and the four things. The sentence itself then lists only two.",
+   "fix": "Two verses keep the two liabilities apart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שאינו חייב בכופר חייב בארבעה דברים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "The page ends the discussion with the conclusion that there is kofer for regel. It says nothing about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אלמא איכא כופר ברגל שמע מינה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that regel is forewarned from the start to walk and trample.",
+   "problem": "The Gemara says only that here too there is no difference. The reason that regel is forewarned from its start is Rashi's.",
+   "fix": "Rashi explains that regel is forewarned from the start to walk and trample.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "דרגל מועדת מתחילתו היא להלך ולדרוס"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rashi explains that a pit is liable for vessels.",
+   "problem": "Rashi says the Torah exempted the pit for vessels. That exemption is why vessels answer the objection from the pit.",
+   "fix": "Rashi explains that a pit is exempt for vessels.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "פטר בהו את הבור"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "baraita",
+   "problem": "These words are part of the Mishnah that opens at line 47; the Gemara begins only on line 50. The Gemara step and the bottom line on the same screen also call it the Mishnah.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     50
+    ],
+    "quote": "סימא את עין חבירו ושיבר את הכלים משלם נזק שלם"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in the public domain. \"And he brings it\" - Rabbi Tarfon [brings],",
+   "problem": "The English belongs to Rashi line 25, not to this line. This line says that the verse comes to make shen and regel liable for full damage on the injured party's property.",
+   "fix": "of another\" comes to make it liable for full damage on the injured party's property, for this is what it implies: \"in the field",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אחר לחיובי ביה ברשות הניזק נזק שלם אתא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "of another\" comes to make it liable for full damage on the injured party's property",
+   "problem": "The English belongs to Rashi line 2, not to this line. This line ends the half kofer comment and says that Rabbi Tarfon is the one who brings it.",
+   "fix": "in the public domain. \"And he brings it\" - Rabbi Tarfon [brings],",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ומייתי לה. רבי טרפון"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negative lost",
+   "quote": "damages by a person kofer is paid, but rather",
+   "problem": "The Hebrew says kofer is not paid for damages by a person, only death or exile applies. The English says it is paid.",
+   "fix": "damages by a person kofer is not paid, but rather",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "נזקי אדם אין משלמין כופר אלא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed statement",
+   "quote": "for which fire is obligated, and one is liable",
+   "problem": "Rashi says one is exempt for hidden things in the case of fire and liable in the case of regel. The English reverses the exemption.",
+   "fix": "(10a)? \"From hidden things\" - for which fire is exempt, and one is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "מטמון. שפטור באש וחייב"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[1].display.whats",
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "P18",
+   "quote": "a fortiori",
+   "problem": "The Latin term is the stiff translation word; learners commonly say kal vachomer. It recurs in other fields of topics 1 to 3 and in Rashi line 26. I cannot see the terminology list, so this is doubtful.",
+   "fix": "kal vachomer (an argument from the lighter case to the stricter one), glossed at first use",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "מק\"ו מקרן"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 459,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Whether 'a fortiori' is on the project's terminology list: the list is not in the packet.",
+  "Hebrew letters against a printed Vilna page.",
+  "The Gemara of 42a and 10a that Rashi and the shown English cite."
+ ]
+}

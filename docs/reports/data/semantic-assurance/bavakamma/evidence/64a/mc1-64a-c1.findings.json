@@ -1,0 +1,345 @@
+{
+ "reviewId": "mc1-64a-c1",
+ "daf": "64a",
+ "pageReading": "Lines 1-2 finish the first stage of the baraita begun on 63b: \"sheep\" is stated, so \"theft\" includes everything. Lines 2-7: if only ox, sheep and theft were written, I would include what can be holy as a firstborn, namely a donkey; but donkey is stated. Lines 7-12: with ox, donkey, sheep and theft I would include all animals; but \"alive\" is stated, so theft includes everything.\nLines 12-14: the Gemara objects that the verse has theft and then ox. Lines 14-18: if the baraita means \"had it said ox and theft\", that is specific then general and everything is included, so \"just as the specific term\" is impossible. Lines 18-22: if it means the verse as written, that is general then specific, and only an ox is included. Lines 22-23: Rava: the Sage relies on \"alive\", giving general, specific, general. Line 24: the Gemara objects that the last general term is unlike the first. Lines 24-26: the Gemara answers that this Sage is of the school of Rabbi Yishmael, who expounds this way.\nLines 26-42: the baraita as Rava explains it: the difficulty is \"if it shall surely be found\". The stages are repeated with \"alive\" (altar and sheep, 27-32; firstborn and donkey, 32-37; animals and alive, 37-42), and it ends by asking again why \"if it shall surely be found\" is needed. Left open on this amud. Line 43 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמר רבא תנא אחיים קא סמיך ליה"
+   },
+   "problem": "The answer that the Sage relies on \"alive\" is given to Rabbi Yishmael. The Hebrew names Rava as the speaker, and the summary and the step's own source note say Rava.",
+   "fix": "Name Rava in all four places."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "school of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "הא תנא דבי רבי ישמעאל הוא"
+   },
+   "problem": "The baraita's Sage is said to be of the school of Rava. The Hebrew says of the school of Rabbi Yishmael.",
+   "fix": "\"the school of Rabbi Yishmael\" in all five places."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "הא תנא דבי רבי ישמעאל הוא"
+   },
+   "problem": "The step's speaker is Rava, but this reply is the Gemara's unnamed answer to its own objection. Rashi 28 to 30 says the Gemara interrupted Rava's words here.",
+   "fix": "Speaker: Gemara."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that \"alive\" takes in only animals, while \"theft\" means everything.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "דלא כייל אלא בעלי חיים לכללא קמא דמשמע כל דבר"
+   },
+   "problem": "The Gemara says only that the last general term is not like the first. The reason, that one covers only animals and the other everything, is Rashi's.",
+   "fix": "\"Rashi explains that \"alive\" takes in only animals, while \"theft\" means everything.\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Neither order of the three words \"ox\" and \"theft\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מי כתיב שור וגניבה גניבה ושור הוא דכתיב"
+   },
+   "problem": "Two words are discussed, \"ox\" and \"theft\", not three; the sentence itself lists two.",
+   "fix": "\"Neither order of the two words\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three orders fail for opposite reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "מי כתיב שור וגניבה גניבה ושור הוא דכתיב"
+   },
+   "problem": "The Gemara rejects two orders, \"ox and theft\" and \"theft and ox\". There is no third order that fails.",
+   "fix": "\"The two orders fail for opposite reasons.\""
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three general terms differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "לא דמי כללא בתרא לכללא קמא"
+   },
+   "problem": "There are two general terms, the first (\"theft\") and the last (\"alive\"), not three.",
+   "fix": "\"The two general terms differ\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "הא מה אני מקיים גניבה לרבות כל דבר"
+   },
+   "problem": "Nothing on the page speaks of later practice. The baraita only expounds the words of a verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "לרבות כל דבר אם המצא תמצא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The topic ends with an open question.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "הא מה אני מקיים גניבה לרבות כל דבר"
+   },
+   "problem": "The lines are a derivation from verse words and state no halachic ruling. The claim that the halacha follows it is added; the field only repeats the takeaway.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "And this is the conclusion of the Sage of the school of Chizkiyah.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "סמיך. גניבה דה\"ל כללא קמא סמיך"
+   },
+   "problem": "The English belongs to Rashi line 55. This line says that \"theft\", the first general term, the Sage attaches.",
+   "fix": "\"on alive\" - \"theft\", which is the first general term, he attaches"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"theft\", which is the first general term, he attaches",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "לי והכי מסקנא דתנא דבי חזקיה"
+   },
+   "problem": "The English belongs to Rashi line 21. This line ends the question about \"if it shall surely be found\" and says it is the conclusion of the Sage of the school of Chizkiyah.",
+   "fix": "be found\"? And this is the conclusion of the Sage of the school of Chizkiyah."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "everything. And still, why do I need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "ליה אחיים דהוי כללא בתרא ודריש"
+   },
+   "problem": "The English belongs to Rashi line 54. This line says he attaches it to \"alive\", the last general term, and expounds.",
+   "fix": "to \"alive\", which is the last general term, and he expounds"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "which is the last general term, and he expounds",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "כל דבר ואכתי המצא תמצא למה"
+   },
+   "problem": "The English belongs to Rashi line 22. This line says \"everything. And still, why do I need 'if it shall surely be found'\".",
+   "fix": "everything. And still, why do I need \"if it shall surely"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "with other questions and did let him finish",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "ולא שבק לאסוקיה למילתי'"
+   },
+   "problem": "The Hebrew says the Gemara did not let Rava finish his words; the English says it did.",
+   "fix": "with other questions and did not let him finish"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording, comment boundary",
+   "quote": "All these [phrases] \"if so\" are the wording of an answer to a question.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שאר דברים. כל הני: אילו כן."
+   },
+   "problem": "The printed colon stands after כל הני, so these words end the first comment (all these uses of \"to include\" mean other things). The English attaches them to the next comment on \"if so\".",
+   "fix": "\"To include\" - other things, in all these cases. \"If so\" - this is the wording of an answer to a question.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 268,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "The verse itself (Exodus 22) is quoted only in fragments on the page and was not looked up in an outside text.",
+  "The attribution to the school of Chizkiyah was checked only against the 63b context lines and Rashi.",
+  "Segment l32 lacks an opening quotation mark before the pointed word for \"alive\"; punctuation only, not filed."
+ ]
+}

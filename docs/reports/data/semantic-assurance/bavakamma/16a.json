@@ -1,0 +1,209 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "16a",
+ "candidateFingerprint": "1413c41590ac1a0cfebc6cb4a589e875d0aa59d483f9d105194ed5335958b225",
+ "layerFingerprints": {
+  "writeup": "47037135bf187061b74c052d3e3ade5a3c1ca96b974af0a86782b4a46051eb60",
+  "rashiEn": "4ab1dc771f4585ef2c7d8e23f596c4d5b8da7113d3a1a5e3c307e643a20d1cd7",
+  "rashiLink": "23da3fe20b48307e4990ebb46fe5ce9adaea5b3e8ad8e82f13657c75551b541d",
+  "segmentEn": "c0b90f7cc94db17954dbbeff57a7b29153160fe14eac9ad5a774b19aef4d8c58",
+  "layout": "1acf33a17968a65edaf14f162a0995ec0692cf437779ad11c11c467f86a674da",
+  "rashiHe": "1c4c91cea87cc52ebf98476a08719a9fedb5735ad2378605cf76eaaabd9d5399"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-16a-c1",
+   "contextId": "aa53b5c0c8025e8b0",
+   "role": "discovery",
+   "candidateFingerprint": "df722d59c5ba0a5eea4cfe8e9ccd6c21c4d0edf4a5fb6ea999d26ecb7601e4aa",
+   "reviewerModel": "opus",
+   "agentId": "aa53b5c0c8025e8b0",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F26",
+     "F28"
+    ],
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "05d22a2404391deae696e289e9c2f3520cc62257b0bfa78868df558285382b82",
+    "handback": "5c9cbe5e8e72ecbfbf61846554ba9edbcc8c5e76f39d87c44066ad702c517d14",
+    "key": "30f2cf9f509ed318e7d655f920e0787c8596bb54071427611c2b5b58faf78b27"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-c2",
+   "contextId": "a76c219b299db779b",
+   "role": "discovery",
+   "candidateFingerprint": "df722d59c5ba0a5eea4cfe8e9ccd6c21c4d0edf4a5fb6ea999d26ecb7601e4aa",
+   "reviewerModel": "sonnet",
+   "agentId": "a76c219b299db779b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F14",
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "20b3b915a78f7586690b00f99d0ddb77691b662f06978b78e94359abbbceedb8",
+    "handback": "5d924dd2662889b935b6f958140b8dfadb99ac3a1535b596cf1e0de596732e8d",
+    "key": "cf94a20aebbf8101c8cbfca8bc46dc364bbf7b9b8f450d1d618d2107bb5a3a59"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-l1",
+   "contextId": "a0d7bdbdb7472a95b",
+   "role": "ledger",
+   "candidateFingerprint": "df722d59c5ba0a5eea4cfe8e9ccd6c21c4d0edf4a5fb6ea999d26ecb7601e4aa",
+   "reviewerModel": "sonnet",
+   "agentId": "a0d7bdbdb7472a95b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "bcc3244ca1e3ec2d72db8ccaf1ad5a3dde6969667eab63089fa793433365b16f",
+    "handback": "0ae354226665ef603483b88fb048ba5326bf442a59eaf6233f4ae15d4736ce31"
+   },
+   "ledgerEntries": 322,
+   "ledgerClaims": 511
+  },
+  {
+   "reviewId": "mc1-16a-c3",
+   "contextId": "af356dd5628848df2",
+   "role": "confirmation",
+   "candidateFingerprint": "1413c41590ac1a0cfebc6cb4a589e875d0aa59d483f9d105194ed5335958b225",
+   "reviewerModel": "opus",
+   "agentId": "af356dd5628848df2",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F12",
+     "F13"
+    ],
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "a9014d92850abf12950f605a0c43571e4d67051ab711457fe4e3cabfb86a7837",
+    "handback": "ba94efe1837d667c8378a3d8400c8ade40e4a8602cd35d9a2dc21115432e6dbf",
+    "key": "64fdc4fc64cbf82efbbc1b7585ff1915a3d7db9041f26a43979e28065001f0e9"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-c4",
+   "contextId": "a2f787ef59b78370a",
+   "role": "confirmation",
+   "candidateFingerprint": "1413c41590ac1a0cfebc6cb4a589e875d0aa59d483f9d105194ed5335958b225",
+   "reviewerModel": "sonnet",
+   "agentId": "a2f787ef59b78370a",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "049f47703e4478970941089dffc65fd05b59272a13232a29f685b56e2f6ac7ef",
+    "handback": "30363a9f226d8364df6b6e9a946bf595988405578777096a191b680f169814b1",
+    "key": "d874301dce3cf87208a99ee205f93cf9ab6e60df982c11a1812f72a0df8d8869"
+   }
+  },
+  {
+   "reviewId": "mc1-16a-l2",
+   "contextId": "a5928bbea26ca0688",
+   "role": "ledger",
+   "candidateFingerprint": "1413c41590ac1a0cfebc6cb4a589e875d0aa59d483f9d105194ed5335958b225",
+   "reviewerModel": "sonnet",
+   "agentId": "a5928bbea26ca0688",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "e8a6d7968a054e8c53b76f46776af249c703407b7885ebdfe09dde63d807198f",
+    "handback": "0bf7eb81d18a5d9e9c228a4918f24a7dd5c6218d8240b2b0387e270e63081a70"
+   },
+   "ledgerEntries": 322,
+   "ledgerClaims": 512,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "0aef2e20a563e5f0fb1c8df00ad2a0c7bf44bc188264fc5209b9310aa2754128",
+ "independentRulingsSha256": "015bc465d19bb054cdfa66aade5b644a486ecca24ddc9090808d64843e62a462",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerFlaggedFindings": [
+  "mc1-16a-c1 F26",
+  "mc1-16a-c1 F28",
+  "mc1-16a-c2 F14",
+  "mc1-16a-c2 F15",
+  "mc1-16a-c3 F12",
+  "mc1-16a-c3 F13",
+  "mc1-16a-c4 F14"
+ ],
+ "ownerLayerFlags": [
+  "mc1-16a-c1 F26: segments[bavakamma-016a-l10].en: The Hebrew names no speaker for this answer; Rav Kahana had only reported the reading that is rejected, and the last named speaker is Rav Zevid. The next segments also disagree with each other: l12 credits Rav Kahana and l13 credits Rav Zevid. Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner.",
+  "mc1-16a-c1 F28: segments[bavakamma-016a-l01].en: The Hebrew says only 'the first clause'. Rashi (1 and 2) takes it as the mishna's first clause, 'it is not mu'ad', not as part of the latter clause. Corrected in a later version of the page.",
+  "mc1-16a-c2 F14: segments[bavakamma-016a-l10].en: The Hebrew names no speaker here; Rav Kahana is only reporting Rav Zevid's words before this. The write-up says the answer is given with no name. The l12 English repeats the attribution (\"According to Rav Kahana's explanation\"). Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner.",
+  "mc1-16a-c2 F15: segments[bavakamma-016a-l01].en: The Hebrew says reisha, the first clause; Rashi lines 1-2 explain it as the clause 'it is not mu'ad'. It is not the first part of the latter clause. Corrected in a later version of the page.",
+  "mc1-16a-c3 F12: segments[bavakamma-016a-l10].en: The Hebrew names no speaker for the answer. The added gloss gives it to Rav Kahana, while the English of l13 gives the same answer to Rav Zevid, and our write-up says that no speaker is named. Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner.",
+  "mc1-16a-c3 F13: segments[bavakamma-016a-l12].en: The same unnamed explanation is credited to Rav Kahana, against the English of l13, which credits it to Rav Zevid. Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner.",
+  "mc1-16a-c4 F14: segments[bavakamma-016a-l10].en: The Hebrew names no speaker for 'Rather, actually it is the Rabbis'; the English gives it to Rav Kahana, while the write-up says it is unnamed. Two blind outside checkers did not both want a change (a recognised reading supports the shown wording), so Sefaria's wording stays and the point is logged for the owner."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Second version: Sefaria's English on l01, l19 and l23 was corrected. On l10 and l12 the added name Rav Kahana stays: the Hebrew names nobody, but the Rashba credits the answer to him, so both blind outside checkers refused the change."
+ ]
+}

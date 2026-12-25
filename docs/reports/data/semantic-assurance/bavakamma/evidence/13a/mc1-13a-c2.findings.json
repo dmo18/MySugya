@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-13a-c2",
+ "daf": "13a",
+ "pageReading": "Lines 1-3: the Gemara (continuing 12b) asks why Ravina did not answer that one view is Rabbi Yosei HaGelili and the other the Rabbis; reply: priestly gifts are different, acquired from the table of the Most High. Lines 4-7: the baraita (Rabbi Yosei HaGelili, Ben Azzai, Abba Yosei ben Dostai). Lines 8-17: what does Ben Azzai's 'peace offerings' exclude; not firstborn; Rabbi Yochanan: the tithe; baraita on firstborn and tithe sale. Lines 17-25: Ravina teaches it on the last clause; not peace offerings; Rabbi Yochanan: tithe; objection 'he said only a firstborn', difficult. Lines 26-28: Rava: property with no law of misuse, that of an ordinary person; why not say so; difficult. Lines 28-31: Rabbi Abba: peace offerings that damaged pay from meat not sacrificial portions; obvious; needed for meat covering the portions' share. Lines 32-35: per whom; per Rabbis obvious; per Rabbi Natan the meat should pay. Lines 35-39: either; per Rabbis, two bodies versus one. Lines 39-42: per Rabbi Natan, there the ox owner says 'I found my ox in your pit'. Line 43 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[8].label",
+    "sugyot[3].argumentFlow[8].text",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Natan says that when peace offerings caused damage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר רבי אבא שלמים שהזיקו"
+   },
+   "problem": "Rabbi Abba and Rabbi Natan are exchanged throughout this topic. The ruling on lines 28 to 30 is Rabbi Abba's, and it is Rabbi Natan who says that what cannot be collected from one is collected from the other (lines 34 to 35). The source notes and finalRuling on the same screen use the correct names.",
+   "fix": "Exchange the two names back in every field of the topic: Rabbi Abba states the ruling; Rabbi Natan is the tanna who differs from the Rabbis."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "איבעית אימא רבנן"
+   },
+   "problem": "The amud states no ruling on what the halacha follows, and the discussion is cut off at the foot of the page.",
+   "fix": "Leave finalRuling empty, or name it only as Rabbi Abba's statement."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אלא אמר רבי יוחנן למעוטי מעשר"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "The Gemara accepts the first candidate by comparing the two offerings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     12
+    ],
+    "quote": "בכור מבעיא אלא אמר רבי"
+   },
+   "problem": "The Gemara rejects the first candidate (excluding a firstborn) by the a fortiori comparison and then gives Rabbi Yochanan's answer.",
+   "fix": "The Gemara rejects the first candidate by comparing the two offerings, and Rabbi Yochanan names the tithe instead."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "וליתני דהדיוט קשיא"
+   },
+   "problem": "The objection 'let it teach of an ordinary person' is raised by the anonymous Gemara against Rava's reading, not by Rava; the topic's own whats says the Gemara objects.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rashi explains that the words are from our baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "מעילה דמתניתין"
+   },
+   "problem": "Rashi says the phrase is that of our Mishnah, not of a baraita.",
+   "fix": "Rashi explains that the words are from our Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number (question framing, so rated S2)",
+   "quote": "the three statements follow three different opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "הא רבי יוסי הגלילי הא רבנן"
+   },
+   "problem": "The proposed answer assigns two statements to two opinions (Rabbi Yosei HaGelili and the Rabbis), not three to three.",
+   "fix": "Why not simply say that the two statements follow two different opinions?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the Hebrew; P7",
+   "quote": "while alive, the owners' property like peace offerings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ורב נחמן דאמר כרבנן"
+   },
+   "problem": "The helper English of Rashi lines 1 and 26 is exchanged: line 1 shows the translation of line 26, and line 26 (which reads that while alive it is the owners' property like peace offerings) shows the translation of line 1.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation; P7",
+   "quote": "as it is fit for the Most High",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "דלא חזי לגבוה"
+   },
+   "problem": "The Hebrew says it is not fit for the Most High; the English drops the negative.",
+   "fix": "from the table of the Most High, as it is not fit for the Most High."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "is obligated, because this one made it fall",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57,
+     57
+    ],
+    "quote": "פטור מפני שזה הפילו"
+   },
+   "problem": "The Hebrew says exempt (patur), the opposite of obligated.",
+   "fix": "is exempt, because this one made it fall"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S3",
+   "rule": "P1 cut-off wording",
+   "quote": "The sentence is cut off here and continues on the next amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "משתלימנא מינך אבל"
+   },
+   "problem": "The quoted statement is complete on line 42; what is cut off is the contrast opened by the catchword 'aval' and continued on the next amud.",
+   "fix": "The contrast with our case is not reached on this amud.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Rashi citations of other tractate page numbers (Menachot, Bechorot, Bava Kamma 53) not verified against those pages",
+  "Cross references to Leviticus 5:21, 27:33 and Numbers 18:17 checked from memory only"
+ ]
+}

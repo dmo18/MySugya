@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-11b-c2",
+ "daf": "11b",
+ "pageReading": "Lines 1-2: end of the answer begun on 11a: (one might think) part of an afterbirth can exist without a child and is forbidden only as a decree because of all of it; this teaches otherwise. Lines 2-6: Ulla in the name of Rabbi Elazar: a firstborn torn within 30 days is not redeemed; Rami bar Chama derives it from 'akh' against 'padoh tifdeh'. Lines 6-9: Ulla in R. Elazar's name: a large animal is acquired by pulling; objection from the Mishnah (by handing over); he follows the Sages of a baraita (both by pulling), against R. Shimon (both by lifting). Lines 9-14: Ulla/R. Elazar: brothers who divide value what they wear, not what their children wear; Rav Pappa: sometimes not even theirs, the eldest brother, so his words are heeded. Lines 14-20: Ulla/R. Elazar: a guard who passed to a guard is exempt, even paid to unpaid, since he gave it to a person of understanding. Lines 20-25: Rava: liable, even unpaid to paid, since the owner trusts him with an oath and not the other. Lines 25-32: Ulla/R. Elazar: one collects from slaves; Rav Nachman: even from orphans? No, from him; from him even the cloak; the case is an apotiki, as Rava: slave sold is collectible, ox is not, because of publicity. Line 33: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that part is permitted only as a decree because of all of it",
+   "problem": "The rejected thought is that part of the afterbirth is forbidden only as a decree because of a case where all of it came out (Rashi 1: ודקאסרי לה באכילה גזירה). The text says 'permitted'.",
+   "fix": "that part is forbidden only as a decree because of all of it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וגזירה מקצתה אטו כולה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P16 previous amud content outside background",
+   "quote": "From the Mishnah alone I would have said",
+   "problem": "This amud opens at 'that there is' and never says that the thought would come from the Mishnah; those words (אי ממתני' הוה אמינא) stand only on 11a.",
+   "fix": "One might have thought that there can be part of an afterbirth without a child",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דיש מקצת שליא בלא ולד"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi Shimon says in the name of Rabbi Elazar",
+   "problem": "Ulla and Rabbi Shimon are exchanged throughout the topic: the law of pulling is Ulla in the name of Rabbi Elazar, and 'this and that by lifting' is Rabbi Shimon in the baraita (line 9: ר\"ש אומר זו וזו בהגבהה).",
+   "fix": "Ulla says in the name of Rabbi Elazar (pulling); Rabbi Shimon says: this and that by lifting; How does Rabbi Shimon say that an animal is acquired?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "ואמר עולא א\"ר אלעזר בהמה גסה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The baraita names another act",
+   "problem": "The source that names another act and that Rabbi Elazar seems to oppose is the Mishnah (תנן). The baraita is what supports him.",
+   "fix": "The Mishnah names another act, so Rabbi Elazar seems to go against it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "והא אנן תנן במסירה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "problem": "Nothing on the amud speaks of doubts or of treating them stringently.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הוא דאמר כי האי תנא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The topic's lines state no halachic ruling of this kind; the Gemara only says whose view Rabbi Elazar follows, and the write-up derived this itself.",
+   "fix": "Leave empty, or state only that Ulla says in the name of Rabbi Elazar that a large animal is acquired by pulling.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הוא דאמר כי האי תנא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views look at different things",
+   "problem": "There are two views on the amud: Rabbi Elazar's (free) and Rava's (liable).",
+   "fix": "The two views look at different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רבא אמר שומר שמסר לשומר חייב"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla, in the name of Rabbi Elazar",
+   "problem": "The statement that a guard who gave to a guard is liable is Rava's, not Ulla's in the name of Rabbi Elazar.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "רבא אמר שומר שמסר לשומר חייב"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "we make her pure",
+   "problem": "מטמינא לה means we declare her impure; the English says the opposite.",
+   "fix": "we make her impure. It teaches us otherwise",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מטמינא לה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en",
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "And Rabbi Elazar teaches us that if he sold him, a creditor collects from him",
+   "problem": "The English of Rashi 24 and Rashi 51 is exchanged: line 24 is about not valuing what sons and daughters wear, and line 51 says Rabbi Elazar teaches that a creditor collects if he sold him.",
+   "fix": "rashi[24]: their sons and daughters are wearing one does not value - for since sons. rashi[51]: And Rabbi Elazar teaches us that if he sold him, a creditor collects from him.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "אין שמין. דכיון דבנים"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation; P7",
+   "quote": "for he was careless",
+   "problem": "דלא פשע means that he was not careless; the English says he was.",
+   "fix": "for he was not careless",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דלא פשע"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S2",
+   "rule": "P7 wrong actor",
+   "quote": "let her not be concerned about part of it",
+   "problem": "לא ניחוש is 'let us not be concerned' (the ones ruling on her), not 'let her not be concerned'.",
+   "fix": "let us not be concerned about part of it, to make impure the pure things",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לא ניחוש למקצת"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wrong person or number",
+   "quote": "and that he forbids it to be eaten",
+   "problem": "דקאסרי is plural or impersonal ('that they forbid it'), and no single person is meant by 'he'.",
+   "fix": "and that which they forbid it to be eaten",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ודקאסרי לה באכילה"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "relatedSugyot 9a bavakamma-009a-s03: the other daf is not in the packet",
+  "The verse citations in the shown English were checked from memory of Numbers 18, not against a source text"
+ ]
+}

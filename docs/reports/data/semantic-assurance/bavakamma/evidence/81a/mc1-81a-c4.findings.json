@@ -1,0 +1,233 @@
+{
+ "reviewId": "mc1-81a-c4",
+ "daf": "81a",
+ "pageReading": "Lines 1-12 finish the baraita of Joshua's conditions begun on 80b: grazing in forests, gathering wood and grasses (not from fenugreek), cutting shoots (not olive stumps), a new spring for townspeople, hook fishing in the Sea of Tiberias without a barrier stopping boats, relieving oneself behind a fence, walking permitted paths until the second rainfall, road sides because of pegs, the lost in vineyards, met mitzvah. Lines 12-14 Rav Pappa: only small animals in large forest. Lines 15-19 the Gemara limits wood to attached moist thorns and shrubs, without uprooting. Lines 20-30 the Gemara asks whether grasses help fenugreek against a mishnah of Kilayim; Rav Yirmeya answers seed or stalks, or (iba'it eima) people or animals; Rav Pappa says beds show it is for people. Lines 30-37 Rabbi Tanchum and Rabbi Berayes in the name of an elder say where to cut shoots; cut off at the foot (catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rav Pappa answers that fenugreek grown for seed is weakened by grasses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רב ירמיה"
+   },
+   "problem": "The two amoraim are exchanged: Rav Yirmeya gives the seed or stalks answer (line 23), and Rav Pappa (lines 28-29) says how to tell by the beds.",
+   "fix": "Rav Yirmeya gives the seed or stalks answer; Rav Pappa says how to tell whether it was sown for people or animals."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "walk on the forbidden paths until the second rainfall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "ומהלכים בשבילי הרשות"
+   },
+   "problem": "The Hebrew speaks of the permitted paths (shevilei hareshut), not forbidden ones.",
+   "fix": "walk on the permitted paths until the second rainfall"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the owner of the forest should not object, and that the wood is taken from another person's field.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ושלא יקפיד בעל היער"
+   },
+   "problem": "These two points are Rashi's (entries 1 and 2), not stated by the Gemara.",
+   "fix": "Rashi explains that the owner of the forest should not object, and that the wood is taken from another person's field."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "leaves stumps of three fists",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "מלא שני אגרופין"
+   },
+   "problem": "Rashi says the stumps are the measure of two fists, not three; the glossary says two.",
+   "fix": "leaves two stumps of the full measure of two fists"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "לא אמרן אלא דקה בגסה"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "איבעית אימא כאן לאדם"
+   },
+   "problem": "The lines state no halachic ruling; they give two alternative answers to a contradiction.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara, quoting the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "משום זקן אחד בזית כביצה בקנים ובגפנים"
+   },
+   "problem": "The reeds and vines measure is part of the explanation of Rabbi Tanchum and Rabbi Berayes in the name of an elder, not the Gemara quoting the baraita.",
+   "fix": "Rabbi Tanchum and Rabbi Berayes, in the name of a certain elder"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (P7)",
+   "quote": "the owner of the forest should be strict about it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ושלא יקפיד בעל היער"
+   },
+   "problem": "The Hebrew says the owner should NOT be strict about it.",
+   "fix": "and the owner of the forest should not be strict about it."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "from big and thick branches that are like a full tree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ומטילין חכה לצוד דגים"
+   },
+   "problem": "The English belongs to entry 59; this line says they cast a hook to catch fish.",
+   "fix": "they cast a hook to catch fish. \"In the Sea of"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "they cast a hook to catch fish",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "מענפין גדולים וגסין כאילן גמור"
+   },
+   "problem": "The English belongs to entry 14; this line speaks of large thick branches and another version.",
+   "fix": "from large, thick branches that are like a full tree. Another version: \"mechubo of a tree\", from its hidden part,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "kilayim [permitted mixtures of plants]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "העשבים ממנה משום כלאים"
+   },
+   "problem": "Kilayim are forbidden mixtures, not permitted ones.",
+   "fix": "kilayim [forbidden mixtures of plants]"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "Printed Hebrew letters against a scan of the page",
+  "Verse or tractate citations outside the packet (Kilayim 2:5, Taanit 16a, Bava Batra 80a)"
+ ]
+}

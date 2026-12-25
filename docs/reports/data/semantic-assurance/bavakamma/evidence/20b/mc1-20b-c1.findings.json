@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-20b-c1",
+ "daf": "20b",
+ "pageReading": "Lines 1-3: the end of Rav Chisda's dilemma from 20a, 'but you had benefit'. Rami bar Chama: it is our mishna; Rav Chisda: which one; Rami: when you serve me; Rav Chisda folds his scarf; Rami quotes 'if it benefited it pays for what it benefited'. Lines 3-7: Rava: one whose Master helps him is untroubled, for it is unlike the mishna (benefit with loss) and yet Rav Chisda accepted it (here benefit without loss). Lines 7-8: Rami bar Chama holds that produce in the public domain is ordinarily ownerless.\nLines 8-13: mishna, surrounded on three sides, not made to pay; inference, on the fourth he is, so liable; rejected: you caused me extra fencing. Lines 13-18: Rabbi Yosei, if the surrounded one fenced the fourth all is rolled onto him; inference, if the surrounder did, exempt; rejected: protection worth a zuz is enough for me.\nLines 18-24: house and upper story fell; the upper owner builds and lives there until paid his expenses; inference, no rent, so exempt; rejected: the house is bound to the upper story. Lines 24-28: Rabbi Yehuda, he must pay rent; inference, liable; rejected: blackening of the walls.\nLines 28-33: sent to Rabbi Ami's hall: what did he do to him, what loss, what harm. Rabbi Chiyya bar Abba: let us consider; sent again: had I found a reason would I not have sent it. Lines 33-35: Rav Kahana from Rabbi Yochanan, need not pay; Rabbi Abbahu from Rabbi Yochanan, must pay. Lines 36-46: Rav Pappa: Rabbi Abbahu's report is an inference. Mishna of the consecrated stone or beam, Shmuel's qualification (over a skylight), Rabbi Abbahu before Rabbi Yochanan in Shmuel's name: this shows he must pay rent; Rabbi Yochanan was silent; Rabbi Abbahu took it as agreement, but he had paid no attention. Lines 47-48: as Rabbah said, consecrated property without knowledge; cut off, line 48 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda (continued from 20a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "א\"ל מתניתין היא הי מתניתין א\"ל לכי תשמש לי"
+   },
+   "problem": "The one who says \"It is our mishna\" is Rami bar Chama, answering Rav Chisda, who then asks \"Which mishna?\". Steps 3 and 4, the topic's 'whats' and the shown English all give the words to Rami bar Chama.",
+   "fix": "Rami bar Chama"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Rava distinguishes a case where one benefits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "האי זה נהנה וזה חסר והאי זה נהנה וזה לא חסר הוא ורמי בר חמא"
+   },
+   "problem": "These lines state no halachic ruling. Rava only distinguishes the cases, the Gemara then explains Rami bar Chama, and the topic's own resolution says nobody is declared right.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three owners",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "שהיה לו לראובן שלש שדות אצל שדה שמעון"
+   },
+   "problem": "There are two owners, Reuven and Shimon. Reuven owns three (or four) surrounding fields; the number three belongs to the fields or sides. The next sentence of the same field also names only two owners.",
+   "fix": "There are two owners, and the word \"he\" moves between them."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "so one who benefits without causing a loss is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "הא שכרו לא ש\"מ זה נהנה וזה לא חסר פטור"
+   },
+   "problem": "The Gemara infers from the missing rent that he is exempt, not obligated. The field contradicts step 2 and the quiz of the same topic.",
+   "fix": "so one who benefits without causing a loss is exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "שאני התם משום שחרוריתא דאשייתא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The lines only set the two inferences aside.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he disagrees with the first opinion",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     51
+    ],
+    "quote": "אתנא קמא פליג דבעל העלייה צריך להעלות שכר לבעל הבית"
+   },
+   "problem": "This is Rashi's explanation. The Gemara on lines 24 to 26 only quotes Rabbi Yehuda and does not say whom he disagrees with.",
+   "fix": "Rashi explains that he disagrees with the first opinion: ..."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "שלחוה בי רבי אמי אמר וכי מה עשה לו ומה חסרו"
+   },
+   "problem": "The question was sent to Rabbi Ami's study hall (\"The question is sent to Rav Kahana\", \"They sent it to Rav Kahana's study hall\"), and Rabbi Ami gave this reply. The page summary, the step's own source note and the shown English all name Rabbi Ami.",
+   "fix": "Name Rabbi Ami in all four places."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Ami",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אתמר רב כהנא א\"ר יוחנן אינו צריך להעלות לו שכר"
+   },
+   "problem": "The report from Rabbi Yochanan that no rent is owed is Rav Kahana's (\"Rabbi Ami reports from Rabbi Yochanan\", \"Rabbi Ami said that Rabbi Yochanan said\", \"Rabbi Ami says in the name of Rabbi Yochanan\"). The summary and the shown English name Rav Kahana.",
+   "fix": "Name Rav Kahana in all four places."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and did raise any objection to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "קיבלה רב חסדא מיניה ולא אותביה מידי"
+   },
+   "problem": "Rashi says that Rav Chisda did not raise any objection. The negative was dropped.",
+   "fix": "and did not raise any objection to him."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "into the building, so that there is no change; therefore he has not misused it until he lives under it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49,
+     49
+    ],
+    "quote": "אתנא קמא פליג דבעל"
+   },
+   "problem": "This English belongs to entry 64 about the consecrated beam. Entry 49 explains Rabbi Yehuda: he disagrees with the first tanna.",
+   "fix": "says\" and so on - he disagrees with the first tanna, [and holds] that the owner of"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he disagrees with the first tanna, [and holds] that the owner of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64,
+     64
+    ],
+    "quote": "בבנין דלא הוי שינוי הלכך לא מעל עד שידור תחתיה"
+   },
+   "problem": "This English belongs to entry 49 about Rabbi Yehuda. Entry 64 says that the beam was not fixed into the building, so there is no change and no misuse until he lives under it, and then opens the comment \"This shows\".",
+   "fix": "into the building, so that there is no change; therefore he has not misused it until he lives under it. \"This shows\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "when he lived under it he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "מדקתני דכי דר תחתיה חייב"
+   },
+   "problem": "Rashi says he is liable when he lived under it. That liability is the proof that rent is owed without knowledge; 'exempt' reverses it and contradicts topic 4 step 7.",
+   "fix": "when he lived under it he is liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 471,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna",
+  "Citations of the quoted mishnayot in the shown English (Bava Batra 4b, Bava Metzia 117a, Me'ila 5:4) were compared from memory only, since no outside source was open"
+ ]
+}

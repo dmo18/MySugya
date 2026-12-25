@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-2b-c1",
+ "daf": "2b",
+ "pageReading": "Lines 1-5: the amud opens on the last item of a list of primary categories of impurity (one impure from a corpse). With impurity subcategories are unlike the primary ones: the primary makes a person and vessels impure, the subcategory only food and drink. Here, with damages? Rav Pappa: some are alike and some are not.\nLines 5-17: a baraita names three primary categories in an ox: horn, tooth, foot. Source for the horn: another baraita, \"if it gores\", goring is only with a horn, from Tzidkiyah's iron horns, and it also cites the firstborn bull. Why the second verse? First suggestion: Torah is not derived from the Prophets and Writings. Rejected: this is only a clarification. Rather, one might limit the tam and mu'ad distinction to a detached horn and say an attached horn is always mu'ad, so the bull verse is brought.\nLines 17-31: subcategories of the horn are pushing, biting, crouching, kicking. Pushing is also written, but that pushing is goring (baraita: begins with pushing, ends with goring). Person has mazal, so goring; animal has none, so pushing. In passing: mu'ad for a person is mu'ad for an animal, not the reverse. Biting is not the tooth (no pleasure); crouching and kicking are not the foot (not common).\nLines 31-40: which did Rav Pappa mean? Not those of the horn, which share intent, ownership and guarding. So the tooth and the foot. Where are they written? Baraita: \"and he sends\" is the foot, \"and it consumes\" is the tooth, with a verse cut off at the foot of the amud. Line 40 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "יש מהן כיוצא בהן ויש מהן לאו כיוצא בהן"
+   },
+   "problem": "Rav Pappa only says some subcategories are like their primary categories and some are not. Nothing on the page speaks of doubt, stringency or a general rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אמר רב פפא יש מהן"
+   },
+   "problem": "The step gives the answer that the Hebrew assigns by name to Rav Pappa, not to the anonymous Gemara.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "make pure that a subcategory cannot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אב מטמא אדם וכלים"
+   },
+   "problem": "A primary category makes a person and vessels impure, not pure.",
+   "fix": "What can a primary category of impurity make impure that a subcategory cannot?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It brings three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "תנגח את ארם וגו' ואומר בכור"
+   },
+   "problem": "The baraita brings two verses for this, Tzidkiyah's horns and the firstborn bull, and the same sentence lists only two.",
+   "fix": "It brings two verses"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three verses do different work.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "תנגח את ארם וגו' ואומר בכור"
+   },
+   "problem": "Only two verses are compared: the first (Tzidkiyah) and the second (the firstborn bull).",
+   "fix": "The two verses do different work."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "גילוי מילתא בעלמא הוא דנגיחה בקרן הוא"
+   },
+   "problem": "The topic is an analysis of why a second verse is quoted. Its lines state no halachic ruling, and nothing says that the halacha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that an animal walks all the time and tramples whatever is under its feet.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "דכל שעה היא מהלכת ואם יש כלום תחת רגליה היא דורסת"
+   },
+   "problem": "This explanation is Rashi's. The Gemara says only that the damage of the foot is common and the damage of these is not.",
+   "fix": "Rashi explains that an animal walks all the time and tramples whatever is under its feet."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker or layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "דתניא ושלח זה הרגל וכן הוא אומר משלחי רגל השור והחמור ובער זו השן"
+   },
+   "problem": "The words about the tooth are the second half of the baraita opened by \"as it is taught\" on line 37. The previous step and the quiz of this topic credit the baraita.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "pleasure in their damage, like the horn, and their damage is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "את ארם בהם עמים ינגח. אלמא"
+   },
+   "problem": "The Hebrew quotes the two verses about goring and says \"so we see\". The English is about pleasure and damage, which belongs to entry 43.",
+   "fix": "Aram\", \"with them he shall gore the nations\" - so we see"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "Aram\", \"with them he shall gore the nations\" - so we see",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "הנאה להזיקה כי קרן ואין הזיקו"
+   },
+   "problem": "The Hebrew says there is no pleasure in the damage, like the horn, and that its damage is not regularly common. The English belongs to entry 14.",
+   "fix": "pleasure in their damage, like the horn, and their damage is not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "long as it was warned about in court three times",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "אימת דלא הועדה בב\"ד ג' פעמים"
+   },
+   "problem": "The Hebrew has a negative: as long as it was NOT warned in court three times, it does not pay the full damage. The English reverses the condition.",
+   "fix": "long as it was not warned about in court three times"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "that one is exempt for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "מאי שנא קרן. דמחייב דכוונתו להזיק"
+   },
+   "problem": "The Hebrew says one is liable for the horn, because its intent is to do damage.",
+   "fix": "that one is liable for it"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-002b-l28].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara questions the classification in the <i>baraita</i> of biting",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-002b-l28",
+    "quote": "תּוֹלָדָה דְשֵׁן הִיא"
+   },
+   "problem": "The gloss credits the list of pushing, biting, crouching and kicking to a baraita. On the page the list is the Gemara's own answer to \"what is a subcategory of the horn?\" (lines 17 and 18), with no baraita formula. The baraita on line 5 names only the three primary categories.",
+   "fix": "The Gemara questions the classification of biting, crouching, and kicking as subcategories of Goring",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-002b-l31].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "After citing the subcategories listed in the <i>baraita</i>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-002b-l31",
+    "quote": "אֶלָּא ״תּוֹלְדוֹתֵיהֶן"
+   },
+   "problem": "The same wrong credit: the subcategories were listed by the Gemara (lines 17 and 18), not in a baraita.",
+   "fix": "After discussing the subcategories of Goring",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail of layer",
+   "quote": "the Gemara brings verses showing that goring is done with a horn",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "דת\"ר כי יגח אין נגיחה אלא בקרן שנאמר"
+   },
+   "problem": "The verses are quoted inside a second baraita that the Gemara cites. The topic itself says so correctly.",
+   "fix": "and the Gemara quotes a baraita whose verses show that goring is done with a horn",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, P7",
+   "quote": "And these are a subcategory",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "ואהכי הוו תולדה"
+   },
+   "problem": "The Hebrew word means \"and for this reason\", not \"and these\". The sense of the comment is unchanged, since the reason follows on the next line.",
+   "fix": "And for this reason they are a subcategory",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 566,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Bible verses and the Sanhedrin 15b reference were checked from memory only, since the packet does not hold them",
+  "writeupFieldsChecked counts every stored value printed from the write-up, including ids and link fields"
+ ]
+}

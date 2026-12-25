@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-15a-c1",
+ "daf": "15a",
+ "pageReading": "Lines 1-2: the mishna's 'free men and members of the covenant', continued from 14b, exclude slaves and non-Jews (Rashi: as witnesses). Lines 2-6: both are needed, since a slave lacks lineage but has a connection to mitzvot, and a non-Jew has lineage but no connection to mitzvot. Lines 6-7: 'and women are included in the damage', from where? Lines 7-10: Rav Yehuda in the name of Rav, and the school of Rabbi Yishmael: 'a man or a woman when they commit', all punishments. Lines 10-13: the school of Rabbi Elazar: 'and these are the laws', all monetary laws. Lines 13-15: the school of Chizkiyah and Rabbi Yosei HaGelili: 'and it killed a man or a woman', all deaths. Lines 16-26: all three are needed (atonement, livelihood, loss of life). Lines 26-28: on 'the injured party and the one who caused the damage are in the payments': half the damage, Rav Pappa says money, Rav Huna son of Rav Yehoshua says a fine. Lines 28-32: Rav Pappa's reason, ordinary oxen are not presumed guarded, he should pay all, the Torah had pity. Lines 32-35: Rav Huna son of Rav Yehoshua's reason, they are presumed guarded, he should pay nothing, the Torah fined him. Lines 35-39: the mishna is hard for the view that it is a fine. Lines 39-40: it refers to the loss in value of the carcass. Lines 40-44: that was already taught; one is for a tam and one for a mu'ad, and both are needed. Lines 44-46: come and hear, the difference between a tam and a mu'ad; if it is a fine, let it also teach own admission. Lines 47-48: he taught and left out; what else? Half the kofer; that is no omission, since this is Rabbi Yosei HaGelili, who says that a tam pays half the kofer. Lines 48-49: another come and hear, cut off at the foot; line 49 is the catchword. The dispute is left open on this amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אימא לא צריכא"
+   },
+   "problem": "Nothing on the page speaks of later generations or accepted practice. The unit ends with the statement that both exclusions are needed.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: verses called Mishnahs",
+   "quote": "The Gemara takes the Mishnahs one after another",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר קרא איש או אשה"
+   },
+   "problem": "The three sources compared are verses of the Torah, brought with 'the verse says', not Mishnahs.",
+   "fix": "The Gemara takes the verses one after another and names a reason that might have kept each one's teaching to its own subject."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The school of Chizkiyah and Rabbi Yosei HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "מנהני מילי אמר רב יהודה"
+   },
+   "problem": "The question 'from where do we know this' is the Gemara's own, on the mishna's words. The school of Chizkiyah and Rabbi Yosei HaGelili speak only from line 13, with the third verse.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited: Rashi given as Gemara",
+   "quote": "The Gemara states \"before them\": all are included.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "לפניהם. כולן בכלל"
+   },
+   "problem": "The explanation that 'before them' includes all is Rashi's comment. The Gemara only quotes the verse and says that it equates a woman with a man.",
+   "fix": "Rashi explains \"before them\": all are included."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term: exempt for obligated",
+   "quote": "for a man, who is exempt in mitzvot, and not for a woman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "איש דבר מצוה לשלם כופר"
+   },
+   "problem": "The Hebrew describes the man as one who is obligated in mitzvot, and that is the reason kofer would be paid for him. 'Exempt' reverses it and contradicts step 6 and Rashi's explanation in the same step.",
+   "fix": "for a man, who is obligated in mitzvot, and not for a woman"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: the two sages of the dispute are exchanged (P8)",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רב פפא אמר ממונא רב הונא בריה דרב יהושע אמר קנסא"
+   },
+   "problem": "Rav Pappa says that half the damage is money that is owed, and Rav Huna son of Rav Yehoshua says that it is a fine. The whole topic gives the views the other way round, under the wrong names 'Rav Huna' and 'Rav Pappa son of Rav Yehoshua', against its own source notes, the summary, the glossary and the shown English.",
+   "fix": "Throughout the topic: Rav Pappa holds that it is money that is owed (oxen are not presumed to be guarded), and Rav Huna son of Rav Yehoshua holds that it is a fine (oxen are presumed to be guarded)."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion: Is half the damage a fine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "לאו שיורא הוא"
+   },
+   "problem": "The page gives no ruling here. The topic's own resolution says that the question stays open, and the sentence presents an open question as a halachic conclusion.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "has a connection to the mitzvot that women are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "שייך במצות שהנשים חייבות"
+   },
+   "problem": "Rashi says that a Canaanite slave has a connection to the mitzvot in which women are obligated. The English says exempt.",
+   "fix": "[who is] Canaanite has a connection to the mitzvot that women are obligated"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another printed line (P7)",
+   "quote": "that even that fine which the Torah granted him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "כלומר מפסיד ממה שהיה ראוי לו"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 28. The Hebrew says that he loses from what was due to him, on the view that it is money. The English brings in a fine, which is the opposite view.",
+   "fix": "that is to say, he loses from what was due to him,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another printed line (P7)",
+   "quote": "that is to say, he loses from what was due to him,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שאפילו אותו קנס שזיכתה לו תורה"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 22. The Hebrew speaks of the fine that the Torah granted the injured party, which he does not take in full.",
+   "fix": "that even that fine which the Torah granted him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative (P7)",
+   "quote": "and he does pay on his own admission,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "קנס ואינו משלם ע\"פ עצמו"
+   },
+   "problem": "The Hebrew says that he does not pay on his own admission, because the half damage of a tam is a fine. The English says that he does.",
+   "fix": "of a tam is a fine, and he does not pay on his own admission,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 548,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Citations by the shown English and Rashi to other pages (Yevamot 62a, Bava Kamma 10b, 16b and 42, Ketubot 41a) could not be opened from the packet.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

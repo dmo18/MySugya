@@ -1,0 +1,150 @@
+{
+ "module": "bavakamma",
+ "daf": "65b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-65b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a20c455aa1080d573",
+   "rulings": {
+    "mc1-65b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean display.whats and argumentFlow[1].speaker both read Rabbi Shimon ben Yochai, matching ר\"ש בן יוחאי אומר. This describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Every named clean path credits the four oaths and many fifths to Rava, as אמר רבא לעולם דמעיקרא שויא ארבעה says. This describes only a planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[2].speaker is 'Gemara, quoting Rabbi Yaakov in the baraita', which fits קתני מיהת ... דברי רבי יעקב. This describes only a planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2].display.whats has no sentence on later practice and ends with Rav Sheshet's הא מני ב\"ש היא as the page has it. This describes only a planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[2].finalRuling is empty, which is right since הא מני ב\"ש היא only assigns the teaching and rules nothing. This describes only a planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[0].text says he is exempt from the fourfold or fivefold payment, matching Rashi's ופטור מד' וה'. This describes only a planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean misconceptions[1].correction says Rava brings the verse ואילי צאנך לא אכלתי, not a Mishnah. This describes only a planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean coreMove and ahaMoment speak of two sides, matching ב\"ש אוסרין ובית הלל מתירין. This describes only a planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean argumentFlow[1].speaker says two teachings, matching תני חדא אסור ותני חדא מותר. This describes only a planted change."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean visualizableElements[1].item says the two words, matching גם לרבות שינוייהם and הם ולא שינוייהם. This describes only a planted change."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[5].en reads 'he is exempt', which renders פטור ור\"ש אשם קאתי לאסופי correctly. This describes only a planted change."
+     },
+     "F12": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[8].en reads 'and it does not count for him', which renders ולא סליק ליה correctly. This describes only a planted change."
+     },
+     "F13": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[9].en is 'is a zuz, for we assess the fifth according to the principal', matching זוזא. דחומש בתר קרנא שיימינן. This describes only a planted change."
+     },
+     "F14": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[19].en is 'the fifth, for it is not proper to join them', matching חומש דלאו אורח ארעא לערובינהו. This describes only a planted change."
+     },
+     "F15": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "ownerLayer": true,
+      "reason": "Sefaria's shown English opens 'Rabbi Ḥanina explains:' but the segment קָתָנֵי מִיהַת names no speaker; he only taught the baraita on 65a, so the added name is a minor gloss that does not change the argument (S3)."
+     },
+     "F16": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "ownerLayer": true,
+      "reason": "Sefaria's English says 'she made the wheat into flour', but חִיטִּין וַעֲשָׂאָן סוֹלֶת uses a masculine form and names no woman as maker; the changed payment, which is the point, is unaffected (S3)."
+     }
+    },
+    "mc1-65b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean text has Rabbi Zeira raising שינוי השם (מתקיף לה רבי זירא) and Rav Sheshet saying הא מני ב\"ש in whats, both speakers, resolution and takeaway. This describes only a planted change."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean ahaMoment has no sentence about doubt or stringency; it only states that איל בן יומו קרוי איל. This describes only a planted change."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean misconceptions[0].correction says exempt from the fourfold or fivefold payment, matching Rashi's ופטור מד' וה'. This describes only a planted change."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[5].en reads 'he is exempt', which renders פטור ור\"ש correctly. This describes only a planted change."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[6].en renders לפטורא: כפילא ד' וחומשא זוזא and rashi[16].en renders אמרי לך. אי לערבינהו, each on its own line. This describes only a planted change."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean rashi[37].en reads 'it has not left the possession', which keeps the negative of לא נפיק מרשות. This describes only a planted change."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S1",
+      "reason": "Clean whats says 'the two different' for מאי שנא חומש and אשם, and the visual item marks the two parts of ואת. This describes only a planted change."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[0].finalRuling is empty, which is right since התורה ריבתה חמישיות הרבה בקרן אחת is Rava's explanation, not a ruling. This describes only a planted change."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S2",
+      "reason": "Clean sugyot[3].learning.coreMove says the Gemara finds a word in the verse, matching דכתיב גם. This describes only a planted change."
+     },
+     "F10": {
+      "verdict": "CONFIRMED",
+      "severity": "S3",
+      "ownerLayer": true,
+      "reason": "Sefaria's shown English says 'Rabbi Ḥanina explains:' where קָתָנֵי מִיהַת names no speaker; an added attribution in the gloss that does not change the argument (S3)."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-28a-c1",
+ "daf": "28a",
+ "pageReading": "Lines 1-2: the reply begun on 27b ends: 'with you', Ben Bag Bag is a lone view and the Rabbis disagree. 2-5: Rabbi Yannai: 'break his teeth' means in judgment; the wording does not fit, and it stays difficult. 5-11: baraita of the ox on top: pulling away is exempt; is it not a mu'ad with no loss? No, a tam with a loss; pushing is liable because he should have pulled away. 11-14: the courtyard full of jugs; Rav Nachman bar Yitzchak: out to court, in to bring proof. 14-23: the pierced slave whose days ended, whose master wounds him, exempt from 'no ransom for the one who returns'; a thief slave, who lost his fear of the master; Rav Nachman bar Yitzchak: a Canaanite maidservant, now forbidden. 23-30: the Mishnah of the jug, stumbled and not broke; Rav Zevid in the name of Rava: broke is exempt too, 'stumbled' is for the latter clause. 30-40: 'cut off her hand' is money, when she can save another way; otherwise her hand is like a court agent and she is exempt. 40-50: the public path moved to the side; the Gemara asks about the stick; Rav Zevid for Rava: a decree; Rav Mesharshiya: he gave a winding path; Rav Ashi: every side path is winding; Rav Yehuda: a path held by the public may not be ruined. 50-53: pe'ah taken from another side; the stick again; Rava: to exempt from tithe, supported by the baraita of the ownerless vineyard. 53-54: Mishnah of the broken jug, first opinion liable, Rabbi Yehuda divides by intent. 54-55: Rav Yehuda in the name of Rav: only when clothes were soiled by the water; the next word is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "עד האידנא היתירא והשתא איסורא"
+   },
+   "problem": "Nothing on the page speaks of a doubt or of a general rule of stringency. Rav Nachman bar Yitzchak only says that the maidservant was permitted and is now forbidden.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The baraita's exemption for the master is explained in two ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "הכא במאי עסקינן בעבדא גנבא"
+   },
+   "problem": "The lines give two explanations of a baraita and state no halachic conclusion. The field presents an analytical, undecided discussion as a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava, in the name of Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The Hebrew says that Rav Zevid speaks in the name of Rava. The two sages are reversed, which also contradicts topic 4 and the shown English.",
+   "fix": "Rav Zevid, in the name of Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava answers in the name of Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The two sages are reversed: Rav Zevid reports Rava.",
+   "fix": "Rav Zevid answers in the name of Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava says in the name of Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The two sages are reversed: Rav Zevid reports Rava.",
+   "fix": "Rav Zevid says in the name of Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Since Rav Zevid holds that one who broke the jug is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The view is Rava's, reported by Rav Zevid. This follows the same reversal of names.",
+   "fix": "Since Rava holds that one who broke the jug is exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava says in Rav Zevid's name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The two sages are reversed: Rav Zevid reports Rava.",
+   "fix": "Rav Zevid says in Rava's name"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "According to Rava in the name of Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The two sages are reversed: Rav Zevid reports Rava.",
+   "fix": "According to Rav Zevid in the name of Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ואי אמרת עביד איניש דינא לנפשיה לנקוט פזרא וליתיב"
+   },
+   "problem": "The challenge is the Gemara's own unnamed question. Rava's view appears only in the answer that Rav Zevid gives in his name, so the label has Rava asking the question he answers.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, P10",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "בעל הבית שהניח פאה מצד אחד ובאו עניים ונטלו מצד אחר"
+   },
+   "problem": "The pe'ah source is called a Mishnah, while the English shown on the same lines calls it a baraita. Nothing in the Hebrew marks it as a Mishnah, and the public path source was the Mishnah.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "why do these three owners not take a stick",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "אמאי זה וזה פאה לנקוט פזרא וליתיב"
+   },
+   "problem": "The stick question is asked of only two owners: the owner of the field with the path (lines 43 to 44) and the householder who left pe'ah (line 51). The topic's own coreTension speaks of a first and a second owner. The vineyard owner is not asked this.",
+   "fix": "why do these two owners not take a stick"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "obligated without intent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     54
+    ],
+    "quote": "באינו מתכוין פטור"
+   },
+   "problem": "Rabbi Yehuda exempts the owner who acts without intent. The answer says the opposite and removes the difference it is meant to explain.",
+   "fix": "exempt without intent"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "side. \"And far from that one\" - from those that are next",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לישנא אחרינא עמך תהא תשובה זו"
+   },
+   "problem": "This English translates Rashi line 38, on the side road. Line 2 gives a second reading of \"with you\" and opens the comment on \"in judgment\".",
+   "fix": "Another version: \"with you\" - let this objection, which is nothing, stay with you. \"In judgment\" - sue him"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "Another version: \"with you\" - let this objection, which is nothing, stay with you.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "צד: ורחוקה לזה. לאותן הסמוכין"
+   },
+   "problem": "This English translates Rashi line 2. Line 38 ends \"that side\" and explains \"far from that one\".",
+   "fix": "side. \"And far from that one\" - from those that are next"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "so it follows that a person may carry out judgment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אלמא לא עביד איניש דינא לנפשיה אפי' במקום פסידא"
+   },
+   "problem": "Rashi says that a person may NOT carry out judgment for himself, even where there is a loss. The English drops the negative and reverses the point of the proof.",
+   "fix": "she acted; so it follows that a person may not carry out judgment"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "who is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "שפטור על הבושת"
+   },
+   "problem": "Rashi says that the agent of the court is exempt for the humiliation. The English says liable.",
+   "fix": "she acted. \"Excludes an agent of the court\" - who is exempt"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 684,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 32
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: not possible from the packet.",
+  "Whether the pe'ah source of line 50 stands in the Mishnah: judged only from the shown English, since the Hebrew does not label it.",
+  "Rashi's cross references (Peah 1:4, Bava Kamma 94a) and Bava Batra 99b were not opened."
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-82b-c2",
+ "daf": "82b",
+ "pageReading": "Lines 1-3: end of the list of Ezra's ordinances (continued from 82a): combing; peddlers circulate for women's adornments. Lines 3-7: immersion for a seminal emission; objection that it is Torah law (Lev 15:16); answer: Torah law for terumah and kodashim, ordinance even for words of Torah. Lines 7-15: ten things said of Jerusalem. Lines 15-32: each explained: four by verse plus Jerusalem not divided among tribes (house, heifer, idolatrous city, leprosy); projections (tent impurity, injury to pilgrims); garbage (creeping things); kilns (smoke); gardens (smell); chickens (kodashim); corpse overnight (tradition). Lines 32-41: no pigs anywhere; baraita of Hasmonean siege, elder versed in Greek wisdom, pig sent up, land shook, curses, omer from Tzerifin and two loaves from Ein Sokher. Lines 41-42: is Greek wisdom forbidden? baraita of Rabbi cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "It does not become pure through leprous marks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "ואינה מטמאה בנגעים"
+   },
+   "problem": "The Hebrew says Jerusalem does not become impure through leprous marks; the text says pure.",
+   "fix": "It does not become impure through leprous marks"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "ואין מלינין בה"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about the Rambam or how the law is decided.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "המת גמרא"
+   },
+   "problem": "The topic's lines state no ruling in those words; the write-up derives a halachic bottom line from an explanatory summary.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three reasons does the Gemara give",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "מפני אהל הטומאה ומשום דלא ליתזקו"
+   },
+   "problem": "The Gemara gives two reasons (tent of impurity, and injury to pilgrims), as the answer itself shows.",
+   "fix": "What two reasons does the Gemara give for not putting out projections and balconies in Jerusalem?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the rose garden was needed for the incense.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "והיא היתה צריכה לקטורת"
+   },
+   "problem": "The Gemara lines say only that the rose gardens were there from the early prophets; the need for incense is Rashi's.",
+   "fix": "Rashi explains that the rose garden was needed for the incense."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "An elder who knew Greek wisdom",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אותה שעה שנינו מעשה שבא"
+   },
+   "problem": "The words about the omer are introduced by 'we learned' and are not spoken by the elder, whose only words are on lines 35 to 36.",
+   "fix": "Baraita (quoting a mishnah: we learned)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "באותה שעה אמרו ארור"
+   },
+   "problem": "The curses are part of the baraita's narrative (the steps before are labelled Baraita, and the topic's misconception says the baraita reports the curse), not the Gemara's own statement.",
+   "fix": "Baraita",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "\"A house in it is permanently sold\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אין הבית חלוט בה"
+   },
+   "problem": "The lemma says a house in it is not permanently sold; the English drops the 'not'.",
+   "fix": "\"A house in it is not permanently sold\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "\"It stuck its claws\" - it thrust them in, for that is the way of a pig",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "כך שמה והיא היתה צריכה לקטורת"
+   },
+   "problem": "The line says that is its name and it was needed for the incense (the rose garden); the English belongs to another line.",
+   "fix": "that is its name, and it was needed for the incense,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "that is its name, and it was needed for the incense,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "נעץ צפרניו. תקע שכן דרך חזיר"
+   },
+   "problem": "The line explains that the pig stuck its claws in, thrusting them, as is a pig's way; the English belongs to another line.",
+   "fix": "\"It stuck its claws\" - it thrust them in, for that is the way of a pig"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "make the sacred offerings pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "ומטמאין את הקדשים"
+   },
+   "problem": "The Hebrew says they make the sacred offerings impure.",
+   "fix": "in their mouths and make the sacred offerings impure."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 207,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Verse wording beyond what is quoted on the page was checked from memory only.",
+  "Sefaria gloss 'Temple wall' (segments l32, l35) is not contradicted by the page's Hebrew or Rashi and was not filed."
+ ]
+}

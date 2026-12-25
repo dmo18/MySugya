@@ -1,0 +1,287 @@
+{
+ "reviewId": "mc1-27b-c2",
+ "daf": "27b",
+ "pageReading": "L1: end of the previous point, one does not follow the majority in money; the Mishnah: one who stumbles on the jug and breaks it is exempt. L2-3: Gemara asks why, he should look. L3-5: Rav (public domain filled with barrels), Shmuel (dark), Rabbi Yochanan (corner). L5-8: Rav Pappa: stumbled fits only Shmuel or R. Yochanan. L8-13: Rav Zevid for Rava defends Rav via the last clause. L13-16: R. Abba to Rav Ashi, in the West from R. Ulla: people do not look at roads. L16-20: Shmuel and Rava held liable; question on Rava; Rav Pappa: corner of an olive press. L21-25: Rav Chisda sends to Rav Nachman the set payments and asks about a hoe; Rav Nachman asks whether he collects fines in Babylonia and for the incident. L26-29: the shared water pit. L29-32: Rav Nachman: a hundred blows; where there is a loss one may act for himself. L32-40: Rav Yehuda vs Rav Nachman, dispute only without loss. L40-43: Rav Kahana objects from Ben Bag Bag; the reply opens and is cut off; L44 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman sends a question to Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "שלח ליה רב חסדא"
+   },
+   "problem": "Rav Chisda and Rav Nachman are exchanged through the whole topic. Rav Chisda sends the question and tells the story; Rav Nachman asks about a fine in Babylonia, asks for the incident, and rules that he should have struck a hundred times.",
+   "fix": "Rav Chisda sends the question to Rav Nachman; swap the two names in every field of this topic."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמאי פטור איבעי ליה לעיוני ומיזל"
+   },
+   "problem": "The question why he is exempt is the unnamed Gemara's; Shmuel does not speak until line 4, where he answers it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "explained in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "באפילה שנו רבי יוחנן אמר בקרן זוית"
+   },
+   "problem": "The sentence lists two ways (a special case, or the way people walk), so 'three ways' is a wrong count.",
+   "fix": "explained in two ways"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradiction / wrong number",
+   "quote": "defense of Rav has three parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "הוא הדין דאפי' שבר"
+   },
+   "problem": "The field announces three parts and then gives two points (breaking is also exempt; hurt after breaking is not compensated).",
+   "fix": "Rav Zevid's defense of Rav has two parts.",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דאין הולכין בממון אחר הרוב"
+   },
+   "problem": "Nothing on the page states or derives a rule that a doubt is always treated stringently; in money matters the page does not take from the holder on a majority.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "קרנא דעצרא הוי דכיון"
+   },
+   "problem": "No ruling about the halacha is stated; the Gemara does not choose among the explanations, as the topic's own resolution says.",
+   "fix": "Leave the bottom line empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling (liable / exempt)",
+   "quote": "Rava held someone exempt in Pumbedita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "בפומבדיתא וחייב רבא"
+   },
+   "problem": "Rava held him liable, not exempt.",
+   "fix": "How does Rav Pappa explain that Rava held someone liable in Pumbedita?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it means: take it by force.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "כלומר קח בחזקה"
+   },
+   "problem": "The explanation 'take it by force' is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that it means: take it by force."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "Rather, even in the light the one who stumbles is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "המוכר שור לחבירו ונמצא נגחן"
+   },
+   "problem": "The English belongs to another line; this line is about one who sells an ox that is found to be a gorer.",
+   "fix": "and as in the case (below, page 46a) of one who sells an ox to another and it is found to be a gorer: we do not say, \"Go after"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "of one who sells an ox to another and it is found to be a gorer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "אלא אפי' באורה פטור הנתקל"
+   },
+   "problem": "The English belongs to another line; this line says that even in the light the one who stumbles is exempt.",
+   "fix": "Rather, even in the light the one who stumbles is exempt."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "for the one who put it there was negligent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שהמניח לא פשע"
+   },
+   "problem": "The Hebrew says the one who put it there was not negligent.",
+   "fix": "for the one who put it there was not negligent."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (liable / exempt)",
+   "quote": "he is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "חייב: דוקא נתקל אבל"
+   },
+   "problem": "The opening word is חייב: one who broke it willingly is liable, not exempt.",
+   "fix": "he is liable."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-027b-l26].en"
+   ],
+   "severity": "S3",
+   "rule": "S2/S3 added gloss",
+   "quote": "who then sued for damages",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-027b-l26",
+    "quote": "שְׁקַל פַּנְדָּא דְּמָרָא"
+   },
+   "problem": "The Hebrew and Rashi mention no lawsuit for damages; the story ends with the blow.",
+   "fix": "Delete 'who then sued for damages'.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Rashi on 27b was read only as printed in the packet; the 46a citation was not looked up.",
+  "Whether the speaker of the reply at line 43 is Rav Yehuda (English gloss) is not decided by this page.",
+  "Vilna page geometry and layout were not checked."
+ ]
+}

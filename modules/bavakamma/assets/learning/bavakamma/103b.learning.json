@@ -1,0 +1,1420 @@
+{
+ "daf": "103b",
+ "canonicalRef": "Bava Kamma 103b",
+ "summary": "The Mishnah says that he pays a fifth on the fifth until the principal is less than a peruta's worth, and that one who denies a deposit and swears falsely pays the principal, a fifth and a guilt offering. The Gemara asks whose view the Mishnah is, since the duty in it depends on an oath. Rabbi Tarfon and Rabbi Akiva dispute what a robber must do if he robbed one of five people and does not know which: place the item between them and leave, or pay each one. The Gemara first answers that the Mishnah is Rabbi Akiva's view and that he spoke where the robber swore. Rav Huna bar Yehuda and Rava raise objections, one from a buyer who does not know from whom he bought and one from an incident of a pious man. The Gemara then says that the Mishnah is Rabbi Tarfon's view, and that he concedes where the robber swore. It asks why the Mishnah mentions an oath at all, and the amud ends in the middle of this discussion.",
+ "review": {
+  "learning": "ai_generated",
+  "argumentFlow": "ai_generated",
+  "sourceRefs": "ai_generated"
+ },
+ "glossary": [
+  {
+   "he": "חוֹמֶשׁ",
+   "translit": "chomesh",
+   "en": "A fifth, which is added to the principal."
+  },
+  {
+   "he": "הַקֶּרֶן",
+   "translit": "hakeren",
+   "en": "The principal: the debt on which the fifth is added. Rashi explains that a fifth can itself become principal."
+  },
+  {
+   "he": "אָשָׁם",
+   "translit": "asham",
+   "en": "A guilt offering."
+  },
+  {
+   "he": "תַּקַּנְתָּא",
+   "translit": "takanta",
+   "en": "An ordinance made by the Sages."
+  },
+  {
+   "he": "חָסִיד",
+   "translit": "chasid",
+   "en": "A pious man."
+  },
+  {
+   "he": "קָנֵיס",
+   "translit": "kaneis",
+   "en": "He imposes a penalty."
+  }
+ ],
+ "sugyot": [
+  {
+   "sugyaNumber": 1,
+   "id": "bavakamma-103b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 5
+   },
+   "lines": [
+    {
+     "vilnaLine": 1,
+     "sefariaRef": "Bava_Kamma.103b.1"
+    },
+    {
+     "vilnaLine": 2,
+     "sefariaRef": "Bava_Kamma.103b.2"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.103b.1",
+    "Bava_Kamma.103b.2"
+   ],
+   "display": {
+    "title": "A fifth on the fifth, and the same for a deposit",
+    "whats": "The Mishnah says that he pays a fifth on the fifth, until the principal is reduced to less than a peruta's worth. Rashi explains that the first fifth becomes principal, so a fifth is paid on it too, and this can repeat with the next fifth. The Mishnah then says that the same applies to a deposit, and quotes a verse that lists a deposit, \"tesumet yad\", robbery, wronging one's fellow and denying a lost item that one found, with a false oath. Rashi explains that \"tesumet yad\" is a loan, and that \"wronged his fellow\" speaks of the wages of a hired worker. In such a case he pays the principal and a fifth, and brings a guilt offering.",
+    "hint": "How can a fifth that was added to a debt come to have a fifth of its own?"
+   },
+   "learning": {
+    "learnerQuestion": "When does a person pay a fifth on top of a fifth, and where does it stop?",
+    "coreTension": "The fifth is an addition to the principal. Yet the Mishnah has him pay a fifth on the fifth itself.",
+    "coreMove": "Rashi explains that the first fifth becomes principal. If he gave the first fifth, swore about the second and admitted, he pays a fifth of the second fifth too, and so on.",
+    "resolution": "He goes on paying a fifth on the fifth until the principal is reduced to less than a peruta's worth. For a deposit too he pays the principal, a fifth and a guilt offering.",
+    "takeaway": {
+     "type": "legal_principle",
+     "text": "The Mishnah has him pay a fifth on the fifth, until the principal is reduced to less than a peruta's worth."
+    },
+    "ahaMoment": "The word \"principal\" in \"until the principal is reduced\" does not mean the first debt. Rashi explains that it is the principal of the fifth.",
+    "learningBlocker": "The word \"principal\" changes its meaning here. Rashi explains that a fifth, once he owes it, becomes a principal for the next fifth.",
+    "memoryAnchor": "A fifth on the fifth, down to less than a peruta."
+   },
+   "argumentFlow": [
+    {
+     "id": "s01-step-01",
+     "type": "ruling",
+     "label": "A fifth on the fifth",
+     "speaker": "Mishnah (continued from 103a)",
+     "text": "He pays a fifth on the fifth. Rashi explains that this is a fifth of the fifth, for the first fifth becomes principal.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l01",
+       "vilnaLine": 1,
+       "note": "A fifth on the fifth"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-02",
+     "type": "qualification",
+     "label": "Until it is less than a peruta",
+     "speaker": "Mishnah",
+     "text": "This goes on until the principal is reduced to less than a peruta's worth. Rashi explains: if he gave the first fifth, swore about the second and admitted, he pays a fifth of the second fifth too, and so on, until the principal of the fifth is so small that he is not denying a peruta's worth.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l01",
+       "vilnaLine": 1,
+       "note": "Until it is reduced"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l01",
+       "vilnaLine": 2,
+       "note": "Less than a peruta's worth"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-03",
+     "type": "ruling",
+     "label": "The same for a deposit",
+     "speaker": "Mishnah",
+     "text": "And so it is with a deposit.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l02",
+       "vilnaLine": 2,
+       "note": "And so with a deposit"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-04",
+     "type": "quotation",
+     "label": "The verse about a false oath",
+     "speaker": "Mishnah, quoting a verse",
+     "text": "\"Or in a deposit, or in tesumet yad, or in robbery, or he wronged his fellow, or he found a lost item and denied it and swore falsely\". Rashi explains that \"tesumet yad\" is a loan, and that \"wronged his fellow\" speaks of the wages of a hired worker.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l02",
+       "vilnaLine": 3,
+       "note": "Deposit, tesumet yad, robbery"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l02",
+       "vilnaLine": 4,
+       "note": "A lost item, denied"
+      }
+     ]
+    },
+    {
+     "id": "s01-step-05",
+     "type": "ruling",
+     "label": "What he pays",
+     "speaker": "Mishnah",
+     "text": "This person pays the principal and a fifth, and a guilt offering.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l02",
+       "vilnaLine": 5,
+       "note": "Principal, fifth and guilt offering"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [
+    "Background from the previous amud (103a): the Mishnah speaks of one who robbed his fellow of a peruta's worth and swore to him. Its last case there is that he gave him the principal and swore to him about the fifth.",
+    "A peruta is a coin of very small value."
+   ],
+   "misconceptions": [
+    {
+     "misconception": "\"Until the principal is reduced\" means that the first debt keeps getting smaller.",
+     "correction": "Rashi explains that this is the principal of the fifth. The first fifth becomes principal, and then a fifth is paid on it."
+    }
+   ],
+   "relatedSugyot": [],
+   "visualizableElements": [
+    {
+     "type": "sequence",
+     "item": "A row of coin piles, each one a fifth of the pile before it, ending at less than a peruta"
+    },
+    {
+     "type": "list",
+     "item": "The cases in the verse: a deposit, tesumet yad, robbery, wronging one's fellow, a lost item that was found"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "According to Rashi, why does a fifth get a fifth of its own?",
+     "answer": "Because the first fifth becomes principal.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l01",
+       "vilnaLine": 1,
+       "note": "A fifth on the fifth"
+      }
+     ]
+    },
+    {
+     "question": "At what point does he stop paying a fifth on the fifth?",
+     "answer": "When the principal is reduced to less than a peruta's worth. Rashi explains that this is the principal of the fifth.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l01",
+       "vilnaLine": 2,
+       "note": "Less than a peruta's worth"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "The Mishnah: he pays a fifth on the fifth until the principal is reduced to less than a peruta's worth. And so it is with a deposit: he pays the principal and a fifth, and a guilt offering.",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "added-fifth",
+    "principal",
+    "deposit",
+    "false-oath",
+    "guilt-offering"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 2,
+   "id": "bavakamma-103b-s02",
+   "lineRange": {
+    "startVilnaLine": 6,
+    "endVilnaLine": 28
+   },
+   "lines": [
+    {
+     "vilnaLine": 6,
+     "sefariaRef": "Bava_Kamma.103b.3"
+    },
+    {
+     "vilnaLine": 12,
+     "sefariaRef": "Bava_Kamma.103b.4"
+    },
+    {
+     "vilnaLine": 15,
+     "sefariaRef": "Bava_Kamma.103b.5"
+    },
+    {
+     "vilnaLine": 19,
+     "sefariaRef": "Bava_Kamma.103b.6"
+    },
+    {
+     "vilnaLine": 24,
+     "sefariaRef": "Bava_Kamma.103b.7"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.103b.3",
+    "Bava_Kamma.103b.4",
+    "Bava_Kamma.103b.5",
+    "Bava_Kamma.103b.6",
+    "Bava_Kamma.103b.7"
+   ],
+   "display": {
+    "title": "Whose view is the Mishnah? A first answer: Rabbi Akiva",
+    "whats": "The Gemara reads the Mishnah as saying: if he swore to him, yes; if he did not swear to him, no. It asks whose view this is, since it seems to fit neither Rabbi Tarfon nor Rabbi Akiva. They dispute the case of one who robbed one of five people and does not know which one. Rabbi Tarfon lets him place the stolen item between them and leave, and Rabbi Akiva requires him to pay each one. The Gemara answers that the Mishnah is Rabbi Akiva's view, and that he spoke only where the robber swore, because of the verse \"to him to whom it belongs he shall give it\". For Rabbi Tarfon, the Sages made an ordinance even where he swore, and a baraita describes it: if the expense was more than the principal, he pays the principal and a fifth to the court. For Rabbi Akiva, that ordinance was made where the robber knows whom he robbed, so that the money goes back to its owner.",
+    "hint": "If a robber does not know which of five people he robbed, does it matter whether he swore?"
+   },
+   "learning": {
+    "learnerQuestion": "Whose view fits a Mishnah in which the duty depends on an oath?",
+    "coreTension": "The Mishnah makes a difference between one who swore and one who did not. Rabbi Tarfon and Rabbi Akiva each seem to give one answer for both cases.",
+    "coreMove": "The Gemara limits Rabbi Akiva's words to a robber who swore, and brings a verse as the reason. It then explains how each of the two views understands the ordinance of the Sages.",
+    "resolution": "In these lines the Gemara's answer is that the Mishnah is Rabbi Akiva's view, and that he requires payment to each one where the robber swore.",
+    "takeaway": {
+     "type": "conceptual",
+     "text": "In this answer both sides know of the ordinance. For Rabbi Tarfon it covers a robber who does not know which of five he robbed, and for Rabbi Akiva it does not."
+    },
+    "ahaMoment": "One ordinance, taught by Rabbi Elazar son of Rabbi Tzadok, is explained according to both sides. The question is whether it covers a robber who does not know whom he robbed.",
+    "learningBlocker": "\"If he swore, yes; if he did not swear, no\" is very short. Rashi explains the \"no\": he does not need to bring it after him until it reaches his hand.",
+    "memoryAnchor": "One of five: leave it between them, or pay all five?"
+   },
+   "argumentFlow": [
+    {
+     "id": "s02-step-01",
+     "type": "inference",
+     "label": "Swore, yes; did not swear, no",
+     "speaker": "Gemara",
+     "text": "If he swore to him, yes; if he did not swear to him, no. Rashi explains that if he did not swear, he does not need to bring it after him until it reaches his hand.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l06",
+       "vilnaLine": 6,
+       "note": "If he swore, yes; if not, no"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-02",
+     "type": "question",
+     "label": "Whose view is it?",
+     "speaker": "Gemara",
+     "text": "Whose view is this? It is not Rabbi Tarfon's and not Rabbi Akiva's.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l06",
+       "vilnaLine": 6,
+       "note": "Whose view?"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l06",
+       "vilnaLine": 7,
+       "note": "Neither of the two"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-03",
+     "type": "position",
+     "label": "Place it and leave",
+     "speaker": "Rabbi Tarfon",
+     "text": "It is taught: if he robbed one of five and does not know which of them, and each one says \"he robbed me\", he places the stolen item between them and leaves. Rashi explains that placing it before him is enough, since the owner is there.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l06",
+       "vilnaLine": 8,
+       "note": "One of five"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l06",
+       "vilnaLine": 9,
+       "note": "He places it and leaves"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l06",
+       "vilnaLine": 10,
+       "note": "The words of Rabbi Tarfon"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-04",
+     "type": "dispute",
+     "label": "Pay each one",
+     "speaker": "Rabbi Akiva",
+     "text": "This is not the way that takes him out of transgression, until he pays for the robbery to each and every one. Rashi explains that it must be returned into the owner's hand.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l06",
+       "vilnaLine": 10,
+       "note": "Rabbi Akiva: this is not the way"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l06",
+       "vilnaLine": 11,
+       "note": "Until he pays"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-05",
+     "type": "challenge",
+     "label": "The Mishnah fits neither one",
+     "speaker": "Gemara",
+     "text": "Whose view is it? If Rabbi Tarfon's, even though he swore, Rabbi Tarfon says that he places the stolen item between them and leaves. If Rabbi Akiva's, even though he did not swear, Rabbi Akiva says that he must pay each and every one.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l12",
+       "vilnaLine": 12,
+       "note": "Rabbi Tarfon: even though he swore"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l12",
+       "vilnaLine": 13,
+       "note": "He places it and leaves"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l12",
+       "vilnaLine": 14,
+       "note": "Even though he did not swear"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-06",
+     "type": "answer",
+     "label": "It is Rabbi Akiva, where he swore",
+     "speaker": "Gemara",
+     "text": "Actually it is Rabbi Akiva, and when he said \"until he pays for the robbery to each and every one\", he said it where the robber swore. Rashi explains that the Gemara first tries to fit the Mishnah to Rabbi Akiva because unnamed teachings follow his view.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l15",
+       "vilnaLine": 15,
+       "note": "Actually it is Rabbi Akiva"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l15",
+       "vilnaLine": 17,
+       "note": "Where he swore"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-07",
+     "type": "derivation",
+     "label": "\"To him to whom it belongs\"",
+     "speaker": "Gemara",
+     "text": "What is the reason? The verse says, \"to him to whom it belongs he shall give it on the day of his guilt\".",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l15",
+       "vilnaLine": 18,
+       "note": "\"To him to whom it belongs\""
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l15",
+       "vilnaLine": 19,
+       "note": "\"On the day of his guilt\""
+      }
+     ]
+    },
+    {
+     "id": "s02-step-08",
+     "type": "explanation",
+     "label": "Rabbi Tarfon: an ordinance",
+     "speaker": "Gemara, for Rabbi Tarfon",
+     "text": "And Rabbi Tarfon? Even though he swore, the Sages made an ordinance. Rashi explains that it is an ordinance for those who repent, and that here, where he is in doubt, placing the item should be enough.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l19",
+       "vilnaLine": 19,
+       "note": "Even though he swore"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l19",
+       "vilnaLine": 20,
+       "note": "The Sages made an ordinance"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-09",
+     "type": "support",
+     "label": "A great ordinance",
+     "speaker": "Baraita, Rabbi Elazar son of Rabbi Tzadok",
+     "text": "They made a great ordinance: if the expense was more than the principal, he pays the principal and a fifth to the court, brings his guilt offering and gains atonement. Rashi explains that this is about one who robbed, swore and admitted when the robbed person is not here, and that the court holds the money until he comes and takes it.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l19",
+       "vilnaLine": 21,
+       "note": "A great ordinance"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l19",
+       "vilnaLine": 22,
+       "note": "The expense is more than the principal"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l19",
+       "vilnaLine": 23,
+       "note": "To the court"
+      }
+     ]
+    },
+    {
+     "id": "s02-step-10",
+     "type": "explanation",
+     "label": "Rabbi Akiva: where he knows whom he robbed",
+     "speaker": "Gemara, for Rabbi Akiva",
+     "text": "And Rabbi Akiva? The Sages made the ordinance where he knows whom he robbed, for he is returning the money to its owner. Rashi explains that the court will return it after some time. Where he robbed one of five and does not know whom, the money does not return to its owner, and the Sages did not make an ordinance.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l24",
+       "vilnaLine": 24,
+       "note": "Where he knows"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l24",
+       "vilnaLine": 26,
+       "note": "One of five"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l24",
+       "vilnaLine": 27,
+       "note": "The money does not return"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [],
+   "prerequisiteKnowledge": [
+    "A baraita is a teaching of the tannas, the Sages of the time of the Mishnah, that is not in the Mishnah."
+   ],
+   "misconceptions": [
+    {
+     "misconception": "Rabbi Tarfon lets the robber keep the stolen item, since he does not know whom he robbed.",
+     "correction": "Rabbi Tarfon has him place the stolen item between them and leave. The dispute is whether that is enough or he must pay each one."
+    },
+    {
+     "misconception": "Rabbi Akiva does not accept the ordinance of the Sages at all.",
+     "correction": "The Gemara explains that for Rabbi Akiva the ordinance was made where the robber knows whom he robbed."
+    }
+   ],
+   "relatedSugyot": [
+    {
+     "daf": "103b",
+     "sugyaId": "bavakamma-103b-s03",
+     "reason": "It raises two objections to the answer given here."
+    },
+    {
+     "daf": "103b",
+     "sugyaId": "bavakamma-103b-s04",
+     "reason": "It gives a different answer to the question asked here."
+    }
+   ],
+   "visualizableElements": [
+    {
+     "type": "contrast",
+     "item": "One stolen item left between five people, beside a robber paying each of the five"
+    },
+    {
+     "type": "scene",
+     "item": "A robber handing the principal and a fifth to the court for a person who is not there"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "Why does the Gemara first say that the Mishnah does not fit Rabbi Akiva?",
+     "answer": "Because the duty in the Mishnah holds only if he swore, while Rabbi Akiva seems to require payment to each one even though he did not swear.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l12",
+       "vilnaLine": 14,
+       "note": "Even though he did not swear"
+      }
+     ]
+    },
+    {
+     "question": "According to Rabbi Akiva, why does the ordinance not cover one who robbed one of five people?",
+     "answer": "Because he does not know whom he robbed, so the money does not return to its owner.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l24",
+       "vilnaLine": 26,
+       "note": "He does not know whom"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l24",
+       "vilnaLine": 27,
+       "note": "The money does not return"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "advanced",
+   "alternateAngles": [],
+   "topicTags": [
+    "robbed-one-of-five",
+    "rabbi-tarfon",
+    "rabbi-akiva",
+    "false-oath",
+    "ordinance-of-the-sages",
+    "returning-stolen-property"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 3,
+   "id": "bavakamma-103b-s03",
+   "lineRange": {
+    "startVilnaLine": 28,
+    "endVilnaLine": 42
+   },
+   "lines": [
+    {
+     "vilnaLine": 28,
+     "sefariaRef": "Bava_Kamma.103b.8"
+    },
+    {
+     "vilnaLine": 34,
+     "sefariaRef": "Bava_Kamma.103b.9"
+    },
+    {
+     "vilnaLine": 35,
+     "sefariaRef": "Bava_Kamma.103b.10"
+    },
+    {
+     "vilnaLine": 39,
+     "sefariaRef": "Bava_Kamma.103b.11"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.103b.8",
+    "Bava_Kamma.103b.9",
+    "Bava_Kamma.103b.10",
+    "Bava_Kamma.103b.11"
+   ],
+   "display": {
+    "title": "Two objections: the buyer who does not know, and the pious man",
+    "whats": "Two objections are raised to the idea that Rabbi Akiva spoke where the person swore. Rav Huna bar Yehuda quotes Rabbi Shimon ben Elazar: the two Sages did not dispute the case of one who bought from one of five people and does not know which. There he places the money between them and leaves. They disputed the case of robbery. If the case is one where he swore, what is the difference between buying and robbing? Rava brings an incident of a pious man who bought from one of two people and did not know which, and Rabbi Akiva told him to pay each one. Would a pious man swear falsely? Nor can we say that he swore first and became pious later, because \"a certain pious man\" is always Rabbi Yehuda ben Bava or Rabbi Yehuda son of Rabbi Ilai, and both were pious from the start.",
+    "hint": "What can a story about a pious buyer show about whether Rabbi Akiva's case includes a false oath?"
+   },
+   "learning": {
+    "learnerQuestion": "Can Rabbi Akiva's demand to pay each one be limited to a person who swore?",
+    "coreTension": "If Rabbi Akiva spoke where the person swore, his words should fit the sources about his view. The two sources brought here do not fit.",
+    "coreMove": "Rav Huna bar Yehuda argues from the difference between buying and robbing. Rava argues from the character of the man in the incident.",
+    "resolution": "These lines end with both objections standing. A possible reply to Rava, that the man swore and later became pious, is rejected.",
+    "takeaway": {
+     "type": "conceptual",
+     "text": "Each objection tests the same claim, that Rabbi Akiva's case is one where he swore: one from the difference between buying and robbing, and one from a pious man."
+    },
+    "ahaMoment": "The two sources do not agree about one who bought. In Rabbi Shimon ben Elazar's words Rabbi Akiva lets the buyer leave the money, and in the incident he makes the buyer pay each one. Rashi says that the two tannas disagree.",
+    "learningBlocker": "Rav Huna bar Yehuda's question \"what is it to me if he bought, what is it to me if he robbed?\" is short. Rashi explains it: he swore falsely in both cases, and the verse \"to him to whom it belongs\" is written about a false oath.",
+    "memoryAnchor": "Would a pious man swear falsely?"
+   },
+   "argumentFlow": [
+    {
+     "id": "s03-step-01",
+     "type": "objection",
+     "label": "They did not dispute about a buyer",
+     "speaker": "Rav Huna bar Yehuda, quoting Rabbi Shimon ben Elazar",
+     "text": "Rabbi Tarfon and Rabbi Akiva did not dispute about one who bought from one of five and does not know from which of them he bought: he places the money of the purchase between them and leaves. Rashi explains that, since there is no prohibition, this is enough for him.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l28",
+       "vilnaLine": 29,
+       "note": "They did not dispute"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l28",
+       "vilnaLine": 30,
+       "note": "He bought from one of five"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l28",
+       "vilnaLine": 31,
+       "note": "The money of the purchase"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-02",
+     "type": "dispute",
+     "label": "They disputed about a robber",
+     "speaker": "Rav Huna bar Yehuda, quoting Rabbi Shimon ben Elazar",
+     "text": "What did they dispute? One who robbed one of five people and does not know which of them he robbed. Rabbi Tarfon says that he places the money of the robbery between them and leaves. Rabbi Akiva says that he has no remedy until he pays for the robbery to each and every one.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l28",
+       "vilnaLine": 32,
+       "note": "What they disputed"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l28",
+       "vilnaLine": 33,
+       "note": "Rabbi Tarfon's view"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l28",
+       "vilnaLine": 34,
+       "note": "Rabbi Akiva's view"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-03",
+     "type": "challenge",
+     "label": "Bought or robbed, what is the difference?",
+     "speaker": "Rav Huna bar Yehuda",
+     "text": "If you think that he swore, what is it to me if he bought, and what is it to me if he robbed? Rashi explains that he swore falsely, and \"to him to whom it belongs\" is written about a false oath, both for robbery and for something that came into his hand in a permitted way.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l34",
+       "vilnaLine": 35,
+       "note": "What is it to me?"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-04",
+     "type": "objection",
+     "label": "The incident of a pious man",
+     "speaker": "Rava",
+     "text": "There was an incident of a certain pious man who bought from one of two people and did not know from which of them he bought. Rabbi Tarfon told him to place the money of his purchase between them and leave. Rabbi Akiva told him that he had no remedy until he paid each and every one.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l35",
+       "vilnaLine": 36,
+       "note": "He did not know from whom"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l35",
+       "vilnaLine": 37,
+       "note": "Rabbi Tarfon's answer"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l35",
+       "vilnaLine": 38,
+       "note": "Rabbi Akiva's answer"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-05",
+     "type": "challenge",
+     "label": "Would a pious man swear falsely?",
+     "speaker": "Rava",
+     "text": "If you think that he swore, does a pious man swear falsely?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l35",
+       "vilnaLine": 38,
+       "note": "If you think"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l35",
+       "vilnaLine": 39,
+       "note": "Does a pious man swear falsely?"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-06",
+     "type": "proposal",
+     "label": "He became pious later",
+     "speaker": "Rava (his objection continues)",
+     "text": "And if you say that he swore, and afterwards became a pious man?",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l39",
+       "vilnaLine": 39,
+       "note": "He swore and then became pious"
+      }
+     ]
+    },
+    {
+     "id": "s03-step-07",
+     "type": "rejection",
+     "label": "Pious from the start",
+     "speaker": "Rava (his objection continues)",
+     "text": "Wherever we say \"an incident of a certain pious man\", it is either Rabbi Yehuda ben Bava or Rabbi Yehuda son of Rabbi Ilai, and both of them were pious from the start.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l39",
+       "vilnaLine": 40,
+       "note": "\"A certain pious man\""
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l39",
+       "vilnaLine": 41,
+       "note": "The two Sages named"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l39",
+       "vilnaLine": 42,
+       "note": "From the start"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [
+    "bavakamma-103b-s02"
+   ],
+   "prerequisiteKnowledge": [],
+   "misconceptions": [
+    {
+     "misconception": "The pious man in the incident had robbed someone.",
+     "correction": "He had bought from one of two people and did not know from which of them he bought."
+    },
+    {
+     "misconception": "Rabbi Shimon ben Elazar and the incident of the pious man say the same thing about a buyer.",
+     "correction": "For Rabbi Shimon ben Elazar, Rabbi Akiva agrees that a buyer may leave the money between them. In the incident Rabbi Akiva tells the buyer to pay each one. Rashi says that the two tannas disagree."
+    }
+   ],
+   "relatedSugyot": [
+    {
+     "daf": "103b",
+     "sugyaId": "bavakamma-103b-s02",
+     "reason": "It gives the answer that is questioned here."
+    },
+    {
+     "daf": "103b",
+     "sugyaId": "bavakamma-103b-s04",
+     "reason": "It gives a different answer after these objections."
+    }
+   ],
+   "visualizableElements": [
+    {
+     "type": "contrast",
+     "item": "A buyer who does not know which of five people sold to him, beside a robber who does not know which of five he robbed"
+    },
+    {
+     "type": "scene",
+     "item": "The pious man standing before Rabbi Tarfon and then before Rabbi Akiva, and hearing two different answers"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "According to Rabbi Shimon ben Elazar, in which case did Rabbi Tarfon and Rabbi Akiva not dispute?",
+     "answer": "Where a person bought from one of five people and does not know from which one. He places the money of the purchase between them and leaves.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l28",
+       "vilnaLine": 30,
+       "note": "He bought from one of five"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l28",
+       "vilnaLine": 31,
+       "note": "The money of the purchase"
+      }
+     ]
+    },
+    {
+     "question": "Why can we not say that the man in Rava's incident swore falsely and became pious later?",
+     "answer": "Because \"a certain pious man\" is either Rabbi Yehuda ben Bava or Rabbi Yehuda son of Rabbi Ilai, and both were pious from the start.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l39",
+       "vilnaLine": 40,
+       "note": "\"A certain pious man\""
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l39",
+       "vilnaLine": 42,
+       "note": "From the start"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "intermediate",
+   "alternateAngles": [],
+   "topicTags": [
+    "rabbi-akiva",
+    "rabbi-tarfon",
+    "unknown-seller",
+    "pious-man",
+    "false-oath",
+    "rava"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  },
+  {
+   "sugyaNumber": 4,
+   "id": "bavakamma-103b-s04",
+   "lineRange": {
+    "startVilnaLine": 42,
+    "endVilnaLine": 47
+   },
+   "lines": [
+    {
+     "vilnaLine": 42,
+     "sefariaRef": "Bava_Kamma.103b.12"
+    },
+    {
+     "vilnaLine": 44,
+     "sefariaRef": "Bava_Kamma.103b.13"
+    },
+    {
+     "vilnaLine": 47,
+     "sefariaRef": "Bava_Kamma.103b.14"
+    }
+   ],
+   "sefariaRefs": [
+    "Bava_Kamma.103b.12",
+    "Bava_Kamma.103b.13",
+    "Bava_Kamma.103b.14"
+   ],
+   "display": {
+    "title": "A second answer: Rabbi Tarfon, who concedes where he swore",
+    "whats": "The Gemara now says that the Mishnah is Rabbi Tarfon's view, and that he concedes where the robber swore, because of the verse \"to him to whom it belongs he shall give it on the day of his guilt\". Rabbi Akiva requires payment even though he did not swear, because he imposes a penalty. The Gemara then questions this answer. Where he swears, it cannot be that he did not admit. Rashi explains that the atonement and the return in the verse are written about one who admitted. So why does the Mishnah say \"and swore\"? Even without an oath it should be the same, for a baraita teaches that Rabbi Tarfon concedes about one who says to two people, \"I robbed one of you of a maneh, and I do not know which of you\": he gives a maneh to each. The discussion continues past the foot of the amud.",
+    "hint": "If Rabbi Tarfon already concedes when a robber says \"I robbed one of you\", why would the Mishnah need to mention an oath?"
+   },
+   "learning": {
+    "learnerQuestion": "Does Rabbi Tarfon's view explain why the Mishnah speaks of an oath?",
+    "coreTension": "Rabbi Tarfon concedes where the robber swore. But a baraita says that he also concedes where a robber says to two people \"I robbed one of you\", and no oath is mentioned there.",
+    "coreMove": "The Gemara says that the Mishnah is Rabbi Tarfon's view, because he concedes where the robber swore. It then asks why the Mishnah needs the words \"and swore\", if a robber who swore must also have admitted.",
+    "resolution": "The Gemara says that the Mishnah is Rabbi Tarfon's view. The question about the words \"and swore\" is still open when the amud ends.",
+    "takeaway": {
+     "type": "open_question",
+     "text": "If Rabbi Tarfon concedes even without an oath, why does the Mishnah say \"and swore\"?"
+    },
+    "ahaMoment": "The two Sages have different reasons here. Rabbi Tarfon concedes where the robber swore because of a verse, and Rabbi Akiva, who requires payment even where he did not swear, imposes a penalty.",
+    "learningBlocker": "\"It cannot be that he did not admit\" is hard to follow without Rashi. Rashi explains that the atonement and the return in the verse are written about one who admitted.",
+    "memoryAnchor": "\"I robbed one of you\": a maneh to this one and a maneh to that one."
+   },
+   "argumentFlow": [
+    {
+     "id": "s04-step-01",
+     "type": "answer",
+     "label": "It is Rabbi Tarfon",
+     "speaker": "Gemara",
+     "text": "Rather, it is actually Rabbi Tarfon, and Rabbi Tarfon concedes where he swore. Rashi explains that \"it is Rabbi Tarfon\" refers to our Mishnah, which teaches \"swore\", since for Rabbi Akiva it would be so even if he did not swear.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l42",
+       "vilnaLine": 42,
+       "note": "Rabbi Tarfon concedes where he swore"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-02",
+     "type": "derivation",
+     "label": "The verse as the reason",
+     "speaker": "Gemara",
+     "text": "What is the reason? The verse says, \"to him to whom it belongs he shall give it on the day of his guilt\".",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l42",
+       "vilnaLine": 43,
+       "note": "\"To him to whom it belongs\""
+      }
+     ]
+    },
+    {
+     "id": "s04-step-03",
+     "type": "explanation",
+     "label": "Rabbi Akiva imposes a penalty",
+     "speaker": "Gemara, for Rabbi Akiva",
+     "text": "And Rabbi Akiva, who says this even though he did not swear, imposes a penalty.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l42",
+       "vilnaLine": 43,
+       "note": "And Rabbi Akiva"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l42",
+       "vilnaLine": 44,
+       "note": "He imposes a penalty"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-04",
+     "type": "question",
+     "label": "Why say \"and swore\"?",
+     "speaker": "Gemara",
+     "text": "And for Rabbi Tarfon: where he swears, it cannot be that he did not admit. So why say \"and swore\"? Even without an oath it should be so. Rashi explains that this is a question on the Mishnah, and that the atonement and the return in the verse are written about one who admitted.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l44",
+       "vilnaLine": 44,
+       "note": "It cannot be that he did not admit"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l44",
+       "vilnaLine": 45,
+       "note": "Even without an oath"
+      }
+     ]
+    },
+    {
+     "id": "s04-step-05",
+     "type": "support",
+     "label": "\"I robbed one of you\"",
+     "speaker": "Baraita",
+     "text": "Rabbi Tarfon concedes about one who says to two people, \"I robbed one of you of a maneh, and I do not know which of you\": he gives a maneh to this one and a maneh to that one. The discussion continues past the foot of the amud.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l44",
+       "vilnaLine": 45,
+       "note": "Rabbi Tarfon concedes"
+      },
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l44",
+       "vilnaLine": 46,
+       "note": "A maneh to this one and to that one"
+      }
+     ]
+    }
+   ],
+   "conceptRefs": [],
+   "requiresUnderstanding": [
+    "bavakamma-103b-s02",
+    "bavakamma-103b-s03"
+   ],
+   "prerequisiteKnowledge": [
+    "A maneh is a sum of money."
+   ],
+   "misconceptions": [
+    {
+     "misconception": "Rabbi Tarfon always lets a robber who is in doubt leave the item and go.",
+     "correction": "Here the Gemara says that he concedes where the robber swore, and a baraita says that he concedes about one who says to two people \"I robbed one of you\"."
+    }
+   ],
+   "relatedSugyot": [
+    {
+     "daf": "103b",
+     "sugyaId": "bavakamma-103b-s02",
+     "reason": "It asks whose view the Mishnah is and gives a first answer."
+    },
+    {
+     "daf": "103b",
+     "sugyaId": "bavakamma-103b-s03",
+     "reason": "It raises the objections that come before this answer."
+    }
+   ],
+   "visualizableElements": [
+    {
+     "type": "scene",
+     "item": "A robber telling two people \"I robbed one of you\" and giving a maneh to each"
+    },
+    {
+     "type": "contrast",
+     "item": "Rabbi Tarfon, whose reason is a verse about one who swore, beside Rabbi Akiva, who imposes a penalty without an oath"
+    }
+   ],
+   "quizSeeds": [
+    {
+     "question": "In the answer given here, why does Rabbi Akiva require payment even though the robber did not swear?",
+     "answer": "Because he imposes a penalty.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l42",
+       "vilnaLine": 44,
+       "note": "He imposes a penalty"
+      }
+     ]
+    },
+    {
+     "question": "In the baraita, what must a robber do, according to Rabbi Tarfon, if he says to two people \"I robbed one of you of a maneh, and I do not know which of you\"?",
+     "answer": "He gives a maneh to this one and a maneh to that one.",
+     "sourceRefs": [
+      {
+       "sourceType": "gemara",
+       "lineId": "bavakamma-103b-l44",
+       "vilnaLine": 46,
+       "note": "A maneh to this one and to that one"
+      }
+     ]
+    }
+   ],
+   "finalRuling": "",
+   "difficulty": "advanced",
+   "alternateAngles": [],
+   "topicTags": [
+    "rabbi-tarfon",
+    "rabbi-akiva",
+    "penalty",
+    "admission",
+    "false-oath",
+    "robbed-one-of-two"
+   ],
+   "review": {
+    "content": "ai_generated",
+    "sourceRefs": "ai_generated"
+   }
+  }
+ ],
+ "rashiTranslations": [
+  {
+   "vilnaLine": 1,
+   "en": "\"He pays a fifth on the fifth\" - a fifth of the fifth, for the first fifth",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l01"
+   ]
+  },
+  {
+   "vilnaLine": 2,
+   "en": "becomes principal. \"Until it is reduced\", etc. - for if he went on and gave him the first fifth",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l01"
+   ]
+  },
+  {
+   "vilnaLine": 3,
+   "en": "and swore about the second and admitted, he pays its fifth and the fifth of the second fifth, and so",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l01"
+   ]
+  },
+  {
+   "vilnaLine": 4,
+   "en": "on always, until the principal of the fifth is reduced, so that he is not denying him a peruta's worth.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l01"
+   ]
+  },
+  {
+   "vilnaLine": 5,
+   "en": "\"Or he wronged his fellow\" - the wages of a hired worker.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l02"
+   ]
+  },
+  {
+   "vilnaLine": 6,
+   "en": "\"Tesumet yad\" - a loan. Gemara: \"He did not swear\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l02",
+    "bavakamma-103b-l06"
+   ]
+  },
+  {
+   "vilnaLine": 7,
+   "en": "he does not need to bring it after him until it reaches",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l06"
+   ]
+  },
+  {
+   "vilnaLine": 8,
+   "en": "his hand. \"Until he pays each one\" - for returning it",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l06"
+   ]
+  },
+  {
+   "vilnaLine": 9,
+   "en": "to his hand is what we require, and it is not enough to place it before him",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l06"
+   ]
+  },
+  {
+   "vilnaLine": 10,
+   "en": "and say, \"Whoever it belongs to, let him take it\". \"He places",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l06"
+   ]
+  },
+  {
+   "vilnaLine": 11,
+   "en": "the stolen item\" - and he does not need to get it to his hand,",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l06"
+   ]
+  },
+  {
+   "vilnaLine": 12,
+   "en": "and it is enough to place it before him, for the owner is",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l06"
+   ]
+  },
+  {
+   "vilnaLine": 13,
+   "en": "there. \"Actually it is Rabbi Akiva\" - in accordance with Rabbi Akiva",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l06",
+    "bavakamma-103b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 14,
+   "en": "we seek from the start to establish it, because",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 15,
+   "en": "all the unnamed tannas follow Rabbi Akiva",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 16,
+   "en": "when they teach without a name, as it says in [the chapter] \"These are the ones who are strangled\"",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l15"
+   ]
+  },
+  {
+   "vilnaLine": 17,
+   "en": "(Sanhedrin 86a). \"The Sages made an ordinance\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l15",
+    "bavakamma-103b-l19"
+   ]
+  },
+  {
+   "vilnaLine": 18,
+   "en": "the ordinance for those who repent; and here, where he is in doubt,",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l19"
+   ]
+  },
+  {
+   "vilnaLine": 19,
+   "en": "placing it should be enough for them, as it is taught that they made",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l19"
+   ]
+  },
+  {
+   "vilnaLine": 20,
+   "en": "ordinances about one who robbed and swore and admitted, and",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l19"
+   ]
+  },
+  {
+   "vilnaLine": 21,
+   "en": "the robbed person is not here; for even though it is written \"to him to whom it",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l19"
+   ]
+  },
+  {
+   "vilnaLine": 22,
+   "en": "belongs\", the Sages instituted that he give it to an agent of the",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l19"
+   ]
+  },
+  {
+   "vilnaLine": 23,
+   "en": "court, and it will be in their hands until the robbed person comes",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l19"
+   ]
+  },
+  {
+   "vilnaLine": 24,
+   "en": "and takes it. \"For he is returning the money to its owner\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l19",
+    "bavakamma-103b-l24"
+   ]
+  },
+  {
+   "vilnaLine": 25,
+   "en": "after some time the court will return it. \"They did not",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l24",
+    "bavakamma-103b-l28"
+   ]
+  },
+  {
+   "vilnaLine": 26,
+   "en": "dispute about one who bought\" - for since there is no prohibition,",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l28"
+   ]
+  },
+  {
+   "vilnaLine": 27,
+   "en": "this is enough for him, for \"to him to whom it belongs\"",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l28"
+   ]
+  },
+  {
+   "vilnaLine": 28,
+   "en": "is written only in a place where he sinned, for he needs atonement.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l28"
+   ]
+  },
+  {
+   "vilnaLine": 29,
+   "en": "\"What is it to me if he bought\", etc. - he did swear falsely,",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l34"
+   ]
+  },
+  {
+   "vilnaLine": 30,
+   "en": "and about a false oath it is written \"to him to whom it belongs\",",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l34"
+   ]
+  },
+  {
+   "vilnaLine": 31,
+   "en": "both about robbery and about tesumet yad, which in a permitted way",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l34"
+   ]
+  },
+  {
+   "vilnaLine": 32,
+   "en": "came into his hand. The tanna of \"a certain pious man\" disagrees",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l34",
+    "bavakamma-103b-l35"
+   ]
+  },
+  {
+   "vilnaLine": 33,
+   "en": "with Rabbi Shimon ben Elazar. \"It is Rabbi Tarfon\" -",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l35",
+    "bavakamma-103b-l42"
+   ]
+  },
+  {
+   "vilnaLine": 34,
+   "en": "our Mishnah, which teaches \"swore\"; for if it were Rabbi Akiva,",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l42"
+   ]
+  },
+  {
+   "vilnaLine": 35,
+   "en": "it would be so even if he did not swear. \"And Rabbi Tarfon, after all\",",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l42",
+    "bavakamma-103b-l44"
+   ]
+  },
+  {
+   "vilnaLine": 36,
+   "en": "etc. - he is asking about our Mishnah, which says: if he swore, yes;",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l44"
+   ]
+  },
+  {
+   "vilnaLine": 37,
+   "en": "if he did not swear, no; and we established it as Rabbi Tarfon's view.",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l44"
+   ]
+  },
+  {
+   "vilnaLine": 38,
+   "en": "\"It cannot be that he did not admit\" - for the atonement and the return",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l44"
+   ]
+  },
+  {
+   "vilnaLine": 39,
+   "en": "in the verse are written about one who admitted, as it is written about robbing a convert,",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l44"
+   ]
+  },
+  {
+   "vilnaLine": 40,
+   "en": "\"and they shall confess their sin\", etc. (Numbers 5).",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l44"
+   ]
+  },
+  {
+   "vilnaLine": 41,
+   "en": "That already",
+   "linkedGemaraLineIds": [
+    "bavakamma-103b-l47"
+   ]
+  }
+ ]
+}

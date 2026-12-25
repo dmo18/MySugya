@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-99b-c1",
+ "daf": "99b",
+ "pageReading": "Lines 1-7: Rava: all agree that a wage accrues from beginning to end, that a loan does not betroth and that a craftsman does not acquire the gain in the vessel. The case is an added jewel: Rabbi Meir says her mind is on the peruta, the Rabbis on the loan. Lines 7-14: baraita. First opinion: past work not betrothed, future work betrothed. Rabbi Natan: neither. Rabbi Yehuda HaNasi: neither, but an added jewel betroths. Lines 15-17: the first two differ on wages, the last two on a loan with a peruta. Lines 17-22: Shmuel: an expert butcher who spoiled the animal pays; \"negligent\" adds liability when unpaid. Lines 23-24: Rav Chama bar Gurya objects from a source exempting an unpaid expert; Shmuel rebuffs him. Lines 25-28: another Sage repeats it; Shmuel says he follows Rabbi Meir, not the Rabbis. Lines 28-35: the Gemara seeks which Rabbi Meir: tied ox (rejected, verses), dyer (rejected, done by hand), jug and camel (whether one who stumbles is negligent). Lines 35-40: Rabbah bar bar Chana reports Rabbi Yochanan making an expert liable, and the Maon case with an offer to exempt; the Gemara: one unpaid, one paid, supported by Rabbi Zeira. Lines 40-42: objection from miller, baker and butcher, \"like one who takes pay\"; reworded \"because he takes pay\". Lines 42-49: Rav forbids a slanted cut and exempts the butcher; Rav Kahana and Rav Asi say he did two things; two bad things rejected from the baraita on a judge who tells; two good things, no doubtful prohibition and no doubtful robbery. Lines 49-52: two baraitot on a money changer; Rav Pappa: the exempt expert is like Dankhu and Issur, who erred over a new die. Lines 52-54: Rabbi Chiyya and the woman's dinar. Lines 54-55: he too had no need to learn, but acted beyond the letter of the law; Rav Yosef's teaching is cut off. Line 56: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Everyone disagrees that a wage is owed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "דכ\"ע ישנה לשכירות"
+   },
+   "problem": "Rava says that everyone agrees on these three points. The step says the opposite and contradicts the rest of the topic.",
+   "fix": "Everyone agrees that a wage is owed from the beginning to the end"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[5].label",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].argumentFlow[6].label",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[9].text",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chama bar Gurya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     28
+    ],
+    "quote": "רבי מאיר"
+   },
+   "problem": "The view Shmuel follows, and the view in the cases of the ox, the dyer and the jug, is that of Rabbi Meir. Rav Chama bar Gurya is only the one who raises the objection.",
+   "fix": "Rabbi Meir in every one of these places"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "איתיביה רב חמא בר גוריא לשמואל"
+   },
+   "problem": "The objection from the source about the expert butcher is raised by Rav Chama bar Gurya, and Shmuel's sharp reply is said to him. The text names Rabbi Meir, who is the authority Shmuel relies on.",
+   "fix": "Rav Chama bar Gurya in every one of these places"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that he meant to depart from what he was told",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "שנתכוון לשנות"
+   },
+   "problem": "The Gemara says only that he burned it with his hands. That he meant to depart from the instruction is Rashi's explanation.",
+   "fix": "Rashi explains that he meant to depart from what he was told"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אימא מפני שהוא נושא שכר"
+   },
+   "problem": "Nothing in these lines speaks of a rule about doubt. The unit ends with the rewording of the source about pay.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separates the three reports by whether",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ומי אמר רבי יוחנן הכי והאמר רבה בר בר חנה"
+   },
+   "problem": "There are two reports of Rabbi Yochanan, the ruling and the case in Maon. The text counts three (coreMove \"three reports\", quiz \"three rulings\").",
+   "fix": "two reports; two rulings"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לא קשיא כאן בחנם כאן בשכר"
+   },
+   "problem": "The page gives a reconciliation of two reports and never states that the halakha follows it. This presents the write-up's own derivation as a ruling.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Zeira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לא קשיא כאן בחנם כאן בשכר כי הא דאמר רבי זירא"
+   },
+   "problem": "The distinction is the Gemara's own anonymous answer. Rabbi Zeira is only cited afterwards in support.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "though he does not take pay. We see that it is negligence",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ופרוטה הוה ליה מלוה: וכל שכן"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 38.",
+   "fix": "peruta becomes a loan. \"And all the more so"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "peruta becomes a loan. \"And all the more so",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "על פי שאין נושא אלמא פשיעה היא"
+   },
+   "problem": "The English does not translate this line. It belongs to Rashi line 11.",
+   "fix": "though he does not take pay. We see that it is negligence"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "who should have slaughtered it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "דלא היה לו לשוחטה"
+   },
+   "problem": "Rashi says that the ordinary person should not have slaughtered it, since he is not expert. The \"not\" is missing.",
+   "fix": "who should not have slaughtered it"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "the butcher is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "הוי טבח פטור"
+   },
+   "problem": "Rashi says that if the animal is kosher the butcher is exempt. The English says the opposite.",
+   "fix": "the butcher is exempt"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-099b-l32].en"
+   ],
+   "severity": "S2",
+   "rule": "P19, wrong layer",
+   "quote": "in a <i>baraita</i>: If one’s <b>jug broke</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-099b-l32",
+    "quote": "דִּתְנַן: נִשְׁבְּרָה כַּדּוֹ"
+   },
+   "problem": "The Hebrew introduces the quotation with the Mishnah formula, and the gloss calls it a baraita. The page alone cannot decide which is right, so under P19 the line needs the outside check.",
+   "fix": "as we learned in a mishna, unless the outside check of this line confirms that it is a baraita",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 634,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Tosefta and Talmud cross references in the shown English (Tosefta Kiddushin 3:4, Tosefta 10:9 and 10:10, 45b, 100b), because only the packet was open",
+  "Whether the jug and camel passage (line 33) is a mishna or a baraita, which the page alone cannot decide"
+ ]
+}

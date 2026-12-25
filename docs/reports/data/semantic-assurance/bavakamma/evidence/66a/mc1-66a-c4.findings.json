@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-66a-c4",
+ "daf": "66a",
+ "pageReading": "L1-4: continuing from 65b, Beit Shammai read 'them' as excluding offspring; Beit Hillel learn both not changed forms and not offspring; 'also' stays difficult for Beit Hillel. L4-8: the dispute (Rashi: R. Ila and R. Chanina) is only whether change acquires; for payment all agree it is as at the start, per the baraita 'like what he stole'. L8-11: is this a refutation of Rav (principal as when stolen, double and fourfold or fivefold as at court)? L11-12: Rava: lambs as at the start, money as now. L12-18: Rabbah: change acquires, from the verse 'that he robbed', from the mishnah of wood and wool, or from dyed first shearing. L18-28: ye'ush acquires per the Sages but Rabbah does not know if by Torah or rabbinic law; like a lost item, or different since it came through a prohibition, then rabbinic for the penitent. L28-29: Rav Yosef: not even rabbinically. L29-31: Rav Yosef objects from robbed chametz over Pesach; cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for Beit Shammai (continued from 65b)",
+   "problem": "The answer 'lambs as at the start, money as now' is said by Rava, not by the Gemara on behalf of Beit Shammai.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "אמר רבא טלאים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "טלאים כדמעיקרא דמים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the dyed wool in this topic is the first shearing",
+   "problem": "The Gemara lines do not mention the first shearing or a priest; Rashi supplies this.",
+   "fix": "Rashi explains that the dyed wool in this topic is the first shearing, which is for a priest.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "לראשית הגז לכהן"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "a lost item came to the finder's hand in a forbidden way",
+   "problem": "The Hebrew says the lost item came to the finder in a permitted way; 'forbidden' reverses the distinction.",
+   "fix": "a lost item came to the finder's hand in a permitted way",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "בהתירא אתיא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "makes the three cases different",
+   "problem": "Only two cases are compared, the lost item and the robbed item.",
+   "fix": "makes the two cases different",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "לא דמיא לאבידה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "problem": "The page states no rule about treating doubts stringently and does not present this as its source.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "מיהו לא ידעינן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "problem": "The question is left open and Rav Yosef disagrees; no halacha is stated, and the field holds an undecided question as a ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אי דאורייתא אי דרבנן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed negation",
+   "quote": "and when he gives back, he does need",
+   "problem": "The Hebrew says he does not need to return the things themselves.",
+   "fix": "he certainly acquired them, and when he gives back, he does not need",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "מהדר לא בעי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "\"Until he dyed it, obligated\"",
+   "problem": "The word is exempt, not obligated.",
+   "fix": "\"Until he dyed it, exempt\" - from the first shearing,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "עד שצבעו פטור"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "before this one found it, he has acquired it, as was taught",
+   "problem": "This English belongs to another line (entry 28), not to this Hebrew.",
+   "fix": "that the owner gave up hope; the Sages said that he should acquire it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "שנתייאשו הבעלים אמור רבנן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "that the owner gave up hope; the Sages said that he should acquire it,",
+   "problem": "This English belongs to entry 24; the line says that before this one found it he acquires it, as taught.",
+   "fix": "before this one found it, he has acquired it, as was taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "קודם שמצאה זה קנה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The Gemara says that the disagreement is only over whether a change in the item",
+   "problem": "Right after the sentence on Beit Hillel, 'the disagreement' reads as theirs; Rashi says it is Rabbi Il'a and Rabbi Chanina.",
+   "fix": "The Gemara says that Rabbi Il'a and Rabbi Chanina (so Rashi) disagree only over whether a change acquires.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "עד כאן לא פליגי"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 39,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Cross references in the shown English (93b, 96b, Chullin 135a) were not looked up beyond what the page shows",
+  "The gloss in segment l01 limiting the first clause to animals given as payment cannot be settled from this page"
+ ]
+}

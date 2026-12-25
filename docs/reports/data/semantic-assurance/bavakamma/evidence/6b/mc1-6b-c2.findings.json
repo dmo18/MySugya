@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-6b-c2",
+ "daf": "6b",
+ "pageReading": "Lines 1-2: the Gemara completes the 6a argument (ox will prove, pit will prove, it goes around). Lines 2-6: Ravina adds the Mishnah of a wall or tree that fell into the public domain: exempt; given time and fell within it, exempt; after it, liable. Lines 6-11: Gemara asks the circumstances: if ownerless it is pit for Rav and Shmuel; if not, pit for Shmuel. Lines 11-15: answer, ownerless but unlike pit, whose making is for damage; ox and pit together. Lines 15-18: Mishnah word chav, Rav Yehuda in the name of Rav: a Jerusalemite tanna. Lines 18-22: to pay damages; baraita on Exodus 22:4, R. Yishmael: best of the harmed; R. Akiva: injured collect from best land, and all the more so Temple. Lines 23-31: question on R. Yishmael; Rav Idi bar Avin: unknown which bed; Rava: burden of proof on claimant. Lines 31-35: Rav Acha bar Yaakov: harmed's best equals damager's poorest; R. Yishmael values by harmed, R. Akiva by damager. Lines 35-45: R. Yishmael's gezerah shavah of field, R. Akiva reads the payer, R. Yishmael: both verse and analogy apply; damager pays from his best where his poorest is less. Lines 46-53: what is R. Akiva's kal vachomer to Temple; not goring (ox of his fellow); rather a vow of a maneh; objection: no more than a creditor; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov says that we value by the land of the one who was harmed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "ישמעאל סבר בדניזק שיימינן"
+   },
+   "problem": "Rav Acha bar Yaakov and Rabbi Yishmael are exchanged through the whole topic. Rav Acha bar Yaakov states the case (lines 31-33); it is Rabbi Yishmael who values by the land of the one harmed.",
+   "fix": "Rav Acha bar Yaakov explains the case and moves the dispute to the payment land; Rabbi Yishmael values by the land of the one harmed, and the derivation, the answer and the Rashi point about the bed are Rabbi Yishmael's."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 Bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "ישמעאל סבר בדניזק שיימינן ורבי"
+   },
+   "problem": "The page states a dispute and gives no halachic ruling; the topic's own resolution says it is not decided here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ravina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "היכי דמי אי"
+   },
+   "problem": "The analysis of the case (what are the circumstances, if ownerless this is the pit) is the anonymous Gemara's question on Ravina's case, not Ravina speaking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Within it he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ונפלו בתוך הזמן"
+   },
+   "problem": "If the wall or tree fell within the time he is exempt, not obligated.",
+   "fix": "Within it he is exempt, and after it he is liable."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "A baraita then explains the Mishnah \"the best of his field",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מיטב שדהו ומיטב כרמו ישלם"
+   },
+   "problem": "The words the baraita explains are a verse (Exodus 22:4), not a Mishnah.",
+   "fix": "A baraita then explains the verse \"the best of his field and the best of his vineyard he shall pay\"."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three Tannaim read it differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ישמעאל ר' עקיבא אומר"
+   },
+   "problem": "Only two Tannaim, Rabbi Yishmael and Rabbi Akiva, dispute the verse.",
+   "fix": "The two Tannaim read it differently."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "המוציא מחבירו עליו הראיה"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of a ruling of the Rambam.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "if it did damage he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ואם הזיק חייב"
+   },
+   "problem": "The Hebrew says he is liable.",
+   "fix": "permission for this, and if it did damage he is liable."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from his fellow, and the proof is on him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ערוגה שמינה. ודאי דין הוא דלשלם"
+   },
+   "problem": "This English belongs to line 28; line 20 speaks of a rich bed for which he certainly should pay.",
+   "fix": "a rich bed\", it is certainly right that he should pay for"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it is certainly right that he should pay for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מחבירו ועליו הראיה"
+   },
+   "problem": "This English belongs to line 20; line 28 says 'from his fellow, and the proof is on him' and gives the reading.",
+   "fix": "from his fellow, and the proof is on him: This is the reading: \"Rather,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Now, because we do know, he pays",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "משום דלא ידעינן משלם"
+   },
+   "problem": "The Hebrew says because we do not know.",
+   "fix": "it was: \"Now, because we do not know, he pays"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 28
+ },
+ "notChecked": [
+  "Scripture verses checked from memory only, no outside text opened."
+ ]
+}

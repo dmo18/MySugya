@@ -1,0 +1,239 @@
+{
+ "reviewId": "mc1-22a-c2",
+ "daf": "22a",
+ "pageReading": "Lines 1-5: continuing 'vehatanya' from 21b, a baraita exempts a dog and a goat that jumped either way; Rav Pappa says they reversed their manner (dog leapt, goat clung); Gemara asks why exempt and answers exempt from full damage, liable for half. Line 5: lemma 'hakelev shenatal'. Lines 6-11: Rabbi Yochanan (fire is as his arrows) and Reish Lakish (as his property), with why each rejects the other. Lines 12-20: the dog and cake fits arrows; for property the fire is not the dog owner's; Reish Lakish: the dog threw it (cake full, coal place half, stack exempt); Rabbi Yochanan: it put it down (cake and coal place full, stack half). Lines 20-34: camel with flax and shopkeeper's lamp, Rabbi Yehuda exempts for a Chanukah lamp; fits arrows; Reish Lakish: the camel set the whole building alight; then why is the shopkeeper liable in the latter clause; it stood; then all the more so the shopkeeper exempt; Rav Huna bar Manoach in the name of Rav Ika: it stood to urinate. Line 35: catchword, left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "פטור מנזק שלם וחייבין בחצי נזק"
+   },
+   "problem": "The lines only explain what 'exempt' means in the baraita. No line states that the halacha follows this; the bottom line adds a ruling of its own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ר' יוחנן אמר אשו משום חציו וריש"
+   },
+   "problem": "This step is the reported amoraic dispute in which Rabbi Yochanan and Reish Lakish each state their view; it is not the Gemara speaking for Reish Lakish.",
+   "fix": "Rabbi Yochanan and Reish Lakish"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara tests the three views",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "אשו משום ממונו וריש לקיש"
+   },
+   "problem": "There are only two views, Rabbi Yochanan's and Reish Lakish's.",
+   "fix": "The Gemara tests the two views with the dog that took a cake."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ika, in the name of Rav Huna bar Manoach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "אמר רב הונא בר מנוח משמיה דרב איקא"
+   },
+   "problem": "The two sages are exchanged: Rav Huna bar Manoach speaks, in the name of Rav Ika. The text also contradicts the page summary.",
+   "fix": "Rav Huna bar Manoach, in the name of Rav Ika (and 'Rav Huna bar Manoach says' in the other fields)."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the owner of the camel is exempt in one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "בעל גמל חייב הניח חנווני"
+   },
+   "problem": "The two clauses are one where the camel's owner is liable and one where the shopkeeper is liable; the sentence says the camel's owner is exempt in one.",
+   "fix": "the owner of the camel is liable in one, and the shopkeeper is liable in the other."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "כ\"ש דחנווני פטור ובעל גמל חייב"
+   },
+   "problem": "Nothing on the page speaks of later practice; this is a hypothetical step in an objection that the Gemara goes on to answer.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this was beyond control.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "כגון שעמדה להטיל מימיה"
+   },
+   "problem": "The Gemara only says the camel stood to urinate. That this was beyond control is Rashi's explanation (entry 46).",
+   "fix": "Rashi explains that this was beyond control."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the verse made him exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "חייבו הכתוב"
+   },
+   "problem": "חייבו means the verse made him liable, not exempt.",
+   "fix": "\"Because of his arrows\" - the verse made him liable"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "\"This is from his force\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "האי לאו מכחו"
+   },
+   "problem": "The Hebrew says this is NOT from his force; the negative is dropped.",
+   "fix": "his property. \"This is not from his force\" - for the fire"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "to put it in the public domain, to publicize the miracle. \"Is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "כוליה פטור. דאשו משום ממונו"
+   },
+   "problem": "The English belongs to entry 35; this line says he is exempt for the whole stack, for his fire is because of his property (the two entries' English are exchanged).",
+   "fix": "he is exempt\" - for his fire is because of his property,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "he is exempt\" - for his fire is because of his property,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "להניחה ברה\"ר לפרסומי ניסא"
+   },
+   "problem": "The English belongs to entry 20; this line says to put it in the public domain, to publicize the miracle.",
+   "fix": "to put it in the public domain, to publicize the miracle. \"Is not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 13
+ },
+ "notChecked": [
+  "Which source the camel passage is (Mishnah 62b per the shown English) cannot be decided from this page",
+  "The next amud beyond the context lines"
+ ]
+}

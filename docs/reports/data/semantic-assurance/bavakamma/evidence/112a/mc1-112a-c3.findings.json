@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-112a-c3",
+ "daf": "112a",
+ "pageReading": "L1: end of Rami bar Chama's answer begun on 111b (before despair). L1-5: Rav Adda bar Ahava attaches Rami bar Chama's statement to the baraita of interest money left to children (not obligated to return); Rami bar Chama: an heir's domain is like a purchaser's. L6-10: Rava: not necessarily; the verse on interest warns the lender, not his son. L11-13: whoever teaches it on the baraita applies it all the more to the Mishnah; whoever teaches it on the Mishnah holds that on the baraita Rami bar Chama follows Rava. L13-17: baraita: fed children exempt; left before them adults liable, minors exempt; adults who say we do not know are exempt. L17-21: challenge; Rava: they say we know and nothing is owed. L21-26: second baraita: left and they ate, adults and minors liable; challenge about minors; Rav Pappa: not yet eaten. L26-30: Rava on a borrowed cow: use it for the loan term, not liable for accidents if it died, pay cheap meat price if they ate it thinking it their father's, liable if he left guaranteed property. L30-32: two versions (first clause or latter), relation to Rav Pappa. L32-34: Rav Pappa: stolen cow slaughtered on Shabbat liable, borrowed exempt. L34-37: baraita on asher gazal: returns as he robbed; fed exempt, left before them all liable; Sumakhos: minors exempt. L37-40: Rabbi Yirmeya's brother-in-law shuts the door; Rabbi Avin: he claims his own; Rabbi Yirmeya offers witnesses; Rabbi Avin's question is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "they are not exempt to return it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אין חייבין להחזיר"
+   },
+   "problem": "The baraita says the heirs are not obligated to return the interest; 'not exempt' states the opposite (and is garbled).",
+   "fix": "they are not obligated to return it"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר רבא הכי"
+   },
+   "problem": "Rava and Rav Pappa are exchanged throughout the topic: Rava explains the first baraita ('we know', line 18) and Rav Pappa the second ('they have not yet eaten it', line 24, א\"ר פפא הכי). The shown English has it correctly.",
+   "fix": "Rava explains the first baraita (we know the calculations); Rav Pappa explains the second (they have not yet eaten it)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "דא\"ר פפא היתה פרה גנובה לו"
+   },
+   "problem": "The ruling about a stolen cow slaughtered on Shabbat is Rav Pappa's statement, not the Gemara's own.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three thirds of the price",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "שני שלישי דמים"
+   },
+   "problem": "Rashi says the cheap price of meat is two thirds of the price; three thirds would be the full price.",
+   "fix": "two thirds of the price"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "איכא דמתני לה ארישא ואיכא דמתני לה אסיפא"
+   },
+   "problem": "The Gemara gives only two placements of Rava's line about guaranteed property: the first clause or the latter clause.",
+   "fix": "in two ways"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "איכא דמתני לה ארישא ואיכא דמתני לה אסיפא"
+   },
+   "problem": "There are two versions, not three.",
+   "fix": "two versions"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah explains the words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ת\"ר והשיב את הגזילה"
+   },
+   "problem": "The explanation 'he returns it like what he robbed' is in a baraita (תנו רבנן), not the Mishnah.",
+   "fix": "The baraita explains the words"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מאן דמתני לה אמתניתין אבל אברייתא"
+   },
+   "problem": "The amud states no halachic ruling and leaves both explanations standing; the topic's own resolution says the Gemara does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added content beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "וכי מקבלין עדים"
+   },
+   "problem": "Nothing on the page states or derives a rule that doubt is treated stringently; the sentence is cut off at a question about witnesses.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who exempts minors, below. \"And we do not know",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "להא דרמי בר חמא אברייתא"
+   },
+   "problem": "The English does not translate this line at all; it belongs to Rashi line 21.",
+   "fix": "it\" - this statement of Rami bar Chama - \"about the baraita, all the more about the Mishnah\", for there is no"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "this statement of Rami bar Chama",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "דפטר קטנים לקמן"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 3.",
+   "fix": "who exempts minors, below. \"And we do not know"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "and minors are obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "קטנים פטורים"
+   },
+   "problem": "Rashi says minors are exempt; the English says the opposite.",
+   "fix": "and minors are exempt"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "they would have eaten meat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "לא הוו אכלי בשרא"
+   },
+   "problem": "Rashi says that had they known they would have to pay, they would not have eaten meat; the 'not' is missing.",
+   "fix": "they would not have eaten meat."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Tosefta reference in the shown English of segment l13.",
+  "Rashi's cross references to Bava Batra 146b and Ketubot 34b beyond what the printed lines say.",
+  "Segment layout and line breaks against a scan of the page."
+ ]
+}

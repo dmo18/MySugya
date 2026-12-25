@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-9a-c4",
+ "daf": "9a",
+ "pageReading": "Line 1-2: end of Abaye's case from 8b (sale without guarantee, claimants appear): before possession buyer can retract, after it cannot. 3: reason, he accepted a tied sack. 4: possession from treading the boundaries. 4-5: only without guarantee; 5-7: some say even with guarantee, seller says show me the seizure document and I pay. 7-8: Rav Huna: money or best land. 8-9: Rav Nachman objects from baraita (yashiv, even bran). 9-12: answered: he has neither; obvious, no, he need not sell. 12-14: Rav Asi: money is like land; for what? best land would be Rav Huna. 14-17: two brothers, land and money, creditor takes land. 17-21: obvious, or the opposite. 21-23: brothers, creditor takes one share, but Rav Asi already said it. 24-27: dispute Rav (division void), Shmuel (waived), Rav Asi (quarter land, quarter money). 27-33: reasons: heirs, buyers without guarantee, doubt. 33-35: rather for best land; say: and so said Rav Asi. 35-36: R. Zeira in name of Rav Huna: for a mitzvah up to a third; 36-37: third of what? Cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman says that one pays with either money or the best land. Rav Huna objects from a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "רב הונא אמר או כסף"
+   },
+   "problem": "Rav Huna and Rav Nachman are exchanged through the whole topic. Rav Huna states money or the best (line 7), Rav Nachman objects to Rav Huna from the baraita (line 8, איתיביה רב נחמן לרב הונא), and the answer is given for Rav Huna.",
+   "fix": "Rav Huna says money or the best; Rav Nachman objects from the baraita; the answer is for Rav Huna. Correct every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "in the end rejects that Rav Asi said the same thing as Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אימא וכן אמר רב אסי"
+   },
+   "problem": "The Gemara ends by accepting that Rav Asi said the same as Rav Huna: say 'And so said Rav Asi'.",
+   "fix": "The Gemara tests each case, and in the end accepts that Rav Asi said the same thing as Rav Huna."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later ruling)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     33
+    ],
+    "quote": "נוטל רביע בקרקע ורביע במעות"
+   },
+   "problem": "Nothing on the amud or its Rashi says how the Rambam rules.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "רב אמר בטלה מחלוקת"
+   },
+   "problem": "No line of the topic states a halacha in the brothers' dispute; the three views are left undecided, and the filled bottom line claims a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the picture: a sack tied up and full of wind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "שק קשורה מלא רוח"
+   },
+   "problem": "The Gemara says only חייתא דקטרי (a tied sack). 'Full of wind' is Rashi's explanation.",
+   "fix": "The Gemara speaks of a tied sack, and Rashi adds that it is full of wind."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer / P15 contradiction on screen",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "זירא אמר רב הונא"
+   },
+   "problem": "The words 'for a mitzvah, up to a third' are Rav Huna's, reported by Rabbi Zeira, not the anonymous Gemara's; the topic's own summary says so.",
+   "fix": "Rav Huna (reported by Rabbi Zeira)"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "And that it did speak of Rav",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "והא דלא איירי רב"
+   },
+   "problem": "Rashi says it did NOT speak of Rav Huna until now (דלא איירי); the English says it did.",
+   "fix": "or the best of his fields. And that it did not speak of Rav"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "should not be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לא ליחייב דאמר ליה"
+   },
+   "problem": "לא ליחייב means he should not be liable (not obligated to pay), the opposite of 'should not be exempt'.",
+   "fix": "should not be liable, for he says to the one who has the land,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "of what he lost, but he can settle with him with money. Therefore he returns a quarter in land,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "עם אחיו והיינו דקאמר הרי הן"
+   },
+   "problem": "This English belongs to line 53; line 24 says 'with his brother, and this is why he said they are like'. It adds a ruling that is not on this line.",
+   "fix": "with his brother. And this is why he said that they are"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English for the line",
+   "quote": "with his brother. And this is why he said that it is like",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "מה שאיבד אבל במעות יכול לסלקו"
+   },
+   "problem": "This English belongs to line 24; line 53 says 'of what he lost, but with money he can settle with him; therefore he returns a quarter in land'.",
+   "fix": "of what he lost, but he can settle with him with money. Therefore he returns a quarter in land,"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose illustration (number)",
+   "quote": "A pile of coins divided into four parts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "מאי שליש"
+   },
+   "problem": "The topic is about a third; a pile divided into four parts illustrates a different fraction.",
+   "fix": "A pile of coins divided into three parts",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "for they asked",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דבעו לעיל"
+   },
+   "problem": "דבעו here means 'which they asked above' (the matter in question), not a reason ('for').",
+   "fix": "the matter of Rabbi Yishmael and Rabbi Akiva, which they asked",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Rambam's actual ruling (not on the page)",
+  "The quoted Yevamot 50b passage in Rashi against its source"
+ ]
+}

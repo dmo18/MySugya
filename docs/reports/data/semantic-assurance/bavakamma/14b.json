@@ -1,0 +1,174 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "14b",
+ "candidateFingerprint": "fcb9c8a847fa660832b6ea3065b93c48929028a17bd9e235690fec7006d70df2",
+ "layerFingerprints": {
+  "writeup": "b0e61b71ab786d33af0719b94fe3985fa6cf9b7c410e5561803f3640b232aef3",
+  "rashiEn": "ccbe236390fabe98c318e16cfe2fc522954a258d09da50087604afda12ddbc2c",
+  "rashiLink": "1da39fac6e9f1ce5920a66ace9aa8fe1b706816aaafa34decdf9eb0f10a13ab5",
+  "segmentEn": "0933d602a1e83943e368243a3b15e72010975826ca18997d1d3e2d976cfcd566",
+  "layout": "f67dc621d55df686aa371c955ef6eaa3ae9d9a4c9f136265b132be63cb8744b7",
+  "rashiHe": "c4816ad5fca04f0da21c8541627815309ee75ae451361882c365271083ff8348"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-14b-c1",
+   "contextId": "a30fd0eb8c7c68a06",
+   "role": "discovery",
+   "candidateFingerprint": "d80e04f0d12043aafd0e80f2e73754a5c79b32aa75186df4294abb394216960e",
+   "reviewerModel": "opus",
+   "agentId": "a30fd0eb8c7c68a06",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "360f0a8c87c9738236f891872290be2eee7495a3cf7603ad3ba94984f7333e96",
+    "handback": "ed43d58b90983c1d4a8b8b65f83d49394af69217205bcdfc7a95d26288bbf4a0",
+    "key": "e29f155c55dd221dd0fcf644c0d0bdcea80bbdb97b57c8a190ae1b28bcb550ba"
+   }
+  },
+  {
+   "reviewId": "mc1-14b-c2",
+   "contextId": "a841b1d93051b52e3",
+   "role": "discovery",
+   "candidateFingerprint": "d80e04f0d12043aafd0e80f2e73754a5c79b32aa75186df4294abb394216960e",
+   "reviewerModel": "sonnet",
+   "agentId": "a841b1d93051b52e3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "6e349ce8042d9acdf3d1e3ad80134bbbf326f1ec134c768b4b06d0ae122c2dae",
+    "handback": "6155dbd791ee8c94a1b329a960125ff9bd833513bbf392ba3cc911fafdd8b4ff",
+    "key": "6d9800c8c0d5891643a1e82f05feb18aa680b15429f53853a03b72939a3f6a10"
+   }
+  },
+  {
+   "reviewId": "mc1-14b-l1",
+   "contextId": "a1488b0ebf2f3ae08",
+   "role": "ledger",
+   "candidateFingerprint": "d80e04f0d12043aafd0e80f2e73754a5c79b32aa75186df4294abb394216960e",
+   "reviewerModel": "sonnet",
+   "agentId": "a1488b0ebf2f3ae08",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "fa16ed3c9656bde18f25f89cf35df285dca6fc048098b745669fd14c7cf2ef8a",
+    "handback": "9cfd8e5138a5bbe4cd276c83d782f41ac45cbd0ee38d5bac4327bbe0c9ed4405"
+   },
+   "ledgerEntries": 330,
+   "ledgerClaims": 471
+  },
+  {
+   "reviewId": "mc1-14b-c3",
+   "contextId": "a09e17a7ac121bda1",
+   "role": "confirmation",
+   "candidateFingerprint": "fcb9c8a847fa660832b6ea3065b93c48929028a17bd9e235690fec7006d70df2",
+   "reviewerModel": "opus",
+   "agentId": "a09e17a7ac121bda1",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "3665571379dcb622b549950560c723f94a5ca912ff60c30d593e7763dae10bde",
+    "handback": "299ac5c53eb032f821e7b0f984bdb07dc9c571e59764d580013941fd9194b393",
+    "key": "c093669b3ccea729c6a867b468b7f7b14e84e6e0ccaed3f41c19e3405bb752ab"
+   }
+  },
+  {
+   "reviewId": "mc1-14b-c4",
+   "contextId": "aa08d13bbbeef22b0",
+   "role": "confirmation",
+   "candidateFingerprint": "fcb9c8a847fa660832b6ea3065b93c48929028a17bd9e235690fec7006d70df2",
+   "reviewerModel": "sonnet",
+   "agentId": "aa08d13bbbeef22b0",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "010c624112f8f2c8d0e8a0a93e56f6ce617addaceb5df92e7cd0aa4fe57f4485",
+    "handback": "0d4a71ad2fb6e22f2bf0411baa5bd273e6b715bc3706383ae51bcf69f433cfc9",
+    "key": "f40d04530007dbd159b84a07779ab570b968063fc8f05006d0ace053f4793ef0"
+   }
+  },
+  {
+   "reviewId": "mc1-14b-l2",
+   "contextId": "a2df244e18225425f",
+   "role": "ledger",
+   "candidateFingerprint": "fcb9c8a847fa660832b6ea3065b93c48929028a17bd9e235690fec7006d70df2",
+   "reviewerModel": "sonnet",
+   "agentId": "a2df244e18225425f",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "fbfab996db20dfd9fa2c9033648ca58064e3533e47a1701d85e29d67e58568ca",
+    "handback": "a2997c647b9bc59eb83522ac4154e08b150ee4ce5fe50033cb3264bdfcb3f19c"
+   },
+   "ledgerEntries": 330,
+   "ledgerClaims": 576,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "10dd7caf74c6b7f8fe368e6b7af48988ba23c30ef8a8f4cbadcd0be2f969c6cd",
+ "independentRulingsSha256": "1df924f2bb45f6551cc421db28b8d454aec9e4b8c6650af3e76a8b87c7795d18",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerLayerFlags": [
+  "mc1-14b-c2 F13: segments[bavakamma-014b-l32].en: Rashi limits the exclusion to cases of fines; the gloss says a lay court is excluded from judging all types of damages. Corrected in a later version of the page."
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "Second version: Sefaria's English on l32 was corrected."
+ ]
+}
