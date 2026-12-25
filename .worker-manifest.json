@@ -1,75 +1,80 @@
 {
- "type": "docs-tooling",
- "module": "bavakamma",
- "targets": [],
- "workerRole": "bounded-implementation-worker",
- "paused": false,
- "lifecycle": "pr",
- "mechanicalTier": false,
- "independentReviewRequired": false,
- "reviewPolicy": "none",
- "escalationRole": "project-lead",
- "authorizations": [
-  "ownerApprovedKnownFindings"
- ],
- "maxBatch": null,
- "allowedFiles": [
-  "docs/*",
-  "scripts/*",
-  "shared/*",
-  "modules/*/module.json",
-  "modules/*/assets/images/*",
-  "modules/<module>/scripts/*.py",
-  "modules/<module>/scripts/allowlists/*",
-  "modules/<module>/MODULE.md",
-  ".github/workflows/*",
-  "githooks/*",
-  "package.json",
-  "package-lock.json",
-  "VERSION",
-  "README.md",
-  "CLAUDE.md",
-  "SOURCES.md",
-  "tests/*",
-  "playwright.config.js",
-  ".gitignore",
-  ".worker-manifest.json",
-  ".worker-queue.json",
-  "verification/*",
-  "app.jsx",
-  "tweaks-panel.jsx",
-  "index.html",
-  "styles.css",
-  "manifest.js",
-  "modules/<module>/scripts/*"
- ],
- "allowedJsonPaths": [],
- "forbiddenFiles": [
-  "modules/yoma/assets/learning/*",
-  "modules/yoma/assets/talmuddev/*",
-  "modules/yoma/assets/daftexts/*",
-  "modules/yoma/source_store.js"
- ],
- "allowlistPolicy": "restructure-with-env",
- "structurePolicy": "not-applicable",
- "requiredValidators": [
-  "validate:offline:yoma"
- ],
- "generationCommands": [],
- "buildTestCommands": [
-  "npm run build",
-  "npm run check:deploy-html",
-  "npm test",
-  "npm run test:browser"
- ],
- "escalationTriggers": [
-  "any existing gate would be weakened",
-  "workflow permission changes would be needed"
- ],
- "allowlistDrain": null,
- "scaffoldDebt": null,
- "repetitionDrain": null,
- "auditRecordIds": [],
- "migrationKinds": [],
- "purpose": "Bava Kamma: nine Rashi link rows the owner approved on 2026-12-25, for the last eight pages"
+  "type": "module-page-addition",
+  "module": "bavakamma",
+  "targets": [
+    "67b",
+    "68a",
+    "69a",
+    "78b",
+    "113a",
+    "117a",
+    "117b",
+    "119a"
+  ],
+  "workerRole": "bounded-implementation-worker",
+  "paused": false,
+  "lifecycle": "pr",
+  "mechanicalTier": false,
+  "independentReviewRequired": false,
+  "reviewPolicy": "none",
+  "escalationRole": "project-lead",
+  "authorizations": [],
+  "maxBatch": null,
+  "allowedFiles": [
+    "VERSION",
+    "package.json",
+    "package-lock.json",
+    "docs/rashi-audit-backlog.md",
+    ".worker-manifest.json",
+    "manifest.js",
+    "modules/<module>/assets/pages/<daf>.json",
+    "modules/<module>/assets/learning/<module>/<daf>.learning.json",
+    "modules/<module>/assets/en_corrections.json",
+    "modules/<module>/source_store.js",
+    "modules/<module>/learning_data.js",
+    "modules/<module>/coverage.json",
+    "modules/<module>/module.json",
+    "verification/<module>/daf_topics.json",
+    "verification/<module>/rashi_lemma_exceptions.json",
+    "docs/reports/data/<module>-semantic-certifications.json",
+    "docs/reports/data/semantic-assurance/<module>/*",
+    "docs/reports/sefaria-english-check-<module>-*.md",
+    "docs/reports/data/sefaria-english-check-<module>-*/*",
+    "docs/reports/data/daf-topic-lines-*/*"
+  ],
+  "allowedJsonPaths": [],
+  "forbiddenFiles": [
+    "modules/<module>/assets/talmuddev/*",
+    "modules/<module>/assets/daftexts/*",
+    "modules/<module>/assets/tosafot/*",
+    "verification/<module>/sefaria*/*",
+    "scripts/*",
+    ".github/workflows/*",
+    "githooks/*"
+  ],
+  "allowlistPolicy": "forbidden",
+  "structurePolicy": "not-applicable",
+  "requiredValidators": [
+    "validate:offline:<module>"
+  ],
+  "generationCommands": [
+    "npm run build:<module>"
+  ],
+  "buildTestCommands": [
+    "npm run build",
+    "npm run check:deploy-html",
+    "npm test",
+    "npm run test:browser"
+  ],
+  "escalationTriggers": [
+    "a stored letter of the printed text looks wrong",
+    "a page readers already have would need to change",
+    "a known finding would be listed that the owner has not approved"
+  ],
+  "allowlistDrain": null,
+  "scaffoldDebt": null,
+  "repetitionDrain": null,
+  "auditRecordIds": [],
+  "migrationKinds": [],
+  "purpose": "Bavakamma: add 67b, 68a, 69a, 78b, 113a, 117a, 117b, 119a"
 }

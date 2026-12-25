@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-117a-c3",
+ "daf": "117a",
+ "pageReading": "Lines 1-2: end of the law or fine exchange (Rav Yosef's question continued from 116b, Rav Huna bar Chiyya's answer). Lines 2-13: source that a fine is not learned from, two versions of a baraita (impure, libation, mixing; second from the father of Rabbi Avin), each proof rejected. Lines 13-17: Rabbi Avin (arrow) versus Rabbi Yirmeya (acquisition at lifting). Lines 17-28: Rav Huna bar Yehuda before Rava; forced informer exempt, liable if handed over; Rabbah; Rav Mari's wine judged by Rav Ashi, Rabbis' question, Rabbi Abbahu's objection, two sides of a river. Lines 28-31: disputed net, Abaye and Rava. Lines 31-38: Rav, Rav Kahana, the straw, the verse, Rav sends him to the Land of Israel. Lines 38-51: Reish Lakish, Rabbi Yochanan, seven rows and cushions, Rav Kahana dies, Rabbi Yochanan goes to the cave; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one who makes food pure",
+   "problem": "The baraita speaks of one who makes another's food impure (המטמא), not pure.",
+   "fix": "one who makes food impure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אומרים המטמא והמנסך"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The lines state no halachic ruling; this is an analytical deflection turned into a halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "מעיקרא סברי כרבי אבין ולבסוף סברי כרבי ירמיה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / names exchanged",
+   "quote": "Rav Mari",
+   "problem": "Rav Ashi and Rav Mari are exchanged through the topic: the wine is Rav Mari's (line 22), and Rav Ashi judges, exempts, answers the Rabbis and is challenged by Rabbi Abbahu.",
+   "fix": "Rav Mari son of Rav Pinchas owns the wine; Rav Ashi is the judge and respondent.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אתא לקמיה דרב אשי פטריניה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "terumah impure is a large loss",
+   "problem": "The English does not translate this Rashi line at all; it belongs to the line about terumah (entry 10).",
+   "fix": "\"If it is the law\" - that an informer should pay. \"We learn\" - from this act of Rav Nachman",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "הוא שמסור ישלם"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "that an informer should pay",
+   "problem": "The English does not translate this Rashi line; it belongs to entry 1.",
+   "fix": "terumah impure is a large loss, for it is no longer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "תרומה הפסד מרובה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "we do learn from it",
+   "problem": "Rashi says we do not learn from it.",
+   "fix": "because he was used to doing this, we do not learn from it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "לא גמרינן מיניה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed term",
+   "quote": "by hand he is exempt",
+   "problem": "Rashi says he is liable, not exempt.",
+   "fix": "he took and gave by hand he is liable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ביד חייב"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "number changed",
+   "quote": "Rav speaks about three things",
+   "problem": "The sentence names three things but lists only two (a Jew's property, then the Greeks).",
+   "fix": "Rav speaks about two things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "עד האידנא הוו פרסאי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "איכא יוונאי דקפדו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "words about the Mishnah",
+   "problem": "Rashi's remark that Rav Kahana did well is on Rav's exposition of the verse from Isaiah, not on a Mishnah.",
+   "fix": "Rashi explains Rav's words about the verse as telling him that he did well.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "בניך עולפו שכבו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana",
+   "problem": "Rav Kahana has died; it is Rabbi Yochanan who goes to the cave, narrated by the Gemara.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "על לגבי מערתא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "a verse about property that falls into the hands of non-Jews",
+   "problem": "The verse speaks of sons like an antelope in a net; the property is Rav's application of it.",
+   "fix": "Rav reads a verse and applies it to property that falls into the hands of non-Jews",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "בניך עולפו שכבו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Outside sources for Sefaria English glosses"
+ ]
+}

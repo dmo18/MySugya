@@ -1,0 +1,272 @@
+{
+ "reviewId": "mc1-117b-c6",
+ "daf": "117b",
+ "pageReading": "Lines 1-4: a snake is coiled at the cave; it stays shut for \"teacher to disciple\" and \"colleague to colleague\" and opens for \"disciple to teacher\"; Rabbi Yochanan prays and raises Rav Kahana. 4-8: \"had I known this was your way I would not have been hurt, come with us\"; Rav Kahana goes only if Rabbi Yochanan can pray that he not die again. 8-11: he wakes him, asks every doubt, all are resolved; \"I said it was yours, it is theirs\". 11-22: one showed Rabbi Abba's silk; Rabbi Abbahu, Rabbi Chanina bar Pappi and Rabbi Yitzchak Nappacha sit with Rabbi Ile'a beside them; they think to obligate him from the Mishnah of the judge who erred; Rabbi Ile'a quotes Rav, only when he took and gave by hand; sent to Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat, who judge indirect damage and hold him liable from the Mishnah of the robber's field, set as a case of showing. 22-27: silver cup, Rabbah exempts, Abaye objects, Rav Ashi: if wealthy they came for his own, if not for the silver. 28-32: captives' purse, Rava exempts, Abaye objects, no greater redemption than this. 32-36: donkey on the ferry, Rabbah exempts, Abaye objects, he was a pursuer from the start (Rashi: the donkey's owner). 36-42: Rabbah: pursuer exempt for all vessels; pursued exempt for the pursuer's, liable for others'; rescuer exempt, not by strict law. 42: Mishnah, river flooded it, \"here is yours before you\". 42-44: baraita, Rabbi Elazar requires another field, the Sages do not. 44-47: Rabbi Elazar by including and limiting, only documents excluded. 47-51: the Sages by general and detail, movable with value in itself; land, slaves, documents excluded. 51-54: baraita of the cow, same dispute; Rav Pappa begins, a field was stolen and there was ... cut off, with the catchword \"cow\".",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong names, P8",
+   "quote": "Rabbi Yitzchak bar Pappi and Rabbi Chanina Nappacha",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ור' חנינא בר פפי ור' יצחק נפחא"
+   },
+   "problem": "The two sages' names are exchanged. The Hebrew names Rabbi Chanina bar Pappi and Rabbi Yitzchak Nappacha.",
+   "fix": "Rabbi Chanina bar Pappi and Rabbi Yitzchak Nappacha"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אזל לגבייהו חייבי' ממתני'"
+   },
+   "problem": "The page reports only that two judges held this man liable. It never says that the halacha follows them.",
+   "fix": "Leave empty, or say only that Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat held the man liable."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אין לך פדיון שבויים גדול מזה"
+   },
+   "problem": "The case ends with Rava's answer. Nothing on the page speaks of accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1 or S2 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "אתא לקמיה דרבה פטריה"
+   },
+   "problem": "The exemption is the ruling of Rabbah, not of the Gemara. The parallel ruling steps on this page name the judge (Rava, Rabbah).",
+   "fix": "Rabbah",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that the donkey's owner is the pursuer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "בעל החמור רודף הוא להרוג נפשות"
+   },
+   "problem": "The Gemara says only that this one was a pursuer from the start. It is Rashi who identifies him as the owner of the donkey, one who would kill people, as the topic's own overview says.",
+   "fix": "Rashi explains that the donkey's owner is the pursuer, as one who would kill people."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rashi explains that the pursued person is forbidden to kill his pursuer.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "נרדף זה רשאי להרוג את רודפו"
+   },
+   "problem": "Rashi says the opposite: the pursued person is permitted to kill his pursuer, which is why he is exempt for the pursuer's vessels.",
+   "fix": "Rashi explains that the pursued person is permitted to kill his pursuer."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides read the same verses by three different methods",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     47
+    ],
+    "quote": "ורבנן דרשי כללי ופרטי"
+   },
+   "problem": "There are two sides, Rabbi Elazar and the Sages, and two methods: including and limiting, and general statement and detail. The next sentence itself speaks of one method and the other.",
+   "fix": "the two sides read the same verses by two different methods"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three ways of reading the verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "ר\"א דרש ריבויי ומיעוטי"
+   },
+   "problem": "The page gives only two ways of reading the verses, one for Rabbi Elazar and one for the Sages.",
+   "fix": "the two ways of reading the verses"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an item must pass three tests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "דבר המיטלטל וגופו ממון"
+   },
+   "problem": "The detail has two features, movable and having value in itself. The field itself lists only two.",
+   "fix": "an item must pass two tests"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning, P7",
+   "quote": "I would have gone into exile.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לאו אנא גלאי"
+   },
+   "problem": "The negative is dropped. Rav Kahana says that had he not married a priest's daughter he would NOT have gone into exile; the English says the opposite.",
+   "fix": "I would not have gone into exile."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "that payment and liability to death come together.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "תורה של בני א\"י היא"
+   },
+   "problem": "The English belongs to Rashi line 52. This line says that the Torah belonged to the people of the Land of Israel and then quotes the words \"It is theirs\".",
+   "fix": "it belonged to the people of the Land of Israel. \"It is theirs\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "it belonged to the people of the Land of Israel. \"It is theirs\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "תשלומין וחיוב מיתה באין כאחד"
+   },
+   "problem": "The English belongs to Rashi line 32. This line says that payment and liability to death come together.",
+   "fix": "that payment and liability to death come together."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite meaning, P7",
+   "quote": "he is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דאדבורא בעלמא חייב"
+   },
+   "problem": "Rashi explains the first thought of the judges: he is liable for mere speech. The English says exempt, the opposite, and contradicts the write-up.",
+   "fix": "he is liable."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 390,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Whether 'not by strict law' (lines 40 to 42) is Rabbah's own continuation, as the write-up has it, or a note of the Gemara, as the shown English has it: the Hebrew has no new speaker formula and does not decide.",
+  "Rashi's quotations from Pesachim 49a and the Jerusalem Talmud, and the shown reference to Bekhorot 28b, were not compared with those sources, since only the packet may be opened."
+ ]
+}

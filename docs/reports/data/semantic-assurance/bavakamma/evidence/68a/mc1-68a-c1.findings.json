@@ -1,0 +1,297 @@
+{
+ "reviewId": "mc1-68a-c1",
+ "daf": "68a",
+ "pageReading": "Lines 1 to 3: end of Rav Sheshet's question on Rav, begun on 67b: 'entrenched' fits only after ye'ush, and if ye'ush acquires, the thief slaughters and sells his own. Lines 3 to 5: answered as Rava said, he repeated the sin. Lines 5 to 10: second proof, a sale that cannot be undone like slaughter, so after ye'ush, and the same question. Lines 10 to 12: answered as Rav Nachman said, it excludes a transfer for thirty days. Lines 12 to 16: objection from a baraita with three clauses: theft (first kefel, second principal), theft and sale (first four or five, second kefel), theft and slaughter (first four or five, second principal). Lines 16 to 22: the Gemara argues that the middle clause must be after ye'ush, so the middle and the first clause show that ye'ush does not acquire, difficult for Rav. Lines 23 to 29: Rava: the last clause cannot stand as it is, since all agree a change by action acquires; all is before ye'ush and the rulings of the middle and last clauses are switched. Line 30: Rav Pappa: do not switch, the last clause is Beit Shammai. Line 31: then the first and middle clauses are difficult for Rav. Lines 31 to 35: Rav Zevid: all before ye'ush, the owner gave up hope when it was with the buyer and not with the thief; ye'ush alone also acquires for the thief, but only so do both thieves pay. Lines 35 to 39: one who sells before ye'ush: Rav Nachman liable (he sold), Rav Sheshet exempt (his action must have an effect, like slaughter). Lines 39 to 42: Rav Sheshet's proof from Rabbi Akiva, 'entrenched'; Rava: he repeated the sin. Lines 42 to 45: proof from 'cannot be undone'; Rav Nachman: it excludes thirty days. Lines 45 to 46: Rabbi Elazar too holds the liability is after ye'ush; his words are cut off, and line 46 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice added",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "הכא נמי פרט לשהקנה"
+   },
+   "problem": "The topic ends with the answer that the teaching excludes a transfer for thirty days. Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הכא נמי מפני ששנה בחטא"
+   },
+   "problem": "The lines only answer two proofs (\"here too, because he repeated the sin\"). They state no ruling, and the field presents an analytical answer as halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "first three clauses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "קשיא רישא ומציעתא לרב"
+   },
+   "problem": "The difficulty for Rav is from two clauses, the first and the middle. The baraita has only three clauses, and the last one is the one assigned to Beit Shammai. The error stands twice in this field.",
+   "fix": "\"the baraita's first two clauses then show ...\" and \"That leaves the first two clauses difficult for Rav\""
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three ways to read the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אי הכי קשיא רישא ומציעתא לרב"
+   },
+   "problem": "Only two readings remove the difficulty for Rav, Rava's and Rav Zevid's, and the sentence itself lists only two. Rav Pappa's reading leaves the first and middle clauses difficult for Rav.",
+   "fix": "\"The Gemara gives two ways to read the baraita so that it is not difficult for Rav\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three rulings are switched",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ואיפוך סיפא למציעתא ומציעתא לסיפא"
+   },
+   "problem": "Rava switches two rulings, that of the last clause and that of the middle clause. The first clause is not touched.",
+   "fix": "\"and the two rulings are switched\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Zevid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "קתני מיהא מציעתא"
+   },
+   "problem": "This is the unnamed Gemara building its difficulty for Rav from the middle clause. Rav Zevid speaks only from line 31, and he answers the difficulty.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "א\"ר עקיבא מפני מה"
+   },
+   "problem": "The baraita that Rav Sheshet cites (\"because he became entrenched in sin\") is said by Rabbi Akiva, not Rabbi Elazar. The background item of the first topic also names Rabbi Akiva.",
+   "fix": "Rabbi Akiva"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "ואף ר' אלעזר סבר"
+   },
+   "problem": "The one who too holds that the liability is after ye'ush, and whose words begin at the foot of the amud, is Rabbi Elazar. The page summary and this step's own source note say Rabbi Elazar.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that \"entrenched\" means that he put down roots",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "נשתרש. עשה שרשין משמע דאהנו מעשיו"
+   },
+   "problem": "The explanation that he put down roots, which implies that his action had an effect, is Rashi's. The Gemara only asks whether there is any \"entrenched\" before ye'ush.",
+   "fix": "\"Rashi explains that 'entrenched' means that he put down roots, which implies that his action had an effect.\""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Why does Rav Sheshet liable a thief who sells before ye'ush?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "רב ששת אמר פטור"
+   },
+   "problem": "Rav Sheshet exempts a thief who sells before ye'ush. The answer given (his action had no effect) is the reason for exemption.",
+   "fix": "\"Why does Rav Sheshet exempt a thief who sells before ye'ush?\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the sale and did not give up hope while it was in the thief's hands; and therefore",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "גביה ושלו טבח ומכר: כדאמר"
+   },
+   "problem": "The English does not belong to this line; it is the translation of line 52. This line finishes the comment on \"why does he pay\" and opens the comment on \"as Rava said\".",
+   "fix": "from him, and it was his own that he slaughtered and sold. \"As Rava"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "from him, and it was his own that he slaughtered and sold. \"As Rava",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "מכירה ולא נתייאשו ביד גנב ולהכי"
+   },
+   "problem": "The English does not belong to this line; it is the translation of line 6. This line says the owners did not give up hope while the animal was in the thief's hands.",
+   "fix": "the sale and did not give up hope while it was in the thief's hands; and therefore"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, a dropped negative",
+   "quote": "that is taught does come to exclude a case where his action had no effect",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דקתני לא למעוטי היכא דלא אהנו"
+   },
+   "problem": "Rashi says the words do NOT come to exclude a sale that had no effect; what they exclude is a thirty day transfer (lines 22 to 25). The English says the opposite.",
+   "fix": "that is taught does not come to exclude a case where his action had no effect,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "is liable from kefel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     55
+    ],
+    "quote": "לפיכך שני פטור מכפל"
+   },
+   "problem": "Rashi says that in the first clause the second thief is exempt from kefel. The English says liable.",
+   "fix": "is exempt from kefel. \"And do not say\" - that the reason"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 534,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Statements about 67b beyond the lines printed in the packet, and what follows on 68b beyond its first lines.",
+  "Whether the quotations the shown English calls baraitot are baraitot: the page does not name their source."
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-68a-c2",
+ "daf": "68a",
+ "pageReading": "Lines 1-3: continuation of Rav Sheshet's challenge from 67b (entrenched must be after ye'ush; if ye'ush acquires, he slaughters his own). 3-5: answered as Rava said (repeated the sin). 5-10: come and hear (cannot be undone), same question by the Gemara. 10-12: answered as Rav Nachman said (thirty days). 12-16: baraita of three clauses. 16-20: middle clause must be after ye'ush, first thief sold his own. 20-22: first clause also; difficult for Rav. 23-25: Rava: baraita not in order (change by action). 25-30: switch the clauses, all before ye'ush. 30-31: Rav Pappa: do not switch, last clause is Beit Shammai. 31: difficulty for Rav from first and middle clauses. 31-35: Rav Zevid: ye'ush with buyer, not with thief; ye'ush alone also acquires; only so do both pay. 35-39: Rav Nachman (liable) and Rav Sheshet (exempt) on selling before ye'ush. 39-42: Rav Sheshet's proof from Rabbi Akiva, answered by Rava. 42-45: second proof, answered by Rav Nachman. 45: Rabbi Elazar also; cut off; 46 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava and Rav Sheshet dispute the case of a thief who sells before ye'ush",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רב נחמן אמר חייב רב ששת"
+   },
+   "problem": "Rava and Rav Nachman are exchanged through the topic. The dispute is Rav Nachman (liable) against Rav Sheshet; 'he repeated the sin' is Rava's answer (lines 41 to 42); 'for thirty days' is Rav Nachman's (lines 44 to 45).",
+   "fix": "Write Rav Nachman for the party to the dispute and for the thirty days answer, and Rava for the 'he repeated the sin' answer."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three proofs brought for Rav Sheshet's side are answered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     42
+    ],
+    "quote": "מנא אמינא לה דתניא"
+   },
+   "problem": "Only two proofs are brought for Rav Sheshet's side (entrenched in sin, and cannot be undone); Rabbi Elazar is an added supporter, not an answered proof.",
+   "fix": "The two proofs brought for Rav Sheshet's side are answered"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he is exempt even though his action had no effect",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ואע\"פ דלא אהנו"
+   },
+   "problem": "Rashi says that before ye'ush he is liable (מחייב) even though his action had no effect.",
+   "fix": "Rashi explains that this is before ye'ush, and he is liable even though his action had no effect."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet (continued from 67b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     8
+    ],
+    "quote": "מפני ששנה בחטא ת\"ש וטבחו או מכרו"
+   },
+   "problem": "This question belongs to the new 'come and hear' proof raised by the anonymous Gemara after Rava's answer; it is not Rav Sheshet's statement continued from 67b.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "א\"ר זביד לעולם כולה לפני יאוש"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "א\"ר זביד לעולם כולה לפני יאוש"
+   },
+   "problem": "The page states no halachic ruling; this presents one amora's reading of a baraita as the halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "that is taught does come to exclude a case where his action had no effect",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דקתני לא למעוטי היכא דלא אהנו"
+   },
+   "problem": "The Hebrew says it does NOT come to exclude such a case.",
+   "fix": "that is taught does not come to exclude a case where his action had no effect,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt / obligated)",
+   "quote": "is obligated from kefel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "פטור מכפל"
+   },
+   "problem": "פטור means exempt, not obligated.",
+   "fix": "is exempt from kefel. \"And do not say\" - that the reason"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and teach in the middle clause that the second pays only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "גביה ושלו טבח ומכר"
+   },
+   "problem": "This English belongs to another line (entry 44) and does not translate this one.",
+   "fix": "from him, and it was his own that he slaughtered and sold. \"As Rava"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "from him, and it was his own that he slaughtered and sold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "ותני במציעתא שני אין משלם אלא"
+   },
+   "problem": "This English belongs to entry 6 and does not translate this line.",
+   "fix": "and teach in the middle clause that the second pays only"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "S2/S3 layer",
+   "quote": "a teaching on the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ת\"ש וטבחו או מכרו"
+   },
+   "problem": "The quoted teaching expounds the verse; the page does not present it as a teaching on the Mishnah.",
+   "fix": "Gemara, citing a baraita",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 130,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Exodus verse numbers were checked from memory only, not against a source text.",
+  "Rashi was read against the unpointed lines in the packet only."
+ ]
+}

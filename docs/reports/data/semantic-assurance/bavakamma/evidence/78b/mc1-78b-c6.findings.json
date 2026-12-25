@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-78b-c6",
+ "daf": "78b",
+ "pageReading": "Lines 1-10: end of the 78a sentence (conceived from a kalut, per Rabbi Shimon); Rava asks whether a thief of a bull set aside for a burnt-offering vow can free himself with a sheep (Rabbis) or a bird (R. Elazar b. Azarya), two sides (name of olah, or best way), then resolves yes; Rav Acha b. Rav Ika teaches it as a direct statement. Lines 10-12: Mishnah, double but not fourfold/fivefold. Lines 12-30: Gemara, Rav vs Levi on the one hundredth; baraita of first tanna, Rabbi, R. Shimon b. Elazar; second baraita for Rav; reasons; two tannaim on R. Shimon b. Elazar. Lines 30-35: partners; Rav Nachman, Rava's objection, Rav Nachman's second answer. Lines 35-41: R. Yirmeya asks about thirty days, work, fetus; two versions; teiku. Lines 41-43: Rav Pappa on a cut-off part; teiku. Lines 43-44: baraita opens, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava's question has three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "או דלמא מצי"
+   },
+   "problem": "The question has two sides (the name of a burnt offering, or the best way of doing the mitzvah).",
+   "fix": "Rava's question has two sides"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "these three opinions differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ר\"א בן עזריה אומר"
+   },
+   "problem": "Only two opinions appear: the Rabbis and Rabbi Elazar ben Azarya.",
+   "fix": "these two opinions differ"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "not three choices offered by one opinion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "גנב פטר עצמו בכבש לרבנן"
+   },
+   "problem": "There are two items, a sheep and a bird, not three choices.",
+   "fix": "The sheep and the bird are not two choices offered by one opinion."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ובעולת העוף לר' אלעזר בן עזריה"
+   },
+   "problem": "The page says nothing about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi line)",
+   "quote": "for he says to him: You owe a burnt offering",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "עליה רבי יהושע"
+   },
+   "problem": "The English is that of another line; this line says Rabbi Yehoshua disagrees about one conceived from a kosher animal and permits it with one sign.",
+   "fix": "with him Rabbi Yehoshua, where its conception was from a kosher animal, from an ox that is not a kalut, and he permits it with one sign of purity, either chewing the cud or a split hoof. And he expounds"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (Rashi line)",
+   "quote": "with him Rabbi Yehoshua, where its conception was from a kosher animal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "דאמר ליה עולה קא מחייבת ועולה"
+   },
+   "problem": "The English is that of another line; this line is the thief telling the owner he owes a burnt offering.",
+   "fix": "for he says to him: You are obligated for a burnt offering, and a burnt offering"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable/exempt)",
+   "quote": "one is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "חייב פלוגתייהו"
+   },
+   "problem": "The Hebrew says one is liable (chayav), per Rabbi Shimon on consecrated animals the owner must replace.",
+   "fix": "one is liable. The dispute of the Rabbis and Rabbi Elazar [ben Azarya] and their reasons"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation reversed",
+   "quote": "he does expound \"similar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "לא דריש דומיא"
+   },
+   "problem": "Rashi says Rabbi Shimon ben Elazar does not expound 'similar to slaughter'.",
+   "fix": "\"And Rabbi Shimon ben Elazar\" - he does not expound \"similar"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "still leaves the thief exempt for the fourfold or fivefold payment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ומכרו כולו בעינן"
+   },
+   "problem": "The contrast with the first tanna, who requires all of it, is that the others hold the thief still liable when some parts are kept back.",
+   "fix": "The other opinions say that keeping back some parts still leaves the thief liable for the fourfold or fivefold payment."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing another baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אמר רב נחמן לא קשיא"
+   },
+   "problem": "The answer is given by Rav Nachman, not a baraita cited by the Gemara.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah uses the word partners in two ways.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ת\"ר הגונב"
+   },
+   "problem": "Both phrases are in a baraita (tanu rabbanan), not the Mishnah.",
+   "fix": "The baraita uses the word partners in two ways."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אלא אמר רב נחמן לא קשיא"
+   },
+   "problem": "The page states no halachic ruling; it only gives Rav Nachman's resolution.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בעי רבי ירמיה"
+   },
+   "problem": "The question on thirty days, work and fetus is Rabbi Yirmeya's, not Rav Pappa's.",
+   "fix": "Rabbi Yirmeya"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "בעי רב פפא"
+   },
+   "problem": "The question about cutting off a part and selling is Rav Pappa's, not Rabbi Yirmeya's.",
+   "fix": "Rav Pappa"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Menachot 107a and Bekhorot 6b references were not looked up outside the packet."
+ ]
+}

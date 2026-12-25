@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-113a-c2",
+ "daf": "113a",
+ "pageReading": "Lines 1-11: continuation of Ravina from 112b: a summons through a woman or neighbors is not relied on if the man is in town (1-3), passes the court door (3-5), or does not come home that day (6-7). Rava: a writ for not coming is kept until he comes, for not obeying until he obeys; the Gemara says once he says he will obey it is torn up (7-11). 12-27: Rav Chisda's three dates Monday, Thursday, Monday, writ next day (12-13); Rav Asi asks Rav Kahana about a woman, answer: that is for a man, a woman in town is rebellious (14-20); Rav Yehuda on Nisan, Tishrei, eves (20-25); Rav Nachman on kallah and Festival gatherings, and now with deceivers we are concerned (25-27). 27-31: Mishnah quote of guarantee; Rabbi teaches his son Rabbi Shimon it includes cow and donkey for the father's honor; Rav Kahana asks Rav about bed and table, answered with a verse (27-31). 31-46: Mishnah on not changing money from collectors (31-33); baraita on giving a dinar (33-34); Shmuel's law of the kingdom, answered by two answers (no fixed limit; on his own) (34-36); same attached to kilayim mishna and baraita of Rabbi Akiva (36-42); same attached to vows (42-46). 46-53: Rav Ashi: non-Jewish collector; baraita Rabbi Yishmael v. Rabbi Akiva; inference and challenge; Rabbi Shimon reports Rabbi Akiva forbids robbery from a verse, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed condition; P7",
+   "quote": "if he does pass the door of the court",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "דלא חליף אבבא דבי דינא"
+   },
+   "problem": "The Hebrew says he does not pass the door of the court; the English drops the negative.",
+   "fix": "if he does not pass the door of the court\" - when that man comes to his house he has no"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "kilayim: \"The law of the kingdom is the law\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ניסן. שולחים שיבא ביום פלוני"
+   },
+   "problem": "The English belongs to another line. This line reads: Nisan. We send that he should come on such and such a day.",
+   "fix": "Nisan\" - we send word that he should come on such and such a day"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "we send word that he should come on such and such a day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "כלאים: דינא דמלכותא דינא"
+   },
+   "problem": "The English belongs to another line. This line reads: kilayim. The law of the kingdom is the law.",
+   "fix": "kilayim: \"The law of the kingdom is the law\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed condition; P7",
+   "quote": "if this grain does belong to the king's house",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "אם אין תבואה זו של בית המלך"
+   },
+   "problem": "The vow is conditional on the grain NOT belonging to the king's house; the English reverses it.",
+   "fix": "if this grain does not belong to the king's house"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rabbi taught his son Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "מתני ליה רבי לר\"ש בריה"
+   },
+   "problem": "Rabbi taught his son Rabbi Shimon, and it is Rav Kahana who asks Rav about the bed and the table. The two names are exchanged through the topic.",
+   "fix": "Rabbi taught his son Rabbi Shimon; Rav Kahana asks Rav (speakers, whats and resolution accordingly)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is exempt to pay",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "חייב לשלם"
+   },
+   "problem": "The Hebrew says he is liable to pay, not exempt.",
+   "fix": "If it was something that has a guarantee, he is liable to pay."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah adds that one may give the collector a dinar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "גמ' תנא אבל נותן לו דינר"
+   },
+   "problem": "The dinar statement is a baraita quoted in the Gemara (תנא), not a Mishnah; the topic's own step 3 calls it a baraita.",
+   "fix": "A baraita adds that one may give the collector a dinar and receive the change."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[10].label",
+    "sugyot[3].argumentFlow[13].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the same three answers are given",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "במוכס שאין לו קצבה דבי ר' ינאי אמרי במוכס"
+   },
+   "problem": "Each version gives two answers (no fixed limit, or acting on his own), not three. The resolution itself lists only two, and display.whats says two.",
+   "fix": "Say two answers in all four fields."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ה\"מ גברא דאניס וליתיה במתא"
+   },
+   "problem": "Nothing on these lines says the halacha follows this; Rav Kahana only answers a question about Rav Chisda's rule.",
+   "fix": "Empty the field, or state Rav Chisda's rule with Rav Kahana's limit as theirs, without the claim about the halacha."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "והתניא אמר ר' שמעון דבר זה דרש ר\"ע"
+   },
+   "problem": "This step is the baraita in which Rabbi Shimon reports Rabbi Akiva's teaching; Rav Ashi does not say it.",
+   "fix": "Rabbi Shimon, reporting Rabbi Akiva, in a baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "מנין לגזל כנעני שהוא אסור"
+   },
+   "problem": "Nothing on the page speaks of doubts or a general rule of stringency; the passage asks about robbing a non-Jew.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 muddled rendering",
+   "quote": "every Shabbat [or: to hear the lecture; all that week]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "לשמוע הדרשה בכל שבת אין אומרים"
+   },
+   "problem": "The line offers two garbled alternatives. Here שבת means week (the next line speaks of Monday).",
+   "fix": "to hear the lecture; all that week we do not tell",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 708,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Verse reference and Mishnah citations in the shown English (Proverbs 9:9, Kilayim 9:2, Nedarim 27b, Leviticus 25:48) were checked from memory only, not against a source text."
+ ]
+}

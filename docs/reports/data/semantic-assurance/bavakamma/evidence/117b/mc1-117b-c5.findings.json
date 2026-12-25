@@ -1,0 +1,225 @@
+{
+ "reviewId": "mc1-117b-c5",
+ "daf": "117b",
+ "pageReading": "Lines 1-11: continued from 117a, a snake circles the cave; Rabbi Yochanan asks it to open for teacher to disciple, colleague to colleague (no), disciple to teacher (opens); he raises Rav Kahana, who sets a condition; he is woken and stood up and resolves all doubts; 'yours I said, it is theirs'. Lines 11-22: a man showed Rabbi Abba's silk; Rabbi Ile'a with Rav limits the judge Mishnah to taking and giving by hand; Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat hold him liable from the Mishnah as established for one who showed. Lines 22-32: silver cup, Rabbah exempts, Abaye objects, Rav Ashi: depends if wealthy; purse for captives, Rava exempts, answers Abaye. Lines 32-42: donkey on ferry, Rabbah exempts, pursuer from the start; Rabbah's three pursuer rules. Lines 42-54: Mishnah on flooded field; baraita Rabbi Elazar vs Sages; ribui-miut against klal-prat; cow baraita, Rav Pappa's answer cut off; line 54 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava said instead that we look at the man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אלא אמר רב אשי"
+   },
+   "problem": "Rava and Rav Ashi are exchanged through the topic. Rav Ashi gives the wealth test for the silver cup (lines 25-26). Rava (lines 30-32) is the one who exempts in the purse case and answers Abaye. The purse case itself (argumentFlow[4]) is narrated by the Gemara, not spoken by an amora.",
+   "fix": "Cup: Rav Ashi looks at whether the man is wealthy. Purse: the case is the Gemara's; Rava exempted him and answered Abaye."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "אי איניש אמיד הוא"
+   },
+   "problem": "No line says that the halacha follows either conclusion; the write-up adds it.",
+   "fix": "State only each amora's ruling: For the silver cup, Rav Ashi says to look at whether the man is wealthy. For the purse, Rava exempted him."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ממתני' אם מחמת"
+   },
+   "problem": "Nothing on the page speaks of doubt or of any rule about treating a doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides read the same verses by three different methods",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "ורבנן דרשי כללי ופרטי"
+   },
+   "problem": "There are two sides (Rabbi Elazar and the Sages) with two methods, and the Sages' test has two conditions (movable, value in itself), not three.",
+   "fix": "Two sides read the verses by two methods; an item must pass two tests."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[7].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "והדתניא הגוזל את הפרה"
+   },
+   "problem": "The cow source is introduced by תניא, so it is a baraita, not a Mishnah.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en",
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and dig under the bank, and it spreads into",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "וישלם מביתו. דאדבורא בעלמא"
+   },
+   "problem": "The English of Rashi 34 and Rashi 61 is exchanged: 34 reads 'and he pays from his own house, for mere speech', and 61 reads 'and dig under the bank, and it spreads into'.",
+   "fix": "34: \"And he pays from his own house\" - for mere speech. 61: and dig under the bank, and it spreads into"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "and I will go with you any more, lest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ולא אלך עוד עמך"
+   },
+   "problem": "The Hebrew says he will not go with him any more; the English drops the 'not'.",
+   "fix": "to me, it has passed, and I will not go with you any more, lest"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "he is liable from paying",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "פטור מלשלם"
+   },
+   "problem": "The Hebrew says exempt from paying, not liable.",
+   "fix": "or of anyone else, he is exempt from paying, for"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S2",
+   "rule": "P7",
+   "quote": "and even if he does not kill him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "ואפילו אין הורגו"
+   },
+   "problem": "אין הורגו means even if no one kills him (the pursuer is liable with his life by the pursuit itself). The English reads as if the pursuer does not kill his victim.",
+   "fix": "and even if no one kills him",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-117b-l04].en"
+   ],
+   "severity": "S2",
+   "rule": "P10, added gloss contradicting Rashi",
+   "quote": "The Gemara comments: <b>Since the time</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-117b-l04",
+    "quote": "הוֹאִיל וַחֲלֵיף שַׁעְתָּא"
+   },
+   "problem": "The gloss gives 'since the time has passed' to the Gemara as its own comment. Rashi (lines 6-13), in both explanations, reads it as part of Rav Kahana's reply, as the write-up does.",
+   "fix": "Remove 'The Gemara comments:' and read the words as the end of Rav Kahana's answer.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 160,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Whether Rashi's cited passages in Pesachim 49a, Berakhot Yerushalmi and Sanhedrin say what Rashi reports: not on this page.",
+  "Leviticus verse numbers checked from memory, not from a text in the packet."
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-78b-c5",
+ "daf": "78b",
+ "pageReading": "Lines 1-10: end of a sentence from 78a (conceived from a kalut, as Rabbi Shimon). Rava asks: one vowed a burnt offering, set aside a bull, and it was stolen; can the thief free himself with a sheep (Rabbis) or a bird (Rabbi Elazar ben Azarya)? Sides: he accepted the name of a burnt offering, or he can claim the best form of the mitzvah. Rava resolves that the thief is freed; Rav Acha son of Rav Ika teaches it as a direct statement. Lines 10-12: Mishnah, cases of double payment only. Lines 12-14: Rav (part permitted by slaughter) and Levi (fleece, with a baraita). Lines 14-19: objection from a baraita with the first tanna, Rabbi, and Rabbi Shimon ben Elazar; it fits Levi, not Rav. Lines 19-22: Rav follows another baraita of Rabbi Shimon ben Elazar. Lines 22-28: reason of each of the four views. Lines 28-30: two tannaim report Rabbi Shimon ben Elazar. Lines 30-35: baraita on a maimed animal, partners' animal (liable) and partners who stole (exempt), against a baraita that they are liable; Rav Nachman's first answer, Rava's objection, Rav Nachman's second answer (with or without his fellow's knowledge). Lines 35-41: Rabbi Yirmeya asks about a sale except for thirty days, work or fetus; two versions of the fetus question; teiku. Lines 41-43: Rav Pappa asks about one who stole, cut off a part and sold; teiku. Lines 43-44: a baraita on a thief who gave the animal to another begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, a ruling the page does not state",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "הדר פשט גנב פטר עצמו בכבש"
+   },
+   "problem": "The page only says that Rava resolved his own question. Nothing on the amud says that the halacha follows it.",
+   "fix": "Drop the opening clause: \"Rava rules that a thief who stole a bull set aside for a vow of a burnt offering can free himself with ...\""
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "I am paying you, and I have not caused you any further loss,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "כבשים שיהו אביו ואמו כבשים וההיא"
+   },
+   "problem": "This English translates Rashi line 15. Line 10 says that both its father and its mother must be sheep.",
+   "fix": "sheep, so that its father and its mother are sheep. And that"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "sheep, so that its father and its mother are sheep. And that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "משלימנא לך ולא אפסדתך תו מידי"
+   },
+   "problem": "This English translates Rashi line 10. Line 15 is the thief's claim to the owner that he is paying a burnt offering and caused no further loss.",
+   "fix": "I am paying you, and I have not caused you any further loss,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation dropped",
+   "quote": "he does expound \"similar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "לא דריש דומיא"
+   },
+   "problem": "Rashi says that Rabbi Shimon ben Elazar does NOT expound \"similar to slaughter\"; the English says that he does.",
+   "fix": "\"And Rabbi Shimon ben Elazar\" - he does not expound \"similar"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "he would be exempt for the giving",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "אפילו לא טבח מחייב אנתינה"
+   },
+   "problem": "The Hebrew says that for a gift he would be liable for the giving itself, on account of sale. The English says exempt, which reverses Rashi's proof.",
+   "fix": "even if the other did not slaughter it he would be liable for the giving, on account of sale"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[13].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "תרי תנאי ואליבא דר\"ש בן"
+   },
+   "problem": "The Gemara says two tannaim, and there are two statements of Rabbi Shimon ben Elazar, not three. The step's own label and source note say two.",
+   "fix": "Two statements (versions) of Rabbi Shimon ben Elazar, and two tannaim who report his view, in all three fields."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "liable the thief from the fourfold or fivefold payment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "אינו משלם תשלומי ארבעה וחמשה"
+   },
+   "problem": "Holding back a part that counts exempts the thief from the payment. The sentence says liable, the opposite.",
+   "fix": "The opinions differ over which parts, when held back from the sale, exempt the thief from the fourfold or fivefold payment."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "כאן בשותף שטבח לדעת חבירו"
+   },
+   "problem": "The passage reconciles two baraitot about partners. Neither the Gemara nor Rashi here mentions a rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ת\"ר הגונב הקיטעת"
+   },
+   "problem": "\"Partners who stole are exempt\" is the end of the baraita opened with תנו רבנן. Rav Nachman speaks only afterwards, to reconcile it with the other baraita.",
+   "fix": "Baraita"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בעי רבי ירמיה מכרה חוץ משלשים יום"
+   },
+   "problem": "The question about thirty days, work and fetus is asked by Rabbi Yirmeya, not Rav Pappa. The page summary names the right speaker, so the screen also contradicts itself.",
+   "fix": "Rabbi Yirmeya in all three fields."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "בעי רב פפא גנבה קטעה ומכרה"
+   },
+   "problem": "The question about a thief who cut off a part and then sold the animal is asked by Rav Pappa, not Rabbi Yirmeya.",
+   "fix": "Rav Pappa in all three fields."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah at the foot of the amud is cut off.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "תנו רבנן גנב ונתן לאחר וטבח"
+   },
+   "problem": "The passage opens with תנו רבנן, so it is a baraita, as the topic's own overview and last step say.",
+   "fix": "The baraita at the foot of the amud is cut off."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 577,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Cross references to other tractates and dapim (Bekhorot 6b, Menachot 107a, Temurah 30b-31a, Bava Kamma 71a and 106b) were not opened; no outside source was used.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

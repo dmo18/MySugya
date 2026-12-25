@@ -25,9 +25,7 @@ const MYSUGYA_MANIFEST = [
     title_he: "בָּבָא קַמָּא",
     seder: "Nezikin",
     dafRange: { first: "2a", last: "119b" },
-    totalDaf: 228,
-    partial: true,
-    runs: [["2a", "67a"], ["68b", "68b"], ["69b", "78a"], ["79a", "112b"], ["113b", "116b"], ["118a", "118b"], ["119b", "119b"]],
+    totalDaf: 236,
     dataScript: "modules/bavakamma/learning_data.js",
     dataVersion: "1.0"
   }

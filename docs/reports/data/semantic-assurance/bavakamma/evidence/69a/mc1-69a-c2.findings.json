@@ -1,0 +1,220 @@
+{
+ "reviewId": "mc1-69a-c2",
+ "daf": "69a",
+ "pageReading": "L1-3: end of Rava's statement from 68b: told 'you are obligated to give him', then slaughtered or sold, pays 4/5 because the matter is not settled and he is still a thief. L3-4: Gemara: the case needed is where they said exactly that. L4-7: Rabbi Yochanan: robbed and not despaired, neither can consecrate (not his; not in his possession). L7-20: objection from his rule that halacha follows a stam mishnah: kerem revai marked with clods, orla with charsit, graves with lime, with Gemara explanations; Rabban Shimon ben Gamliel: only in the Sabbatical year, other years let the wicked eat; the pious ones put down coins for what was gathered. L20-24: maybe this is RSBG alone; rejected since Rabbi Yochanan follows RSBG in our Mishnah except three. L24: answer: say 'will be gathered'. L24-28: but Rabbi Yochanan said the pious ones and Rabbi Dosa agree, and in the baraita Rabbi Dosa says 'gathered' (evening), Rabbi Yehuda 'will gather' (morning). L28: reverse the names. L28-30: why not change Rabbi Yochanan to Rabbi Yehuda? L30-32: the baraita must be reversed anyway, since Rabbi Yehuda elsewhere rejects bereira, as taught in a mishnah whose first word is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: Rabbi Yochanan and Rabbi Dosa exchanged",
+   "quote": "Rabbi Dosa said that the pious ones and Rabbi Yochanan said the same thing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "צנועין ורבי דוסא אמרו דבר אחד"
+   },
+   "problem": "Throughout this topic Rabbi Yochanan and Rabbi Dosa are exchanged. It is Rabbi Yochanan who says the pious ones and Rabbi Dosa said the same thing; Rabbi Dosa is the tanna of the baraita who speaks toward evening; the change of wording and the reversal defend Rabbi Yochanan's ruling.",
+   "fix": "Restore the names: the answer defends Rabbi Yochanan; Rabbi Yochanan said the pious ones and Rabbi Dosa said the same thing; in the baraita Rabbi Dosa speaks toward evening; the Gemara asks why not change Rabbi Yochanan's statement."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: baraita credited as Mishnah",
+   "quote": "Rabbi Yehuda, in a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "דתניא רבי יהודה אומר"
+   },
+   "problem": "The Gemara introduces this with detanya, so it is a baraita, not a Mishnah.",
+   "fix": "Rabbi Yehuda, in a baraita"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "איפוך דר' יהודה לר' דוסא"
+   },
+   "problem": "The instruction to reverse the names is the Gemara's answer, not a statement of Rabbi Yehuda in a baraita.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "and accepts this as a way out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "והאמר רבה בר בר חנה"
+   },
+   "problem": "The Gemara rejects the suggestion that the pious ones are Rabban Shimon ben Gamliel, citing that the halacha follows him in our Mishnah. The text says it accepts it.",
+   "fix": "The Gemara suggests that the pious ones are the opinion of Rabban Shimon ben Gamliel, and rejects this as a way out, because Rabbi Yochanan also said that the halacha follows him in our Mishnah, except in three places."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אינן יכולים להקדיש זה לפי שאינו שלו"
+   },
+   "problem": "The topic's lines state no ruling that the halacha follows this; they object to Rabbi Yochanan's statement and leave the difficulty open, as learning.resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: added sentence about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "דאמרי ליה חייב אתה ליתן לו"
+   },
+   "problem": "Nothing on the page says anything about accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (text of another Rashi line)",
+   "quote": "it is gathered we say: it has become clear that this is ownerless,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "נותן פיסת רגבים סביבות הגבולים"
+   },
+   "problem": "The English belongs to Rashi line 26; this line explains bikzozot as clods placed around the borders to inform people.",
+   "fix": "\"With clods\" - \"motes\" in Old French. He places pieces of clods around the borders to let people know"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (text of another Rashi line)",
+   "quote": "\"With clods\" - \"motes\" in Old French.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "לקיט אמרינן הוברר שזה הפקר"
+   },
+   "problem": "The English belongs to Rashi line 1; this line says that when it is gathered we say it has become clear that this is ownerless.",
+   "fix": "it is gathered we say: it has become clear that this is ownerless,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "is permitted without redemption",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ואסור בלא פדיון"
+   },
+   "problem": "Rashi says the fruit is forbidden without redemption; the English says permitted.",
+   "fix": "that it is a fourth-year vineyard and is forbidden without redemption."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "even though it is in his possession",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "אע\"ג דליתיה ברשותיה"
+   },
+   "problem": "Rashi says even though it is not in his possession; the English drops the negation.",
+   "fix": "evidently, even though it is not in his possession, he redeems it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 29,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Sources named in the shown English (Bava Batra 173b, Gittin 74a, Sanhedrin 31a, Demai 7:4, Leviticus verses) checked from memory only, not against the texts."
+ ]
+}

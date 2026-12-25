@@ -1,0 +1,221 @@
+{
+ "reviewId": "mc1-68a-c4",
+ "daf": "68a",
+ "pageReading": "Lines 1-3: continuing Rav Sheshet from 67b, entrenchment implies after ye'ush, but then why pay 4 and 5, he sells his own. 3-5: answered as Rava, he repeated the sin. 5-10: ta shma, sale as irreversible as slaughter, so after ye'ush, same question. 10-12: answered as Rav Nachman, excludes a 30 day transfer. 12-16: objection from a baraita with three clauses. 16-20: middle clause must be after ye'ush, yet then first thief sold his own. 20-22: first clause too, difficult for Rav. 23-30: Rava, baraita is not in order, all before ye'ush, switch middle and last. 30-31: Rav Pappa, do not switch, last clause is Beit Shammai. 31: difficulty from first and middle. 31-35: Rav Zevid, all before ye'ush, despair with buyer not with thief; ye'ush alone also acquires for the thief; only so do both pay. 35-39: Rav Nachman liable, Rav Sheshet exempt for a sale before ye'ush, with reasons. 39-42: proof from Rabbi Akiva, Rava: repeated the sin. 42-45: proof from irreversible sale, Rav Nachman: 30 days. 45-46: Rabbi Elazar too, words cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[9].speaker",
+    "sugyot[1].argumentFlow[11].speaker",
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].argumentFlow[12].speaker",
+    "sugyot[1].argumentFlow[13].speaker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rav Pappa and Rav Zevid exchanged)",
+   "quote": "Rav Zevid does not switch them, and says that the last clause is the view of Beit Shammai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "רב פפא אמר לעולם לא תיפוך"
+   },
+   "problem": "Line 30 (do not switch, the last clause is Beit Shammai) is Rav Pappa; lines 31 to 35 (ye'ush with the buyer, ye'ush alone acquires, both thieves pay) are Rav Zevid. The topic exchanges them throughout, against its own source note and the page summary.",
+   "fix": "Exchange the names: Rav Pappa keeps the order and says the last clause is Beit Shammai; Rav Zevid places the ye'ush with the buyer and gives the rest of the explanation."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "לעולם כולה לפני יאוש והב\"ע שנתייאשו הבעלים בלוקח"
+   },
+   "problem": "The page states no halachic ruling here; this is one amora's reading of a baraita, and the resolution itself says the Gemara does not choose between the two readings.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the second pays the kefel to the buyer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "והשני משלם תשלומי כפל"
+   },
+   "problem": "The Gemara does not say to whom the second thief pays; that the kefel goes to the buyer is Rashi (entries 28 and 29).",
+   "fix": "Rashi explains that the second pays the kefel to the buyer."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלא לאחר יאוש ואי ס\"ד"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of doubt or of any rule about treating a doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "רב נחמן אמר חייב ומכרו אמר רחמנא"
+   },
+   "problem": "The reason from \"and sells it\" is Rav Nachman's, for liability; Rav Sheshet holds that he is exempt.",
+   "fix": "Rav Nachman (or: Gemara, for Rav Nachman)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three proofs brought for Rav Sheshet's side are answered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "ת\"ש וטבחו ומכרו"
+   },
+   "problem": "Only two proofs are brought for Rav Sheshet: Rabbi Akiva's \"entrenched in sin\" (lines 39 to 42) and the sale that cannot be undone (lines 42 to 45). The page summary says two.",
+   "fix": "The two proofs brought for Rav Sheshet's side are answered."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Why does Rav Sheshet liable a thief who sells before ye'ush?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רב ששת אמר פטור"
+   },
+   "problem": "Rav Sheshet exempts the thief who sells before ye'ush; the question says the opposite (and is ungrammatical).",
+   "fix": "Why does Rav Sheshet exempt a thief who sells before ye'ush?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its printed line",
+   "quote": "that is taught does not come to exclude a case where his action had no effect,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ולעולם לפני יאוש"
+   },
+   "problem": "The English of entries 8 and 20 is exchanged. Entry 8 says it is really before ye'ush, even though his action had no effect; entry 20 says that what is taught does not come to exclude a case where it had no effect.",
+   "fix": "rashi[8]: and it is really before ye'ush, and even though his action had no effect. rashi[20]: that is taught does not come to exclude a case where his action had no effect."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is liable from kefel.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "פטור מכפל"
+   },
+   "problem": "פטור means exempt, not liable.",
+   "fix": "is exempt from kefel."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed polarity",
+   "quote": "in the case of the buyer, and did choose",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ולא נקט"
+   },
+   "problem": "The Hebrew says ולא נקט, did not choose.",
+   "fix": "our teaching chose the second thief's liability in the case of the buyer, and did not choose"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 546,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna"
+ ]
+}

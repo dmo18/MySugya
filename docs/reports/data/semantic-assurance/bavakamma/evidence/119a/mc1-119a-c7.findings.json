@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-119a-c7",
+ "daf": "119a",
+ "pageReading": "Lines 1-2: from 'in any place' Rabbi Yehuda refers to the latter clause, leniently. Lines 2-6: Mishnah lemma on produce watchmen; vine branches bought from a sharecropper, Abaye objects, answer: sharecropper has a share. Lines 7-10: baraita on buying from watchmen (baskets and scales, 'hide it', entrance not back). Lines 10-19: Rav and Shmuel on buying from a robber; Rav Yehuda instructs Adda like the minority view; Rav Huna and Rav Yehuda dispute destroying an informer's property, undecided. Lines 19-22: Rav Chisda's sharecropper. Lines 22-33: Rav Huna and Rav Chisda on Job 27:8, each verse reread. Lines 33-42: Rabbi Yochanan, robbing a perutah is like taking a life, with verses and what each adds, Saul and Nob. Lines 42-49: baraita on buying from women, charity collectors, olive pressers; Ravina in Machoza. Lines 49-53: Mishnah on leftovers of launderer, carder, tailor, carpenter. Lines 53-54: Gemara baraita, launderer takes two upper threads, continues on 119b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The statement is stringent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אסיפא קאי ולקולא"
+   },
+   "problem": "The page concludes that Rabbi Yehuda refers to the latter clause and is lenient; the label says stringent and contradicts the step text.",
+   "fix": "The statement is a leniency"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added sentence about later practice, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אבל לא מאחורי הגינה"
+   },
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker; same screen contradiction (P15 analogy)",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "א\"ל אביי והא תנן"
+   },
+   "problem": "The objection is Abaye's to the buyer, as the source note and the overview say; the step credits the Gemara.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: The one who forbids destroying an informer's property",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     19
+    ],
+    "quote": "ומ\"ד אסור לאבדו"
+   },
+   "problem": "The dispute about an informer's property is left undecided (the topic's own resolution says so), but the bottom line declares halacha like the one who forbids.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].argumentFlow[9].speaker",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (two sages exchanged)",
+   "quote": "Rabbi Yochanan and Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "רב הונא ורב חסדא חד אמר"
+   },
+   "problem": "The verse dispute is between Rav Huna and Rav Chisda, and the perutah statement with its verses is Rabbi Yochanan's (line 33). The topic swaps Rabbi Yochanan and Rav Huna throughout, contradicting the summary and source notes.",
+   "fix": "Rav Huna and Rav Chisda dispute the verse; Rabbi Yochanan says whoever robs another of a perutah's worth."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Ravina keeps the Mishnah's rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "והתניא גבאי צדקה מקבלין"
+   },
+   "problem": "The limit on charity collectors is from a baraita, not from the Mishnah.",
+   "fix": "Ravina keeps the baraita's rule"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three upper threads",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "נוטל שני חוטין העליונים"
+   },
+   "problem": "The baraita says the launderer takes the two upper threads; three is the Mishnah's number.",
+   "fix": "the two upper threads"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "they did steal it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "בפרהסיא לא גנבום"
+   },
+   "problem": "Rashi says they did not steal them; the English says the opposite.",
+   "fix": "for since they sell in public, they did not steal them."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (permitted/forbidden)",
+   "quote": "that it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "דמותר"
+   },
+   "problem": "Rashi says it is permitted to destroy an informer's body by hand.",
+   "fix": "that it is permitted"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line",
+   "quote": "for sewing. This is the reading: \"And a patch that is three by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "בעלים לממון: ואכל קצירך ולחמך"
+   },
+   "problem": "This line's English is that of the line about sewing and the patch (entry 78); the two are exchanged.",
+   "fix": "the owner of the money. \"And he shall eat your harvest and your bread\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[78].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line",
+   "quote": "the owner of the money. \"And he shall eat your harvest and your bread\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     78,
+     78
+    ],
+    "quote": "ה\"ג ומטלית שהוא ג' על"
+   },
+   "problem": "This line's English is that of entry 33; the two are exchanged.",
+   "fix": "for sewing. This is the reading: \"And a patch that is three by"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 editorial note in helper English",
+   "quote": "the life of the one who robs [so the print; the sense seems to be: the one who was robbed]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "אלא נפש הגוזל"
+   },
+   "problem": "The English first says the robber, then adds a note saying the opposite; Rashi's sense here is the life of the person robbed.",
+   "fix": "the life of the one who was robbed",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 364,
+  "rashiLinesChecked": 91,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Tosefta chapter numbers cited in the shown English.",
+  "Vilna line 2 prints a short form (Rav) where the pointed text and English have Rava; Abaye as respondent supports Rava, and no outside witness was checked (P20).",
+  "Whether the background item matches all of 118b beyond the context lines given."
+ ]
+}

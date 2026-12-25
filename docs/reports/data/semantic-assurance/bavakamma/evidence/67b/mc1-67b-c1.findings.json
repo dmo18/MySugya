@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-67b-c1",
+ "daf": "67b",
+ "pageReading": "Lines 1-2: end of Ulla's proof begun on 67a: a stolen animal has no remedy, before or after ye'ush. Lines 2-5: Rava learns from 'his offering', not a stolen one; before ye'ush is obvious, so it is after ye'ush, and ye'ush does not acquire; the Gemara agrees. Lines 5-8: but Rava himself explained it of one who stole another's offering; two answers: he retracted, or Rav Pappa said one of the two. Lines 8-11: Mishnah heading on fourfold and fivefold payment; why not learn ox-ox from Shabbat to include wild animals and birds? Lines 11-13: Rava: ox and sheep are said twice, so only these. Lines 13-19: which is extra? Not the pair at the end, since one might think nine are paid for each; one 'in place of it' is needed for the baraita against paying with weak animals. Lines 19-24: not the pair at the beginning; steals two and slaughters both, sells both, or slaughters one and sells one are each rejected from the wording, but steals two and slaughters or sells only one remains possible. Lines 24-27: so ox at the end and sheep at the beginning are extra and teach only ox and sheep. Lines 28-30: Mishnah on stealing after a thief; Rav limits it to before ye'ush; after it the first thief acquired and receives kefel. Lines 30-32: Rav Sheshet: Rav said this while dozing, for Rabbi Akiva in a baraita says the payment is because he became rooted in sin; when? If before ye'ush: cut off. Line 33: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It gives three answers ... one of the three statements was made by Rav Pappa ... in three ways ... The three answers at the end ... how three statements that do not fit together ... Rav Pappa said one of the three statements ... the Gemara's three answers ... one of the three statements was said by Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "איבעית אימא הדר ביה ואיבעית אימא חד מינייהו רב פפא אמרה"
+   },
+   "problem": "The Gemara gives two answers (two times 'if you wish, say'), about two statements reported in Rava's name. The text says three answers and three statements throughout.",
+   "fix": "Two answers, in two ways, and two statements, in every one of these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara disagrees: learn from it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "יאוש לא קני שמ"
+   },
+   "problem": "The closing 'learn from it' is the Gemara's agreement that ye'ush does not acquire, not a disagreement. 'Disagrees' reverses the conclusion and contradicts the topic's own resolution.",
+   "fix": "The Gemara agrees: learn from it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: A verse is not needed for what is obvious",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "אימת אילימא לפני יאוש פשיטא למה לי קרא"
+   },
+   "problem": "The lines state no halachic ruling. This is the takeaway, a way of reading the verse, presented as decided halacha. The page also goes on to Rav, who says that after ye'ush the thief has acquired.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: a single case turned into a general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "שמע מינה שור ושה אין מידי אחרינא לא"
+   },
+   "problem": "Nothing on the page speaks of doubt or of treating it stringently. The passage only concludes that the payment is for an ox and a sheep and nothing else.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara quotes the opening of the baraita's words about the rule",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ומדת תשלומי ארבעה וחמשה וכו"
+   },
+   "problem": "This is a heading quoted from the Mishnah, as the step's own label and speaker say. The text calls it a baraita, so the screen contradicts itself.",
+   "fix": "The Gemara quotes the opening of the Mishnah's words about the rule of the fourfold or fivefold payment."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "speaker: Mishnah, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אמר רב לא שנו אלא לפני יאוש"
+   },
+   "problem": "The limit to before ye'ush, and the ruling for after ye'ush, are said by Rav and not by the Mishnah.",
+   "fix": "Rav"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva's objection ... Rabbi Akiva says that Rav must have said this while dozing and lying down ... He quotes a baraita in which Rav Sheshet explains ... Rabbi Akiva has begun an objection to Rav from the words of Rav Sheshet ... Rav Sheshet is not speaking about one who steals from a thief ... Rabbi Akiva: Rav said this while dozing and lying down ... Rav Sheshet, in a baraita cited against Rav ... What reason does Rav Sheshet give",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב ששת אמינא כי ניים ושכיב רב אמר להא שמעתא דתניא אמר ר עקיבא"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Sheshet objects to Rav, says he was dozing, and asks 'when?'. Rabbi Akiva is the sage in the baraita who gives the reason 'rooted in sin'. The page summary has it right.",
+   "fix": "Exchange the names in every listed field: Rav Sheshet objects and asks (steps 3 and 5), Rabbi Akiva speaks in the baraita (step 4) and gives the reason (quiz)."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en",
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "had an effect. \"If we say before ye'ush\" - [that is when] he sold it. ... \"in place of it\" is written two times, which means one for the ox and one for the sheep, for if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "הא כתיב תרי זימני תחתיו"
+   },
+   "problem": "The helper English of Rashi lines 2 and 19 is exchanged: each carries the translation of the other line, so neither says what its Hebrew says.",
+   "fix": "Line 2: \"in place of it\" is written two times, which means one for the ox and one for the sheep, for if Line 19: had an effect. \"If we say before ye'ush\" - [that is when] he sold it."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that he stole, he is liable. \"'Or sells it' is written\" - ... would be meant both for the ox and for the sheep. \"Negidim\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "משתמעי בין אשור בין אשה: נגידים"
+   },
+   "problem": "The helper English of Rashi lines 6 and 12 is exchanged: each carries the translation of the other line, so neither says what its Hebrew says.",
+   "fix": "Line 6: would be meant both for the ox and for the sheep. \"Negidim\" - Line 12: that he stole, he is liable. \"'Or sells it' is written\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en",
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "which means either slaughtering or selling, for ... (Genesis 49), that is to say, thin and close",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "כלומר כחושין וקרובין"
+   },
+   "problem": "The helper English of Rashi lines 8 and 13 is exchanged: each carries the translation of the other line, so neither says what its Hebrew says.",
+   "fix": "Line 8: (Genesis 49), that is to say, thin and close Line 13: which means either slaughtering or selling, for"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-067b-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording: bold word the Hebrew does not have",
+   "quote": "written: “Or sell it,” which is referring to the sale",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-067b-l21",
+    "quote": "וּמְכָרוֹ״ כְּתִיב – לְחַד"
+   },
+   "problem": "The Hebrew quoted at this step is 'and sells it' (with vav), and the proof is from the singular 'it'. The bold 'Or' is not in this segment; 'or sells it' is quoted only in the next segment, where the word 'or' is the proof.",
+   "fix": "“And sell it,” which is referring to the sale of only one animal.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 294,
+  "rashiLinesChecked": 20,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The verse number Deuteronomy 5:13 in the shown English of segment l09: editions number the verses of this chapter differently, and the page cannot settle it.",
+  "The gloss in segment l28 that the second thief pays the principal: the Mishnah's own text is not on this page.",
+  "Ulla's name in topic 1 step 1 was checked only against the context lines of 67a."
+ ]
+}

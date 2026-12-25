@@ -1,0 +1,235 @@
+{
+ "reviewId": "mc1-113a-c5",
+ "daf": "113a",
+ "pageReading": "Lines 1-11: continuation of Ravina on a summons sent by a woman or neighbors (not relied on if he is in town, passes the court door, or does not come home that day); Rava on when a peticha is torn up; the Gemara rejects the second half: once he says he will obey it is torn up. Lines 12-20: Rav Chisda's Monday, Thursday, Monday; Rav Asi asks Rav Kahana about a woman; Rav Kahana distinguishes a man from a woman. Lines 20-27: Rav Yehuda on Nisan, Tishrei, eves; Rav Nachman on kallah and regel, with today's concern for cheats. Lines 27-31: the Mishnah lemma on something with a guarantee; Rabbi teaches Rabbi Shimon his son it includes a cow and donkey; Rav Kahana asks Rav about bed and table, answered with Proverbs 9:9. Lines 31-46: Mishnah on customs collectors, baraita on the dinar, Shmuel's rule, two answers, repeated in three versions (changing money, kilayim, vows). Lines 46-53: Rav Ashi: a non-Jewish collector; Rabbi Yishmael and Rabbi Akiva; inference and challenge from Rabbi Akiva's teaching on robbing a non-Jew, cut off at the foot (line 53 is the catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi taught his son Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "מתני ליה רבי לר\"ש בריה"
+   },
+   "problem": "The two sages are exchanged through the topic: Rabbi taught his son Rabbi Shimon, and it is Rav Kahana who asks Rav about the bed and the table (line 30, בעי מיניה רב כהנא מרב).",
+   "fix": "Rabbi taught his son Rabbi Shimon; Rav Kahana asks Rav about the bed and the table (speakers: 'Rabbi, to his son Rabbi Shimon' and 'Rav Kahana, to Rav')."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "לא דבר שיש בו אחריות ממש"
+   },
+   "problem": "Nothing on the amud or its Rashi mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Gemara, quoting the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "היה דבר שיש בו אחריות חייב לשלם"
+   },
+   "problem": "The quoted words are a lemma from the Mishnah being discussed, not a baraita; the English shown beside the same line says 'The mishna teaches'.",
+   "fix": "Gemara, quoting the Mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר רב נחמן לא יהבינן"
+   },
+   "problem": "The rule about those who come for the kallah and the Festival gathering is said by Rav Nachman, not Rav Chisda.",
+   "fix": "Rav Nachman"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[10].label",
+    "sugyot[3].argumentFlow[13].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "במוכס שאין לו קצבה דבי ר' ינאי אמרי במוכס"
+   },
+   "problem": "Only two answers are given each time (no fixed limit, or acting on his own); the resolution even lists two, and display.whats says two.",
+   "fix": "two answers (and 'between the two answers')"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled on an open discussion",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "באין וגזל כנעני מי שרי"
+   },
+   "problem": "The amud states no halachic conclusion here; the question is a challenge that is cut off, and the topic's own resolution calls it open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "robbing a non-Jew is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "לגזל כנעני שהוא אסור"
+   },
+   "problem": "Rabbi Akiva's teaching brought against the inference is that robbing a non-Jew is forbidden, not permitted.",
+   "fix": "his teaching that robbing a non-Jew is forbidden"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed Rashi",
+   "quote": "We do tear it up for him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "לא מקרעינן ליה"
+   },
+   "problem": "Rashi's words are 'we do not tear it up for him'; the English says the opposite.",
+   "fix": "\"We do not tear it up for him\" - and even though he says,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line",
+   "quote": "of the customs: Gemara.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אמר להו וכי לדידכו כנופייכו"
+   },
+   "problem": "This line quotes Rav Nachman's 'Did I gather you for yourselves?'; the English belongs to entry 51.",
+   "fix": "\"He said to them, 'Did I gather you for yourselves?'\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English of another line",
+   "quote": "He said to them, 'Did I gather you for yourselves?'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "אבל נותן לו דינר"
+   },
+   "problem": "This line ends the Mishnah comment and opens the Gemara with 'But one may give him a dinar'; the English belongs to entry 35.",
+   "fix": "of the customs: Gemara. \"But one may give him a dinar\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negative dropped",
+   "quote": "if this grain does belong to the king's house",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "אם אין תבואה זו של בית המלך"
+   },
+   "problem": "Rashi's vow formula is 'if this grain does not belong to the king's house'; the 'not' is lost.",
+   "fix": "if this grain does not belong to the king's house"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 615,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Wording of the next amud beyond the context lines shown",
+  "Outside facts such as tractate and chapter references in the shown English (Kilayim 9:2, Nedarim 27b) could not be verified from the packet"
+ ]
+}

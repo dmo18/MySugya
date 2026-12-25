@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-119a-c6",
+ "daf": "119a",
+ "pageReading": "Line 1-2: the proof from \"in any place\" closes: Rabbi Yehuda refers to the latter clause and is lenient. Lines 2-6: Rava bought vine branches from a sharecropper; Abaye objects from the Mishnah about produce watchmen; Rava answers that a watchman has nothing in the land but a sharecropper has a share. Lines 7-10: baraita, one may buy from watchmen who sit and sell with baskets and scales before them, not if they said \"hide it\", at the entrance of the garden and not behind it. Lines 10-14: from when may one buy from a robber: Rav, when most is his own; Shmuel, even a minority; Rav Yehuda instructed Adda like the lenient view. Lines 14-19: an informer's property, Rav Huna and Rav Yehuda, one permits and one forbids destroying it by hand, with a reason for each and no decision. Lines 19-22: Rav Chisda removes his exacting sharecropper and reads Proverbs 13:22 about himself. Lines 22-33: Rav Huna and Rav Chisda on \"his life\" in Job 27:8, the robbed or the robber, a verse for each and how each reads the other's verse. Lines 33-42: Rabbi Yochanan, whoever robs a perutah's worth is as if he takes the soul, four verses, and the Gemara explains the added ones: children, where he paid, and indirect causing (Saul, Nob and the Gibeonites). Lines 42-47: baraita on buying from women, slaves and children, Abba Shaul on four or five dinars, \"hide it\", charity collectors, olive pressers, Rabban Shimon ben Gamliel on the Upper Galilee. Lines 47-49: Ravina in Machoza, objection of Rabbah Tosfa'ah and Ravina's answer. Lines 49-53: Mishnah on leftovers of launderer, carder, tailor and carpenter. Lines 53-54: Gemara opens with a baraita on the launderer; it is cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "א\"ל ה\"מ בשומר"
+   },
+   "problem": "Abaye objected to Rava, and \"he said to him\" is Rava answering Abaye. The step is credited to the Gemara, although the topic itself calls it Rava's answer.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "ושמואל אמר אפילו מיעוט"
+   },
+   "problem": "The view that even a minority is enough is stated by Shmuel, disputing Rav. The topic credits it to Rav Yehuda, against the Hebrew, the page summary and its own source notes.",
+   "fix": "Shmuel says even when a minority is his own."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אורי ליה רב יהודה לאדא דיילא"
+   },
+   "problem": "Rav Yehuda is the one who instructed Adda, and the informer dispute is between Rav Huna and Rav Yehuda. The topic names Shmuel in both places.",
+   "fix": "Rav Yehuda instructed Adda the attendant; the informer dispute is between Rav Huna and Rav Yehuda."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "from when is it forbidden to buy from him?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "מאימת מותר לקנות הימנו"
+   },
+   "problem": "The Gemara asks from when it is permitted to buy from a robber, not from when it is forbidden.",
+   "fix": "A robber: from when is it permitted to buy from him?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "He applied to himself the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "קרא אנפשיה וצפון לצדיק"
+   },
+   "problem": "The quoted words are a verse (Proverbs 13:22), not a Mishnah. The step's own label calls it a verse.",
+   "fix": "He applied to himself the verse"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3, undecided dispute given as a ruling",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "וח\"א אסור לאבדו ביד"
+   },
+   "problem": "The Gemara gives a reason for each side of the informer dispute and decides nothing. The topic's resolution also says that it does not choose between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "כל הגוזל את חבירו שוה פרוטה כאילו נוטל נשמתו ממנו"
+   },
+   "problem": "Nothing on the page speaks of later practice. Rabbi Yochanan makes a statement about the gravity of robbery, not about a practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five or five dinars",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "מוכרת אשה בארבעה וחמשה דינר"
+   },
+   "problem": "Abba Shaul says four or five dinars. The step's own label says four or five.",
+   "fix": "four or five dinars"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "that it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דמותר"
+   },
+   "problem": "Rashi says that it is permitted to destroy the informer's body by hand, which is the ground for \"stricter than his body\". The English says the opposite.",
+   "fix": "in the second chapter of Avodah Zarah (26b) that it is permitted"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "the husband does mind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ואין הבעל מקפיד"
+   },
+   "problem": "Rashi says that the husband does not mind, which is why she may sell for a head covering. The English drops the negative.",
+   "fix": "and the husband does not mind."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[75].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "that comes out from under the drill, which is very fine,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     75
+    ],
+    "quote": "ליטול הכל לפי שהשחור מגנה את"
+   },
+   "problem": "The Hebrew says that he may take it all because the black spoils the look of the white. The English belongs to Rashi line 88 about dust from the drill.",
+   "fix": "to take it all, since the black spoils the look of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[88].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to take it all, since the black spoils the look of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     88
+    ],
+    "quote": "היוצא מתחת המקדח שהיא דק מאד"
+   },
+   "problem": "The Hebrew speaks of the very fine dust that comes out from under the drill. The English belongs to Rashi line 75 about black threads.",
+   "fix": "that comes out from under the drill, which is very fine,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 703,
+  "rashiLinesChecked": 91,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Tosefta references given in the shown English, the verse citations beyond my own knowledge of the verses, and the letters of the Hebrew against a printed page, since no outside source was open.",
+  "The Vilna print has \"bemo'ed\" on line 46 where the pointed text has \"in a small amount\"; the page alone does not settle it, and Rashi supports the pointed reading."
+ ]
+}

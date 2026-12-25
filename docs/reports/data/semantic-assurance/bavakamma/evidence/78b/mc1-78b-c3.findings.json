@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-78b-c3",
+ "daf": "78b",
+ "pageReading": "Line 1 ends the sentence from 78a (conceived from a kalut, like Rabbi Shimon). Lines 1-10: Rava asks whether one who stole a bull set aside for a vowed burnt offering frees himself with a sheep (Rabbis) or a bird (Rabbi Elazar ben Azarya), citing a Mishnah with those two opinions; he resolves that he does, and Rav Acha son of Rav Ika teaches it as a direct statement. Lines 10-12: Mishnah, cases of double payment only. Lines 12-14: Rav (a part permitted by slaughter) and Levi (even fleece, with a baraita). Lines 14-19: objection from a baraita of the first tanna, Rabbi, and Rabbi Shimon ben Elazar. Lines 19-22: Rav follows another baraita of Rabbi Shimon ben Elazar. Lines 22-30: the reasoning of each, and two tannaim report Rabbi Shimon ben Elazar's view. Lines 30-35: one who steals a maimed animal or an animal of partners is liable, partners who stole are exempt, another baraita says liable; Rav Nachman's first answer, Rava's objection, and Rav Nachman's second answer (with or without his fellow's knowledge). Lines 35-41: Rabbi Yirmeya on thirty days, work and fetus, two versions, teiku. Lines 41-43: Rav Pappa on a severed part, teiku. Lines 43-44: a baraita on giving the animal to another begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "these three opinions differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הרי עלי עולה יביא כבש ר\"א בן עזריה אומר יביא תור או בן יונה"
+   },
+   "problem": "The quoted Mishnah has two opinions: the first (the Rabbis), a sheep, and Rabbi Elazar ben Azarya, a turtledove or young pigeon.",
+   "fix": "these two opinions differ"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (Mishnah called a baraita)",
+   "quote": "Gemara, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "דתנן הרי עלי עולה"
+   },
+   "problem": "The source is introduced with \"ditnan\", so it is a Mishnah, as the shown English (Menachot 107a) and this topic's own display.whats and coreTension say.",
+   "fix": "Gemara, citing a Mishnah"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "בתר דאיבעיא הדר פשט"
+   },
+   "problem": "After raising the question, Rava himself resolved it. No Mishnah is quoted in this step.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[11].speaker",
+    "sugyot[1].argumentFlow[12].speaker",
+    "sugyot[1].argumentFlow[13].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Yehuda ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     20
+    ],
+    "quote": "ר\"ש בן אלעזר אומר"
+   },
+   "problem": "The tanna is Rabbi Shimon ben Elazar on every line where he is named (17, 20, 24, 26 to 30). No Rabbi Yehuda ben Elazar is on the page.",
+   "fix": "Rabbi Shimon ben Elazar, in every listed field"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[10].speaker",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Shimon HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "רבי אומר דבר המעכב בשחיטה"
+   },
+   "problem": "The Hebrew says \"Rabbi\", who is Rabbi Yehuda HaNasi, as the shown English and the Rashi helper English say.",
+   "fix": "Rabbi Yehuda HaNasi, in every listed field"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "one who steals an animal of partners, is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "וכן הגונב בהמת השותפין חייב"
+   },
+   "problem": "The baraita says that he is liable. Only partners who stole are exempt. The step also contradicts its own source note and the Rashi it quotes.",
+   "fix": "one who steals an animal of partners, is liable"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אלא אמר רב נחמן לא קשיא כאן בשותף שטבח לדעת חבירו"
+   },
+   "problem": "The page gives Rav Nachman's reconciliation of two baraitot and never says that the halacha follows it.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "כמאן דשייר בגופה דמי תיקו"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the question ends with teiku.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "in a permitted way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ומכרו כולו באיסורא"
+   },
+   "problem": "\"Be'isura\" means in a forbidden way: since he owned a share, the sale was not all in a forbidden way.",
+   "fix": "in a forbidden way"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "nevertheless its fleece does count as holding back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "גיזותיה לא הוי שיור"
+   },
+   "problem": "The Hebrew says that the fleece does not count as holding back, since it stands to be shorn.",
+   "fix": "and nevertheless its fleece does not count as holding back,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "and slaughtered it, and afterward admitted to one of them about his share",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "שניהם דאיכא וטבחו כולה בחיובא"
+   },
+   "problem": "This English belongs to Rashi line 59. Line 53 says that the two of them pay, since all of it was slaughtered with liability.",
+   "fix": "the two of them, since there is \"and slaughters it\", all of it, with liability,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[59].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "the two of them, since there is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59,
+     59
+    ],
+    "quote": "וטבחו ואחר כך הודה לאחד מהם על חלקו"
+   },
+   "problem": "This English belongs to Rashi line 53. Line 59 speaks of a thief who slaughtered and then admitted to one partner about his share, and cites the chapter HaGozel.",
+   "fix": "and slaughtered it, and afterward admitted to one of them about his share, for at the time of the slaughter all of it was with liability. And so we say in the chapter HaGozel (below, 106b), that a partner"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 584,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Verse and tractate citations (Exodus 21:37, Menachot 107a, Bekhorot 6b, Temurah 30b-31a, Bava Kamma 71a and 106b) were not looked up outside the packet.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

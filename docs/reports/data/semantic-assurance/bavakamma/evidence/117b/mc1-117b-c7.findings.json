@@ -1,0 +1,224 @@
+{
+ "reviewId": "mc1-117b-c7",
+ "daf": "117b",
+ "pageReading": "Lines 1-11: the snake (continued from 117a) opens only for 'a disciple to the teacher' (1-4); Rabbi Yochanan raises Rav Kahana, apologizes, Rav Kahana sets a condition (4-8); he is woken, resolves all doubts, 'what I said was yours is theirs' (8-11). Lines 11-22: one showed Rabbi Abba's silk; three sages with Rabbi Ile'a think to make him pay from the Mishnah of the erring judge; Rabbi Ile'a in Rav's name limits it to taking by hand; Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat hold him liable from the Mishnah of the field, established as showing. Lines 22-32: silver cup, Rabbah exempts, Abaye objects, Rav Ashi: depends whether he is wealthy; purse for captives, Rava exempts, Abaye objects, no greater redemption. Lines 32-42: donkey on ferry, Rabbah exempts, Abaye objects, he was a pursuer; Rabbah's rules on pursuer, pursued, rescuer. Lines 42-54: Mishnah of the flooded field; baraita dispute Rabbi Elazar and Sages; including and limiting vs general and detail; baraita of the cow; Rav Pappa begins an answer, cut off; line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later ruling added",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "יכנס תלמיד אצל הרב"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or any halachic ruling about this story.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "They relied on the baraita about a judge who ruled wrongly",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "מהא דתנן"
+   },
+   "problem": "The source is introduced with דתנן, a Mishnah, not a baraita.",
+   "fix": "They relied on the Mishnah about a judge who ruled wrongly and must pay from his own house."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אזל לגבייהו חייבי'"
+   },
+   "problem": "The page reports that two judges held the man liable; it does not say that the halacha follows this. The write-up derives the ruling itself.",
+   "fix": "Leave finalRuling empty, or name it only as the ruling of Rabbi Shimon ben Elyakim and Rabbi Elazar ben Pedat."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi objected that this is a person who saves himself with another's property. Abaye said instead that we look at the man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "א\"ל אביי האי מציל עצמו בממון חבירו הוא אלא אמר רב אשי"
+   },
+   "problem": "Abaye and Rav Ashi are exchanged throughout the topic: Abaye raises the objection (both times) and Rav Ashi gives the wealth test.",
+   "fix": "Abaye objects in both cases; Rav Ashi says to look whether the man is reputed to be wealthy."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "ריבה ומיעט וריבה ריבה הכל"
+   },
+   "problem": "This step is the anonymous Gemara's explanation of Rabbi Elazar. Rav Pappa first speaks on line 53.",
+   "fix": "Gemara, explaining Rabbi Elazar"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides read the same verses by three different methods",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ר\"א דרש ריבויי ומיעוטי"
+   },
+   "problem": "There are two sides (Rabbi Elazar and the Sages) with two methods, and the Sages' rule has two conditions (movable and intrinsic value), not three. The sentence about three tests itself lists only two.",
+   "fix": "the two sides read the same verses by two different methods; two ways of reading; two tests."
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "he is liable with his life through this pursuit,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "רב כהנא אי לאו דנסיבנא כהנתא"
+   },
+   "problem": "The line says that Rav Kahana said: had I not married a priest's daughter. The English belongs to another line.",
+   "fix": "Rav Kahana said: Had I not married a priest's daughter,"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "Rav Kahana said: Had I not married a priest's daughter,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "מתחייב בנפשו הוא ברדיפה זו"
+   },
+   "problem": "The line says he is liable with his life through this pursuit. The English belongs to another line.",
+   "fix": "he is liable with his life through this pursuit,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (negation dropped)",
+   "quote": "I would have gone into exile.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לאו אנא גלאי"
+   },
+   "problem": "The Hebrew says I would not have gone into exile.",
+   "fix": "I would not have gone into exile. They said to him: But"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable for exempt)",
+   "quote": "he is liable from paying",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "בין של כל אדם פטור מלשלם"
+   },
+   "problem": "פטור מלשלם means he is exempt from paying.",
+   "fix": "or of anyone else, he is exempt from paying, for"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Rashi's references to Pesachim 49a, Yerushalmi Berakhot and Sanhedrin were not checked against those sources (not in the packet)",
+  "Bekhorot 28b citation in the shown English not checked against that page"
+ ]
+}

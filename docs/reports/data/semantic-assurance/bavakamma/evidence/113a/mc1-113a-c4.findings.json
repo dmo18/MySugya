@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-113a-c4",
+ "daf": "113a",
+ "pageReading": "Lines 1-7: continues Ravina from 112b on a date given through a woman or neighbors: not if he is in town (they think the court's agent told him), not if he passes the court's door (they think the court told him), not if he does not come home that day (they forgot). Lines 7-11: Rava: a writ for not coming to court is not torn up until he comes, and one for not obeying not until he obeys; the Gemara: not so, once he says \"I will obey\" it is torn up (Rashi: only for the one who did not obey). Lines 12-13: Rav Chisda: Monday, Thursday, Monday, and on the next day the writ. Lines 14-20: Rav Asi sees Rav Kahana's writ against a woman after one night and asks; Rav Kahana distinguishes a man from a woman. Lines 20-25: Rav Yehuda: no dates in Nisan, Tishrei, eve of a Festival or of Shabbat; in Nisan and Tishrei a date for afterwards is set, on the eve of Shabbat not. Lines 25-27: Rav Nachman: none for those at the kallah or the Festival gathering; now that there are deceivers, we are concerned. Lines 27-31: the Mishnah's words on something with a guarantee; Rabbi teaches his son Rabbi Shimon that even a cow or donkey is returned for the father's honor; Rav Kahana asks Rav about a bed and a table; Rav answers with a verse. Lines 31-33: Mishnah on money of customs and tax collectors. Lines 33-34: baraita on a dinar and change. Lines 34-36: challenge from Shmuel and two answers, no fixed limit or self-appointed. Lines 36-42: second version, on kilayim and evading customs, with the baraita dispute and the same two answers. Lines 42-46: third version, on vows, same two answers. Lines 46-50: Rav Ashi: a non-Jewish collector; baraita, Rabbi Yishmael allows roundabout ways, Rabbi Akiva does not because of the sanctification of God's name. Lines 50-53: inference that without that reason one may; challenge from Rabbi Akiva's teaching, reported by Rabbi Shimon, that robbing a non-Jew is forbidden, from a verse; cut off, left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "if he does come we summon him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ואם לא יבא מזמנין אותו"
+   },
+   "problem": "Rashi says he is summoned again if he does NOT come on Thursday. The English drops the negative and reverses it.",
+   "fix": "for Thursday, and if he does not come we summon him"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "even if he has a fixed limit: \"In order to evade",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "שולחים שיבא ביום פלוני"
+   },
+   "problem": "This English belongs to Rashi line 61. Line 27 says: \"Nisan\" - we send word that he should come on such and such a day.",
+   "fix": "Nisan\" - we send word that he should come on such and such a day"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "Nisan\" - we send word that he should come on such and such a day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "יש לו קצבה: כדי להבריח את"
+   },
+   "problem": "This English belongs to Rashi line 27. Line 61 says: even if he has a fixed limit: \"In order to evade.",
+   "fix": "even if he has a fixed limit: \"In order to evade"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "Konam [permitted by vow] be all fruits to me",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "קונם כל פירות עלי"
+   },
+   "problem": "Konam is the language of a vow that forbids. The man vows that all fruits be forbidden to him if the grain is not the king's; the bracket says the opposite.",
+   "fix": "\"Konam [forbidden by vow] be all fruits to me"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; S2 beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "קובעים זמן שני וחמישי ושני"
+   },
+   "problem": "The page gives Rav Chisda's statement and Rav Kahana's distinction. Nothing on these lines says that the halacha follows it, and the source of the ruling is not named.",
+   "fix": "Leave empty, or: Rav Chisda rules that the court sets a date for Monday, Thursday and Monday, and writes the writ on the next day."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana, to Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אם היה דבר שיש בו אחריות חייב לשלם"
+   },
+   "problem": "These words are the quoted Mishnah that Rabbi goes on to explain. Rav Kahana speaks to Rav only from line 30, about a bed and a table.",
+   "fix": "Mishnah, quoted by the Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "his son Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "מתני ליה רבי לר\"ש בריה"
+   },
+   "problem": "The Hebrew says that Rabbi taught this to his son Rabbi Shimon, not Rav Kahana.",
+   "fix": "his son Rabbi Shimon"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "בעי מיניה רב כהנא מרב"
+   },
+   "problem": "The one who asks Rav about a bed and a table is Rav Kahana, not Rabbi Shimon. The page summary also says Rav Kahana.",
+   "fix": "Rav Kahana"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אלא אפילו פרה וחורש בה חמור ומחמר אחריו חייבין להחזיר מפני כבוד אביהן"
+   },
+   "problem": "Nothing on the page speaks about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[10].label",
+    "sugyot[3].argumentFlow[13].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "במוכס שאין לו קצבה דבי ר' ינאי אמרי במוכס העומד מאליו"
+   },
+   "problem": "Each version has two answers: no fixed limit, and acting on his own. The topic itself lists only two and its whats says \"Two answers are given\".",
+   "fix": "two answers"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "from the Mishnah \"after he is sold, he shall have redemption\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "ת\"ל אחרי נמכר גאולה תהיה לו"
+   },
+   "problem": "The words are a verse of the Torah, introduced by \"the verse says\" (Leviticus 25:48), not a Mishnah.",
+   "fix": "from the verse \"after he is sold, he shall have redemption\""
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "his teaching that robbing a non-Jew is permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "מנין לגזל כנעני שהוא אסור"
+   },
+   "problem": "Rabbi Akiva teaches that robbing a non-Jew is forbidden; that is why it challenges the inference.",
+   "fix": "his teaching that robbing a non-Jew is forbidden"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S3",
+   "rule": "P7, wording",
+   "quote": "All that week we do not tell",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "לשמוע הדרשה בכל שבת אין אומרים"
+   },
+   "problem": "The Hebrew has \"every Shabbat\" (or \"every week\"), which most simply goes with hearing the lecture. \"All that week\" adds \"that\" and joins the words to the next clause.",
+   "fix": "to hear the lecture every Shabbat. We do not tell",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 676,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page: only the packet was available.",
+  "The verse references (Leviticus 25:48, Proverbs 9:9) and outside Mishnah references in the shown English were checked from memory only, not against a text."
+ ]
+}

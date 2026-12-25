@@ -1,0 +1,336 @@
+{
+ "reviewId": "mc1-119a-c3",
+ "daf": "119a",
+ "pageReading": "Lines 1-2: the Gemara concludes from 'in any place' that Rabbi Yehuda refers to the latter clause, leniently; it affirms this. Lines 2-7: Mishnah quoted (not from produce watchmen); Rava bought vine bundles from a sharecropper, Abaye objected, Rava: a watchman has no share in the land, a sharecropper does. Lines 7-10: baraita on when to buy from watchmen (sitting and selling with baskets and scales; not if they say hide; at the garden entrance, not behind). Lines 10-14: robber; Rav: most his own, Shmuel: even a minority; Rav Yehuda instructed Adda per the minority view. Lines 14-19: informer's property, Rav Huna and Rav Yehuda, reasons for each. Lines 19-22: Rav Chisda's sharecropper, removed, verse applied to himself. Lines 22-33: Rav Huna and Rav Chisda on whose life in Job 27:8, verses and replies, left open. Lines 33-42: Rabbi Yochanan on robbing a perutah, four verses and what each adds, Saul and Nob. Lines 42-47: baraita on buying from women, charity collectors, olive pressers, Rabban Shimon ben Gamliel. Lines 47-49: Ravina in Machoza, Rabbah Tosfa'ah objects, Ravina answers. Lines 49-53: Mishnah on launderer, carder, tailor, carpenter. Lines 53-54: Gemara baraita on buying fluff from the launderer, who takes two upper threads; cut off at 'and not'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ושמואל אמר אפילו מיעוט"
+   },
+   "problem": "The one who says even a minority, opposite Rav, is Shmuel, not Rav Yehuda.",
+   "fix": "Shmuel"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel instructed Adda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "אורי ליה רב יהודה לאדא דיילא"
+   },
+   "problem": "Rav Yehuda, not Shmuel, instructed Adda.",
+   "fix": "Rav Yehuda instructed Adda"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna and Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "ממון מסור רב הונא ורב יהודה"
+   },
+   "problem": "The dispute about an informer's property is between Rav Huna and Rav Yehuda; the page summary on the same screen says so.",
+   "fix": "Rav Huna and Rav Yehuda"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "The Gemara disagrees: learn from it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ש\"מ אסיפא קאי ולקולא ש\"מ"
+   },
+   "problem": "The closing words affirm the conclusion; the Gemara does not disagree.",
+   "fix": "The Gemara affirms: learn from it."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "דלית ליה בגופא דארעא מידי אבל אריס"
+   },
+   "problem": "Nothing on the page states or derives a general rule that doubts are treated stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "הני לבני מחוזא דבר מועט נינהו"
+   },
+   "problem": "The page records Ravina's answer and never says that the halacha follows it.",
+   "fix": "Ravina's ruling in his answer: charity collectors may take a small thing and not a large one, and for the people of Machoza chains and bracelets are a small thing."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three upper threads",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "הכובס נוטל שני חוטין העליונים"
+   },
+   "problem": "The baraita says two upper threads, not three; the English shown beside it also says two.",
+   "fix": "two upper threads"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita goes craft by craft",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "מתני' מוכין שהכובס מוציא"
+   },
+   "problem": "The craft by craft rules with amounts, tools and place of work are the Mishnah's; the baraita here only speaks of the launderer.",
+   "fix": "The Mishnah goes craft by craft"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "אם היה שחור ע\"ג הלבן"
+   },
+   "problem": "The rule of black on white is part of the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 reflexive: who the verse is applied to",
+   "quote": "applied to him the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "סלקיה קרא אנפשיה"
+   },
+   "problem": "קרא אנפשיה means Rav Chisda applied the verse to himself (as Rashi explains, he is the righteous one who received the sinner's wealth), not to the sharecropper.",
+   "fix": "applied to himself the verse",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-119a-l19].en"
+   ],
+   "severity": "S2",
+   "rule": "reflexive: who the verse is applied to",
+   "quote": "the following verse <b>about him:</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-119a-l19",
+    "quote": "קְרָא אַנַּפְשֵׁיהּ"
+   },
+   "problem": "The Hebrew says Rav Chisda read the verse about himself, not about the sharecropper.",
+   "fix": "the following verse about himself",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-119a-l13].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss against Rashi",
+   "quote": "his <b>attendant, in accordance",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-119a-l13",
+    "quote": "לְאַדָּא דַּיָּילָא"
+   },
+   "problem": "The added word 'his' makes Adda Rav Yehuda's own attendant; Rashi calls him an attendant of the Sages.",
+   "fix": "an attendant of the Sages"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בפרק שני דע\"ז (דף כו:) דמותר"
+   },
+   "problem": "The Hebrew says permitted, the opposite.",
+   "fix": "that it is permitted"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the husband does mind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "ואין הבעל מקפיד"
+   },
+   "problem": "The Hebrew says the husband does not mind.",
+   "fix": "the husband does not mind"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "mind; and by law it is [the launderer's], and if someone does mind, this is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ומעלה עליו כאילו המית הגבעוני"
+   },
+   "problem": "This English belongs to Rashi line 64; line 42 speaks of counting it against Saul as if he killed the Gibeonite.",
+   "fix": "and it counts it against him as if he put the Gibeonites to death."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation",
+   "quote": "and it counts it against him as if he put the Gibeonites to death.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "מקפיד ומן הדין הן שלו"
+   },
+   "problem": "This English belongs to Rashi line 42; line 64 says the owner does not mind and by law it is the launderer's.",
+   "fix": "mind; and by law it is [the launderer's], and if someone does mind, this is not"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 91,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Vilna line 2 prints רב where the pointed text and English have Rava; the write-up follows the pointed text and the page alone cannot settle it (P20), though Abaye as objector favors Rava.",
+  "The words 'flesh of his sons and daughters' (line 38) and the English gloss calling it the second verse could not be matched to a verse from the page alone.",
+  "Bible citations were checked from memory, not against a Bible text.",
+  "Line breaks and layout against a printed scan."
+ ]
+}

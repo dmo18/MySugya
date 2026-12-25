@@ -1,0 +1,311 @@
+{
+ "reviewId": "mc1-78b-c2",
+ "daf": "78b",
+ "pageReading": "Lines 1: end of the 78a sentence (conceived from a kalut, per Rabbi Shimon). Lines 1-7: Rava asks whether a thief of a bull set aside for a vow of a burnt offering can repay a sheep (Rabbis) or bird (Rabbi Elazar ben Azarya); Mishnah quoted. Lines 7-10: he resolves that he can; Rav Aha son of Rav Ika teaches it as Rava's direct statement. Lines 10-12: Mishnah, cases paying double but not fourfold or fivefold. Lines 12-30: Rav and Levi on the one hundredth; baraita with first tanna, Rabbi, Rabbi Shimon ben Elazar; Rav follows another report of Rabbi Shimon ben Elazar; reasoning of each; two tannaim. Lines 30-35: baraitot on partners, Rav Nahman's first answer, Rava objects, second answer. Lines 35-41: Rabbi Yirmeya on thirty days, work, fetus (two versions), teiku. Lines 41-43: Rav Pappa, teiku. Lines 43-44: baraita begins on a thief who gave to another; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].argumentFlow[11].speaker",
+    "sugyot[1].argumentFlow[12].speaker",
+    "sugyot[1].argumentFlow[13].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Yehuda ben Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "דר' שמעון בן אלעזר אדר' שמעון בן"
+   },
+   "problem": "The page names Rabbi Shimon ben Elazar, not Rabbi Yehuda ben Elazar, in the baraitot, the reasoning and the contradiction.",
+   "fix": "Rabbi Shimon ben Elazar"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[10].speaker",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rabbi Shimon HaNasi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "רבי אומר"
+   },
+   "problem": "Rabbi on these lines is Rabbi Yehuda HaNasi; Rabbi Shimon HaNasi is a different name.",
+   "fix": "Rabbi Yehuda HaNasi"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "obligated the thief from the fourfold or fivefold payment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "הוי שיור ואינו משלם תשלום ארבעה וחמשה"
+   },
+   "problem": "Holding a part back exempts the thief from the fourfold or fivefold payment; it does not obligate him.",
+   "fix": "exempt the thief from the fourfold or fivefold payment"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita says that he pays the double payment",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "משלם תשלומי כפל ואינו משלם תשלומי ארבעה וחמשה"
+   },
+   "problem": "The statement that he pays the double payment in these cases is the Mishnah's, not a baraita's.",
+   "fix": "The Mishnah says that he pays the double payment."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "דתנן הרי עלי עולה"
+   },
+   "problem": "This step is the quoted Mishnah (introduced by דתנן), not words of Rava.",
+   "fix": "Mishnah (quoted)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 / added claim",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "בתר דאיבעיא הדר פשט"
+   },
+   "problem": "The page records that Rava resolved his question; it does not say that the halacha follows this conclusion.",
+   "fix": "Rava resolved that a thief who stole a bull set aside for a vow of a burnt offering can free himself with a sheep for the Rabbis, or a bird for Rabbi Elazar ben Azarya."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "כאן בשותף שטבח שלא לדעת חבירו"
+   },
+   "problem": "Nothing on the page speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three versions of the question use different reasons",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "הוי שיור או דלמא כיון דלמפרש מינה קאי לא הוי שיור איכא דאמרי"
+   },
+   "problem": "The question about the fetus is given in two versions only (the first and איכא דאמרי).",
+   "fix": "The two versions of the question use different reasons"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between the three views of a fetus",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "דמאן דאמר עובר ירך אמו הוא"
+   },
+   "problem": "There are two views of a fetus: it is its mother's thigh or it is not.",
+   "fix": "between the two views of a fetus"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three sides of Rav Pappa's question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מי אמרינן מאי דגנב הא לא זבין או דלמא"
+   },
+   "problem": "Rav Pappa's question has two sides, as the answer itself shows.",
+   "fix": "the two sides of Rav Pappa's question"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "who slaughtered with his fellow's knowledge\" - they pay between",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "מן הטמא כלומר יכול"
+   },
+   "problem": "The English belongs to another Rashi line; this line says 'from a non-kosher one. That is to say, one might think that just as I'.",
+   "fix": "from a non-kosher one. That is to say: one might think that just as I"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "from a non-kosher one. That is to say: one might think that just as I",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "שטבח לדעת חבירו"
+   },
+   "problem": "The English belongs to another Rashi line; this line says 'who slaughtered with his fellow's knowledge. They pay between'.",
+   "fix": "who slaughtered with his fellow's knowledge\" - they pay between"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "its fleece does count as holding back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "גיזותיה לא הוי שיור"
+   },
+   "problem": "Rashi says its fleece does NOT count as holding back (לא הוי שיור); the English says it does.",
+   "fix": "its fleece does not count as holding back"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it is not whole, he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "דליכא כולה חייב"
+   },
+   "problem": "Rashi says he is liable (חייב) although the animal is not whole; the English says exempt.",
+   "fix": "it is not whole, he is liable"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-078b-l34].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "which is why he is exempt from any payment",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-078b-l34",
+    "quote": "בשותף שטבח שלא לדעת חבירו"
+   },
+   "problem": "The exemption discussed is only from the fourfold or fivefold payment (the reason is וטבחו, about slaughter, see Rashi 57); the gloss says he is free of every payment, including the double payment.",
+   "fix": "which is why he is exempt from the fourfold or fivefold payment"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 484,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Sefaria verse numbering was checked from memory only (Exodus 21:37)."
+ ]
+}

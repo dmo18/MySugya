@@ -1,0 +1,203 @@
+{
+ "reviewId": "mc1-119a-c5",
+ "daf": "119a",
+ "pageReading": "Lines 1-2: the Gemara concludes from 'in any place' that Rabbi Yehuda (from 118b) addresses the latter clause, leniently. Lines 2-10: Mishnah quote on produce watchmen; Rava buys vine branches from a sharecropper, Abaye objects, answer that a sharecropper has a share; baraita: buy from watchmen selling openly with baskets and scales, not if told to hide, at garden entrance not behind. Lines 10-14: Rav and Shmuel on when one may buy from a robber; Rav Yehuda instructs Adda like the minority view. Lines 14-19: Rav Huna and Rav Yehuda on destroying an informer's property, reasons for both, undecided. Lines 19-22: Rav Chisda removes his sharecropper and applies Proverbs 13:22. Lines 22-33: Rav Huna and Rav Chisda on whose life in Job 27:8, verses and rereadings. Lines 33-42: Rabbi Yochanan, robbing a perutah is like taking a life; four verses and what each adds, Saul and Nob. Lines 42-49: baraita on buying from women, charity collectors, olive pressers, Rabban Shimon ben Gamliel; Ravina in Machoza and Rabbah Tosfa'ah. Lines 49-53: Mishnah on craftsmen's leftovers. Lines 53-54: Gemara baraita on the launderer, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "The baraita forbids it when they sit and sell",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לוקחין מהן כשהן יושבין ומוכרין"
+   },
+   "problem": "The baraita permits buying from produce watchmen when they sit and sell with baskets and scales before them; the correction says it forbids it.",
+   "fix": "The baraita permits it when they sit and sell with the baskets and scales before them, unless they said \"hide it\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שומרי פירות לוקחין מהן"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Huna instructed Adda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "אורי ליה רב יהודה לאדא דיילא"
+   },
+   "problem": "It is Rav Yehuda, not Rav Huna, who instructed Adda the attendant; the step's own source note says Rav Yehuda.",
+   "fix": "Rav Yehuda instructed Adda."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "אמר מותר לאבדו ביד וח\"א אסור"
+   },
+   "problem": "The Gemara gives a reason for each view about the informer's property and rules for neither; no halachic conclusion is stated, and the resolution field itself says so.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "dispute the Mishnah \"when God casts off his life\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "כי ישל אלוה נפשו"
+   },
+   "problem": "The words are a verse (Job 27:8), not a Mishnah.",
+   "fix": "Rav Huna and Rav Chisda dispute the verse \"when God casts off his life\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "five or five dinars",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מוכרת אשה בארבעה וחמשה דינר"
+   },
+   "problem": "Abba Shaul says four or five dinars.",
+   "fix": "four or five dinars"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (two entries exchanged)",
+   "quote": "[\"But the life of his sons and daughters, no\"] - for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "שומר שכרו הוא נוטל במעות"
+   },
+   "problem": "The English of Rashi 3 and Rashi 43 are exchanged: line 3 is about vine branches and the watchman's wage, line 43 is the lemma about the life of his sons and daughters.",
+   "fix": "rashi[3]: vine branches. \"A watchman\" - he takes his wage in money and has no share in the wood, but. rashi[43]: [\"But the life of his sons and daughters, no\"] - for"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that it is forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "דמותר"
+   },
+   "problem": "Rashi says it is permitted (to destroy an informer's body by hand), not forbidden.",
+   "fix": "in the second chapter of Avodah Zarah (26b) that it is permitted"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "do crush him over them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "בשעריך אל תדכאהו בם"
+   },
+   "problem": "Rashi says do NOT crush him over them; the English drops the negation.",
+   "fix": "in your gates: do not crush him over them."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 91,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Tosefta references and verse chapter numbers in the shown English were checked from memory only, not against a source.",
+  "The pointed text reads Rava on line 2 where the unpointed Vilna line reads Rav; the write-up follows the pointed text and the print could not be checked from the packet.",
+  "The Mishnah text reads planks (nesarim) at line 53 while Rashi's lemma reads sawdust; the write-up follows Rashi."
+ ]
+}
