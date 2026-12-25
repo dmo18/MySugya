@@ -1,0 +1,309 @@
+{
+ "reviewId": "mc1-48b-c2",
+ "daf": "48b",
+ "pageReading": "Lines 1-5: (continuing 48a, Rava or Rav Pappa) both with or both without permission: injured each other liable, injured by one another exempt; inference: if one has permission and one not, the former is exempt, the latter liable. Lines 5-15: Mishnah line, ox fell into pit and fouled water, liable; Rava: only at time of fall (ox a pit, water utensils); fits Shmuel not Rav; restated: body liable, smell exempt as gerama. Lines 15-26: father or son inside, pays kofer; but it is a tam; Rav: muad to fall on people in pits; Rav Yosef: saw grass; Shmuel: R. Yosei HaGelili, half kofer; Ulla: R. Yosei HaGelili holding like R. Tarfon, full kofer; fits Ulla, for Shmuel usual case. Lines 26-52: brought in with permission; Rav like tanna kamma, Shmuel like Rabbi; baraita 'guard it' / 'I will guard it'; contradiction; R. Elazar two teachers, Rava all Rabbis, Rav Pappa all Rabbi holding like R. Tarfon (full vs half damage). Lines 52-56: new Mishnah, ox aiming at another exempt from offspring, person pays; assessment; Rabban Shimon ben Gamliel cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the owner is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "נפל לבור והבאיש מימיו חייב"
+   },
+   "problem": "The Hebrew says he is liable; the step says exempt.",
+   "fix": "If the ox fell into a pit and fouled its water, the owner is liable."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "baraita, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "נפל לבור והבאיש"
+   },
+   "problem": "The quoted line is the Mishnah's (the passage Rava limits with לא שנו), not a baraita.",
+   "fix": "Mishnah, quoted by the Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר רבא לא שנו"
+   },
+   "problem": "The limitation 'taught only at the time of the fall' is Rava's statement, not the Mishnah's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says it follows Rabbi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ושמואל אמר הלכתא כרבי"
+   },
+   "problem": "It is Shmuel, not Rava, who says the halakha follows Rabbi.",
+   "fix": "Shmuel says it follows Rabbi."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav; Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "ושמואל אמר הלכתא כרבי"
+   },
+   "problem": "The second party to the dispute is Shmuel, not Rava.",
+   "fix": "Rav; Shmuel. Shmuel said that the halakha is like Rabbi."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel says that the whole baraita is the Rabbis",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר כולה רבנן היא"
+   },
+   "problem": "The answer that the whole baraita is the Rabbis is Rava's (line 43 ends רבא, line 44 אמר), not Shmuel's.",
+   "fix": "Rava says that the whole baraita is the Rabbis"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמר כולה רבנן היא"
+   },
+   "problem": "These fields give Rava's answer to Shmuel.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "מי ששנה זו לא שנה זו"
+   },
+   "problem": "The topic is unresolved (three answers, no decision), yet a final ruling is filled in and says the halakha follows it.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "added later practice, beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "אורחיה דמילתא קתני"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 background contradicts previous amud",
+   "quote": "Rava said that if someone brought his ox into a homeowner's courtyard without permission",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שניהם ברשות או שניהם שלא ברשות"
+   },
+   "problem": "The statement right before 'they follow their own reasoning' on 48a (lines 45-46) is Rava's case of a person who entered the courtyard (נכנס לחצר), not of someone who brought in his ox; the ox case (48a lines 37-39) is a different statement.",
+   "fix": "Rava said that if someone entered a homeowner's courtyard without permission and injured the homeowner, or the homeowner was injured by him, he is liable."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (dropped negation)",
+   "quote": "between one who intends and one who does intend",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "בין מתכוין לשאין מתכוין"
+   },
+   "problem": "Rashi contrasts one who intends with one who does not intend.",
+   "fix": "between one who intends and one who does not intend"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and injured each other are obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "זה את זה פטורין"
+   },
+   "problem": "פטורין means they are exempt, not obligated.",
+   "fix": "and injured each other are exempt"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged Rashi English)",
+   "quote": "But this one did not come up from the pit by itself,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "הא לית ליה תורת בור"
+   },
+   "problem": "This English belongs to Rashi 27; line 15 says 'to say; this one does not have the law of a pit'.",
+   "fix": "to say\" - for this does not have the law of a pit,"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (exchanged Rashi English)",
+   "quote": "for [according to Rav] this does not have the law of a pit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "לא עלה מן הבור מאליו"
+   },
+   "problem": "This English belongs to Rashi 15; line 27 says 'but this one did not come up from the pit by itself'.",
+   "fix": "But this one did not come up from the pit by itself,"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-048b-l11].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss contradicting Rashi",
+   "quote": "with its body,</b> i.e., its carcass",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-048b-l11",
+    "quote": "הִבְאִישׁ מֵרֵיחוֹ"
+   },
+   "problem": "The gloss identifies 'its body' as the carcass; Rashi (entry 17) explains it as the ox being dirty with mud, and ties the carcass to the smell case (entries 18-20).",
+   "fix": "with its body, i.e., it was dirty with mud",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 614,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Letters of the Hebrew against a printed page",
+  "Verses or other amudim cited by Rashi, beyond what the packet shows"
+ ]
+}

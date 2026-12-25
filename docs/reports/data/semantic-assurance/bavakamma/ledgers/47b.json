@@ -1,0 +1,7857 @@
+{
+ "module": "bavakamma",
+ "daf": "47b",
+ "candidateFingerprint": "40acfc4d1e3ce234dcb39cb8d10df4770cb6ee9bf0440e9d922e709bb7069837",
+ "topics": [
+  {
+   "sugyaId": "bavakamma-047b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 7
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "47a",
+    "startVilnaLine": 19,
+    "endVilnaLine": 26,
+    "justification": "The Mishnah opens at the end of 47a line 19, its case of the ox brought in without permission starts on 47a line 25, and the sentence runs on into 47b line 1."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read all five steps against lines 1 to 7; each verdict of exempt or liable matches the Hebrew."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Five speaker fields: Mishnah for the clauses, Rabbi Yehuda HaNasi for the words after \"Rabbi says\" on line 6."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Step speakers agree with the title, overview and quiz, which all give the dissent to Rabbi Yehuda HaNasi."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Aha moment, blocker, anchor and misconception all keep the ox owner and courtyard owner as in the steps."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution leaves two opinions side by side and picks neither."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing beyond the end of the Mishnah on line 7 appears in this topic."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "The kofer, the father or son and the pit are all on lines 3 to 5; the homeowner's kinship is credited to Rashi."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz items answer from lines 5 to 7."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The final ruling field is empty, which fits an undecided dispute."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The first two sentences of the page summary match lines 5 to 7; the rest was read against the later topics."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "All learning fields read against lines 1 to 7; subjects of liable are right."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception about paying for one's goring ox is answered by the exemption on line 2."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "This topic lists no related topic."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Two items, the opposite gorings and the ox in the pit, both on lines 1 to 4."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Nine step and quiz links on lines 1 to 7 each land on the words their note names."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links lie in lines 1 to 7; only the background item uses 47a."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "The kofer, the payment for a life.",
+     "claims": [
+      {
+       "claim": "the kofer is what is paid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "משלם את הכופר"
+       }
+      },
+      {
+       "claim": "it is paid where a person was in the pit, so for a life",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "היה אביו או בנו לתוכו משלם את הכופר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "הכופר",
+     "claims": [
+      {
+       "claim": "the headword stands in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "הכופר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "hakofer",
+     "claims": [
+      {
+       "claim": "hakofer transliterates the word with its article",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "הכופר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Guarding, taking care that no harm is done.",
+     "claims": [
+      {
+       "claim": "guarding is the thing a person accepts upon himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "קביל עליה נטירותא"
+       }
+      },
+      {
+       "claim": "Rashi: guarding that his pots do no harm",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "קביל עליה קדר נטירותא דלא ליזקו קדירותיו לבעל החצר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "נטירותא",
+     "claims": [
+      {
+       "claim": "the headword stands in the Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "נטירותא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "netiruta",
+     "claims": [
+      {
+       "claim": "netiruta transliterates this word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "נטירותא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "When nothing is specified.",
+     "claims": [
+      {
+       "claim": "the word is used of a grant with nothing spelled out, against explicit acceptance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בסתמא נמי קבולי קביל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "בסתמא",
+     "claims": [
+      {
+       "claim": "the headword stands in the question on the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בסתמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "bistama",
+     "claims": [
+      {
+       "claim": "bistama transliterates this word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בסתמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Poison.",
+     "claims": [
+      {
+       "claim": "the thing put before the animal is poison",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הנותן סם המות לפני בהמת חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "סם המות",
+     "claims": [
+      {
+       "claim": "the headword stands in the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "סם המות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "sam hamavet",
+     "claims": [
+      {
+       "claim": "sam hamavet transliterates these words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "סם המות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "In the law of Heaven, as opposed to human law.",
+     "claims": [
+      {
+       "claim": "liable in the law of Heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "וחייב בדיני שמים"
+       }
+      },
+      {
+       "claim": "set against human law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "פטור מדיני אדם וחייב בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "בדיני שמים",
+     "claims": [
+      {
+       "claim": "the headword stands in the baraita on poison",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "bedinei shamayim",
+     "claims": [
+      {
+       "claim": "bedinei shamayim transliterates these words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "A plant that the Gemara treats like produce. Rashi: a grass that is usually eaten, and it is poison for an animal.",
+     "claims": [
+      {
+       "claim": "the Gemara equates it with produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "באפרזתא דהיינו פירי"
+       }
+      },
+      {
+       "claim": "Rashi: a grass usually eaten that is poison for an animal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         22
+        ],
+        "quote": "עשב דעבידא למיכליה והוא סם המות לבהמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "אפרזתא",
+     "claims": [
+      {
+       "claim": "the headword stands in the second answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "באפרזתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "afrazta",
+     "claims": [
+      {
+       "claim": "afrazta is the word without its prefix",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "באפרזתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the end of a Mishnah about an ox in a homeowner's courtyard: with permission, the owner of the courtyard is liable, and Rabbi Yehuda HaNasi says that he is not liable until he accepts upon himself to guard. The Gemara finds that the clauses of the Mishnah seem to follow different opinions. Rabbi Zeira says that the one who taught this did not teach that, and Rava says that it is all the opinion of the Rabbis. Rav then says that the owner of the produce is liable only where the animal slipped on it, but if it ate, he is exempt. The reason given is that it should not have eaten. Rav Sheshet and the Gemara raise three baraitot against this, and each is answered. The last question is whether one who accepts to guard accepts guarding from his own alone or also from the world at large, and it is still open at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "the amud opens inside a Mishnah about an ox and a homeowner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ונגחו שורו של בעל הבית או שנשכו כלבו של בעל הבית פטור"
+       }
+      },
+      {
+       "claim": "with permission the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      },
+      {
+       "claim": "Rabbi: not liable until he accepts to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי אומר בכולן אינו חייב עד שיקבל עליו לשמור"
+       }
+      },
+      {
+       "claim": "the clauses seem to follow different opinions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רישא וסיפא רבי ומציעתא רבנן"
+       }
+      },
+      {
+       "claim": "Rabbi Zeira: who taught this did not teach that",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אמר ר' זירא תברא מי ששנה זו לא שנה זו"
+       }
+      },
+      {
+       "claim": "Rava: all of it is the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "רבא אמר כולה רבנן היא"
+       }
+      },
+      {
+       "claim": "Rav: only where it slipped, but if it ate he is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן אבל אכלה פטור"
+       }
+      },
+      {
+       "claim": "the one liable is the owner of the produce",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אם הוזקה בהן בעל הפירות חייב"
+       }
+      },
+      {
+       "claim": "the reason: it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מאי טעמא הוה לה שלא תאכל"
+       }
+      },
+      {
+       "claim": "first baraita, raised by Rav Sheshet",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דתניא הנותן סם המות"
+       }
+      },
+      {
+       "claim": "it is answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אמרי הוא הדין אפילו פירות נמי פטור מדיני אדם"
+       }
+      },
+      {
+       "claim": "second baraita, the woman grinding wheat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מיתיבי האשה שנכנסה לטחון"
+       }
+      },
+      {
+       "claim": "it is answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ומי עדיפא ממתניתין דאוקימנא שהוחלקה בהן"
+       }
+      },
+      {
+       "claim": "third baraita, the ox that ate wheat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ת\"ש הכניס שורו לחצר"
+       }
+      },
+      {
+       "claim": "it is answered by Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רבא ברשות אשלא ברשות קרמית"
+       }
+      },
+      {
+       "claim": "last question: guarding from his own or from the world at large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דנפשיה הוא דקביל עליה או דלמא אפילו נטירותא דעלמא"
+       }
+      },
+      {
+       "claim": "still open where the amud breaks off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ואי בעל השור מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].label",
+     "class": "SEMANTIC",
+     "value": "The homeowner's ox or dog hurts it",
+     "claims": [
+      {
+       "claim": "the homeowner's ox hurts it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ונגחו שורו של בעל הבית"
+       }
+      },
+      {
+       "claim": "the homeowner's dog hurts it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שנשכו כלבו של בעל הבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The homeowner's ox gored it",
+     "claims": [
+      {
+       "claim": "the homeowner's ox gored it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ונגחו שורו של בעל הבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "His dog bit it: exempt",
+     "claims": [
+      {
+       "claim": "his dog bit it and he is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שנשכו כלבו של בעל הבית פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah (continued from 47a)",
+     "claims": [
+      {
+       "claim": "these are the Mishnah's words, which run on into this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ברשות ונגחו שורו"
+       }
+      },
+      {
+       "claim": "the Gemara opens only after them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "גמ' טעמא דשלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].text",
+     "class": "SEMANTIC",
+     "value": "If the homeowner's ox gored it, or the homeowner's dog bit it, he is exempt.",
+     "claims": [
+      {
+       "claim": "the homeowner's ox gored it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ונגחו שורו של בעל הבית"
+       }
+      },
+      {
+       "claim": "his dog bit it, exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שנשכו כלבו של בעל הבית פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines rule that the homeowner is exempt when his ox or dog hurt the animal."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].label",
+     "class": "SEMANTIC",
+     "value": "It gores the homeowner's ox",
+     "claims": [
+      {
+       "claim": "it gores the homeowner's ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נגח הוא שורו של בעל הבית חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The homeowner's ox: liable",
+     "claims": [
+      {
+       "claim": "the homeowner's ox: liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "שורו של בעל הבית חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "still the Mishnah, before the Gemara heading on line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נגח הוא שורו של בעל הבית חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].text",
+     "class": "SEMANTIC",
+     "value": "If it gored the homeowner's ox, the owner of the ox that gored is liable.",
+     "claims": [
+      {
+       "claim": "it gored the homeowner's ox and its owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נגח הוא שורו של בעל הבית חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The line rules liability for goring the homeowner's ox."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].label",
+     "class": "SEMANTIC",
+     "value": "It falls into the pit",
+     "claims": [
+      {
+       "claim": "it falls into the pit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "נפל לבורו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Fouled its water; his father or son",
+     "claims": [
+      {
+       "claim": "fouled its water",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "והבאיש מימיו חייב"
+       }
+      },
+      {
+       "claim": "his father or son",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "היה אביו או בנו לתוכו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Pays the kofer",
+     "claims": [
+      {
+       "claim": "he pays the kofer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "משלם את הכופר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "Rashi heads this very case as Mishnah",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "מתני' היה אביו או בנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].text",
+     "class": "SEMANTIC",
+     "value": "If it fell into his pit and fouled its water, the owner of the ox is liable. If his father or his son was in it, he pays the kofer, the payment for a life. Rashi explains that this is the homeowner's father or son.",
+     "claims": [
+      {
+       "claim": "it fell into his pit and fouled the water: liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "נפל לבורו והבאיש מימיו חייב"
+       }
+      },
+      {
+       "claim": "father or son in it: he pays the kofer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "היה אביו או בנו לתוכו משלם את הכופר"
+       }
+      },
+      {
+       "claim": "Rashi: the homeowner's father or son",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "היה אביו או בנו. של בעל הבית בתוכו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines rule liability for the fouled water and payment of the kofer."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].label",
+     "class": "SEMANTIC",
+     "value": "Brought in with permission",
+     "claims": [
+      {
+       "claim": "brought in with permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ואם הכניס ברשות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Brought in with permission",
+     "claims": [
+      {
+       "claim": "he brought it in with permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ואם הכניס ברשות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The courtyard owner is liable",
+     "claims": [
+      {
+       "claim": "the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "the Mishnah's clause, given before Rabbi's words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].text",
+     "class": "SEMANTIC",
+     "value": "If he brought it in with permission, the owner of the courtyard is liable.",
+     "claims": [
+      {
+       "claim": "with permission, the owner of the courtyard is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The line rules the courtyard owner liable when there was permission."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Not until he accepts to guard",
+     "claims": [
+      {
+       "claim": "not liable until he accepts to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "In all of them he is not liable",
+     "claims": [
+      {
+       "claim": "in all of them he is not liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "רבי אומר בכולן אינו חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Until he accepts to guard",
+     "claims": [
+      {
+       "claim": "until he accepts to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda HaNasi",
+     "claims": [
+      {
+       "claim": "the speaker is Rabbi, that is Rabbi Yehuda HaNasi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "רבי אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].text",
+     "class": "SEMANTIC",
+     "value": "In all of them he is not liable until he accepts upon himself to guard.",
+     "claims": [
+      {
+       "claim": "in all of them not liable until he accepts to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי אומר בכולן אינו חייב עד שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi states a view against the preceding clause, so it is a dispute."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A list of short Mishnah cases with one dissenting view, with no give and take."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If a homeowner lets someone bring an ox into his courtyard, has he also agreed to guard it?",
+     "claims": [
+      {
+       "claim": "bringing an ox in with permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      },
+      {
+       "claim": "whether he has accepted to guard is what Rabbi turns on",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "The Mishnah: an ox in the homeowner's courtyard, and Rabbi Yehuda HaNasi's view",
+     "claims": [
+      {
+       "claim": "the Mishnah on an ox and a homeowner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ונגחו שורו של בעל הבית"
+       }
+      },
+      {
+       "claim": "the view of Rabbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "רבי אומר בכולן אינו חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens in the middle of a Mishnah about an ox in a homeowner's courtyard. If the homeowner's ox gored it, or his dog bit it, he is exempt. If it gored the homeowner's ox, the owner of the ox that gored is liable, and he is liable too if it fell into the homeowner's pit and fouled the water. If his father or son was in the pit (Rashi: the homeowner's father or son), the ox's owner pays the kofer (the payment for a life). But if he brought the ox in with permission, the owner of the courtyard is liable. Rabbi Yehuda HaNasi, called simply Rabbi on the page, says: in all these cases he is not liable until he accepts upon himself to guard.",
+     "claims": [
+      {
+       "claim": "the amud opens mid-Mishnah on the ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ברשות ונגחו שורו"
+       }
+      },
+      {
+       "claim": "homeowner's ox gored it or dog bit it: exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ונגחו שורו של בעל הבית או שנשכו כלבו של בעל הבית פטור"
+       }
+      },
+      {
+       "claim": "it gored his ox: its owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נגח הוא שורו של בעל הבית חייב"
+       }
+      },
+      {
+       "claim": "fell into the pit and fouled the water: liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "נפל לבורו והבאיש מימיו חייב"
+       }
+      },
+      {
+       "claim": "father or son in the pit: kofer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "היה אביו או בנו לתוכו משלם את הכופר"
+       }
+      },
+      {
+       "claim": "Rashi: the homeowner's father or son",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "היה אביו או בנו. של בעל הבית בתוכו"
+       }
+      },
+      {
+       "claim": "with permission the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      },
+      {
+       "claim": "Rabbi: in all of them not until he accepts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי אומר בכולן אינו חייב עד שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "In the first cases the homeowner is exempt even though it was his own ox that gored or his own dog that bit.",
+     "claims": [
+      {
+       "claim": "exempt though it was his own ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ונגחו שורו של בעל הבית"
+       }
+      },
+      {
+       "claim": "exempt though it was his own dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שנשכו כלבו של בעל הבית פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Mishnah lists what may happen to the ox and what the ox may do, and then sets against these the case in which it was brought in with permission.",
+     "claims": [
+      {
+       "claim": "what may happen to the ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ונגחו שורו של בעל הבית או שנשכו כלבו של בעל הבית פטור"
+       }
+      },
+      {
+       "claim": "what the ox may do",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נגח הוא שורו של בעל הבית חייב"
+       }
+      },
+      {
+       "claim": "against these, the case with permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Mishnah holds the owner of the courtyard liable when the ox came in with permission. Rabbi Yehuda HaNasi says that he is not liable until he accepts upon himself to guard.",
+     "claims": [
+      {
+       "claim": "with permission the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      },
+      {
+       "claim": "Rabbi: not until he accepts to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי אומר בכולן אינו חייב עד שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "When an ox is hurt or does harm in someone else's courtyard, who pays?",
+     "claims": [
+      {
+       "claim": "an ox is hurt there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "שנשכו כלבו של בעל הבית פטור"
+       }
+      },
+      {
+       "claim": "an ox does harm there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נגח הוא שורו של בעל הבית חייב"
+       }
+      },
+      {
+       "claim": "who pays when it came with permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The word \"liable\" changes its subject. In the cases of goring the homeowner's ox and fouling the water it is the owner of the ox who is liable; in the case with permission it is the owner of the courtyard.",
+     "claims": [
+      {
+       "claim": "goring: the ox's owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נגח הוא שורו של בעל הבית חייב"
+       }
+      },
+      {
+       "claim": "fouled water: the ox's owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "נפל לבורו והבאיש מימיו חייב"
+       }
+      },
+      {
+       "claim": "with permission: the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "With permission, the owner of the courtyard is liable; Rabbi Yehuda HaNasi: not until he accepts upon himself to guard.",
+     "claims": [
+      {
+       "claim": "with permission, the courtyard owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      },
+      {
+       "claim": "Rabbi: not until he accepts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי אומר בכולן אינו חייב עד שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Mishnah leaves two opinions side by side: with permission the owner of the courtyard is liable, or he is not liable until he accepts upon himself to guard.",
+     "claims": [
+      {
+       "claim": "first opinion: the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      },
+      {
+       "claim": "second opinion: not until he accepts to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי אומר בכולן אינו חייב עד שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's first opinion makes the owner of the courtyard liable when the ox was brought in with permission. Rabbi Yehuda HaNasi requires that he accept the guarding upon himself.",
+     "claims": [
+      {
+       "claim": "first opinion: liable with permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      },
+      {
+       "claim": "Rabbi requires acceptance of the guarding",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway sets out what each opinion ties liability to, without deciding."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says that he is exempt when his ox gored it or his dog bit it. It makes the owner of the courtyard liable in the case where the ox was brought in with permission.",
+     "claims": [
+      {
+       "claim": "exempt when his ox gored or his dog bit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ונגחו שורו של בעל הבית או שנשכו כלבו של בעל הבית פטור"
+       }
+      },
+      {
+       "claim": "liable where the ox came with permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The homeowner must pay when his ox gores the other ox, because it was his animal that did the harm.",
+     "claims": [
+      {
+       "claim": "the mistaken belief is refuted by the ruling of exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ונגחו שורו של בעל הבית או שנשכו כלבו של בעל הבית פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud (47a): the Mishnah there speaks of a potter who brings his pots, a person who brings his produce, and a person who brings his ox into a homeowner's courtyard without permission. The case of the ox without permission begins there and continues here.",
+     "claims": [
+      {
+       "claim": "a potter who brought pots without permission",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "הקדר שהכניס קדרותיו לחצר בעל הבית שלא ברשות"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "a person who brought produce without permission",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הכניס פירותיו לחצר בעה\"ב שלא ברשות"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "a person who brought his ox without permission, continuing here",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "הכניס שורו לחצר בעל הבית שלא ברשות"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The owner of the courtyard.",
+     "claims": [
+      {
+       "claim": "the owner of the courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "An ox is brought into a courtyard with permission. According to the Mishnah's first opinion, who is liable?",
+     "claims": [
+      {
+       "claim": "an ox brought in with permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ואם הכניס ברשות"
+       }
+      },
+      {
+       "claim": "who is liable, in the opinion stated before Rabbi's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The courtyard owner is liable",
+     "claims": [
+      {
+       "claim": "the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "That he accept upon himself to guard.",
+     "claims": [
+      {
+       "claim": "that he accept upon himself to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does Rabbi Yehuda HaNasi require before the owner of the courtyard is liable?",
+     "claims": [
+      {
+       "claim": "Rabbi makes liability wait on a condition",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רבי אומר בכולן אינו חייב עד שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Until he accepts to guard",
+     "claims": [
+      {
+       "claim": "until he accepts to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "שיקבל עליו לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The homeowner's ox goring the ox that was brought in, beside the ox that was brought in goring the homeowner's ox",
+     "claims": [
+      {
+       "claim": "the homeowner's ox gores the one brought in",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ונגחו שורו של בעל הבית"
+       }
+      },
+      {
+       "claim": "the one brought in gores the homeowner's ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נגח הוא שורו של בעל הבית חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It sets two gorings in opposite directions side by side."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "An ox that fell into the homeowner's pit and fouled its water",
+     "claims": [
+      {
+       "claim": "the ox fell into the pit and fouled its water",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "נפל לבורו והבאיש מימיו חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "object",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It pictures a single thing, the ox in the pit with its water."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-047b-s02",
+   "lineRange": {
+    "startVilnaLine": 7,
+    "endVilnaLine": 20
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Six steps read against lines 7 to 20; the potter and courtyard owner are never exchanged."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rabbi Zeira on line 17 and Rava on line 18 are named for their own answers."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The quiz, resolution and steps agree on which answer is Rabbi Zeira's and which is Rava's."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "The takeaway and misconception use Rava's reading and say so."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution says the Gemara does not choose, and line 20 ends without a decision."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "No material from the produce case or the next amud appears here."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "What the potter accepted is credited to Rashi, whose entries 3 to 18 were read."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Quiz items on the middle clause and on the two answers fit lines 13 to 18."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The final ruling field is empty, as suits two unreconciled answers."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The summary's sentences on Rabbi Zeira and Rava match lines 17 and 18."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "The blocker follows Rashi 4 to 11, and the tension follows lines 8 to 13."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception of mutual guarding is answered from Rashi 17 and 18."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The link to the Mishnah topic rests on Rabbi's words, quoted again on line 15."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The broken pots and the three labelled clauses match lines 16 to 20."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step and quiz links checked one by one on lines 8 to 20."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links are within lines 7 to 20."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s02-step-01].label",
+     "class": "SEMANTIC",
+     "value": "With permission the potter is not liable",
+     "claims": [
+      {
+       "claim": "with permission the potter is not liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "הא ברשות לא מיחייב בעל קדירות בנזקי בהמתו דבעל חצר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "With permission he is not liable",
+     "claims": [
+      {
+       "claim": "with permission he is not liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "הא ברשות לא מיחייב בעל קדירות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "We do not say he accepted",
+     "claims": [
+      {
+       "claim": "we do not say he accepted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ולא אמרינן קבולי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Guarding the animal",
+     "claims": [
+      {
+       "claim": "the guarding is of the animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "נטירותא דבהמתו דבעל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara's own inference, under its heading",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "גמ' טעמא דשלא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].text",
+     "class": "SEMANTIC",
+     "value": "The reason is that it was without permission. With permission, the owner of the pots is not liable for harm to the courtyard owner's animal, and we do not say that he accepted to guard the courtyard owner's animal.",
+     "claims": [
+      {
+       "claim": "the reason is that it was without permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "טעמא דשלא ברשות"
+       }
+      },
+      {
+       "claim": "with permission he is not liable for harm to the animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "הא ברשות לא מיחייב בעל קדירות בנזקי בהמתו דבעל חצר"
+       }
+      },
+      {
+       "claim": "we do not say he accepted to guard it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "ולא אמרינן קבולי קביל בעל קדירות נטירותא דבהמתו דבעל חצר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].type",
+     "class": "METADATA",
+     "value": "inference",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara derives the case with permission from the words of the case without it."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].label",
+     "class": "SEMANTIC",
+     "value": "This is Rabbi Yehuda HaNasi",
+     "claims": [
+      {
+       "claim": "it is the view of Rabbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מני רבי היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "It is Rabbi",
+     "claims": [
+      {
+       "claim": "it is Rabbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מני רבי היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "He has not accepted to guard",
+     "claims": [
+      {
+       "claim": "the words for having accepted to guard, after the \"not\" that ends line 11",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דאמר כל בסתמא לא קביל עליה נטירותא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks and answers whose view it is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מני רבי היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].text",
+     "class": "SEMANTIC",
+     "value": "Whose opinion is this? It is Rabbi Yehuda HaNasi, who says that whenever nothing is specified, he has not accepted to guard.",
+     "claims": [
+      {
+       "claim": "whose is it? Rabbi's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מני רבי היא"
+       }
+      },
+      {
+       "claim": "he says that when nothing is specified he has not accepted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דאמר כל בסתמא לא קביל עליה נטירותא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].type",
+     "class": "METADATA",
+     "value": "identification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words ask whose view this is and name Rabbi."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].label",
+     "class": "SEMANTIC",
+     "value": "The next clause is the Rabbis",
+     "claims": [
+      {
+       "claim": "the latter clause brings us to the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אתאן לרבנן דאמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "We have come to the Rabbis",
+     "claims": [
+      {
+       "claim": "we have come to the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אתאן לרבנן דאמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "He accepts to guard",
+     "claims": [
+      {
+       "claim": "he accepts to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "קבולי קביל עליה נטירותא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara raises the latter clause against itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אימא סיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].text",
+     "class": "SEMANTIC",
+     "value": "Say the latter clause: if he brought them in with permission, the owner of the courtyard is liable. Here we have come to the Rabbis, who say that even when nothing is specified he accepts to guard.",
+     "claims": [
+      {
+       "claim": "say the latter clause: with permission the owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אימא סיפא אם הכניס ברשות בעל חצר חייב"
+       }
+      },
+      {
+       "claim": "we have come to the Rabbis, who say he accepts even unspecified",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אתאן לרבנן דאמרי בסתמא נמי קבולי קביל עליה נטירותא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The latter clause is brought against the identification just made."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].label",
+     "class": "SEMANTIC",
+     "value": "Three clauses, two opinions",
+     "claims": [
+      {
+       "claim": "three clauses split between two opinions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רישא וסיפא רבי ומציעתא רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "In all of them he is not liable",
+     "claims": [
+      {
+       "claim": "in all of them he is not liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "רבי אומר בכולן אינו חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "First and last are Rabbi",
+     "claims": [
+      {
+       "claim": "first and last are Rabbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "רישא וסיפא רבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "The Rabbis",
+     "claims": [
+      {
+       "claim": "the middle is the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ומציעתא רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara adds a further point to its own question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "ותו רבי אומר בכולן אינו חייב עד שיקבל עליו בעל הבית לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].text",
+     "class": "SEMANTIC",
+     "value": "And further, Rabbi Yehuda HaNasi says that in all of them he is not liable until the homeowner accepts upon himself to guard. Are the first and last clauses Rabbi Yehuda HaNasi and the middle one the Rabbis?",
+     "claims": [
+      {
+       "claim": "further, Rabbi says not until the homeowner accepts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "ותו רבי אומר בכולן אינו חייב עד שיקבל עליו בעל הבית לשמור"
+       }
+      },
+      {
+       "claim": "first and last Rabbi, the middle the Rabbis?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רישא וסיפא רבי ומציעתא רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A further clause sharpens the difficulty that the Mishnah alternates between views."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Two different teachers",
+     "claims": [
+      {
+       "claim": "one taught this and another taught that",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מי ששנה זו לא שנה זו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The one who taught this",
+     "claims": [
+      {
+       "claim": "the one who taught this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "מי ששנה זו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Did not teach that",
+     "claims": [
+      {
+       "claim": "did not teach that",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מי ששנה זו לא שנה זו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Zeira",
+     "claims": [
+      {
+       "claim": "the speaker is Rabbi Zeira",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר' זירא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].text",
+     "class": "SEMANTIC",
+     "value": "The clauses do not fit together: the one who taught this did not teach that. Rashi explains that two tannaim differ about what the Rabbis hold: one says that the Rabbis disagree with Rabbi Yehuda HaNasi, and one says that they do not.",
+     "claims": [
+      {
+       "claim": "the clauses clash, the teacher of one did not teach the other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אמר ר' זירא תברא מי ששנה זו לא שנה זו"
+       }
+      },
+      {
+       "claim": "Rashi: tannaim differ about the Rabbis' view",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ותנאי היא אליבא דרבנן"
+       }
+      },
+      {
+       "claim": "Rashi: one says they disagree with Rabbi, one says not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "מר סבר פליגי רבנן עליה דרבי ומר סבר לא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Zeira resolves the difficulty by assigning the clauses to different teachers."
+    },
+    {
+     "path": "argumentFlow[s02-step-06].label",
+     "class": "SEMANTIC",
+     "value": "It is all the Rabbis",
+     "claims": [
+      {
+       "claim": "it is all the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כולה רבנן היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "All of it is the Rabbis",
+     "claims": [
+      {
+       "claim": "all of it is the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "כולה רבנן היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "He accepted to guard the pots",
+     "claims": [
+      {
+       "claim": "he accepted to guard the pots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שמירת קדירות קבל עליו בעל החצר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Broken by the wind",
+     "claims": [
+      {
+       "claim": "broken by the wind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "נשברו ברוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "the speaker is Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "רבא אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].text",
+     "class": "SEMANTIC",
+     "value": "All of it is the Rabbis. With permission, the owner of the courtyard accepted upon himself to guard the pots, even if they were broken by the wind. Rashi explains that the owner of the pots did not accept anything upon himself.",
+     "claims": [
+      {
+       "claim": "all of it is the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "רבא אמר כולה רבנן היא"
+       }
+      },
+      {
+       "claim": "with permission he accepted to guard the pots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "וברשות שמירת קדירות קבל עליו בעל החצר"
+       }
+      },
+      {
+       "claim": "even broken by the wind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ואפילו נשברו ברוח"
+       }
+      },
+      {
+       "claim": "Rashi: the pot owner accepted nothing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל בעל קדירות לא קביל עליה מידי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava resolves the same difficulty by giving all of it to the Rabbis."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The learner must track three clauses, two opinions and two answers."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If permission makes the owner of the courtyard guard the pots, why does it not make the potter guard the owner's animal?",
+     "claims": [
+      {
+       "claim": "permission makes the courtyard owner guard the pots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "וברשות שמירת קדירות קבל עליו בעל החצר"
+       }
+      },
+      {
+       "claim": "yet the potter is not made to guard the animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "ולא אמרינן קבולי קביל בעל קדירות נטירותא דבהמתו דבעל חצר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Do the Mishnah's clauses follow one opinion?",
+     "claims": [
+      {
+       "claim": "the Gemara asks whether first, middle and last clauses share one opinion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רישא וסיפא רבי ומציעתא רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara reads the case of the potter closely. The potter is liable when the animal is injured by his pots, as Rashi explains, and the reason is that he came in without permission. With permission he would not be liable for harm to the courtyard owner's animal, and we do not say that he accepted to guard it. That sounds like Rabbi Yehuda HaNasi, who says that when nothing is specified a person has not accepted to guard. But the next clause, that with permission the owner of the courtyard is liable, fits the Rabbis, and the last clause is again Rabbi Yehuda HaNasi. Rabbi Zeira answers that the clauses contradict each other: the one who taught this did not teach that. Rava answers that it is all the opinion of the Rabbis: with permission, the owner of the courtyard accepted to guard the pots, even if they were broken by the wind.",
+     "claims": [
+      {
+       "claim": "Rashi: the potter is liable if it was injured by the pots",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "משום הכי אם הוזקה בהם בעל קדירות חייב"
+       }
+      },
+      {
+       "claim": "the reason is lack of permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "טעמא דשלא ברשות"
+       }
+      },
+      {
+       "claim": "with permission he is not liable for the animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "הא ברשות לא מיחייב בעל קדירות בנזקי בהמתו דבעל חצר"
+       }
+      },
+      {
+       "claim": "we do not say he accepted to guard it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "ולא אמרינן קבולי קביל בעל קדירות נטירותא דבהמתו דבעל חצר"
+       }
+      },
+      {
+       "claim": "that is Rabbi, who says unspecified is not accepted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "מני רבי היא דאמר כל בסתמא לא קביל עליה נטירותא"
+       }
+      },
+      {
+       "claim": "the next clause fits the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אתאן לרבנן דאמרי בסתמא נמי קבולי קביל עליה נטירותא"
+       }
+      },
+      {
+       "claim": "with permission the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אימא סיפא אם הכניס ברשות בעל חצר חייב"
+       }
+      },
+      {
+       "claim": "the last clause is again Rabbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "ותו רבי אומר בכולן אינו חייב עד שיקבל עליו בעל הבית לשמור"
+       }
+      },
+      {
+       "claim": "Rabbi Zeira: this one did not teach that",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אמר ר' זירא תברא מי ששנה זו לא שנה זו"
+       }
+      },
+      {
+       "claim": "the clauses contradict each other",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "קשה אהדדי רישא וסיפא דת\"ק"
+       }
+      },
+      {
+       "claim": "Rava: all the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "רבא אמר כולה רבנן היא"
+       }
+      },
+      {
+       "claim": "the courtyard owner accepted to guard the pots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "וברשות שמירת קדירות קבל עליו בעל החצר"
+       }
+      },
+      {
+       "claim": "even broken by the wind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ואפילו נשברו ברוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "In Rava's answer, as Rashi explains it, the owner of the courtyard accepts to guard and the owner of the pots does not. Rashi puts the owner's words like this: \"Come in and I will guard it for you\".",
+     "claims": [
+      {
+       "claim": "the courtyard owner accepts to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "וברשות שמירת קדירות קבל עליו בעל החצר"
+       }
+      },
+      {
+       "claim": "the owner of the pots does not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל בעל קדירות לא קביל עליה מידי"
+       }
+      },
+      {
+       "claim": "Rashi's wording of the owner's offer",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "דעול ואנטריה לך קאמר ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks which opinion stands behind each clause and finds Rabbi Yehuda HaNasi at both ends with the Rabbis in the middle. Rabbi Zeira divides the clauses between two teachers; Rava keeps them together.",
+     "claims": [
+      {
+       "claim": "the Gemara asks whose opinion it is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מני רבי היא"
+       }
+      },
+      {
+       "claim": "Rabbi at both ends and the Rabbis in the middle",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "רישא וסיפא רבי ומציעתא רבנן"
+       }
+      },
+      {
+       "claim": "Rabbi Zeira divides the clauses between two teachers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אמר ר' זירא תברא מי ששנה זו לא שנה זו"
+       }
+      },
+      {
+       "claim": "Rava keeps them together",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "רבא אמר כולה רבנן היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "From the first clause it seems that the potter did not accept to guard the animal, which fits Rabbi Yehuda HaNasi. In the next clause the owner of the courtyard is liable, which fits the Rabbis.",
+     "claims": [
+      {
+       "claim": "the potter did not accept to guard the animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "ולא אמרינן קבולי קביל בעל קדירות נטירותא דבהמתו דבעל חצר"
+       }
+      },
+      {
+       "claim": "this fits Rabbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "מני רבי היא"
+       }
+      },
+      {
+       "claim": "next clause: the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אימא סיפא אם הכניס ברשות בעל חצר חייב"
+       }
+      },
+      {
+       "claim": "this fits the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אתאן לרבנן דאמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "When a potter brings pots into a courtyard with permission and nothing more is said, who has agreed to guard what?",
+     "claims": [
+      {
+       "claim": "the potter comes in with permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "הא ברשות לא מיחייב בעל קדירות בנזקי בהמתו דבעל חצר"
+       }
+      },
+      {
+       "claim": "nothing more is said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "בסתמא נמי קבולי קביל"
+       }
+      },
+      {
+       "claim": "the question of who agreed to guard what",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "וברשות שמירת קדירות קבל עליו בעל החצר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The Gemara's question rests on an assumption that Rashi spells out: if the Rabbis say that the owner of the courtyard accepts to guard the pots, then the potter should also accept that his pots will not harm the owner.",
+     "claims": [
+      {
+       "claim": "as the courtyard owner answers for the pots, so the potter answers for harm to the owner",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         8
+        ],
+        "quote": "דקס\"ד דלרבנן כי היכי דבעל חצר ברשות מיחייב בנזקי קדירות דבסתמא קביל עליה נטירותא הכי נמי מיחייב בעל קדירות בנזקי בעל הבית"
+       }
+      },
+      {
+       "claim": "the potter accepts that his pots do no harm",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "קביל עליה קדר נטירותא דלא ליזקו קדירותיו לבעל החצר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "First and last Rabbi Yehuda HaNasi, and the middle the Rabbis?",
+     "claims": [
+      {
+       "claim": "first and last are Rabbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "רישא וסיפא רבי"
+       }
+      },
+      {
+       "claim": "the middle is the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ומציעתא רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Two answers are given. Rabbi Zeira: the one who taught this did not teach that. Rava: all of it is the Rabbis, and with permission the owner of the courtyard accepted to guard the pots. The Gemara does not choose between them here.",
+     "claims": [
+      {
+       "claim": "Rabbi Zeira's answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אמר ר' זירא תברא מי ששנה זו לא שנה זו"
+       }
+      },
+      {
+       "claim": "Rava's answer: all the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "רבא אמר כולה רבנן היא"
+       }
+      },
+      {
+       "claim": "with permission he accepted to guard the pots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "וברשות שמירת קדירות קבל עליו בעל החצר"
+       }
+      },
+      {
+       "claim": "the passage ends with Rava's words and no decision",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "נשברו ברוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In Rava's reading, permission here means that the owner of the courtyard accepted to guard the pots, even if they were broken by the wind. Rashi adds that the potter accepted nothing upon himself.",
+     "claims": [
+      {
+       "claim": "Rava: the courtyard owner accepted to guard the pots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "וברשות שמירת קדירות קבל עליו בעל החצר"
+       }
+      },
+      {
+       "claim": "even broken by the wind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ואפילו נשברו ברוח"
+       }
+      },
+      {
+       "claim": "Rashi: the potter accepted nothing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל בעל קדירות לא קביל עליה מידי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway explains what permission implies in Rava's reading, not a final law."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rava says that with permission the owner of the courtyard accepted to guard the pots. Rashi explains that the owner of the pots did not accept anything upon himself.",
+     "claims": [
+      {
+       "claim": "with permission the courtyard owner accepted to guard the pots",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "וברשות שמירת קדירות קבל עליו בעל החצר"
+       }
+      },
+      {
+       "claim": "Rashi: the pot owner accepted nothing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל בעל קדירות לא קביל עליה מידי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "According to Rava, permission makes each side guard the other's property.",
+     "claims": [
+      {
+       "claim": "the mistaken two-sided guarding is what Rashi denies of the pot owner",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אבל בעל קדירות לא קביל עליה מידי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The middle one: if he brought them in with permission, the owner of the courtyard is liable.",
+     "claims": [
+      {
+       "claim": "it is the middle one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ומציעתא רבנן"
+       }
+      },
+      {
+       "claim": "with permission the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אימא סיפא אם הכניס ברשות בעל חצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Which clause does the Gemara connect with the Rabbis when it raises its question?",
+     "claims": [
+      {
+       "claim": "the Gemara connects a clause with the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אתאן לרבנן דאמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "We have come to the Rabbis",
+     "claims": [
+      {
+       "claim": "we have come to the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "אתאן לרבנן דאמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The middle clause",
+     "claims": [
+      {
+       "claim": "the middle clause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ומציעתא רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Rabbi Zeira says that the one who taught one clause did not teach the other. Rava says that it is all the opinion of the Rabbis.",
+     "claims": [
+      {
+       "claim": "Rabbi Zeira: who taught one did not teach the other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אמר ר' זירא תברא מי ששנה זו לא שנה זו"
+       }
+      },
+      {
+       "claim": "Rava: all of it is the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "רבא אמר כולה רבנן היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does Rava's answer differ from Rabbi Zeira's?",
+     "claims": [
+      {
+       "claim": "Rabbi Zeira gives one answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר' זירא"
+       }
+      },
+      {
+       "claim": "Rava gives another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "רבא אמר כולה רבנן היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Zeira",
+     "claims": [
+      {
+       "claim": "Rabbi Zeira speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אמר ר' זירא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "רבא אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It contains Rabbi Yehuda HaNasi's statement, which is discussed here.",
+     "claims": [
+      {
+       "claim": "Rabbi's statement from the Mishnah is taken up here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "ותו רבי אומר בכולן אינו חייב עד שיקבל עליו בעל הבית לשמור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A potter's pots in a homeowner's courtyard, broken by the wind",
+     "claims": [
+      {
+       "claim": "the pots are in the owner's courtyard under his guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "וברשות שמירת קדירות קבל עליו בעל החצר"
+       }
+      },
+      {
+       "claim": "broken by the wind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "נשברו ברוח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "object",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It pictures a physical thing, the broken pots."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Three clauses in a row, with the first and last marked Rabbi Yehuda HaNasi and the middle marked the Rabbis",
+     "claims": [
+      {
+       "claim": "first and last marked Rabbi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "רישא וסיפא רבי"
+       }
+      },
+      {
+       "claim": "the middle marked the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ומציעתא רבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "text",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It is a layout of three clauses with labels, so text."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-047b-s03",
+   "lineRange": {
+    "startVilnaLine": 20,
+    "endVilnaLine": 36
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Twelve steps read against lines 20 to 36; slipping and eating are never exchanged."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rav, Rav Sheshet and Rava are named where lines 21, 22 and 35 name them."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The inference about produce is Rav Sheshet's in the step, the blocker and the misconception alike."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "The anchor, takeaway and quiz repeat Rav's distinction as stated on line 21."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution says each question receives an answer, and lines 25, 30 and 35 give them."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The topic ends with Rava on line 36 and uses nothing after it."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Eating too much and the nature of afrazta are credited to Rashi 20 to 22."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Quiz items on Rav's rule and on Rava's answer match lines 21 and 35 to 36."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The final ruling field is empty while the page only debates Rav's statement."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The summary counts three baraitot, which are on lines 23, 28 and 33."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "The wording contrast in the aha moment is on lines 31 and 32."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Two misconceptions, on Heaven's law and on produce, are answered from lines 23 to 26."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "This topic lists no related topic."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Slipping beside eating, and afrazta as Rashi describes it, are both supported."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Every link of the twelve steps and two quiz items lands on the words of its note."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links are within lines 20 to 36."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s03-step-01].label",
+     "class": "SEMANTIC",
+     "value": "Only where it slipped",
+     "claims": [
+      {
+       "claim": "only where it slipped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Only where it slipped",
+     "claims": [
+      {
+       "claim": "taught only where it slipped on them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav",
+     "claims": [
+      {
+       "claim": "the speaker is Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אמר רב לא שנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].text",
+     "class": "SEMANTIC",
+     "value": "They taught this only where the animal slipped on the produce, but if it ate, he is exempt. Rashi explains that it ate too much and died.",
+     "claims": [
+      {
+       "claim": "only where it slipped, but if it ate he is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן אבל אכלה פטור"
+       }
+      },
+      {
+       "claim": "Rashi: ate too much and died",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אבל אכלה. יותר מדאי ומתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].type",
+     "class": "METADATA",
+     "value": "qualification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav narrows the Mishnah with the words for \"they taught only\"."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].label",
+     "class": "SEMANTIC",
+     "value": "It should not have eaten",
+     "claims": [
+      {
+       "claim": "it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "What is the reason?",
+     "claims": [
+      {
+       "claim": "the question what is the reason, opening on this line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מאי טעמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "It should not have eaten",
+     "claims": [
+      {
+       "claim": "it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks and supplies the reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מאי טעמא הוה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].text",
+     "class": "SEMANTIC",
+     "value": "What is the reason? It should not have eaten.",
+     "claims": [
+      {
+       "claim": "what is the reason?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מאי טעמא"
+       }
+      },
+      {
+       "claim": "it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].type",
+     "class": "METADATA",
+     "value": "reason",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words ask for and give the reason for Rav's exemption."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].label",
+     "class": "SEMANTIC",
+     "value": "A baraita about poison",
+     "claims": [
+      {
+       "claim": "a taught source about poison",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דתניא הנותן סם המות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "While dozing and lying down",
+     "claims": [
+      {
+       "claim": "while dozing and lying down",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "כי ניים ושכיב רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Poison before an animal",
+     "claims": [
+      {
+       "claim": "poison before another's animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הנותן סם המות לפני בהמת חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Liable in the law of Heaven",
+     "claims": [
+      {
+       "claim": "liable in the law of Heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "וחייב בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Sheshet, citing a baraita",
+     "claims": [
+      {
+       "claim": "Rav Sheshet speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אמר רב ששת אמינא"
+       }
+      },
+      {
+       "claim": "he cites a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "דתניא הנותן סם המות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].text",
+     "class": "SEMANTIC",
+     "value": "I say that Rav said this teaching while dozing and lying down. For it is taught: one who puts poison before another person's animal is exempt in human law and liable in the law of Heaven.",
+     "claims": [
+      {
+       "claim": "Rav said this while dozing and lying down",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "כי ניים ושכיב רב אמר להא שמעתא"
+       }
+      },
+      {
+       "claim": "poison before another's animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הנותן סם המות לפני בהמת חבירו"
+       }
+      },
+      {
+       "claim": "exempt in human law, liable in the law of Heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "פטור מדיני אדם וחייב בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Sheshet attacks Rav's teaching with a taught source."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].label",
+     "class": "SEMANTIC",
+     "value": "But with produce he is liable",
+     "claims": [
+      {
+       "claim": "but for produce he would be liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אבל פירות דעבידא דאכלה בדיני אדם נמי מיחייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Not usually eaten; but produce",
+     "claims": [
+      {
+       "claim": "poison is not usually eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "סם המות הוא דלא עבידא דאכלה"
+       }
+      },
+      {
+       "claim": "but produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אבל פירות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Liable in human law too",
+     "claims": [
+      {
+       "claim": "liable in human law too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בדיני אדם נמי מיחייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Sheshet",
+     "claims": [
+      {
+       "claim": "this continues Rav Sheshet's argument from the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "אמר רב ששת אמינא"
+       }
+      },
+      {
+       "claim": "the inference itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אבל פירות דעבידא דאכלה בדיני אדם נמי מיחייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].text",
+     "class": "SEMANTIC",
+     "value": "It is for poison, which an animal does not usually eat, that he is exempt in human law. But for produce, which it usually eats, he would be liable in human law too. Why? It should not have eaten!",
+     "claims": [
+      {
+       "claim": "it is poison, not usually eaten, that is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "סם המות הוא דלא עבידא דאכלה"
+       }
+      },
+      {
+       "claim": "produce, usually eaten, is liable in human law too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אבל פירות דעבידא דאכלה בדיני אדם נמי מיחייב"
+       }
+      },
+      {
+       "claim": "why? it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "ואמאי הויא לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].type",
+     "class": "METADATA",
+     "value": "inference",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "He infers the rule for produce from the wording about poison."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].label",
+     "class": "SEMANTIC",
+     "value": "The same is true of produce",
+     "claims": [
+      {
+       "claim": "the same law holds for produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אמרי הוא הדין אפילו פירות נמי פטור מדיני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Even produce: exempt",
+     "claims": [
+      {
+       "claim": "even produce is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "אפילו פירות נמי פטור מדיני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Liable in the law of Heaven",
+     "claims": [
+      {
+       "claim": "liable in the law of Heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "חייב בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "an unnamed answer of the Gemara, \"they say\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אמרי הוא הדין אפילו פירות נמי פטור מדיני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].text",
+     "class": "SEMANTIC",
+     "value": "The same law applies even to produce: he is exempt in human law. The baraita teaches us that even for poison, which an animal does not usually eat, he is liable in the law of Heaven.",
+     "claims": [
+      {
+       "claim": "even produce is exempt in human law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אמרי הוא הדין אפילו פירות נמי פטור מדיני אדם"
+       }
+      },
+      {
+       "claim": "it teaches that even poison is liable in the law of Heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "והא קמ\"ל דאפי' סם המות נמי דלא עבידא דאכלה חייב בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The reply says produce is exempt as well, which removes the inference."
+    },
+    {
+     "path": "argumentFlow[s03-step-06].label",
+     "class": "SEMANTIC",
+     "value": "A plant called afrazta",
+     "claims": [
+      {
+       "claim": "the poison is afrazta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ואיבעית אימא סם המות נמי באפרזתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Afrazta",
+     "claims": [
+      {
+       "claim": "afrazta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "באפרזתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The same as produce",
+     "claims": [
+      {
+       "claim": "it is the same as produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "באפרזתא דהיינו פירי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara's \"if you wish, say\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ואיבעית אימא סם המות נמי באפרזתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].text",
+     "class": "SEMANTIC",
+     "value": "If you wish, say that the poison too is afrazta, which is the same as produce. Rashi explains that it is a grass that is usually eaten, and it is poison for an animal.",
+     "claims": [
+      {
+       "claim": "the poison too is afrazta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ואיבעית אימא סם המות נמי באפרזתא"
+       }
+      },
+      {
+       "claim": "it is the same as produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         28
+        ],
+        "quote": "באפרזתא דהיינו פירי"
+       }
+      },
+      {
+       "claim": "Rashi: a grass usually eaten and poison for an animal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         22
+        ],
+        "quote": "עשב דעבידא למיכליה והוא סם המות לבהמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words for \"if you wish, say\" introduce a second answer."
+    },
+    {
+     "path": "argumentFlow[s03-step-07].label",
+     "class": "SEMANTIC",
+     "value": "The woman who came to grind wheat",
+     "claims": [
+      {
+       "claim": "the woman who came in to grind wheat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "האשה שנכנסה לטחון חטים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A woman who came to grind",
+     "claims": [
+      {
+       "claim": "a woman who came in to grind",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "האשה שנכנסה לטחון חטים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "If it was injured, she is liable",
+     "claims": [
+      {
+       "claim": "if it was injured she is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "אם הוזקה חייבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "It should not have eaten",
+     "claims": [
+      {
+       "claim": "it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "the Gemara objects from a taught source",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "מיתיבי האשה שנכנסה לטחון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].text",
+     "class": "SEMANTIC",
+     "value": "If a woman went in to a homeowner's place to grind wheat without permission, and the homeowner's animal ate it, he is exempt. If the animal was injured, she is liable. Why? Let us say that it should not have eaten!",
+     "claims": [
+      {
+       "claim": "she went in to grind wheat without permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "האשה שנכנסה לטחון חטים אצל בעל הבית שלא ברשות"
+       }
+      },
+      {
+       "claim": "the homeowner's animal ate it: he is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "ואכלתן בהמתו של בעל הבית פטור"
+       }
+      },
+      {
+       "claim": "if it was injured she is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "אם הוזקה חייבת"
+       }
+      },
+      {
+       "claim": "why? say it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ואמאי נימא הוה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The word for \"they raised an objection\" opens this move against Rav."
+    },
+    {
+     "path": "argumentFlow[s03-step-08].label",
+     "class": "SEMANTIC",
+     "value": "This too is slipping",
+     "claims": [
+      {
+       "claim": "the Mishnah's reading as slipping applies here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "דאוקימנא שהוחלקה בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Better than our Mishnah?",
+     "claims": [
+      {
+       "claim": "is it better than our Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ומי עדיפא ממתניתין דאוקימנא שהוחלקה בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "an unnamed answer, \"they say\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "אמרי ומי עדיפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].text",
+     "class": "SEMANTIC",
+     "value": "Is this baraita any better than our Mishnah, which we explained as a case where the animal slipped on the produce?",
+     "claims": [
+      {
+       "claim": "is it better than our Mishnah, explained as slipping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ומי עדיפא ממתניתין דאוקימנא שהוחלקה בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The reply reads the baraita as slipping, like the Mishnah."
+    },
+    {
+     "path": "argumentFlow[s03-step-09].label",
+     "class": "SEMANTIC",
+     "value": "Why was it asked at all?",
+     "claims": [
+      {
+       "claim": "why did he ask it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "ודקארי לה מאי קארי לה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"If it was injured by them\"",
+     "claims": [
+      {
+       "claim": "\"if it was injured by them\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "קתני אם הוזקה בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Does not teach \"by them\"",
+     "claims": [
+      {
+       "claim": "it does not teach \"by them\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "קתני אם הוזקה ולא קתני בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, for the questioner",
+     "claims": [
+      {
+       "claim": "the Gemara speaks for the one who asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "ודקארי לה מאי קארי לה"
+       }
+      },
+      {
+       "claim": "\"he would say to you\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "אמר לך בשלמא מתניתין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].text",
+     "class": "SEMANTIC",
+     "value": "And the one who asked it, why did he ask it? He would say to you: the Mishnah teaches \"if it was injured by them\", which means that it slipped on them. But here it teaches \"if it was injured\" and does not teach \"by them\", so it is speaking of eating.",
+     "claims": [
+      {
+       "claim": "why did he ask it?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         31
+        ],
+        "quote": "ודקארי לה מאי קארי לה"
+       }
+      },
+      {
+       "claim": "the Mishnah's \"by them\" means slipping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "מתניתין קתני אם הוזקה בהן שהוחלקה בהן הוא"
+       }
+      },
+      {
+       "claim": "here \"by them\" is missing, so it is eating",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אבל הכא קתני אם הוזקה ולא קתני בהן אכילה הוא דקתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It explains why the questioner asked, without adding a new objection."
+    },
+    {
+     "path": "argumentFlow[s03-step-10].label",
+     "class": "SEMANTIC",
+     "value": "No difference",
+     "claims": [
+      {
+       "claim": "there is no difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לא שנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "No difference",
+     "claims": [
+      {
+       "claim": "no difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "לא שנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, for the one who answered",
+     "claims": [
+      {
+       "claim": "\"and the other would say to you\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואידך אמר לך לא שנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].text",
+     "class": "SEMANTIC",
+     "value": "And the other would say to you: there is no difference.",
+     "claims": [
+      {
+       "claim": "the other would say there is no difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואידך אמר לך לא שנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It gives the answerer's side: the wording makes no difference."
+    },
+    {
+     "path": "argumentFlow[s03-step-11].label",
+     "class": "SEMANTIC",
+     "value": "The ox that ate wheat and died",
+     "claims": [
+      {
+       "claim": "the ox ate wheat and died",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ואכל חטין והתריז ומת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-11].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "It ate wheat",
+     "claims": [
+      {
+       "claim": "it ate wheat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ואכל חטין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-11].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "With permission: liable",
+     "claims": [
+      {
+       "claim": "with permission the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-11].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "It should not have eaten",
+     "claims": [
+      {
+       "claim": "it should not have eaten, ending on this line",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ואמאי ה\"ל שלא יאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-11].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing a baraita",
+     "claims": [
+      {
+       "claim": "the Gemara brings a taught source with \"come and hear\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ת\"ש הכניס שורו לחצר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-11].text",
+     "class": "SEMANTIC",
+     "value": "Come and hear: if one brought his ox into a homeowner's courtyard without permission, and it ate wheat, had diarrhea and died, he is exempt. If he brought it in with permission, the owner of the courtyard is liable. Why? It should not have eaten!",
+     "claims": [
+      {
+       "claim": "without permission, ate wheat, had diarrhea and died: exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "הכניס שורו לחצר בעה\"ב שלא ברשות ואכל חטין והתריז ומת פטור"
+       }
+      },
+      {
+       "claim": "with permission the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      },
+      {
+       "claim": "why? it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         35
+        ],
+        "quote": "ואמאי ה\"ל שלא יאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-11].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The source is followed by \"why? it should not have eaten\", so it objects to Rav."
+    },
+    {
+     "path": "argumentFlow[s03-step-12].label",
+     "class": "SEMANTIC",
+     "value": "With permission is different",
+     "claims": [
+      {
+       "claim": "with permission is not like without",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ברשות אשלא ברשות קרמית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-12].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "With or without permission",
+     "claims": [
+      {
+       "claim": "with or without permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ברשות אשלא ברשות קרמית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-12].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Even if it strangled itself",
+     "claims": [
+      {
+       "claim": "even if it strangled itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ואפי' חנק את עצמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-12].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "the speaker is Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-12].text",
+     "class": "SEMANTIC",
+     "value": "Are you asking from a case with permission against a case without permission? With permission, he accepted upon himself to guard the ox, even if it strangled itself.",
+     "claims": [
+      {
+       "claim": "are you asking from with permission against without?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רבא ברשות אשלא ברשות קרמית"
+       }
+      },
+      {
+       "claim": "with permission he accepted to guard the ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "ברשות שמירת שורו קבל עליו"
+       }
+      },
+      {
+       "claim": "even if it strangled itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ואפי' חנק את עצמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-12].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava answers by separating entry with permission from entry without."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Three sources and their answers must be followed against one statement of Rav."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If an animal is harmed by eating someone's produce, is the owner of the produce to blame, or should the animal not have eaten?",
+     "claims": [
+      {
+       "claim": "an animal harmed by eating produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אבל אכלה פטור"
+       }
+      },
+      {
+       "claim": "or it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Rav: liable when the animal slipped, not when it ate",
+     "claims": [
+      {
+       "claim": "liable when it slipped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן"
+       }
+      },
+      {
+       "claim": "not when it ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אבל אכלה פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rav limits the Mishnah's case of produce: it was taught only where the animal slipped on the produce, but if it ate, the owner of the produce is exempt. The reason given is that it should not have eaten. Rav Sheshet says that Rav said this while dozing. He cites a baraita about putting poison before another person's animal, and infers from it that with produce one is liable even in human law. The Gemara gives two answers to this. It then raises a baraita about a woman who went in to a homeowner's place to grind wheat, and answers that there too the animal slipped. Finally it asks from a baraita about an ox that ate wheat and died, where the owner of the courtyard is liable if the ox came in with permission. Rava answers that with permission he accepted to guard the ox, even if it strangled itself.",
+     "claims": [
+      {
+       "claim": "Rav limits the Mishnah's case of produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "הכניס פירותיו לחצר בעל הבית"
+       }
+      },
+      {
+       "claim": "only slipping, exempt if it ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן אבל אכלה פטור"
+       }
+      },
+      {
+       "claim": "the reason: it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "מאי טעמא הוה לה שלא תאכל"
+       }
+      },
+      {
+       "claim": "Rav Sheshet: Rav said it while dozing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "כי ניים ושכיב רב אמר להא שמעתא"
+       }
+      },
+      {
+       "claim": "a baraita on poison before another's animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הנותן סם המות לפני בהמת חבירו"
+       }
+      },
+      {
+       "claim": "he infers liability in human law for produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אבל פירות דעבידא דאכלה בדיני אדם נמי מיחייב"
+       }
+      },
+      {
+       "claim": "first answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אמרי הוא הדין אפילו פירות נמי פטור מדיני אדם"
+       }
+      },
+      {
+       "claim": "second answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ואיבעית אימא סם המות נמי באפרזתא"
+       }
+      },
+      {
+       "claim": "a baraita on a woman grinding wheat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "האשה שנכנסה לטחון חטים אצל בעל הבית שלא ברשות"
+       }
+      },
+      {
+       "claim": "answer: slipping there too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ומי עדיפא ממתניתין דאוקימנא שהוחלקה בהן"
+       }
+      },
+      {
+       "claim": "a baraita on an ox that ate wheat and died",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         34
+        ],
+        "quote": "ואכל חטין והתריז ומת"
+       }
+      },
+      {
+       "claim": "with permission the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      },
+      {
+       "claim": "Rava: with permission he accepted to guard the ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "ברשות שמירת שורו קבל עליו"
+       }
+      },
+      {
+       "claim": "even if it strangled itself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "ואפי' חנק את עצמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "One small word carries an exchange here. The Mishnah says \"injured by them\", and the baraita about the woman says only \"injured\". The questioner hears eating in the shorter wording; the one who answers sees no difference.",
+     "claims": [
+      {
+       "claim": "the Mishnah says \"injured by them\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "קתני אם הוזקה בהן"
+       }
+      },
+      {
+       "claim": "the baraita says only \"injured\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "קתני אם הוזקה ולא קתני בהן"
+       }
+      },
+      {
+       "claim": "the questioner hears eating",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "אכילה הוא דקתני"
+       }
+      },
+      {
+       "claim": "the answerer sees no difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         33
+        ],
+        "quote": "ואידך אמר לך לא שנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers each baraita in its own way: the exemption in human law covers produce as well, the wheat is a case of slipping, and entering with permission is a different case.",
+     "claims": [
+      {
+       "claim": "exemption in human law covers produce too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "אפילו פירות נמי פטור מדיני אדם"
+       }
+      },
+      {
+       "claim": "the wheat is a case of slipping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "דאוקימנא שהוחלקה בהן"
+       }
+      },
+      {
+       "claim": "with permission is a different case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ברשות אשלא ברשות קרמית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rav says that the owner of the produce is exempt if the animal ate, and the reason given is that it should not have eaten. Three baraitot are raised that seem to make a person liable when an animal is harmed by what it ate.",
+     "claims": [
+      {
+       "claim": "Rav: exempt if it ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אבל אכלה פטור"
+       }
+      },
+      {
+       "claim": "the reason given",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוה לה שלא תאכל"
+       }
+      },
+      {
+       "claim": "first baraita, as inferred for produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אבל פירות דעבידא דאכלה בדיני אדם נמי מיחייב"
+       }
+      },
+      {
+       "claim": "second baraita, she is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "אם הוזקה חייבת"
+       }
+      },
+      {
+       "claim": "third baraita, the courtyard owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "ואם הכניס ברשות בעל החצר חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Is the owner of the produce liable when an animal is harmed by eating it?",
+     "claims": [
+      {
+       "claim": "the case of an animal harmed by eating",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אבל אכלה פטור"
+       }
+      },
+      {
+       "claim": "Rashi names the liable party as the owner of the produce",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אם הוזקה בהן בעל הפירות חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The baraita about poison does not itself speak of produce. That one is liable for produce in human law is Rav Sheshet's inference, and the Gemara answers that the baraita need not be read that way.",
+     "claims": [
+      {
+       "claim": "the baraita speaks of poison only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הנותן סם המות לפני בהמת חבירו"
+       }
+      },
+      {
+       "claim": "liability for produce is inferred",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אבל פירות דעבידא דאכלה בדיני אדם נמי מיחייב"
+       }
+      },
+      {
+       "claim": "the Gemara answers that produce too is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אמרי הוא הדין אפילו פירות נמי פטור מדיני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Slipped on it: liable. Ate it: \"it should not have eaten\".",
+     "claims": [
+      {
+       "claim": "slipped on it: the case of liability",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן"
+       }
+      },
+      {
+       "claim": "ate it: should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Each of the three questions on Rav receives an answer. In the last one Rava separates a case with permission, where the owner of the courtyard accepted to guard the ox, from a case without permission.",
+     "claims": [
+      {
+       "claim": "first question answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אמרי הוא הדין אפילו פירות נמי פטור מדיני אדם"
+       }
+      },
+      {
+       "claim": "second question answered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "ומי עדיפא ממתניתין דאוקימנא שהוחלקה בהן"
+       }
+      },
+      {
+       "claim": "third question answered by Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רבא ברשות אשלא ברשות קרמית"
+       }
+      },
+      {
+       "claim": "with permission he accepted to guard the ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "ברשות שמירת שורו קבל עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav says that the owner of the produce is liable when the animal slipped on it, but exempt when it ate. The reason given is that it should not have eaten.",
+     "claims": [
+      {
+       "claim": "liable only when it slipped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן"
+       }
+      },
+      {
+       "claim": "exempt when it ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אבל אכלה פטור"
+       }
+      },
+      {
+       "claim": "Rashi: it is the produce owner who is liable",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אם הוזקה בהן בעל הפירות חייב"
+       }
+      },
+      {
+       "claim": "it should not have eaten",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "הוה לה שלא תאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It states Rav's rule with its reason, which is a legal principle."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita says that he is exempt in human law and liable in the law of Heaven.",
+     "claims": [
+      {
+       "claim": "exempt in human law and liable in the law of Heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "פטור מדיני אדם וחייב בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "A person who puts poison before another person's animal has no liability, since the baraita calls him exempt.",
+     "claims": [
+      {
+       "claim": "the baraita does call him exempt, in human law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "פטור מדיני אדם"
+       }
+      },
+      {
+       "claim": "the mistake drops the law of Heaven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "וחייב בדיני שמים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Rav Sheshet infers this from the baraita. The Gemara answers that even for produce he is exempt in human law.",
+     "claims": [
+      {
+       "claim": "Rav Sheshet draws this from the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "אבל פירות דעבידא דאכלה בדיני אדם נמי מיחייב"
+       }
+      },
+      {
+       "claim": "the Gemara: even produce is exempt in human law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אמרי הוא הדין אפילו פירות נמי פטור מדיני אדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The baraita about poison says that one who puts out produce is liable in human law.",
+     "claims": [
+      {
+       "claim": "the baraita's own words name poison, not produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "הנותן סם המות לפני בהמת חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "He is liable when the animal slipped on the produce, and exempt when it ate.",
+     "claims": [
+      {
+       "claim": "liable when it slipped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן"
+       }
+      },
+      {
+       "claim": "exempt when it ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אבל אכלה פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Rav, when is the owner of the produce liable, and when is he exempt?",
+     "claims": [
+      {
+       "claim": "Rav distinguishes when he is liable and when exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן אבל אכלה פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Only where it slipped",
+     "claims": [
+      {
+       "claim": "only where it slipped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "There the ox was brought in with permission, and the owner of the courtyard accepted upon himself to guard it.",
+     "claims": [
+      {
+       "claim": "the ox came in with permission and he accepted to guard it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         36
+        ],
+        "quote": "ברשות שמירת שורו קבל עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does the baraita about the ox that ate wheat not contradict Rav, according to Rava?",
+     "claims": [
+      {
+       "claim": "the baraita of the ox that ate wheat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "ת\"ש הכניס שורו לחצר"
+       }
+      },
+      {
+       "claim": "Rava's reply to it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "אמר רבא ברשות אשלא ברשות קרמית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "With permission, guarding his ox",
+     "claims": [
+      {
+       "claim": "with permission, guarding his ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         35,
+         35
+        ],
+        "quote": "ברשות שמירת שורו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "He accepted it upon himself",
+     "claims": [
+      {
+       "claim": "he accepted it upon himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "קבל עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "An animal slipping on produce in a courtyard, beside an animal eating the produce",
+     "claims": [
+      {
+       "claim": "an animal slipping on the produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "לא שנו אלא שהוחלקה בהן"
+       }
+      },
+      {
+       "claim": "an animal eating it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "אבל אכלה פטור"
+       }
+      },
+      {
+       "claim": "the setting is a courtyard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "הכניס פירותיו לחצר בעל הבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It sets slipping beside eating, the two sides of Rav's distinction."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Afrazta, which Rashi describes as a grass that is usually eaten and is poison for an animal",
+     "claims": [
+      {
+       "claim": "the plant afrazta",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "באפרזתא"
+       }
+      },
+      {
+       "claim": "Rashi's grass, usually eaten and poison for an animal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         22
+        ],
+        "quote": "עשב דעבידא למיכליה והוא סם המות לבהמה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "object",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It pictures one thing, the plant."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-047b-s04",
+   "lineRange": {
+    "startVilnaLine": 36,
+    "endVilnaLine": 42
+   },
+   "dafEndState": "MID_QUESTION",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Five steps read against lines 36 to 42; the suggested and the rejected readings are in the right order."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "The teaching is credited to Rav Yehuda bar Simon and the school of Karna, as on line 38."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The overview and steps both give the suggestion and its rejection to the Gemara."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "The misconception and quiz treat the proof as rejected, as the steps do."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The takeaway is an open question and the resolution says it is not answered here."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The cut-off sentence is called a question only; what it goes on to say is not told."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "The meaning of \"his own\" is credited to Rashi 25 and 26."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz items match Rashi 26 and line 41."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The final ruling field is empty, as an unanswered question requires."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The last summary sentence gives the dilemma of line 37 and calls it still open."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "The tension, blocker and anchor match lines 37 and 39 and Rashi 26."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception that the proof stands is answered by the rejection on line 41."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "This topic lists no related topic."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The homeowner's ox and dog and the outside ox are in Rashi 26 and on line 39."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Links for the dilemma, teaching, reading, reply and challenge each fit their notes."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links are within lines 36 to 41, inside the topic."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s04-step-01].label",
+     "class": "SEMANTIC",
+     "value": "His own, or the world at large?",
+     "claims": [
+      {
+       "claim": "his own, or the world at large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דנפשיה הוא דקביל עליה או דלמא אפילו נטירותא דעלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Where he accepted",
+     "claims": [
+      {
+       "claim": "where he accepted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "היכא דקביל עליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "His own, or the world at large",
+     "claims": [
+      {
+       "claim": "his own, or the world at large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דנפשיה הוא דקביל עליה או דלמא אפילו נטירותא דעלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "a question raised anonymously in the Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "איבעיא להו היכא דקביל עליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].text",
+     "class": "SEMANTIC",
+     "value": "Where he accepted to guard, what is the law? Did he accept guarding from his own, or perhaps he accepted even guarding from the world at large? Rashi explains \"his own\": that his ox will not gore it and his dog will not bite it.",
+     "claims": [
+      {
+       "claim": "where he accepted to guard, what is the law?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "היכא דקביל עליה נטירותא מהו"
+       }
+      },
+      {
+       "claim": "from his own, or even the world at large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "או דלמא אפילו נטירותא דעלמא קביל עליה"
+       }
+      },
+      {
+       "claim": "the first side: only his own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דנפשיה הוא דקביל עליה"
+       }
+      },
+      {
+       "claim": "Rashi: his ox will not gore it nor his dog bite it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דנפשיה. שלא יגחנו שורו ולא ישכנו כלבו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The opening words mark a dilemma raised before the Sages."
+    },
+    {
+     "path": "argumentFlow[s04-step-02].label",
+     "class": "SEMANTIC",
+     "value": "An ox from another place",
+     "claims": [
+      {
+       "claim": "an ox from another place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ובא שור ממקום אחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda bar Simon",
+     "claims": [
+      {
+       "claim": "Rav Yehuda bar Simon taught it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "דתני רב יהודה בר סימון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "An ox from another place",
+     "claims": [
+      {
+       "claim": "an ox came from another place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ובא שור ממקום אחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "With permission: liable",
+     "claims": [
+      {
+       "claim": "with permission he is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "הכניס ברשות חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda bar Simon, in Nezikin of the school of Karna",
+     "claims": [
+      {
+       "claim": "Rav Yehuda bar Simon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "דתני רב יהודה בר סימון"
+       }
+      },
+      {
+       "claim": "in Nezikin of the school of Karna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "בנזקין דבי קרנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].text",
+     "class": "SEMANTIC",
+     "value": "If one brought his produce into a homeowner's courtyard without permission, and an ox came from another place and ate it, he is exempt. If he brought it in with permission, he is liable.",
+     "claims": [
+      {
+       "claim": "produce brought in without permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "הכניס פירותיו לחצר בעל הבית שלא ברשות"
+       }
+      },
+      {
+       "claim": "an ox from another place ate it: exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ובא שור ממקום אחר ואכלן פטור"
+       }
+      },
+      {
+       "claim": "with permission: liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "ואם הכניס ברשות חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Come and hear\" brings the teaching as a proof for the dilemma."
+    },
+    {
+     "path": "argumentFlow[s04-step-03].label",
+     "class": "SEMANTIC",
+     "value": "The owner of the courtyard",
+     "claims": [
+      {
+       "claim": "the courtyard owner is meant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "לאו פטור בעל חצר [וחייב בעל חצר]"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Who is exempt and who is liable?",
+     "claims": [
+      {
+       "claim": "who is exempt and who is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מאן פטור ומאן חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks how to read the teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מאן פטור ומאן חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].text",
+     "class": "SEMANTIC",
+     "value": "Who is exempt and who is liable? Is it not the owner of the courtyard who is exempt and the owner of the courtyard who is liable?",
+     "claims": [
+      {
+       "claim": "who is exempt and who is liable?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מאן פטור ומאן חייב"
+       }
+      },
+      {
+       "claim": "is it not the courtyard owner in both?",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "לאו פטור בעל חצר [וחייב בעל חצר]"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words \"is it not\" propose a reading of who is meant."
+    },
+    {
+     "path": "argumentFlow[s04-step-04].label",
+     "class": "SEMANTIC",
+     "value": "The owner of the ox",
+     "claims": [
+      {
+       "claim": "the ox's owner is meant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "פטור בעל השור וחייב בעל השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The owner of the ox",
+     "claims": [
+      {
+       "claim": "the owner of the ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "פטור בעל השור וחייב בעל השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "\"they say: no\", an unnamed reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמרי לא פטור בעל השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].text",
+     "class": "SEMANTIC",
+     "value": "No. The owner of the ox is exempt, and the owner of the ox is liable.",
+     "claims": [
+      {
+       "claim": "no, the ox's owner is exempt and the ox's owner is liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמרי לא פטור בעל השור וחייב בעל השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].type",
+     "class": "METADATA",
+     "value": "rejection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words \"they say: no\" reject the proposed reading."
+    },
+    {
+     "path": "argumentFlow[s04-step-05].label",
+     "class": "SEMANTIC",
+     "value": "If it is the owner of the ox",
+     "claims": [
+      {
+       "claim": "if it is the ox's owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ואי בעל השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"And if it is the owner of the ox\"",
+     "claims": [
+      {
+       "claim": "the words \"and if it is the owner of the ox\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ואי בעל השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara turns back on the reply",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ואי בעל השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].text",
+     "class": "SEMANTIC",
+     "value": "And if it is the owner of the ox. The sentence is cut off here and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "and if it is the owner of the ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "ואי בעל השור"
+       }
+      },
+      {
+       "claim": "the sentence stops at the catchword",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ואי בעל השור מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"And if it is the owner of the ox\" opens a challenge to the reply, as the printed formula shows."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "One question and one proof, but the unnamed subject of exempt and liable must be tracked."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If a homeowner agreed to guard, does that include harm done by an ox that comes from another place?",
+     "claims": [
+      {
+       "claim": "he agreed to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "היכא דקביל עליה"
+       }
+      },
+      {
+       "claim": "does that cover the world at large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "או דלמא אפילו נטירותא דעלמא"
+       }
+      },
+      {
+       "claim": "the ox from another place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ובא שור ממקום אחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "What does the one who accepts to guard take upon himself?",
+     "claims": [
+      {
+       "claim": "what does the one who accepts take upon himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "היכא דקביל עליה נטירותא מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks about a case where the owner of the courtyard accepted to guard. Did he accept guarding from his own, or also guarding from the world at large? Rashi explains \"his own\" as making sure that his ox does not gore it and his dog does not bite it. The Gemara brings a teaching of Rav Yehuda bar Simon: if someone brought his produce into a homeowner's courtyard without permission, and an ox came from another place and ate it, he is exempt, and with permission he is liable. It suggests that both words speak of the owner of the courtyard. This is rejected: they speak of the owner of the ox. The Gemara then begins to ask about this reading, and the sentence is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "a case where he accepted to guard",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "היכא דקביל עליה נטירותא מהו"
+       }
+      },
+      {
+       "claim": "his own or the world at large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דנפשיה הוא דקביל עליה או דלמא אפילו נטירותא דעלמא"
+       }
+      },
+      {
+       "claim": "Rashi on \"his own\"",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דנפשיה. שלא יגחנו שורו ולא ישכנו כלבו"
+       }
+      },
+      {
+       "claim": "the teaching of Rav Yehuda bar Simon",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "דתני רב יהודה בר סימון"
+       }
+      },
+      {
+       "claim": "produce without permission",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "הכניס פירותיו לחצר בעל הבית שלא ברשות"
+       }
+      },
+      {
+       "claim": "an ox from another place ate it: exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ובא שור ממקום אחר ואכלן פטור"
+       }
+      },
+      {
+       "claim": "with permission liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "ואם הכניס ברשות חייב"
+       }
+      },
+      {
+       "claim": "suggestion: both words mean the courtyard owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "לאו פטור בעל חצר [וחייב בעל חצר]"
+       }
+      },
+      {
+       "claim": "rejected: the ox's owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמרי לא פטור בעל השור וחייב בעל השור"
+       }
+      },
+      {
+       "claim": "a new question is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ואי בעל השור מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The teaching says \"exempt\" and \"liable\" without saying who. The Gemara first suggests the owner of the courtyard, and then says that it is the owner of the ox.",
+     "claims": [
+      {
+       "claim": "the teaching does not say who, so the Gemara asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מאן פטור ומאן חייב"
+       }
+      },
+      {
+       "claim": "first the courtyard owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "לאו פטור בעל חצר [וחייב בעל חצר]"
+       }
+      },
+      {
+       "claim": "then the ox's owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמרי לא פטור בעל השור וחייב בעל השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara looks for an answer in a teaching about an ox that came from another place, and everything depends on who is called \"exempt\" and \"liable\" there.",
+     "claims": [
+      {
+       "claim": "a teaching about an ox from another place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ובא שור ממקום אחר ואכלן פטור"
+       }
+      },
+      {
+       "claim": "brought as a proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "ת\"ש דתני רב יהודה בר סימון"
+       }
+      },
+      {
+       "claim": "all depends on who is exempt and liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "מאן פטור ומאן חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "He may have accepted only that what is his own will do no harm, or he may have accepted to guard even against harm from the world at large.",
+     "claims": [
+      {
+       "claim": "only that his own do no harm",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דנפשיה הוא דקביל עליה"
+       }
+      },
+      {
+       "claim": "what \"his own\" means in Rashi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "שלא יגחנו שורו ולא ישכנו כלבו"
+       }
+      },
+      {
+       "claim": "or even harm from the world at large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "או דלמא אפילו נטירותא דעלמא קביל עליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "How far does the guarding go that the owner of the courtyard accepts?",
+     "claims": [
+      {
+       "claim": "how far the accepted guarding goes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דנפשיה הוא דקביל עליה או דלמא אפילו נטירותא דעלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "There are two oxen to keep apart: the homeowner's own ox, which Rashi mentions, and the ox in the teaching, which came from another place.",
+     "claims": [
+      {
+       "claim": "the homeowner's own ox in Rashi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "שלא יגחנו שורו ולא ישכנו כלבו"
+       }
+      },
+      {
+       "claim": "the ox from another place in the teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ובא שור ממקום אחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "His own, or the world at large?",
+     "claims": [
+      {
+       "claim": "his own, or the world at large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דנפשיה הוא דקביל עליה או דלמא אפילו נטירותא דעלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The question is not answered on this amud. The proposed proof is rejected by reading the words about the owner of the ox, and a question on that reading is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "the proposed proof is rejected through the ox's owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמרי לא פטור בעל השור וחייב בעל השור"
+       }
+      },
+      {
+       "claim": "a question on that reading is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ואי בעל השור מאי"
+       }
+      },
+      {
+       "claim": "the question itself, left without a ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "או דלמא אפילו נטירותא דעלמא קביל עליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Does one who accepts to guard accept only guarding from his own, or also guarding from the world at large?",
+     "claims": [
+      {
+       "claim": "only his own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דנפשיה הוא דקביל עליה"
+       }
+      },
+      {
+       "claim": "or also the world at large",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "או דלמא אפילו נטירותא דעלמא קביל עליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The dilemma has no answer on this amud, so it stays an open question."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "It suggests this reading of the teaching and then rejects it: the words may speak of the owner of the ox. The question is still open at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "it suggests the courtyard owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "לאו פטור בעל חצר [וחייב בעל חצר]"
+       }
+      },
+      {
+       "claim": "it rejects this for the ox's owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמרי לא פטור בעל השור וחייב בעל השור"
+       }
+      },
+      {
+       "claim": "the amud ends with the matter open",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "ואי בעל השור מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara proves here that the owner of the courtyard must guard even against an ox from another place.",
+     "claims": [
+      {
+       "claim": "the mistaken proof rests on a reading the Gemara rejects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמרי לא פטור בעל השור"
+       }
+      },
+      {
+       "claim": "the ox from another place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ובא שור ממקום אחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "That his ox will not gore it and his dog will not bite it.",
+     "claims": [
+      {
+       "claim": "his ox will not gore it and his dog will not bite it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "שלא יגחנו שורו ולא ישכנו כלבו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does Rashi explain guarding \"from his own\"?",
+     "claims": [
+      {
+       "claim": "Rashi explains the word for his own",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "דנפשיה. שלא יגחנו שורו ולא ישכנו כלבו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"His own\"",
+     "claims": [
+      {
+       "claim": "the word for his own",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "דנפשיה הוא דקביל עליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The words \"exempt\" and \"liable\" are read about the owner of the ox, not the owner of the courtyard.",
+     "claims": [
+      {
+       "claim": "read about the ox's owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "פטור בעל השור וחייב בעל השור"
+       }
+      },
+      {
+       "claim": "not the courtyard owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "לאו פטור בעל חצר [וחייב בעל חצר]"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How is the proposed proof from the ox that came from another place rejected?",
+     "claims": [
+      {
+       "claim": "the proposed proof from the ox from another place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ובא שור ממקום אחר ואכלן פטור"
+       }
+      },
+      {
+       "claim": "it is rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "אמרי לא פטור בעל השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The owner of the ox",
+     "claims": [
+      {
+       "claim": "the owner of the ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "פטור בעל השור וחייב בעל השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "The homeowner's own ox and dog, which Rashi mentions, beside an ox coming in from another place",
+     "claims": [
+      {
+       "claim": "the homeowner's ox and dog in Rashi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "שלא יגחנו שורו ולא ישכנו כלבו"
+       }
+      },
+      {
+       "claim": "an ox coming from another place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "ובא שור ממקום אחר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It sets the homeowner's own animals beside an ox from outside."
+    }
+   ]
+  }
+ ]
+}

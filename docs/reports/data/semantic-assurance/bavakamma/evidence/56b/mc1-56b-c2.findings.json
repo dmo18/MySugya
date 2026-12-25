@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-56b-c2",
+ "daf": "56b",
+ "pageReading": "L1-2: on the bandits' case, 'obvious, once they took it out it is in their domain for all matters'; answer: they stood before it. L2-5: like Rabbah in the name of Rav Mattana in the name of Rav, one who stands another's animal on another's grain is liable; obvious? he stood before it. L5-7: Abaye to Rav Yosef: you told us he hit it, and the bandits too hit it. L7-12: Mishnah 'gave it to a shepherd, the shepherd enters': in whose place? not the owner's (taught already), rather a guardian's. L12-14: is the first guardian wholly exempt, refuting Rava (guardian who gave to guardian is liable)? L14-16: Rava: to his assistant, as shepherds do. L16-18: another version infers this from the wording 'shepherd' not 'another'. L18-19: support for Rava? rejected: perhaps usual way, same for another. L19-21: Rabbah unpaid, Rav Yosef paid guardian for a lost item. L21-22: reasons (no benefit; exempt from bread to a poor person). L22-24: others: duty imposed on him. L24: mnemonic; Rav Yosef objects to Rabbah, cut off; L25 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef then says to Abaye",
+   "problem": "The print reads: Abaye said to Rav Yosef, 'You told us that he hit it'. The topic reverses them (Rav Yosef speaking to Abaye, or citing what Abaye told them), and contradicts the page summary, which names Abaye.",
+   "fix": "Abaye then says to Rav Yosef: you told us ... (speaker 'Abaye, to Rav Yosef'; in the quiz, the case Abaye cites in Rav Yosef's name).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אביי לרב יוסף"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye, to Rav Yosef",
+   "problem": "The question 'one who stands it, that is obvious' is the anonymous Gemara's. Abaye's words to Rav Yosef begin only afterwards, with אמר ליה at the end of line 5.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "מעמיד פשיטא לא צריכא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "and that the baraita teaches us that hitting it with a stick counts as pulling",
+   "problem": "Rashi says the Mishnah (מתני') teaches this, not a baraita.",
+   "fix": "and that our Mishnah teaches us that hitting it with a stick counts as pulling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ואשמועינן מתני' דהכישה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "that they did pull it",
+   "problem": "Rashi says they did not pull it.",
+   "fix": "\"They stood before it\" - that they did not pull it, but stood before it on every side so that it would not go",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שלא משכוה אלא עמדו בפניה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (helper English of two lines exchanged)",
+   "quote": "to a guardian is liable\" - even for unavoidable accidents, for there says",
+   "problem": "The English of lines 9 and 12 is exchanged: line 9 says 'to a shepherd, the shepherd enters in his place, and there go', while line 12 says 'to a guardian is liable, even for unavoidable accidents, for he says'.",
+   "fix": "rashi 9: 'to a shepherd, the shepherd enters in his place, and there go'; rashi 12: 'to a guardian is liable\" - even for unavoidable accidents, for he says'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לרועה נכנס הרועה תחתיו ואזלי"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "is obligated from [another] commandment",
+   "problem": "פטור means exempt; the English says obligated, the opposite.",
+   "fix": "with a commandment is exempt from [another] commandment; from \"and when you walk",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "במצוה פטור מן המצוה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "a guardian who gave the item to another guardian is exempt",
+   "problem": "Rava says such a guardian is liable, not exempt.",
+   "fix": "Shall we say that this supports Rava, who said that a guardian who gave the item to another guardian is liable?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שומר שמסר לשומר חייב"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 adds to the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the amud says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "דלמא אורחא דמילתא קתני"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three different explanations of Rav Yosef",
+   "problem": "The page gives two explanations of Rav Yosef: the benefit of not giving bread, and the duty placed on him against his will.",
+   "fix": "two different explanations of Rav Yosef / There are two explanations of Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "איכא דמפרשי הכי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an undecided dispute",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The amud states no ruling; the dispute is open and cut off at an objection.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רבה אמר כשומר חנם דמי רב יוסף אמר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P16 previous amud named outside background",
+   "quote": "Gemara (continued from 56a)",
+   "problem": "The question פשיטא opens on this amud (on 56a it stands only as the catchword), so it is not a continued statement.",
+   "fix": "Gemara"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 22,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Mishnah on 55b and 44b that the page quotes or cites is not in the packet beyond the words shown.",
+  "Verses and the Sukkah 25a citation checked from memory only."
+ ]
+}

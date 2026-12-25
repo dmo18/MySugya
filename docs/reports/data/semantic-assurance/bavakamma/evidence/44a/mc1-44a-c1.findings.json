@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-44a-c1",
+ "daf": "44a",
+ "pageReading": "Lines 1-6: the baraita from 43b finishes a kal vachomer (small oxen are treated like large ones when they kill a person, so surely an ox is liable for minors as for adults), refutes it because a person is liable for four things and an ox is not, and learns liability for minors from the verse. Lines 6-19: that covers a mu'ad; for a tam the baraita offers a comparison to a man and a woman (7-10) and a kal vachomer from damages (10-13), refutes them (one does not learn the lenient tam from the stringent mu'ad to be stringent, 14-15; adults are obligated in mitzvot and minors are not, 16-17), and learns from the doubled goring in the verse: tam, mu'ad, death, damages (18-19). Lines 20-23: Mishnah, four cases where the ox is exempt. Lines 23-25: Shmuel, exempt from death and liable for kofer; Rav, exempt from both. Lines 25-31: the Gemara objects that it is a tam; it is mu'ad to rub against walls onto people, as Rav said about pits; then it should be put to death; it rubbed for its pleasure, known because it still rubs after the fall. Line 32: catchword only; Shmuel and Rav remain undecided.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Is a tam also exempt for killing a child?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "בתם מנין"
+   },
+   "problem": "The baraita asks from where we know that a tam is liable too, not whether it is exempt. The verse makes it liable.",
+   "fix": "Is a tam also liable for killing a child?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "But a tam is the stringent case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "בתם הקל"
+   },
+   "problem": "The baraita calls the tam the lenient case and the mu'ad the stringent one. The same topic's learningBlocker says so correctly.",
+   "fix": "But a tam is the lenient case"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "This is learned from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "או בן יגח או בת יגח"
+   },
+   "problem": "The baraita learns this from the verse (talmud lomar), not from the Mishnah. No Mishnah is cited in this topic.",
+   "fix": "This is learned from the verse"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Mishnah lists five cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     23
+    ],
+    "quote": "נתכוין להרוג את הבהמה"
+   },
+   "problem": "The Mishnah lists four cases: the wall, animal and person, non-Jew and Jew, non-viable and viable. The field itself then lists four, and the summary and step label say four.",
+   "fix": "The Mishnah lists four cases"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דבתר דנפל קא מתחכך ביה"
+   },
+   "problem": "The line only shows how we know the ox rubbed for its pleasure. No rule about doubts stands on this page, and the outcome here is an exemption.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "אי הכי בר קטלא הוא"
+   },
+   "problem": "The objection is the anonymous Gemara's, against the explanation of Shmuel's view. Shmuel does not speak here.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "במתחכך בכותל להנאתו"
+   },
+   "problem": "The page states no halachic decision here. This is the Gemara's explanation of a case within an undecided dispute, and the discussion is cut off on this amud.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "with a tam, which is lenient? This is said in wonder.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "הכתוב בבן ובת באיש"
+   },
+   "problem": "The English is not of this line but of line 31. This Hebrew says: if it was stringent, the verse, about a boy and a girl, as about a man.",
+   "fix": "\"If it was stringent\" - the verse, about a boy and a girl, [as] about a man"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"If it was stringent\" - the verse, about a boy and a girl, [as] about a man",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "בתם הקל בתמיה"
+   },
+   "problem": "The English is not of this line but of line 28. This Hebrew ends the previous comment (with a lenient tam, said in wonder) and opens the next one.",
+   "fix": "with a tam, which is lenient? This is said in wonder. \"If you said this about a man"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "since a mu'ad is lenient",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שהרי חמור"
+   },
+   "problem": "Rashi says that the mu'ad is stringent (with regard to kofer). The English says the opposite.",
+   "fix": "since a mu'ad is stringent"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "since it did intend it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "דהא לא נתכוין"
+   },
+   "problem": "The Hebrew says that the ox did not intend it, which is why it is exempt from death. The English drops the negative.",
+   "fix": "since it did not intend it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 140,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Rashi 46: the bracketed note that the name on 43a is Rabbah, since 43a is not in the packet.",
+  "Rashi 49: the reference to 48b, since that page is not in the packet."
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "reviewId": "mc1-51b-c1",
+ "daf": "51b",
+ "pageReading": "Lines 1-13: the question begun at the foot of 51a: is one baraita Rabbi and the other the Rabbis? Rav Zevid: both are the Rabbis, who make only the last liable where the first had not made a measure for death; where he had, all are liable. Objection from plastered and cemented; answer: there it lacked fumes for death and the other added them. Second version: both are Rabbi, and the last alone is liable where there were no fumes for death or injuries. Lines 13-21: Rava on a stone at the mouth: the dispute of Rabbi and the Rabbis; obvious? one might have distinguished above from below. Rava asks about one who stopped up the handbreadth or removed his stones: two sides, teiku. Lines 21-40: Rabbah bar bar Chana in the name of Shmuel bar Marta, pit of eight with two of water, liable; nine with one and seven with three, teiku. Rav Sheizvi asks Rabbah about widening: fumes reduced, but damage closer; Rav Ashi in two versions (how it died, which side it fell from). Depth equal to width: Rabbah and Rav Yosef, two reports from Rabbah bar bar Chana from Rabbi Mani. Lines 40-50: from when is the first exempt: leaving him using it, or handing over his bucket; parallel dispute of Tannaim (first opinion and Rabbi Eliezer ben Yaakov); bereirah; Ravina links the Mishnah of partners who vowed. Lines 50-54: Rabbi Elazar: buyer of a pit acquires when the bucket is handed over; by chazakah, the bucket standing for 'go, take possession and acquire'. Rabbi Yehoshua ben Levi on the sale of a house, cut off; line 54 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "the first is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "אחרון חייב וראשון פטור"
+   },
+   "problem": "Rashi says the first is exempt (patur). The English says the opposite.",
+   "fix": "the one that teaches that the last is liable and the first is exempt."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "one digs a pit of ten, and another came and widened",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "קמה ליה ברשותיה. והוה ליה השתא"
+   },
+   "problem": "This is the English of Rashi line 44. Line 41 explains \"it stands in his possession\" and goes on \"and it is now\" (a pit of nine of the last one).",
+   "fix": "\"It stands in his possession\" - and it is now"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"It stands in his possession\" - and it is now",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "אחד חופר בור י' ובא חבירו והרחיב"
+   },
+   "problem": "This is the English of Rashi line 41. Line 44 sets out the widening case: one digs a pit of ten and another came and widened its mouth.",
+   "fix": "one digs a pit of ten, and another came and widened"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "and perhaps the ox would have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ושמא לא היה הולך השור"
+   },
+   "problem": "Rashi says perhaps the ox would NOT have walked as far as the original mouth of the pit. The English drops the negative, which reverses why widening brings the damage closer, and contradicts sugyot[2].argumentFlow[6].text.",
+   "fix": "the place where feet stand, and perhaps the ox would not have"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sides of the last question leave three different people liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "או דלמא נסתלקו מעשה ראשון"
+   },
+   "problem": "The question has two sides (he took away what he did, or perhaps the first act departed), and they leave two people liable, the first digger or the last one. The same field then lists only two.",
+   "fix": "The two sides of the last question leave two different people liable."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What are the three sides of Rava's question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "או דלמא נסתלקו מעשה ראשון"
+   },
+   "problem": "Rava's question has two sides, not three, and the quiz answer itself gives two.",
+   "fix": "What are the two sides of Rava's question about one who stopped up the handbreadth?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Mani",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אלא אמר רב אשי ניחזי אנן"
+   },
+   "problem": "The analysis of the widened pit (how it died, or from which side it fell) is said by Rav Ashi in both versions, not by Rabbi Mani.",
+   "fix": "Rav Ashi in each of these fields."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "in the name of Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "משמיה דרבה בר בר חנה דאמר משמיה דרבי מני"
+   },
+   "problem": "The reports about a pit whose depth equals its width go back to Rabbi Mani, not Rav Ashi.",
+   "fix": "in the name of Rabbi Mani"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "When is the first user obligated?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "וראשון מאימת מיפטר"
+   },
+   "problem": "The Gemara asks from when the first is exempt, not when he is obligated.",
+   "fix": "When is the first user exempt? The dispute over bereirah"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "המוכר בית לחבירו"
+   },
+   "problem": "Nothing on these lines speaks of doubts or stringency. The statement about a house is only its opening words.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that chazakah is from when he uses it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66,
+     67
+    ],
+    "quote": "משנשתמש בו שהרי קרקע נקנית בכסף"
+   },
+   "problem": "This explanation, with the three ways land is acquired, is Rashi. The Gemara on lines 51 and 52 does not say it.",
+   "fix": "Rashi explains that chazakah is from when he uses it, for land is acquired by money, by a document and by chazakah."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "א\"ר יהושע בן לוי המוכר בית לחבירו"
+   },
+   "problem": "The statement about selling a house is by Rabbi Yehoshua ben Levi, as display.whats also says.",
+   "fix": "Rabbi Yehoshua ben Levi"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "כמאן דאמ' ליה לך חזק וקני דמי"
+   },
+   "problem": "The page does not say that the halacha follows this. The lines only explain how Rabbi Elazar's case works, so a declared halachic conclusion is added.",
+   "fix": "Leave finalRuling empty, or give only Rabbi Elazar's own statement in his name."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page or scan.",
+  "Outside sources (no web): the verse and Mishnah references in the shown English and Rashi (Genesis 26, Nedarim 45b) were judged from memory only.",
+  "The gloss in the English of segment l19, that by closing up the handbreadth he removed the act of the first digger (rather than by having completed the pit earlier): the page and Rashi do not settle it.",
+  "writeupFieldsChecked is an approximate count; every field in the packet was read."
+ ]
+}

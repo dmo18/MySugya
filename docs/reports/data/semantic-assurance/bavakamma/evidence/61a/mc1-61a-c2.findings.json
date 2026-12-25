@@ -1,0 +1,288 @@
+{
+ "reviewId": "mc1-61a-c2",
+ "daf": "61a",
+ "pageReading": "Lines 1-14: conclusion of David's question (from 60b): why are the verses needed if he asked about concealed damage (Gemara: concealed and one of the other two); 'would not drink' for these two = prohibition; for concealed = did not say it in their names (tradition of the court of Shmuel of Ramah); 'poured to God' = for the sake of Heaven / said in the name of the tradition. Lines 14-16: Mishnah: fence four cubits, public road or river: exempt. Lines 16-24: baraita says liable; Rav Pappa: counting from above vs below; Rava: even in a field of thorns; Rav Pappa: from the top of the thorns. Lines 24-31: Rav: only a flame shooting up, bent over liable to 100 cubits; Shmuel: Mishnah is bent over, shooting exempt at any amount; baraita like Rav, bent with wood liable to 100 mil; river or shelulit 8 cubits exempt. Lines 31-36: public road Tanna is R. Eliezer (Rava), 16 cubits; river: Rav actual river even dry, Shmuel irrigation channel only with water. Lines 36-41: Mishnah Peah: stream, shelulit, private and public road divide; shelulit: rain gathering (Shmuel) or channel (R. Yochanan); consequence for each; sentence cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava explains that one Tanna counts down to four cubits and the other counts up to four cubits.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אמר רב פפא"
+   },
+   "problem": "The answer about the two directions of counting is Rav Pappa's (line 17), not Rava's.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa says that the exemption at four cubits holds even in a field of thorns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמר רבא ד' אמות"
+   },
+   "problem": "The statement that the exemption holds even in a field of thorns is Rava's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava says that the four cubits are counted from the edge of the thorns upward.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אמר רב פפא ומשפת קוצים"
+   },
+   "problem": "The qualification about counting from the top of the thorns is Rav Pappa's, not Rava's.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "\"These three\" means the three other explanations of David's question",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "למ\"ד הני תרתי"
+   },
+   "problem": "The Gemara says these two explanations (Rav Huna's and the Rabbis'), with one of those others alongside the concealed one; there are not three.",
+   "fix": "These two: the two other explanations (and 'one of the other two questions')."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Why are the Mishnahs needed?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "איבעי ליה קראי"
+   },
+   "problem": "The Gemara asks why the verses are needed; no Mishnah is involved.",
+   "fix": "Why are the verses needed?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אמר רב לא שנו"
+   },
+   "problem": "A bottom line gives both sides of an undecided dispute as the halacha; the page states no ruling between Rav and Shmuel.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ושמואל אמר מתני' בנכפפת"
+   },
+   "problem": "A later ruling by the Rambam is not on the page, and 'this view' is ambiguous.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "that obligated him when a fire crosses them",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "או נהר פטור"
+   },
+   "problem": "Crossing a public road or a river exempts him; it does not obligate him.",
+   "fix": "that exempt him when a fire crosses them"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda, in the name of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "רב ביבי א\"ר יוחנן"
+   },
+   "problem": "The water-channel explanation is Rav Beivai's in the name of Rabbi Yochanan.",
+   "fix": "Rav Beivai, in the name of Rabbi Yochanan"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "cubits or four cubits, liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ד' אמות פטור"
+   },
+   "problem": "The Hebrew says exempt (פטור), not liable.",
+   "fix": "cubits or four cubits, exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "\"until\" does include the end point",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "עד ולא עד בכלל"
+   },
+   "problem": "The Hebrew says 'until' and not including the end point.",
+   "fix": "\"until\" does not include the end point."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "The one who says an actual river, even though there is no",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "מעל לגדר מלאה קוצים"
+   },
+   "problem": "The English belongs to another Rashi line (30); this line is about the fire leaping over the fence into a field full of thorns.",
+   "fix": "[into], over the fence, [and it was] full of thorns,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "[into], over the fence, [and it was] full of thorns,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "מאן דאמר נהר ממש"
+   },
+   "problem": "The English belongs to Rashi line 15; this line is about the one who says an actual river.",
+   "fix": "\"The one who says an actual river, even though there is no"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Vilna letter accuracy against a printed page",
+  "Cited Talmud pages in Rashi (Shabbat 98a, Beitzah 7a) not looked up"
+ ]
+}

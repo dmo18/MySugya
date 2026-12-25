@@ -1,0 +1,249 @@
+{
+ "reviewId": "mc1-54b-c2",
+ "daf": "54b",
+ "pageReading": "Lines 1-15: the Gemara asks (continuing 54a) whether a sound-sensed ox is exempt; R. Yirmeya reads the Mishnah as 'not only'; R. Acha challenges Ravina from a baraita (ben da'at), Ravina answers adam, then min ben da'at; a baraita says 'ox'; Rava: only deaf, imbecile, young oxen; sound ox exempt, it should look; baraita supports (also blind, night). Lines 15-18: Mishnah, ox and every animal, beast and bird, for eight laws; the verse speaks of the usual. Lines 19-25: Gemara sources up to kilayim. Lines 25-49: Shabbat: R. Yosei in the name of R. Yishmael; klal u-frat, klal u-frat u-klal, birds, each detail needed, 'kol' is ribbuya; maaser objection and two answers; why ox, donkey, behemtekha. Lines 49-52: a person may plow with them (Mishnah); R. Pappa: Papunai, R. Acha bar Yaakov, only for rest. Lines 52-54: R. Chanina ben Agil asks R. Chiyya bar Abba about 'tov', cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "adds three more cases with liability",
+   "problem": "The baraita adds only two cases to deaf, mentally unfit and young: a blind ox and one walking at night. The sentence itself names only two.",
+   "fix": "The supporting baraita adds two more cases with liability to the list: a blind ox and one that walks at night.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "וסומא ומהלך בלילה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3; added ruling beyond the page",
+   "quote": "The halacha follows this conclusion",
+   "problem": "No line of the page states that the halacha follows Rava; the bottom line adds a practical ruling.",
+   "fix": "According to Rava, the owner of the pit is liable for a deaf, mentally unfit or young ox, and exempt for an ox of sound senses, which should have looked as it went.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אלא אמר רבא שור והוא חרש"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited (Mishnah given as Gemara)",
+   "quote": "Gemara",
+   "problem": "The sentence about wild animals and birds is part of the Mishnah; the Gemara opens only on line 19.",
+   "fix": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "וכן חיה ועוף כיוצא בהן"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael says in the name of Rabbi Yosei",
+   "problem": "The two names are reversed: Rabbi Yosei says it in the name of Rabbi Yishmael.",
+   "fix": "Rabbi Yosei says in the name of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "ר' יוסי אומר משום ר' ישמעאל"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael, in the name of Rabbi Yosei",
+   "problem": "The two names are reversed in the step's speaker.",
+   "fix": "Baraita: Rabbi Yosei, in the name of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "ר' יוסי אומר משום ר' ישמעאל"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "added later practice beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi on it says how the Rambam rules.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "וכל בהמתך ריבויא הוא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer: Mishnah called baraita",
+   "quote": "The baraita quoted here says",
+   "problem": "The source is introduced with תנן, a Mishnah, as the step's own speaker field says; it is not a baraita.",
+   "fix": "The Mishnah quoted here says that a person is permitted to plow and to pull with all of them.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "אלמה תנן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "apply it to horses and camels, which resemble",
+   "problem": "The English belongs to another line (41); this line says: there wild animals and birds are included, as is explained further on.",
+   "fix": "there wild animals and birds are included, as is explained further on.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "להלן חיה ועוף בכלל כדמפרש"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong Rashi English",
+   "quote": "there wild animals and birds are included, as is explained further on.",
+   "problem": "The English belongs to another line (23); this line says: apply it to horses and camels, which resemble.",
+   "fix": "apply it to horses and camels, which resemble",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "תנהו לענין סוסים וגמלים"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "and ox and donkey are said in them",
+   "problem": "Rashi says ox and donkey are NOT said in the first Commandments; the English says the opposite.",
+   "fix": "and ox and donkey are not said in them, and in the later",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ולא נאמר בהן שור וחמור"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "their carcass makes one pure",
+   "problem": "מטמאה means makes impure, not pure.",
+   "fix": "the detail on two sides: their carcass makes one impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "נבלתו מטמאה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose wording",
+   "quote": "is explained in three ways before it is settled",
+   "problem": "The sentence promises three explanations but then calls a person the first and the kind the second, leaving out Rav Acha's opening reading of it as an ox.",
+   "fix": "Say: first Rav Acha reads it as an ox, then Ravina as a person, then as the kind that has understanding.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "מין בן דעת"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 30
+ },
+ "notChecked": [
+  "Rambam's actual ruling (not on the page)",
+  "Verse citations checked from memory only"
+ ]
+}

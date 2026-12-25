@@ -1,0 +1,127 @@
+{
+ "module": "bavakamma",
+ "daf": "43b",
+ "adjudications": [
+  {
+   "adjudicatorId": "mc1-43b-i1",
+   "adjudicatorModel": "sonnet",
+   "agentId": "a8a1eebb3f25f4af9",
+   "rulings": {
+    "mc1-43b-c1": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[4].speaker already reads 'Rav Shmuel bar Rav Yitzchak, citing a baraita', matching מתיב רב שמואל בר רב יצחק. Describes only a planted change; the clean text is right."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[0].finalRuling is empty; the lines היכא דליכא עדים לא משלם דמים carry no inserted halacha statement. Describes only a planted change; the clean text is right."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[1].finalRuling is empty, as the question ends in ולא ידעינן תיקו. Describes only a planted change; the clean text is right."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[6].text says 'Rashi explains that Rava did not bring this up as a refutation', credited correctly to דלא משלם ובתיובתא מייתי לה אלא בלשון בעיא. Describes only a planted change; the clean text is right."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean coreTension says 'The two phrases are built the same way', matching אם עבד and אם כופר, and the rest of the field agrees with the page. Describes only a planted change; the clean text is right."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean quizSeeds[0].answer says 'The owner is exempt from thirty shekels', matching פטור משלשים שקלים. Describes only a planted change; the clean text is right."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[3].display.whats has no sentence on doubt or stringency; it reports לחייב על הקטנים כגדולים and the logical argument only. Describes only a planted change; the clean text is right."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[22].en translates its own line הכי פירושא דברייתא as 'this is the explanation of the baraita'. Describes only a planted change; the clean text is right."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[40].en translates its own line מבקנס דהכא והכא פטור הלכך לגבי as 'over the fine, for in both cases he is exempt; therefore, as for'. Describes only a planted change; the clean text is right."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[50].en says 'exempt for the slave', matching ופטור על העבד דהיה לו לברוח. Describes only a planted change; the clean text is right."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[52].en says 'he does not exempt him on the grounds that he receives the greater penalty', matching לא פטר ליה. Describes only a planted change; the clean text is right."
+     }
+    },
+    "mc1-43b-c2": {
+     "F1": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Every listed clean field names Rava, matching אמר ליה רבא and אלא רבא גופיה אבעויי מבעיא ליה; none says Reish Lakish challenged Rabbah. Describes only a planted change; the clean text is right."
+     },
+     "F2": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "The listed clean fields attribute the explanation to Reish Lakish, matching האמר ריש לקיש כגון שהצית. Describes only a planted change; the clean text is right."
+     },
+     "F3": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[2].text says of the tied slave 'he is exempt', matching ונשרף עמו פטור, and the goat case 'he is liable' matches חייב. Describes only a planted change; the clean text is right."
+     },
+     "F4": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean sugyot[2].finalRuling is empty; no halacha is drawn from כופר כתיב במקום תשלומין. Describes only a planted change; the clean text is right."
+     },
+     "F5": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean takeaway.text of the fourth topic has no sentence about later practice; it reports לחייב על הקטנים כגדולים and the question of logic. Describes only a planted change; the clean text is right."
+     },
+     "F6": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean argumentFlow[0].speaker reads 'Gemara, quoting the Mishnah', the right layer for וכן בבן או בבת before תנו רבנן. Describes only a planted change; the clean text is right."
+     },
+     "F7": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean display.whats and argumentFlow[0].text say tam is 'an ox that has not gored three times', not four; the case אי תם הוה אי מועד הוה is otherwise reported correctly. Describes only a planted change; the clean text is right."
+     },
+     "F8": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[2].en translates דהכא ודאי משלם כופר דכופרא כפרה ולא on its own line correctly. Describes only a planted change; the clean text is right."
+     },
+     "F9": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[15].en reads 'is liable for a slave; still, one who admits to a fine is exempt', matching חייב בעבד מיהו מודה בקנס פטור. Describes only a planted change; the clean text is right."
+     },
+     "F10": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[26].en reads 'he is not liable for a slave', keeping the negative of דלא מיחייב בעבד. Describes only a planted change; the clean text is right."
+     },
+     "F11": {
+      "verdict": "REJECTED",
+      "severity": "S3",
+      "reason": "Clean rashi[40].en reads 'for in both cases he is exempt', matching דהכא והכא פטור. Describes only a planted change; the clean text is right."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "reviewId": "mc1-47a-c1",
+ "daf": "47a",
+ "pageReading": "Lines 1-4: continuing Rava from 46b, when the cow is not here a quarter of the damage is paid from the offspring; the Gemara infers that this is only because of the doubt whether the offspring was with her at the goring, and without doubt the full half damage is paid from it. Lines 4-8: this fits Rava's own view that one collects from a cow's offspring (her body) but not from a hen's egg (a mere secretion). Lines 8-13: Rava rules that a damaged cow and offspring are not assessed separately but the offspring together with the cow, so as not to weaken the one who did the damage; the same with a slave's hand and with a field. Lines 13-16: Rav Acha son of Rava objects to Rav Ashi, if it is the law let him be weakened; the answer is that he damaged a pregnant cow and assesses a pregnant cow. Lines 16-19: with two owners the fat obviously goes to the cow's owner; the bulk is disputed, Rav Pappa says to the cow's owner, Rav Acha son of Rav Ika says they divide, and the halacha is that they divide. Lines 19-26: Mishnah on pots and produce brought into a courtyard. Without permission the homeowner is exempt and the owner of the items is liable if the animal is injured; with permission the owner of the courtyard is liable. The ox case begins on line 25 and is cut off; line 26 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Acha says that we do not assess the cow by herself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     14
+    ],
+    "quote": "ואמר רבא אין שמין לפרה"
+   },
+   "problem": "The two sages are exchanged through the whole topic. The ruling, its reason and the slave and field parallels are said by Rava (ואמר רבא). The objection is by Rav Acha son of Rava to Rav Ashi (א\"ל רב אחא בריה דרבא לרב אשי), not by \"Rava son of Rav Acha\". The page summary has it right.",
+   "fix": "Name Rava as the speaker of the ruling, reason and parallels (steps 1 to 4, whats, takeaway, first quiz question), and Rav Acha son of Rava as the objector (step 5, whats, coreMove, resolution, ahaMoment, second misconception, second quiz question)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     10
+    ],
+    "quote": "אין שמין לפרה בפני עצמה ולולד בפני עצמו אלא שמין לולד על גב פרה"
+   },
+   "problem": "The lines give Rava's ruling, an objection and an answer. They never say that the halacha follows it; the word והלכתא on this page stands only on the bulk (line 19).",
+   "fix": "Leave it empty, or state it only as Rava's own ruling without claiming that the halacha follows it."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an ox that has not gored four times",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ותם אין משלם אלא מגופו"
+   },
+   "problem": "A tam is an ox that has not gored three times; \"four times\" is a wrong number and contradicts the Rashi English shown for the same line.",
+   "fix": "a tam (an ox that has not gored three times) pays only from its body"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "והלכתא חולקין"
+   },
+   "problem": "Nothing on this page mentions the Rambam. The page gives only the Gemara's own conclusion.",
+   "fix": "Delete the sentence about the Rambam."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     18
+    ],
+    "quote": "פשיטא פרה דחד וולד דחד פיטמא לבעל פרה נפחא מאי רב פפא אמר"
+   },
+   "problem": "The statement that the fat is obvious is the anonymous Gemara, opening its own question. Rav Pappa speaks only afterwards, about the bulk.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "the homeowner's animal broke them, the homeowner is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "שלא ברשות ושברה בהמתו של בעל הבית פטור"
+   },
+   "problem": "The Mishnah says the homeowner is exempt when the pots were brought in without permission. The step says the opposite, and contradicts its own source note and the rest of the topic.",
+   "fix": "the homeowner's animal broke them, the homeowner is exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, P17",
+   "quote": "The baraita begins the case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     25
+    ],
+    "quote": "מתני' הקדר שהכניס קדרותיו"
+   },
+   "problem": "The ox case is the third case of the Mishnah that opens on line 19, not of a baraita. The speaker of the same step is given as Mishnah.",
+   "fix": "The Mishnah begins the case"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "she was worth more because of the bulk, to whom does he pay it?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     8
+    ],
+    "quote": "שנגח את הפרה והפילה אין שמין כל"
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi entry 29; the English of the two lines is exchanged.",
+   "fix": "that gored the cow and made her miscarry. We do not assess each"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "that gored the cow and made her miscarry. We do not assess each",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "שהיתה יפה מפני נפחא למי ישלם"
+   },
+   "problem": "This English does not translate this line. It belongs to Rashi entry 8; the English of the two lines is exchanged.",
+   "fix": "she was worth more because of the bulk, to whom does he pay it?"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed by a dropped negative",
+   "quote": "one who sees his slave whole does cut off",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "דודאי הרואה עבדו שלם אין קוטע ידיו אלא בדמים מרובים"
+   },
+   "problem": "The Hebrew has אין: an owner who sees his slave whole does NOT cut off his hands except for a great deal of money. The \"not\" is missing.",
+   "fix": "for certainly one who sees his slave whole does not cut off"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed by a dropped negative",
+   "quote": "we do assess it alone; rather, we assess",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "אין שמין אותה לבדה אלא שמין"
+   },
+   "problem": "The Hebrew says that the garden bed is NOT assessed alone. The \"not\" is missing, so the line says the opposite.",
+   "fix": "we do not assess it alone; rather, we assess"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 420,
+  "rashiLinesChecked": 30,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Whether the Hebrew letters match a printed Vilna page: no scan in the packet.",
+  "Whether later codes rule like Rava or like the conclusion on the bulk: outside the packet."
+ ]
+}

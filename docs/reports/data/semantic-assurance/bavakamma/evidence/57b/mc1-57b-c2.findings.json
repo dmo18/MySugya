@@ -1,0 +1,224 @@
+{
+ "reviewId": "mc1-57b-c2",
+ "daf": "57b",
+ "pageReading": "L1-9: continuing from 57a, the objector (Abaye) cites a teaching contrasting unpaid and paid guardian re double payment; if armed bandit is a thief, a paid guardian does pay double; answer: paid pays double only for the armed-bandit claim. L9-20: second objection from the kal vachomer teaching about the borrower (no refutation); if armed bandit is a thief it could be refuted; answer: this tanna holds principal without oath is stricter than double with oath. L20-29: proposed support from renter of a stolen cow who pays without swearing, assuming Rabbi Yehuda. L29-36: rejected (perhaps Rabbi Meir; Rabbah bar Avuh's reversed version; Rabbi Zeira: claimed armed, found unarmed). L36-45: animal fell into garden; Rav: struck; but if it ate?; suggestion that Rav follows his reasoning rejected (hurt itself vs harming others); 'Rather' cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: Rabbi Meir and Rabbi Yehuda exchanged",
+   "quote": "The suggestion assumes that this follows Rabbi Meir, who says that a renter is like a paid guardian",
+   "problem": "The two sages are exchanged through the topic. The support assumes Rabbi Yehuda (renter like a paid guardian); the rejection says perhaps Rabbi Meir (like an unpaid guardian); in Rabbah bar Avuh's version Rabbi Meir says paid and Rabbi Yehuda unpaid. This contradicts the summary, the source notes and the shown English.",
+   "fix": "Swap Rabbi Meir and Rabbi Yehuda back in all these fields.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "סברוה כרבי יהודה דאמר שוכר כנושא שכר דמי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no ruling; it is analytical rejection of a proof. The field invents a halacha.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דלמא כר\"מ ס\"ל דאמר שוכר כשומר חנם דמי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rashi explains that this is a Mishnah.",
+   "problem": "Rashi calls it a baraita (matnita) whose location Rashi does not know, not a Mishnah. It also contradicts display.whats.",
+   "fix": "Rashi explains that this is a baraita.",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "מתניתא היא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "since he is exempt for accidents",
+   "problem": "Rashi says the borrower is liable for accidents, not exempt.",
+   "fix": "since he is liable for accidents",
+   "hebrew": {
+    "src": "r",
+    "lines": 15,
+    "quote": "דהא מיחייב באונסין"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "problem": "Nothing on the page or in Rashi mentions the Rambam or a ruling.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "מי אמר אלא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "problem": "The suggestion that Rav follows his own reasoning is made by the Gemara about Rav, not by Rav.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "לימא רב לטעמיה דאמר רב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three objections",
+   "problem": "The topic has two objections (the unpaid/paid guardian teaching and the kal vachomer teaching); the summary and whats count two.",
+   "fix": "If an armed bandit counts as a thief: two objections",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "מזויין איתיביה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "who does pay double",
+   "problem": "The Hebrew says the paid guardian does not pay double.",
+   "fix": "\"Will you say it of a paid guardian, who does not pay double\"",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "תאמר בשומר שכר שאינו משלם כפל"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the stolen item turns out to be his",
+   "problem": "The English of lines 27 and 34 is exchanged: line 27 says he swears falsely that it was stolen from him and afterward; line 34 says the stolen item turns out to be his, then 'They assumed - the Rabbis'.",
+   "fix": "Swap the two English lines.",
+   "hebrew": {
+    "src": "r",
+    "lines": 27,
+    "quote": "שישבע לשקר שנגנבה הימנו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "he would be obligated",
+   "problem": "The Hebrew says he would be exempt.",
+   "fix": "as he claimed, he would be exempt. And what is the case",
+   "hebrew": {
+    "src": "r",
+    "lines": 40,
+    "quote": "כדקטעין הוה מפטר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-057b-l34].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss not on the page",
+   "quote": "No conclusive proof is brought as to whether one who found a lost item has the status of a paid or unpaid bailee.",
+   "problem": "The proof being answered here is about whether an armed bandit is a thief, not about the status of a finder of a lost item.",
+   "fix": "No proof is brought that an armed bandit is considered a thief.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-057b-l34",
+    "quote": "בטוען טענת לסטים מזויין"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse wording and tractate cross-references cited by Rashi (BM 93a, 47b, 63b) not looked up outside the packet."
+ ]
+}

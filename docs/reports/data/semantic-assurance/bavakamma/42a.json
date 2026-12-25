@@ -1,0 +1,113 @@
+{
+ "schemaVersion": "1.1",
+ "standardVersion": "1.2",
+ "module": "bavakamma",
+ "daf": "42a",
+ "candidateFingerprint": "cb1be1dfeccb54b4bf348591c8c22e04e28f3ecbafbe1e21c5ee235400d55b6e",
+ "layerFingerprints": {
+  "writeup": "8c21ff9b230df18d455cab852517844393505904de7497bb7c1a5f5e979066e2",
+  "rashiEn": "5c45ad1d9de654c062e08f51cb6c55b22a0a051d8ddb35977010599632c897fd",
+  "rashiLink": "9d5ef481a0d3aa2a9d47c91edb77ac6441ed40a04514d8fb792ed38e66b01c16",
+  "segmentEn": "7269722ee080218cedc6faa9aff43d9945a3f322a64ea91f4ebc5fce41e23ba4",
+  "layout": "9521c1cd2949573450c9649556fce844706ef72cc4e3694dba7827ec1b8b6882",
+  "rashiHe": "1a17315d033921d20b12e9a2ca3c7f0daf52606e6e005a0549bc7476265bfe76"
+ },
+ "reviews": [
+  {
+   "reviewId": "mc1-42a-c1",
+   "contextId": "aa99163a822e066d7",
+   "role": "confirmation",
+   "candidateFingerprint": "cb1be1dfeccb54b4bf348591c8c22e04e28f3ecbafbe1e21c5ee235400d55b6e",
+   "reviewerModel": "opus",
+   "agentId": "aa99163a822e066d7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "19f19aefe878001c4ddce8992aadfc8d1bc9f7d6cb854914264ad1c956020cf4",
+    "handback": "4de8df226b961ccd2f54d61a7b9358cdc217d9ad57cc41c92cf74ccaafaa77c2",
+    "key": "87ca0453a13fa5966b0b3fa0bbf1a46b5f11d5c0b4ea746981b7abd4c1761773"
+   }
+  },
+  {
+   "reviewId": "mc1-42a-c2",
+   "contextId": "adb22dd35a9cdc093",
+   "role": "confirmation",
+   "candidateFingerprint": "cb1be1dfeccb54b4bf348591c8c22e04e28f3ecbafbe1e21c5ee235400d55b6e",
+   "reviewerModel": "sonnet",
+   "agentId": "adb22dd35a9cdc093",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F11"
+    ]
+   },
+   "evidence": {
+    "findings": "6b3184f51c84fe19aa657f1e749cd27e4dbd6887b56956bcd5794b96814561bd",
+    "handback": "7222defb5938074a4847d01b66f07cbaf96f5072999094138433e89c0bcbaf42",
+    "key": "dc3fadcccd5d44c61b5f0369228f034225f645e61bdca353f2755ccf68fe338b"
+   }
+  },
+  {
+   "reviewId": "mc1-42a-l1",
+   "contextId": "a7aceda5dfed80261",
+   "role": "ledger",
+   "candidateFingerprint": "cb1be1dfeccb54b4bf348591c8c22e04e28f3ecbafbe1e21c5ee235400d55b6e",
+   "reviewerModel": "opus",
+   "agentId": "a7aceda5dfed80261",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "dc95567c2be6fb31546f7f46e1056294955294c06219a5194c80702b71a69c75",
+    "handback": "421e3573c10c486849aa7c7ac6d4421c19c29c80fed22e9f923a963901555473"
+   },
+   "ledgerEntries": 255,
+   "ledgerClaims": 373,
+   "ledgerCheck": "PASS"
+  }
+ ],
+ "adjudicationSha256": "18d0bc6d17745eac08bf268c3c1da566e90d900d582151a9863de1ad94ae0729",
+ "independentRulingsSha256": "eee6e184a6156c9f3ec076e3636fe983b4093a8aee06267636e7ca558bea6531",
+ "openFindings": {
+  "S1": 0,
+  "S2": 0,
+  "S3": 1
+ },
+ "ownerFlaggedFindings": [
+  "mc1-42a-c2 F11"
+ ],
+ "ownerLayerFlags": [
+  "mc1-42a-c2 F11: segments[bavakamma-042a-l05].en: The Hebrew says only 'clear from the payment for the offspring', with nothing about an innocuous ox or half. Lines 17-28 go on to reject limiting the exemption to a tam. (left as Sefaria has it: both blind outside checkers rejected a change, since the Rashba, Steinsaltz and Soncino read the line this way)"
+ ],
+ "limitations": [
+  "The Hebrew letters were compared with scans of two Vilna copies by a reader and by program, with every flagged spot looked at; this is not a letter by letter proofreading by a person.",
+  "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
+  "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
+  "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
+ ],
+ "notes": [
+  "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "One finding on the shown Sefaria English was first set aside by the lead and then accepted as confirmed after the independent adjudicator upheld it. It is flagged and Sefaria's words stand, because the outside checkers did not both support a change."
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "reviewId": "mc1-42a-c1",
+ "daf": "42a",
+ "pageReading": "Lines 1-4: the end of the comparison begun at the foot of 41b (big ones found and taken, small ones found and taken); then Rav Tavyumei in Rava's name says 'killed' was said first, like a fisherman who throws away small fish for big ones. Lines 5-8: baraita, Rabbi Yosei HaGelili reads 'the owner of the ox is clear' as clear from payment for offspring; Rabbi Akiva replies that 'men' already excludes oxen; the Gemara says he speaks well. Lines 8-12: Rav Ulla son of Rav Idi, one might exclude only mu'ad oxen and hold a tam liable, so the verse exempts. Lines 12-13: Rava objects (native on the ground, stranger in heaven). Lines 13-17: Rava, one would exempt mu'ad and all the more so tam; the verse teaches tam exempt, mu'ad liable. Lines 17-24: Abaye objects from humiliation, and if one concedes, the baraita should have listed it. Lines 24-28: Abaye and Rava both, men pay if no harm to the woman and not if harm, one might think oxen pay even with harm, the verse exempts. Lines 28-34: Rav Adda bar Ahava, it depends on intent, not harm; men who aimed at each other pay even with harm, men who aimed at the woman do not, one might think oxen pay even then, the verse exempts. Lines 34-36: Rav Chaggai brings a baraita like Rav Adda. Lines 36-37: another baraita, Rabbi Akiva reads the verse as clear from payment for a slave. Line 38: catchword, sentence left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "for he did yet know of something better",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "דאכתי לא הוה ידע ליה מילתא דעדיפא"
+   },
+   "problem": "The Hebrew has לא: he did NOT yet know of something better. The English drops the negative and reverses the reason.",
+   "fix": "for he did not yet know of something better"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "a tam is obligated and a mu'ad is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "תם פטור ומועד חייב"
+   },
+   "problem": "Rashi says a tam is exempt; the English says it is obligated.",
+   "fix": "men\"; rather, a tam is exempt and a mu'ad is liable."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in tractate Sanhedrin, [in the chapter] \"These are the ones who are burned\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ממון דהיינו בושת נימא הכי"
+   },
+   "problem": "This line says that 'cut off her hand' means money, which is humiliation payment. The English shown belongs to Rashi line 35.",
+   "fix": "money, which is [the payment for] humiliation; let us say this, etc."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "money, which is [the payment for] humiliation; let us say this, etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "במס' סנהדרין באלו הן הנשרפין"
+   },
+   "problem": "This line cites tractate Sanhedrin, chapter 'These are the ones who are burned', as the place of Rabbi Shimon's statement. The English shown belongs to Rashi line 21.",
+   "fix": "in tractate Sanhedrin, [in the chapter] \"These are the ones who are burned\""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "משכח זוטרי שקיל משכח רברבי שדי זוטרי"
+   },
+   "problem": "No halacha is stated on lines 1 to 4. They give two undecided comparisons about which argument was said first, and the topic's own resolution says they do not decide.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; same screen contradiction (P10)",
+   "quote": "an ox that has not gored four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "הא תם מיחייב"
+   },
+   "problem": "The number is wrong: a tam is an ox that has not gored three times, as the page's own glossary says. Nothing on the page gives four, so the screen contradicts itself.",
+   "fix": "an ox that has not gored three times"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר רב עולא בריה דרב אידי איצטריך"
+   },
+   "problem": "This answer is said by Rav Ulla son of Rav Idi, by name, not by the unnamed Gemara.",
+   "fix": "Rav Ulla son of Rav Idi"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Before the Mishnah \"the owner of the ox is clear\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "כתב רחמנא בעל השור נקי"
+   },
+   "problem": "\"The owner of the ox is clear\" is a verse that the Torah wrote, not a Mishnah.",
+   "fix": "Before the verse \"the owner of the ox is clear\""
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye and Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אלא אביי ורבא דאמרי תרוייהו"
+   },
+   "problem": "The joint explanation is by Abaye and Rava. Rabbi Akiva does not say it; he is the tanna whose reading is being explained. The page summary says Abaye and Rava.",
+   "fix": "Abaye and Rava"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "from Rava's reading",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דאי מדר\"ע הוה אמינא אנשים ולא שוורים"
+   },
+   "problem": "Rashi says this is what one would have said from Rabbi Akiva's verse, not from Rava's reading.",
+   "fix": "from Rabbi Akiva's reading"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "from which Rava reads \"men, and not oxen\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "אמר לו ר\"ע הרי הוא אומר כי ינצו אנשים"
+   },
+   "problem": "It is Rabbi Akiva who reads \"men, and not oxen\" from \"if men fight\" (lines 6 to 8).",
+   "fix": "from which Rabbi Akiva reads \"men, and not oxen\""
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "to teach that the oxen are liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "כתב רחמנא בעל השור נקי דפטירי"
+   },
+   "problem": "Both explanations end with the verse teaching exemption (דפטור line 28, דפטירי line 34). The text says the opposite and contradicts the topic's own takeaway.",
+   "fix": "to teach that the oxen are exempt"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, later practice",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "ר\"ע אומר נקי מדמי עבד"
+   },
+   "problem": "Nothing on the page or in its Rashi mentions the Rambam or a later ruling.",
+   "fix": "Delete the sentence."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 213,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The printed Hebrew letters against a scan or another edition",
+  "Rashi's page references (87a, Sanhedrin 79a) and the content of other tractates, which are not in the packet"
+ ]
+}

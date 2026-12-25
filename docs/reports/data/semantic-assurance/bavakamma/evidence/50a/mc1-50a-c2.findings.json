@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-50a-c2",
+ "daf": "50a",
+ "pageReading": "Lines 1-6: end of Rabbah (from 49b): R. Akiva makes one liable for a pit on his own property (ba'al habor = a pit with an owner), R. Yishmael reads it as owner of the hazard; R. Akiva's 'this is the pit' = where the verse begins about payment. Lines 6-20: Rav Yosef: all agree on private property; dispute is public domain; R. Yishmael from opening and digging; R. Akiva needs both for covering; R. Yishmael's 'this is' = where the verse begins about damages. Lines 21-32: first baraita objection, 'whose view', Rav Yosef: neither property nor pit ownerless; Rav Ashi: all R. Yishmael for Rabbah, widened into public domain. Lines 32-36: second baraita, Rav Yosef: digging for foundations, all agree. Lines 36-39: baraita on giving a pit to the public, Nechunya; 'this halakha too'. Lines 39-45: Nechunya's daughter and R. Chanina ben Dosa. Lines 45-49: R. Acha (son died of thirst), R. Nechunya's verse, R. Chanina on God giving way; lines 49-50: R. Chana or R. Shmuel bar Nachmani asks about a verse, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "on his own property he is obligated even if he made the property ownerless",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "אבל ברשותו אע\"פ שהפקיר פטור"
+   },
+   "problem": "Rashi says that on his own property he is exempt even though he made it ownerless, not obligated.",
+   "fix": "but on his own property he is exempt even if he made the property ownerless (hefker)"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "his property that did damage. He is liable because we read",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בעל התקלה. ולעולם ברה\"ר"
+   },
+   "problem": "The English on line 1 is the translation of line 15; line 1 says the one responsible for the hazard, in fact in the public domain, but on his own property he is exempt.",
+   "fix": "\"The one responsible for the hazard\" - and in fact this is in the public domain; but on his own property, even though he made it ownerless (hefker), he is exempt,"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "but on his own property, even though he made it ownerless (hefker), he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ליה ממונו שהזיק חייב משום דקרינן"
+   },
+   "problem": "The English on line 15 is the translation of line 1 and says exempt where the line says he is liable.",
+   "fix": "his property that did damage. He is liable because we read"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "moves it five handbreadths away",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     26
+    ],
+    "quote": "ארבעה טפחים"
+   },
+   "problem": "The baraita says four handbreadths, not five.",
+   "fix": "or until he moves it four handbreadths away"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei son of Rabbi Yehuda, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "מיתיבי החופר בור ברשות היחיד"
+   },
+   "problem": "The second baraita is brought by the Gemara as an objection and is not attributed to Rabbi Yosei son of Rabbi Yehuda.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "לרבה נמי לא תוקמה כתנאי"
+   },
+   "problem": "The page states no halachic ruling; this is an interpretive takeaway presented as the halacha.",
+   "fix": "leave finalRuling empty"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב אשי השתא דאוקימתא"
+   },
+   "problem": "Nothing on the page or in its Rashi says how the Rambam rules.",
+   "fix": "delete the sentence"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "gave it over to the public is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "חפר ופתח ומסר לרבים פטור"
+   },
+   "problem": "The baraita says that one who gave the pit over to the public is exempt.",
+   "fix": "gave it over to the public is exempt"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "but if it is not for foundations, he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "הא לאו לאושין חייב"
+   },
+   "problem": "Rashi says that if it is not for foundations he is liable.",
+   "fix": "but if it is not for foundations, he is liable. \"On private property beside"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped (P7)",
+   "quote": "it was clear to him that she would die there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65,
+     65
+    ],
+    "quote": "דפשיטא ליה דלא תמות שם"
+   },
+   "problem": "Rashi says it was clear to him that she would not die there.",
+   "fix": "it was clear to him that she would not die there"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "in Rabbi Acha's reading of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "שנאמר וסביביו נשערה מאד"
+   },
+   "problem": "Rabbi Acha expounds a verse (Psalms 50:3), not a Mishnah.",
+   "fix": "in Rabbi Acha's reading of the verse"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-050a-l36].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of the shown English",
+   "quote": "If someone <b>dug or opened</b> a well",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-050a-l36",
+    "quote": "חָפַר וּפָתַח וּמָסַר לָרַבִּים"
+   },
+   "problem": "The Hebrew says dug and opened, not dug or opened (both clauses).",
+   "fix": "dug and opened",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 537,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Verse references were checked from memory, not against a Bible text.",
+  "Line-level display layout in the app and the Vilna page view."
+ ]
+}

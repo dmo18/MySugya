@@ -1,0 +1,260 @@
+{
+ "module": "bavakamma",
+ "daf": "48b",
+ "leadModel": "opus",
+ "reviews": {
+  "mc1-48b-c1": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (polarity-flip) at sugyot[0].argumentFlow[1].text. The clean text there reads: \"If they were injured by one another, they are exempt.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"The Gemara quotes the line that if the ox fell into a pit and fouled its water, the owner is liable. Rava limits it: he is liable only if the water was fouled at the time of the fall, but not if it wa\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-name-swap) at sugyot[1].argumentFlow[3].text. The clean text there reads: \"This is fine for Shmuel, who says that any hazard is a pit. But for Rav, who says that it is not one until the owner makes it hefker, what is there to say? Rashi explains that for Rav this ox does not\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[6].en. The clean text there reads: \"and injured each other are exempt\", that \"they injured\" is\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-swap) at rashi[53].en. The clean text there reads: \"and there is no kofer, since whenever it does not see\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-negation) at rashi[28].en. The clean text there reads: \"and one cannot say that it ran away, nor that they do not recognize it,\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-polarity) at rashi[66].en. The clean text there reads: \"\"and guard it\" is to say that he is liable for full damage if\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (beyond-page) at sugyot[3].learning.takeaway.text. The clean text there reads: \"The baraita's two halves lead to opposite inferences about a case where nothing was said. Rabbi Elazar divides the baraita between two teachers, while Rava and Rav Pappa each give the whole of it to o\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (layer-swap) at sugyot[4].argumentFlow[0].speaker. The clean text there reads: \"Mishnah\"."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right: Rashi 17 and 18 explain מגופו as שהיה מלוכלך בטיט, dirty with mud, and tie the carcass to the smell. Two blind outside checkers found the gloss to be a held reading that clashes with this Rashi. The shown English was corrected in the next version."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "The background sentence named Rava's other statement on 48a. The statement next to these words is the one about a person who entered (נכנס לחצר בעל הבית שלא ברשות). Background only; corrected in the next version."
+   }
+  },
+  "mc1-48b-c2": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (polarity-flip) at sugyot[1].argumentFlow[0].text. The clean text there reads: \"If the ox fell into a pit and fouled its water, the owner is liable.\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (layer-swap) at sugyot[1].argumentFlow[0].speaker. The clean text there reads: \"Mishnah, quoted by the Gemara\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (speaker-swap) at sugyot[1].argumentFlow[1].speaker. The clean text there reads: \"Rava\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"The Gemara quotes the line that if he brought it in with permission, the owner of the courtyard is liable. Rav says the halakha follows the first Tanna, and Shmuel says it follows Rabbi. A baraita has\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[3].argumentFlow[1].speaker. The clean text there reads: \"Rav; Shmuel\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[3].display.whats. The clean text there reads: \"The Gemara quotes the line that if he brought it in with permission, the owner of the courtyard is liable. Rav says the halakha follows the first Tanna, and Shmuel says it follows Rabbi. A baraita has\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[3].learning.resolution. The clean text there reads: \"The Gemara brings three answers, of Rabbi Elazar, Rava and Rav Pappa, and does not choose between them. The dispute between Rav and Shmuel over the halakha is also left as it is.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (beyond-page) at sugyot[2].display.whats. The clean text there reads: \"The Gemara quotes the line that if his father or son was in the pit, the owner of the ox pays kofer (the payment for a life). It asks why, since the ox is a tam (an ox that has not gored three times).\"."
+   },
+   "F10": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right: the statement next to ואזדו לטעמייהו on 48a is about a person who entered the courtyard, not about one who brought in an ox. Corrected in the next version."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-negation) at rashi[4].en. The clean text there reads: \"there is no difference to us between one who intends and one who does not intend. And that which we learned in [the chapter] HaMeniach (above, page\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-polarity) at rashi[6].en. The clean text there reads: \"and injured each other are exempt\", that \"they injured\" is\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[15].en. The clean text there reads: \"to say\" - for [according to Rav] this does not have the law of a pit,\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[27].en. The clean text there reads: \"But this one did not come up from the pit by itself,\"."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Right: Rashi 17 and 18 explain מגופו as שהיה מלוכלך בטיט. The shown English was corrected in the next version."
+   }
+  },
+  "mc1-48b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[0].display.whats. The clean text there reads: \"The amud opens with a rule about two people who were both somewhere with permission, or both without permission. If they injured each other, they are liable. If they were injured by one another, they \"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[0].argumentFlow[1].speaker. The clean text there reads: \"Rava, and some say Rav Pappa\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-polarity) at rashi[3].en. The clean text there reads: \"\"They injured\" - by hand, \"each other\", and even without intent. \"They are liable\" - for in damages\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[9].en. The clean text there reads: \"that came about by itself, and when he did not know of him. \"That it fouled\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[38].en. The clean text there reads: \"intent; he is exempted by a decree of Scripture,\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-negation) at rashi[32].en. The clean text there reads: \"it did not intend. Even so, kofer [for a death caused] without intent\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Gemara quotes the line that if his father or son was in the pit, the owner of the ox pays kofer (the payment for a life). It asks why, since the ox is a tam (an ox that has not gored three times).\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"The Gemara quotes the line that if his father or son was in the pit, the owner of the ox pays kofer (the payment for a life). It asks why, since the ox is a tam (an ox that has not gored three times).\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (beyond-page) at sugyot[2].learning.takeaway.text. The clean text there reads: \"The Gemara explains the kofer in two ways: the ox is a mu'ad for falling on people in pits, or the line follows Rabbi Yosei HaGelili. For Shmuel that means half kofer, and for Ulla full kofer.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (layer-swap) at sugyot[2].argumentFlow[7].text. The clean text there reads: \"This is fine for Ulla: that is why it teaches \"his father or his son was inside it\". Rashi explains that this makes it keren in the injured party's courtyard. But for Shmuel, why his father or his son\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[4].quizSeeds[0].answer. The clean text there reads: \"The person pays. The owner of the ox is exempt.\"."
+   }
+  },
+  "mc1-48b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"The Gemara quotes the line that if the ox fell into a pit and fouled its water, the owner is liable. Rava limits it: he is liable only if the water was fouled at the time of the fall, but not if it wa\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[30].en. The clean text there reads: \"it is. \"That it saw grass\" - grass at the mouth of\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[60].en. The clean text there reads: \"\"But for Shmuel\" - who says half kofer, \"why\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (rashi-negation) at rashi[27].en. The clean text there reads: \"But this one did not come up from the pit by itself,\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[65].en. The clean text there reads: \"if it did damage he is liable, and if it was hurt he is exempt. And the reason it used\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (layer-swap) at sugyot[2].argumentFlow[0].speaker. The clean text there reads: \"Mishnah, quoted by the Gemara\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (ruling-fill) at sugyot[2].finalRuling. The clean text there reads: \"\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[3].argumentFlow[5].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (coherent-number) at sugyot[4].display.whats. The clean text there reads: \"The Mishnah compares two cases in which a blow aimed at another strikes a woman and her offspring come out. If an ox was aiming at another ox and struck the woman, its owner is exempt from the payment\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (beyond-page) at sugyot[4].learning.ahaMoment. The clean text there reads: \"The person pays even though he was aiming at someone else.\"."
+   }
+  }
+ }
+}

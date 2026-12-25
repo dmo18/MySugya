@@ -1,0 +1,219 @@
+{
+ "reviewId": "mc1-44a-c2",
+ "daf": "44a",
+ "pageReading": "Lines 1-6: end of a baraita argument (small oxen like large, so liable for minors), refuted because a person pays four things and an ox does not; the verse 'a son... a daughter' teaches liability for minors. Lines 6-13: baraita asks about a tam; argument from man and woman, then kal vachomer from damages. Lines 14-18: two refutations (no lenient from stringent; adults are obligated in mitzvot). Lines 18-19: the verse covers tam, mu'ad, death, damage. Lines 20-23: Mishnah, four cases exempt. Lines 23-25: Shmuel exempt from death, liable for kofer; Rav exempt from both. Lines 25-27: Gemara asks it is a tam; answers, as Rav said of pits, mu'ad to rub against walls. Lines 28-31: then it should die; answer, rubbing for its own pleasure, known because it keeps rubbing. Line 32: catchword; an objection starts on the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three logical arguments",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     13
+    ],
+    "quote": "ועוד קל וחומר"
+   },
+   "problem": "The baraita offers two logical arguments (the comparison from a man and a woman, and the kal vachomer) and two refutations, not three. The summary itself says two.",
+   "fix": "It offers two logical arguments; coreMove: two logical arguments, two refutations, then the verse; takeaway: after the two logical arguments are refuted."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Therefore the Mishnah says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "ת\"ל או בן יגח"
+   },
+   "problem": "The words are a Torah verse cited by the baraita (talmud lomar), not a Mishnah.",
+   "fix": "Therefore the verse says"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "לחייב על הקטנים כגדולים"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that \"son\" and \"daughter\" mean minors",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "קטנים משמע דלעיל מיניה"
+   },
+   "problem": "This explanation is Rashi's; the Gemara on the page says nothing of the kind.",
+   "fix": "Rashi explains that \"son\" and \"daughter\" mean minors, since \"and it killed a man or a woman\" is written earlier."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "It is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "לנפלים והרג בן קיימא פטור"
+   },
+   "problem": "The Mishnah rules that the ox is exempt in these cases.",
+   "fix": "It is exempt."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ואמאי הא תם הוא כדאמר"
+   },
+   "problem": "The answer is the Gemara's, applying a statement of Rav; it is not in the Mishnah.",
+   "fix": "Gemara, citing Rav"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ורב אמר פטור מזה ומזה"
+   },
+   "problem": "The page states no halachic ruling, and Shmuel and Rav's dispute is left undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "with a tam, which is stringent?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "בתם הקל בתמיה"
+   },
+   "problem": "Rashi calls the tam the lenient one, not the stringent one.",
+   "fix": "with a tam, which is lenient?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (helper English exchanged)",
+   "quote": "that is to say: and the kal vachomer that you expounded",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "כלומר וק\"ו דדרשת נמי"
+   },
+   "problem": "The English of entries 27 and 32 is swapped: line 27 says the verse was needed because logic could not bring them in, and line 32 says the kal vachomer too is refuted.",
+   "fix": "rashi[27]: by the verse, you could not have brought them in by logic, [as said] above. rashi[32]: \"and a woman\" - that is to say: and the kal vachomer that you expounded, too,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "since it did intend it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     43
+    ],
+    "quote": "דהא לא נתכוין"
+   },
+   "problem": "Rashi says it did not intend it, which is why it is exempt from death.",
+   "fix": "since it did not intend it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 370,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi 46 bracket '[on 43a: Rabbah]': 43a is not in the packet.",
+  "Rashi 49 page reference to 48b: only the printed reference in Rashi was checked, not that page."
+ ]
+}

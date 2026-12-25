@@ -1,0 +1,254 @@
+{
+ "reviewId": "mc1-60b-c1",
+ "daf": "60b",
+ "pageReading": "Lines 1-3: a continued statement (Rav Yehuda in the name of Rav, from 60a): enter and leave in 'good', that is daylight, from Exodus 12:22. 3-7: baraita, in a plague gather in your feet, three verses. 7-14: the Gemara asks why the added verses: not only at night; even where there is terror inside, outside is worse. 14-15: Rava stopped up the windows in a time of anger. 15-18: baraita, in a famine spread your feet (Abram; the men with tzaraat, four in Rashi). 18-21: the added verse teaches this even where there is possible danger to life in the place of refuge. 22-26: baraita, plague not the middle of the road, peace not the sides, by whether the Angel of Death has permission. 27-28: baraita, not alone into the synagogue; limit: no children reading and no ten praying. 28-30: baraita, dogs crying or playing; limit: no female among them. 30-34: Rav Ami and Rav Asi before Rabbi Yitzchak Nappacha, parable of two wives. 34-38: one verse serves both: God will pay for the fire He lit in Zion; his fire is because of his arrows. 38-39: David's longing for water. 39-40: Rava in the name of Rav Nachman: hidden things in a fire. 40-43: Rav Huna: Philistines hidden in Jews' barley, may one save himself with another's property; forbidden, but a king breaks through. 43-46: the Rabbis or Rabbah bar Mari: taking barley to pay with lentils; he is wicked though he pays, but a king may. 46-50: verses tested against 'to exchange' and 'to burn', each answered. 50-51: 'It is well for these two ... but', cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara raises this thought and accepts it from the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "ומחדרים אימה אע\"ג דמחדרים אימה מחוץ"
+   },
+   "problem": "The Gemara raises the thought that going out is better (וכי תימא) and rejects it from the verse (תא שמע). 'Accepts' reverses it and contradicts the rest of the same sentence.",
+   "fix": "The Gemara raises this thought and rejects it from the verse"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "this is about five men with tzaraat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בארבעה אנשים מצורעים"
+   },
+   "problem": "Rashi says four men, not five. The topic's own visual item also says four.",
+   "fix": "this is about four men with tzaraat"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "rejects it from the Mishnah about the camp of Aram",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "לכו ונפלה אל מחנה ארם"
+   },
+   "problem": "The source is a verse (Rashi: סיפיה דקרא), not a Mishnah.",
+   "fix": "rejects it from the verse about the camp of Aram"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "היכא דאיכא ספק נפשות לא ת\"ש"
+   },
+   "problem": "No line says that the halacha follows this. The Gemara only explains why the baraita added a verse; the ruling is the write-up's own.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "וה\"מ דלית בהו נקבה"
+   },
+   "problem": "The limit 'and this applies where' is the Gemara's qualification of the baraita. The topic's own misconception says 'The Gemara limits this', and the parallel limit in step 5 is credited to the Gemara, so the screen contradicts itself.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "לומר לך אשו משום חציו"
+   },
+   "problem": "Nothing on the page speaks of later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "אמר רבא אמר ר\"נ טמון באש"
+   },
+   "problem": "Rava reports it in the name of Rav Nachman; the write-up reverses who reports whom.",
+   "fix": "Rava, in the name of Rav Nachman (and in the overview: Rava in the name of Rav Nachman says)"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "by itself: he lit it within his own place, and it went",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "דלית בהו נקבה. דהתם משום"
+   },
+   "problem": "This English belongs to Rashi line 19 (the fire). Line 11 is on the dogs: this applies where there is no female among them, for there it is because of (the female).",
+   "fix": "\"And this applies where there is no female among them\" - for there it is on account of"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"And this applies where there is no female among them\" - for there it is on account of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "מעצמה שהדליק בתוך שלו והלכה"
+   },
+   "problem": "This English belongs to Rashi line 11 (the dogs). Line 19 says that the fire goes by itself, that he lit it within his own place and it went.",
+   "fix": "by itself: he lit it within his own place, and it went"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "make him exempt for four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "ונפקא מיניה לחייבו בד' דברים"
+   },
+   "problem": "לחייבו means to make him liable, not exempt. The write-up of topic 4 rightly says liable.",
+   "fix": "make him liable for four"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "so that they would burn it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "שלא ישרפוה הואיל ואסור"
+   },
+   "problem": "The Hebrew has a negative: so that they would not burn it. The English drops it and reverses the meaning.",
+   "fix": "so that they would not burn it"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[13].type"
+   ],
+   "severity": "S3",
+   "rule": "P13 / P4",
+   "quote": "challenge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "בשלמא הני תרתי היינו דכתיב תרי קראי"
+   },
+   "problem": "The words on this amud are only the 'it is well' half; the objection itself is cut off after אלא. The type names the kind of move that the opener signals.",
+   "fix": "support",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 401,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Verse numbers in the shown English were checked from memory only, because no outside source is allowed"
+ ]
+}

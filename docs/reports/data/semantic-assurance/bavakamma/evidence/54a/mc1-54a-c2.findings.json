@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-54a-c2",
+ "daf": "54a",
+ "pageReading": "L1-2: continuing 53b, the Rabbis need 'or' to separate; R. Yehuda learns it from ונפל; Rabbis say ונפל can be many. L3-5: challenge: כלל ופרט, only ox and donkey. L5-8: answer: בעל הבור ישלם is a second כלל, so like the detail: living things. L8-11: objection: like the detail in carcass impurity by contact and carrying, excluding birds. L11-16: if so write one detail; which? both ox and donkey needed (altar; firstborn). L16-19: rather והמת יהיה לו, anything that dies; vessels: breaking is death. L20-23: for Rav (fumes not impact): new vessels crack. L23-27: verse needed for Rava (disqualified consecrated ox exempt). L27-29: rather כסף ישיב לבעליו, anything with owners; then vessels and people too? L29-33: ox not person, donkey not vessels; for R. Yehuda what does donkey exclude? L33-34: Rava: donkey of pit (R. Yehuda) and sheep of lost property (all) are difficult. L35-38: Mishnah ox deaf/deranged/minor: if the owner's, a competent person's ox would be exempt? L38-39: R. Yochanan: the ox itself is so. L40: catchword הא.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Mishnah credited for a verse)",
+   "quote": "The Gemara reads the Mishnah as a general term, a detail and a general term",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "אמרי בעל הבור ישלם חזר וכלל"
+   },
+   "problem": "The general-detail-general reading is applied to the verse in Exodus, not to any Mishnah.",
+   "fix": "The Gemara reads the verse as a general term, a detail and a general term"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation (P7)",
+   "quote": "so that you do say that he is not liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דלא תימא אינו חייב"
+   },
+   "problem": "Rashi says 'so that you do not say'; the English drops the 'not' and reverses it.",
+   "fix": "so that you do not say that he is not liable until an ox and a donkey fall there together."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (pure for impure)",
+   "quote": "whose carcass makes pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "לדבר שנבלתו מטמאה"
+   },
+   "problem": "מטמאה means makes impure.",
+   "fix": "it is not needed for something whose carcass makes impure, for that"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "since it is written \"for every lost thing of your brother\", why",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "חזר וכלל למדרשיה בכלל ופרט וכלל"
+   },
+   "problem": "The English translates a different line (about lost property), not this one.",
+   "fix": "\"it went back to a general term\", to expound it as a general term, a detail and a general term;"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that changes the meaning",
+   "quote": "to expound it as a general term, a detail and a general term",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "כיון דכתיב לכל אבידת אחיך למה"
+   },
+   "problem": "The English translates a different line, not 'since it is written for every lost thing of your brother, why'.",
+   "fix": "since it is written \"for every lost thing of your brother\", why"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt for liable)",
+   "quote": "the pit for which the Torah made a person exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "בור שחייבה עליו תורה"
+   },
+   "problem": "Rav speaks of the pit for which the Torah made one liable.",
+   "fix": "the pit for which the Torah made a person liable is for its fumes and not for its impact"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "מבעי ליה לכדרבא"
+   },
+   "problem": "The page states no halachic conclusion here; this is an unanswered objection, filled in as a bottom line.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava says that three words are difficult",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "חמור דבור לרבי"
+   },
+   "problem": "Rava names two words as difficult, donkey of the pit and sheep of lost property (and only ox and donkey are used to exclude). The other paths also say three.",
+   "fix": "Two words are difficult; 'the two difficulties'; 'the two animals'; 'which of the two words'."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "לדברי הכל קשיא"
+   },
+   "problem": "Nothing on the page speaks of any later practice; Rava only says the word is difficult.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ולרבי יהודה דקא"
+   },
+   "problem": "The question what donkey excludes for Rabbi Yehuda is the Gemara's; Rava enters only with the answer on line 33.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "אלא אמר רבא חמור"
+   },
+   "problem": "The statement that donkey and sheep are difficult is Rava's by name.",
+   "fix": "Rava"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse chapter numbers and the Bekhorot 15a reference were checked from memory only, since no outside text may be opened."
+ ]
+}

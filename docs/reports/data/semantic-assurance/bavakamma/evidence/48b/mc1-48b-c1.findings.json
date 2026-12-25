@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-48b-c1",
+ "daf": "48b",
+ "pageReading": "Lines 1-5: continued statement (Rava, or Rav Pappa, from 48a): two with permission or two without who injured each other are liable, injured by one another exempt; inference that if only one had permission he is exempt and the other liable. Lines 5-15: Mishnah quoted, ox fouled the pit's water, liable. Rava: only at the time of the fall, since later the ox is a pit and water is utensils. Fits Shmuel (any hazard is a pit), not Rav (only once made ownerless). Restated: Rava said with its body liable, with its smell exempt, mere gerama. Lines 15-26: father or son in the pit, pays kofer; but it is a tam. Rav: a mu'ad for falling on people in pits; then it should die; Rav Yosef: it saw grass and fell. Shmuel: Rabbi Yosei HaGelili, tam pays half kofer. Ulla: Rabbi Yosei HaGelili who holds like Rabbi Tarfon, full kofer. Father or son fits Ulla; for Shmuel it is the usual case. Lines 26-52: brought in with permission; Rav rules like the first Tanna, Shmuel like Rabbi. Baraita guard it / I will guard it; opposite inferences for the unstated case; Rabbi Elazar: two teachers; Rava: all Rabbis; Rav Pappa: all Rabbi, holding like Rabbi Tarfon, so guard it means full damage and without it a courtyard of partners and half damage. Lines 52-56: Mishnah: ox aiming at another that struck a woman, exempt from payment for offspring; a person pays; assessment before and after birth; Rabban Shimon ben Gamliel's words are cut off, then the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "If they were injured by one another, they are obligated.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "הוזקו זה בזה פטורין"
+   },
+   "problem": "The Hebrew says they are exempt (peturin) when they were injured by one another. The step says the opposite, and contradicts its own source note and the rest of the topic.",
+   "fix": "If they were injured by one another, they are exempt."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel limits it: he is liable only if the water was fouled at the time of the fall",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר רבא לא שנו אלא"
+   },
+   "problem": "Rava and Shmuel are exchanged through the whole topic. Rava is the one who limits the Mishnah (lines 6 and 12), and Shmuel is the one who says that any hazard is a pit (line 9). The summary and the source notes have it right.",
+   "fix": "Rava makes the limiting statement in both versions (\"Rava limits it\", speaker Rava, \"Gemara, restating Rava\", \"Rava's statement\"), and Shmuel is the one who says that any hazard is a pit (\"this fits Shmuel\")."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "This is fine for Rava, who says that any hazard is a pit.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "הניחא לשמואל דאמר כל"
+   },
+   "problem": "The view that any hazard is a pit is credited to Rava. The Hebrew names Shmuel.",
+   "fix": "This is fine for Shmuel, who says that any hazard is a pit."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and there is no kofer, since whenever it does not see",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "והזיקו זה את זה פטורין ההוא הזיקו"
+   },
+   "problem": "This English does not translate the line. It belongs to Rashi line 53. The line completes the quotation from HaMeniach: two who injured each other are exempt.",
+   "fix": "and injured each other are exempt\", that \"they injured\" is"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and injured each other are exempt\", that \"they injured\" is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "הוא וליכא כופר דהא כל כמה דלא חזי"
+   },
+   "problem": "This English does not translate the line. It belongs to Rashi line 6. The line says that there is no kofer, since as long as the ox does not see grass it has not been made a mu'ad.",
+   "fix": "and there is no kofer, since whenever it does not see"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "nor that they do recognize it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "ולא אין מכירין"
+   },
+   "problem": "Rashi says one cannot say that they do not recognize the ox (the excuse from line 25). The English drops the \"not\" and reverses the excuse.",
+   "fix": "and one cannot say that it ran away, nor that they do not recognize it,"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed term",
+   "quote": "is to say that he is exempt for full damage if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "ושמרו לחיוביה נזק שלם קאמר"
+   },
+   "problem": "The Hebrew says the words \"and guard it\" come to make him liable for full damage. The English says exempt.",
+   "fix": "\"and guard it\" is to say that he is liable for full damage if"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "רבא אמר כולה רבנן היא"
+   },
+   "problem": "Nothing on the page speaks of later practice. The Gemara brings three answers and does not decide, as the topic's own resolution says.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רב אמר הלכתא כת\"ק ושמואל אמר הלכתא כרבי"
+   },
+   "problem": "The field presents an undecided discussion as settled halacha. Rav and Shmuel dispute the halakha, three answers about the baraita stand side by side, and the topic's resolution says neither matter is decided, so the field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "מתני' שור שהיה מתכוין לחבירו"
+   },
+   "problem": "The line opens with the heading of the Mishnah. It is a Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-048b-l11].en"
+   ],
+   "severity": "S2",
+   "rule": "added gloss that contradicts Rashi",
+   "quote": "with its body,</b> i.e., its carcass.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-048b-l11",
+    "quote": "שֶׁהִבְאִישׁ\nמִגּוּפוֹ"
+   },
+   "problem": "The gloss explains \"with its body\" as the carcass. Rashi lines 17 and 18 explain that the ox was dirty with mud, and he connects the carcass with the smell (lines 19 and 20), which is the exempt case.",
+   "fix": "with its body, i.e., it was dirty with mud.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S3",
+   "rule": "P9, background on the previous amud imprecise",
+   "quote": "Rava said that if someone brought his ox into a homeowner's courtyard without permission",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "שניהם ברשות או שניהם שלא ברשות"
+   },
+   "problem": "Rava does say this about an ox (48a lines 37 to 39), but the statement right before \"they follow their own reasoning\" is his other one, about a person who entered the courtyard without permission (48a lines 45 to 47, \"nichnas\"), with Rav Pappa's limit on it. That is the one which leads to this rule about two people.",
+   "fix": "Rava said that if a person entered a homeowner's courtyard without permission and injured the homeowner, or the homeowner was injured by him, he is liable; Rav Pappa limited part of this. The Gemara then says that they follow their own reasoning...",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 710,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "The passages Rashi cites on other pages (32a, 41a, 42a, 44a), which are not in the packet",
+  "The parenthesis in Rashi lines 12 and 13 has an unclear printed wording; its English was judged only against the words as printed"
+ ]
+}

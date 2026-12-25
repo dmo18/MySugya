@@ -1,0 +1,242 @@
+{
+ "reviewId": "mc1-53b-c1",
+ "daf": "53b",
+ "pageReading": "Lines 1-9: an ordinary ox and a disqualified consecrated ox (an unredeemed firstborn) gored together. Abaye: half; Ravina: a quarter. Both with a tam (Rabbi Natan / the Rabbis), or both like the Rabbis (mu'ad / tam). Second version: Abaye half, Ravina the whole; both with a mu'ad (Rabbis / Rabbi Natan), or both like Rabbi Natan (tam / mu'ad). Lines 9-15: Rava on an ox and a man that pushed into a pit: damage, all liable; four things and offspring, only the man; kofer and the thirty of a slave, only the ox; vessels and a disqualified consecrated ox, man and ox but not the pit. Lines 15-17: the reason, \"and the dead shall be his\" excludes one whose dead animal is not his. Lines 17-23: was this obvious to Rava, who asked it? After asking he resolved it. Lines 23-28: that the owner deals with the carcass is learned from the ox verse; why not reverse? Lines 28-31: the exemption fits the pit, where vessels are exempt; on the contrary the ox, where half is exempt; an exemption from the whole is not found there. Lines 31-37: the Mishnah is not like Rabbi Yehuda, who obligates for vessels in a pit. The Rabbis: an ox and not a man, a donkey and not vessels. Rabbi Yehuda: \"or\" includes vessels. And the Rabbis - cut off, with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "When three oxen gore together ... again gives three explanations ... by three questions ... three versions ... three explanations of each version ... depends on three things ... there are three ways to reach that amount ... the three gored an ox between them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "בין שניהם שור"
+   },
+   "problem": "The number is two throughout, not three: two oxen gored (שור ושור פסולי המוקדשין, Rashi בין שניהם), there are two versions (the first and איכא דאמרי), each with two explanations (one, then איבעית אימא), and the amount depends on two things (Rabbis or Rabbi Natan, tam or mu'ad). Every sentence that says three lists only two.",
+   "fix": "two oxen; two explanations; two questions; two versions, two explanations of each; two things; two ways; the two gored an ox between them"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "For damage, all of them are exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "לענין נזקין כולן חייבין"
+   },
+   "problem": "Rava says that for damage all are liable. The step's own label and the rest of the topic say so too.",
+   "fix": "For damage, all of them are liable."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "where vessels are obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     29
+    ],
+    "quote": "הואיל ופטר בו את הכלים"
+   },
+   "problem": "The exemption is placed with the pit because vessels are exempt there, not obligated.",
+   "fix": "where vessels are exempt"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states the reversal: the liability for a disqualified consecrated ox would then be placed on the pit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "איפוך אנא. ואוקימנא חיובא דפסולי המוקדשין אבור"
+   },
+   "problem": "The Gemara says only איפוך אנא. The explanation that liability for a disqualified consecrated ox would be placed on the pit is Rashi's.",
+   "fix": "Rashi explains the reversal: the liability for a disqualified consecrated ox would then be placed on the pit."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מסתברא פטור גבי בור"
+   },
+   "problem": "This answer is the anonymous Gemara's reply to איפוך אנא. No line attributes it to Rava.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "ורבנן או"
+   },
+   "problem": "Nothing on the page speaks of later practice. The amud breaks off in the middle of the discussion.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: The Rabbis learn \"a donkey and not vessels\", and Rabbi Yehuda includes vessels from \"or\".",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     37
+    ],
+    "quote": "ורבי יהודה או לרבות את הכלים ורבנן או"
+   },
+   "problem": "The page gives an undecided dispute that is cut off, and states no ruling. The topic's own resolution says the matter is not settled.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and so the three of them are partners in the damage: the ox,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "בר פדיון דכיון דלאו בר פדיון הוא לא נפק מקדושה קמייתא"
+   },
+   "problem": "The Hebrew says the blemished firstborn is not subject to redemption and so has not left its first holiness. The English shown is that of Rashi line 27.",
+   "fix": "subject to redemption. Since it is not subject to redemption, it has not left its first holiness."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "subject to redemption. Since it is not subject to redemption, it has not left its first holiness.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "ונמצאו שלשתן שותפין בנזק השור"
+   },
+   "problem": "The Hebrew says the three are partners in the damage. The English shown is that of Rashi line 2.",
+   "fix": "and so the three of them are partners in the damage: the ox,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "and they do disagree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "תרוייהו כרבנן ולא פליגי"
+   },
+   "problem": "Rashi says that both follow the Rabbis and they do not disagree.",
+   "fix": "are like the Rabbis, and they do not disagree."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed ruling",
+   "quote": "The ox is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "שור חייב. כדינו ובמועד"
+   },
+   "problem": "The Hebrew says the ox is liable for kofer, when it is a mu'ad.",
+   "fix": "\"The ox is liable\" - according to its law, and when it is a mu'ad."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 532,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna or other editions",
+  "Rashi's cross-references (Bekhorot 15a, Bava Kamma 10b, 26a, 35a) against those pages, which are not in the packet"
+ ]
+}

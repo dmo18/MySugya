@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-52a-c2",
+ "daf": "52a",
+ "pageReading": "Lines 1-4: end of Rabbi Yehoshua ben Levi's statement (from 51b): handing over the key acquires; it stands for 'go, take possession'. Lines 5-11: Reish Lakish in Rabbi Yannai's name: mashkuchit acquires a flock; stands for 'go, pull'. Lines 11-14: mashkuchit is a bell, or (Rabbi Yaakov) the lead goat; a Galilean before Rav Chisda. Lines 14-23: Mishnah: first covered, second found uncovered and did not cover: second liable; proper cover exempt, improper liable; forward from digging liable, backward exempt; animal liable, gear exempt; deaf/insane/young ox liable; person exempt. Lines 24-27: until when is the first exempt: Rav, to know; Shmuel, to be informed; Rabbi Yochanan, to be informed, hire workers, cut cedars and cover. Lines 27-30: proper cover, how fell: rotted from inside (Rabbi Yitzchak bar bar Chana). Lines 30-38: cover for oxen not camels; camels common = negligent, not common = beyond control; occasional = open. Lines 39-42: Gemara's come-and-hear from the Mishnah, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel starts with the same words as Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ושמואל אמר בכדי שיודיעוהו ורבי יוחנן אמר בכדי שיודיעוהו וישכור פועלים"
+   },
+   "problem": "Shmuel and Rabbi Yochanan are exchanged throughout the topic. Shmuel says enough time to inform him; Rabbi Yochanan adds hiring workers, cutting cedars and covering. The write-up states the reverse (including step speakers, which contradict the source note 'Shmuel: to inform him').",
+   "fix": "Shmuel: time for others to inform him. Rabbi Yochanan: to inform him, and for him to hire workers, cut cedar trees and cover it."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "The baraita says that the second person is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "מתני' כסהו"
+   },
+   "problem": "The ruling that the second is liable is in the Mishnah, not a baraita.",
+   "fix": "The Mishnah says that the second person is liable."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives the four opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "אמר רב בכדי שידע ושמואל אמר"
+   },
+   "problem": "There are three opinions (Rav, Shmuel, Rabbi Yochanan), not four.",
+   "fix": "The Gemara gives the three opinions and does not decide between them on this amud."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "A time line with four end points",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "אמר רב בכדי שידע ושמואל אמר"
+   },
+   "problem": "There are three measures of time, and the item itself lists only three.",
+   "fix": "A time line with three end points"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "and an ox or a donkey fell in and died, he is exempt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לא כסהו כראוי ונפל לתוכו שור או חמור ומת חייב"
+   },
+   "problem": "For a pit not covered properly the Mishnah says liable, not exempt.",
+   "fix": "If he did not cover it properly, and an ox or a donkey fell in and died, he is liable."
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English does not translate its line",
+   "quote": "that is deaf, insane or young, etc.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שהכישה במקל ורצתה לפניו"
+   },
+   "problem": "The English belongs to the comment on the deaf, insane or young ox; this line explains pulling by striking the animal with a stick.",
+   "fix": "'By pulling' - that he struck it with the stick and it ran ahead of him, for that is the way with small livestock. 'Let him acquire"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 Rashi English does not translate its line",
+   "quote": "that he struck it with the stick and it ran ahead of him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "חרש שוטה וקטן"
+   },
+   "problem": "The English belongs to the comment on pulling; this line is the lemma about the deaf, insane or young ox.",
+   "fix": "'Deaf, insane or young, etc.' - it is explained in the Gemara."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "liable\" - as is explained in the Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "פטור. כדמפרש בגמרא"
+   },
+   "problem": "Rashi's lemma says exempt (פטור); the English says liable.",
+   "fix": "exempt\" - as is explained in the Gemara."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "he did come and see it, he is liable for his share",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "שלא בא וראהו חייב בחלקו"
+   },
+   "problem": "Rashi says even though he did not come and see it; the 'not' is missing.",
+   "fix": "he did not come and see it, he is liable for his share"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yitzchak bar bar Chana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ת\"ש כסהו כראוי"
+   },
+   "problem": "The 'come and hear' proof is brought by the anonymous Gemara; Rabbi Yitzchak bar bar Chana only answered how a properly covered pit could be fallen into.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "או דלמא כיון דהשתא מיהת ליכא"
+   },
+   "problem": "The page says nothing about the Rambam, and no view is adopted: the question is left open. 'This view' names no view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an open question",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "או דלמא כיון דהשתא מיהת ליכא"
+   },
+   "problem": "The amud states no ruling; the question is open, so the bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Vilna page layout against a printed page",
+  "Rashi cross-references to Bava Batra 76b and Bava Kamma 54b against those pages"
+ ]
+}

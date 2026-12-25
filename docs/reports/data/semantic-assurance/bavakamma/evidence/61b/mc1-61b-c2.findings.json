@@ -1,0 +1,247 @@
+{
+ "reviewId": "mc1-61b-c2",
+ "daf": "61b",
+ "pageReading": "Line 1: end of the 61a sentence (pools of the land). Lines 1-7: Mishnah, how far a fire lit on one's own property may cross: R. Elazar ben Azarya (middle of a beit kor), R. Eliezer (16 cubits), R. Akiva (50 cubits), R. Shimon (all according to the fire). Lines 7-17: Gemara asks whether R. Shimon has no measure, from the oven Mishnah; Rav Nachman in the name of Rabbah bar Avuh: by the height of the fire; Shmuel: halakha follows R. Shimon. Lines 17-25: Mishnah, stack with vessels (R. Yehuda pays for contents, Sages only the grain), goat tied liable, slave tied exempt, Sages agree about a large building. Lines 25-44: Rav Kahana limits the dispute to fire lit on own property; Rava objects and says they disagree in both cases. Lines 44-48: baraita with the place of vessels counted as grain; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehuda objects that if so",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "רבא אי הכי"
+   },
+   "problem": "The objection to Rav Kahana and the conclusion 'they disagree in two cases' are Rava's, but these fields give them to Rabbi Yehuda, a Tanna who is a party to the Mishnah's dispute.",
+   "fix": "Replace Rabbi Yehuda with Rava wherever he is the objector or the one who concludes that they disagree in two cases."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava makes him liable for damage to things hidden in a fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "מחייב אנזקי"
+   },
+   "problem": "The disputant who obligates, in Rav Kahana's account, in both cases and in the baraita, is Rabbi Yehuda, not Rava.",
+   "fix": "Replace Rava with Rabbi Yehuda wherever he is the one disputing the Sages."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר רבא בתרתי"
+   },
+   "problem": "The page states no ruling on this dispute; the bottom line is derived by the write-up.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "הכל לפי גובה"
+   },
+   "problem": "Nothing on this amud mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "את הגדיש והיו בו כלים"
+   },
+   "problem": "The case is stated by the Mishnah; Rabbi Yehuda's words begin only with the ruling that he pays for what was in it.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "היה גדי כפות לו"
+   },
+   "problem": "The goat and slave case is part of the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "In which of the three cases with a goat and a slave",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "עבד כפות לו וגדי"
+   },
+   "problem": "The Mishnah states two goat and slave cases, not three.",
+   "fix": "In which of the two cases with a goat and a slave is he exempt?"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "When the goat was tied and the slave was next to it, he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "ונשרף עמו חייב"
+   },
+   "problem": "When the goat was tied and the slave was next to it, the Mishnah says he is liable.",
+   "fix": "When the goat was tied and the slave was next to it, he is liable."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (P7)",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לכל רוח פטור"
+   },
+   "problem": "Rashi says he is exempt; the English says obligated, contradicting the write-up too.",
+   "fix": "... on every side, he is exempt;"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, negation dropped",
+   "quote": "\"He may set up\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לא יעמיד"
+   },
+   "problem": "The lemma is 'He may not set up'; the English drops the 'not'.",
+   "fix": "\"He may not set up\" - the people of the town can stop"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en",
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English does not translate its line (P7)",
+   "quote": "a large building\" - this is on another's property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "חטין או גדיש של שעורין"
+   },
+   "problem": "The English of Rashi lines 15 and 41 is exchanged: line 15 is about a stack of wheat or barley, line 41 about the large building.",
+   "fix": "15: 'wheat or a stack of barley - if it was wheat,' ; 41: 'a large building - this is on another's property, and even so'"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 437,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Exodus, Nehemiah and Ketubot citations checked from memory only"
+ ]
+}

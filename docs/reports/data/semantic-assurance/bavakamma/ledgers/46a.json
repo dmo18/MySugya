@@ -1,0 +1,6576 @@
+{
+ "module": "bavakamma",
+ "daf": "46a",
+ "candidateFingerprint": "bfc84b7ef96819546baa973203c60e45cf0c4854e18e01b7df4bb3d76c41c472",
+ "topics": [
+  {
+   "sugyaId": "bavakamma-046a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 13
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "45b",
+    "startVilnaLine": 20,
+    "endVilnaLine": 45,
+    "justification": "Line 1 finishes the Gemara's explanation of Rav's statement on 45b, and line 2 quotes Rabbi Eliezer from the Mishnah that starts at 45b line 20."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read the step texts against lines 1 to 13; no error found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rabbi Eliezer, Rabbah, Abaye and Rabbi Natan against lines 2, 3, 5, 8 and 9."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Step speakers, display and learning fields name the same speaker for each reason."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "The aha, blocker, takeaway and quiz fields all give Abaye's second reason from line 8 as his answer."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The text says Abaye explains a reason and does not claim the law is decided."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The topic ends at line 13 with the chapter's closing words, and nothing from 46b is used."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim was quoted from lines 1 to 13 or Rashi 1 and 2; the 45b background is marked as background."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz items match lines 5 to 8 and 8 to 12."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The final ruling is empty, which fits a discussion of a reason."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The page summary follows lines 1 to 26 in order."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "All learning fields were compared with lines 2 to 12 and Rashi 2."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The one misconception is corrected from line 8, where Abaye says this is Rabbi Eliezer's reason."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related topic is listed."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The dog, ladder, pit cover and knife are on lines 2, 7, 10 and 11."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Every step and quiz link was checked against its printed line, 1 to 12."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links fall on lines 1 to 12, inside 1 to 13."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A tam side: the part of an ox's status that is still that of a tam, an ox that has not gored three times.",
+     "claims": [
+      {
+       "claim": "a tam side is what an ox may still have, and an entirely mu'ad ox has none",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא משכחת ביה צד תמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The definition of a tam is general background and is not stated on this amud."
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "צד תמות",
+     "claims": [
+      {
+       "claim": "the term tzad tamut",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "צד תמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "tzad tamut",
+     "claims": [
+      {
+       "claim": "tzad tamut transliterates the words",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לצד תמות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A rickety ladder, which Rabbi Natan says a person may not set up in his house.",
+     "claims": [
+      {
+       "claim": "Rabbi Natan is the speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כדתניא ר' נתן אומר מניין"
+       }
+      },
+      {
+       "claim": "a rickety ladder may not be set up in the house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואל יעמיד סולם רעוע בתוך ביתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "סולם רעוע",
+     "claims": [
+      {
+       "claim": "the term rickety ladder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "סולם רעוע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "sulam ra'ua",
+     "claims": [
+      {
+       "claim": "sulam ra'ua transliterates the words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "סולם רעוע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Money that is in doubt. Sumakhos says that it is divided.",
+     "claims": [
+      {
+       "claim": "the view is that of Sumakhos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "זו דברי סומכוס"
+       }
+      },
+      {
+       "claim": "money in doubt is divided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דאמר ממון המוטל בספק חולקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "ממון המוטל בספק",
+     "claims": [
+      {
+       "claim": "the term money in doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ממון המוטל בספק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "mamon hamutal besafek",
+     "claims": [
+      {
+       "claim": "mamon hamutal besafek transliterates the words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "ממון המוטל בספק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "The one who seeks to take from his fellow must bring the proof.",
+     "claims": [
+      {
+       "claim": "the one who takes from his fellow must bring proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "המוציא מחבירו עליו הראיה",
+     "claims": [
+      {
+       "claim": "the wording of the rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "hamotzi mechavero alav hara'ayah",
+     "claims": [
+      {
+       "claim": "hamotzi mechavero alav hara'ayah transliterates the rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "A mistaken purchase, as Rav calls the sale of an ox that was found to be a gorer.",
+     "claims": [
+      {
+       "claim": "the ox sold was found to be a gorer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "המוכר שור לחבירו ונמצא נגחן"
+       }
+      },
+      {
+       "claim": "Rav calls it a mistaken purchase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "רב אמר הרי זה מקח טעות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "מקח טעות",
+     "claims": [
+      {
+       "claim": "the term mistaken purchase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מקח טעות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "mikach ta'ut",
+     "claims": [
+      {
+       "claim": "mikach ta'ut transliterates the words; Rashi uses them too",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "מקח טעות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud completes a statement that an entirely mu'ad ox (one whose owner has been warned) has no tam side (the status of an ox that has not gored three times) at all. Rabbah and Abaye then give different reasons for Rabbi Eliezer's view that the ox has no safeguarding except a knife. Abaye bases it on Rabbi Natan's teaching about dangers in the house. A new chapter opens with a Mishnah about an ox that gored a cow whose fetus was found beside her, where it is not known whether she gave birth before the goring or after it: half the damage is paid for the cow and a quarter for the offspring. The same amounts are collected from the cow and from her offspring when the cow is the one that gored. Shmuel says that the Mishnah follows Sumakhos, who divides money that is in doubt, while the Sages put the proof on the one who seeks to take from his fellow. The Gemara explains why the Sages called this \"a great rule\", and discusses the dispute between Rav and Shmuel about an ox that was sold and found to be a gorer.",
+     "claims": [
+      {
+       "claim": "an entirely mu'ad ox has no tam side at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא משכחת ביה צד תמות כלל"
+       }
+      },
+      {
+       "claim": "Rabbi Eliezer: no safeguarding but a knife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"א אומר אין לו שמירה אלא סכין"
+       }
+      },
+      {
+       "claim": "Rabbah gives a reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אמר רבה מאי טעמא דר\"א"
+       }
+      },
+      {
+       "claim": "Abaye gives a different reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      },
+      {
+       "claim": "Abaye uses Rabbi Natan on dangers in the house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כדתניא ר' נתן אומר מניין"
+       }
+      },
+      {
+       "claim": "a new chapter opens after the old one closes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הדרן עלך שור שנגח ארבעה וחמשה"
+       }
+      },
+      {
+       "claim": "ox gored a cow, fetus beside her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שנגח את הפרה ונמצא עוברה בצדה"
+       }
+      },
+      {
+       "claim": "unknown whether birth was before or after the goring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      },
+      {
+       "claim": "half for the cow, quarter for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "when the cow gored, half is collected from the cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "משתלם חצי נזק מן הפרה"
+       }
+      },
+      {
+       "claim": "and a quarter from her offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      },
+      {
+       "claim": "Shmuel assigns the Mishnah to Sumakhos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "זו דברי סומכוס"
+       }
+      },
+      {
+       "claim": "Sumakhos divides money in doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דאמר ממון המוטל בספק חולקין"
+       }
+      },
+      {
+       "claim": "the Sages put the proof on the one who takes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "the Gemara asks why \"a great rule\" is said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למה לי למימר זה כלל גדול בדין"
+       }
+      },
+      {
+       "claim": "Rav on the ox found to be a gorer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "רב אמר הרי זה מקח טעות"
+       }
+      },
+      {
+       "claim": "Shmuel disputes him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ושמואל אמר יכול שיאמר לו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].label",
+     "class": "SEMANTIC",
+     "value": "Entirely mu'ad",
+     "claims": [
+      {
+       "claim": "the case is an ox entirely mu'ad",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אבל מועד לגמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Entirely mu'ad: no tam side",
+     "claims": [
+      {
+       "claim": "entirely mu'ad, no tam side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא משכחת ביה צד תמות כלל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, explaining Rav (continued from 45b)",
+     "claims": [
+      {
+       "claim": "the statement being explained is Rav's",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "אמר רב מועד לקרן ימין אינו מועד לקרן שמאל"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the Gemara explains what he meant",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "והכי קאמר כי האי גוונא הוא דמשכחת ביה צד תמות ומועדת"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the explanation continues on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אבל מועד לגמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].text",
+     "class": "SEMANTIC",
+     "value": "But in an ox that is mu'ad entirely, you do not find any tam side at all. Rashi explains: a side that would make the owner liable for half the damage.",
+     "claims": [
+      {
+       "claim": "in an entirely mu'ad ox no tam side is found",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא משכחת ביה צד תמות כלל"
+       }
+      },
+      {
+       "claim": "Rashi: a side that would bring liability for half the damage",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "דליחייב חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It sets the entirely mu'ad ox apart from the ox that has both sides."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].label",
+     "class": "SEMANTIC",
+     "value": "No safeguarding but a knife",
+     "claims": [
+      {
+       "claim": "no safeguarding but a knife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"א אומר אין לו שמירה אלא סכין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "No safeguarding except a knife",
+     "claims": [
+      {
+       "claim": "no safeguarding except a knife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אין לו שמירה אלא סכין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Eliezer",
+     "claims": [
+      {
+       "claim": "Rabbi Eliezer speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"א אומר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].text",
+     "class": "SEMANTIC",
+     "value": "It has no safeguarding except a knife.",
+     "claims": [
+      {
+       "claim": "it has no safeguarding except a knife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אין לו שמירה אלא סכין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].type",
+     "class": "METADATA",
+     "value": "position",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 2 quotes Rabbi Eliezer's own view, which the next lines explain."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].label",
+     "class": "SEMANTIC",
+     "value": "\"And he does not guard it\"",
+     "claims": [
+      {
+       "claim": "the verse words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ולא ישמרנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "What is Rabbi Eliezer's reason?",
+     "claims": [
+      {
+       "claim": "the question about his reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מאי טעמא דר\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"And he does not guard it\"",
+     "claims": [
+      {
+       "claim": "the verse is quoted on line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "קרא ולא ישמרנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbah",
+     "claims": [
+      {
+       "claim": "Rabbah speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אמר רבה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].text",
+     "class": "SEMANTIC",
+     "value": "What is Rabbi Eliezer's reason? The verse says \"and he does not guard it\": this one no longer has any safeguarding.",
+     "claims": [
+      {
+       "claim": "Rabbah asks for Rabbi Eliezer's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אמר רבה מאי טעמא דר\"א"
+       }
+      },
+      {
+       "claim": "he cites the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דאמר קרא ולא ישמרנו"
+       }
+      },
+      {
+       "claim": "this one no longer has safeguarding",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שוב אין לו שמירה לזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbah derives the ruling from the words of a verse, marked by \"the verse says\" on lines 3 and 4."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].label",
+     "class": "SEMANTIC",
+     "value": "\"And he does not cover it\"",
+     "claims": [
+      {
+       "claim": "the verse words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ולא יכסנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"And he does not cover it\"",
+     "claims": [
+      {
+       "claim": "the verse is quoted on line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דכתיב ולא יכסנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "No longer any covering?",
+     "claims": [
+      {
+       "claim": "no longer any covering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "שוב אין לו כיסוי לזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye",
+     "claims": [
+      {
+       "claim": "Abaye speaks to Rabbah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "א\"ל אביי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].text",
+     "class": "SEMANTIC",
+     "value": "If so, where it is written \"and he does not cover it\", would that also mean that this one no longer has any covering?",
+     "claims": [
+      {
+       "claim": "if so, says Abaye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "א\"ל אביי אלא מעתה"
+       }
+      },
+      {
+       "claim": "it is written \"and he does not cover it\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דכתיב ולא יכסנו"
+       }
+      },
+      {
+       "claim": "that too would mean no covering remains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נמי שוב אין לו כיסוי לזה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Abaye's \"if so\" on line 5 pushes Rabbah's reading to a result he goes on to refute."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].label",
+     "class": "SEMANTIC",
+     "value": "A pit that was covered properly",
+     "claims": [
+      {
+       "claim": "the pit was covered properly",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כסהו כראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "He covered it properly",
+     "claims": [
+      {
+       "claim": "he covered it properly, on line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "והתנן כסהו כראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "He is exempt",
+     "claims": [
+      {
+       "claim": "he is exempt, on line 8",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ומת פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye",
+     "claims": [
+      {
+       "claim": "still Abaye, who opened the objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "א\"ל אביי אלא מעתה"
+       }
+      },
+      {
+       "claim": "his words go on with no new speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "וכי תימא הכי נמי והתנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].text",
+     "class": "SEMANTIC",
+     "value": "And if you say that this is indeed so, we learned: if he covered it properly, and an ox or a donkey fell into it and died, he is exempt.",
+     "claims": [
+      {
+       "claim": "and if you say it is so, we learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "וכי תימא הכי נמי והתנן"
+       }
+      },
+      {
+       "claim": "he covered it properly",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כסהו כראוי ונפל לתוכו שור"
+       }
+      },
+      {
+       "claim": "an ox or donkey fell in and died, he is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ונפל לתוכו שור או חמור ומת פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A taught text (\"we learned\") is quoted on lines 7 and 8 to show that a pit can be covered."
+    },
+    {
+     "path": "argumentFlow[s01-step-06].label",
+     "class": "SEMANTIC",
+     "value": "Rabbi Natan's teaching",
+     "claims": [
+      {
+       "claim": "what follows is Rabbi Natan's teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כדתניא ר' נתן אומר מניין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rather, Abaye said",
+     "claims": [
+      {
+       "claim": "Rather, Abaye said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אלא אמר אביי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "As it was taught: Rabbi Natan",
+     "claims": [
+      {
+       "claim": "taught in the name of Rabbi Natan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כדתניא ר' נתן אומר מניין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Abaye",
+     "claims": [
+      {
+       "claim": "Abaye speaks again",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אלא אמר אביי היינו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].text",
+     "class": "SEMANTIC",
+     "value": "Rather, this is Rabbi Eliezer's reason, as it was taught in a baraita in the name of Rabbi Natan.",
+     "claims": [
+      {
+       "claim": "rather, this is Rabbi Eliezer's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      },
+      {
+       "claim": "as taught in a baraita by Rabbi Natan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כדתניא ר' נתן אומר מניין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Rather\" on line 8 replaces Rabbah's reason with another one."
+    },
+    {
+     "path": "argumentFlow[s01-step-07].label",
+     "class": "SEMANTIC",
+     "value": "A vicious dog and a rickety ladder",
+     "claims": [
+      {
+       "claim": "a vicious dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שלא יגדל אדם כלב רע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "a rickety ladder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואל יעמיד סולם רעוע בתוך ביתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A vicious dog",
+     "claims": [
+      {
+       "claim": "a vicious dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "כלב רע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "A rickety ladder",
+     "claims": [
+      {
+       "claim": "a rickety ladder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "סולם רעוע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "\"Put blood in your house\"",
+     "claims": [
+      {
+       "claim": "put blood in your house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תשים דמים בביתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Natan, in a baraita",
+     "claims": [
+      {
+       "claim": "Rabbi Natan, introduced as a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כדתניא ר' נתן אומר מניין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].text",
+     "class": "SEMANTIC",
+     "value": "From where do we know that a person may not raise a vicious dog in his house, and may not set up a rickety ladder in his house? As it says, \"and you shall not put blood in your house\". Rashi explains that here too, \"he does not guard it\" means \"he shall not keep it\".",
+     "claims": [
+      {
+       "claim": "from where do we know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כדתניא ר' נתן אומר מניין"
+       }
+      },
+      {
+       "claim": "not to raise a vicious dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שלא יגדל אדם כלב רע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "not to set up a rickety ladder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואל יעמיד סולם רעוע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "the verse about blood in the house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "שנאמר ולא תשים דמים בביתך"
+       }
+      },
+      {
+       "claim": "Rashi: does not guard means shall not keep",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "הכי נמי האי לא ישמרנו לא יקיימנו הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-07].type",
+     "class": "METADATA",
+     "value": "derivation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rabbi Natan asks \"from where\" and answers with a verse on lines 9 to 12."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic needs the mu'ad background from 45b and follows a reason, an objection and a replacement reason."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Does \"and he does not guard it\" mean that this ox can no longer be guarded, or is Rabbi Eliezer's reason found in a different verse?",
+     "claims": [
+      {
+       "claim": "one option: the verse means it can no longer be guarded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שוב אין לו שמירה לזה"
+       }
+      },
+      {
+       "claim": "the other option: Abaye's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      },
+      {
+       "claim": "which rests on a different verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "שנאמר ולא תשים דמים בביתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Why Rabbi Eliezer allows no safeguard but a knife",
+     "claims": [
+      {
+       "claim": "Rabbi Eliezer allows no safeguard but a knife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"א אומר אין לו שמירה אלא סכין"
+       }
+      },
+      {
+       "claim": "the topic asks for his reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אמר רבה מאי טעמא דר\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the end of a statement about a tam (an ox that has not gored three times) and a mu'ad (an ox whose owner has been warned): in an ox that is mu'ad entirely, no tam side is found at all. The Gemara then turns to Rabbi Eliezer, who says that such an ox has no safeguarding except a knife. Rabbah finds his reason in the words \"and he does not guard it\": this one no longer has any safeguarding. Abaye objects that the words \"and he does not cover it\" would then mean that a pit no longer has any covering, yet we learned that one who covered it properly is exempt. Abaye gives another reason: Rabbi Natan's teaching that a person may not raise a vicious dog or set up a rickety ladder in his house, from \"and you shall not put blood in your house\". The chapter ends here.",
+     "claims": [
+      {
+       "claim": "entirely mu'ad, no tam side at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא משכחת ביה צד תמות כלל"
+       }
+      },
+      {
+       "claim": "Rabbi Eliezer: no safeguarding but a knife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"א אומר אין לו שמירה אלא סכין"
+       }
+      },
+      {
+       "claim": "Rabbah finds the reason in the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דאמר קרא ולא ישמרנו"
+       }
+      },
+      {
+       "claim": "this one no longer has safeguarding",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שוב אין לו שמירה לזה"
+       }
+      },
+      {
+       "claim": "Abaye: the pit verse would then mean no covering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נמי שוב אין לו כיסוי לזה"
+       }
+      },
+      {
+       "claim": "we learned that one who covered properly is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ונפל לתוכו שור או חמור ומת פטור"
+       }
+      },
+      {
+       "claim": "Abaye gives another reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      },
+      {
+       "claim": "no vicious dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שלא יגדל אדם כלב רע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "no rickety ladder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואל יעמיד סולם רעוע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "from the verse about blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "שנאמר ולא תשים דמים בביתך"
+       }
+      },
+      {
+       "claim": "the chapter ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הדרן עלך שור שנגח ארבעה וחמשה"
+       }
+      },
+      {
+       "claim": "the opening words finish a statement begun on 45b (here they open with \"but\")",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אבל מועד לגמרי לא משכחת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Abaye sets the ox beside a vicious dog and a rickety ladder. Rashi explains that the words \"he does not guard it\" themselves mean \"he shall not keep it\".",
+     "claims": [
+      {
+       "claim": "Abaye explains the ox ruling by this teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      },
+      {
+       "claim": "a vicious dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שלא יגדל אדם כלב רע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "a rickety ladder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואל יעמיד סולם רעוע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "Rashi: the words themselves mean he shall not keep it",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "הכי נמי האי לא ישמרנו לא יקיימנו הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Abaye tests Rabbah's reading on the pit, where it does not fit what we learned, and then bases Rabbi Eliezer's reason on Rabbi Natan's teaching about dangers in the house.",
+     "claims": [
+      {
+       "claim": "Abaye tests the reading on the pit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דכתיב ולא יכסנו"
+       }
+      },
+      {
+       "claim": "what we learned does not fit it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כסהו כראוי ונפל לתוכו שור"
+       }
+      },
+      {
+       "claim": "he bases the reason on Rabbi Natan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      },
+      {
+       "claim": "the teaching is about dangers in the house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "שנאמר ולא תשים דמים בביתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rabbah reads \"and he does not guard it\" to mean that this ox can no longer be guarded. The verse about a pit has similar words, \"and he does not cover it\", and a pit can be covered properly.",
+     "claims": [
+      {
+       "claim": "Rabbah's reading of the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דאמר קרא ולא ישמרנו"
+       }
+      },
+      {
+       "claim": "the ox can no longer be guarded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שוב אין לו שמירה לזה"
+       }
+      },
+      {
+       "claim": "the pit verse has similar words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דכתיב ולא יכסנו"
+       }
+      },
+      {
+       "claim": "a pit can be covered properly",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ונפל לתוכו שור או חמור ומת פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why does Rabbi Eliezer say that a mu'ad has no safeguarding except a knife?",
+     "claims": [
+      {
+       "claim": "Rabbi Eliezer's ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"א אומר אין לו שמירה אלא סכין"
+       }
+      },
+      {
+       "claim": "the question of his reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אמר רבה מאי טעמא דר\"א"
+       }
+      },
+      {
+       "claim": "the verse he is explained by is about a mu'ad (Rabbah's verse)",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ולא ישמרנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "That the ox is a mu'ad is not said in line 2 itself; it follows from the verse, which 45b says is written about a mu'ad."
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Abaye speaks twice, and he does not reject Rabbi Eliezer's ruling. He rejects the reason Rabbah gave for it and offers another one.",
+     "claims": [
+      {
+       "claim": "Abaye speaks first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "א\"ל אביי אלא מעתה"
+       }
+      },
+      {
+       "claim": "Abaye speaks again and keeps Rabbi Eliezer's ruling, offering another reason for it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      },
+      {
+       "claim": "the reason he replaces is Rabbah's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אמר רבה מאי טעמא דר\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "A vicious dog, a rickety ladder, and an ox with no safeguarding except a knife.",
+     "claims": [
+      {
+       "claim": "a vicious dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שלא יגדל אדם כלב רע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "a rickety ladder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואל יעמיד סולם רעוע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "the ox and the knife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"א אומר אין לו שמירה אלא סכין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Abaye explains Rabbi Eliezer's reason through Rabbi Natan's teaching from \"and you shall not put blood in your house\". Rashi explains that here too, \"he does not guard it\" means \"he shall not keep it\".",
+     "claims": [
+      {
+       "claim": "Abaye's explanation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      },
+      {
+       "claim": "from the verse about blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "שנאמר ולא תשים דמים בביתך"
+       }
+      },
+      {
+       "claim": "Rashi: does not guard means shall not keep",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "הכי נמי האי לא ישמרנו לא יקיימנו הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "As Abaye explains it, Rabbi Eliezer's reason is like Rabbi Natan's teaching: a person may not raise a vicious dog or set up a rickety ladder in his house.",
+     "claims": [
+      {
+       "claim": "Abaye: Rabbi Eliezer's reason is as Rabbi Natan taught",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      },
+      {
+       "claim": "no vicious dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שלא יגדל אדם כלב רע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "no rickety ladder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואל יעמיד סולם רעוע בתוך ביתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines explain the reason behind a view and do not decide the law, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "It is aimed at the reason Rabbah gave. Abaye goes on to say, \"this is Rabbi Eliezer's reason\", and brings Rabbi Natan's teaching.",
+     "claims": [
+      {
+       "claim": "the objection answers Rabbah's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "א\"ל אביי אלא מעתה"
+       }
+      },
+      {
+       "claim": "Rabbah gave that reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "אמר רבה מאי טעמא דר\"א"
+       }
+      },
+      {
+       "claim": "Abaye says this is Rabbi Eliezer's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      },
+      {
+       "claim": "and brings Rabbi Natan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כדתניא ר' נתן אומר מניין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Abaye's objection from the pit is meant to show that Rabbi Eliezer is wrong.",
+     "claims": [
+      {
+       "claim": "the misreading: the pit objection attacks Rabbi Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "א\"ל אביי אלא מעתה"
+       }
+      },
+      {
+       "claim": "the Hebrew shows otherwise, since Abaye goes on to explain Rabbi Eliezer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud (45b): Rav said that an ox that is mu'ad for its right horn is not mu'ad for its left horn, and the Gemara explained that this is the kind of case in which one ox has both a tam side and a mu'ad side. The Mishnah there discusses an owner who tied up his ox and locked it in properly, and it went out and did damage; Rabbi Eliezer's words are quoted from that Mishnah. The Gemara there says that \"and he does not guard it\" is written about a mu'ad.",
+     "claims": [
+      {
+       "claim": "Rav: mu'ad for the right horn is not mu'ad for the left",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "אמר רב מועד לקרן ימין אינו מועד לקרן שמאל"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "this is the case with both sides",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "כי האי גוונא הוא דמשכחת ביה צד תמות ומועדת"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the Mishnah: tied and locked in properly",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "קשרו בעליו במוסרה ונעל בפניו כראוי"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "it went out and did damage",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ויצא והזיק"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rabbi Eliezer in that Mishnah",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "ר\"א אומר אין לו שמירה אלא סכין"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the verse is written about a mu'ad",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "ולא ישמרנו גבי מועד"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "By Rabbah's reading, \"and he does not cover it\" would mean that a pit no longer has any covering. But we learned that if he covered it properly and an ox or a donkey fell in and died, he is exempt.",
+     "claims": [
+      {
+       "claim": "by that reading the pit verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דכתיב ולא יכסנו"
+       }
+      },
+      {
+       "claim": "would mean no covering remains",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נמי שוב אין לו כיסוי לזה"
+       }
+      },
+      {
+       "claim": "but properly covered, he is exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ונפל לתוכו שור או חמור ומת פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does Abaye use the pit to object to Rabbah's reason?",
+     "claims": [
+      {
+       "claim": "Abaye objects to Rabbah from the pit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "א\"ל אביי אלא מעתה"
+       }
+      },
+      {
+       "claim": "through the pit verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דכתיב ולא יכסנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"And he does not cover it\"",
+     "claims": [
+      {
+       "claim": "the words on line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ולא יכסנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "He covered it properly",
+     "claims": [
+      {
+       "claim": "the words on line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כסהו כראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "\"And you shall not put blood in your house\", from which Rabbi Natan teaches that a person may not raise a vicious dog or set up a rickety ladder in his house.",
+     "claims": [
+      {
+       "claim": "the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "שנאמר ולא תשים דמים בביתך"
+       }
+      },
+      {
+       "claim": "Rabbi Natan teaches from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כדתניא ר' נתן אומר מניין"
+       }
+      },
+      {
+       "claim": "no vicious dog",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שלא יגדל אדם כלב רע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "no rickety ladder",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואל יעמיד סולם רעוע בתוך ביתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Which verse stands behind Rabbi Eliezer's reason according to Abaye?",
+     "claims": [
+      {
+       "claim": "Abaye gives Rabbi Eliezer's reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא אמר אביי היינו טעמיה דר\"א"
+       }
+      },
+      {
+       "claim": "it rests on a verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "שנאמר ולא תשים דמים בביתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "As it says",
+     "claims": [
+      {
+       "claim": "as it says, on line 11",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שנאמר ולא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"Put blood in your house\"",
+     "claims": [
+      {
+       "claim": "the words on line 12",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "תשים דמים בביתך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A vicious dog and a rickety ladder inside a house",
+     "claims": [
+      {
+       "claim": "a vicious dog in a house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שלא יגדל אדם כלב רע בתוך ביתו"
+       }
+      },
+      {
+       "claim": "a rickety ladder in a house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ואל יעמיד סולם רעוע בתוך ביתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "object",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It pictures the two physical things Rabbi Natan names on lines 10 and 11."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "A pit with a proper cover, beside an ox that according to Rabbi Eliezer has no safeguarding except a knife",
+     "claims": [
+      {
+       "claim": "a pit with a proper cover",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "כסהו כראוי ונפל לתוכו שור"
+       }
+      },
+      {
+       "claim": "an ox with no safeguarding but a knife",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ר\"א אומר אין לו שמירה אלא סכין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It sets the pit, which can be covered (line 7), against the ox, which Rabbi Eliezer says cannot be guarded (line 2)."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-046a-s02",
+   "lineRange": {
+    "startVilnaLine": 14,
+    "endVilnaLine": 18
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read the four steps against lines 14 to 18; no error found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Every step is the Mishnah, which runs to the first word of line 18."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Rashi's additions are named as Rashi's in the steps, display and quiz."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "For the offspring and from the offspring are kept apart in every secondary field."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Only the Mishnah's payments are stated; who disputes them is left to the next topic."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The Mishnah is whole on this amud and nothing from 46b appears."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Claims were quoted from lines 14 to 18 and Rashi 4 to 9; the tam definition is plain background."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The quiz on Rashi's reason matches Rashi 8 and 9, the other matches lines 15, 17 and 18."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The final ruling is empty, so no ruling is claimed."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The display summary gives both cases with the amounts of lines 15 and 17."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Learning fields were compared with the half and quarter payments of both cases."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception about the cow is corrected by half for the cow on line 15."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related topic is listed here."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both pictures use only the two orders of events and the two roles of the cow."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Links to lines 14, 15, 16, 17 and 18 carry the words their notes name."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links stay within lines 14 to 18."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s02-step-01].label",
+     "class": "SEMANTIC",
+     "value": "An ox gored a cow",
+     "claims": [
+      {
+       "claim": "an ox gored a cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שנגח את הפרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Her fetus was found beside her",
+     "claims": [
+      {
+       "claim": "fetus found beside her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "ונמצא עוברה בצדה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Or after the goring?",
+     "claims": [
+      {
+       "claim": "or after the goring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אם משנגחה ילדה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "the opening case of the new chapter's Mishnah, before the Gemara begins",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שנגח את הפרה ונמצא עוברה בצדה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].text",
+     "class": "SEMANTIC",
+     "value": "An ox gored a cow, and her fetus was found beside her. It is not known whether she gave birth before the goring or after it. Rashi explains that the fetus was dead: if the birth came first, it did not die on account of the goring, and if the birth came after, she miscarried it on account of the goring.",
+     "claims": [
+      {
+       "claim": "an ox gored a cow, fetus beside her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שנגח את הפרה ונמצא עוברה בצדה"
+       }
+      },
+      {
+       "claim": "unknown before or after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      },
+      {
+       "claim": "Rashi: the fetus was dead",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ונמצא עוברה בצדה. ומת"
+       }
+      },
+      {
+       "claim": "Rashi: birth first, not killed by the goring",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ולא מת מחמת הנגיחה"
+       }
+      },
+      {
+       "claim": "Rashi: birth after, miscarried from the goring",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ומחמת הנגיחה הפילתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 14 and 15 lay out the facts and the doubt before any payment is named."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].label",
+     "class": "SEMANTIC",
+     "value": "Half and a quarter",
+     "claims": [
+      {
+       "claim": "half and a quarter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה ורביע נזק לולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Half for the cow, a quarter for the calf",
+     "claims": [
+      {
+       "claim": "half for the cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה"
+       }
+      },
+      {
+       "claim": "a quarter for the calf",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "the Mishnah's own ruling on its case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה ורביע נזק לולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].text",
+     "class": "SEMANTIC",
+     "value": "He pays half the damage for the cow and a quarter of the damage for the offspring. Rashi explains that a tam owes half the damage, and since this offspring is in doubt, they divide.",
+     "claims": [
+      {
+       "claim": "half for the cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה"
+       }
+      },
+      {
+       "claim": "a quarter for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "Rashi: a tam owes half",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "דתם חייב חצי נזק"
+       }
+      },
+      {
+       "claim": "Rashi: the offspring is in doubt and they divide",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "והאי ולד מוטל בספק הוא וחולקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"He pays\" on line 15 states what is owed in the case."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].label",
+     "class": "SEMANTIC",
+     "value": "A cow gored an ox",
+     "claims": [
+      {
+       "claim": "a cow gored an ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "וכן פרה שנגחה את השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A cow that gored an ox",
+     "claims": [
+      {
+       "claim": "a cow that gored an ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "וכן פרה שנגחה את השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Or after she gored?",
+     "claims": [
+      {
+       "claim": "or after she gored",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אם משנגחה ילדה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "\"and so too\" continues the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "וכן פרה שנגחה את השור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].text",
+     "class": "SEMANTIC",
+     "value": "And so too a cow that gored an ox, and her offspring was found beside her, and it is not known whether she gave birth before she gored or after she gored.",
+     "claims": [
+      {
+       "claim": "so too a cow that gored an ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "וכן פרה שנגחה את השור"
+       }
+      },
+      {
+       "claim": "her offspring found beside her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ונמצא ולדה בצדה"
+       }
+      },
+      {
+       "claim": "unknown before or after she gored",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].type",
+     "class": "METADATA",
+     "value": "case",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"And so too\" on line 16 sets out a second case with the same doubt."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].label",
+     "class": "SEMANTIC",
+     "value": "From the cow and from the offspring",
+     "claims": [
+      {
+       "claim": "from the cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "משתלם חצי נזק מן הפרה"
+       }
+      },
+      {
+       "claim": "from the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Half the damage from the cow",
+     "claims": [
+      {
+       "claim": "half the damage from the cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "משתלם חצי נזק מן הפרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "From the offspring",
+     "claims": [
+      {
+       "claim": "from the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "the Mishnah's ruling on its second case, the last words before the Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].text",
+     "class": "SEMANTIC",
+     "value": "Half the damage is collected from the cow, and a quarter of the damage from the offspring.",
+     "claims": [
+      {
+       "claim": "half collected from the cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "משתלם חצי נזק מן הפרה"
+       }
+      },
+      {
+       "claim": "a quarter from the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Is collected\" on line 17 gives the payment for the second case."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two short parallel cases with their payments, with no argument to follow."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When nobody knows whether the calf was born before the goring or after it, how much is paid for the calf, and how much can be collected from it?",
+     "claims": [
+      {
+       "claim": "unknown whether born before or after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      },
+      {
+       "claim": "the amount paid for the calf",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "the amount collected from it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Mishnah: was the calf born before or after the goring?",
+     "claims": [
+      {
+       "claim": "born before or after the goring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "A new chapter opens with a Mishnah about two cases of doubt. In the first, an ox gored a cow, and the cow's fetus was found beside her; Rashi explains that the fetus was dead. It is not known whether the cow gave birth before the goring or after it. The owner of the ox pays half the damage for the cow and a quarter of the damage for the offspring. In the second, a cow gored an ox, and the cow's offspring was found beside her, with the same doubt. Here half the damage is collected from the cow and a quarter of the damage from the offspring.",
+     "claims": [
+      {
+       "claim": "an ox gored a cow, fetus beside her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שנגח את הפרה ונמצא עוברה בצדה"
+       }
+      },
+      {
+       "claim": "Rashi: the fetus was dead",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ונמצא עוברה בצדה. ומת"
+       }
+      },
+      {
+       "claim": "unknown before or after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      },
+      {
+       "claim": "half for the cow, a quarter for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "the second case: a cow gored an ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "וכן פרה שנגחה את השור"
+       }
+      },
+      {
+       "claim": "her offspring beside her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ונמצא ולדה בצדה"
+       }
+      },
+      {
+       "claim": "the same doubt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      },
+      {
+       "claim": "half collected from the cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "משתלם חצי נזק מן הפרה"
+       }
+      },
+      {
+       "claim": "a quarter from the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "In the first case a quarter of the damage is paid for the offspring. In the second a quarter of the damage is collected from the offspring.",
+     "claims": [
+      {
+       "claim": "a quarter is paid for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "a quarter is collected from the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Mishnah gives half the damage for the cow, and for the offspring, which is in doubt, a quarter. It then gives the same amounts where the cow is the one that gored.",
+     "claims": [
+      {
+       "claim": "half for the cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה"
+       }
+      },
+      {
+       "claim": "a quarter for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "which is in doubt",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "והאי ולד מוטל בספק הוא וחולקין"
+       }
+      },
+      {
+       "claim": "the cow is the one that gored",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "וכן פרה שנגחה את השור"
+       }
+      },
+      {
+       "claim": "the same amounts: half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "משתלם חצי נזק מן הפרה"
+       }
+      },
+      {
+       "claim": "and a quarter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The doubt is about the offspring: the birth may have come before the goring or after it.",
+     "claims": [
+      {
+       "claim": "birth before or after the goring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      },
+      {
+       "claim": "the doubt is about the offspring",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "והאי ולד מוטל בספק הוא וחולקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What is paid when it is not known whether the goring came before the birth or after it?",
+     "claims": [
+      {
+       "claim": "the doubt about the order",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      },
+      {
+       "claim": "what is paid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה ורביע נזק לולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The two cases sound alike, but the cow changes sides: first she is gored, and then she is the one that gores. \"For the offspring\" becomes \"from the offspring\".",
+     "claims": [
+      {
+       "claim": "first she is gored",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שנגח את הפרה ונמצא עוברה בצדה"
+       }
+      },
+      {
+       "claim": "then she gores",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "וכן פרה שנגחה את השור"
+       }
+      },
+      {
+       "claim": "for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "from the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Half for the cow, a quarter for the calf; half from the cow, a quarter from the calf.",
+     "claims": [
+      {
+       "claim": "half for the cow, a quarter for the calf",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "half from the cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "משתלם חצי נזק מן הפרה"
+       }
+      },
+      {
+       "claim": "a quarter from the calf",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "In the first case, half the damage is paid for the cow and a quarter for the offspring. In the second, half the damage is collected from the cow and a quarter from the offspring.",
+     "claims": [
+      {
+       "claim": "first case: half for the cow and a quarter for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "second case: half from the cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "משתלם חצי נזק מן הפרה"
+       }
+      },
+      {
+       "claim": "and a quarter from the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "In these two cases of doubt, the Mishnah gives half the damage with regard to the cow and a quarter of the damage with regard to the offspring.",
+     "claims": [
+      {
+       "claim": "two cases of doubt: the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      },
+      {
+       "claim": "the second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      },
+      {
+       "claim": "half with regard to the cow, a quarter for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "the same in the second case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Mishnah states amounts owed in two cases of doubt, which is a legal rule."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Mishnah gives half the damage for the cow. The quarter is for the offspring.",
+     "claims": [
+      {
+       "claim": "half for the cow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה"
+       }
+      },
+      {
+       "claim": "the quarter is for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Because of the doubt, a quarter of the damage is paid for the cow as well.",
+     "claims": [
+      {
+       "claim": "the misreading gives a quarter for the cow; the Hebrew says half",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלם חצי נזק לפרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "A tam is an ox that has not gored three times. As Rashi says here, a tam owes half the damage.",
+     "claims": [
+      {
+       "claim": "Rashi: a tam owes half the damage",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "דתם חייב חצי נזק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The first sentence is a background definition; the second is quoted from Rashi."
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "A tam owes half the damage. Whether the offspring died from the goring is in doubt, and so they divide.",
+     "claims": [
+      {
+       "claim": "a tam owes half",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "דתם חייב חצי נזק"
+       }
+      },
+      {
+       "claim": "the doubt is whether the goring killed it: perhaps not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ולא מת מחמת הנגיחה"
+       }
+      },
+      {
+       "claim": "or perhaps so",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ומחמת הנגיחה הפילתו"
+       }
+      },
+      {
+       "claim": "so they divide",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "והאי ולד מוטל בספק הוא וחולקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Rashi, why does the owner of the ox pay a quarter of the damage for the offspring?",
+     "claims": [
+      {
+       "claim": "a quarter for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "Rashi gives the reason",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "והאי ולד מוטל בספק הוא וחולקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A quarter for the offspring",
+     "claims": [
+      {
+       "claim": "a quarter for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "In the first case a quarter of the damage is paid for the offspring. In the second, where the cow is the one that gored, a quarter of the damage is collected from the offspring.",
+     "claims": [
+      {
+       "claim": "paid for the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "the cow gored in the second case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "וכן פרה שנגחה את השור"
+       }
+      },
+      {
+       "claim": "collected from the offspring",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What is the difference between the offspring's place in the first case and in the second?",
+     "claims": [
+      {
+       "claim": "the offspring in the first case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      },
+      {
+       "claim": "the offspring in the second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A quarter for the offspring",
+     "claims": [
+      {
+       "claim": "a quarter for the offspring, on line 15",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "ורביע נזק לולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "From the offspring",
+     "claims": [
+      {
+       "claim": "from the offspring, ending on line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "ורביע נזק מן הולד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two orders of events: the cow gives birth and then is gored, or the cow is gored and then gives birth",
+     "claims": [
+      {
+       "claim": "birth then goring, or goring then birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ואין ידוע אם עד שלא נגחה ילדה אם משנגחה ילדה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It sets side by side the two orders of events that lines 14 and 15 leave in doubt."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "A gored cow with a fetus found beside her, and a cow that gored an ox, with her offspring found beside her",
+     "claims": [
+      {
+       "claim": "a gored cow with a fetus beside her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "שנגח את הפרה ונמצא עוברה בצדה"
+       }
+      },
+      {
+       "claim": "a cow that gored an ox",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "וכן פרה שנגחה את השור"
+       }
+      },
+      {
+       "claim": "her offspring beside her",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ונמצא ולדה בצדה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It contrasts the cow as the one gored (line 14) with the cow as the one that gores (line 16)."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-046a-s03",
+   "lineRange": {
+    "startVilnaLine": 18,
+    "endVilnaLine": 27
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read the twelve steps against lines 18 to 27; no error found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked Rav Yehuda for Shmuel, Rav, Shmuel and the unnamed Gemara on lines 18 to 26."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Rav has the mistaken purchase and Shmuel the slaughter claim in every field."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "The two answers for the great rule are given the same way in display, core move and resolution."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution says the sale dispute is not decided on this amud."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The last step says only that a further point opens; the 46b continuation is not described."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Claims were quoted from lines 18 to 27 and Rashi 10 to 17; the majority argument is credited to Rashi."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The certain claim matches line 21 and the price question matches line 26."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The final ruling is empty, which fits a discussion cut off at the foot."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The display summary follows the order of lines 18 to 27."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "The aha credits the seller holding the money to Rashi, as in Rashi 14 to 16."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both corrections rest on lines 20, 21 and 25."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The related Mishnah is the one line 18 assigns to Sumakhos."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Divided money, plowing and slaughter at one price rest on lines 19, 24 and 26."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Links to lines 18 to 26 carry the words their notes name."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links stay within lines 18 to 27."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s03-step-01].label",
+     "class": "SEMANTIC",
+     "value": "This is Sumakhos",
+     "claims": [
+      {
+       "claim": "this is Sumakhos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "זו דברי סומכוס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The words of Sumakhos",
+     "claims": [
+      {
+       "claim": "the words of Sumakhos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "זו דברי סומכוס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "They divide",
+     "claims": [
+      {
+       "claim": "they divide",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "המוטל בספק חולקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda in the name of Shmuel",
+     "claims": [
+      {
+       "claim": "Rav Yehuda in the name of Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אמר רב יהודה אמר שמואל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].text",
+     "class": "SEMANTIC",
+     "value": "These are the words of Sumakhos, who says that money that is in doubt is divided.",
+     "claims": [
+      {
+       "claim": "these are the words of Sumakhos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "זו דברי סומכוס"
+       }
+      },
+      {
+       "claim": "money in doubt is divided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דאמר ממון המוטל בספק חולקין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].type",
+     "class": "METADATA",
+     "value": "identification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"These are the words of\" on line 18 names whose view the Mishnah follows."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].label",
+     "class": "SEMANTIC",
+     "value": "The view of the Sages",
+     "claims": [
+      {
+       "claim": "but the Sages say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל חכמים אומרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A great rule in law",
+     "claims": [
+      {
+       "claim": "a great rule in law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "זה כלל גדול בדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "On him is the proof",
+     "claims": [
+      {
+       "claim": "on him is the proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda in the name of Shmuel",
+     "claims": [
+      {
+       "claim": "Shmuel's statement continues",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אמר רב יהודה אמר שמואל"
+       }
+      },
+      {
+       "claim": "with \"but the Sages say\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל חכמים אומרים זה כלל גדול בדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].text",
+     "class": "SEMANTIC",
+     "value": "But the Sages say: this is a great rule in law, that the one who seeks to take from his fellow must bring the proof.",
+     "claims": [
+      {
+       "claim": "the Sages: this is a great rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל חכמים אומרים זה כלל גדול בדין"
+       }
+      },
+      {
+       "claim": "the one who takes from his fellow must bring proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"But the Sages say\" on line 19 sets a second view against that of Sumakhos."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].label",
+     "class": "SEMANTIC",
+     "value": "Why \"a great rule\"?",
+     "claims": [
+      {
+       "claim": "why \"a great rule\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למה לי למימר זה כלל גדול בדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Why say this?",
+     "claims": [
+      {
+       "claim": "why say this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למה לי למימר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks, unattributed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למה לי למימר זה כלל גדול בדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].text",
+     "class": "SEMANTIC",
+     "value": "Why do I need them to say \"this is a great rule in law\"?",
+     "claims": [
+      {
+       "claim": "why do I need to say this is a great rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למה לי למימר זה כלל גדול בדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Why do I need\" on line 20 asks what the extra words add."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].label",
+     "class": "SEMANTIC",
+     "value": "\"Certain\" against \"perhaps\"",
+     "claims": [
+      {
+       "claim": "certain against perhaps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ניזק אומר ברי ומזיק אומר שמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"Certain\" against \"perhaps\"",
+     "claims": [
+      {
+       "claim": "certain against perhaps, on line 21",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ניזק אומר ברי ומזיק אומר שמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara's own answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אצטריך דאפילו ניזק אומר ברי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].text",
+     "class": "SEMANTIC",
+     "value": "It is needed, for even if the injured party says \"certain\" and the one who did the damage says \"perhaps\", the one who seeks to take from his fellow must bring the proof.",
+     "claims": [
+      {
+       "claim": "it is needed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אצטריך דאפילו ניזק אומר ברי"
+       }
+      },
+      {
+       "claim": "injured party certain, damager perhaps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ניזק אומר ברי ומזיק אומר שמא"
+       }
+      },
+      {
+       "claim": "the one who takes must bring proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"It is needed, for even\" on line 20 answers the question just asked."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].label",
+     "class": "SEMANTIC",
+     "value": "An ox found to be a gorer",
+     "claims": [
+      {
+       "claim": "found to be a gorer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "ונמצא נגחן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "One who sells an ox to his fellow",
+     "claims": [
+      {
+       "claim": "one who sells an ox to his fellow",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "המוכר שור לחבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara brings a second answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אי נמי לכי הא דאתמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].text",
+     "class": "SEMANTIC",
+     "value": "Or it is needed for a case like this one, which was stated: someone sells an ox to his fellow, and it is found to be a gorer.",
+     "claims": [
+      {
+       "claim": "or for a case like this that was stated",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אי נמי לכי הא דאתמר"
+       }
+      },
+      {
+       "claim": "an ox sold and found to be a gorer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "המוכר שור לחבירו ונמצא נגחן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Or also\" at the end of line 21 opens a second answer to the same question."
+    },
+    {
+     "path": "argumentFlow[s03-step-06].label",
+     "class": "SEMANTIC",
+     "value": "A mistaken purchase",
+     "claims": [
+      {
+       "claim": "a mistaken purchase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "זה מקח טעות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rav said",
+     "claims": [
+      {
+       "claim": "Rav said",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "רב אמר הרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "A mistaken purchase",
+     "claims": [
+      {
+       "claim": "a mistaken purchase, on line 23",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "מקח טעות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav",
+     "claims": [
+      {
+       "claim": "Rav speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "רב אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].text",
+     "class": "SEMANTIC",
+     "value": "This is a mistaken purchase.",
+     "claims": [
+      {
+       "claim": "this is a mistaken purchase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "הרי זה מקח טעות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-06].type",
+     "class": "METADATA",
+     "value": "position",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 22 gives Rav's ruling on the sale."
+    },
+    {
+     "path": "argumentFlow[s03-step-07].label",
+     "class": "SEMANTIC",
+     "value": "\"I sold it to you for slaughter\"",
+     "claims": [
+      {
+       "claim": "I sold it to you for slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "לשחיטה מכרתיו לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"I sold it to you for slaughter\"",
+     "claims": [
+      {
+       "claim": "the seller's words on line 23",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "לשחיטה מכרתיו לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].speaker",
+     "class": "SEMANTIC",
+     "value": "Shmuel",
+     "claims": [
+      {
+       "claim": "Shmuel speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ושמואל אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].text",
+     "class": "SEMANTIC",
+     "value": "The seller can say to him, \"I sold it to you for slaughter\". Rashi explains that one could say to follow the majority, and the majority buy for plowing. Even so, since the seller is holding the money, the other is the one who seeks to take from his fellow, and the proof is on him.",
+     "claims": [
+      {
+       "claim": "the seller can say to him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ושמואל אמר יכול שיאמר לו"
+       }
+      },
+      {
+       "claim": "I sold it for slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "לשחיטה מכרתיו לך"
+       }
+      },
+      {
+       "claim": "Rashi: one could follow the majority, who buy for plowing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "זיל בתר רובא ורובא לרדיא קזבני"
+       }
+      },
+      {
+       "claim": "Rashi: the seller is holding the money",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "דהואיל ונקיט מוכר דמי"
+       }
+      },
+      {
+       "claim": "Rashi: the other is the one who takes, the proof is on him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "הוה ליה אידך מוציא מחבירו ועליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-07].type",
+     "class": "METADATA",
+     "value": "position",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Shmuel's ruling on line 23 stands against Rav's on the same sale."
+    },
+    {
+     "path": "argumentFlow[s03-step-08].label",
+     "class": "SEMANTIC",
+     "value": "Look at the buyer",
+     "claims": [
+      {
+       "claim": "see which kind of man he is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אי גברא דזבין לרדיא אי גברא דזבין לנכסתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "For plowing or for slaughter?",
+     "claims": [
+      {
+       "claim": "for plowing or for slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אי גברא דזבין לרדיא אי גברא דזבין לנכסתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks, unattributed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמאי וניחזי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].text",
+     "class": "SEMANTIC",
+     "value": "Why? Let us see whether he is a man who buys for plowing or a man who buys for slaughter.",
+     "claims": [
+      {
+       "claim": "why? let us see",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אמאי וניחזי"
+       }
+      },
+      {
+       "claim": "a man who buys for plowing or for slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אי גברא דזבין לרדיא אי גברא דזבין לנכסתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-08].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Why? Let us see\" on line 24 objects that the buyer's habit should settle the matter."
+    },
+    {
+     "path": "argumentFlow[s03-step-09].label",
+     "class": "SEMANTIC",
+     "value": "He buys for both",
+     "claims": [
+      {
+       "claim": "he buys for both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "לא צריכא בגברא דזבין להא ולהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A man who buys for both",
+     "claims": [
+      {
+       "claim": "a man who buys for both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "בגברא דזבין להא ולהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara answers with \"it is needed\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "לא צריכא בגברא דזבין להא ולהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].text",
+     "class": "SEMANTIC",
+     "value": "It is needed for a man who buys for this and for that.",
+     "claims": [
+      {
+       "claim": "needed for a man who buys for this and that",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "לא צריכא בגברא דזבין להא ולהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-09].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"It is needed\" on lines 24 and 25 limits the case and meets the objection."
+    },
+    {
+     "path": "argumentFlow[s03-step-10].label",
+     "class": "SEMANTIC",
+     "value": "Look at the price",
+     "claims": [
+      {
+       "claim": "look at the price",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "וניחזי אי דמי רדיא לרדיא אי דמי נכסתא לנכסתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The price for plowing",
+     "claims": [
+      {
+       "claim": "the price for plowing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "דמי רדיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The price for slaughter",
+     "claims": [
+      {
+       "claim": "the price for slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אי דמי נכסתא לנכסתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks again, unattributed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אי דמי רדיא לרדיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].text",
+     "class": "SEMANTIC",
+     "value": "Let us see: if it was the price of a plowing ox, it was for plowing, and if it was the price of an ox for slaughter, it was for slaughter. Rashi explains that the price of a plowing ox is high.",
+     "claims": [
+      {
+       "claim": "plowing price means plowing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "אי דמי רדיא לרדיא"
+       }
+      },
+      {
+       "claim": "slaughter price means slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אי דמי נכסתא לנכסתא"
+       }
+      },
+      {
+       "claim": "Rashi: the plowing price is high",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "דמי רדיא. יקרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-10].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A second \"let us see\" on line 25 objects that the price should settle the matter."
+    },
+    {
+     "path": "argumentFlow[s03-step-11].label",
+     "class": "SEMANTIC",
+     "value": "Meat had gone up",
+     "claims": [
+      {
+       "claim": "meat had gone up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דאוקיר בישרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-11].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Meat had gone up in price",
+     "claims": [
+      {
+       "claim": "meat had gone up in price",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "לא צריכא דאוקיר בישרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-11].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "לא צריכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-11].text",
+     "class": "SEMANTIC",
+     "value": "It is needed where meat had gone up in price and stood at the price of plowing oxen.",
+     "claims": [
+      {
+       "claim": "meat went up and stood at the plowing price",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דאוקיר בישרא וקאי בדמי רדיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-11].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"It is needed\" on line 26 narrows the case to a time when the price proves nothing."
+    },
+    {
+     "path": "argumentFlow[s03-step-12].label",
+     "class": "SEMANTIC",
+     "value": "Cut off at the foot of the amud",
+     "claims": [
+      {
+       "claim": "the last words are cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "אמרי ואי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-12].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"They say\"",
+     "claims": [
+      {
+       "claim": "they say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "אמרי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-12].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "unattributed words of the Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "אמרי ואי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-12].text",
+     "class": "SEMANTIC",
+     "value": "\"They say\": a further point opens here, and the amud ends.",
+     "claims": [
+      {
+       "claim": "\"They say\" opens a point that stops after \"and if\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "אמרי ואי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-12].type",
+     "class": "METADATA",
+     "value": "transition",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"They say\" on line 26 opens the next move and the amud stops one word later."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic holds a dispute, two answers and two rounds of question and answer on a sale."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When the facts are not known, is the money divided, or must the one who seeks to take it bring proof?",
+     "claims": [
+      {
+       "claim": "is money in doubt divided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דאמר ממון המוטל בספק חולקין"
+       }
+      },
+      {
+       "claim": "or must the one who takes bring proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Divide it, or bring proof? The great rule, and an ox found to be a gorer",
+     "claims": [
+      {
+       "claim": "divide it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דאמר ממון המוטל בספק חולקין"
+       }
+      },
+      {
+       "claim": "bring proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "the great rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "זה כלל גדול בדין"
+       }
+      },
+      {
+       "claim": "the ox found to be a gorer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "המוכר שור לחבירו ונמצא נגחן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rav Yehuda says in the name of Shmuel that the Mishnah is the view of Sumakhos, who says that money that is in doubt is divided, while the Sages say that this is a great rule in law: the one who seeks to take from his fellow must bring the proof. The Gemara asks why they needed to call it \"a great rule\", and gives two answers. One is that it holds even when the injured party says \"certain\" and the one who did the damage says \"perhaps\". The other is that it is needed for the dispute between Rav and Shmuel about an ox that was sold and found to be a gorer: Rav calls it a mistaken purchase, and Shmuel says the seller can say, \"I sold it to you for slaughter\". The Gemara then narrows the case to a buyer who buys for both plowing and slaughter, at a time when meat had gone up and stood at the price of plowing oxen. Another point begins at the foot of the amud and is cut off.",
+     "claims": [
+      {
+       "claim": "Rav Yehuda in the name of Shmuel",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אמר רב יהודה אמר שמואל"
+       }
+      },
+      {
+       "claim": "the Mishnah is Sumakhos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "זו דברי סומכוס"
+       }
+      },
+      {
+       "claim": "money in doubt is divided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דאמר ממון המוטל בספק חולקין"
+       }
+      },
+      {
+       "claim": "the Sages: a great rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל חכמים אומרים זה כלל גדול בדין"
+       }
+      },
+      {
+       "claim": "the one who takes brings proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "why call it a great rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למה לי למימר זה כלל גדול בדין"
+       }
+      },
+      {
+       "claim": "first answer: certain against perhaps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ניזק אומר ברי ומזיק אומר שמא"
+       }
+      },
+      {
+       "claim": "second answer: a case like this one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אי נמי לכי הא דאתמר"
+       }
+      },
+      {
+       "claim": "the ox was found to be a gorer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "המוכר שור לחבירו ונמצא נגחן"
+       }
+      },
+      {
+       "claim": "Rav: a mistaken purchase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "רב אמר הרי זה מקח טעות"
+       }
+      },
+      {
+       "claim": "Shmuel: sold for slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ושמואל אמר יכול שיאמר לו"
+       }
+      },
+      {
+       "claim": "a buyer who buys for both",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "לא צריכא בגברא דזבין להא ולהא"
+       }
+      },
+      {
+       "claim": "meat stood at the plowing price",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דאוקיר בישרא וקאי בדמי רדיא"
+       }
+      },
+      {
+       "claim": "another point begins and is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "אמרי ואי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The rule reaches a sale as well. Rashi, explaining Shmuel's side, says that the seller is holding the money, so the buyer is the one who seeks to take from his fellow and the proof is on him.",
+     "claims": [
+      {
+       "claim": "the rule is needed for a sale too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אי נמי לכי הא דאתמר"
+       }
+      },
+      {
+       "claim": "Rashi explains what the seller can say",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "לכי הא. דיכול לומר לשחיטה מכרתיו לך"
+       }
+      },
+      {
+       "claim": "the seller is holding the money",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "דהואיל ונקיט מוכר דמי"
+       }
+      },
+      {
+       "claim": "the buyer is the one who takes, the proof is on him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "הוה ליה אידך מוציא מחבירו ועליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara explains the words \"a great rule\" by two cases where the rule is needed: a certain claim against a \"perhaps\", and a buyer who finds that his ox is a gorer.",
+     "claims": [
+      {
+       "claim": "why the words \"a great rule\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למה לי למימר זה כלל גדול בדין"
+       }
+      },
+      {
+       "claim": "first case: certain against perhaps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ניזק אומר ברי ומזיק אומר שמא"
+       }
+      },
+      {
+       "claim": "second case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אי נמי לכי הא דאתמר"
+       }
+      },
+      {
+       "claim": "the ox found to be a gorer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "המוכר שור לחבירו ונמצא נגחן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Sumakhos divides money that is in doubt. The Sages put the proof on the one who seeks to take from his fellow. The Gemara asks what they add by calling it \"a great rule\".",
+     "claims": [
+      {
+       "claim": "Sumakhos divides",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דאמר ממון המוטל בספק חולקין"
+       }
+      },
+      {
+       "claim": "the Sages put the proof on the one who takes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "the Gemara asks what the words add",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "למה לי למימר זה כלל גדול בדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Who has to bring the proof when money is in doubt, and how far does that rule go?",
+     "claims": [
+      {
+       "claim": "who brings the proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "how far it goes: even against \"perhaps\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אצטריך דאפילו ניזק אומר ברי"
+       }
+      },
+      {
+       "claim": "and to a sale",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אי נמי לכי הא דאתמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The Gemara moves from a goring to a sale. The sale is brought as another case in which the Sages' rule is needed. Its questions about the buyer and the price then ask why the facts themselves do not settle why the ox was bought.",
+     "claims": [
+      {
+       "claim": "from the goring to a sale",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "המוכר שור לחבירו ונמצא נגחן"
+       }
+      },
+      {
+       "claim": "the sale is another case for the rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אי נמי לכי הא דאתמר"
+       }
+      },
+      {
+       "claim": "the question about the buyer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אי גברא דזבין לרדיא אי גברא דזבין לנכסתא"
+       }
+      },
+      {
+       "claim": "the question about the price",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "וניחזי אי דמי רדיא לרדיא אי דמי נכסתא לנכסתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "\"The one who takes from his fellow, on him is the proof.\"",
+     "claims": [
+      {
+       "claim": "the one who takes from his fellow, on him is the proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The Gemara gives two answers for the words \"a great rule\". The dispute between Rav and Shmuel about the sale is explained but not decided on this amud, and the discussion is cut off at its foot.",
+     "claims": [
+      {
+       "claim": "first answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אצטריך דאפילו ניזק אומר ברי"
+       }
+      },
+      {
+       "claim": "second answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "אי נמי לכי הא דאתמר"
+       }
+      },
+      {
+       "claim": "Rav's side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "רב אמר הרי זה מקח טעות"
+       }
+      },
+      {
+       "claim": "Shmuel's side, with no decision after it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "ושמואל אמר יכול שיאמר לו"
+       }
+      },
+      {
+       "claim": "the case is explained",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "לא צריכא בגברא דזבין להא ולהא"
+       }
+      },
+      {
+       "claim": "the discussion is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "אמרי ואי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "According to the Sages, the one who seeks to take from his fellow must bring the proof, even when the injured party is certain and the one who did the damage says \"perhaps\".",
+     "claims": [
+      {
+       "claim": "the Sages' rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל חכמים אומרים זה כלל גדול בדין"
+       }
+      },
+      {
+       "claim": "certain against perhaps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ניזק אומר ברי ומזיק אומר שמא"
+       }
+      },
+      {
+       "claim": "even so the one who takes brings proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The takeaway restates the Sages' rule of proof from lines 19 to 21, a legal rule."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says that they called it \"a great rule\" for this very case: even then, the one who seeks to take from his fellow must bring the proof.",
+     "claims": [
+      {
+       "claim": "it was needed for this case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אצטריך דאפילו ניזק אומר ברי"
+       }
+      },
+      {
+       "claim": "even then the one who takes brings proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "According to the Sages, a claimant who is certain does not need proof when the other side only says \"perhaps\".",
+     "claims": [
+      {
+       "claim": "the misreading: \"certain\" beats \"perhaps\" without proof; the Hebrew has the case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ניזק אומר ברי ומזיק אומר שמא"
+       }
+      },
+      {
+       "claim": "and still asks for proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says that the case is needed for a man who buys for both plowing and slaughter.",
+     "claims": [
+      {
+       "claim": "needed for a man who buys for this and that",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "לא צריכא בגברא דזבין להא ולהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav and Shmuel disagree even about a buyer who is known to buy oxen for plowing.",
+     "claims": [
+      {
+       "claim": "the misreading: a known plowing buyer; the Gemara raises this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אי גברא דזבין לרדיא אי גברא דזבין לנכסתא"
+       }
+      },
+      {
+       "claim": "and sets the dispute elsewhere",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "לא צריכא בגברא דזבין להא ולהא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The injured party, since he is the one who seeks to take from his fellow. The Gemara says that the words \"a great rule\" were needed for this.",
+     "claims": [
+      {
+       "claim": "the one who takes from his fellow brings proof, and here that is the injured party",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "the words were needed for this",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "אצטריך דאפילו ניזק אומר ברי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "The injured party says he is certain, and the one who did the damage says \"perhaps\". Who must bring proof according to the Sages?",
+     "claims": [
+      {
+       "claim": "certain against perhaps",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ניזק אומר ברי ומזיק אומר שמא"
+       }
+      },
+      {
+       "claim": "according to the Sages",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אבל חכמים אומרים זה כלל גדול בדין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"Certain\" against \"perhaps\"",
+     "claims": [
+      {
+       "claim": "the claims on line 21",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ניזק אומר ברי ומזיק אומר שמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The case is one where meat had gone up in price and stood at the price of plowing oxen.",
+     "claims": [
+      {
+       "claim": "meat went up to the plowing price",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דאוקיר בישרא וקאי בדמי רדיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why can't the price show whether the ox was bought for plowing or for slaughter?",
+     "claims": [
+      {
+       "claim": "the price would show the purpose",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "וניחזי אי דמי רדיא לרדיא אי דמי נכסתא לנכסתא"
+       }
+      },
+      {
+       "claim": "unless meat had gone up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דאוקיר בישרא וקאי בדמי רדיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Meat had gone up in price",
+     "claims": [
+      {
+       "claim": "meat had gone up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דאוקיר בישרא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "It is the Mishnah that Shmuel identifies as the view of Sumakhos.",
+     "claims": [
+      {
+       "claim": "Shmuel identifies the Mishnah as Sumakhos",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "זו דברי סומכוס"
+       }
+      },
+      {
+       "claim": "the statement is Shmuel's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "אמר רב יהודה אמר שמואל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Money in doubt divided between two people, beside money that stays with its holder until the other brings proof",
+     "claims": [
+      {
+       "claim": "money in doubt divided",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "דאמר ממון המוטל בספק חולקין"
+       }
+      },
+      {
+       "claim": "the other must bring proof",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "המוציא מחבירו עליו הראיה"
+       }
+      },
+      {
+       "claim": "Rashi: one side is holding the money",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "דהואיל ונקיט מוכר דמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It sets dividing the money (line 19) against leaving it until proof is brought (line 20)."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "An ox pulling a plow, and an ox bought for slaughter at the same price",
+     "claims": [
+      {
+       "claim": "buying for plowing or for slaughter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "אי גברא דזבין לרדיא אי גברא דזבין לנכסתא"
+       }
+      },
+      {
+       "claim": "the two at the same price",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "דאוקיר בישרא וקאי בדמי רדיא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "It contrasts the two uses of an ox that lines 24 to 26 weigh against each other."
+    }
+   ]
+  }
+ ]
+}

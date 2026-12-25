@@ -1,0 +1,273 @@
+{
+ "reviewId": "mc1-61b-c1",
+ "daf": "61b",
+ "pageReading": "Line 1: end of a sentence from 61a (such places are called pools of the land). Lines 1-7 Mishnah: how far may a fire lit on one's own property cross? R. Elazar ben Azarya: as if in the middle of a beit kor; R. Eliezer: 16 cubits like a public road; R. Akiva: 50 cubits; R. Shimon: \"shall surely pay\", all according to the fire. Lines 7-13 Gemara: has R. Shimon no measure? In the oven Mishnah the first opinion makes him pay for damage and R. Shimon says the measures were stated so that he is exempt. Lines 13-15 Rav Nachman in the name of Rabbah bar Avuh: according to the height of the fire. Lines 15-17: Shmuel, by two reports, rules like R. Shimon. Lines 17-25 Mishnah: stack with vessels, R. Yehuda pays for what is in it, Sages only for grain; goat tied and slave next to it, liable (Rashi: for the goat); slave tied and goat next to it, exempt (Rashi: even for goat and stack, greater penalty); Sages agree about a building, since people put things in houses. Lines 25-29 Rav Kahana: dispute only when lit on his own and spread; on another's all agree he pays for all. Lines 30-36 Rava objects: the Mishnah should then have distinguished within the stack case. Lines 36-44 Rava: two disputes; on his own R. Yehuda liable for hidden things, Sages not; on another's R. Yehuda all, even a purse, Sages only vessels usually hidden in a stack. Lines 44-47 baraita: same dispute, and the place of the vessels is viewed as full of grain. Line 48: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[5].speaker",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].argumentFlow[8].label",
+    "sugyot[0].argumentFlow[8].speaker",
+    "sugyot[0].argumentFlow[8].text",
+    "sugyot[0].argumentFlow[10].label",
+    "sugyot[0].argumentFlow[10].text",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[0].answer",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Elazar says that everything is according to the fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ר\"ש אומר שלם ישלם המבעיר את הבערה הכל לפי"
+   },
+   "problem": "The sage who says that everything is according to the fire, whom the Gemara questions, who rules on the oven, and whom Shmuel follows is Rabbi Shimon (lines 5, 7, 12, 16, 17). The topic names Rabbi Elazar throughout, against the Hebrew, the page summary and its own source notes.",
+   "fix": "Rabbi Shimon, in every one of these fields"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rabbi Shimon ben Azarya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "רבי אלעזר בן עזריה אומר רואין אותו"
+   },
+   "problem": "The beit kor opinion is that of Rabbi Elazar ben Azarya.",
+   "fix": "Rabbi Elazar ben Azarya"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ומודים חכמים לר\"י במדליק את הבירה שהוא משלם כל מה שבתוכה"
+   },
+   "problem": "The Mishnah states only the Sages' agreement and its reason. Nothing on the page speaks of accepted practice in later generations.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, P3",
+   "quote": "The baraita: he is liable if a goat was tied to the stack",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "היה גדי כפות לו ועבד סמוך לו ונשרף עמו חייב"
+   },
+   "problem": "These rulings stand in the Mishnah (it opens with the Mishnah heading on line 17), not in a baraita.",
+   "fix": "The Mishnah: he is liable if a goat was tied to the stack ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In which of the three cases with a goat and a slave is he exempt?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "עבד כפות לו וגדי סמוך לו ונשרף עמו פטור"
+   },
+   "problem": "The Mishnah has two cases with a goat and a slave: goat tied with slave next to it, and slave tied with goat next to it. The answer itself lists two.",
+   "fix": "In which of the two cases with a goat and a slave is he exempt?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed positions",
+   "quote": "Rabbi Yehuda makes him exempt for hidden things and the Sages do not",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "דר\"י מחייב אטמון באש ורבנן סברי לא מחייב"
+   },
+   "problem": "Reversed: Rabbi Yehuda makes him liable for hidden things and the Sages hold that he is not liable.",
+   "fix": "Rabbi Yehuda makes him liable for hidden things and the Sages do not"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     47
+    ],
+    "quote": "ורואין מקום כלים כאילו הוא מלא תבואה"
+   },
+   "problem": "The line is the end of the baraita opened by \"The Sages taught\" on line 44. Rava's words ended before it. The summary and the topic overview also give it to the baraita.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אלא אמר רבא בתרתי פליגי"
+   },
+   "problem": "No ruling is given in this topic. Rava only explains what Rabbi Yehuda and the Sages dispute, and the dispute is not decided on the page.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "so that the fire should burn the ceiling",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "עליו שלא תבער האש בתקרה"
+   },
+   "problem": "The Hebrew says so that the fire should NOT burn the ceiling.",
+   "fix": "him, so that the fire should not burn the ceiling."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he is obligated even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "אבל היה עבד כפות לו פטור אפילו"
+   },
+   "problem": "The Hebrew says he is exempt even for the goat and the stack.",
+   "fix": "But if the slave was tied to it, he is exempt even"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong line translated, P7",
+   "quote": "he placed a coal on it and it was burned, he is liable, there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "וקם ליה בדרבה מיניה ואפי' לא"
+   },
+   "problem": "This is the English of Rashi line 36. Line 26 says that he stands under the greater penalty, even if they did not warn him.",
+   "fix": "21), and he stands under the greater penalty of the two. And even if they did not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong line translated, P7",
+   "quote": "21), and he stands under the greater penalty of the two. And even if they did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "הניח גחלת עליו ונשרף חייב התם"
+   },
+   "problem": "This is the English of Rashi line 26. Line 36 says that if he placed a coal on it and it was burned he is liable; there ...",
+   "fix": "he placed a coal on it and it was burned, he is liable, there"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 437,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The Old French gloss in Rashi 1 and whether the printed Hebrew matches a Vilna copy: not decidable from the packet."
+ ]
+}

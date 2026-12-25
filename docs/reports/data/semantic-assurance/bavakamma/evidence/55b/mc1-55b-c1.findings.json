@@ -1,0 +1,250 @@
+{
+ "reviewId": "mc1-55b-c1",
+ "daf": "55b",
+ "pageReading": "Lines 1-14 Mishnah: sheep locked in properly, exempt; not properly, liable (1-3). Pen breached at night or by bandits, exempt; bandits took them out, they are liable (3-5). Left in the sun or given to a deaf-mute, one of unsound mind or a minor, liable (6-7); a shepherd takes the owner's place (7-8). Fell into a garden, pays the benefit; went down as usual, pays the damage, assessed by a beit se'ah in that field (8-12). Rabbi Shimon: for ripe produce pays ripe produce (12-14).\nLines 15-29: baraita defines proper locking by a door that stands in a typical wind (15-18). Rabbi Mani bar Patish: the Mishnah is Rabbi Yehuda's, citing the mishnah about the tied ox: Rabbi Meir liable for tam and mu'ad, Rabbi Yehuda liable for tam and exempt for mu'ad, Rabbi Eliezer no guarding but a knife (18-24). Gemara: it can be even Rabbi Meir, as the Torah required less guarding for eating and trampling; Rabbi Elazar or a baraita: four such things (25-29).\nLines 29-45: verses for pit, fire, eating, trampling; baraita identifying the two words; inference that without such an act he is not liable (29-39). Rabbah: the Mishnah's \"sheep\" supports this, since goring is not written here (39-45).\nLines 45-50: baraita of Rabbi Yehoshua, four acts exempt by human law and liable by the law of Heaven (45-48). The first, breaching a fence: a sound wall is rejected as he would be liable by human law too; \"rather\" and the page ends, with the catchword \"with a wall\" (48-50).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Eliezer bar Patish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "א\"ר מני בר פטיש"
+   },
+   "problem": "The one who asks and says the Mishnah is Rabbi Yehuda's is Rabbi Mani bar Patish, not Rabbi Eliezer (the page summary has it right).",
+   "fix": "Rabbi Mani bar Patish"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Mani",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ר\"א אומר אין לו שמירה אלא סכין"
+   },
+   "problem": "The tanna who says that there is no guarding except a knife is Rabbi Eliezer (pointed text: Rabbi Eliezer), not Rabbi Mani.",
+   "fix": "whats: \"and Rabbi Eliezer says that it has no guarding except a knife\"; speaker: \"Rabbi Eliezer, in the same mishnah\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אפילו תימא ר\"מ שאני שן ורגל"
+   },
+   "problem": "The lines give no halachic ruling. The Gemara only says the Mishnah can be read even as Rabbi Meir, an analytical answer.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "וקמ\"ל דשן ורגל דמועדין הוא ש\"מ"
+   },
+   "problem": "Nothing on the page speaks of doubts or of treating them stringently. The passage ends with the point about eating and trampling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "A Mishnah teaches in the name of Rabbi Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "תניא אמר ר' יהושע"
+   },
+   "problem": "The word תניא introduces a baraita, not a Mishnah, and the rest of the topic and the summary call it a baraita.",
+   "fix": "A baraita teaches in the name of Rabbi Yehoshua"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three cases of testimony",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "והשוכר עדי שקר להעיד והיודע עדות לחבירו ואינו מעיד לו"
+   },
+   "problem": "There are two cases of testimony: hiring false witnesses and withholding testimony. With the fence and the grain they make four.",
+   "fix": "The two cases of testimony"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     48
+    ],
+    "quote": "אמר ר' יהושע ארבעה דברים"
+   },
+   "problem": "These two cases are the end of the list of Rabbi Yehoshua in the baraita. The Gemara begins to speak only at \"the master said\" on line 48.",
+   "fix": "Rabbi Yehoshua, in a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, says the opposite",
+   "quote": "a wind that is typical, it does not stand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "רוח שאין מצויה לא קאי"
+   },
+   "problem": "Rashi says a wind that is not typical. The negative is missing, so the comment contradicts itself: the door can stand in a typical wind.",
+   "fix": "a wind that is not typical, it does not stand. \"Its owner"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "for we learned: bandits breached it, exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "בפחותה וטעמא דר' יהודה בפרק"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 53.",
+   "fix": "to have reduced [guarding]; and Rabbi Yehuda's reason is in the chapter"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to have reduced [guarding]; and Rabbi Yehuda's reason is in the chapter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "דהא תנן פרצוה לסטים פטור"
+   },
+   "problem": "The English does not translate this line; it belongs to Rashi line 32. Rashi here proves from the Mishnah that he is not liable for the animal.",
+   "fix": "for we learned: bandits breached it, exempt."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, says the opposite",
+   "quote": "he agrees with both of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "פליג אתרוייהו"
+   },
+   "problem": "Rashi says that Rabbi Eliezer disagrees with both of them.",
+   "fix": "he disagrees with both of them"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-055b-l18].en"
+   ],
+   "severity": "S3",
+   "rule": "P10, wording",
+   "quote": "to a fence <b>or locked</b> the gate",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-055b-l18",
+    "quote": "וְנָעַל לְפָנָיו כָּרָאוּי"
+   },
+   "problem": "The Hebrew joins the two acts with a vav, tied it and locked; the shown English has \"or\", while the write-up and the Rashi English for the same words have \"and\". The vav can be read as \"or\", so this is minor.",
+   "fix": "and locked",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 517,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse references checked from memory only, since no outside source was allowed",
+  "Whether the mishnah cited on lines 20-24 stands on 45b, which is not in the packet"
+ ]
+}

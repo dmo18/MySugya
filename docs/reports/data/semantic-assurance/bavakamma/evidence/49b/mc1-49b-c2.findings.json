@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-49b-c2",
+ "daf": "49b",
+ "pageReading": "Lines 1-15: 'teach: she acquired' closes the point from 49a; a suggestion that Rabba and Rav Chisda hang on a dispute of tannaim (two baraitot, liable/exempt, on a convert's pregnant wife injured after his death). Certainly so for Rabba; for Rav Chisda answered by Rabbis versus Rabban Shimon ben Gamliel, objection and answer (half in life, all after death), or both Rabban Shimon ben Gamliel about increase versus payment, with objection and answer about whether she has a share. Lines 15-22: Rav Yeiva the Elder asks Rav Nachman about taking a convert's documents; reply about wrapping a flask. Lines 22-35: Rabba on collateral (Jew's held by convert; convert's held by Jew), objection from courtyard acquiring, answer that he is absent, halakha where it is not in his courtyard. Lines 35-37: Mishnah on a pit dug in one domain and opened into another. Lines 38-47: baraita, Rabbi Yishmael and Rabbi Akiva on which pit is the Torah's; Rabba: all agree on the public domain, from opening and digging; where they disagree is cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Rav Nachman the Elder asks Rav Yeiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "בעי מיניה רב ייבא סבא"
+   },
+   "problem": "The two sages are exchanged through the whole topic: Rav Yeiva the Elder asks Rav Nachman. The speakers of the question, the challenge and the answer are reversed, and the summary and shown English say the opposite of the topic.",
+   "fix": "Rav Yeiva the Elder asks Rav Nachman; steps 1-3 are Rav Yeiva the Elder's question to Rav Nachman, step 4 is Rav Nachman, step 5 is Rav Yeiva the Elder; coreMove and quiz say Rav Yeiva's question."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "and takes possession of it to cover the mouth of his flask, he acquires it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "לשבח ולדות: שבח ולדות"
+   },
+   "problem": "The English of Rashi 34 and Rashi 40 is exchanged. Line 34 is about the payment and increase of the offspring; line 40 (והחזיק בה לצור על פי צלוחיתו קנייה) is about taking the document to cover a flask.",
+   "fix": "rashi[34]: \"the offspring and the increase of the offspring. 'The increase of the offspring' -\"; rashi[40]: \"and takes possession of it to cover the mouth of his flask, he acquires it.\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Rashi explains that \"exempt\" is about the increase that comes from the offspring",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "והא דתניא חייב בשבח ולדות"
+   },
+   "problem": "Rashi says the baraita that teaches \"liable\" is about the increase, following Rabban Shimon ben Gamliel; the next sentence itself gives \"exempt\" to the Rabbis.",
+   "fix": "Rashi explains that \"liable\" is about the increase that comes from the offspring, following Rabban Shimon ben Gamliel."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term; P7",
+   "quote": "is he liable from the increase of the offspring",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "פטור משבח ולדות"
+   },
+   "problem": "The Hebrew says exempt, and the English says liable.",
+   "fix": "is he exempt from the increase of the offspring and the payment for the offspring? Hers"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement; P7",
+   "quote": "they are alike, the payment for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "לא דמו דמי"
+   },
+   "problem": "Rashi says they are not alike; the English drops the negative.",
+   "fix": "\"They said\" - they are not alike, the payment for"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the lender is not in the town",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "שאין המלוה בעיר"
+   },
+   "problem": "The Gemara says only that he is not present (דליתיה). That the lender is not in the town is Rashi's explanation.",
+   "fix": "Rashi explains that the lender is not in the town."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמרי הכא במאי עסקינן דליתיה"
+   },
+   "problem": "The distinction is part of the anonymous Gemara's answer (אמרי), not Rabbah's statement.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 added statement beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "ופתחו לרה\"י אחר חייב"
+   },
+   "problem": "Nothing in the Mishnah or Rashi speaks of doubt or of any such general rule.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verbs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "כי יפתח וכי יכרה"
+   },
+   "problem": "The Gemara cites two phrases, \"if he opens\" and \"if he digs\", not three.",
+   "fix": "two verbs / the two phrases"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "לא נחלקו אלא"
+   },
+   "problem": "The page states no halacha here; the discussion is cut off and the resolution field says so. finalRuling must be empty.",
+   "fix": "(empty)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 220,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Exodus 21:33 wording and number checked from memory, not from a source outside the packet.",
+  "Who speaks the words עני מורי in the flask exchange was taken as the shown English has it; the page alone does not name the speaker."
+ ]
+}

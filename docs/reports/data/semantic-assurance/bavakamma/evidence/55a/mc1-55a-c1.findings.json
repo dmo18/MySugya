@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-55a-c1",
+ "daf": "55a",
+ "pageReading": "Lines 1-12: the end of the question to Rabbi Chiya bar Abba (54b) why 'good' is said in the last commandments; he does not know if it is said at all and sends the questioner to Rabbi Tanchum bar Chanilai, who was often with Rabbi Yehoshua ben Levi (1-6). Rabbi Tanchum did not hear it from him, but Shmuel bar Nachum said: since they were to be broken (6-10). What of it? Rav Ashi: God forbid, good would have ceased from Israel (10-12). Lines 12-19: Rabbi Yehoshua: a tet in a dream is a good sign; 'good' as the reason meets three verses (one tet; tet and bet; 'tave'u'), then: Scripture first opened with it for good. Lines 19-20: Rabbi Yehoshua ben Levi on 'hesped' in a dream, in writing. Lines 20-23: Mishnah words on wild animals and birds; Reish Lakish: rooster, peacock and pheasant are kilayim; obvious? Rav Chaviva: they are raised together. Lines 23-28: Shmuel: goose and wild goose are kilayim; Rava bar Rav Chanan objects to the beak as reason from two camels; Abaye: testicles outside or inside; Rav Pappa: one egg or several. Lines 28-30: Rabbi Yirmeya in the name of Reish Lakish: mating two sea kinds, lashes; Rav Adda bar Ahava in the name of Ulla: leminehu from dry land. Lines 30-32: Rachava asks about driving a goat with a shibbuta. Lines 32-35: Ravina objects from wheat in the Land and barley outside; anonymous reply: outside is no place of liability, here both are. No ruling on the question. Line 36: end of the chapter.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "to birds, we have learned that all birds are kilayim with each other, a kind with one that is not its kind:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "גבי כיבוד אב ואם דכתיב בהן למען ייטב לך"
+   },
+   "problem": "The English belongs to Rashi 4. This line speaks of honoring father and mother and says nothing about birds.",
+   "fix": "\"'Good' is said in them\" - concerning honoring father and mother, for it is written in them \"so that it will be good for you\":"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "concerning honoring father and mother, for it is written in them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "בעופות למדנו דכל עופות כלאים זה בזה"
+   },
+   "problem": "The English belongs to Rashi 1. This line finishes the comment about kilayim in birds.",
+   "fix": "to birds, we have learned that all birds are kilayim with each other, a kind with one that is not its kind:"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "Kilayim outside the Land does apply",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     16
+    ],
+    "quote": "כלאים בחוצה לארץ לא נהגה"
+   },
+   "problem": "The Hebrew says it does not apply; the negative is dropped, which also contradicts the rest of the comment (it applies only in the Land).",
+   "fix": "Kilayim outside the Land does not apply, for it is a commandment"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he would be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "שני מינין חייב"
+   },
+   "problem": "Rashi says he is liable; the English says exempt.",
+   "fix": "two kinds, he would be liable, for we expound \"according to its kind\","
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "אמר רב אשי חס ושלום פסקה טובה מישראל"
+   },
+   "problem": "The topic is aggada. Rav Ashi explains a concern; no line states a halacha or a ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אלא הואיל ופתח בו הכתוב לטובה תחילה"
+   },
+   "problem": "Nothing on the page speaks of a practice or of later generations; the Gemara only gives the reason the letter is a good sign.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three geese differ in the beak, but three camels also differ in the neck",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     25
+    ],
+    "quote": "אווז ואווז הבר כלאים זה בזה"
+   },
+   "problem": "Shmuel speaks of two birds, a goose and a wild goose, and the objection names two camels, Persian and Arabian. The write-up says three birds, three geese, three kinds and three camels.",
+   "fix": "Write \"two\" for \"three\" in each of these places (two birds, two geese, two kinds, two camels)."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yirmeya, in the name of Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "א\"ר ירמיה אמר ריש לקיש המרביע שני מינים שבים לוקה מאי טעמא אמר רב אדא בר אהבה משמיה דעולא"
+   },
+   "problem": "The two sages are exchanged through the topic. Reish Lakish stated the ruling about lashes, reported by Rabbi Yirmeya; Rav Adda bar Ahava, in the name of Ulla, gave the derivation. The page summary has it right.",
+   "fix": "Ruling: Rabbi Yirmeya, in the name of Reish Lakish. Derivation: Rav Adda bar Ahava, in the name of Ulla. Correct all listed fields the same way."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava, in the name of Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     34
+    ],
+    "quote": "אמרי הכי השתא"
+   },
+   "problem": "The reply to Ravina is given anonymously (\"they say\"). Rav Adda bar Ahava in the name of Ulla spoke only the derivation on lines 29-30.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "one who drives a boat at sea with two fish of two kinds is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     21
+    ],
+    "quote": "אם היה מנהיג ספינה בים בשני דגים של שני מינין חייב"
+   },
+   "problem": "Rashi says he is liable; that is why the sea counts as a place of liability. It also contradicts this topic's ahaMoment.",
+   "fix": "Here, one who drives a boat at sea with two fish of two kinds is liable."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: he tied a wagon to a goat and a fish",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "קשר קרון לעז ודג זה צף על המים וזה מושך עמו על שפת הים"
+   },
+   "problem": "The wagon, the floating and the pulling on the seashore are Rashi's explanation; the Gemara says only \"one who drives with a goat and a shibbuta\".",
+   "fix": "Rashi explains: he tied a wagon to a goat and a fish; ..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 494,
+  "rashiLinesChecked": 23,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page.",
+  "Which words of Genesis 1:21 the derivation from leminehu rests on (the shown English cites the verse); the page does not cite one."
+ ]
+}

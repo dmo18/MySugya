@@ -1,0 +1,223 @@
+{
+ "reviewId": "mc1-53a-c2",
+ "daf": "53a",
+ "pageReading": "L1-2: end of Rav's words, both falls are into the pit; Gemara: Rav follows his view that the Torah made liable for a pit's fumes, not impact. L3-4: Shmuel, liable forward or backward in the pit. L4-7: Gemara: Shmuel follows his view (fumes, all the more so impact); exempt case is stumbling and falling behind the pit. L7-9: baraita objection, refutation of Rav. L9-12: Rav Chisda (own property). L12-15: Rabbah (ox turned over). L15-18: Rav Yosef (ox fouled the water). L18-21: Rav Chananya's baraita supports Rav. L21-26: why liable when digging caused it; Rav Shimi bar Ashi: Rabbi Natan. L26-29: baraita, ox pushed ox into pit. L29-31: other baraita, three quarters and a quarter. L31-32: tam vs mu'ad. L32-36: Gemara asks what he holds about tam. L36-39: Rava. L39-44: second explanation, owner of killed ox. L44-48: Rava, stone at pit mouth; obvious; answered. L48-49: 'It was stated', cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbah",
+   "problem": "The line 'Shmuel follows his own reasoning' is the anonymous Gemara citing Shmuel. Rabbah does not speak here; Rabbah first speaks on line 12.",
+   "fix": "Gemara, citing Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "שמואל לטעמיה דאמר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "the backward fall for which one is obligated",
+   "problem": "The backward fall in question is the exempt one, not one for which one is obligated.",
+   "fix": "How does Shmuel explain the backward fall for which one is exempt?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "מקול הכרייה דפטור"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[7].speaker",
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava answers that this follows Rabbi Natan",
+   "problem": "Rava and Rav Shimi bar Ashi are exchanged. The answer that the digger case follows Rabbi Natan is Rav Shimi bar Ashi's (line 23). 'Rabbi Natan is a judge' and the partnership explanation are Rava's (line 36). The summary has it right, so the screen contradicts itself.",
+   "fix": "Rav Shimi bar Ashi for the answer about the digger (whats, step 2, takeaway); Rava for the judge / partnership explanation (step 8 and whats).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "אמר רב שימי בר אשי"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Another Mishnah: three parts and a quarter",
+   "problem": "The source raised with והתניא is a baraita, not a Mishnah.",
+   "fix": "Another baraita: three parts and a quarter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "מחצה והתניא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "לבירא איתמר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling. It places the case under an undecided dispute between Rabbi Natan and the Rabbis.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "באנו למחלוקת ר' נתן ורבנן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 reversed term",
+   "quote": "for the Rabbis the owner of the stone is exempt",
+   "problem": "Rashi says the stone's owner is liable (חייב) according to the Rabbis, not exempt.",
+   "fix": "for the Rabbis the owner of the stone is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "לרבנן בעל האבן חייב"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 / S1 reversed meaning",
+   "quote": "your ox, it would have fallen",
+   "problem": "Rashi says that without the ox it would NOT have fallen. The English drops the negative.",
+   "fix": "your ox, it would not have fallen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "תורך לא נפל"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "and the reason is explained further on.",
+   "problem": "The English of Rashi 11 and Rashi 39 is exchanged: each shows the other's translation.",
+   "fix": "Swap them: 11 gets 'this means on its face, for most animals that fall'; 39 gets 'and the reason is explained further on. This is about a mu'ad'.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "על פניו משמע דרוב בהמות הנופלין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "wording: count does not match",
+   "quote": "Shmuel's three cases",
+   "problem": "The item announces three cases and then names only two situations (fell into the pit; fell outside it).",
+   "fix": "Shmuel's cases: an ox that fell into the pit (forward or backward), beside...",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-053a-l21].en"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer in shown English",
+   "quote": "in the mishna: If it",
+   "problem": "'The Master said' picks up the clause just quoted in Rav Chananya's baraita; the English sends it to the Mishnah (the same clause also stands in the Mishnah).",
+   "fix": "in the baraita",
+   "doubt": true,
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-053a-l21",
+    "quote": "אָמַר מָר"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Previous amud beyond the context lines",
+  "Outside readings of the cited Horayot and 28b references in Rashi"
+ ]
+}

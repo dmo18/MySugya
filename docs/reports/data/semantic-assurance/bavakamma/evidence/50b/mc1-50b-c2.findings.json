@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-50b-c2",
+ "daf": "50b",
+ "pageReading": "Lines 1-2: erekh appayim (not erekh af) is to the righteous and the wicked (continued from 50a). Lines 2-10: baraita, do not clear stones from your domain into the public domain; story of the man, the pious man, the mocking, the sale and stumbling. Lines 11-18: Mishnah, pit in public domain, other excavations, ten handbreadths, less than ten: death exempt, injury liable. Lines 18-34: Rav (fumes not impact) and Shmuel (fumes and all the more so impact), sponges, difference is a height, the verse 'and fall', 'so too any' for Shmuel a height and for Rav trenches and channels, taught then explained. Lines 34-47: why each of the five cases is needed. Lines 47-51: challenge from the less-than-ten clause; no fumes for death but fumes for damage. Lines 51-55: ox in irrigation channel, Rav Nachman declares it treifah and speaks of the kav of flour; Gemara infers Rav Nachman holds impact below ten; Rava objects from the Mishnah; cut off with 'lo' catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "means three dispositions, one of good and one of bad",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "שני רצונים אחת של טובה"
+   },
+   "problem": "Rashi says two dispositions, not three.",
+   "fix": "means two dispositions, one of good and one of bad"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "covering three groups: the righteous and the wicked",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "לצדיקים ולרשעים"
+   },
+   "problem": "There are two groups, the righteous and the wicked, not three.",
+   "fix": "covering two groups: the righteous and the wicked."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The words of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "ארך אפים ולא כתיב ארך אף"
+   },
+   "problem": "The quoted words are from a verse (Exodus 34:6) discussed in the Gemara, not from a Mishnah; the only Mishnah on the amud begins on line 11.",
+   "fix": "The words of the verse"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "he did understand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "לא היה מכיר"
+   },
+   "problem": "Rashi says the man did not understand (the 'not' is dropped).",
+   "fix": "his. \"He mocked him\" - he did not understand"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "made him exempt, as we say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "חייבה תורה כדקאמרינן"
+   },
+   "problem": "The Hebrew says the Torah made him liable, not exempt.",
+   "fix": "made him liable, as we say; and even though the fumes"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation changes meaning",
+   "quote": "there are no fumes, only impact. \"The way of falling\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "דכתיב בור סתם"
+   },
+   "problem": "The English on entry 24 belongs to another line (swapped with entry 36); this line says that 'pit' is written without qualification.",
+   "fix": "the pit\" - for \"pit\" is written without qualification. \"And even"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation changes meaning",
+   "quote": "for \"pit\" is written without qualification",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "ליכא הבלא אלא חבט"
+   },
+   "problem": "The English on entry 36 belongs to another line (swapped with entry 24); this line says there are no fumes there, only impact.",
+   "fix": "there are no fumes, only impact. \"The way of falling\" -"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ושמואל אמר להבלו"
+   },
+   "problem": "The page states no ruling on the dispute between Rav and Shmuel; it claims a halacha follows, and for two opposed views at once.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "חריצין ונעיצין בהדיא קתני להו"
+   },
+   "problem": "The objection that trenches and channels are taught explicitly is the anonymous Gemara's, not Shmuel's.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "בהו הבלא קמ\"ל"
+   },
+   "problem": "Nothing on the page says this discussion is the source of any rule about doubts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "Why is the digger obligated when an animal dies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "ומת פטור"
+   },
+   "problem": "The Mishnah exempts the digger when the animal dies in a pit of less than ten handbreadths; the question says he is obligated.",
+   "fix": "Why is the digger exempt when an animal dies in a pit of less than ten handbreadths?"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.title",
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].argumentFlow[4].text",
+    "sugyot[5].argumentFlow[5].speaker",
+    "sugyot[5].argumentFlow[6].text",
+    "sugyot[5].argumentFlow[7].speaker",
+    "sugyot[5].misconceptions[0].misconception",
+    "sugyot[5].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "and Rava declared it treifah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "טרפיה רב נחמן"
+   },
+   "problem": "Rav Nachman and Rava are exchanged through the whole topic: Rav Nachman declared the ox treifah and spoke of the kav of flour, and Rava objected to Rav Nachman from the Mishnah (line 53, איתיביה רבא לרב נחמן).",
+   "fix": "Rav Nachman declared it treifah and holds there is an impact at less than ten; Rava objects to Rav Nachman (title: Rav Nachman's ox)."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Printed letters against a scan of the Vilna page",
+  "Exodus verse numbers beyond what the packet shows were checked only from memory"
+ ]
+}

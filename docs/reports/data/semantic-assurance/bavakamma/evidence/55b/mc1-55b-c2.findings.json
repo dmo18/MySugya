@@ -1,0 +1,208 @@
+{
+ "reviewId": "mc1-55b-c2",
+ "daf": "55b",
+ "pageReading": "L1-3 Mishnah: locked appropriately and sheep went out and damaged: exempt; not appropriately: liable. L3-5: breached at night or by bandits: exempt; bandits took them out: bandits liable. L6-8: left in sun or given to deaf-mute, shoteh, minor: liable; given to a shepherd, the shepherd takes his place. L8-12: fell into a garden and benefited: pays benefit; went down normally and damaged: pays damage, assessed by a beit se'ah in that field. L12-14: R. Shimon: ripe produce paid as such. L15-18 baraita: appropriately = door that stands in a typical wind. L18-25: R. Mani bar Patish: the tanna for whom reduced guarding suffices for a mu'ad is R. Yehuda (mishnah: R. Meir liable for tam and mu'ad, R. Yehuda tam liable mu'ad exempt, R. Eliezer only a knife). L25-29: may be even R. Meir, since the Torah reduced guarding for eating and trampling; R. Elazar or a baraita: four things, pit, fire, tooth, foot. L29-39: verses for each, baraita on veshilach/uvi'er, inference. L39-45: Rabbah: Mishnah precise, says sheep and not ox; explanation, learn from this. L45-48: baraita of R. Yehoshua, four things exempt by human law, liable by Heaven. L48-49: Gemara asks the case of the fence; if a sound wall he should be liable; 'rather', cut off; L50 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (ruling)",
+   "quote": "Rabbi Meir makes the owner of an ox exempt even when he locked appropriately",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אחד תם ואחד מועד חייב"
+   },
+   "problem": "Rabbi Meir makes the owner liable, not exempt, whether the ox is a tam or a mu'ad.",
+   "fix": "If Rabbi Meir makes the owner of an ox liable even when he locked appropriately, can our Mishnah still follow Rabbi Meir?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "our baraita can fit even Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אפילו תימא ר\"מ"
+   },
+   "problem": "What the Gemara says can follow Rabbi Meir is our Mishnah, not the baraita about the door and the wind.",
+   "fix": "our Mishnah can fit even Rabbi Meir"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar; some say, a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ר' יהודה אומר תם חייב מועד פטור"
+   },
+   "problem": "This step (tam liable, mu'ad exempt) is Rabbi Yehuda's view in the mishnah, not Rabbi Elazar or a baraita.",
+   "fix": "Rabbi Yehuda, in the same mishnah"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (added later practice)",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אפילו תימא ר\"מ שאני שן ורגל"
+   },
+   "problem": "Nothing on the page or in Rashi says anything about later practice.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 false number; two parts of the screen contradict (glossary says three times)",
+   "quote": "A tam is an ox that has not gored four times.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אחד תם ואחד מועד"
+   },
+   "problem": "An ox becomes mu'ad after goring three times, so a tam is one that has not gored three times; the glossary on the same page says three.",
+   "fix": "A tam is an ox that has not gored three times."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 derived ruling in bottom line",
+   "quote": "The halacha follows this conclusion:",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "הוא ש\"מ"
+   },
+   "problem": "The page states no halachic ruling; the write-up adds that the halacha follows this reading of the verses.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "והכופף קמתו של חבירו בפני הדליקה"
+   },
+   "problem": "The fence and grain cases are the words of Rabbi Yehoshua's baraita, not of the Gemara.",
+   "fix": "Rabbi Yehoshua, in a baraita"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed meaning",
+   "quote": "one cannot say that he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ואבהמה ליכא למימר דמחייב"
+   },
+   "problem": "The Hebrew says one cannot say that he is liable (דמחייב) for the animal, not exempt.",
+   "fix": "and for the animal one cannot say that he is liable,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "does it hold. \"From its teaching 'sheep'\" - for its damage is only",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "שור שנגח ד' וה'"
+   },
+   "problem": "This line reads 'an ox that gored four or five (above, 45b)'; the English shown belongs to line 43.",
+   "fix": "\"An ox that gored four or five\" (above, page 45b)."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of a different line",
+   "quote": "\"An ox that gored four or five\" (above, page 45b).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "מדקתני צאן. דאין הזיקה"
+   },
+   "problem": "This line reads 'he holds. From its teaching sheep - for its damage is only'; the English shown belongs to line 33.",
+   "fix": "he holds. \"From its teaching 'sheep'\" - for its damage is only"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Line 42: the pointed text punctuates the second 'לאו' as 'No; because', while the shown project correction and write-up read it as 'Is it not because'; not decided from the page, so not filed.",
+  "Verse chapter and verse numbers checked from memory only."
+ ]
+}

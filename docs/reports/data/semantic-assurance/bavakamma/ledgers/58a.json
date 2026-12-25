@@ -1,0 +1,6374 @@
+{
+ "module": "bavakamma",
+ "daf": "58a",
+ "candidateFingerprint": "1f78b2e809db923747b71cc9b3a539a5050e8b9ab377e594180441faaefeb44a",
+ "topics": [
+  {
+   "sugyaId": "bavakamma-058a-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 7
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "57b",
+    "startVilnaLine": 36,
+    "endVilnaLine": 45,
+    "justification": "57b line 36 quotes the Mishnah and lines 37 to 45 give Rav's statement, the first understanding of it and the difficulty; the last words, \"rather, it is not\", run straight into line 1 of 58a."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared the title, whats and steps with lines 1 to 7; no wrong statement found in them."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Steps 1 to 5 have no named speaker in lines 1 to 7, and all are given to the Gemara."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Step 1 is marked as continued from 57b; the other fields also treat it as the Gemara explaining a statement."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Aha moment, anchor and takeaway all keep the outcome of line 4, that the benefit is paid."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution rests on the two answers of lines 4 to 7, both complete on this amud."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing in this topic speaks of 58b; it ends at line 7."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Every claim was found in lines 1 to 7, Rashi 1 to 5, or 57b lines 36 to 40 for the background item."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz answers match lines 2 to 3 and lines 4 to 7."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The bottom line field is empty."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The opening sentences of the page summary match lines 1 to 7."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Tension, core move and blocker checked against lines 3 to 7 and Rashi 3 to 5."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception is the comparison of line 4 and the correction gives both answers."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "There are no related topics listed."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The lion chaser and garden owner picture matches line 3 and Rashi 3 and 4."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked links to lines 1 to 7: the words named in each note stand on the line given."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All links lie in lines 1 to 7."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "One who chases away a lion.",
+     "claims": [
+      {
+       "claim": "mavriach ari is someone who drives a lion off another's property",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מבריח ארי מנכסי חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "מבריח ארי",
+     "claims": [
+      {
+       "claim": "the Hebrew term stands on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מבריח ארי מנכסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "mavriach ari",
+     "claims": [
+      {
+       "claim": "pointed mavriach ari",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-058a-l01",
+        "quote": "מַבְרִיחַ אֲרִי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A garden bed.",
+     "claims": [
+      {
+       "claim": "the bed of the garden, as opposed to going from one to another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "באותה ערוגה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "ערוגה",
+     "claims": [
+      {
+       "claim": "the word arugah stands on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מערוגה לערוגה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "arugah",
+     "claims": [
+      {
+       "claim": "pointed arugah",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-058a-l14",
+        "quote": "בְּאוֹתָהּ עֲרוּגָה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "A loss.",
+     "claims": [
+      {
+       "claim": "peseida is the loss one of the two has and the other lacks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לית ליה פסידא האי אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "פסידא",
+     "claims": [
+      {
+       "claim": "the Aramaic word stands on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "peseida",
+     "claims": [
+      {
+       "claim": "pointed peseida",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-058a-l04b",
+        "quote": "לֵית לֵיהּ פְּסֵידָא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "With knowledge. Rashi: the owner knew that the animal went out.",
+     "claims": [
+      {
+       "claim": "the term means with knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כיון שיצתה לדעת"
+       }
+      },
+      {
+       "claim": "Rashi: the owner knew that it went out",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "שידעו הבעלים שיצאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "לדעת",
+     "claims": [
+      {
+       "claim": "the word leda'at stands on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לדעת ותחזור לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "leda'at",
+     "claims": [
+      {
+       "claim": "pointed leda'at",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-058a-l18",
+        "quote": "שֶׁתֵּצֵא לְדַעַת וְתַחֲזוֹר לְדַעַת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Its beginning is in negligence and its end is in an accident.",
+     "claims": [
+      {
+       "claim": "starts in negligence, ends in an accident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תחלתו בפשיעה וסופו באונס חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "תחלתו בפשיעה וסופו באונס",
+     "claims": [
+      {
+       "claim": "the full phrase stands on the page",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "תחלתו בפשיעה וסופו באונס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "techilato bifshi'ah vesofo be'ones",
+     "claims": [
+      {
+       "claim": "pointed techilato bifshi'ah vesofo be'ones",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-058a-l22",
+        "quote": "תְּחִלָּתוֹ בִּפְשִׁיעָה וְסוֹפוֹ בְּאוֹנֶס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with an explanation: the animal pays for what it benefited not only if it ate but also if it was struck in falling. The Gemara asks why the garden owner is not like one who chases a lion away from his fellow's property, and gives two differences. Rav Kahana and Rava then differ about how the animal fell, whether it slipped on its own urine or was pushed by another animal. Rav Kahana says that the rule was taught only for the same garden bed, while Rabbi Yochanan applies it even from bed to bed and even all day long. Rav Pappa explains what Rabbi Yochanan means by going out and returning with knowledge. Last, Rabbi Yirmeya asks about an animal that went down in its usual way and caused damage with the fluid of giving birth. The Gemara sets out the two sides of his question, and the second is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "it pays for benefit if it ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא מבעיא אכלה דמשלמת מה שנהנית"
+       }
+      },
+      {
+       "claim": "also if it was struck, against the thought that it does not pay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אבל נחבטה אימא מבריח ארי מנכסי חבירו הוא ומה שנהנית נמי לא משלם קמ\"ל"
+       }
+      },
+      {
+       "claim": "the Gemara asks why not say so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ואימא ה\"נ"
+       }
+      },
+      {
+       "claim": "first difference: his own will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מדעתו הוא האי לאו מדעתו"
+       }
+      },
+      {
+       "claim": "second difference: loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לית ליה פסידא האי אית ליה פסידא"
+       }
+      },
+      {
+       "claim": "Rav Kahana: slipped on its urine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "רב כהנא אמר שהוחלקה במימי רגליה"
+       }
+      },
+      {
+       "claim": "Rava: pushed by another animal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא אמר שדחפתה חברתה"
+       }
+      },
+      {
+       "claim": "Rav Kahana: only in the same bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמר רב כהנא לא שנו אלא באותה ערוגה"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: even bed to bed and all day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ורבי יוחנן אמר אפי' מערוגה לערוגה ואפילו כל היום כולו"
+       }
+      },
+      {
+       "claim": "Rav Pappa explains the going out and returning with knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "א\"ר פפא לא תימא עד שתצא לדעת ותחזור לדעת"
+       }
+      },
+      {
+       "claim": "Rabbi Yirmeya asks about the fluid of birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "בעי רבי ירמיה ירדה כדרכה והזיקה במי לידה מהו"
+       }
+      },
+      {
+       "claim": "two sides of the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "מי אמרינן כיון דתחלתו בפשיעה וסופו באונס פטור או דלמא הכא כולה בפשיעה הוא"
+       }
+      },
+      {
+       "claim": "the last sentence is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "איבעי ליה לנטורה ולאסטמורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].label",
+     "class": "SEMANTIC",
+     "value": "If it ate",
+     "claims": [
+      {
+       "claim": "the case where the animal ate",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא מבעיא אכלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"It is not necessary\"",
+     "claims": [
+      {
+       "claim": "the opening formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא מבעיא קאמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "It pays for what it benefited",
+     "claims": [
+      {
+       "claim": "it pays for the benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דמשלמת מה שנהנית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara (continued from 57b)",
+     "claims": [
+      {
+       "claim": "no named speaker: the Gemara describes the form of the statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא מבעיא קאמר"
+       }
+      },
+      {
+       "claim": "the sentence began on 57b",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         44,
+         45
+        ],
+        "quote": "אלא לא"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].text",
+     "class": "SEMANTIC",
+     "value": "The statement has the form \"it is not necessary\". It is not necessary to say that if the animal ate, it pays for what it benefited. Rashi explains that this is so even though the owner was not negligent in guarding it, since it benefited.",
+     "claims": [
+      {
+       "claim": "the statement has the form \"it is not necessary\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא מבעיא קאמר"
+       }
+      },
+      {
+       "claim": "if it ate it obviously pays for the benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "לא מבעיא אכלה דמשלמת מה שנהנית"
+       }
+      },
+      {
+       "claim": "Rashi: although he was not negligent in guarding, since it benefited",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אע\"ג דלא פשע בשמירתה דהא נהנית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara spells out how the statement is phrased and what is obvious in it, so this is an explanation."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].label",
+     "class": "SEMANTIC",
+     "value": "If it was struck in falling",
+     "claims": [
+      {
+       "claim": "the case where it was struck",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אבל נחבטה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"But if it was struck\"",
+     "claims": [
+      {
+       "claim": "the words introducing the second case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אבל נחבטה אימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Chasing a lion away",
+     "claims": [
+      {
+       "claim": "the comparison to a lion chaser",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מבריח ארי מנכסי חבירו הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "It teaches us",
+     "claims": [
+      {
+       "claim": "kamashma lan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "משלם קמ\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the anonymous Gemara goes on explaining, up to \"it teaches us\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אבל נחבטה אימא מבריח ארי מנכסי חבירו הוא ומה שנהנית נמי לא משלם קמ\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].text",
+     "class": "SEMANTIC",
+     "value": "But if it was struck, one might say that he is chasing a lion away from his fellow's property, and that even what it benefited is not paid for. The statement teaches us that this is not so. Rashi explains the thought: the field owner saved his fellow's animal from being struck against the ground, he did a mitzvah, and he should take nothing.",
+     "claims": [
+      {
+       "claim": "if struck, one might say he is a lion chaser",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אבל נחבטה אימא מבריח ארי מנכסי חבירו הוא"
+       }
+      },
+      {
+       "claim": "even the benefit would not be paid, and it teaches otherwise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומה שנהנית נמי לא משלם קמ\"ל"
+       }
+      },
+      {
+       "claim": "Rashi: he saved the animal from striking the ground",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שהציל את בהמת חבירו שלא נחבטה בקרקע"
+       }
+      },
+      {
+       "claim": "Rashi: he did a mitzvah and should take nothing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ומצוה הוא דעבד ומידי לא לשקול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 2 to 4 give the thought one might have had and what the statement adds against it, which completes the explanation."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].label",
+     "class": "SEMANTIC",
+     "value": "Why not say so?",
+     "claims": [
+      {
+       "claim": "the Gemara objects: say it is so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ואימא ה\"נ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"And say that it is indeed so\"",
+     "claims": [
+      {
+       "claim": "the note translates these words",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-058a-l04a",
+        "quote": "וְאֵימָא הָכִי נָמֵי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "an unnamed objection by the Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ואימא ה\"נ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].text",
+     "class": "SEMANTIC",
+     "value": "And say that it is indeed so, that even the benefit is not paid for!",
+     "claims": [
+      {
+       "claim": "say that it is indeed so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ואימא ה\"נ"
+       }
+      },
+      {
+       "claim": "\"so\" refers to not paying even the benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומה שנהנית נמי לא משלם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"And say that it is indeed so\" pushes back against the lesson just stated, so the step is a challenge."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].label",
+     "class": "SEMANTIC",
+     "value": "By his own will",
+     "claims": [
+      {
+       "claim": "acting by one's own will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מדעתו הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "By his own will",
+     "claims": [
+      {
+       "claim": "the lion chaser acts by his will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מבריח ארי מנכסי חבירו מדעתו הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Not by his own will",
+     "claims": [
+      {
+       "claim": "the garden owner does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "האי לאו מדעתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the unnamed Gemara answers its own objection",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ואימא ה\"נ מבריח ארי מנכסי חבירו מדעתו הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].text",
+     "class": "SEMANTIC",
+     "value": "One who chases a lion away from his fellow's property does it by his own will. This one does not do it by his own will.",
+     "claims": [
+      {
+       "claim": "the lion chaser does it by his will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מבריח ארי מנכסי חבירו מדעתו הוא"
+       }
+      },
+      {
+       "claim": "this one does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "האי לאו מדעתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The answer sets \"this one\" against the lion chaser on the point of will, which is a distinction."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].label",
+     "class": "SEMANTIC",
+     "value": "A loss",
+     "claims": [
+      {
+       "claim": "loss is the point of the second difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "האי אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "No loss, and a loss",
+     "claims": [
+      {
+       "claim": "one has no loss, the other has",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לית ליה פסידא האי אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the same anonymous Gemara gives a second answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אי נמי מבריח ארי מנכסי חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].text",
+     "class": "SEMANTIC",
+     "value": "Or else: one who chases a lion away from his fellow's property has no loss. This one has a loss.",
+     "claims": [
+      {
+       "claim": "or else: the lion chaser has no loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אי נמי מבריח ארי מנכסי חבירו לית ליה פסידא"
+       }
+      },
+      {
+       "claim": "this one has a loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "האי אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Or else\" on line 6 opens a second, separate answer to the same objection, so it is an alternative."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines need a comparison and two separate answers to be followed, but only one idea is at stake, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If my garden breaks the fall of your animal, am I like someone who chased a lion away from your property?",
+     "claims": [
+      {
+       "claim": "is breaking the animal's fall like chasing off a lion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "נחבטה אימא מבריח ארי מנכסי חבירו"
+       }
+      },
+      {
+       "claim": "the garden owner's act is what saved the animal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "האי בעל השדה מבריח ארי מנכסי חבירו הוא שהציל את בהמת חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "A fall broken by someone's garden: is it like chasing away a lion?",
+     "claims": [
+      {
+       "claim": "the fall compared to chasing a lion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אבל נחבטה אימא מבריח ארי"
+       }
+      },
+      {
+       "claim": "the garden broke the fall",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שלא נחבטה בקרקע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara explains a statement as having the form \"it is not necessary\". It is not necessary to say that if the animal ate, its owner pays for what it benefited. But if it was struck in falling, one might say that the garden owner is like one who chases a lion away from his fellow's property, so that even the benefit is not paid for. The statement teaches us that this is not so. The Gemara asks why we should not in fact say that he does not pay. It gives two differences: one who chases a lion away acts by his own will, and this garden owner did not; or, one who chases a lion away has no loss, and this garden owner has a loss.",
+     "claims": [
+      {
+       "claim": "the statement's form",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "לא מבעיא קאמר"
+       }
+      },
+      {
+       "claim": "if it ate, the benefit is paid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אכלה דמשלמת מה שנהנית"
+       }
+      },
+      {
+       "claim": "if struck, one might compare it to the lion and pay nothing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "אבל נחבטה אימא מבריח ארי מנכסי חבירו הוא ומה שנהנית נמי לא משלם"
+       }
+      },
+      {
+       "claim": "the statement teaches otherwise",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "לא משלם קמ\"ל"
+       }
+      },
+      {
+       "claim": "why not say he does not pay",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ואימא ה\"נ"
+       }
+      },
+      {
+       "claim": "difference of will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מדעתו הוא האי לאו מדעתו"
+       }
+      },
+      {
+       "claim": "difference of loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "מבריח ארי מנכסי חבירו לית ליה פסידא האי אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The Gemara accepts that one who chases away a lion is not paid. Its answers show how the garden owner is different from him.",
+     "claims": [
+      {
+       "claim": "the lion chaser is taken as one who is not paid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "מבריח ארי מנכסי חבירו הוא ומה שנהנית נמי לא משלם"
+       }
+      },
+      {
+       "claim": "the first answer shows a difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "האי לאו מדעתו"
+       }
+      },
+      {
+       "claim": "the second answer shows another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "האי אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara separates the two cases in two ways: whether the one who helped acted by his own will, and whether he had a loss.",
+     "claims": [
+      {
+       "claim": "first way: his own will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מדעתו הוא האי לאו מדעתו"
+       }
+      },
+      {
+       "claim": "second way: a loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אי נמי מבריח ארי מנכסי חבירו לית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "One who chases a lion away from his fellow's property is not paid, though his fellow benefited. The garden owner also saved something of his fellow's, so perhaps he too should not be paid.",
+     "claims": [
+      {
+       "claim": "the lion chaser is not paid even for a benefit given",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומה שנהנית נמי לא משלם"
+       }
+      },
+      {
+       "claim": "the field owner also saved his fellow's animal",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שהציל את בהמת חבירו"
+       }
+      },
+      {
+       "claim": "so perhaps he takes nothing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ומידי לא לשקול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does the animal's owner pay for the benefit when the garden saved the animal from being struck against the ground?",
+     "claims": [
+      {
+       "claim": "whether the benefit is paid when the animal was struck in falling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         4
+        ],
+        "quote": "נחבטה אימא מבריח ארי מנכסי חבירו הוא ומה שנהנית נמי לא משלם"
+       }
+      },
+      {
+       "claim": "the garden saved it from the ground",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שלא נחבטה בקרקע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The word \"struck\" can sound like an injury to the animal. Rashi explains the comparison to the lion: the field owner saved his fellow's animal from being struck against the ground.",
+     "claims": [
+      {
+       "claim": "the word \"struck\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אבל נחבטה"
+       }
+      },
+      {
+       "claim": "Rashi explains the lion comparison by the rescue from the ground",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "מבריח ארי מנכסי חבירו הוא שהציל את בהמת חבירו שלא נחבטה בקרקע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "The lion: by his own will and with no loss. The garden: not by his will and with a loss.",
+     "claims": [
+      {
+       "claim": "lion: by his will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מנכסי חבירו מדעתו הוא"
+       }
+      },
+      {
+       "claim": "lion: no loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לית ליה פסידא"
+       }
+      },
+      {
+       "claim": "garden: not by his will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "האי לאו מדעתו"
+       }
+      },
+      {
+       "claim": "garden: a loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "האי אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The benefit is paid for in this case too. The garden owner did not act by his own will, or, by the second answer, he had a loss.",
+     "claims": [
+      {
+       "claim": "the benefit is paid in this case too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומה שנהנית נמי לא משלם קמ\"ל"
+       }
+      },
+      {
+       "claim": "not by his own will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "האי לאו מדעתו"
+       }
+      },
+      {
+       "claim": "second answer: he had a loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "אי נמי מבריח ארי מנכסי חבירו לית ליה פסידא האי אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Gemara gives two differences between the garden owner, who is paid for the benefit, and one who chases a lion away: acting by one's own will, and having no loss.",
+     "claims": [
+      {
+       "claim": "the garden owner is paid for the benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "נמי לא משלם קמ\"ל"
+       }
+      },
+      {
+       "claim": "difference one, will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מדעתו הוא האי לאו"
+       }
+      },
+      {
+       "claim": "difference two, loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "לית ליה פסידא האי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The point carried away is what separates two kinds of helper, a concept and not a ruling, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara raises this comparison and answers it: the garden owner did not act by his own will, or, by the second answer, he had a loss.",
+     "claims": [
+      {
+       "claim": "the comparison is raised",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אימא מבריח ארי מנכסי חבירו הוא"
+       }
+      },
+      {
+       "claim": "answer: not by his will",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "האי לאו מדעתו"
+       }
+      },
+      {
+       "claim": "second answer: a loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "האי אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The garden owner is treated exactly like one who chases a lion away from his fellow's property.",
+     "claims": [
+      {
+       "claim": "the error adopts the comparison the Gemara raises and rejects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         6
+        ],
+        "quote": "ואימא ה\"נ מבריח ארי מנכסי חבירו מדעתו הוא האי לאו מדעתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from the previous amud (57b): the Mishnah says that if an animal fell into a garden and benefited, it pays for what it benefited. Rav said that this is when it was struck in falling. The Gemara first took him to mean that if it ate, it does not pay even for what it benefited, and raised a difficulty with this.",
+     "claims": [
+      {
+       "claim": "the Mishnah: it fell into a garden and benefited, it pays for the benefit",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "נפלה לגינה ונהנית משלמת מה שנהנית"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rav: when it was struck",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "אמר רב בנחבטה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "first understanding: if it ate it does not pay even the benefit",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "אבל אכלה אפילו מה שנהנית אינה משלמת"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "a difficulty is raised",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         40,
+         40
+        ],
+        "quote": "אמרי הכי השתא"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the difficulty: that Rav would exempt here from paying is not something he said",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "לאזוקי היא אחריני דפטירה לשלומי מי אמר"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The garden owner might be compared to one who chases a lion away from his fellow's property.",
+     "claims": [
+      {
+       "claim": "he might be compared to a lion chaser",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "אימא מבריח ארי מנכסי חבירו הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why might one have thought that nothing is paid when the garden broke the animal's fall?",
+     "claims": [
+      {
+       "claim": "one might have thought nothing is paid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "ומה שנהנית נמי לא משלם"
+       }
+      },
+      {
+       "claim": "the garden kept the animal from striking the ground",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "שלא נחבטה בקרקע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Chasing a lion away",
+     "claims": [
+      {
+       "claim": "the lion phrase the link points to",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מבריח ארי מנכסי חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The one who chases a lion away acts by his own will, and the garden owner does not. Or: the one who chases a lion away has no loss, and the garden owner has a loss.",
+     "claims": [
+      {
+       "claim": "the lion chaser acts by his will, the garden owner does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "מדעתו הוא האי לאו מדעתו"
+       }
+      },
+      {
+       "claim": "the lion chaser has no loss, the garden owner has",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "מנכסי חבירו לית ליה פסידא האי אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What two differences does the Gemara give between the garden owner and one who chases a lion away?",
+     "claims": [
+      {
+       "claim": "the first difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         6
+        ],
+        "quote": "מבריח ארי מנכסי חבירו מדעתו הוא האי לאו מדעתו"
+       }
+      },
+      {
+       "claim": "\"or else\" marks the second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אי נמי מבריח ארי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "By his own will",
+     "claims": [
+      {
+       "claim": "mida'ato",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "חבירו מדעתו הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "No loss, and a loss",
+     "claims": [
+      {
+       "claim": "no loss against a loss",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "פסידא האי אית ליה פסידא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A person chasing a lion away from his fellow's property, beside a garden owner whose garden broke the fall of an animal",
+     "claims": [
+      {
+       "claim": "chasing a lion from a fellow's property",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מבריח ארי מנכסי חבירו"
+       }
+      },
+      {
+       "claim": "the field owner whose garden kept the animal from the ground",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "האי בעל השדה מבריח ארי מנכסי חבירו הוא שהציל את בהמת חבירו שלא נחבטה בקרקע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The picture puts the lion chaser beside the garden owner, the two cases the Gemara sets against each other, so contrast fits."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-058a-s02",
+   "lineRange": {
+    "startVilnaLine": 7,
+    "endVilnaLine": 13
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared the two kinds of fall in whats and steps with lines 7 to 13; they agree."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rav Kahana is given slipping (line 8) and Rava pushing (line 9), as printed."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Steps 4 to 6 and the quiz keep each view with the same sage throughout."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "The aha moment, anchor and takeaway keep the difference about a push from lines 11 to 13."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution says that the Gemara does not decide here, and lines 9 to 13 give no decision."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The topic ends at line 13 and says nothing of the next amud."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Each claim was found in lines 7 to 13 or Rashi 5 to 7."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The answers match all the more so on line 10 and one by one on line 13."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "No bottom line is given for this dispute."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The summary sentence on Rav Kahana and Rava matches lines 8 and 9."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Core move and blocker match the inclusion on line 10 and the exclusion on line 12."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception denies slipping for Rava, and line 10 supports the correction."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The list of related topics is empty here."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Slipping, pushing and crossing one by one are all on lines 8 to 13."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "The notes for how, slipped, pushed, all the more so, negligent and one by one stand on the lines linked."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Links run from line 7 to line 13, inside the range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s02-step-01].label",
+     "class": "SEMANTIC",
+     "value": "How did it fall?",
+     "claims": [
+      {
+       "claim": "how did it fall",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "היכי נפל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"How\", the start of the question",
+     "claims": [
+      {
+       "claim": "the word \"how\", which ends line 7",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "היכי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "an unnamed question that the two amoraim answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "היכי נפל רב כהנא אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].text",
+     "class": "SEMANTIC",
+     "value": "How did the animal fall?",
+     "claims": [
+      {
+       "claim": "how it fell",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-058a-l07",
+        "quote": "הֵיכִי נָפַל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"How did it fall\" asks for the facts of the case, so it is a question."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].label",
+     "class": "SEMANTIC",
+     "value": "It slipped",
+     "claims": [
+      {
+       "claim": "it slipped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "שהוחלקה במימי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "It slipped",
+     "claims": [
+      {
+       "claim": "the word for slipping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר שהוחלקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana",
+     "claims": [
+      {
+       "claim": "Rav Kahana is named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "רב כהנא אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].text",
+     "class": "SEMANTIC",
+     "value": "It slipped on its own urine. Rashi explains that it slipped from the public domain into the garden, and that this is an accident that would not enter the owner's mind.",
+     "claims": [
+      {
+       "claim": "it slipped on its own urine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "שהוחלקה במימי רגליה"
+       }
+      },
+      {
+       "claim": "Rashi: from the public domain into the garden",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "מרה\"ר לגינה"
+       }
+      },
+      {
+       "claim": "Rashi: an accident he would not think of",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "דאונסא דלא סלקא אדעתיה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].type",
+     "class": "METADATA",
+     "value": "interpretation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Kahana says which kind of fall is meant, which interprets the case."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].label",
+     "class": "SEMANTIC",
+     "value": "It was pushed",
+     "claims": [
+      {
+       "claim": "it was pushed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שדחפתה חברתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Another animal pushed it",
+     "claims": [
+      {
+       "claim": "the push by its companion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "אמר שדחפתה חברתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava is named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].text",
+     "class": "SEMANTIC",
+     "value": "Another animal pushed it.",
+     "claims": [
+      {
+       "claim": "its companion pushed it",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-058a-l07",
+        "quote": "שֶׁדְּחָפַתָּה חֲבֶרְתָּהּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].type",
+     "class": "METADATA",
+     "value": "interpretation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava gives a second reading of the same fall beside Rav Kahana's, so it too is an interpretation."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].label",
+     "class": "SEMANTIC",
+     "value": "The view that it was pushed",
+     "claims": [
+      {
+       "claim": "the one who says it was pushed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מ\"ד שדחפתה חברתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "All the more so if it slipped",
+     "claims": [
+      {
+       "claim": "all the more so slipping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "כל שכן שהוחלקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, explaining Rava",
+     "claims": [
+      {
+       "claim": "the Gemara speaks about \"the one who says\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מ\"ד שדחפתה חברתה כל שכן"
+       }
+      },
+      {
+       "claim": "that one is Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא אמר שדחפתה חברתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].text",
+     "class": "SEMANTIC",
+     "value": "The one who says that another animal pushed it holds that all the more so the same applies if it slipped on its own urine.",
+     "claims": [
+      {
+       "claim": "for the one who says pushed, slipping all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "מ\"ד שדחפתה חברתה כל שכן שהוחלקה במימי רגליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara unfolds what follows from Rava's view for the other case, which explains the view."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].label",
+     "class": "SEMANTIC",
+     "value": "The view that it slipped",
+     "claims": [
+      {
+       "claim": "the one who says it slipped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ומאן דאמר שהוחלקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The one who says it slipped",
+     "claims": [
+      {
+       "claim": "the words that name this view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ומאן דאמר שהוחלקה במימי רגליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Negligent, and it pays",
+     "claims": [
+      {
+       "claim": "negligent, and it pays",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "פשעה ומשלמת מה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, explaining Rav Kahana",
+     "claims": [
+      {
+       "claim": "the Gemara speaks about \"the one who says\" it slipped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ומאן דאמר שהוחלקה"
+       }
+      },
+      {
+       "claim": "that one is Rav Kahana",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "רב כהנא אמר שהוחלקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].text",
+     "class": "SEMANTIC",
+     "value": "The one who says that it slipped on its own urine holds that if another animal pushed it, the owner was negligent, and it pays for what it damaged.",
+     "claims": [
+      {
+       "claim": "the holder of the slipping view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דאמר שהוחלקה במימי רגליה"
+       }
+      },
+      {
+       "claim": "a push is negligence and damage is paid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אבל דחפתה חברתה פשעה ומשלמת מה שהזיקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Gemara unfolds what Rav Kahana's view implies for a push, so this explains his view."
+    },
+    {
+     "path": "argumentFlow[s02-step-06].label",
+     "class": "SEMANTIC",
+     "value": "One by one",
+     "claims": [
+      {
+       "claim": "one by one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "חדא חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "One by one",
+     "claims": [
+      {
+       "claim": "taking them over singly",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "עבורי חדא חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, explaining Rav Kahana",
+     "claims": [
+      {
+       "claim": "the reason follows directly on the view that it slipped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "ומאן דאמר שהוחלקה במימי רגליה אבל דחפתה חברתה פשעה ומשלמת מה שהזיקה דא\"ל"
+       }
+      },
+      {
+       "claim": "that view is Rav Kahana's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "רב כהנא אמר שהוחלקה במימי רגליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].text",
+     "class": "SEMANTIC",
+     "value": "For he can say to him: you should have led them across one by one.",
+     "claims": [
+      {
+       "claim": "he can say: you should have led them across one by one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דא\"ל איבעי לך עבורי חדא חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].type",
+     "class": "METADATA",
+     "value": "reason",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words after \"for he says to him\" give the ground for calling the push negligence, so this is a reason."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Two views are given and each must be applied to the other's case, which takes some working out, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When one animal pushes another into a garden, was the owner negligent?",
+     "claims": [
+      {
+       "claim": "one animal pushes another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אבל דחפתה חברתה"
+       }
+      },
+      {
+       "claim": "whether that is negligence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "חברתה פשעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "How did the animal fall? Slipping or being pushed",
+     "claims": [
+      {
+       "claim": "how it fell",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "היכי נפל"
+       }
+      },
+      {
+       "claim": "slipping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר שהוחלקה במימי"
+       }
+      },
+      {
+       "claim": "being pushed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא אמר שדחפתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara asks how the animal fell. Rav Kahana says that it slipped on its own urine, and Rava says that another animal pushed it. The Gemara explains how the two relate. The one who says that it was pushed holds that all the more so the same applies if it slipped. The one who says that it slipped holds that if another animal pushed it, the owner was negligent and pays for what it damaged. The garden owner can say to him that he should have led the animals across one by one.",
+     "claims": [
+      {
+       "claim": "the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "היכי נפל"
+       }
+      },
+      {
+       "claim": "Rav Kahana: slipped on its urine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "רב כהנא אמר שהוחלקה במימי רגליה"
+       }
+      },
+      {
+       "claim": "Rava: pushed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא אמר שדחפתה חברתה"
+       }
+      },
+      {
+       "claim": "the pushed view includes slipping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מ\"ד שדחפתה חברתה כל שכן שהוחלקה"
+       }
+      },
+      {
+       "claim": "the slipped view: a push is negligence, damage is paid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "ומאן דאמר שהוחלקה במימי רגליה אבל דחפתה חברתה פשעה ומשלמת מה שהזיקה"
+       }
+      },
+      {
+       "claim": "he should have led them one by one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "איבעי לך עבורי חדא חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The two answers to \"how did it fall?\" are more than two descriptions. They lead to different payments when one animal pushed another.",
+     "claims": [
+      {
+       "claim": "two answers to how it fell",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "רב כהנא אמר שהוחלקה במימי רגליה רבא אמר שדחפתה חברתה"
+       }
+      },
+      {
+       "claim": "after a push the pushed view keeps the rule, for it is that view's own case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מ\"ד שדחפתה חברתה כל שכן"
+       }
+      },
+      {
+       "claim": "after a push the slipped view has him pay the damage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "דחפתה חברתה פשעה ומשלמת מה שהזיקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara sets out what each opinion says about the other's case. For Rava, slipping is included all the more so. For Rav Kahana, pushing is negligence.",
+     "claims": [
+      {
+       "claim": "Rava includes slipping all the more so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "כל שכן שהוחלקה במימי רגליה"
+       }
+      },
+      {
+       "claim": "for Rav Kahana pushing is negligence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דחפתה חברתה פשעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Slipping and being pushed are both ways of falling, but a push by another animal may be the result of how the owner led his animals.",
+     "claims": [
+      {
+       "claim": "both slipping and pushing are given as falls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         9
+        ],
+        "quote": "היכי נפל רב כהנא אמר שהוחלקה במימי רגליה רבא אמר שדחפתה חברתה"
+       }
+      },
+      {
+       "claim": "the push may come from how he led them",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "איבעי לך עבורי חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "In what kind of fall does the owner avoid paying for what the animal damaged?",
+     "claims": [
+      {
+       "claim": "the kind of fall is asked",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "היכי נפל"
+       }
+      },
+      {
+       "claim": "in one kind the damage is paid after all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "פשעה ומשלמת מה שהזיקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "It may seem that each opinion speaks about his own case and says nothing about the other. The Gemara explains that Rava's case includes Rav Kahana's, while Rav Kahana's does not include Rava's.",
+     "claims": [
+      {
+       "claim": "Rava's case includes slipping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מ\"ד שדחפתה חברתה כל שכן שהוחלקה במימי"
+       }
+      },
+      {
+       "claim": "Rav Kahana's case leaves out the push",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "שהוחלקה במימי רגליה אבל דחפתה חברתה פשעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "\"You should have led them across one by one.\"",
+     "claims": [
+      {
+       "claim": "the line quoted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "איבעי לך עבורי חדא חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Both opinions apply the rule to an animal that slipped. They differ about one that was pushed by another animal, and the Gemara does not decide between them here.",
+     "claims": [
+      {
+       "claim": "Rava's side too applies the rule to slipping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "כל שכן שהוחלקה במימי"
+       }
+      },
+      {
+       "claim": "Rav Kahana's own case is slipping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כהנא אמר שהוחלקה במימי"
+       }
+      },
+      {
+       "claim": "they part over a push",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ומאן דאמר שהוחלקה במימי רגליה אבל דחפתה חברתה פשעה"
+       }
+      },
+      {
+       "claim": "the passage ends on the reason, with no decision",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דא\"ל איבעי לך עבורי חדא חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The dispute is about a push by another animal: Rav Kahana's side calls it negligence by the owner, and Rava's side applies the rule of a fall to it.",
+     "claims": [
+      {
+       "claim": "Rav Kahana's side: the push is negligence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "אבל דחפתה חברתה פשעה ומשלמת"
+       }
+      },
+      {
+       "claim": "Rava's side applies the rule to the push",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "רבא אמר שדחפתה חברתה מ\"ד שדחפתה חברתה כל שכן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The text sums up where two views part over what counts as negligence, a concept with no ruling, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says that for the one who holds that it was pushed, the rule applies all the more so when it slipped.",
+     "claims": [
+      {
+       "claim": "if pushed, all the more so if slipped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "שדחפתה חברתה כל שכן שהוחלקה במימי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rava holds that the rule applies when the animal was pushed, but not when it slipped.",
+     "claims": [
+      {
+       "claim": "Rava speaks of a push",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא אמר שדחפתה חברתה"
+       }
+      },
+      {
+       "claim": "the denial about slipping is the error the Gemara rules out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "כל שכן שהוחלקה במימי רגליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "All the more so, the same rule applies to it as to an animal that was pushed.",
+     "claims": [
+      {
+       "claim": "all the more so the rule for a push holds for slipping",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "מ\"ד שדחפתה חברתה כל שכן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What does Rava's side hold about an animal that slipped on its own urine?",
+     "claims": [
+      {
+       "claim": "Rava's side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא אמר שדחפתה"
+       }
+      },
+      {
+       "claim": "an animal that slipped on its urine",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "שהוחלקה במימי רגליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "All the more so if it slipped",
+     "claims": [
+      {
+       "claim": "all the more so slipping, on line 10",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "כל שכן שהוחלקה במימי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "He was negligent, since he can be told that he should have led the animals across one by one.",
+     "claims": [
+      {
+       "claim": "he was negligent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "חברתה פשעה ומשלמת"
+       }
+      },
+      {
+       "claim": "he can be told to lead them one by one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "דא\"ל איבעי לך עבורי חדא חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "By Rav Kahana's side, why does the owner pay for the damage when another animal pushed this one?",
+     "claims": [
+      {
+       "claim": "for the view that it slipped",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "ומאן דאמר שהוחלקה במימי"
+       }
+      },
+      {
+       "claim": "the damage is paid after a push",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "דחפתה חברתה פשעה ומשלמת מה שהזיקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Negligent, and it pays",
+     "claims": [
+      {
+       "claim": "negligence and payment, on line 12",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "פשעה ומשלמת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "One by one",
+     "claims": [
+      {
+       "claim": "one by one, on line 13",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "לך עבורי חדא חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "An animal slipping into a garden, beside an animal being pushed into it by another animal",
+     "claims": [
+      {
+       "claim": "slipping into the garden",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "שהוחלקה במימי רגליה. מרה\"ר לגינה"
+       }
+      },
+      {
+       "claim": "pushed by its companion",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "שדחפתה חברתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The picture sets the two kinds of fall, slipping and being pushed, side by side, so contrast fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Animals being led across one by one",
+     "claims": [
+      {
+       "claim": "leading them across singly",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "איבעי לך עבורי חדא חדא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "scene",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "One action is drawn, animals crossing singly as line 13 says they should have, so it is a scene."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-058a-s03",
+   "lineRange": {
+    "startVilnaLine": 14,
+    "endVilnaLine": 20
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared the limits of bed, day and leaving with lines 14 to 20; no error found."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rav Kahana, Rabbi Yochanan and Rav Pappa are named on lines 14, 16 and 18 as the steps name them."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The reason on lines 19 to 20 is given to the Gemara in its step and to nobody else in other fields."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Hint, takeaway and quiz follow Rav Pappa's reading, not the reading he rejects."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The dispute over bed to bed is left undecided, as lines 14 to 18 leave it."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The topic closes on line 20 and takes nothing from 58b."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Claims were found in lines 14 to 20 and Rashi 7 to 21."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The second answer matches even though it returned without knowledge on line 19."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The bottom line is left empty for this undecided dispute."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The summary sentences on the beds and on Rav Pappa match lines 14 to 19."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "The blocker gives Rashi 15 to 17 correctly for both going out and returning."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The misconception is the reading that line 18 tells us not to give."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "No related topic is described."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The two beds and the animal running back match lines 15 and 20."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Each note's words stand on its line, including the last word of the statement at the head of line 18."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Links run from line 14 to line 20."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s03-step-01].label",
+     "class": "SEMANTIC",
+     "value": "Only in the same bed",
+     "claims": [
+      {
+       "claim": "only in the same bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אלא באותה ערוגה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Only in the same bed",
+     "claims": [
+      {
+       "claim": "the limiting words of line 14",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לא שנו אלא באותה ערוגה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana",
+     "claims": [
+      {
+       "claim": "Rav Kahana is named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמר רב כהנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].text",
+     "class": "SEMANTIC",
+     "value": "They taught this only in the same garden bed. Rashi explains that this means paying for what it benefited and not for what it damaged, when it ate at once in the bed where it fell. Since the fall was forced on it, its eating was also forced, because when it sees the grain beneath it, it does not hold itself back.",
+     "claims": [
+      {
+       "claim": "taught only in the same bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "לא שנו אלא באותה ערוגה"
+       }
+      },
+      {
+       "claim": "Rashi: benefit is paid and not damage",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דמה שנהנית הוא דמשלמת ולא מה שהזיקה"
+       }
+      },
+      {
+       "claim": "Rashi: it ate at once in the bed where it fell",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "שאכלה מיד באותה ערוגה שנפלה שם"
+       }
+      },
+      {
+       "claim": "Rashi: forced in the fall, so forced in the eating",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "דכיון דאנוסה היא בנפילה אנוסה היא נמי באכילתה"
+       }
+      },
+      {
+       "claim": "Rashi: seeing the grain beneath it, it does not hold back",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "דכיון דחזיא לתבואה תותה לא מוקמה אנפשה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-01].type",
+     "class": "METADATA",
+     "value": "qualification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"They taught this only\" limits the rule to one bed, so it is a qualification."
+    },
+    {
+     "path": "argumentFlow[s03-step-02].label",
+     "class": "SEMANTIC",
+     "value": "From bed to bed",
+     "claims": [
+      {
+       "claim": "from bed to bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מערוגה לערוגה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "From bed to bed",
+     "claims": [
+      {
+       "claim": "the case of line 15",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אבל מערוגה לערוגה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana",
+     "claims": [
+      {
+       "claim": "the words go on inside Rav Kahana's statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אמר רב כהנא לא שנו אלא באותה ערוגה אבל מערוגה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].text",
+     "class": "SEMANTIC",
+     "value": "But from one garden bed to another, it pays for what it damaged.",
+     "claims": [
+      {
+       "claim": "from bed to bed the damage is paid",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אבל מערוגה לערוגה משלמת מה שהזיקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-02].type",
+     "class": "METADATA",
+     "value": "distinction",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Kahana sets a second bed apart from the first with a different payment, which is a distinction."
+    },
+    {
+     "path": "argumentFlow[s03-step-03].label",
+     "class": "SEMANTIC",
+     "value": "Even all day long",
+     "claims": [
+      {
+       "claim": "even the whole day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ואפילו כל היום כולו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Even from bed to bed",
+     "claims": [
+      {
+       "claim": "even from bed to bed, on line 16",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אפי' מערוגה לערוגה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Even all day long",
+     "claims": [
+      {
+       "claim": "all day long, on line 17",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כל היום כולו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "\"With knowledge\"",
+     "claims": [
+      {
+       "claim": "the word leda'at that heads line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yochanan",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan is named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ורבי יוחנן אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].text",
+     "class": "SEMANTIC",
+     "value": "Even from one garden bed to another, and even all day long, until it goes out and returns with knowledge.",
+     "claims": [
+      {
+       "claim": "even from bed to bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אמר אפי' מערוגה לערוגה"
+       }
+      },
+      {
+       "claim": "even all day",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ואפילו כל היום כולו"
+       }
+      },
+      {
+       "claim": "until it goes out and returns with knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "עד שתצא ותחזור לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-03].type",
+     "class": "METADATA",
+     "value": "dispute",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"And Rabbi Yochanan says: even\" opposes Rav Kahana on the very case of a second bed, so it is a dispute."
+    },
+    {
+     "path": "argumentFlow[s03-step-04].label",
+     "class": "SEMANTIC",
+     "value": "What must be with knowledge",
+     "claims": [
+      {
+       "claim": "whether going out and returning must be with knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לא תימא עד שתצא לדעת ותחזור לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"Do not say\"",
+     "claims": [
+      {
+       "claim": "the opening words of Rav Pappa's comment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "לא תימא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Even if it returned without knowledge",
+     "claims": [
+      {
+       "claim": "returned without knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אע\"פ שחזרה שלא לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa",
+     "claims": [
+      {
+       "claim": "Rav Pappa is named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "א\"ר פפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].text",
+     "class": "SEMANTIC",
+     "value": "Do not say: until it goes out with knowledge and returns with knowledge. Rather, once it went out with knowledge, the rule ends even though it returned without knowledge. Rashi explains going out with knowledge: the owner knew that it went out.",
+     "claims": [
+      {
+       "claim": "do not say both must be with knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "לא תימא עד שתצא לדעת ותחזור לדעת"
+       }
+      },
+      {
+       "claim": "once it went out with knowledge, even if it returned without",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא כיון שיצתה לדעת אע\"פ שחזרה שלא לדעת"
+       }
+      },
+      {
+       "claim": "Rashi: the owner knew that it went out",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "שידעו הבעלים שיצאת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-04].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Do not say ... rather\" corrects how Rabbi Yochanan's words are to be read, so it is a clarification."
+    },
+    {
+     "path": "argumentFlow[s03-step-05].label",
+     "class": "SEMANTIC",
+     "value": "It has learned",
+     "claims": [
+      {
+       "claim": "since it has learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כיון דילפא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "\"What is the reason?\"",
+     "claims": [
+      {
+       "claim": "the question what is the reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "מ\"ט דא\"ל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "It runs there",
+     "claims": [
+      {
+       "claim": "it runs there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "להתם רהטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "an unnamed question and answer follow the statement",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-058a-l18",
+        "quote": "מַאי טַעְמָא? דַּאֲמַר לֵיהּ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].text",
+     "class": "SEMANTIC",
+     "value": "What is the reason? For he can say to him: since it has learned, whenever it slips away it runs there. Rashi explains that a lesser guarding is now not enough for it.",
+     "claims": [
+      {
+       "claim": "what is the reason",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-058a-l18",
+        "quote": "מַאי טַעְמָא"
+       }
+      },
+      {
+       "claim": "since it learned, whenever it slips away it runs there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דא\"ל כיון דילפא כל אימת דמשתמטא להתם רהטא"
+       }
+      },
+      {
+       "claim": "Rashi: a lesser guarding is no longer enough",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "דהשתא לא סגי לה בשמירה פחותה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s03-step-05].type",
+     "class": "METADATA",
+     "value": "reason",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step answers \"what is the reason\" with the claim the garden owner can make, so it is a reason."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A limit, a dispute and a correction of the disputed wording follow one another, which is moderately demanding, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "How long after its fall is an animal still paying only for what it benefited?",
+     "claims": [
+      {
+       "claim": "paying only the benefit is the rule at issue",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "דמה שנהנית הוא דמשלמת ולא מה שהזיקה"
+       }
+      },
+      {
+       "claim": "how long: all day, until it goes out and returns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ואפילו כל היום כולו עד שתצא ותחזור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "From one garden bed to another, and after the animal has left",
+     "claims": [
+      {
+       "claim": "from bed to bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "מערוגה לערוגה"
+       }
+      },
+      {
+       "claim": "after it has left",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כיון שיצתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana limits the rule that the animal pays for what it benefited: it was taught only for the same garden bed, but if the animal went from one bed to another, it pays for what it damaged. Rabbi Yochanan says that the rule applies even from bed to bed, and even all day long, until the animal goes out and returns with knowledge. Rav Pappa explains these words. One should not say that both the going out and the return must be with knowledge. Once it went out with knowledge, the rule ends even if it returned without knowledge. The garden owner can say that since the animal has learned, whenever it slips away it runs there.",
+     "claims": [
+      {
+       "claim": "the rule is paying the benefit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "דמה שנהנית הוא דמשלמת"
+       }
+      },
+      {
+       "claim": "Rav Kahana: only the same bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמר רב כהנא לא שנו אלא באותה ערוגה"
+       }
+      },
+      {
+       "claim": "bed to bed pays damage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מערוגה לערוגה משלמת מה שהזיקה"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: even bed to bed, all day, until it goes out and returns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "ורבי יוחנן אמר אפי' מערוגה לערוגה ואפילו כל היום כולו עד שתצא ותחזור לדעת"
+       }
+      },
+      {
+       "claim": "Rav Pappa: not both with knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "א\"ר פפא לא תימא עד שתצא לדעת ותחזור לדעת"
+       }
+      },
+      {
+       "claim": "going out with knowledge is enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כיון שיצתה לדעת אע\"פ שחזרה שלא לדעת"
+       }
+      },
+      {
+       "claim": "it has learned and runs there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כיון דילפא כל אימת דמשתמטא להתם רהטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The animal's own learning matters. Once it has gone out with the owner's knowledge, it has learned, and whenever it slips away it runs to that garden.",
+     "claims": [
+      {
+       "claim": "the animal has learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דא\"ל כיון דילפא"
+       }
+      },
+      {
+       "claim": "after going out with knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא כיון שיצתה לדעת"
+       }
+      },
+      {
+       "claim": "it runs to that place whenever it slips away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כל אימת דמשתמטא להתם רהטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana draws the line at the next garden bed. Rabbi Yochanan draws it at going out and returning, and Rav Pappa explains that it is the going out that must be with knowledge.",
+     "claims": [
+      {
+       "claim": "Rav Kahana's line: the next bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אבל מערוגה לערוגה משלמת"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan's line: going out and returning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "עד שתצא ותחזור"
+       }
+      },
+      {
+       "claim": "Rav Pappa: the going out needs knowledge, the return does not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שיצתה לדעת אע\"פ שחזרה שלא לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The animal came in by a fall, but it then keeps eating. It may move to another bed, stay all day, or go out and return.",
+     "claims": [
+      {
+       "claim": "it came in by a fall and then ate",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "היא בנפילה אנוסה היא נמי באכילתה"
+       }
+      },
+      {
+       "claim": "it may move to another bed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הלכה מערוגה לערוגה ואכלה"
+       }
+      },
+      {
+       "claim": "it may stay all day, or go out and return",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "כל היום כולו עד שתצא ותחזור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "When does an animal that fell into a garden begin to pay for what it damaged?",
+     "claims": [
+      {
+       "claim": "the point where damage is paid is disputed: at the next bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לערוגה משלמת מה שהזיקה"
+       }
+      },
+      {
+       "claim": "or only after it goes out and returns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "עד שתצא ותחזור לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "\"With knowledge\" is about the owner, not the animal. Rashi explains going out with knowledge as the owner knowing that it went out, and returning with knowledge as his not having locked up before it properly.",
+     "claims": [
+      {
+       "claim": "the phrase with knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "לדעת ותחזור לדעת"
+       }
+      },
+      {
+       "claim": "Rashi: the owner knew it went out",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "שידעו הבעלים שיצאת"
+       }
+      },
+      {
+       "claim": "Rashi on returning: he did not lock up before it properly",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ותחזור לדעת. שלא נעל בפניה כראוי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Once it has learned, whenever it slips away it runs there.",
+     "claims": [
+      {
+       "claim": "once it learned, whenever it slips away it runs there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דילפא כל אימת דמשתמטא להתם רהטא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana and Rabbi Yochanan differ about moving from bed to bed, and the Gemara does not decide between them here. Rav Pappa explains Rabbi Yochanan's words: once it went out with knowledge, the rule ends even if it returned without knowledge.",
+     "claims": [
+      {
+       "claim": "Rav Kahana: bed to bed pays damage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אלא באותה ערוגה אבל מערוגה לערוגה משלמת מה שהזיקה"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: even bed to bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ורבי יוחנן אמר אפי' מערוגה"
+       }
+      },
+      {
+       "claim": "no decision: the text turns to explaining Rabbi Yochanan's words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "לדעת א\"ר פפא לא תימא עד שתצא"
+       }
+      },
+      {
+       "claim": "once out with knowledge, even if it returned without",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא כיון שיצתה לדעת אע\"פ שחזרה שלא לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "For Rav Kahana the rule stops at the garden bed where the animal fell. For Rabbi Yochanan it continues even all day, until the animal goes out with knowledge and returns.",
+     "claims": [
+      {
+       "claim": "Rav Kahana: only the bed where it fell",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "שאכלה מיד באותה ערוגה שנפלה שם"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: even all day until it goes out and returns",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "ואפילו כל היום כולו עד שתצא ותחזור"
+       }
+      },
+      {
+       "claim": "it is the going out that is with knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "כיון שיצתה לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The text sums up where each sage draws the line, without deciding between them, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "Rav Pappa says not to explain it that way. Once it went out with knowledge, this is so even if it returned without knowledge.",
+     "claims": [
+      {
+       "claim": "Rav Pappa: do not say so",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "א\"ר פפא לא תימא"
+       }
+      },
+      {
+       "claim": "even if it returned without knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שיצתה לדעת אע\"פ שחזרה שלא לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "In Rabbi Yochanan's view, the animal must both go out and return with the owner's knowledge before it pays for what it damaged.",
+     "claims": [
+      {
+       "claim": "the reading that both must be with knowledge is the one Rav Pappa rejects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תימא עד שתצא לדעת ותחזור לדעת"
+       }
+      },
+      {
+       "claim": "it is a reading of Rabbi Yochanan's words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "ורבי יוחנן אמר אפי' מערוגה לערוגה ואפילו כל היום כולו עד שתצא ותחזור לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana says that it pays for what it damaged. Rabbi Yochanan says that the rule of paying for what it benefited applies even from bed to bed.",
+     "claims": [
+      {
+       "claim": "Rav Kahana: damage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "משלמת מה שהזיקה"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: the rule applies even bed to bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "יוחנן אמר אפי' מערוגה לערוגה"
+       }
+      },
+      {
+       "claim": "the rule is paying the benefit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מה שנהנית הוא דמשלמת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "An animal fell into a garden and went on to eat from a second garden bed. What do Rav Kahana and Rabbi Yochanan say?",
+     "claims": [
+      {
+       "claim": "it went to another bed and ate",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הלכה מערוגה לערוגה ואכלה"
+       }
+      },
+      {
+       "claim": "the two sages named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "אמר רב כהנא לא שנו אלא באותה ערוגה אבל מערוגה לערוגה משלמת מה שהזיקה ורבי יוחנן אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "From bed to bed",
+     "claims": [
+      {
+       "claim": "Rav Kahana on the second bed, line 15",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "מערוגה לערוגה משלמת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Even from bed to bed",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan on the second bed, line 16",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אפי' מערוגה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "No. Once it went out with knowledge, the rule ends even if it returned without knowledge.",
+     "claims": [
+      {
+       "claim": "no, once it went out with knowledge it is so even if it returned without",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אלא כיון שיצתה לדעת אע\"פ שחזרה שלא לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to Rav Pappa, must the animal's return be with the owner's knowledge for the rule to end?",
+     "claims": [
+      {
+       "claim": "Rav Pappa on returning with knowledge",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "א\"ר פפא לא תימא עד שתצא לדעת ותחזור לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Even if it returned without knowledge",
+     "claims": [
+      {
+       "claim": "the words on line 19",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שחזרה שלא לדעת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "An animal eating in the garden bed where it fell, beside the same animal moving to a second bed",
+     "claims": [
+      {
+       "claim": "eating in the bed where it fell",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "שאכלה מיד באותה ערוגה שנפלה"
+       }
+      },
+      {
+       "claim": "moving to a second bed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "אבל מערוגה לערוגה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The first bed and the second bed get different payments from Rav Kahana, and the picture sets them side by side, so contrast fits."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "An animal slipping away and running back to the garden it knows",
+     "claims": [
+      {
+       "claim": "it slips away and runs there",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "דמשתמטא להתם רהטא"
+       }
+      },
+      {
+       "claim": "it knows the garden, having learned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "כיון דילפא כל אימת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "scene",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "One moment is drawn, the animal running back as line 20 describes, so it is a scene."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-058a-s04",
+   "lineRange": {
+    "startVilnaLine": 20,
+    "endVilnaLine": 26
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Compared the case, the two views and the two sides with lines 20 to 26; they agree."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "The question is given to Rabbi Yirmeya (line 21) and its analysis to the Gemara."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Title, steps, misconception and quiz all call it Rabbi Yirmeya's question."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "No secondary field picks a side of the question."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The resolution says that no answer is given on this amud, and the text stops on line 26."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The fields say only that the sentence is cut off and continues; its continuation is not told."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Claims were found in lines 20 to 26 and Rashi 22 to 24."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The answers match the exempting view on lines 23 to 24 and the sight of the birth on line 25."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The bottom line is empty, as fits an open question."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The last sentences of the summary match lines 21 to 26, including the cut."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Aha moment and core move match here it is all negligence on lines 24 to 25."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The correction matches do not ask and when you ask on line 23."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "There is no related topic text to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "The animal near birth and the two sides match lines 24 to 25."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Notes for the usual way, the fluid, liable, exempt and all negligence stand on the lines linked."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Links run from line 20 to line 25, inside the range."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s04-step-01].label",
+     "class": "SEMANTIC",
+     "value": "In its usual way",
+     "claims": [
+      {
+       "claim": "in its usual way",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "ירדה כדרכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "In its usual way",
+     "claims": [
+      {
+       "claim": "the lemma that ends line 20",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "רהטא: ירדה כדרכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "It pays for what it damaged",
+     "claims": [
+      {
+       "claim": "payment for the damage, line 21",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "משלמת מה שהזיקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, quoting the Mishnah",
+     "claims": [
+      {
+       "claim": "a stated rule is quoted before Rabbi Yirmeya asks about its words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ירדה כדרכה והזיקה משלמת מה שהזיקה: בעי רבי ירמיה ירדה כדרכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].text",
+     "class": "SEMANTIC",
+     "value": "If it went down in its usual way and caused damage, it pays for what it damaged.",
+     "claims": [
+      {
+       "claim": "down in its usual way with damage, it pays the damage",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ירדה כדרכה והזיקה משלמת מה שהזיקה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-01].type",
+     "class": "METADATA",
+     "value": "quotation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The words are cited as a heading for the question that follows, so this is a quotation."
+    },
+    {
+     "path": "argumentFlow[s04-step-02].label",
+     "class": "SEMANTIC",
+     "value": "The fluid of giving birth",
+     "claims": [
+      {
+       "claim": "the fluid of birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "במי לידה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yirmeya asks",
+     "claims": [
+      {
+       "claim": "Rabbi Yirmeya's asking formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בעי רבי ירמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The fluid of giving birth",
+     "claims": [
+      {
+       "claim": "the fluid, line 22",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "במי לידה מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yirmeya",
+     "claims": [
+      {
+       "claim": "the asker is named",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "רבי ירמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].text",
+     "class": "SEMANTIC",
+     "value": "If it went down in its usual way and caused damage with the fluid of giving birth, what is the law?",
+     "claims": [
+      {
+       "claim": "usual way, damage by the fluid of birth, what is the law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ירדה כדרכה והזיקה במי לידה מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-02].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Asks\" and \"what is it\" mark an open legal question."
+    },
+    {
+     "path": "argumentFlow[s04-step-03].label",
+     "class": "SEMANTIC",
+     "value": "The view with no question",
+     "claims": [
+      {
+       "claim": "do not ask it for that view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "לא תיבעי לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Negligence, then accident: liable",
+     "claims": [
+      {
+       "claim": "negligence then accident, liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "בפשיעה וסופו באונס חייב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Do not ask it",
+     "claims": [
+      {
+       "claim": "do not ask, line 23",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "לא תיבעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "an unnamed voice limits the question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "אליבא דמאן דאמר תחלתו בפשיעה וסופו באונס חייב לא תיבעי לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].text",
+     "class": "SEMANTIC",
+     "value": "Do not ask it according to the one who says that when the beginning is negligence and the end is an accident, he is liable. Rashi explains the negligence: even without the birth, he had to guard it so that it would not go in and eat.",
+     "claims": [
+      {
+       "claim": "no question for the one who says liable",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "אליבא דמאן דאמר תחלתו בפשיעה וסופו באונס חייב לא תיבעי לך"
+       }
+      },
+      {
+       "claim": "Rashi: even without the birth he had to guard it from going in and eating",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "בלאו לידה היה לו לשומרה שלא תכנס ותאכל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-03].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step says for which view the question does not arise, which clarifies the scope of the question."
+    },
+    {
+     "path": "argumentFlow[s04-step-04].label",
+     "class": "SEMANTIC",
+     "value": "The view with a question",
+     "claims": [
+      {
+       "claim": "when you should ask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "כי תיבעי לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "When to ask it",
+     "claims": [
+      {
+       "claim": "the formula for when to ask, line 23",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "כי תיבעי לך אליבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Exempt",
+     "claims": [
+      {
+       "claim": "exempt, line 24",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "פטור מאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the unnamed voice goes on from \"do not ask\" to \"when you ask\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "לא תיבעי לך כי תיבעי לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].text",
+     "class": "SEMANTIC",
+     "value": "Ask it according to the one who says that when the beginning is negligence and the end is an accident, he is exempt. What is the law? Rashi explains the accident: he did not know that it would give birth.",
+     "claims": [
+      {
+       "claim": "ask it for the one who says exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "כי תיבעי לך אליבא דמאן דאמר תחלתו בפשיעה וסופו באונס פטור"
+       }
+      },
+      {
+       "claim": "what is the law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "פטור מאי"
+       }
+      },
+      {
+       "claim": "Rashi: he did not know it would give birth",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "לא היה יודע שתלד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-04].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step names the view for which the question is live, completing the clarification of its scope."
+    },
+    {
+     "path": "argumentFlow[s04-step-05].label",
+     "class": "SEMANTIC",
+     "value": "First side: exempt",
+     "claims": [
+      {
+       "claim": "the exempt side comes first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "באונס פטור או דלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Since it ends in an accident",
+     "claims": [
+      {
+       "claim": "since it begins in negligence and ends in accident, line 24",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "כיון דתחלתו בפשיעה וסופו באונס"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara words the two sides: do we say",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מאי מי אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].text",
+     "class": "SEMANTIC",
+     "value": "Do we say that since the beginning is negligence and the end is an accident, he is exempt?",
+     "claims": [
+      {
+       "claim": "do we say he is exempt since the end is an accident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מי אמרינן כיון דתחלתו בפשיעה וסופו באונס פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-05].type",
+     "class": "METADATA",
+     "value": "proposal",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Do we say\" puts forward one side for consideration without adopting it, so proposal fits."
+    },
+    {
+     "path": "argumentFlow[s04-step-06].label",
+     "class": "SEMANTIC",
+     "value": "Second side: all negligence",
+     "claims": [
+      {
+       "claim": "all of it is negligence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כולה בפשיעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "It is all negligence",
+     "claims": [
+      {
+       "claim": "the words on line 25",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כולה בפשיעה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the same unnamed voice gives the other side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "או דלמא הכא כולה בפשיעה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-06].text",
+     "class": "SEMANTIC",
+     "value": "Or perhaps here it is all negligence: since he saw that it was close to giving birth, he should have guarded it. The sentence is cut off here at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "or perhaps here it is all negligence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "או דלמא הכא כולה בפשיעה הוא"
+       }
+      },
+      {
+       "claim": "he saw it was close to birth and should have guarded it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "דכיון דקא חזי דקריבה לה למילד איבעי ליה לנטורה"
+       }
+      },
+      {
+       "claim": "the sentence is cut off on a single word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         26
+        ],
+        "quote": "ולאסטמורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s04-step-06].type",
+     "class": "METADATA",
+     "value": "alternative",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "\"Or perhaps\" brings the opposite side of the same question, so it is an alternative."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The question depends on a second dispute about negligence followed by accident and stays open, so advanced fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If an animal goes down into a garden in its usual way and gives birth there, is the damage from the birth an accident or the owner's negligence?",
+     "claims": [
+      {
+       "claim": "goes down in its usual way and gives birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ירדה כדרכה והזיקה במי לידה"
+       }
+      },
+      {
+       "claim": "an accident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "וסופו באונס פטור"
+       }
+      },
+      {
+       "claim": "or the owner's negligence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כולה בפשיעה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "It went down in its usual way and gave birth: Rabbi Yirmeya's question",
+     "claims": [
+      {
+       "claim": "usual way and birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ירדה כדרכה והזיקה במי לידה מהו"
+       }
+      },
+      {
+       "claim": "the question is Rabbi Yirmeya's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בעי רבי ירמיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The Gemara quotes the rule that if the animal went down in its usual way and caused damage, it pays for what it damaged. Rabbi Yirmeya asks about an animal that went down in its usual way and caused damage with the fluid of giving birth. The Gemara says that there is no question for the one who holds a person liable when the beginning is negligence and the end is an accident. The question is for the one who holds him exempt. Perhaps he is exempt here too. Or perhaps here it is all negligence, since he saw that the animal was close to giving birth and should have guarded it. The amud is cut off in the middle of this second side.",
+     "claims": [
+      {
+       "claim": "the quoted rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "ירדה כדרכה והזיקה משלמת מה שהזיקה"
+       }
+      },
+      {
+       "claim": "Rabbi Yirmeya's case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "בעי רבי ירמיה ירדה כדרכה והזיקה במי לידה מהו"
+       }
+      },
+      {
+       "claim": "no question for the view of liability",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וסופו באונס חייב לא תיבעי לך"
+       }
+      },
+      {
+       "claim": "the question is for the view of exemption",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "כי תיבעי לך אליבא דמאן דאמר תחלתו בפשיעה וסופו באונס פטור"
+       }
+      },
+      {
+       "claim": "perhaps exempt here too",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "מי אמרינן כיון דתחלתו בפשיעה וסופו באונס פטור"
+       }
+      },
+      {
+       "claim": "or all negligence, for he saw it close to birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "או דלמא הכא כולה בפשיעה הוא דכיון דקא חזי דקריבה לה למילד איבעי ליה לנטורה"
+       }
+      },
+      {
+       "claim": "the amud stops inside this side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "לנטורה ולאסטמורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The second side does not argue against the view that exempts. It says that here there may be no accident at the end, since it is all negligence.",
+     "claims": [
+      {
+       "claim": "the second side speaks only of \"here\", within the exempting view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         25
+        ],
+        "quote": "תחלתו בפשיעה וסופו באונס פטור מאי מי אמרינן כיון דתחלתו בפשיעה וסופו באונס פטור או דלמא הכא כולה בפשיעה"
+       }
+      },
+      {
+       "claim": "here it is all negligence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כולה בפשיעה הוא דכיון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara first narrows the question to the view that exempts when the beginning is negligence and the end is an accident. It then asks whether this case has an accident in it at all.",
+     "claims": [
+      {
+       "claim": "narrowed to the exempting view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "לא תיבעי לך כי תיבעי לך אליבא דמאן דאמר תחלתו בפשיעה וסופו באונס פטור"
+       }
+      },
+      {
+       "claim": "then asked whether here it is all negligence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דלמא הכא כולה בפשיעה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The animal went down in its usual way, which begins with negligence. The damage came from the birth, which may count as an accident, or may itself be something the owner should have guarded against.",
+     "claims": [
+      {
+       "claim": "the start is negligence: he had to keep it from going in",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "תחלתו בפשיעה. בלאו לידה היה לו לשומרה שלא תכנס"
+       }
+      },
+      {
+       "claim": "the birth as accident",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "וסופו באונס. לא היה יודע שתלד"
+       }
+      },
+      {
+       "claim": "or something he should have guarded against",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "דקריבה לה למילד איבעי ליה לנטורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does the owner pay when the damage in the garden came from the fluid of the animal's giving birth?",
+     "claims": [
+      {
+       "claim": "damage by the fluid of birth, what is the law",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "והזיקה במי לידה מהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The question is not asked for every view. For the one who holds a person liable when negligence came first and an accident followed, the Gemara says there is nothing to ask.",
+     "claims": [
+      {
+       "claim": "for the view of liability there is nothing to ask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "דמאן דאמר תחלתו בפשיעה וסופו באונס חייב לא תיבעי לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "He saw that it was close to giving birth.",
+     "claims": [
+      {
+       "claim": "he saw it was close to birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "דקא חזי דקריבה לה למילד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "No answer is given on this amud. The second side of the question is cut off at its end and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "only two sides are given, with no answer",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "פטור או דלמא הכא כולה בפשיעה"
+       }
+      },
+      {
+       "claim": "the second side is cut off and continues",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "איבעי ליה לנטורה ולאסטמורי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Is damage from the fluid of giving birth an accident that followed negligence, or is it all negligence, since the owner saw that the animal was close to giving birth?",
+     "claims": [
+      {
+       "claim": "accident after negligence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "דתחלתו בפשיעה וסופו באונס פטור"
+       }
+      },
+      {
+       "claim": "or all negligence since he saw it close to birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כולה בפשיעה הוא דכיון דקא חזי דקריבה לה למילד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "open_question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The text is phrased as the question the amud leaves standing between two sides, so open question fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says not to ask it for the view that holds such a person liable. It is asked for the view that exempts him.",
+     "claims": [
+      {
+       "claim": "do not ask it for the liable view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "באונס חייב לא תיבעי לך"
+       }
+      },
+      {
+       "claim": "ask it for the exempt view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "תיבעי לך אליבא דמאן דאמר תחלתו בפשיעה וסופו באונס פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yirmeya's question is asked according to every view about negligence that ends in an accident.",
+     "claims": [
+      {
+       "claim": "the question is limited, against the idea that it fits every view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "לא תיבעי לך כי תיבעי לך אליבא דמאן דאמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "According to the one who exempts a person when the beginning is negligence and the end is an accident.",
+     "claims": [
+      {
+       "claim": "according to the one who exempts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "אליבא דמאן דאמר תחלתו בפשיעה וסופו באונס פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to which view does the Gemara say that Rabbi Yirmeya's question is asked?",
+     "claims": [
+      {
+       "claim": "the Gemara says for which view to ask",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "כי תיבעי לך אליבא דמאן דאמר"
+       }
+      },
+      {
+       "claim": "the question is Rabbi Yirmeya's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בעי רבי ירמיה ירדה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "When to ask it",
+     "claims": [
+      {
+       "claim": "when you should ask, line 23",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "לך כי תיבעי לך"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Exempt",
+     "claims": [
+      {
+       "claim": "the word exempt that heads line 24",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "פטור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The owner saw that the animal was close to giving birth, and he should have guarded it.",
+     "claims": [
+      {
+       "claim": "he saw it was close to birth and should have guarded it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "חזי דקריבה לה למילד איבעי ליה לנטורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why might the damage from the birth count as all negligence?",
+     "claims": [
+      {
+       "claim": "why it might be all negligence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "דלמא הכא כולה בפשיעה הוא דכיון"
+       }
+      },
+      {
+       "claim": "the damage is from the birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "במי לידה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "It is all negligence",
+     "claims": [
+      {
+       "claim": "all negligence, line 25",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "כולה בפשיעה הוא דכיון דקא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "An animal close to giving birth going down into a garden",
+     "claims": [
+      {
+       "claim": "close to giving birth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "דקריבה לה למילד"
+       }
+      },
+      {
+       "claim": "going down into the garden",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "ירמיה ירדה כדרכה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "scene",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "One situation is drawn, the animal near birth entering the garden, so it is a scene."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Two sides of a question: negligence that ends in an accident, beside a case that is all negligence",
+     "claims": [
+      {
+       "claim": "negligence ending in accident",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "כיון דתחלתו בפשיעה וסופו באונס פטור"
+       }
+      },
+      {
+       "claim": "all negligence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "הכא כולה בפשיעה הוא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The two sides of the question are drawn facing each other, as \"or perhaps\" sets them, so contrast fits."
+    }
+   ]
+  }
+ ]
+}

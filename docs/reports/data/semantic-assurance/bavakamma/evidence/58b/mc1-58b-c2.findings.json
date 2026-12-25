@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-58b-c2",
+ "daf": "58b",
+ "pageReading": "Line 1: end of the 58a question (take care with her), teiku. Lines 1-11: how does it pay; Rav Mattana derives assessment relative to another field from Exodus 22:4; objection that it excludes the public domain; answered from wording and from placement with 'uvi'er' rather than payment: learn two things. Lines 11-14: how assess: R. Yosei bar Chanina se'ah in sixty, R. Yannai tarkav in sixty, Chizkiyah stalk in sixty. 14-18: baraita of a kav or two viewed as a small bed, in sixty. 18-27: baraita not a kav and not a beit kor; Rav Pappa (damager), Rav Huna bar Manoach objects and explains in Rav Acha b. Rav Ika's name (injured party), in sixty. 28-33: man cuts palm, Exilarch 33 1/3, Rav Nachman in sixty. 33-46: Rava objects (property vs body), Abaye replies with the vineyard baraita and the sapling/young grain baraita (R. Yosei; R. Yosei HaGelili vs Sages); catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Learn from it three things",
+   "problem": "The Gemara says two things are learned (tarti), not three. The resolution even lists only two, and the step's own source note says two.",
+   "fix": "Change 'three things' to 'two things' in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ש\"מ תרתי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "problem": "Nothing on this amud or in its Rashi says anything about later accepted practice.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אלא בששים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Huna bar Manoach",
+   "problem": "The tarkav opinion is Rabbi Yannai's, not Rav Huna bar Manoach's.",
+   "fix": "Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ינאי אמר תרקב בששים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that we assess thirty se'ah and not sixty",
+   "problem": "This explanation is Rashi's; the Gemara says only a tarkav in sixty tarkavs.",
+   "fix": "Rashi explains that we assess thirty se'ah and not sixty.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "שלשים סאין שמין ולא ששים"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "for buyers are readily found",
+   "problem": "The Hebrew says buyers are not readily found; the English drops the negative.",
+   "fix": "you cause a loss to the injured party, for buyers are not readily found",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שאין קונין מצויין"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "to be stringent with the one who did the damage",
+   "problem": "להקל means to be lenient with the damager, the opposite of stringent.",
+   "fix": "to be lenient with the one who did the damage.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "להקל על המזיק"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en",
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of two lines exchanged)",
+   "quote": "about what his animal ate and damaged",
+   "problem": "The helper English of Rashi 5 and Rashi 50 is swapped: line 5 (not readily sold, a poor person who cannot) shows line 50's text (what his animal ate and damaged), and line 50 shows line 5's.",
+   "fix": "rashi[5]: 'and is not readily found for sale, and a poor person who'; rashi[50]: 'about what his animal ate and damaged. \"Would they say it'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ואינו מצוי לימכר ועני שאין"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Exilarch",
+   "problem": "The young-grain dispute is Rabbi Yosei HaGelili and the Sages in the baraita Abaye quotes; the Exilarch does not speak here.",
+   "fix": "Rabbi Yosei HaGelili and the Sages, in the baraita that Abaye quotes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "רבי יוסי הגלילי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "problem": "The page states no halachic ruling here; Abaye is still arguing with Rava and the discussion continues past the amud.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "אטו גבי בהמתו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 confusing summary of Rashi",
+   "quote": "while a rich person who wants a large piece of land pays much more than its value",
+   "problem": "Rashi says this about sixty kor (the second clause), but the text attaches it to sixty kav without mentioning the kor; Rashi says sixty kav are too little for a rich person all the more so.",
+   "fix": "Add 'As for sixty kor, a rich person who wants a large piece of land pays much more than its value.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "ותאב לקנות קרקע"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "where the owner is not exempt",
+   "problem": "The verse is cited to teach where the owner is exempt (the public domain); 'where the owner is not exempt' is backwards in emphasis.",
+   "fix": "where the owner is exempt",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-058b-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss",
+   "quote": "The latter <b>came</b> with the perpetrator",
+   "problem": "The Hebrew's subject of 'came' is naturally the man who cut the palm; the gloss makes the owner of the palm the one who came.",
+   "fix": "The man came before the Exilarch.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-058b-l28",
+    "quote": "דְּקַץ קַשְׁבָּא מֵחַבְרֵיהּ"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 270,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse context beyond the words quoted on the page"
+ ]
+}

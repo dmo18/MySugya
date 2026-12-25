@@ -1,0 +1,236 @@
+{
+ "reviewId": "mc1-46a-c2",
+ "daf": "46a",
+ "pageReading": "Lines 1-2: end of the statement from 45b that an entirely mu'ad ox has no tam side (Gemara explaining Rav). Lines 2-12: Rabbi Eliezer (from the Mishnah) says it has no safeguard but a knife; Rabbah derives it from 'and he does not guard it'; Abaye objects from 'and he does not cover it' and the Mishnah exempting one who covered a pit properly; Abaye instead cites Rabbi Natan's baraita (vicious dog, rickety ladder, Deut 22:8). Line 13: chapter ends. Lines 14-18: Mishnah, ox gored cow, fetus beside her, doubt whether birth before or after goring: half for the cow, quarter for the offspring; cow gored ox: half from the cow, quarter from the offspring. Lines 18-20: Rav Yehuda in the name of Shmuel: this is Sumakhos (money in doubt is divided), the Sages say the claimant bears the proof. Lines 20-23: why 'a great rule': even certain against perhaps; or for the sale of a goring ox (Rav: mistaken purchase; Shmuel: sold for slaughter). Lines 24-26: Gemara asks to check the buyer (he buys for both), then the price (meat rose to the price of plowing oxen). Lines 26-27: 'They say', cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (liable/exempt); P7",
+   "quote": "that would make him exempt for half the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "דליחייב חצי נזק"
+   },
+   "problem": "Rashi says a tam side that would make him liable (דליחייב) for half damage, not exempt.",
+   "fix": "that would make him liable for half the damage"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement; P7",
+   "quote": "\"And it is known",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ואין ידוע"
+   },
+   "problem": "The Hebrew says it is not known; the English says it is known.",
+   "fix": "\"And it is not known"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "a mistaken purchase, our Mishnah teaches us that since",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ומחמת הנגיחה הפילתו"
+   },
+   "problem": "This English belongs to another line (Rashi 14). Line 7 says she miscarried it on account of the goring, and gives the heading 'and a quarter of the damage'.",
+   "fix": "and on account of the goring she miscarried it. \"And a quarter of the damage\" -"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "and on account of the goring she miscarried it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "מקח טעות אשמעינן מתניתין דהואיל"
+   },
+   "problem": "This English belongs to Rashi 7. Line 14 is about the sale: a mistaken purchase, our Mishnah teaches us that since.",
+   "fix": "a mistaken purchase, our Mishnah teaches us that since"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an ox that has not gored four times",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דתם חייב חצי"
+   },
+   "problem": "A tam is an ox that has not gored three times (as the glossary and the next topic say); 'four times' is wrong. The Hebrew quoted is Rashi on the tam; the number follows the tam and mu'ad rule used throughout the page write-up.",
+   "fix": "an ox that has not gored three times"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that here too, \"he does not guard it\" means \"he shall not keep it\".",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "הכי נמי האי לא ישמרנו לא יקיימנו הוא"
+   },
+   "problem": "The reading 'he shall not keep it' is Rashi's comment; the Gemara does not state it.",
+   "fix": "Rashi explains that here too, \"he does not guard it\" means \"he shall not keep it\"."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (exempt/liable)",
+   "quote": "fell in and died, he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "ונפל לתוכו שור או חמור ומת פטור"
+   },
+   "problem": "The Mishnah cited by Abaye says he is exempt, and that is the whole force of the objection.",
+   "fix": "fell in and died, he is exempt."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false rule added",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "המוציא מחבירו עליו הראיה"
+   },
+   "problem": "The page states no rule that doubt is always treated stringently; the Sages hold the claimant must bring proof and Sumakhos divides.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled from one side of a dispute",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "זו דברי סומכוס"
+   },
+   "problem": "The page states no halachic decision; Shmuel says this Mishnah is Sumakhos' view and the Sages disagree.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Shmuel and Rav Yehuda exchanged)",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רב אמר הרי זה מקח טעות ושמואל אמר"
+   },
+   "problem": "The names are exchanged through the topic: the dispute about the sale is between Rav and Shmuel (Shmuel says 'I sold it to you for slaughter'), and line 18 is Rav Yehuda in the name of Shmuel, not Shmuel in the name of Rav Yehuda.",
+   "fix": "Line 18: Rav Yehuda in the name of Shmuel. The sale dispute: Rav and Shmuel; the slaughter answer and Rashi's explanation are of Shmuel's side."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "וניחזי אי דמי רדיא לרדיא"
+   },
+   "problem": "The objection from the price is the anonymous Gemara, not Shmuel.",
+   "fix": "Gemara"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 18,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse numbering in the shown English was checked from memory only; no verse text is in the packet.",
+  "Sefaria's added condition on line 16 ('if that does not suffice') cannot be decided from this page."
+ ]
+}

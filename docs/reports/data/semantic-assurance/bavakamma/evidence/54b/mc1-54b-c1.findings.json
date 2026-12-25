@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-54b-c1",
+ "daf": "54b",
+ "pageReading": "Lines 1-5: the Gemara, continuing from 54a, asks in surprise whether the pit owner is exempt for an ox of sound senses; R. Yirmeya: the wording is 'not necessary', a sound ox is obvious, and a deaf, unfit or young ox is the novelty. 5-11: Rav Acha objects to Ravina from a baraita exempting for a 'bar daat'; Ravina: a person; Rav Acha: then a person without understanding would be liable, but 'ox and not a person' is written; Ravina: the kind that has understanding; Rav Acha: a baraita says 'an ox that has understanding'. 11-15: Rava: the words are specific, a sound ox is exempt because it should have looked; a baraita supports (blind and night walking liable, sound by day exempt). 15-18: Mishnah: ox and every animal alike in eight laws, also wild animals and birds; the verse speaks of the usual. 19-25: Gemara: sources for pit, Sinai, double payment, lost property; unloading (donkey), muzzling (ox), kilayim of plowing (ox) and mating (your animal) from Shabbat. 25-29: source for Shabbat, baraita of R. Yosei in the name of R. Yishmael. 29-31 objection: general and detail. 31-33: general, detail, general. 33-35: perhaps only creatures whose carcass defiles by touch and carrying, not birds. 35-38: one detail would do; but both are needed. 38-39: 'and all your animals' is an inclusion. 39-43: objection from the tithe verse, with a baraita. 43-46: two answers. 46-49: why ox, donkey and your animal: for the word links to muzzling, unloading, kilayim. 49-52: then a person should be forbidden too, yet a Mishnah permits it; Rav Pappa cites Rav Acha bar Yaakov of Papunai: compared for rest only. 52-54: R. Chanina ben Agil asks R. Chiyya bar Abba why 'good' is not said in the first Commandments and in the later ones... cut off; 'neemar' is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[7].speaker",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava answers that the statement is worded as",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר ר' ירמיה לא מבעיא קאמר"
+   },
+   "problem": "Rava and Rabbi Yirmeya are exchanged through the whole topic. Rabbi Yirmeya gives the \"it is not necessary\" reading (liable for a sound ox); Rava says (line 11, אלא אמר רבא) that the oxen are meant specifically and a sound ox is exempt. The summary and the source note \"Rather, Rava said\" have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the two names in every listed field: Rabbi Yirmeya for the \"it is not necessary\" reading, Rava for \"specifically\" and the exemption."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page, added general rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "וסומא ומהלך בלילה חייב"
+   },
+   "problem": "Nothing on the page derives a rule about doubt. The baraita only lists cases where the owner of the pit is liable.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the Gemara gives three answers for that",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "אמרי בכל כללא כל ריבויא איבעית אימא"
+   },
+   "problem": "The Gemara gives two answers: \"for all\" differs from \"all\", or this \"all\" is an inclusion. The topic's own learningBlocker, ahaMoment and steps show two.",
+   "fix": "the Gemara gives two answers for that"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of the three details, ox or donkey",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "מה שבפרט שור וחמור"
+   },
+   "problem": "There are only two details, the ox and the donkey, as the same sentence lists.",
+   "fix": "one of the two details, ox or donkey"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, wrong layer",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "דתניא ונתת הכסף"
+   },
+   "problem": "The verse exposition is introduced with דתניא, so it is a baraita, as the step's own label and the next step say.",
+   "fix": "Gemara, citing a baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "If so, even a person should be permitted.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "אי הכי אפילו אדם ליתסר"
+   },
+   "problem": "ליתסר means should be forbidden. The text reverses the objection and contradicts the rest of the step.",
+   "fix": "If so, even a person should be forbidden."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "אמר רב פפא פפונאי ידעי טעמא"
+   },
+   "problem": "Rav Pappa says these words; no Mishnah is quoted in this step.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Why is the word \"good\" not said in the first Commandments?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "מפני מה בדברות הראשונות לא נאמר בהם טוב"
+   },
+   "problem": "The lines hold only an open question that is cut off at the foot of the amud. There is no conclusion or ruling, and the topic's resolution says it is not answered here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "But an ox of sound senses, obligated?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "הא שור והוא פקח פטור"
+   },
+   "problem": "פטור means exempt. The English says the opposite.",
+   "fix": "\"But an ox of sound senses, exempt?\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and a donkey are said, such as unloading and muzzling and what is similar",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "ולתשלומי כפל ואע\"ג דכתיב משור"
+   },
+   "problem": "This English belongs to Rashi line 32. Line 6 is the heading on double payment.",
+   "fix": "\"And for double payment\" - and even though it is written \"from an ox"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"And for double payment\" - and even though it is written \"from an ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "וחמור כגון פריקה וחסימה ודומין"
+   },
+   "problem": "This English belongs to Rashi line 6. Line 32 speaks of places where an ox and a donkey are named, such as unloading and muzzling.",
+   "fix": "and a donkey are said, such as unloading and muzzling and what is similar"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "fish, which are bought with tithe money.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "דגים שאינן נקחין בכסף מעשר"
+   },
+   "problem": "שאינן נקחין means they are not bought. The negative is missing, so the line contradicts \"to exclude\" before it.",
+   "fix": "fish, which are not bought with tithe money."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 772,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 30
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Citations outside the packet (Bava Batra 16a, Kilayim 8:6, Merubah 62b) were not looked up",
+  "The content of the neighbouring amudim beyond the context lines"
+ ]
+}
