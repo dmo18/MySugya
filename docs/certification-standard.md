@@ -292,7 +292,15 @@ added here in the same pull request, and applies to all later pages.
   passage there, and is written up in the page's English correction report.
   Lines settled this way so far: Kiddushin 80a l29 (dough, creeping animals
   and frogs; four blind outside checkers on two models, 2026-12-22, found it
-  in no Mishnah, and the Ritva quotes the line with דתניא). Any other line is
+  in no Mishnah, and the Ritva quotes the line with דתניא). In Bava Kamma, each
+  by two blind outside checkers on two models, 2026-12-24, none of them in any
+  Mishnah: 25a l34b (the semen of a zav; Nazir 66a quotes it with דתניא), 30b
+  l10 (straw put out in the public domain, with the clauses about robbery; the
+  Tosefta to Bava Kamma 2 has them), 49a l31b, 86a l29 (Rabbi Meir, Rabbi
+  Yehuda and Rabbi Shimon on humiliation), 88b l49 (witnesses that he divorced
+  her and gave the ketubah; Tosafot there call it a baraita) and 99b l32 (a
+  broken jug and a fallen camel; 28b and Bava Metzia 82b quote it as a
+  baraita). Any other line is
   rated as before: a wrong layer is S2, and the line goes to the outside
   check.
 - **P20 A name the print spells differently from the pointed text.** The
@@ -309,7 +317,18 @@ added here in the same pull request, and applies to all later pages.
   commentary on 36b keeps the print's spelling. A comparison by program of
   every place in Kiddushin and Yoma where both texts spell the name out
   (2026-12-24) found no other line where one has Eliezer and the other
-  Elazar. Any other such line goes to the outside check first, and a name
+  Elazar. Bava Kamma 12a printed line 30, where the pointed text has רב
+  איקא בריה דרב אמי and the print דרב אידי: Ami is right. Manuscript Munich 95
+  and the Soncino read so, Hyman calls the print's spelling a copying error,
+  and the page itself later quotes this version in the name of the son of Rav
+  Ami. Bava Kamma 82a l29, where the pointed text has רבי יהודה and the print
+  וא"ר יהודה: the speaker is Rav Yehuda, by Rashi on the line, Ketubot 62b, the
+  Rif, manuscript Munich 95 and the Venice print, and the write-up says so.
+  Bava Kamma 119a line 2, where the pointed text has רבא and the print רב:
+  Rava is right over Rav. Manuscript Munich 95, the Ramban and the Rashba on
+  Bava Metzia 22 and the Beit Yosef (Choshen Mishpat 369) have רבא, the Rif and
+  the Rosh have רבה, and Rav died before Abaye, who answers him, was born.
+  Any other such line goes to the outside check first, and a name
   that matches neither text is S1 as before (P8).
 
 ## The process for one amud

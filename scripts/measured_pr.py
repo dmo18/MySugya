@@ -363,7 +363,6 @@ def place_page(work: Path, plan: dict, module: str, added: list) -> list:
             dest.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy(f, dest)
             new.append(dest)
-    sh("npm", "run", "-s", f"build:{module}")
     added.append(daf)
     return new
 
@@ -609,12 +608,15 @@ def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) 
     tmp.mkdir(exist_ok=True)
     write_json(tmp / "meta.json", meta)
     print(sh("python3", "scripts/measured_cert.py", "record", "--module", module, "--daf", daf, "--meta", str(tmp / "meta.json")))
-    out = subprocess.run(["python3", "scripts/measured_cert.py", "validate", "--module", module], cwd=ROOT, capture_output=True, text=True)
-    line = [x for x in out.stdout.splitlines() if x.strip().startswith(daf + " ")]
-    print("\n".join(line))
-    if out.returncode or not line or "MEASURED" not in line[0]:
-        raise SystemExit(out.stdout[-3000:] + out.stderr[-2000:])
     if finish:
+        # `record` above refuses a page that is not MEASURED. In a batch every
+        # page is validated once more at the end, all together; validating all
+        # of them after each page made a large batch several times slower.
+        out = subprocess.run(["python3", "scripts/measured_cert.py", "validate", "--module", module], cwd=ROOT, capture_output=True, text=True)
+        line = [x for x in out.stdout.splitlines() if x.strip().startswith(daf + " ")]
+        print("\n".join(line))
+        if out.returncode or not line or "MEASURED" not in line[0]:
+            raise SystemExit(out.stdout[-3000:] + out.stderr[-2000:])
         sh("python3", "scripts/worker_pipeline.py", "manifest", "--type", "docs-tooling", "--module", module,
            "--purpose", f"{TITLE} {daf} measured assurance record", "--out", ".worker-manifest.json")
     commit(f"{TITLE} {daf}: measured assurance record", (ev, adir / f"{daf}.json", adir / "ledgers" / f"{daf}.json", *readings))
@@ -634,6 +636,9 @@ def file_negation_check(work: Path, module: str, daf: str) -> list:
         new = json.loads(mine.read_text(encoding="utf-8"))
         doc = json.loads(dest.read_text(encoding="utf-8")) if dest.exists() else {"module": module, "daf": daf, "checks": []}
         doc["checks"] += [c for c in new["checks"] if c not in doc["checks"]]
+        rulings = [r for r in new.get("rulings") or [] if r not in (doc.get("rulings") or [])]
+        if rulings:
+            doc["rulings"] = [*(doc.get("rulings") or []), *rulings]
         dest.parent.mkdir(exist_ok=True)
         write_json(dest, doc)
     left = sh("python3", "scripts/rashi_negation_check.py", "unread", "--module", module, "--daf", daf).strip()
@@ -678,9 +683,14 @@ def add_pages(works: list, module: str, base: str) -> tuple:
     built again from the start without it, so no page is certified against a
     page that does not land. The placed pages go in as one commit, because the
     commit hook also refuses a topic id that is not there yet; if it refuses that
-    commit the batch stops with its message."""
+    commit the batch stops with its message.
+
+    The module is built once, after the last page is placed: built after every
+    page, 178 pages of Bava Kamma took over 20 minutes to place (2026-12-24).
+    Only when that build fails is it run after each page, to name the page."""
     begin = sh("git", "rev-parse", "HEAD").strip()
     dropped: list = []
+    build_each = False
 
     def take_out(daf: str, exc: BaseException) -> None:
         dropped.append((daf, f"{type(exc).__name__}: {exc}"))
@@ -704,6 +714,8 @@ def add_pages(works: list, module: str, base: str) -> tuple:
                 try:
                     if steps == "place":
                         files += place_page(work, plan, module, added)
+                        if build_each:
+                            sh("npm", "run", "-s", f"build:{module}")
                     else:
                         certify_page(work, plan, module)
                         record(work, plan, module, base, finish=False)
@@ -715,8 +727,18 @@ def add_pages(works: list, module: str, base: str) -> tuple:
             if refused:
                 break
             if steps == "place":
+                if not build_each:
+                    try:
+                        sh("npm", "run", "-s", f"build:{module}")
+                    except SystemExit:
+                        build_each = True
+                        break
                 write_page_manifest(module, added)
                 commit(f"{TITLE} {', '.join(added)}: new pages, write-ups, Rashi English and links", tuple(files))
+        if build_each and not refused and steps == "place":
+            print("  the pages do not build together; placing them again with a build after each", flush=True)
+            clean_tree(begin, module, *names)
+            continue
         if not refused:
             return added, dropped
         clean_tree(begin, module, *names)
