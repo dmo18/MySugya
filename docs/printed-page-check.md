@@ -30,6 +30,18 @@ Convert each page to `<daf>.png` in one folder. Look at the page headers of the
 whole set before reading: one wrong leaf number shifts every page after it.
 Never commit scans.
 
+## On GitHub (the normal way)
+
+Add the tractate to `scripts/vilna_scan/sources.json`. The pull request that
+does so runs the "Printed page check" workflow for it (it can also be started
+by hand with the tractate's id). GitHub fetches both copies, reads
+every page, plants test letters and runs `triage.py`, which keeps only the
+places a second witness supports: the other copy was read the same way, or
+Sefaria has the scan's word in the same setting. The run's summary lists them;
+only those are looked at by eye. A misprint copied into both our text and
+Sefaria's, on a page with one scan, is counted under "one scan only" and not
+looked at: say so in the report. The steps below are the same check by hand.
+
 ## Steps
 
 Needs `torch`, `opencv-python` and `numpy`, which the build does not install.

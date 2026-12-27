@@ -1,0 +1,107 @@
+name: Printed page check
+
+# Compares a tractate's printed-line Hebrew with scans of the Vilna page, on
+# GitHub's machines. Reports only: it never changes data. docs/printed-page-check.md
+on:
+  workflow_dispatch:
+    inputs:
+      module:
+        description: Tractate id, with its scans listed in scripts/vilna_scan/sources.json
+        required: true
+        type: string
+  # A pull request that adds or changes a tractate's scans checks that tractate.
+  pull_request:
+    paths: [scripts/vilna_scan/sources.json]
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      modules: ${{ steps.pick.outputs.modules }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: pick
+        env:
+          MODULE: ${{ inputs.module }}
+          BASE: ${{ github.base_ref }}
+        run: |
+          if [ -z "$MODULE" ]; then
+            git fetch -q --depth=1 origin "$BASE"
+            git show FETCH_HEAD:scripts/vilna_scan/sources.json > /tmp/base.json 2>/dev/null || echo '{}' > /tmp/base.json
+          fi
+          python3 - >> "$GITHUB_OUTPUT" <<'EOF'
+          import json, os
+          now = json.load(open("scripts/vilna_scan/sources.json"))
+          named = os.environ["MODULE"]
+          base = {} if named else json.load(open("/tmp/base.json"))
+          print("modules=" + json.dumps([m for m in now if m != "_comment" and (m == named or not named and now[m] != base.get(m))]))
+          EOF
+
+  read:
+    needs: plan
+    if: ${{ needs.plan.outputs.modules != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJSON(needs.plan.outputs.modules) }}
+        copy: [archive, sefaria]
+        shard: [1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install -q numpy opencv-python-headless
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+      - name: Read the pages
+        env:
+          MODULE: ${{ matrix.module }}
+          COPY: ${{ matrix.copy }}
+          SHARD: ${{ matrix.shard }}
+        run: |
+          set -euo pipefail
+          if ! python3 -c "import json,os,sys; sys.exit(os.environ['COPY'] not in json.load(open('scripts/vilna_scan/sources.json'))[os.environ['MODULE']])"; then
+            echo "No $COPY copy listed for $MODULE."; exit 0
+          fi
+          # A page that cannot be fetched is reported here and counted as missing by the triage step.
+          SCALE=$(python3 scripts/vilna_scan/fetch_scans.py --module "$MODULE" --copy "$COPY" --shard "$SHARD/6" --out scans | tail -1) || true
+          python3 scripts/vilna_scan/vilna_scan.py read --module "$MODULE" --scans scans --work "work/$COPY-$SHARD" --scale "$SCALE"
+          python3 scripts/vilna_scan/vilna_scan.py plant --work "work/$COPY-$SHARD" | tee "work/$COPY-$SHARD/plant.txt"
+          rm "work/$COPY-$SHARD/lines.pkl"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: read-${{ matrix.module }}-${{ matrix.copy }}-${{ matrix.shard }}
+          path: work
+          if-no-files-found: ignore
+
+  triage:
+    needs: [plan, read]
+    if: ${{ !cancelled() && needs.plan.outputs.modules != '[]' }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJSON(needs.plan.outputs.modules) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: read-${{ matrix.module }}-*
+          path: work
+          merge-multiple: true
+      - name: Keep the places a second witness supports
+        run: |
+          set -euo pipefail
+          python3 scripts/vilna_scan/triage.py --work work --out result/triage.json | tee result.txt
+          grep -h '^noticed' work/*/plant.txt | tee -a result.txt
+          { echo '```'; head -c 60000 result.txt; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: printed-page-check-${{ matrix.module }}
+          path: result
