@@ -94,3 +94,43 @@ test('a daf name outside the pattern never becomes a request', async ({ page }) 
   expect(seen.filter(f => /(^|\/)x\b/.test(f))).toEqual([]);
   expect(await page.evaluate(() => Object.keys(DAF_CONTENT).every(k => /^\d+[ab]$/.test(k)))).toBe(true);
 });
+
+test('another tractate\'s data is refused, never shown under this one\'s name', async ({ page }) => {
+  await page.route('**/modules/yoma/learning_data.js*', async route => {
+    await route.fulfill({ response: await route.fetch({ url: route.request().url().replace('/yoma/', '/kiddushin/') }) });
+  });
+  await page.goto(url('2a', '&data=full'));
+  await expect(page.getByText('received the data of another tractate')).toBeVisible();
+  await expect(page.locator('.sugya')).toHaveCount(0);
+  await page.goto('/index.html?module=yoma&view=data');
+  await expect(page.getByText('belongs to another tractate')).toBeVisible();
+});
+
+test('a page file from another version never reloads by itself when nothing can be remembered', async ({ page }) => {
+  await page.addInitScript(() => Object.defineProperty(window, 'sessionStorage', { get() { throw new Error('blocked'); } }));
+  await page.route('**/daf/21a.json*', async route => {
+    const response = await route.fetch();
+    await route.fulfill({ response, json: { ...(await response.json()), v: 'newer' } });
+  });
+  let loads = 0;
+  page.on('load', () => { loads += 1; });
+  await page.goto(url('21a'));
+  await expect(page.getByText('This daf did not load.')).toBeVisible();
+  expect(loads).toBe(1);
+});
+
+test('the Vilna page refuses another page\'s printed text and marks corrected English', async ({ page }) => {
+  await page.route('**/talmuddev/3a.json*', async route => {
+    await route.fulfill({ response: await route.fetch({ url: route.request().url().replace('3a.json', '2a.json') }) });
+  });
+  await page.goto(url('3a'));
+  const marks = page.locator('.en-corrected');
+  await expect(page.locator('.sugya').first()).toBeVisible();
+  const want = await marks.evaluateAll(els => els.map(e => e.title));
+  expect(want.length).toBeGreaterThan(0);
+  await page.getByRole('button', { name: 'Vilna page' }).click();
+  await expect(page.locator('.vpage-en .en-corrected')).toHaveCount(want.length);
+  expect(await marks.evaluateAll(els => els.map(e => e.title))).toEqual(want);
+  await expect(page.locator('.vp-wording')).toHaveAttribute('data-print-ready', '0');
+  expect(await page.evaluate(() => document.querySelector('.vp-body').textContent.includes('שבעת ימים קודם'))).toBe(false);
+});

@@ -38,6 +38,11 @@ test('any difference between the parts and the complete file is refused', () => 
     'a changed label list': i => { i.meta.checkedSugyot = []; },
     'a lost correction': (i, f) => { f['2a'].enCorrections = {}; },
     'a stale cache key': (i, f) => { f['2a'].v = 'old'; },
+    'a page that names another daf': (i, f) => { f['2a'].daf = '3b'; },
+    'a changed start kind': (i, f) => { f['2a'].startKind = 'mishna'; },
+    'a changed line number': i => { i.dapim['2a'].lines[0][1] = 99; },
+    'a changed sugya title': i => { i.dapim['2a'].sugyot[0][1] = 'x'; },
+    'a changed count': i => { i.counts.sugyot = 9; },
     'a changed topic': i => { i.dafIndex[1].topic = 'x'; },
   };
   for (const [name, change] of Object.entries(changes)) {

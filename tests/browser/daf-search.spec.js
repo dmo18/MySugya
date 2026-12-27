@@ -99,6 +99,28 @@ test.describe('Search', () => {
     expect(errors).toEqual([]);
   });
 
+  test('every page number reads back in Hebrew, and no two pages of a tractate share one', async ({ page }) => {
+    await page.goto('/index.html?module=bavakamma&daf=102a');
+    await expect(page.locator('.chrome-daf-he').first()).toHaveText('קב.');
+    await page.goto('/index.html?module=bavakamma&daf=115b');
+    await expect(page.locator('.chrome-daf-he').first()).toHaveText('קטו:');
+    await openPicker(page);
+    for (const [q, want] of [['ב.', 'Yoma 2a'], ['דף ט עמוד ב', 'Yoma 9b'], ['בבא קמא קב.', 'Bava Kamma 102a'], ['ק.', 'Bava Kamma 100a'], ['קטז:', 'Bava Kamma 116b']]) {
+      await box(page).fill(q);
+      await expect(rows(page).first().locator('.n')).toContainText(want);
+    }
+    // Each row shows its own page number in Hebrew: read all of them back.
+    const wrong = [];
+    for (const [mod, name] of await page.evaluate(() => MYSUGYA_MANIFEST.map(m => [m.title_he, m.title]))) {
+      for (const n of [2, 9, 10, 15, 16, 80]) {
+        await box(page).fill(`${mod} ${n === 2 ? 'ב' : n === 9 ? 'ט' : n === 10 ? 'י' : n === 15 ? 'טו' : n === 16 ? 'טז' : 'פ'}`);
+        const got = await rows(page).locator('.n').allTextContents();
+        if (got.length < 2 || !got[0].startsWith(`${name} ${n}a`) || !got[1].startsWith(`${name} ${n}b`)) wrong.push([name, n, got.slice(0, 3)]);
+      }
+    }
+    expect(wrong).toEqual([]);
+  });
+
   test('a topic word finds pages and sugyot in every tractate; choosing one opens its daf', async ({ page }) => {
     await openPicker(page);
     await box(page).fill('agent');
