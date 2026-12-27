@@ -104,6 +104,7 @@ jobs:
           python3 scripts/test_measured_batch.py
           python3 scripts/test_english_doubts.py
           python3 scripts/english_doubts.py validate
+          python3 scripts/vilna_scan/test_triage.py
           python3 scripts/content_lints.py --module yoma
           python3 scripts/content_lints.py --module kiddushin
           python3 scripts/content_lints.py --module bavakamma
