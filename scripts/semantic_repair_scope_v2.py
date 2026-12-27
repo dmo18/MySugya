@@ -12,6 +12,7 @@ import argparse
 import json
 import re
 import subprocess
+import unicodedata
 import sys
 from pathlib import Path
 from typing import Any, Dict
@@ -323,6 +324,24 @@ def rashi_rename_errors(old_rt: Any, new_rt: Any, renames: Dict[str, str]) -> li
     return errors
 
 
+def catchword_follows_missing_segment(old_doc: Any, module: str, manifest: Dict[str, Any]) -> Any:
+    """The page's Rashi entries once the page-end catchword follows a new last line.
+
+    A page-end Rashi catchword stands under the page's last Gemara line
+    (standard P1, P14). When the missing segment becomes the last line, that
+    one entry, the last of the page and linked to the old last line alone, may
+    move its link to the new one. Nothing else in the entries may differ."""
+    rows = json.loads(json.dumps((old_doc or {}).get("rashiTranslations")))
+    vilna = [ln.get("vilnaLine", 0) for sg in (old_doc or {}).get("sugyot", []) for ln in sg.get("lines", [])]
+    new = (manifest.get("missingSegment") or {}).get("vilnaLine")
+    if rows and vilna and isinstance(new, int) and new > max(vilna):
+        daf = manifest["daf"]
+        stem = f"{module}-{int(daf[:-1]):03d}{daf[-1]}-l"
+        if rows[-1].get("linkedGemaraLineIds") == [f"{stem}{max(vilna):02d}"]:
+            rows[-1]["linkedGemaraLineIds"] = [f"{stem}{new:02d}"]
+    return rows
+
+
 def _apply_renames(value: Any, renames: Dict[str, str]) -> Any:
     if isinstance(value, dict):
         return {k: _apply_renames(v, renames) for k, v in value.items()}
@@ -368,9 +387,71 @@ def catchword_row_errors(base: str, module: str, manifest: Dict[str, Any]) -> li
     return errors
 
 
+MISSING_SEGMENT_AUTHORIZATION = "ownerApprovedMissingSegment"
+
+
+def missing_segment_errors(base: str, module: str, manifest: Dict[str, Any]) -> list[str]:
+    """Owner decision 2026-12-27 (Yoma 48a): a semantic repair PR may add the
+    one Sefaria segment that no line of its page carries. The added lines must
+    be exactly that segment: the stored Sefaria Hebrew letter for letter
+    (display line breaks aside), its English unchanged, at the printed line the
+    manifest names, inside this page's block. The segment must be a
+    missing-segment finding at the base, and its listing must go."""
+    row = manifest.get("missingSegment")
+    if not (isinstance(row, dict) and row.get("authorization") == MISSING_SEGMENT_AUTHORIZATION
+            and isinstance(row.get("vilnaLine"), int) and isinstance(row.get("sefariaRef"), str)
+            and isinstance(row.get("approval"), str) and len(row["approval"].strip()) >= 20):
+        return ["missingSegment needs sefariaRef, vilnaLine, authorization ownerApprovedMissingSegment and an approval note naming the owner's decision"]
+    daf = manifest["daf"]
+    m = re.fullmatch(r"[A-Za-z_]+\.(\d+[ab])\.(\d+)", row["sefariaRef"])
+    if not m or m.group(1) != daf:
+        return [f"missingSegment: {row['sefariaRef']} is not a segment of {daf}"]
+    listing = f"verification/{module}/source_exceptions.json"
+
+    def listed(doc: Any) -> bool:
+        return any(e.get("kind") == "missing-segment" and e.get("key") == row["sefariaRef"] for e in (doc or {}).get("exceptions", []))
+
+    errors: list[str] = []
+    if not listed(git_json(base, listing)):
+        errors.append(f"missingSegment: {row['sefariaRef']} is not listed as missing at the base")
+    if listed(json.loads((ROOT / listing).read_text(encoding="utf-8"))):
+        errors.append(f"missingSegment: remove {row['sefariaRef']} from {listing}")
+    # The witness is read from the base, so a pull request cannot bring its own.
+    snap = git_json(base, f"verification/{module}/sefaria/{daf}.json") or {}
+    k = int(m.group(2)) - 1
+    he, en = snap.get("he") or [], snap.get("en") or []
+    if not (0 <= k < len(he) and k < len(en) and he[k].strip() and en[k].strip()):
+        return [*errors, f"missingSegment: the stored Sefaria page has no Hebrew and English for {row['sefariaRef']}"]
+    path = f"modules/{module}/source_store.js"
+    before = run("git", "show", f"{base}:{path}")
+    old = _split_source_store(before.stdout, daf) if before.returncode == 0 else None
+    new = _split_source_store((ROOT / path).read_text(encoding="utf-8"), daf)
+    if old is None or new is None:
+        return [*errors, f"cannot find the {daf} block in the source store"]
+    if old[0] != new[0] or old[2] != new[2]:
+        errors.append(f"source store changed outside the {daf} block")
+    at = next((i for i, (a, b) in enumerate(zip(old[1], new[1])) if a != b), len(old[1]))
+    added = new[1][at:at + len(new[1]) - len(old[1])]
+    if len(added) != 2 or new[1][:at] + new[1][at + 2:] != old[1]:
+        return [*errors, "source_store.js: a missing segment adds exactly its two lines and changes nothing else"]
+    # Read as the two lines of one object, so nothing can ride along on them.
+    one = re.fullmatch(r'\s*\{ kind: "(?:gemara|mishna)", he: ("(?:[^"\\]|\\.)*"),', added[0])
+    two = re.fullmatch(r'\s*vilna_line: (\d+), en: ("(?:[^"\\]|\\.)*") \},', added[1])
+    if not one or not two:
+        return [*errors, "source_store.js: the added lines are not one Gemara segment in the usual two-line shape"]
+    # The source store keeps vowel marks in Unicode's own order, Sefaria does not.
+    if unicodedata.normalize("NFC", re.sub(r"\s+", " ", json.loads(one.group(1)))) != unicodedata.normalize("NFC", he[k]):
+        errors.append("missingSegment: the added Hebrew is not the stored Sefaria segment")
+    if json.loads(two.group(2)) != en[k]:
+        errors.append("missingSegment: the added English is not the stored Sefaria segment")
+    if int(two.group(1)) != row["vilnaLine"]:
+        errors.append("missingSegment: the added line does not stand at the manifest's vilnaLine")
+    return errors
+
+
 BATCH_TYPE = "measured-batch"
 # The blocks that let a page's pull request change the source store.
-SOURCE_BLOCKS = ("catchwordRow", "segmentPlacement", "sugyaStructure")
+SOURCE_BLOCKS = ("catchwordRow", "segmentPlacement", "sugyaStructure", "missingSegment")
 
 
 def page_manifests(data: Any) -> list[Dict[str, Any]]:
@@ -407,9 +488,9 @@ def load_manifests(path: Path) -> tuple[bool, list[Dict[str, Any]]]:
     if len(set(dafs)) != len(dafs):
         raise ValueError("a daf may appear only once in a measured batch")
     moving = [p["daf"] for p in pages if any(b in p for b in SOURCE_BLOCKS)]
-    placed = [p["daf"] for p in pages if "segmentPlacement" in p and "catchwordRow" not in p and "sugyaStructure" not in p]
+    placed = [p["daf"] for p in pages if [b for b in SOURCE_BLOCKS if b in p] == ["segmentPlacement"]]
     if len(moving) > 1 and moving != placed:
-        raise ValueError(f"only one page of a batch may change the source store by a catchword row or a topic change, "
+        raise ValueError(f"only one page of a batch may change the source store by a catchword row, a missing segment or a topic change, "
                          f"found {moving}; several pages may do so only when each is a segmentPlacement")
     return True, pages
 
@@ -430,6 +511,8 @@ def validate_manifest(data: Any) -> Dict[str, Any]:
         raise ValueError("sugyaIds must be unique")
     if not isinstance(data["firstReviewId"], str) or not data["firstReviewId"].strip():
         raise ValueError("firstReviewId must be nonblank")
+    if "missingSegment" in data and any(b in data for b in SOURCE_BLOCKS if b != "missingSegment"):
+        raise ValueError("missingSegment may not share a page with another source store change")
     return data
 
 
@@ -487,7 +570,7 @@ def path_allowed(path: str, manifest: Dict[str, Any], placement: Dict[str, Any] 
             "rashi_differences.json", "tosafot_differences.json")}
         or path.startswith(allowed_reports_prefix)
         or path.startswith(allowed_data_prefix)
-        or (path == f"modules/{module}/source_store.js" and "catchwordRow" in manifest)
+        or (path == f"modules/{module}/source_store.js" and ("catchwordRow" in manifest or "missingSegment" in manifest))
         or (path == f"modules/{module}/source_store.js" and placement is not None)
         or (path == f"modules/{module}/source_store.js" and structure is not None)
         or (path in rename_followers(module) and placement is not None and placement["lineIdRenames"])
@@ -526,6 +609,11 @@ def page_errors(base: str, files: list[str], manifest: Dict[str, Any], placement
         if source_store not in files:
             errors.append("catchwordRow manifest but source_store.js did not change")
         errors.extend(catchword_row_errors(base, module, manifest))
+    missing_segment = "missingSegment" in manifest
+    if missing_segment:
+        if manifest["type"] != "semantic-daf-repair":
+            errors.append("missingSegment is only valid on a semantic-daf-repair manifest")
+        errors.extend(missing_segment_errors(base, module, manifest))
     if placement is not None:
         if source_store not in files:
             errors.append("segmentPlacement is declared but the source store did not change")
@@ -553,7 +641,7 @@ def page_errors(base: str, files: list[str], manifest: Dict[str, Any], placement
             errors.extend(sugya_structure_source_errors(
                 old_store.stdout if old_store.returncode == 0 else None, new_store, daf))
     for path in files:
-        if path == source_store and (catchword_row or placement is not None or structure is not None):
+        if path == source_store and (catchword_row or missing_segment or placement is not None or structure is not None):
             continue
         if path.startswith(protected_prefixes):
             errors.append(f"{path}: protected from semantic repair PRs")
@@ -588,7 +676,7 @@ def page_errors(base: str, files: list[str], manifest: Dict[str, Any], placement
                     errors.extend(rashi_rename_errors(
                         old_doc.get("rashiTranslations"), new_doc.get("rashiTranslations"),
                         placement["lineIdRenames"]))
-                else:
+                elif new_doc.get("rashiTranslations") != catchword_follows_missing_segment(old_doc, module, manifest):
                     errors.append("rashiTranslations changed in semantic enrichment PR")
             if placement is not None and targets != set(sugya_map(new_doc)):
                 errors.append("segment placement changed, so every sugya on the daf must be included in the manifest")
@@ -640,6 +728,8 @@ def page_errors(base: str, files: list[str], manifest: Dict[str, Any], placement
                     break
             if "catchwordRow" in manifest and targets != new_ids:
                 errors.append("a catchword row changes a line range, so every sugya on the daf must be included in the manifest")
+            if missing_segment and targets != new_ids:
+                errors.append("a new segment changes the page, so every sugya on the daf must be included in the manifest")
             if boundary_changed and targets != new_ids:
                 errors.append("source coordinates changed, so every sugya on the daf must be included in the manifest")
 

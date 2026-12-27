@@ -40,7 +40,7 @@ def strip_html(s: str) -> str:
 
 def split_lines(raw: str) -> list[str]:
     lines = []
-    for ln in raw.split("\r\n"):
+    for ln in re.split(r"\r?\n", raw):
         ln = strip_html(ln).strip()
         if ln:
             lines.append(ln)
@@ -53,6 +53,8 @@ def fetch_daf(daf_id: str) -> dict:
     with urllib.request.urlopen(req, timeout=30) as resp:
         d = json.load(resp)
     gemara_lines = split_lines(d.get("mainText", {}).get("hebrew", ""))
+    if not gemara_lines:
+        raise ValueError(f"no printed Gemara lines in the answer for {daf_id}; the stored file is kept")
     rashi_lines = split_lines(d.get("rashi", {}).get("hebrew", ""))
     return {"daf": daf_id, "lines": gemara_lines, "rashi": rashi_lines}
 
@@ -92,6 +94,8 @@ def main():
             time.sleep(0.5)
 
     print(f"\nDone: {ok} ok, {err} failed")
+    if err:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

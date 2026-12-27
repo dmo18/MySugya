@@ -147,6 +147,11 @@ def make_fixture_repo():
     hook.write_text("#!/bin/sh\nexit 0\n")
     hook.chmod(0o755)
     git("init", "-q", cwd=dest)
+    # A commit of this many files starts git's own cleanup in the background,
+    # which moves loose objects while a check copies the fixture (main deploy
+    # of 2026-12-27 failed on it).
+    git("config", "gc.auto", "0", cwd=dest)
+    git("config", "maintenance.auto", "false", cwd=dest)
     git("config", "core.hooksPath", "githooks", cwd=dest)
     # -f: the real repo's .gitignore blanket-excludes any assets/ directory
     # (re-included there only for the demotractate fixture); modules/yoma's

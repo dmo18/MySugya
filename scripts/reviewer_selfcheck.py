@@ -17,6 +17,7 @@ It checks form only, never judgement:
   * a finding on the shown Sefaria English quotes one unbroken piece of it
     that stands nowhere in the write-up or the Rashi English;
   * S1 and S2 findings carry Hebrew that is really on the cited lines;
+  * `counts` covers every segment and every Rashi line of the packet;
   * a segmentEn finding of any severity quotes the Hebrew of its own segment.
 
 The lead runs the same path checks again (`measured_cert.py check-findings`)
@@ -192,7 +193,25 @@ def hebrew_problem(packet: Dict[str, Any], hebrew: Any) -> Optional[str]:
         return "hebrew.src must be g, r, s or p"
     if q not in hay:
         return f"quoted Hebrew is not on the cited lines ({src} {lines}); copy it exactly from those lines"
+    if f" {q} " not in f" {hay} ":
+        return f"quoted Hebrew starts or ends inside a word ({src} {lines}); copy whole words, with their prefixes"
+    if len(q.split(" ")) < 2 and len(q) < 4 and q != hay:
+        return "hebrew.quote is too short to identify a place on the page; quote two words or more"
     return None
+
+
+def coverage_problems(packet: Dict[str, Any], doc: Dict[str, Any]) -> List[str]:
+    """`counts` must match the packet. On 52 measured pages one final review
+    reported fewer segments than its packet held, and nobody could tell a slip
+    in counting from a line not read (outside audit 2026-12-27, V1)."""
+    counts = doc.get("counts") if isinstance(doc.get("counts"), dict) else {}
+    out = []
+    for key, rows in (("segmentsChecked", "segments"), ("rashiLinesChecked", "rashi")):
+        have, want = counts.get(key), len(packet.get(rows) or [])
+        if type(have) is not int or have != want:
+            out.append(f"counts.{key} is {have!r}, but the packet has {want} {rows} entries. Go back to any you did not "
+                       "read, then write the number you read. All of them must be read, also a line with no English")
+    return out
 
 
 def segment_hebrew_problem(f: Dict[str, Any]) -> Optional[str]:
@@ -218,7 +237,7 @@ def main(argv: List[str]) -> int:
         return 2
     packet = json.load(open(argv[1], encoding="utf-8"))
     doc = json.load(open(argv[2], encoding="utf-8"))
-    problems = path_problems(packet, doc)
+    problems = path_problems(packet, doc) + coverage_problems(packet, doc)
     for f in doc.get("findings") or []:
         if isinstance(f, dict):
             err = owner_quote_problem(packet, f)

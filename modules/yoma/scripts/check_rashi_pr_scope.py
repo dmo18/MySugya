@@ -106,6 +106,10 @@ RASHI_PILOT_COHORT = "docs/reports/data/rashi-pilot-cohort.json"
 EN_CORRECTIONS = "modules/yoma/assets/en_corrections.json"
 
 
+def missing_segment_authorized(block) -> bool:
+    return isinstance(block, dict) and block.get("authorization") == "ownerApprovedMissingSegment"
+
+
 def placement_declares_renames(placement) -> bool:
     return (isinstance(placement, dict)
             and placement.get("authorization") == "ownerApprovedSegmentPlacement"
@@ -354,6 +358,10 @@ def main():
             if isinstance(_row, dict) and _row.get("authorization") == "ownerApprovedCatchwordRow":
                 catchword_row_ok = True
             if isinstance(_placement, dict) and _placement.get("authorization") == "ownerApprovedSegmentPlacement":
+                catchword_row_ok = True
+            # Owner decision 2026-12-27: the same hand-off for the one Sefaria
+            # segment a page lacks; missing_segment_errors proves the change.
+            if missing_segment_authorized(_page.get("missingSegment")):
                 catchword_row_ok = True
             # A declared topic structure change regroups segments in the source
             # store; semantic_repair_scope_v2.py proves no letter changed.

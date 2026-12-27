@@ -32,6 +32,8 @@ def main() -> None:
     ap.add_argument("--remove-sugya", action="append", default=[], metavar="ID", help="sugya id that leaves this daf")
     ap.add_argument("--reason", help="why the topic division changes, from the source (40+ characters)")
     ap.add_argument("--authorize", action="append", default=[])
+    ap.add_argument("--missing-segment", metavar="REF=VILNA_LINE",
+                    help="the PR also adds the one Sefaria segment no line of the page carries (needs --authorize ownerApprovedMissingSegment and --approval)")
     ap.add_argument("--approval", help="who approved the catchword row and when (the owner's decision, quoted or dated)")
     ap.add_argument("--out", default=".semantic-repair-manifest.json")
     args = ap.parse_args()
@@ -72,6 +74,16 @@ def main() -> None:
             raise SystemExit("--catchword-row needs --type semantic-daf-repair and --all-sugyot")
         data["catchwordRow"] = {"vilnaLine": args.catchword_row, "authorization": "ownerApprovedCatchwordRow", "approval": args.approval.strip()}
         data["policy"]["rawSourceImmutable"] = "except the one catchword row named in catchwordRow"
+    if args.missing_segment is not None:
+        ref, sep, line = args.missing_segment.partition("=")
+        if "ownerApprovedMissingSegment" not in args.authorize or not (args.approval and len(args.approval.strip()) >= 20):
+            raise SystemExit("--missing-segment needs --authorize ownerApprovedMissingSegment and --approval with the owner's decision")
+        if args.type != "semantic-daf-repair" or ids != daf_ids or not sep or not line.isdigit():
+            raise SystemExit("--missing-segment REF=VILNA_LINE needs --type semantic-daf-repair and --all-sugyot")
+        if args.catchword_row is not None or args.placement_change or args.rename_line_id or args.structure_change or args.add_sugya or args.remove_sugya:
+            raise SystemExit("a missing segment may not share a page with another source store change")
+        data["missingSegment"] = {"sefariaRef": ref, "vilnaLine": int(line), "authorization": "ownerApprovedMissingSegment", "approval": args.approval.strip()}
+        data["policy"]["rawSourceImmutable"] = "except the one Sefaria segment named in missingSegment"
     if args.placement_change or args.rename_line_id:
         if "ownerApprovedSegmentPlacement" not in args.authorize or not (args.approval and len(args.approval.strip()) >= 20):
             raise SystemExit("--placement-change needs --authorize ownerApprovedSegmentPlacement and --approval with the owner's decision")
