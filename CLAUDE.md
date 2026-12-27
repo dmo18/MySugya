@@ -76,6 +76,7 @@ MySugya/
     semantic_self_heal.py       Live semantic state and next-action queue
     semantic_review_state.py    Safe review-state transitions and fingerprint stamping
     measured_cert.py            Measured certification: packets, planted errors, claim ledger, assurance records
+    english_doubts.py           Lists the Gemara English lines with an open serious doubt, for the reader's label
     measured_pr.py              Lands measured pages: `batch` builds one PR from many finished work folders
     test_measured_batch.py      Proves a measured batch is as strict as its pages landed one by one
     test_ci_workflow.py         Proves the required build check runs every gate and waits for its background suites
@@ -488,6 +489,8 @@ Page geometry: `vilnaPageGeometry` in `app.jsx` places every printed line of the
 ## Checked status label
 
 Every sugya that is not both `CERTIFIED` in the registry and on a page whose assurance record validates as `MEASURED` shows a "Not yet checked" notice in the app (owner decisions 2026-12-10 and 2026-12-11). `scripts/build.mjs` computes the list at build time (`measured_cert.py list-checked`) and appends it to the built data file as `TRACTATE_META.checkedSugyot`. It is never committed, so no review step can leave it stale. A build without the list labels every sugya. Test: `tests/browser/check-status.spec.js`. Never add wording that calls checked content verified or error free.
+
+A Gemara line whose Sefaria English a review confirmed as S1 or S2, and that no correction or outside-source ruling has settled, shows "Translation in doubt" (owner decision 2026-12-27: label only, hide nothing). `scripts/english_doubts.py` works the list out from the assurance records at build time (`TRACTATE_META.englishDoubts`). When an outside check settles a flagged line as not an error, minor or a recognised reading, add it to `verification/<module>/english_rulings.json` with the digest of the English and the ruling's file; a changed or unknown line is labelled again. `english_doubts.py validate` runs in CI. A new tractate needs no setup.
 
 ---
 
