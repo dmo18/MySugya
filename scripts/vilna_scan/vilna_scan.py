@@ -59,7 +59,10 @@ def segment(job):
     page = load(path, scale)
     if page is None:
         raise SystemExit(f"cannot read {path}")
-    found, gutters, block = segs(words(comps(page)[2]), 1.0, edge_min)
+    try:
+        found, gutters, block = segs(words(comps(page)[2]), 1.0, edge_min)
+    except ValueError:  # no straight page edge: a warped or dark photograph
+        return None
     slopes = []
     for s in found:
         long_words = [w for w in s["ws"] if w["n"] >= 3]
@@ -133,6 +136,10 @@ def cmd_read(args):
     nets = readers()
     with ProcessPoolExecutor(args.jobs) as pool:
         seg = dict(zip(keys, pool.map(segment, [(paths[k], args.scale, args.edge_min) for k in keys])))
+        failed = [k[1] for k in keys if seg[k] is None]
+        keys = [k for k in keys if seg[k] is not None]
+        if not keys:
+            raise SystemExit("no page could be read")
         lattices = read_all(nets, [(k, s["img"]) for k in keys for s in seg[k][0]])
         lines, at, aligned = {}, 0, {}
         for k in keys:
@@ -178,8 +185,10 @@ def cmd_read(args):
     with open(work / "lines.pkl", "wb") as f:
         pickle.dump(dict(lines=lines, paths=paths, scale=args.scale), f)
     exact = sum(not ops(x["read"], x["t"])[0] for x in lines.values())
-    (work / "flags.json").write_text(json.dumps(dict(module=args.module, pages=len(keys), lines=len(lines) + len(unread), exact=exact, unread=unread, flags=flags), ensure_ascii=False, indent=1), encoding="utf-8")
+    (work / "flags.json").write_text(json.dumps(dict(module=args.module, pages=len(keys), failed=failed, lines=len(lines) + len(unread), exact=exact, unread=unread, flags=flags), ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(keys)} pages, {len(lines) + len(unread)} lines, {exact} read letter for letter, {len(flags)} spots to look at, {len(unread)} lines not found")
+    if failed:
+        print("PAGES NOT READ on this copy, use another:", ", ".join(failed))
     if unread:
         print("NOT CHECKED, look at these by eye:", ", ".join(unread))
 

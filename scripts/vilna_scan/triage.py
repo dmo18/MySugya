@@ -42,14 +42,16 @@ def load(folders):
     total, flags = Counter(), {}
     module = None
     unread = []
+    failed = []
     for folder in folders:
         data = json.loads((Path(folder) / "flags.json").read_text(encoding="utf-8"))
         module = data["module"]
         total.update(pages=data["pages"], lines=data["lines"], spots=len(data["flags"]))
         unread += data["unread"]
+        failed += data["failed"]
         for flag in data["flags"]:
             flags.setdefault((flag["daf"], flag["column"], flag["line"]), []).append(flag)
-    return module, total, flags, unread
+    return module, total, flags, unread, failed
 
 
 def strings(value):
@@ -114,9 +116,9 @@ def main():
     for name in ("archive", "sefaria"):
         folders = sorted(p.parent for p in args.work.glob(f"{name}-*/flags.json"))
         if folders:
-            module, total, flags, unread = load(folders)
+            module, total, flags, unread, failed = load(folders)
             copies.append(flags)
-            totals[name] = {**total, "unread": unread}
+            totals[name] = {**total, "unread": unread, "failed": failed}
     if not copies:
         raise SystemExit(f"nothing was read under {args.work}")
     expected = len(list((REPO / "modules" / module / "assets" / "talmuddev").glob("*.json")))
@@ -133,7 +135,7 @@ def main():
     args.out.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for name, total in totals.items():
         print(f"{name}: {total['pages']} of {expected} pages, {total['lines']} lines, {total['spots']} spots, "
-              f"{len(total['unread'])} lines not found: {', '.join(map(str, total['unread'])) or 'none'}")
+              f"{len(total['unread'])} lines not found: {', '.join(map(str, total['unread'])) or 'none'}; pages not read: {', '.join(total['failed']) or 'none'}")
     print("word changes by support:", dict(counts))
     for f in kept:
         print(f"{f['daf']} {'Gemara' if f['column'] == 'g' else 'Rashi'} {f['line']}: {f['ours'] or '(nothing)'} | "
