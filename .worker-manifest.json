@@ -1,6 +1,6 @@
 {
  "type": "docs-tooling",
- "module": "yoma",
+ "module": "kiddushin",
  "targets": [],
  "workerRole": "bounded-implementation-worker",
  "paused": false,
@@ -37,6 +37,7 @@
   "app.jsx",
   "tweaks-panel.jsx",
   "index.html",
+  "about.html",
   "styles.css",
   "manifest.js",
   "modules/<module>/scripts/*"
@@ -69,5 +70,5 @@
  "repetitionDrain": null,
  "auditRecordIds": [],
  "migrationKinds": [],
- "purpose": "Refuse unpaired or wrong-page source answers on import, check review counts and whole-word quotes, and add a bounded path for a missing Gemara segment (outside audit SRC2, SRC3, M2, V1, V2, V10)"
+ "purpose": "Kiddushin: refuse unpaired, empty or wrong-page answers on import; a missing Gemara segment can no longer be listed as known (outside audit SRC2, SRC3, M2, V4)"
 }

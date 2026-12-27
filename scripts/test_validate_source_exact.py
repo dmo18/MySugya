@@ -245,6 +245,8 @@ else:
     exc_case("a listed difference that changes to another wrong value", change_listed_value, lambda e: None,
              "has changed" if listed_english_entry()["kind"] == "en-mismatch" else "no longer occurs")
 exc_case("a page cannot be switched off by an exception", lambda d: None, no_snapshot_exc, "can never be listed")
+exc_case("a missing segment cannot be listed as known", drop_line,
+         lambda e: e["exceptions"].append({"kind": "missing-segment", "key": "Yoma.2a.1", "reason": "x"}), "can never be listed")
 
 if failures:
     print(f"\n{failures} test(s) FAILED")

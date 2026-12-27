@@ -27,6 +27,9 @@ import time
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "scripts"))
+from sefaria_shape import pair_problems, response_problems  # noqa: E402
+
 TRACTATE   = "Kiddushin"
 SEFARIA    = "https://www.sefaria.org/api/texts"
 OUT_DIR    = Path("assets/literal_en")
@@ -72,6 +75,9 @@ def fetch_daf(daf_id: str) -> list[dict]:
     req = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=30) as resp:
         data = json.load(resp)
+    problems = response_problems(data, TRACTATE, daf_id) or pair_problems(data.get("he"), data.get("text"))
+    if problems:
+        raise ValueError("; ".join(problems) + "; the stored file is kept")
 
     raw_lines = data.get("text", [])
     versionTitle = data.get("versionTitle", "")
@@ -203,6 +209,8 @@ def main():
             time.sleep(DELAY)
 
     print(f"\nDone: {ok} OK, {fail} failed")
+    if fail:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

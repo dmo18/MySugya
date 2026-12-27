@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = ROOT.parent.parent
 sys.path.insert(0, str(REPO / "scripts"))
 import vilna_break_audit as vba  # noqa: E402
+from sefaria_shape import pair_problems  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pages import CHAPTERS, TRACTATE, load_pages, perek_of  # noqa: E402
 
@@ -117,6 +118,9 @@ def place_page(daf, counts):
     printed = json.loads((ROOT / "assets" / "talmuddev" / f"{daf}.json").read_text(encoding="utf-8"))["lines"]
     if sum(counts) != len(snap["he"]):
         sys.exit(f"ERROR {daf}: topics hold {sum(counts)} segments, Sefaria has {len(snap['he'])}")
+    problems = pair_problems(snap["he"], snap["en"])
+    if problems:
+        sys.exit(f"ERROR {daf}: Hebrew and English cannot be paired: {'; '.join(problems)}")
     counts = list(counts)
     hebrew = [plain(h) for h in snap["he"]]
     english = snap["en"] + [""] * (len(hebrew) - len(snap["en"]))

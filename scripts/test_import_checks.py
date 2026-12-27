@@ -23,7 +23,7 @@ import sefaria_shape as shape  # noqa: E402
 
 # A docs-tooling pull request may change the import scripts of one tractate, so
 # the tractates get these checks one after another.
-IMPORT_SCRIPTS_CHECKED = ("yoma",)
+IMPORT_SCRIPTS_CHECKED = ("yoma", "kiddushin")
 failures = 0
 
 

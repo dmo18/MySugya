@@ -280,6 +280,11 @@ def main():
     if skipped:
         print(f"⚠   Skipped {len(skipped)} daf (network): {', '.join(skipped)}\n")
 
+    if skipped and not errors:
+        print(f"NOT VERIFIED: {len(skipped)} of {len(by_daf)} daf were not compared with Sefaria. "
+              "Stamp NOT written. Retry with network access.")
+        sys.exit(1)
+
     if errors:
         print(f"❌  {len(errors)} error(s) found:\n")
         for daf_id, lineno, reason, text in errors:
