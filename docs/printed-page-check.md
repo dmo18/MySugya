@@ -18,6 +18,9 @@ Ten are in Rashi, two in the page-view Gemara. The usual slip is one letter for
 another of the same shape (חרם for חרס, עהורים for טהורים). The words and the
 owner's decision belong in each fix's evidence report, not here.
 
+The first run on all three tractates through GitHub is reported in
+`docs/reports/accuracy-phase1-2026-12-27.md`.
+
 ## Scans
 
 | Copy | Where | Notes |
