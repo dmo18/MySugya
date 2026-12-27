@@ -29,7 +29,7 @@ BASE_URL = "https://www.talmud.dev/api/daf"
 OUT_DIR = Path("assets/tosafot")
 KINDS = {"shastitle7": "big", "five": "dh"}
 # the opening "<" of a span is missing in places upstream (9b), so it is optional
-TOKEN = re.compile(r'<?span class="([^"]+)">|</span>|<div[^>]*>|</div>|\r\n|<[^>]+>')
+TOKEN = re.compile(r'<?span class="([^"]+)">|</span>|<div[^>]*>|</div>|\r?\n|<[^>]+>')
 
 
 def parse_tosafot(html):
@@ -74,7 +74,7 @@ def parse_tosafot(html):
         push_text(html[pos:m.start()])
         pos = m.end()
         tok = m.group(0)
-        if tok == "\r\n":
+        if tok.endswith("\n"):
             end_line()
         elif tok.startswith("<div"):
             end_line()
@@ -131,6 +131,8 @@ def main():
         else:
             d = fetch_api(daf)
             time.sleep(0.2)
+        if not (d.get("mainText") or {}).get("hebrew"):
+            sys.exit(f"ERROR {daf}: the answer is not a printed page; the stored file is kept")
         html = (d.get("tosafot") or {}).get("hebrew") or ""
         rec = {"daf": daf, "source": "talmud.dev", "lines": parse_tosafot(html)}
         out.write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

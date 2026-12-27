@@ -128,9 +128,10 @@ def literal_extractor(module: str):
 
 
 # Kinds that may be listed as known differences. Anything else (a missing
+# segment, since the last one was added to Yoma 48a on 2026-12-27, a missing
 # snapshot, a missing page, a stray or duplicated line, a stale correction) is
 # never an accepted state.
-EXCEPTABLE_KINDS = {"he-mismatch", "en-mismatch", "markup-mismatch", "missing-segment"}
+EXCEPTABLE_KINDS = {"he-mismatch", "en-mismatch", "markup-mismatch"}
 
 
 def full_daf_list(module: str):
