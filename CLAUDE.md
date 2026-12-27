@@ -53,6 +53,7 @@ MySugya/
   fonts/                        Self-hosted Hebrew typefaces (Frank Ruhl Libre, Noto Rashi Hebrew; OFL)
   manifest.js                   Module registry
   daf.html                      Legacy redirect shim
+  about.html                    Credits required by the licenses of the text, fonts and React; linked from every page
   VERSION                       Canonical repository version
   package.json                  npm scripts and dependencies
   package-lock.json             Locked npm dependency graph

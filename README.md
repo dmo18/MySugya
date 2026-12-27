@@ -353,11 +353,11 @@ selection and no rollback path.
 
 ### Talmud Text
 
-- **Hebrew:** Vilna edition, Romm, 1880-1886, via Sefaria
-- **English:** William Davidson Talmud, Koren, via Sefaria
-- **Vilna Layout:** talmud.dev
+- **Hebrew and English:** William Davidson digital edition of the Koren Noé Talmud, with commentary by Rabbi Adin Even-Israel Steinsaltz, copyright Koren Publishers Jerusalem, via Sefaria, [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (non-commercial use only)
+- **Vowels:** Dicta: The Israel Center for Text Analysis
+- **Printed page, Rashi and Tosafot:** Vilna edition, Romm, 1880-1886, via talmud.dev, which names HebrewBooks.org as its source
 
-All `he:` and `en:` fields are copied verbatim from Sefaria's API. No modifications.
+The text is divided into topics and printed lines, and some Hebrew and English lines are corrected. The credits readers see are in `about.html`, linked from every page.
 
 ### Technologies
 
@@ -414,7 +414,7 @@ Copyright (c) dmo18. All rights reserved. The MySugya application code, tooling,
 
 This notice covers only the project's own work. The source texts below keep their own terms.
 
-The Babylonian Talmud, Vilna edition, and Rashi commentary are public domain. The William Davidson English translation is by Koren Publishers and is used via Sefaria's non-commercial educational API for educational use.
+The Babylonian Talmud, Vilna edition, and Rashi commentary are public domain. The William Davidson edition (English translation and vowelized Hebrew) is copyright Koren Publishers Jerusalem and is used under CC BY-NC 4.0, which requires the credits in `about.html` and bars commercial use.
 
 See `SOURCES.md` for complete attribution.
 

@@ -161,7 +161,7 @@ await build({
   define: { '__MYSUGYA_PLATFORM_VERSION__': JSON.stringify(version) },
 });
 
-for (const file of ['styles.css', 'favicon.svg', 'daf.html']) {
+for (const file of ['styles.css', 'favicon.svg', 'daf.html', 'about.html']) {
   await cp(join(root, file), join(dist, file));
 }
 // Self-hosted Hebrew typefaces (Frank Ruhl Libre for the Gemara, Noto Rashi
