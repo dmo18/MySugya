@@ -269,9 +269,15 @@ async function sugyaImages(key, dataText) {
         throw new Error(`build.mjs: malformed checked-sugya list for ${key}`);
       }
     }
+    // English lines with an open serious doubt (owner decision 2026-12-27: label
+    // them, hide nothing). Computed like the checked list, so it is never stale.
+    const d = spawnSync('python3', ['scripts/english_doubts.py', 'list', '--module', key], { cwd: root, encoding: 'utf8' });
+    if (hasRegistry && d.status !== 0) throw new Error(`build.mjs: could not list the English doubts of ${key}:\n${d.stderr}`);
+    const doubts = hasRegistry ? JSON.parse(d.stdout) : [];
     await writeFile(dataPath,
       dataText.replace(/\s*$/, '\n') +
       `TRACTATE_META.checkedSugyot = ${JSON.stringify(checked)};  // computed at build time: CERTIFIED in the registry and on a MEASURED page\n` +
+      `TRACTATE_META.englishDoubts = ${JSON.stringify(doubts)};  // computed at build time by scripts/english_doubts.py\n` +
       `TRACTATE_META.sugyaImages = ${JSON.stringify(await sugyaImages(key, dataText))};  // approved images only, from assets/images/images.json\n`);
   }
 }

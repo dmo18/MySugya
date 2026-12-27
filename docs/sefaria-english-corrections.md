@@ -61,6 +61,12 @@ that two blind outside checks confirm; on 2026-12-17 the owner handed these
 calls to Claude ("I am not the expert on this"). Do not leave confirmed
 errors on the owner's to-do list.
 
+4. **Settle the label.** A flagged line shows "Translation in doubt" in the
+   reader until it is corrected or settled. When the ruling is "not an error",
+   minor or a recognised reading, add the line to
+   `verification/<module>/english_rulings.json`. When the two checkers split,
+   leave it out: the doubt is open and the label stays.
+
 ## How a confirmed error is fixed
 
 1. If the page has a `MEASURED` assurance record, withdraw it first in a

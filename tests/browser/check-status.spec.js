@@ -65,3 +65,14 @@ test.describe('Checked status label', () => {
     await expect(page.locator('[data-field="checkStatus"]')).toHaveCount(cards);
   });
 });
+
+test('a line with an open serious doubt about its English is labelled, and nothing is hidden', async ({ page }) => {
+  const r = spawnSync('python3', ['scripts/english_doubts.py', 'list', '--module', 'yoma'], { encoding: 'utf8' });
+  const doubts = JSON.parse(r.stdout);
+  expect(doubts).toContain('yoma-028b-l19');
+  await page.goto('/index.html?module=yoma&daf=28b');
+  const line = page.locator('[data-gemara-line-id="yoma-028b-l19"]');
+  await expect(line.locator('[data-english-doubt]')).toHaveText(/Translation in doubt/);
+  expect((await line.locator('.line-en').innerText()).length).toBeGreaterThan(60);
+  await expect(page.locator('.line [data-english-doubt]')).toHaveCount(doubts.filter(id => id.startsWith('yoma-028b-')).length);
+});

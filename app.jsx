@@ -999,6 +999,18 @@ function CorrectedMark({ line }) {
   );
 }
 
+// Marks English on which a review found a serious problem that no outside source
+// has settled (TRACTATE_META.englishDoubts, computed by scripts/build.mjs).
+function DoubtMark({ line }) {
+  const list = typeof TRACTATE_META !== "undefined" && TRACTATE_META && TRACTATE_META.englishDoubts;
+  if (!Array.isArray(list) || !list.includes(line.id)) return null;
+  return (
+    <span className="src-flag" data-english-doubt={line.id} title="Our automated checks question this translation and could not settle it. Rely on the Hebrew.">
+      ⚠ Translation in doubt
+    </span>
+  );
+}
+
 function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral, hasRashi, onRashiToggle, rashiActive, note, vilnaPlace }) {
   const tag = LINE_TAGS[line.kind] || LINE_TAGS.aside;
   const heRaw = stripHtml(line.he);
@@ -1047,6 +1059,7 @@ function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral
             ? <span className="line-note">{note}</span>
             : <span dangerouslySetInnerHTML={{__html: boldLiteral !== false ? enHtml(line.en) : enHtml(line.en).replace(/<\/?b>/g, "")}}/>}
           <CorrectedMark line={line}/>
+          <DoubtMark line={line}/>
           {line.flag && (
             <span className="src-flag" title={line.flag}>
               ⚠ Sources differ
@@ -1272,6 +1285,7 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
                   ? <span className="line-note">{note}</span>
                   : <span dangerouslySetInnerHTML={{__html: tweaks.boldLiteral !== false ? enHtml(line.en) : enHtml(line.en).replace(/<\/?b>/g, "")}}/>}
                 <CorrectedMark line={line}/>
+                <DoubtMark line={line}/>
                 {isSel && selRashi.length > 0 && (
                   <div className="vpage-en-rashi" onClick={e => e.stopPropagation()}>
                     <p className="vpage-en-rashi-label">Rashi on this passage</p>
