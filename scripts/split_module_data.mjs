@@ -94,10 +94,15 @@ export function compareSplit(full, index, files) {
   same(index.meta, meta, 'TRACTATE_META');
   same(Object.keys(files).sort(), Object.keys(full.dafContent).sort(), 'the list of daf files');
   same(Object.keys(index.dapim).sort(), Object.keys(full.dafContent).sort(), 'the list of daf in the index');
+  // What the reader takes from the index and the page headers, worked out again from the complete file.
+  const expected = splitData(full);
+  same(index.counts, expected.index.counts, 'the counts in the index');
   const joined = {};
   for (const [id, f] of Object.entries(files)) {
     same(f.content, full.dafContent[id], `daf ${id}`);
     same(f.v, index.dapim[id].v, `the cache key of daf ${id}`);
+    same(index.dapim[id], expected.index.dapim[id], `the index row of daf ${id}`);
+    same([f.daf, f.startKind], [expected.files[id].daf, expected.files[id].startKind], `the header of daf ${id}`);
     Object.assign(joined, f.enCorrections);
   }
   const sorted = o => Object.keys(o).sort().map(k => [k, o[k]]);
