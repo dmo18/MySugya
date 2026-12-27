@@ -43,7 +43,7 @@ def strip_html(s: str) -> str:
 
 def split_lines(raw: str) -> list[str]:
     lines = []
-    for ln in raw.split("\r\n"):
+    for ln in re.split(r"\r?\n", raw):
         # 9b's first Rashi line comes with a tag that lost its opening bracket.
         ln = re.sub(r'^\w+ class="[^"]*">', "", strip_html(ln).strip())
         if ln:
@@ -59,6 +59,8 @@ def fetch_daf(daf_id: str) -> dict:
     if d.get("_source") != "hebrewbooks":
         raise RuntimeError(f"no printed lines: the answer comes from {d.get('_source')!r}")
     gemara_lines = split_lines(d.get("mainText", {}).get("hebrew", ""))
+    if not gemara_lines:
+        raise ValueError(f"no printed Gemara lines in the answer for {daf_id}; the stored file is kept")
     rashi_lines = split_lines(d.get("rashi", {}).get("hebrew", ""))
     return {"daf": daf_id, "lines": gemara_lines, "rashi": rashi_lines}
 
@@ -98,6 +100,8 @@ def main():
             time.sleep(0.5)
 
     print(f"\nDone: {ok} ok, {err} failed")
+    if err:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

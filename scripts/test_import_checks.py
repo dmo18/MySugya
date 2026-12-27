@@ -21,9 +21,6 @@ sys.path.insert(0, str(REPO / "scripts"))
 import fetch_sefaria_snapshot as fss  # noqa: E402
 import sefaria_shape as shape  # noqa: E402
 
-# A docs-tooling pull request may change the import scripts of one tractate, so
-# the tractates get these checks one after another.
-IMPORT_SCRIPTS_CHECKED = ("yoma", "kiddushin")
 failures = 0
 
 
@@ -101,7 +98,7 @@ with mock.patch("time.sleep", lambda *_: None):
                 check(bool(e.code), "a refresh with a bad page stops")
         check((stored / "2a.json").read_text(encoding="utf-8") == "before", "and leaves the stored pages as they were")
 
-    for module in IMPORT_SCRIPTS_CHECKED:
+    for module in fss.TRACTATE:
         lit, dev, tos = (load(module, n) for n in ("fetch_literal_en", "fetch_talmuddev", "fetch_tosafot"))
         with tempfile.TemporaryDirectory() as tmp:
             lit.OUT_DIR, lit.PROGRESS = Path(tmp), Path(tmp) / "progress.json"
@@ -119,7 +116,7 @@ with mock.patch("time.sleep", lambda *_: None):
         check(dev.split_lines("א ב\r\nג ד") == dev.split_lines("א ב\nג ד") == ["א ב", "ג ד"], f"{module}: both line endings split the print")
         check(len(tos.parse_tosafot("א ב\r\nג ד ה")) == len(tos.parse_tosafot("א ב\nג ד ה")) == 2, f"{module}: both line endings split Tosafot")
 
-for module in IMPORT_SCRIPTS_CHECKED:
+for module in fss.TRACTATE:
     live = load(module, "validate_sefaria")
     out = io.StringIO()
     here = os.getcwd()
