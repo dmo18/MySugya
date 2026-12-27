@@ -768,6 +768,7 @@
             ))}
           </div>
           <a className="rd-file" href={mod.dataScript}>Original file</a>
+          <a className="rd-file" href="about.html">Credits</a>
         </div>
         <div className={"rd-body" + (side ? " rd-body--side" : "")}>
           {side}

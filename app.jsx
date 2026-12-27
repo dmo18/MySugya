@@ -2805,6 +2805,12 @@ function App() {
 
       <footer className="app-footer">
         <span>Version {PLATFORM_VERSION}</span>
+        {/* Required by the text's license (CC BY-NC 4.0): keep it on every page that shows the text. */}
+        <span className="footer-credit">
+          Gemara and English: William Davidson Talmud, Koren Publishers, with commentary by Rabbi Adin Even-Israel Steinsaltz,
+          via Sefaria, <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noreferrer">CC BY-NC 4.0</a>, with changes. Vowels by Dicta.
+        </span>
+        <a className="footer-about" href="about.html">Credits</a>
         <span className="footer-dedication" lang="he" translate="no" dir="rtl">לרפואת יעקב בן דינה · לעילוי נשמת אהרן בן יהודה ואהרן בן יוסף</span>
       </footer>
       <MySugyaTweaksPanel tweaks={tweaks} setTweak={setTweak}/>
@@ -3850,6 +3856,7 @@ function LandingPage() {
       <footer className="landing-footer">
         <div className="landing-footer-inner">
           <span className="footer-dedication" lang="he" translate="no" dir="rtl">לרפואת יעקב בן דינה · לעילוי נשמת אהרן בן יהודה ואהרן בן יוסף</span>
+          <a className="footer-about" href="about.html">Credits</a>
           {/* The unmarked way into the raw data view (shared/raw_data_view.jsx).
               It looks like plain text and is skipped by the keyboard on purpose. */}
           <button type="button" className="lf-version" tabIndex={-1}
