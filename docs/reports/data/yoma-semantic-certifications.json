@@ -541413,12 +541413,12 @@
    "sugyaId": "yoma-047b-s04"
   },
   "yoma-048a-s01": {
-   "certifiedAtCommit": "dcd7f2f1b5e1e2d97d0bf4532821694c65f88794",
+   "certifiedAtCommit": "e21acc8f95123aadb660ff21a01176dea882a096",
    "daf": "48a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "e9a9fb98d8ec9fa2416ad811a3e490e8de3c775250f4c297446568af97762767",
+    "auditedSemanticFingerprint": "4cdba40bb1a34088e67c7ef500d0c6c4c166441e337f043daf27702326f85c23",
     "auditedSourceFingerprint": "f1e43889beb3ec54546f0c6f36e45810e95a5926295dd9ff100c4b612df73f3d",
-    "auditorContextId": "ae6bae6fea41c7507",
+    "auditorContextId": "adf2ef61bb0e14d59",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -541517,7 +541517,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 1 to 3 pose a two-sided query ending in teiku, so question fits.",
+      "note": "Lines 1 to 3 put a case and ask what its law is, so question fits.",
       "path": "argumentFlow[yoma-048a-l01].type"
      },
      {
@@ -541537,12 +541537,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 4 to 7 are a second query introduced by the word for asking and left open, so question fits.",
+      "note": "Lines 4 to 6 open with בעי and ask about the overturned vessel, so question fits.",
       "path": "argumentFlow[yoma-048a-l04].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Two parallel abstract queries about how a vessel receives the kometz suit an intermediate label.",
+      "note": "Two parallel either-or questions about what counts as placing in a vessel need the learner to hold two requirements apart, which suits intermediate.",
       "path": "difficulty"
      },
      {
@@ -541617,7 +541617,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Both queries on lines 1 to 7 end in teiku, so open_question fits.",
+      "note": "Both cases end in תיקו, so open_question fits.",
       "path": "learning.takeaway.type"
      },
      {
@@ -541672,7 +541672,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "A vessel with flour stuck to it is a physical thing, so object fits.",
+      "note": "A vessel holding the fistful on its wall is a physical thing, so object fits.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -541682,14 +541682,14 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The two sides of the query are set against each other, so contrast fits.",
+      "note": "It sets a met requirement against an unmet one, so contrast fits.",
       "path": "visualizableElements[1].type"
      }
     ],
     "continuity": {
      "continuesFromPreviousAmud": true,
-     "endVilnaLine": 40,
-     "justification": "Line 1 of 48a opens mid-formula with Rav Pappa; the word of asking and his preceding queries stand at the foot of 47b.",
+     "endVilnaLine": 39,
+     "justification": "47b lines 34 to 39 hold Rav Pappa's questions on taking the fistful and the two handfuls, and 48a line 1 opens with the next one; used only for the background item.",
      "previousAmud": "47b",
      "startVilnaLine": 34
     },
@@ -541718,7 +541718,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא מהו | הוסיף רבי עקיבא (הקומץ) והקטורת",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא | (הקומץ) והקטורת",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
@@ -541747,8 +541747,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        }
       ],
       "verdict": "SUPPORTED"
@@ -541770,9 +541770,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מחוקות ולא גדושות אלא טפופות | נתפזר הקטורת ממלוא חפניו מהו",
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות ולא גדושות אלא טפופות | נתפזר הקטורת ממלוא חפניו מהו",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
        {
         "daf": "48a",
         "endVilnaLine": 10,
@@ -541808,8 +541813,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 7,
-        "startVilnaLine": 7
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
        }
       ],
       "verdict": "SUPPORTED"
@@ -541817,7 +541822,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והא ליכא תיקו | בעינן וליכא תיקו | ולא פסולה תיקו",
+      "note": "Verified Hebrew: והא ליכא תיקו | וליכא תיקו | ולא פסולה תיקו",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
@@ -541860,8 +541865,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
        }
       ],
       "verdict": "SUPPORTED"
@@ -541869,7 +541874,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | הוסיף רבי עקיבא (הקומץ) והקטורת",
+      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | הוסיף רבי עקיבא (הקומץ) והקטורת | בטבול יום",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
@@ -541886,6 +541891,11 @@
         "daf": "48a",
         "endVilnaLine": 28,
         "startVilnaLine": 28
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -541912,8 +541922,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 29,
-        "startVilnaLine": 29
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
        }
       ],
       "verdict": "SUPPORTED"
@@ -541921,9 +541931,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
+      "note": "Verified Hebrew: נמי מחשבה | חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
       "path": "dafLevel.glossary[4].en",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
+       },
        {
         "daf": "48a",
         "endVilnaLine": 24,
@@ -541959,8 +541974,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 26,
-        "startVilnaLine": 26
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
        }
       ],
       "verdict": "SUPPORTED"
@@ -541968,13 +541983,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | בעי מר בר רב אשי אפכיה למנא ודבקיה | והא ליכא תיקו | בעינן וליכא תיקו | שאמרו מחוקות או גדושות | לרב אשי ת\"ש מלא חפניו שאמרו | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט | נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | דת\"ר ולקח מדם הפר מדם הנפש | אלא ש\"מ מאי מדם הפר דם מהפר | וקסבר גורעין ומוסיפין ודורשין | נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ולא פסולה תיקו | פפא חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | לא א\"ל רב שימי בר אשי לרב פפא ת\"ש | והלבונה והגחלים שאם נגע טבול יום | בעי רב פפא",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | רב פפא דבקיה | בעי מר בר רב אשי | לקומץ בארעיתיה דמנא | אפכיה למנא ודבקיה | והא ליכא תיקו | וליכא תיקו | בעי רב פפא מלא חפניו | מחוקות או גדושות | א\"ל רבי אבא | לרב אשי ת\"ש | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט | נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | דת\"ר ולקח מדם הפר | מדם הפר דם | מהפר יקבלנו | וקסבר גורעין ומוסיפין ודורשין | נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ככלי שרת דמי ולא פסולה | ולא פסולה תיקו | חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | מה התם מהניא בה | א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת | והלבונה והגחלים שאם נגע טבול יום | בעי רב פפא",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 1,
         "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        },
        {
         "daf": "48a",
@@ -541990,6 +542020,16 @@
         "daf": "48a",
         "endVilnaLine": 7,
         "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
        },
        {
         "daf": "48a",
@@ -542028,8 +542068,13 @@
        },
        {
         "daf": "48a",
-        "endVilnaLine": 19,
-        "startVilnaLine": 19
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
        },
        {
         "daf": "48a",
@@ -542053,6 +542098,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 24,
         "startVilnaLine": 24
        },
@@ -542063,8 +542113,18 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 27,
         "startVilnaLine": 27
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
        },
        {
         "daf": "48a",
@@ -542090,7 +542150,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | רב פפא",
+      "note": "Verified Hebrew: רב פפא דבקיה | דבקיה לקומץ בדופניה דמנא",
       "path": "argumentFlow[yoma-048a-l01].label",
       "supportingLines": [
        {
@@ -542224,7 +542284,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 1 to 3 pose a two-sided query ending in teiku, so question fits.",
+      "note": "Lines 1 to 3 put a case and ask what its law is, so question fits.",
       "path": "argumentFlow[yoma-048a-l01].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -542240,9 +542300,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בעי מר בר רב אשי אפכיה למנא ודבקיה | לקומץ בארעיתיה דמנא מהו",
+      "note": "Verified Hebrew: בעי מר בר רב אשי | אפכיה למנא ודבקיה | לקומץ בארעיתיה דמנא",
       "path": "argumentFlow[yoma-048a-l04].label",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
        {
         "daf": "48a",
         "endVilnaLine": 4,
@@ -542331,7 +542396,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בעי מר בר רב אשי אפכיה למנא ודבקיה",
+      "note": "Verified Hebrew: בעי מר בר רב אשי",
       "path": "argumentFlow[yoma-048a-l04].speaker",
       "supportingLines": [
        {
@@ -542345,9 +542410,19 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לקומץ בארעיתיה דמנא מהו | בעינן והא איכא או דילמא הנחה כתקנו | בעינן וליכא תיקו",
+      "note": "Verified Hebrew: אפכיה למנא ודבקיה | לקומץ בארעיתיה דמנא | מהו הנחה בתוכו | או דילמא הנחה כתקנו | וליכא תיקו",
       "path": "argumentFlow[yoma-048a-l04].text",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
        {
         "daf": "48a",
         "endVilnaLine": 5,
@@ -542369,7 +542444,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 4 to 7 are a second query introduced by the word for asking and left open, so question fits.",
+      "note": "Lines 4 to 6 open with בעי and ask about the overturned vessel, so question fits.",
       "path": "argumentFlow[yoma-048a-l04].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -542377,7 +542452,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Two parallel abstract queries about how a vessel receives the kometz suit an intermediate label.",
+      "note": "Two parallel either-or questions about what counts as placing in a vessel need the learner to hold two requirements apart, which suits intermediate.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -542404,7 +542479,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא מהו",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא",
       "path": "display.title",
       "supportingLines": [
        {
@@ -542423,9 +542498,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | תוך כלי בעינן והא איכא | הנחה בתוכו כתקנו בעינן והא ליכא | וקומץ מתוך כלי זה ומקדשו לתוך כלי אחר | ואם לא נתנו בשוליו ונתנו בדופניו ודבקו | בעי מר בר רב אשי אפכיה למנא ודבקיה | בעינן והא איכא או דילמא הנחה כתקנו | בעינן וליכא תיקו | והא ליכא תיקו",
+      "note": "Verified Hebrew: רב פפא דבקיה | דבקיה לקומץ בדופניה דמנא | תוך כלי בעינן והא איכא | הנחה בתוכו כתקנו בעינן והא ליכא | שהקומץ טעון מתן כלי | וקומץ מתוך כלי זה ומקדשו לתוך כלי אחר | ואם לא נתנו בשוליו ונתנו בדופניו ודבקו | בעי מר בר רב אשי | אפכיה למנא ודבקיה | לקומץ בארעיתיה דמנא | מהו הנחה בתוכו | או דילמא הנחה כתקנו | והא ליכא תיקו | וליכא תיקו",
       "path": "display.whats",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
        {
         "daf": "48a",
         "endVilnaLine": 1,
@@ -542448,6 +542528,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 7,
         "startVilnaLine": 1
        },
@@ -542458,18 +542543,33 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 6,
         "startVilnaLine": 6
        },
        {
         "daf": "48a",
-        "endVilnaLine": 7,
-        "startVilnaLine": 7
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
        },
        {
         "daf": "48a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
        }
       ],
       "verdict": "SUPPORTED"
@@ -542477,7 +542577,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הנחה בתוכו כתקנו בעינן והא ליכא | בעינן והא איכא או דילמא הנחה כתקנו",
+      "note": "Verified Hebrew: הנחה בתוכו כתקנו בעינן והא ליכא | או דילמא הנחה כתקנו | דבקיה לקומץ בדופניה דמנא | אפכיה למנא ודבקיה",
       "path": "glossary[0].en",
       "supportingLines": [
        {
@@ -542485,6 +542585,30 @@
         "endVilnaLine": 3,
         "startVilnaLine": 3
        },
+       {
+        "daf": "48a",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: הנחה כתקנו",
+      "path": "glossary[0].he",
+      "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 6,
@@ -542497,20 +542621,6 @@
       "boundarySafe": true,
       "crossReference": false,
       "note": "Verified Hebrew: כתקנו בעינן",
-      "path": "glossary[0].he",
-      "supportingLines": [
-       {
-        "daf": "48a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: בתוכו כתקנו",
       "path": "glossary[0].translit",
       "supportingLines": [
        {
@@ -542548,9 +542658,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תוך כלי בעינן והא איכא | הנחה בתוכו כתקנו בעינן והא ליכא | בעי מר בר רב אשי אפכיה למנא ודבקיה | בעינן וליכא תיקו",
+      "note": "Verified Hebrew: רב פפא דבקיה | תוך כלי בעינן והא איכא | הנחה בתוכו כתקנו בעינן והא ליכא | בעי מר בר רב אשי | אפכיה למנא ודבקיה | וליכא תיקו",
       "path": "learning.coreMove",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
        {
         "daf": "48a",
         "endVilnaLine": 2,
@@ -542568,6 +542683,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 7,
         "startVilnaLine": 7
        }
@@ -542577,7 +542697,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תוך כלי בעינן והא איכא | הנחה בתוכו כתקנו בעינן והא ליכא | בעינן והא איכא או דילמא הנחה כתקנו",
+      "note": "Verified Hebrew: תוך כלי בעינן והא איכא | הנחה בתוכו כתקנו בעינן והא ליכא | מהו הנחה בתוכו | או דילמא הנחה כתקנו",
       "path": "learning.coreTension",
       "supportingLines": [
        {
@@ -542592,6 +542712,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 6,
         "startVilnaLine": 6
        }
@@ -542601,7 +542726,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא מהו | הנחה בתוכו כתקנו בעינן והא ליכא",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | אפכיה למנא ודבקיה | הנחה בתוכו כתקנו בעינן והא ליכא",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
@@ -542611,8 +542736,8 @@
        },
        {
         "daf": "48a",
-        "endVilnaLine": 5,
-        "startVilnaLine": 5
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
        },
        {
         "daf": "48a",
@@ -542644,9 +542769,77 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | בעי מר בר רב אשי אפכיה למנא ודבקיה | והא ליכא תיקו | בעינן וליכא תיקו",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא | מהו הנחה בתוכו | או דילמא הנחה כתקנו | והא ליכא תיקו | וליכא תיקו",
       "path": "learning.memoryAnchor",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: והא ליכא תיקו | וליכא תיקו",
+      "path": "learning.resolution",
+      "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: תוך כלי בעינן והא איכא | הנחה בתוכו כתקנו בעינן והא ליכא | דבקיה לקומץ בדופניה דמנא | אפכיה למנא ודבקיה | והא ליכא תיקו | וליכא תיקו",
+      "path": "learning.takeaway.text",
+      "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
+       },
        {
         "daf": "48a",
         "endVilnaLine": 1,
@@ -542673,50 +542866,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והא ליכא תיקו | בעינן וליכא תיקו",
-      "path": "learning.resolution",
-      "supportingLines": [
-       {
-        "daf": "48a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
-       },
-       {
-        "daf": "48a",
-        "endVilnaLine": 7,
-        "startVilnaLine": 7
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: תוך כלי בעינן והא איכא | הנחה בתוכו כתקנו בעינן והא ליכא | בעינן וליכא תיקו",
-      "path": "learning.takeaway.text",
-      "supportingLines": [
-       {
-        "daf": "48a",
-        "endVilnaLine": 2,
-        "startVilnaLine": 2
-       },
-       {
-        "daf": "48a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
-       },
-       {
-        "daf": "48a",
-        "endVilnaLine": 7,
-        "startVilnaLine": 7
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Both queries on lines 1 to 7 end in teiku, so open_question fits.",
+      "note": "Both cases end in תיקו, so open_question fits.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -542751,13 +542901,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תוך כלי בעינן והא איכא",
+      "note": "Verified Hebrew: תוך כלי בעינן והא איכא | דבקיה לקומץ בדופניה דמנא",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 2,
         "startVilnaLine": 2
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        }
       ],
       "verdict": "SUPPORTED"
@@ -542773,9 +542928,24 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בעינן וליכא תיקו",
+      "note": "Verified Hebrew: מהו הנחה בתוכו | בעינן והא איכא | או דילמא הנחה כתקנו | וליכא תיקו",
       "path": "misconceptions[1].correction",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
+       },
        {
         "daf": "48a",
         "endVilnaLine": 7,
@@ -542787,13 +542957,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בעינן וליכא תיקו",
+      "note": "Verified Hebrew: לקומץ בארעיתיה דמנא | מהו הנחה בתוכו",
       "path": "misconceptions[1].misconception",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 7,
-        "startVilnaLine": 7
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        }
       ],
       "verdict": "SUPPORTED"
@@ -542802,7 +542977,7 @@
       "backgroundOnly": true,
       "boundarySafe": true,
       "crossReference": true,
-      "note": "Verified Hebrew: רב פפא קמץ בראשי אצבעותיו מהו | בעי רב פפא חפן בראשי אצבעותיו מהו | תיקו בעי",
+      "note": "Verified Hebrew: רב פפא קמץ בראשי אצבעותיו מהו | בעי רב פפא חפן בראשי אצבעותיו מהו | תיקו בעי | רב פפא דבקיה",
       "path": "prerequisiteKnowledge[0]",
       "supportRole": "background",
       "supportingLines": [
@@ -542851,9 +543026,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא",
+      "note": "Verified Hebrew: רב פפא דבקיה | דבקיה לקומץ בדופניה דמנא",
       "path": "quizSeeds[0].question",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
        {
         "daf": "48a",
         "endVilnaLine": 1,
@@ -542913,9 +543093,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לקומץ בארעיתיה דמנא מהו | בעינן וליכא תיקו",
+      "note": "Verified Hebrew: אפכיה למנא ודבקיה | לקומץ בארעיתיה דמנא | וליכא תיקו",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
        {
         "daf": "48a",
         "endVilnaLine": 5,
@@ -542932,9 +543117,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בעי מר בר רב אשי אפכיה למנא ודבקיה",
+      "note": "Verified Hebrew: בעי מר בר רב אשי | אפכיה למנא ודבקיה",
       "path": "quizSeeds[1].question",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
        {
         "daf": "48a",
         "endVilnaLine": 4,
@@ -543061,7 +543251,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "A vessel with flour stuck to it is a physical thing, so object fits.",
+      "note": "A vessel holding the fistful on its wall is a physical thing, so object fits.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -543088,135 +543278,135 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The two sides of the query are set against each other, so contrast fits.",
+      "note": "It sets a met requirement against an unmet one, so contrast fits.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-48a-l1",
+    "reviewId": "mc1-48a-l3",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared every field with lines 1 to 7; no leftover wrong wording found."
+       "note": "Checked the stuck kometz topic against lines 1-7; no wrong fact carried over."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked the named askers and sources against lines 1 to 7."
+       "note": "Checked the speakers in the stuck kometz topic against the names on lines 1-7: Rav Pappa and Mar bar Rav Ashi."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared speakers across steps, quiz and prose for lines 1 to 7; they agree."
+       "note": "Compared speaker fields, labels, whats and quiz text in the stuck kometz topic; they agree on Rav Pappa and Mar bar Rav Ashi."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Read takeaway, memory anchor and quiz against the resolution for lines 1 to 7."
+       "note": "Read takeaway, memory anchor and aha in the stuck kometz topic; each matches the ending: both cases end in teiku."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "Checked teiku or open endings against resolution and bottom line for lines 1 to 7."
+       "note": "Compared resolution and finalRuling in the stuck kometz topic with the ending: both cases end in teiku."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Compared fields with 48b opening lines; nothing from there is stated."
+       "note": "Looked for anything from 48b (coals raking, carrying in the left hand) in the stuck kometz topic; none present."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Matched each field to Gemara or Rashi words for lines 1 to 7."
+       "note": "Matched each sentence of the stuck kometz topic to lines 1-7 or the Rashi shown on them."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Read each quiz question and answer against lines 1 to 7."
+       "note": "Read every quiz question and answer in the stuck kometz topic against lines 1-7."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "Checked the finalRuling field, filled or empty, against lines 1 to 7."
+       "note": "Checked finalRuling: empty, as both questions are open."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Read title, what's-here text and daf summary against lines 1 to 7."
+       "note": "Read display.whats and the page summary sentences on the stuck kometz topic against lines 1-7."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Read all learning fields against lines 1 to 7; strawman wording noted only as S3 entries where present."
+       "note": "Read all learning fields of the stuck kometz topic against lines 1-7."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Read misconceptions and corrections against lines 1 to 7."
+       "note": "Read the misconception and correction pairs of the stuck kometz topic against lines 1-7."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "Checked any related-topic reason against the named topic."
+       "note": "No related topics are listed for this topic; the 47b background item was compared with lines 33-39 there."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Checked each visual item against lines 1 to 7."
+       "note": "Read the visualizable element prose of the stuck kometz topic against lines 1-7 and the Rashi there."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Checked step and quiz line links; some omit a shared last line, allowed under P2."
+       "note": "Followed step and quiz links of the stuck kometz topic; each lands on the named segment within lines 1-7."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All step and quiz links fall within lines 1 to 7."
+       "note": "Checked every step and quiz line number of the stuck kometz topic falls within 1-7."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-48a-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-48a-d1 (opus) and mc1-48a-d2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
+     "reviewId": "mc1-48a-c2",
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-48a-c2 (sonnet) and mc1-48a-c1 (opus) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
-    "reviewId": "mc1-48a-d1",
-    "reviewedSemanticFingerprint": "ca96a4a2a555624b15fd5199b61dbf6294d1d3146f8cabc591280d22136ee80f",
-    "reviewedSourceFingerprint": "b2506db858cbd9801ab13877a22ab29e47ff669e07e3d674229f940630e31a5d",
-    "reviewerContextId": "a730c956c4e9f9dd0",
+    "reviewId": "mc1-48a-c2",
+    "reviewedSemanticFingerprint": "e9a9fb98d8ec9fa2416ad811a3e490e8de3c775250f4c297446568af97762767",
+    "reviewedSourceFingerprint": "f1e43889beb3ec54546f0c6f36e45810e95a5926295dd9ff100c4b612df73f3d",
+    "reviewerContextId": "a46faf8e7704cfd9d",
     "sourceFirst": true,
     "verdict": "REPAIR_REQUIRED"
    },
-   "repairRef": "d4e77ade41d205f6ef6ba4efcaa5ac11c0c54a7b",
+   "repairRef": "e11c44cf08aeaf3d143fc2d0de1f6cca670586b0",
    "secondPass": {
     "evidence": {
-     "reviewId": "mc1-48a-c1",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-48a-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-48a-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "reviewId": "mc1-48a-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-48a-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-48a-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
     },
-    "reviewId": "mc1-48a-c1",
-    "reviewedSemanticFingerprint": "e9a9fb98d8ec9fa2416ad811a3e490e8de3c775250f4c297446568af97762767",
+    "reviewId": "mc1-48a-c5",
+    "reviewedSemanticFingerprint": "4cdba40bb1a34088e67c7ef500d0c6c4c166441e337f043daf27702326f85c23",
     "reviewedSourceFingerprint": "f1e43889beb3ec54546f0c6f36e45810e95a5926295dd9ff100c4b612df73f3d",
-    "reviewerContextId": "a4165fde457967e57",
+    "reviewerContextId": "a915d2199ceecdcba",
     "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "e9a9fb98d8ec9fa2416ad811a3e490e8de3c775250f4c297446568af97762767",
+   "semanticFingerprint": "4cdba40bb1a34088e67c7ef500d0c6c4c166441e337f043daf27702326f85c23",
    "sourceFingerprint": "f1e43889beb3ec54546f0c6f36e45810e95a5926295dd9ff100c4b612df73f3d",
    "state": "CERTIFIED",
    "sugyaId": "yoma-048a-s01"
   },
   "yoma-048a-s02": {
-   "certifiedAtCommit": "dcd7f2f1b5e1e2d97d0bf4532821694c65f88794",
+   "certifiedAtCommit": "e21acc8f95123aadb660ff21a01176dea882a096",
    "daf": "48a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "ed209c650b4defb11584c789729a866ffa9524e315b62240d82de22e7abdf6b6",
+    "auditedSemanticFingerprint": "8cb9ae19689903431fda6875364a0aea9a2e746d2441082fc5608cbbbaae5027",
     "auditedSourceFingerprint": "991534915f1af42ec7dfa5ef8f2e9264199a40824fc453fb09669cf7173d111c",
-    "auditorContextId": "ae6bae6fea41c7507",
+    "auditorContextId": "adf2ef61bb0e14d59",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -543315,7 +543505,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 7 and 8 ask which of two measures is meant, so question fits.",
+      "note": "Line 7 opens with בעי רב פפא and offers two options, which is a question.",
       "path": "argumentFlow[yoma-048a-l07].type"
      },
      {
@@ -543335,12 +543525,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The cited teaching on lines 9 and 10 settles the query, so answer fits.",
+      "note": "Lines 8 to 10 cite a teaching that settles the two options, so answer fits.",
       "path": "argumentFlow[yoma-048a-l07b].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "A short query answered directly by a cited teaching suits an intro label.",
+      "note": "A single either-or question answered directly by one cited teaching is introductory.",
       "path": "difficulty"
      },
      {
@@ -543450,7 +543640,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The lines define what a measure means rather than ruling on a case, so conceptual fits.",
+      "note": "The takeaway fixes what the measure of full handfuls is, a point of concept, so conceptual fits.",
       "path": "learning.takeaway.type"
      },
      {
@@ -543495,7 +543685,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Three measures are compared side by side, so contrast fits.",
+      "note": "It compares level, heaped and tefufot measures, so contrast fits.",
       "path": "visualizableElements[0].type"
      }
     ],
@@ -543524,7 +543714,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא מהו | הוסיף רבי עקיבא (הקומץ) והקטורת",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא | (הקומץ) והקטורת",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
@@ -543553,8 +543743,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        }
       ],
       "verdict": "SUPPORTED"
@@ -543576,9 +543766,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מחוקות ולא גדושות אלא טפופות | נתפזר הקטורת ממלוא חפניו מהו",
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות ולא גדושות אלא טפופות | נתפזר הקטורת ממלוא חפניו מהו",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
        {
         "daf": "48a",
         "endVilnaLine": 10,
@@ -543614,8 +543809,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 7,
-        "startVilnaLine": 7
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
        }
       ],
       "verdict": "SUPPORTED"
@@ -543623,7 +543818,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והא ליכא תיקו | בעינן וליכא תיקו | ולא פסולה תיקו",
+      "note": "Verified Hebrew: והא ליכא תיקו | וליכא תיקו | ולא פסולה תיקו",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
@@ -543666,8 +543861,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
        }
       ],
       "verdict": "SUPPORTED"
@@ -543675,7 +543870,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | הוסיף רבי עקיבא (הקומץ) והקטורת",
+      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | הוסיף רבי עקיבא (הקומץ) והקטורת | בטבול יום",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
@@ -543692,6 +543887,11 @@
         "daf": "48a",
         "endVilnaLine": 28,
         "startVilnaLine": 28
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -543718,8 +543918,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 29,
-        "startVilnaLine": 29
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
        }
       ],
       "verdict": "SUPPORTED"
@@ -543727,9 +543927,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
+      "note": "Verified Hebrew: נמי מחשבה | חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
       "path": "dafLevel.glossary[4].en",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
+       },
        {
         "daf": "48a",
         "endVilnaLine": 24,
@@ -543765,8 +543970,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 26,
-        "startVilnaLine": 26
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
        }
       ],
       "verdict": "SUPPORTED"
@@ -543774,13 +543979,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | בעי מר בר רב אשי אפכיה למנא ודבקיה | והא ליכא תיקו | בעינן וליכא תיקו | שאמרו מחוקות או גדושות | לרב אשי ת\"ש מלא חפניו שאמרו | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט | נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | דת\"ר ולקח מדם הפר מדם הנפש | אלא ש\"מ מאי מדם הפר דם מהפר | וקסבר גורעין ומוסיפין ודורשין | נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ולא פסולה תיקו | פפא חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | לא א\"ל רב שימי בר אשי לרב פפא ת\"ש | והלבונה והגחלים שאם נגע טבול יום | בעי רב פפא",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | רב פפא דבקיה | בעי מר בר רב אשי | לקומץ בארעיתיה דמנא | אפכיה למנא ודבקיה | והא ליכא תיקו | וליכא תיקו | בעי רב פפא מלא חפניו | מחוקות או גדושות | א\"ל רבי אבא | לרב אשי ת\"ש | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט | נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | דת\"ר ולקח מדם הפר | מדם הפר דם | מהפר יקבלנו | וקסבר גורעין ומוסיפין ודורשין | נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ככלי שרת דמי ולא פסולה | ולא פסולה תיקו | חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | מה התם מהניא בה | א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת | והלבונה והגחלים שאם נגע טבול יום | בעי רב פפא",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 1,
         "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        },
        {
         "daf": "48a",
@@ -543796,6 +544016,16 @@
         "daf": "48a",
         "endVilnaLine": 7,
         "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
        },
        {
         "daf": "48a",
@@ -543834,8 +544064,13 @@
        },
        {
         "daf": "48a",
-        "endVilnaLine": 19,
-        "startVilnaLine": 19
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
        },
        {
         "daf": "48a",
@@ -543859,6 +544094,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 24,
         "startVilnaLine": 24
        },
@@ -543869,8 +544109,18 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 27,
         "startVilnaLine": 27
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
        },
        {
         "daf": "48a",
@@ -543896,7 +544146,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | שאמרו מחוקות או גדושות",
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות או גדושות",
       "path": "argumentFlow[yoma-048a-l07].label",
       "supportingLines": [
        {
@@ -543977,7 +544227,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | שאמרו מחוקות או גדושות",
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות או גדושות",
       "path": "argumentFlow[yoma-048a-l07].text",
       "supportingLines": [
        {
@@ -543996,7 +544246,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 7 and 8 ask which of two measures is meant, so question fits.",
+      "note": "Line 7 opens with בעי רב פפא and offers two options, which is a question.",
       "path": "argumentFlow[yoma-048a-l07].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -544012,7 +544262,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רבי אבא | מחוקות ולא גדושות אלא טפופות",
+      "note": "Verified Hebrew: א\"ל רבי אבא | מחוקות ולא גדושות אלא טפופות",
       "path": "argumentFlow[yoma-048a-l07b].label",
       "supportingLines": [
        {
@@ -544079,7 +544329,31 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רבי אבא | לרב אשי ת\"ש מלא חפניו שאמרו",
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[yoma-048a-l07b].sourceRefs[2].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[yoma-048a-l07b].sourceRefs[2].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "argumentFlow[yoma-048a-l07b].sourceRefs[2].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: א\"ל רבי אבא | לרב אשי ת\"ש",
       "path": "argumentFlow[yoma-048a-l07b].speaker",
       "supportingLines": [
        {
@@ -544098,7 +544372,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לרב אשי ת\"ש מלא חפניו שאמרו | מחוקות ולא גדושות אלא טפופות | טפופות. לשון דבר | צף בגובה מעט",
+      "note": "Verified Hebrew: לרב אשי ת\"ש | מחוקות ולא גדושות אלא טפופות | טפופות. לשון דבר | צף בגובה מעט",
       "path": "argumentFlow[yoma-048a-l07b].text",
       "supportingLines": [
        {
@@ -544127,7 +544401,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The cited teaching on lines 9 and 10 settles the query, so answer fits.",
+      "note": "Lines 8 to 10 cite a teaching that settles the two options, so answer fits.",
       "path": "argumentFlow[yoma-048a-l07b].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -544135,7 +544409,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "A short query answered directly by a cited teaching suits an intro label.",
+      "note": "A single either-or question answered directly by one cited teaching is introductory.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -544143,9 +544417,38 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאמרו מחוקות או גדושות | מחוקות ולא גדושות אלא טפופות",
+      "note": "Verified Hebrew: מחוקות או גדושות | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט",
       "path": "display.hint",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 10,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות או גדושות | מחוקות ולא גדושות אלא טפופות",
+      "path": "display.title",
+      "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
        {
         "daf": "48a",
         "endVilnaLine": 8,
@@ -544162,8 +544465,8 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות ולא גדושות אלא טפופות",
-      "path": "display.title",
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות או גדושות | א\"ל רבי אבא | לרב אשי ת\"ש | מחוקות ולא גדושות אלא טפופות | טפופות. לשון דבר | צף בגובה מעט",
+      "path": "display.whats",
       "supportingLines": [
        {
         "daf": "48a",
@@ -544172,18 +544475,9 @@
        },
        {
         "daf": "48a",
-        "endVilnaLine": 10,
-        "startVilnaLine": 10
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: שאמרו מחוקות או גדושות | לרב אשי ת\"ש מלא חפניו שאמרו | מחוקות ולא גדושות אלא טפופות | טפופות. לשון דבר | צף בגובה מעט",
-      "path": "display.whats",
-      "supportingLines": [
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
        {
         "daf": "48a",
         "endVilnaLine": 8,
@@ -544215,8 +544509,32 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רבי אבא | מחוקות ולא גדושות אלא טפופות",
+      "note": "Verified Hebrew: מלא חפניו שאמרו לא | מחוקות ולא גדושות אלא טפופות | א\"ל רבי אבא",
       "path": "finalRuling",
+      "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מחוקות או גדושות | מחוקות ולא גדושות אלא טפופות",
+      "path": "glossary[0].en",
       "supportingLines": [
        {
         "daf": "48a",
@@ -544227,20 +544545,6 @@
         "daf": "48a",
         "endVilnaLine": 10,
         "startVilnaLine": 10
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: שאמרו מחוקות או גדושות",
-      "path": "glossary[0].en",
-      "supportingLines": [
-       {
-        "daf": "48a",
-        "endVilnaLine": 8,
-        "startVilnaLine": 8
        }
       ],
       "verdict": "SUPPORTED"
@@ -544267,8 +544571,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 8,
-        "startVilnaLine": 8
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        }
       ],
       "verdict": "SUPPORTED"
@@ -544276,7 +544580,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאמרו מחוקות או גדושות",
+      "note": "Verified Hebrew: מחוקות או גדושות",
       "path": "glossary[1].en",
       "supportingLines": [
        {
@@ -544309,8 +544613,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 8,
-        "startVilnaLine": 8
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        }
       ],
       "verdict": "SUPPORTED"
@@ -544318,13 +544622,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מחוקות ולא גדושות אלא טפופות | צף בגובה מעט",
+      "note": "Verified Hebrew: מחוקות ולא גדושות אלא טפופות | טפופות. לשון דבר | צף בגובה מעט",
       "path": "glossary[2].en",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 10,
         "startVilnaLine": 10
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
        },
        {
         "daf": "48a",
@@ -544356,8 +544665,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 10,
-        "startVilnaLine": 10
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
        }
       ],
       "verdict": "SUPPORTED"
@@ -544365,7 +544674,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאמרו מחוקות או גדושות | מחוקות ולא גדושות אלא טפופות",
+      "note": "Verified Hebrew: מחוקות או גדושות | מחוקות ולא גדושות אלא טפופות",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
@@ -544384,9 +544693,19 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאמרו מחוקות או גדושות | לרב אשי ת\"ש מלא חפניו שאמרו | מחוקות ולא גדושות אלא טפופות",
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות או גדושות | א\"ל רבי אבא | לרב אשי ת\"ש | מחוקות ולא גדושות אלא טפופות",
       "path": "learning.coreMove",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
        {
         "daf": "48a",
         "endVilnaLine": 8,
@@ -544408,9 +544727,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאמרו מחוקות או גדושות",
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות או גדושות",
       "path": "learning.coreTension",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
        {
         "daf": "48a",
         "endVilnaLine": 8,
@@ -544436,9 +544760,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מחוקות ולא גדושות אלא טפופות",
+      "note": "Verified Hebrew: מחוקות או גדושות | מחוקות ולא גדושות אלא טפופות",
       "path": "learning.learningBlocker",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
        {
         "daf": "48a",
         "endVilnaLine": 10,
@@ -544469,7 +544798,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לרב אשי ת\"ש מלא חפניו שאמרו | מחוקות ולא גדושות אלא טפופות",
+      "note": "Verified Hebrew: לרב אשי ת\"ש | מחוקות ולא גדושות אלא טפופות",
       "path": "learning.resolution",
       "supportingLines": [
        {
@@ -544488,7 +544817,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רבי אבא | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט",
+      "note": "Verified Hebrew: א\"ל רבי אבא | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט",
       "path": "learning.takeaway.text",
       "supportingLines": [
        {
@@ -544512,7 +544841,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The lines define what a measure means rather than ruling on a case, so conceptual fits.",
+      "note": "The takeaway fixes what the measure of full handfuls is, a point of concept, so conceptual fits.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -544547,9 +544876,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מחוקות ולא גדושות אלא טפופות",
+      "note": "Verified Hebrew: מחוקות או גדושות | מחוקות ולא גדושות אלא טפופות",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
        {
         "daf": "48a",
         "endVilnaLine": 10,
@@ -544580,13 +544914,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לרב אשי ת\"ש מלא חפניו שאמרו",
+      "note": "Verified Hebrew: א\"ל רבי אבא | בעי רב פפא מלא חפניו",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 9,
-        "startVilnaLine": 9
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
        }
       ],
       "verdict": "SUPPORTED"
@@ -544642,13 +544981,42 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | לרב אשי ת\"ש מלא חפניו שאמרו",
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[2].lineId",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[2].sourceType",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Identifier or coordinate; checked mechanically by the source-reference and schema gates.",
+      "path": "quizSeeds[0].sourceRefs[2].vilnaLine",
+      "supportingLines": [],
+      "verdict": "NONFACTUAL"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | א\"ל רבי אבא | לרב אשי ת\"ש",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 7,
         "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
        },
        {
         "daf": "48a",
@@ -544661,9 +545029,19 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאמרו מחוקות או גדושות",
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות או גדושות | א\"ל רבי אבא",
       "path": "quizSeeds[1].question",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
        {
         "daf": "48a",
         "endVilnaLine": 8,
@@ -544801,7 +545179,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאמרו מחוקות או גדושות | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט",
+      "note": "Verified Hebrew: מחוקות או גדושות | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
@@ -544825,135 +545203,135 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Three measures are compared side by side, so contrast fits.",
+      "note": "It compares level, heaped and tefufot measures, so contrast fits.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-48a-l1",
+    "reviewId": "mc1-48a-l3",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared every field with lines 7 to 10; no leftover wrong wording found."
+       "note": "Checked the full handfuls topic against lines 7-10; no wrong fact carried over."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked the named askers and sources against lines 7 to 10."
+       "note": "Checked the speakers in the full handfuls topic against the names on lines 7-10: Rav Pappa asking, Rabbi Abba citing to Rav Ashi."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared speakers across steps, quiz and prose for lines 7 to 10; they agree."
+       "note": "Compared speaker fields, labels, whats and quiz text in the full handfuls topic; they agree on Rav Pappa asking, Rabbi Abba citing to Rav Ashi."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Read takeaway, memory anchor and quiz against the resolution for lines 7 to 10."
+       "note": "Read takeaway, memory anchor and aha in the full handfuls topic; each matches the ending: the cited teaching says neither level nor heaped."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "Checked teiku or open endings against resolution and bottom line for lines 7 to 10."
+       "note": "Compared resolution and finalRuling in the full handfuls topic with the ending: the cited teaching says neither level nor heaped."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Compared fields with 48b opening lines; nothing from there is stated."
+       "note": "Looked for anything from 48b (coals raking, carrying in the left hand) in the full handfuls topic; none present."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Matched each field to Gemara or Rashi words for lines 7 to 10."
+       "note": "Matched each sentence of the full handfuls topic to lines 7-10 or the Rashi shown on them."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Read each quiz question and answer against lines 7 to 10."
+       "note": "Read every quiz question and answer in the full handfuls topic against lines 7-10."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "Checked the finalRuling field, filled or empty, against lines 7 to 10."
+       "note": "Checked finalRuling: states only the cited teaching of line 9-10."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Read title, what's-here text and daf summary against lines 7 to 10."
+       "note": "Read display.whats and the page summary sentences on the full handfuls topic against lines 7-10."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Read all learning fields against lines 7 to 10; strawman wording noted only as S3 entries where present."
+       "note": "Read all learning fields of the full handfuls topic against lines 7-10."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Read misconceptions and corrections against lines 7 to 10."
+       "note": "Read the misconception and correction pairs of the full handfuls topic against lines 7-10."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "Checked any related-topic reason against the named topic."
+       "note": "The related reason about scattered incense matches line 21."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Checked each visual item against lines 7 to 10."
+       "note": "Read the visualizable element prose of the full handfuls topic against lines 7-10 and the Rashi there."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Checked step and quiz line links; some omit a shared last line, allowed under P2."
+       "note": "Followed step and quiz links of the full handfuls topic; each lands on the named segment within lines 7-10."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All step and quiz links fall within lines 7 to 10."
+       "note": "Checked every step and quiz line number of the full handfuls topic falls within 7-10."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-48a-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-48a-d1 (opus) and mc1-48a-d2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
+     "reviewId": "mc1-48a-c2",
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-48a-c2 (sonnet) and mc1-48a-c1 (opus) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
-    "reviewId": "mc1-48a-d1",
-    "reviewedSemanticFingerprint": "d13119aa9c912e5b1a0e758a5b55b1ea5cbdf76ad2ce763e8ebff31a01c67ca1",
-    "reviewedSourceFingerprint": "e1ca6295a9b28acf16b22f17ff63e8b93ee3bce4de72bb771b546ef46634398f",
-    "reviewerContextId": "a730c956c4e9f9dd0",
+    "reviewId": "mc1-48a-c2",
+    "reviewedSemanticFingerprint": "ed209c650b4defb11584c789729a866ffa9524e315b62240d82de22e7abdf6b6",
+    "reviewedSourceFingerprint": "991534915f1af42ec7dfa5ef8f2e9264199a40824fc453fb09669cf7173d111c",
+    "reviewerContextId": "a46faf8e7704cfd9d",
     "sourceFirst": true,
     "verdict": "REPAIR_REQUIRED"
    },
-   "repairRef": "d4e77ade41d205f6ef6ba4efcaa5ac11c0c54a7b",
+   "repairRef": "e11c44cf08aeaf3d143fc2d0de1f6cca670586b0",
    "secondPass": {
     "evidence": {
-     "reviewId": "mc1-48a-c1",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-48a-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-48a-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "reviewId": "mc1-48a-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-48a-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-48a-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
     },
-    "reviewId": "mc1-48a-c1",
-    "reviewedSemanticFingerprint": "ed209c650b4defb11584c789729a866ffa9524e315b62240d82de22e7abdf6b6",
+    "reviewId": "mc1-48a-c5",
+    "reviewedSemanticFingerprint": "8cb9ae19689903431fda6875364a0aea9a2e746d2441082fc5608cbbbaae5027",
     "reviewedSourceFingerprint": "991534915f1af42ec7dfa5ef8f2e9264199a40824fc453fb09669cf7173d111c",
-    "reviewerContextId": "a4165fde457967e57",
+    "reviewerContextId": "a915d2199ceecdcba",
     "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "ed209c650b4defb11584c789729a866ffa9524e315b62240d82de22e7abdf6b6",
+   "semanticFingerprint": "8cb9ae19689903431fda6875364a0aea9a2e746d2441082fc5608cbbbaae5027",
    "sourceFingerprint": "991534915f1af42ec7dfa5ef8f2e9264199a40824fc453fb09669cf7173d111c",
    "state": "CERTIFIED",
    "sugyaId": "yoma-048a-s02"
   },
   "yoma-048a-s03": {
-   "certifiedAtCommit": "dcd7f2f1b5e1e2d97d0bf4532821694c65f88794",
+   "certifiedAtCommit": "e21acc8f95123aadb660ff21a01176dea882a096",
    "daf": "48a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "d157bccb8b79ae2e6e45f89cf9aa2d06076e6fe6ab197c8a4e6ee2252a01e212",
+    "auditedSemanticFingerprint": "799aecfaa960332f022f0b9381c0cdf08acd8d43a56e454fab5b516330989512",
     "auditedSourceFingerprint": "6c1b37fbf250af44f0d8ecef61c87eca39cd7e4fd5fabc9edbf37735cea060f5",
-    "auditorContextId": "ae6bae6fea41c7507",
+    "auditorContextId": "adf2ef61bb0e14d59",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -545047,12 +545425,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Claims rest only on the lines quoted in this entry; nothing from the next amud is stated.",
+      "note": "Remark only: the step's sourceRefs give line 11 while the second rule stands on line 12; the named segment is right.",
       "path": "argumentFlow[yoma-048a-l10].text"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The words on lines 10 to 12 quote a Mishnah from elsewhere, so citation fits.",
+      "note": "The words תנן התם open a quotation from elsewhere, so citation fits.",
       "path": "argumentFlow[yoma-048a-l10].type"
      },
      {
@@ -545072,7 +545450,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The formula at the end of line 12 asks for a source, so question fits.",
+      "note": "The words מה״מ ask for the source, which is a question.",
       "path": "argumentFlow[yoma-048a-l12].type"
      },
      {
@@ -545092,7 +545470,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 13 and 14 draw limits out of a verse, so derivation fits.",
+      "note": "The baraita expounds the verse to exclude kinds of blood, which is a derivation.",
       "path": "argumentFlow[yoma-048a-l12b].type"
      },
      {
@@ -545112,7 +545490,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 14 to 19 fix the reading of the verse and support it, so derivation fits.",
+      "note": "The lines reread the verse's words and defend that reading, which is a derivation.",
       "path": "argumentFlow[yoma-048a-l14].type"
      },
      {
@@ -545132,12 +545510,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The learn-from-this formula on line 19 closes the discussion, so conclusion fits.",
+      "note": "The words אלא שמע מינה close the argument with the reading to adopt, so conclusion fits.",
       "path": "argumentFlow[yoma-048a-l19].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "A verse re-read by moving a letter, tested against a second verse, suits an intermediate label.",
+      "note": "It joins a mishnah, a baraita, a letter-moving exposition and an objection from Rav Yehuda, which suits intermediate.",
       "path": "difficulty"
      },
      {
@@ -545247,7 +545625,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The lines state a way of expounding a verse by moving a letter, so derivation_principle fits.",
+      "note": "The point is the method of subtracting, adding and expounding a verse, so derivation_principle fits.",
       "path": "learning.takeaway.type"
      },
      {
@@ -545302,7 +545680,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "A disqualified spill is set against a valid one, so contrast fits.",
+      "note": "It sets the disqualified spill against the valid one, so contrast fits.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -545312,7 +545690,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "It shows how letters of two words relate after one moves, so relationship fits.",
+      "note": "It shows how the letters of the phrase relate across two words, so relationship fits.",
       "path": "visualizableElements[1].type"
      }
     ],
@@ -545341,7 +545719,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא מהו | הוסיף רבי עקיבא (הקומץ) והקטורת",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא | (הקומץ) והקטורת",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
@@ -545370,8 +545748,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        }
       ],
       "verdict": "SUPPORTED"
@@ -545393,9 +545771,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מחוקות ולא גדושות אלא טפופות | נתפזר הקטורת ממלוא חפניו מהו",
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות ולא גדושות אלא טפופות | נתפזר הקטורת ממלוא חפניו מהו",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
        {
         "daf": "48a",
         "endVilnaLine": 10,
@@ -545431,8 +545814,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 7,
-        "startVilnaLine": 7
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
        }
       ],
       "verdict": "SUPPORTED"
@@ -545440,7 +545823,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והא ליכא תיקו | בעינן וליכא תיקו | ולא פסולה תיקו",
+      "note": "Verified Hebrew: והא ליכא תיקו | וליכא תיקו | ולא פסולה תיקו",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
@@ -545483,8 +545866,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
        }
       ],
       "verdict": "SUPPORTED"
@@ -545492,7 +545875,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | הוסיף רבי עקיבא (הקומץ) והקטורת",
+      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | הוסיף רבי עקיבא (הקומץ) והקטורת | בטבול יום",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
@@ -545509,6 +545892,11 @@
         "daf": "48a",
         "endVilnaLine": 28,
         "startVilnaLine": 28
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -545535,8 +545923,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 29,
-        "startVilnaLine": 29
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
        }
       ],
       "verdict": "SUPPORTED"
@@ -545544,9 +545932,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
+      "note": "Verified Hebrew: נמי מחשבה | חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
       "path": "dafLevel.glossary[4].en",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
+       },
        {
         "daf": "48a",
         "endVilnaLine": 24,
@@ -545582,8 +545975,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 26,
-        "startVilnaLine": 26
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
        }
       ],
       "verdict": "SUPPORTED"
@@ -545591,13 +545984,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | בעי מר בר רב אשי אפכיה למנא ודבקיה | והא ליכא תיקו | בעינן וליכא תיקו | שאמרו מחוקות או גדושות | לרב אשי ת\"ש מלא חפניו שאמרו | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט | נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | דת\"ר ולקח מדם הפר מדם הנפש | אלא ש\"מ מאי מדם הפר דם מהפר | וקסבר גורעין ומוסיפין ודורשין | נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ולא פסולה תיקו | פפא חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | לא א\"ל רב שימי בר אשי לרב פפא ת\"ש | והלבונה והגחלים שאם נגע טבול יום | בעי רב פפא",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | רב פפא דבקיה | בעי מר בר רב אשי | לקומץ בארעיתיה דמנא | אפכיה למנא ודבקיה | והא ליכא תיקו | וליכא תיקו | בעי רב פפא מלא חפניו | מחוקות או גדושות | א\"ל רבי אבא | לרב אשי ת\"ש | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט | נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | דת\"ר ולקח מדם הפר | מדם הפר דם | מהפר יקבלנו | וקסבר גורעין ומוסיפין ודורשין | נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ככלי שרת דמי ולא פסולה | ולא פסולה תיקו | חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | מה התם מהניא בה | א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת | והלבונה והגחלים שאם נגע טבול יום | בעי רב פפא",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 1,
         "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        },
        {
         "daf": "48a",
@@ -545613,6 +546021,16 @@
         "daf": "48a",
         "endVilnaLine": 7,
         "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
        },
        {
         "daf": "48a",
@@ -545651,8 +546069,13 @@
        },
        {
         "daf": "48a",
-        "endVilnaLine": 19,
-        "startVilnaLine": 19
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
        },
        {
         "daf": "48a",
@@ -545676,6 +546099,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 24,
         "startVilnaLine": 24
        },
@@ -545686,8 +546114,18 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 27,
         "startVilnaLine": 27
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
        },
        {
         "daf": "48a",
@@ -545756,12 +546194,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תנן התם",
+      "note": "Verified Hebrew: תנן התם | משנה היא לעצמה",
       "path": "argumentFlow[yoma-048a-l10].speaker",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 11,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 10,
         "startVilnaLine": 10
        }
       ],
@@ -545770,7 +546213,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | ולא נתקבל בכלי | משנה היא לעצמה | ושתיהן במסכת זבחים",
+      "note": "Remark only: the step's sourceRefs give line 11 while the second rule stands on line 12; the named segment is right. Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | ולא נתקבל בכלי | משנה היא לעצמה | ושתיהן במסכת זבחים",
       "path": "argumentFlow[yoma-048a-l10].text",
       "supportingLines": [
        {
@@ -545804,7 +546247,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The words on lines 10 to 12 quote a Mishnah from elsewhere, so citation fits.",
+      "note": "The words תנן התם open a quotation from elsewhere, so citation fits.",
       "path": "argumentFlow[yoma-048a-l10].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -545872,9 +546315,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: כשר מה\"מ | דבעינן שירד מצואר בהמה",
+      "note": "Verified Hebrew: כשר מה\"מ | דבעינן שירד מצואר בהמה | לכלי: מדם הנפש",
       "path": "argumentFlow[yoma-048a-l12].text",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
        {
         "daf": "48a",
         "endVilnaLine": 12,
@@ -545891,7 +546339,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The formula at the end of line 12 asks for a source, so question fits.",
+      "note": "The words מה״מ ask for the source, which is a question.",
       "path": "argumentFlow[yoma-048a-l12].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -545907,7 +546355,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דת\"ר ולקח מדם הפר מדם הנפש",
+      "note": "Verified Hebrew: דת\"ר ולקח מדם הפר",
       "path": "argumentFlow[yoma-048a-l12b].label",
       "supportingLines": [
        {
@@ -545945,7 +546393,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דת\"ר ולקח",
+      "note": "Verified Hebrew: דת\"ר ולקח מדם הפר",
       "path": "argumentFlow[yoma-048a-l12b].speaker",
       "supportingLines": [
        {
@@ -545959,9 +546407,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דת\"ר ולקח מדם הפר מדם הנפש | מדם העור ולא מדם התמצית | דם קילוח | שהנפש יוצאה בו",
+      "note": "Verified Hebrew: דת\"ר ולקח מדם הפר | מדם הנפש ולא | מדם העור ולא מדם התמצית | דם קילוח | שהנפש יוצאה בו",
       "path": "argumentFlow[yoma-048a-l12b].text",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 13,
+        "startVilnaLine": 13
+       },
        {
         "daf": "48a",
         "endVilnaLine": 13,
@@ -545988,7 +546441,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 13 and 14 draw limits out of a verse, so derivation fits.",
+      "note": "The baraita expounds the verse to exclude kinds of blood, which is a derivation.",
       "path": "argumentFlow[yoma-048a-l12b].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -546004,9 +546457,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מהפר יקבלנו",
+      "note": "Verified Hebrew: מדם הפר דם | מהפר יקבלנו",
       "path": "argumentFlow[yoma-048a-l14].label",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
        {
         "daf": "48a",
         "endVilnaLine": 15,
@@ -546138,9 +546596,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מדם הפר דם | דאי סלקא דעתך מדם הפר",
+      "note": "Verified Hebrew: דת\"ר ולקח מדם הפר | מדם הפר דם | דאי סלקא דעתך | והאמר רב יהודה",
       "path": "argumentFlow[yoma-048a-l14].speaker",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 13,
+        "startVilnaLine": 13
+       },
        {
         "daf": "48a",
         "endVilnaLine": 14,
@@ -546150,6 +546613,11 @@
         "daf": "48a",
         "endVilnaLine": 15,
         "startVilnaLine": 15
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -546157,9 +546625,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מהפר יקבלנו | מדם ואפילו מקצת דם | והאמר רב יהודה | המקבל צריך שיקבל את כל דמו של פר | שנאמר ואת כל דם הפר ישפוך אל יסוד | מזבח",
+      "note": "Verified Hebrew: מדם הפר דם | מהפר יקבלנו | מדם ואפילו מקצת דם | והאמר רב יהודה | המקבל צריך שיקבל את כל דמו של פר | שנאמר ואת כל דם הפר ישפוך אל יסוד | מזבח אלא",
       "path": "argumentFlow[yoma-048a-l14].text",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
        {
         "daf": "48a",
         "endVilnaLine": 15,
@@ -546196,7 +546669,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 14 to 19 fix the reading of the verse and support it, so derivation fits.",
+      "note": "The lines reread the verse's words and defend that reading, which is a derivation.",
       "path": "argumentFlow[yoma-048a-l14].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -546250,9 +546723,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא ש\"מ",
+      "note": "Verified Hebrew: מזבח אלא | ש\"מ מאי מדם הפר דם מהפר",
       "path": "argumentFlow[yoma-048a-l19].speaker",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
+       },
        {
         "daf": "48a",
         "endVilnaLine": 19,
@@ -546264,7 +546742,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא ש\"מ מאי מדם הפר דם מהפר | יקבלנו | וקסבר גורעין ומוסיפין ודורשין | מתיבה זו ומוסיפין על תיבה זו",
+      "note": "Verified Hebrew: ש\"מ מאי מדם הפר דם מהפר | יקבלנו וקסבר | וקסבר גורעין ומוסיפין ודורשין | גורעין. אות | מתיבה זו ומוסיפין על תיבה זו",
       "path": "argumentFlow[yoma-048a-l19].text",
       "supportingLines": [
        {
@@ -546285,33 +546763,8 @@
        {
         "daf": "48a",
         "endVilnaLine": 19,
-        "startVilnaLine": 19
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "The learn-from-this formula on line 19 closes the discussion, so conclusion fits.",
-      "path": "argumentFlow[yoma-048a-l19].type",
-      "supportingLines": [],
-      "verdict": "REVIEWED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "A verse re-read by moving a letter, tested against a second verse, suits an intermediate label.",
-      "path": "difficulty",
-      "supportingLines": [],
-      "verdict": "REVIEWED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: אלא ש\"מ מאי מדם הפר דם מהפר",
-      "path": "display.hint",
-      "supportingLines": [
+        "startVilnaLine": 12
+       },
        {
         "daf": "48a",
         "endVilnaLine": 19,
@@ -546323,13 +546776,34 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מהפר יקבלנו",
-      "path": "display.title",
+      "note": "The words אלא שמע מינה close the argument with the reading to adopt, so conclusion fits.",
+      "path": "argumentFlow[yoma-048a-l19].type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "It joins a mishnah, a baraita, a letter-moving exposition and an objection from Rav Yehuda, which suits intermediate.",
+      "path": "difficulty",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מדם הפר | מדם הפר דם | מהפר יקבלנו",
+      "path": "display.hint",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 11,
-        "startVilnaLine": 11
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
        },
        {
         "daf": "48a",
@@ -546342,9 +546816,38 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | ולא נתקבל בכלי | ושתיהן במסכת זבחים | כשר מה\"מ | דבעינן שירד מצואר בהמה | דת\"ר ולקח מדם הפר מדם הנפש | מדם העור ולא מדם התמצית | מהפר יקבלנו | מדם ואפילו מקצת דם | המקבל צריך שיקבל את כל דמו של פר | שנאמר ואת כל דם הפר ישפוך אל יסוד | וקסבר גורעין ומוסיפין ודורשין",
+      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מדם הפר דם | מהפר יקבלנו",
+      "path": "display.title",
+      "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: תנן התם | נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | ולא נתקבל בכלי | משנה היא לעצמה | ושתיהן במסכת זבחים | כשר מה\"מ | דבעינן שירד מצואר בהמה | לכלי: מדם הנפש | דת\"ר ולקח מדם הפר | מדם הנפש ולא | מדם העור ולא מדם התמצית | מדם הפר דם | מהפר יקבלנו | מדם ואפילו מקצת דם | והאמר רב יהודה | המקבל צריך שיקבל את כל דמו של פר | שנאמר ואת כל דם הפר ישפוך אל יסוד | מזבח אלא | וקסבר גורעין ומוסיפין ודורשין",
       "path": "display.whats",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 11,
+        "startVilnaLine": 10
+       },
        {
         "daf": "48a",
         "endVilnaLine": 11,
@@ -546354,6 +546857,11 @@
         "daf": "48a",
         "endVilnaLine": 12,
         "startVilnaLine": 12
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        },
        {
         "daf": "48a",
@@ -546377,8 +546885,23 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 13,
         "startVilnaLine": 13
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 13,
+        "startVilnaLine": 13
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
        },
        {
         "daf": "48a",
@@ -546397,6 +546920,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 17,
         "startVilnaLine": 17
        },
@@ -546404,6 +546932,11 @@
         "daf": "48a",
         "endVilnaLine": 18,
         "startVilnaLine": 18
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
        },
        {
         "daf": "48a",
@@ -546435,13 +546968,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דת\"ר ולקח מדם הפר מדם הנפש | שהנפש יוצאה בו",
+      "note": "Verified Hebrew: מדם הנפש ולא | דם קילוח | שהנפש יוצאה בו",
       "path": "glossary[0].en",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 13,
         "startVilnaLine": 13
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
        },
        {
         "daf": "48a",
@@ -546473,8 +547011,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 13,
-        "startVilnaLine": 13
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
        }
       ],
       "verdict": "SUPPORTED"
@@ -546510,7 +547048,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מדם התמצית",
+      "note": "Verified Hebrew: ולא מדם התמצית",
       "path": "glossary[1].translit",
       "supportingLines": [
        {
@@ -546524,13 +547062,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וקסבר גורעין ומוסיפין ודורשין | מתיבה זו ומוסיפין על תיבה זו",
+      "note": "Verified Hebrew: וקסבר גורעין ומוסיפין ודורשין | גורעין. אות | מתיבה זו ומוסיפין על תיבה זו",
       "path": "glossary[2].en",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 20,
         "startVilnaLine": 20
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 19,
+        "startVilnaLine": 12
        },
        {
         "daf": "48a",
@@ -546543,7 +547086,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גורעין ומוסיפין ודורשין",
+      "note": "Verified Hebrew: וקסבר גורעין ומוסיפין ודורשין",
       "path": "glossary[2].he",
       "supportingLines": [
        {
@@ -546571,9 +547114,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מדם ואפילו מקצת דם | אלא ש\"מ מאי מדם הפר דם מהפר",
+      "note": "Verified Hebrew: ש\"מ מאי מדם הפר דם מהפר | מדם ואפילו מקצת דם | מדם הפר דם",
       "path": "learning.ahaMoment",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
+       },
        {
         "daf": "48a",
         "endVilnaLine": 16,
@@ -546581,8 +547129,8 @@
        },
        {
         "daf": "48a",
-        "endVilnaLine": 19,
-        "startVilnaLine": 19
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
        }
       ],
       "verdict": "SUPPORTED"
@@ -546590,9 +547138,19 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: כשר מה\"מ | דת\"ר ולקח מדם הפר מדם הנפש | מהפר יקבלנו | המקבל צריך שיקבל את כל דמו של פר | וקסבר גורעין ומוסיפין ודורשין | מתיבה זו ומוסיפין על תיבה זו",
+      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | כשר מה\"מ | דת\"ר ולקח מדם הפר | מדם הנפש ולא | מדם הפר דם | מדם ואפילו מקצת דם | והאמר רב יהודה | שנאמר ואת כל דם הפר ישפוך אל יסוד | וקסבר גורעין ומוסיפין ודורשין | גורעין. אות | מתיבה זו ומוסיפין על תיבה זו",
       "path": "learning.coreMove",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
        {
         "daf": "48a",
         "endVilnaLine": 12,
@@ -546605,18 +547163,38 @@
        },
        {
         "daf": "48a",
-        "endVilnaLine": 15,
-        "startVilnaLine": 15
+        "endVilnaLine": 13,
+        "startVilnaLine": 13
        },
        {
         "daf": "48a",
-        "endVilnaLine": 17,
-        "startVilnaLine": 17
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
        },
        {
         "daf": "48a",
         "endVilnaLine": 20,
         "startVilnaLine": 20
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 19,
+        "startVilnaLine": 12
        },
        {
         "daf": "48a",
@@ -546629,9 +547207,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מדם ואפילו מקצת דם | המקבל צריך שיקבל את כל דמו של פר",
+      "note": "Verified Hebrew: מדם ואפילו מקצת דם | והאמר רב יהודה | המקבל צריך שיקבל את כל דמו של פר",
       "path": "learning.coreTension",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
        {
         "daf": "48a",
         "endVilnaLine": 16,
@@ -546648,7 +547231,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | ולא נתקבל בכלי | דת\"ר ולקח מדם הפר מדם הנפש",
+      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | ולא נתקבל בכלי | כשר מה\"מ | דת\"ר ולקח מדם הפר",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
@@ -546663,6 +547246,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 13,
         "startVilnaLine": 13
        }
@@ -546672,18 +547260,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מן הכלי על הרצפה ואספו כשר | נשפך הדם על הרצפה ואספו פסול",
+      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 12,
-        "startVilnaLine": 12
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        },
        {
         "daf": "48a",
-        "endVilnaLine": 11,
-        "startVilnaLine": 11
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
        }
       ],
       "verdict": "SUPPORTED"
@@ -546691,7 +547279,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | מהפר יקבלנו",
+      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | מדם הפר דם | מהפר יקבלנו",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
@@ -546706,6 +547294,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 15,
         "startVilnaLine": 15
        }
@@ -546715,7 +547308,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא ש\"מ מאי מדם הפר דם מהפר | וקסבר גורעין ומוסיפין ודורשין",
+      "note": "Verified Hebrew: ש\"מ מאי מדם הפר דם מהפר | וקסבר גורעין ומוסיפין ודורשין",
       "path": "learning.resolution",
       "supportingLines": [
        {
@@ -546734,7 +547327,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וקסבר גורעין ומוסיפין ודורשין | אלא ש\"מ מאי מדם הפר דם מהפר | כשר מה\"מ",
+      "note": "Verified Hebrew: וקסבר גורעין ומוסיפין ודורשין | ש\"מ מאי מדם הפר דם מהפר | כשר מה\"מ | נשפך הדם על הרצפה ואספו פסול",
       "path": "learning.takeaway.text",
       "supportingLines": [
        {
@@ -546751,6 +547344,11 @@
         "daf": "48a",
         "endVilnaLine": 12,
         "startVilnaLine": 12
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -546758,7 +547356,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The lines state a way of expounding a verse by moving a letter, so derivation_principle fits.",
+      "note": "The point is the method of subtracting, adding and expounding a verse, so derivation_principle fits.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -546815,8 +547413,32 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והאמר רב יהודה | המקבל צריך שיקבל את כל דמו של פר",
+      "note": "Verified Hebrew: והאמר רב יהודה | המקבל צריך שיקבל את כל דמו של פר | מדם ואפילו מקצת דם",
       "path": "misconceptions[1].correction",
+      "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: מדם ואפילו מקצת דם | המקבל צריך שיקבל את כל דמו של פר",
+      "path": "misconceptions[1].misconception",
       "supportingLines": [
        {
         "daf": "48a",
@@ -546834,13 +547456,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מדם ואפילו מקצת דם",
-      "path": "misconceptions[1].misconception",
+      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | ולא נתקבל בכלי | מן הכלי על הרצפה ואספו כשר",
+      "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 16,
-        "startVilnaLine": 16
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
        }
       ],
       "verdict": "SUPPORTED"
@@ -546848,8 +547480,8 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | ולא נתקבל בכלי",
-      "path": "quizSeeds[0].answer",
+      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר",
+      "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "48a",
@@ -546860,25 +547492,6 @@
         "daf": "48a",
         "endVilnaLine": 12,
         "startVilnaLine": 12
-       },
-       {
-        "daf": "48a",
-        "endVilnaLine": 10,
-        "startVilnaLine": 10
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול",
-      "path": "quizSeeds[0].question",
-      "supportingLines": [
-       {
-        "daf": "48a",
-        "endVilnaLine": 11,
-        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -546910,7 +547523,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והאמר רב יהודה | המקבל צריך שיקבל את כל דמו של פר | שנאמר ואת כל דם הפר ישפוך אל יסוד",
+      "note": "Verified Hebrew: והאמר רב יהודה | המקבל צריך שיקבל את כל דמו של פר | שנאמר ואת כל דם הפר ישפוך אל יסוד | מזבח אלא",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
        {
@@ -546927,6 +547540,11 @@
         "daf": "48a",
         "endVilnaLine": 18,
         "startVilnaLine": 18
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 19,
+        "startVilnaLine": 19
        }
       ],
       "verdict": "SUPPORTED"
@@ -547028,13 +547646,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר",
+      "note": "Verified Hebrew: מן הכלי על הרצפה | דבעינן שירד מצואר בהמה",
       "path": "relatedSugyot[0].reason",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 11,
-        "startVilnaLine": 11
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
        },
        {
         "daf": "48a",
@@ -547103,7 +547721,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | ולא נתקבל בכלי",
+      "note": "Verified Hebrew: נשפך הדם על הרצפה ואספו פסול | ולא נתקבל בכלי | מן הכלי על הרצפה ואספו כשר",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
@@ -547113,13 +547731,13 @@
        },
        {
         "daf": "48a",
-        "endVilnaLine": 12,
-        "startVilnaLine": 12
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        },
        {
         "daf": "48a",
-        "endVilnaLine": 10,
-        "startVilnaLine": 10
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
        }
       ],
       "verdict": "SUPPORTED"
@@ -547127,7 +547745,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "A disqualified spill is set against a valid one, so contrast fits.",
+      "note": "It sets the disqualified spill against the valid one, so contrast fits.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -547135,7 +547753,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא ש\"מ מאי מדם הפר דם מהפר | מתיבה זו ומוסיפין על תיבה זו",
+      "note": "Verified Hebrew: ש\"מ מאי מדם הפר דם מהפר | גורעין. אות | מתיבה זו ומוסיפין על תיבה זו",
       "path": "visualizableElements[1].item",
       "supportingLines": [
        {
@@ -547146,6 +547764,11 @@
        {
         "daf": "48a",
         "endVilnaLine": 19,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 19,
         "startVilnaLine": 19
        }
       ],
@@ -547154,135 +547777,135 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "It shows how letters of two words relate after one moves, so relationship fits.",
+      "note": "It shows how the letters of the phrase relate across two words, so relationship fits.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-48a-l1",
+    "reviewId": "mc1-48a-l3",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared every field with lines 10 to 20; no leftover wrong wording found."
+       "note": "Checked the spilled blood topic against lines 10-20; no wrong fact carried over."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked the named askers and sources against lines 10 to 20."
+       "note": "Checked the speakers in the spilled blood topic against the names on lines 10-20: the Mishnah, the baraita, Rav Yehuda and the Gemara."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared speakers across steps, quiz and prose for lines 10 to 20; they agree."
+       "note": "Compared speaker fields, labels, whats and quiz text in the spilled blood topic; they agree on the Mishnah, the baraita, Rav Yehuda and the Gemara."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Read takeaway, memory anchor and quiz against the resolution for lines 10 to 20."
+       "note": "Read takeaway, memory anchor and aha in the spilled blood topic; each matches the ending: the reading is adopted with learn from this."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "Checked teiku or open endings against resolution and bottom line for lines 10 to 20."
+       "note": "Compared resolution and finalRuling in the spilled blood topic with the ending: the reading is adopted with learn from this."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Compared fields with 48b opening lines; nothing from there is stated."
+       "note": "Looked for anything from 48b (coals raking, carrying in the left hand) in the spilled blood topic; none present."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Matched each field to Gemara or Rashi words for lines 10 to 20."
+       "note": "Matched each sentence of the spilled blood topic to lines 10-20 or the Rashi shown on them."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Read each quiz question and answer against lines 10 to 20."
+       "note": "Read every quiz question and answer in the spilled blood topic against lines 10-20."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "Checked the finalRuling field, filled or empty, against lines 10 to 20."
+       "note": "Checked finalRuling: states only the Mishnah rule of lines 11-12."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Read title, what's-here text and daf summary against lines 10 to 20."
+       "note": "Read display.whats and the page summary sentences on the spilled blood topic against lines 10-20."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Read all learning fields against lines 10 to 20; strawman wording noted only as S3 entries where present."
+       "note": "Read all learning fields of the spilled blood topic against lines 10-20."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Read misconceptions and corrections against lines 10 to 20."
+       "note": "Read the misconception and correction pairs of the spilled blood topic against lines 10-20."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "Checked any related-topic reason against the named topic."
+       "note": "The related reason about neck or vessel matches lines 22-23."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Checked each visual item against lines 10 to 20."
+       "note": "Read the visualizable element prose of the spilled blood topic against lines 10-20 and the Rashi there."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Checked step and quiz line links; some omit a shared last line, allowed under P2."
+       "note": "Followed step and quiz links of the spilled blood topic; each lands on the named segment within lines 10-20."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All step and quiz links fall within lines 10 to 20."
+       "note": "Checked every step and quiz line number of the spilled blood topic falls within 10-20."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-48a-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-48a-d1 (opus) and mc1-48a-d2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
+     "reviewId": "mc1-48a-c2",
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-48a-c2 (sonnet) and mc1-48a-c1 (opus) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
-    "reviewId": "mc1-48a-d1",
-    "reviewedSemanticFingerprint": "d048d3d05818e8c6d2ae75581b3db02805a79a748a4e92fba16f07aa7815ed6b",
-    "reviewedSourceFingerprint": "2810add8b0475cd4988e5ce284a3923c625dfee3db959098257b270dfa64d606",
-    "reviewerContextId": "a730c956c4e9f9dd0",
+    "reviewId": "mc1-48a-c2",
+    "reviewedSemanticFingerprint": "d157bccb8b79ae2e6e45f89cf9aa2d06076e6fe6ab197c8a4e6ee2252a01e212",
+    "reviewedSourceFingerprint": "6c1b37fbf250af44f0d8ecef61c87eca39cd7e4fd5fabc9edbf37735cea060f5",
+    "reviewerContextId": "a46faf8e7704cfd9d",
     "sourceFirst": true,
     "verdict": "REPAIR_REQUIRED"
    },
-   "repairRef": "d4e77ade41d205f6ef6ba4efcaa5ac11c0c54a7b",
+   "repairRef": "e11c44cf08aeaf3d143fc2d0de1f6cca670586b0",
    "secondPass": {
     "evidence": {
-     "reviewId": "mc1-48a-c1",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-48a-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-48a-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "reviewId": "mc1-48a-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-48a-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-48a-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
     },
-    "reviewId": "mc1-48a-c1",
-    "reviewedSemanticFingerprint": "d157bccb8b79ae2e6e45f89cf9aa2d06076e6fe6ab197c8a4e6ee2252a01e212",
+    "reviewId": "mc1-48a-c5",
+    "reviewedSemanticFingerprint": "799aecfaa960332f022f0b9381c0cdf08acd8d43a56e454fab5b516330989512",
     "reviewedSourceFingerprint": "6c1b37fbf250af44f0d8ecef61c87eca39cd7e4fd5fabc9edbf37735cea060f5",
-    "reviewerContextId": "a4165fde457967e57",
+    "reviewerContextId": "a915d2199ceecdcba",
     "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "d157bccb8b79ae2e6e45f89cf9aa2d06076e6fe6ab197c8a4e6ee2252a01e212",
+   "semanticFingerprint": "799aecfaa960332f022f0b9381c0cdf08acd8d43a56e454fab5b516330989512",
    "sourceFingerprint": "6c1b37fbf250af44f0d8ecef61c87eca39cd7e4fd5fabc9edbf37735cea060f5",
    "state": "CERTIFIED",
    "sugyaId": "yoma-048a-s03"
   },
   "yoma-048a-s04": {
-   "certifiedAtCommit": "dcd7f2f1b5e1e2d97d0bf4532821694c65f88794",
+   "certifiedAtCommit": "e21acc8f95123aadb660ff21a01176dea882a096",
    "daf": "48a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "b606fe68b1a025c9c1a7f918ce92af928e211beafbe765cb62d2d90d937dffdd",
+    "auditedSemanticFingerprint": "8e3bc2936e3f01588d409ddba28c57cf08c3d36f15d9ae76ce00d2e30d05a9fa",
     "auditedSourceFingerprint": "3dcc812e1fab71dfb22a4380d18ecb42615b4c2c287d93148474e33ac991f963",
-    "auditorContextId": "ae6bae6fea41c7507",
+    "auditorContextId": "adf2ef61bb0e14d59",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -547381,12 +548004,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 20 to 23 pose a two-sided query, so question fits.",
+      "note": "Line 21 asks what the law is and ends in teiku, so question fits.",
       "path": "argumentFlow[yoma-048a-l20].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "A single query turning on a comparison for the hand suits an intermediate label.",
+      "note": "One question with two analogies and no resolution is of intermediate weight.",
       "path": "difficulty"
      },
      {
@@ -547461,7 +548084,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The query on lines 20 to 23 ends in teiku, so open_question fits.",
+      "note": "The question ends in תיקו, so open_question fits.",
       "path": "learning.takeaway.type"
      },
      {
@@ -547496,7 +548119,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Two comparisons with opposite outcomes are set side by side, so contrast fits.",
+      "note": "It sets the neck comparison against the service vessel comparison, so contrast fits.",
       "path": "visualizableElements[0].type"
      }
     ],
@@ -547525,7 +548148,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא מהו | הוסיף רבי עקיבא (הקומץ) והקטורת",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא | (הקומץ) והקטורת",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
@@ -547554,8 +548177,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        }
       ],
       "verdict": "SUPPORTED"
@@ -547577,9 +548200,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מחוקות ולא גדושות אלא טפופות | נתפזר הקטורת ממלוא חפניו מהו",
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות ולא גדושות אלא טפופות | נתפזר הקטורת ממלוא חפניו מהו",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
        {
         "daf": "48a",
         "endVilnaLine": 10,
@@ -547615,8 +548243,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 7,
-        "startVilnaLine": 7
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
        }
       ],
       "verdict": "SUPPORTED"
@@ -547624,7 +548252,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והא ליכא תיקו | בעינן וליכא תיקו | ולא פסולה תיקו",
+      "note": "Verified Hebrew: והא ליכא תיקו | וליכא תיקו | ולא פסולה תיקו",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
@@ -547667,8 +548295,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
        }
       ],
       "verdict": "SUPPORTED"
@@ -547676,7 +548304,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | הוסיף רבי עקיבא (הקומץ) והקטורת",
+      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | הוסיף רבי עקיבא (הקומץ) והקטורת | בטבול יום",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
@@ -547693,6 +548321,11 @@
         "daf": "48a",
         "endVilnaLine": 28,
         "startVilnaLine": 28
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -547719,8 +548352,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 29,
-        "startVilnaLine": 29
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
        }
       ],
       "verdict": "SUPPORTED"
@@ -547728,9 +548361,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
+      "note": "Verified Hebrew: נמי מחשבה | חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
       "path": "dafLevel.glossary[4].en",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
+       },
        {
         "daf": "48a",
         "endVilnaLine": 24,
@@ -547766,8 +548404,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 26,
-        "startVilnaLine": 26
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
        }
       ],
       "verdict": "SUPPORTED"
@@ -547775,13 +548413,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | בעי מר בר רב אשי אפכיה למנא ודבקיה | והא ליכא תיקו | בעינן וליכא תיקו | שאמרו מחוקות או גדושות | לרב אשי ת\"ש מלא חפניו שאמרו | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט | נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | דת\"ר ולקח מדם הפר מדם הנפש | אלא ש\"מ מאי מדם הפר דם מהפר | וקסבר גורעין ומוסיפין ודורשין | נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ולא פסולה תיקו | פפא חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | לא א\"ל רב שימי בר אשי לרב פפא ת\"ש | והלבונה והגחלים שאם נגע טבול יום | בעי רב פפא",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | רב פפא דבקיה | בעי מר בר רב אשי | לקומץ בארעיתיה דמנא | אפכיה למנא ודבקיה | והא ליכא תיקו | וליכא תיקו | בעי רב פפא מלא חפניו | מחוקות או גדושות | א\"ל רבי אבא | לרב אשי ת\"ש | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט | נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | דת\"ר ולקח מדם הפר | מדם הפר דם | מהפר יקבלנו | וקסבר גורעין ומוסיפין ודורשין | נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ככלי שרת דמי ולא פסולה | ולא פסולה תיקו | חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | מה התם מהניא בה | א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת | והלבונה והגחלים שאם נגע טבול יום | בעי רב פפא",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 1,
         "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        },
        {
         "daf": "48a",
@@ -547797,6 +548450,16 @@
         "daf": "48a",
         "endVilnaLine": 7,
         "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
        },
        {
         "daf": "48a",
@@ -547835,8 +548498,13 @@
        },
        {
         "daf": "48a",
-        "endVilnaLine": 19,
-        "startVilnaLine": 19
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
        },
        {
         "daf": "48a",
@@ -547860,6 +548528,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 24,
         "startVilnaLine": 24
        },
@@ -547870,8 +548543,18 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 27,
         "startVilnaLine": 27
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
        },
        {
         "daf": "48a",
@@ -547897,9 +548580,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נתפזר הקטורת ממלוא חפניו מהו",
+      "note": "Verified Hebrew: רב פפא נתפזר | הקטורת ממלוא חפניו",
       "path": "argumentFlow[yoma-048a-l20].label",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
        {
         "daf": "48a",
         "endVilnaLine": 21,
@@ -547959,9 +548647,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רב פפא נתפזר",
+      "note": "Verified Hebrew: בעי רב פפא | רב פפא",
       "path": "argumentFlow[yoma-048a-l20].speaker",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 21,
+        "startVilnaLine": 20
+       },
        {
         "daf": "48a",
         "endVilnaLine": 21,
@@ -547973,7 +548666,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ככלי שרת דמי ולא פסולה | ולא פסולה תיקו",
+      "note": "Verified Hebrew: נתפזר הקטורת ממלוא חפניו | ידו כצואר בהמה דמי ופסולה | ככלי שרת דמי ולא פסולה | תיקו",
       "path": "argumentFlow[yoma-048a-l20].text",
       "supportingLines": [
        {
@@ -548002,7 +548695,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 20 to 23 pose a two-sided query, so question fits.",
+      "note": "Line 21 asks what the law is and ends in teiku, so question fits.",
       "path": "argumentFlow[yoma-048a-l20].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -548010,7 +548703,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "A single query turning on a comparison for the hand suits an intermediate label.",
+      "note": "One question with two analogies and no resolution is of intermediate weight.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -548042,7 +548735,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נתפזר הקטורת | ידו כצואר בהמה | ככלי שרת דמי",
+      "note": "Verified Hebrew: נתפזר הקטורת | כצואר בהמה דמי | ככלי שרת",
       "path": "display.title",
       "supportingLines": [
        {
@@ -548066,9 +548759,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ככלי שרת דמי ולא פסולה | ולא פסולה תיקו",
+      "note": "Verified Hebrew: רב פפא | נתפזר הקטורת ממלוא חפניו מהו | כצואר בהמה דמי ופסולה | דמי ולא פסולה | פסולה תיקו",
       "path": "display.whats",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
        {
         "daf": "48a",
         "endVilnaLine": 21,
@@ -548095,13 +548793,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ככלי שרת דמי",
+      "note": "Verified Hebrew: ככלי שרת דמי | ידו כצואר בהמה",
       "path": "glossary[0].en",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 23,
         "startVilnaLine": 23
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
        }
       ],
       "verdict": "SUPPORTED"
@@ -548123,7 +548826,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ככלי שרת",
+      "note": "Verified Hebrew: ככלי שרת דמי",
       "path": "glossary[0].translit",
       "supportingLines": [
        {
@@ -548156,7 +548859,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ממלוא חפניו מהו | ידו כצואר בהמה | פסולה תיקו",
+      "note": "Verified Hebrew: רב פפא נתפזר הקטורת | ידו כצואר | ככלי שרת | תיקו",
       "path": "learning.coreMove",
       "supportingLines": [
        {
@@ -548173,6 +548876,11 @@
         "daf": "48a",
         "endVilnaLine": 23,
         "startVilnaLine": 23
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
        }
       ],
       "verdict": "SUPPORTED"
@@ -548180,7 +548888,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דמי ופסולה | ולא פסולה",
+      "note": "Verified Hebrew: ידו כצואר בהמה דמי ופסולה | ככלי שרת דמי ולא פסולה",
       "path": "learning.coreTension",
       "supportingLines": [
        {
@@ -548213,9 +548921,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולא פסולה | פסולה תיקו",
+      "note": "Verified Hebrew: כצואר בהמה | ולא פסולה | תיקו",
       "path": "learning.learningBlocker",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
        {
         "daf": "48a",
         "endVilnaLine": 23,
@@ -548232,7 +548945,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דמי ופסולה | ולא פסולה | פסולה תיקו",
+      "note": "Verified Hebrew: בהמה דמי ופסולה | שרת דמי ולא פסולה | פסולה תיקו",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
@@ -548256,7 +548969,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פסולה תיקו",
+      "note": "Verified Hebrew: ולא פסולה תיקו",
       "path": "learning.resolution",
       "supportingLines": [
        {
@@ -548270,9 +548983,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ידו כצואר בהמה | ככלי שרת דמי | פסולה תיקו",
+      "note": "Verified Hebrew: נתפזר הקטורת ממלוא חפניו | ידו כצואר | ככלי שרת דמי | תיקו",
       "path": "learning.takeaway.text",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
        {
         "daf": "48a",
         "endVilnaLine": 22,
@@ -548294,7 +549012,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The query on lines 20 to 23 ends in teiku, so open_question fits.",
+      "note": "The question ends in תיקו, so open_question fits.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -548310,7 +549028,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דמי ופסולה | ולא פסולה | פסולה תיקו",
+      "note": "Verified Hebrew: כצואר בהמה דמי | דמי ולא פסולה | תיקו",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
@@ -548334,13 +549052,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולא פסולה",
+      "note": "Verified Hebrew: נתפזר הקטורת | או דילמא",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 23
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
        }
       ],
       "verdict": "SUPPORTED"
@@ -548348,7 +549071,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דמי ופסולה | ולא פסולה | פסולה תיקו",
+      "note": "Verified Hebrew: כצואר בהמה דמי ופסולה | ככלי שרת דמי ולא פסולה | תיקו",
       "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
@@ -548372,18 +549095,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ידו כצואר בהמה | ככלי שרת דמי",
+      "note": "Verified Hebrew: רב פפא | ממלוא חפניו | דמי ופסולה או דילמא",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 22,
-        "startVilnaLine": 22
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
        },
        {
         "daf": "48a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 23
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
        }
       ],
       "verdict": "SUPPORTED"
@@ -548423,13 +549151,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ידו כצואר בהמה",
+      "note": "Verified Hebrew: ידו כצואר בהמה דמי | ככלי שרת דמי ולא פסולה",
       "path": "relatedSugyot[0].reason",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 22,
         "startVilnaLine": 22
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
        }
       ],
       "verdict": "SUPPORTED"
@@ -548501,7 +549234,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נתפזר הקטורת | ידו כצואר בהמה | ככלי שרת דמי",
+      "note": "Verified Hebrew: הקטורת ממלוא חפניו | כצואר בהמה דמי ופסולה | שרת דמי ולא פסולה",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
@@ -548525,135 +549258,135 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Two comparisons with opposite outcomes are set side by side, so contrast fits.",
+      "note": "It sets the neck comparison against the service vessel comparison, so contrast fits.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-48a-l1",
+    "reviewId": "mc1-48a-l3",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared every field with lines 20 to 23; no leftover wrong wording found."
+       "note": "Checked the scattered incense topic against lines 20-23; no wrong fact carried over."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked the named askers and sources against lines 20 to 23."
+       "note": "Checked the speakers in the scattered incense topic against the names on lines 20-23: Rav Pappa."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared speakers across steps, quiz and prose for lines 20 to 23; they agree."
+       "note": "Compared speaker fields, labels, whats and quiz text in the scattered incense topic; they agree on Rav Pappa."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Read takeaway, memory anchor and quiz against the resolution for lines 20 to 23."
+       "note": "Read takeaway, memory anchor and aha in the scattered incense topic; each matches the ending: teiku on line 23."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "Checked teiku or open endings against resolution and bottom line for lines 20 to 23."
+       "note": "Compared resolution and finalRuling in the scattered incense topic with the ending: teiku on line 23."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Compared fields with 48b opening lines; nothing from there is stated."
+       "note": "Looked for anything from 48b (coals raking, carrying in the left hand) in the scattered incense topic; none present."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Matched each field to Gemara or Rashi words for lines 20 to 23."
+       "note": "Matched each sentence of the scattered incense topic to lines 20-23 or the Rashi shown on them."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Read each quiz question and answer against lines 20 to 23."
+       "note": "Read every quiz question and answer in the scattered incense topic against lines 20-23."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "Checked the finalRuling field, filled or empty, against lines 20 to 23."
+       "note": "Checked finalRuling: empty, as the question is open."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Read title, what's-here text and daf summary against lines 20 to 23."
+       "note": "Read display.whats and the page summary sentences on the scattered incense topic against lines 20-23."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Read all learning fields against lines 20 to 23; strawman wording noted only as S3 entries where present."
+       "note": "Read all learning fields of the scattered incense topic against lines 20-23."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Read misconceptions and corrections against lines 20 to 23."
+       "note": "Read the misconception and correction pairs of the scattered incense topic against lines 20-23."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "Checked any related-topic reason against the named topic."
+       "note": "The related reason about the two spills matches lines 11-12."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Checked each visual item against lines 20 to 23."
+       "note": "Read the visualizable element prose of the scattered incense topic against lines 20-23 and the Rashi there."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Checked step and quiz line links; some omit a shared last line, allowed under P2."
+       "note": "Followed step and quiz links of the scattered incense topic; each lands on the named segment within lines 20-23."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All step and quiz links fall within lines 20 to 23."
+       "note": "Checked every step and quiz line number of the scattered incense topic falls within 20-23."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-48a-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-48a-d1 (opus) and mc1-48a-d2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
+     "reviewId": "mc1-48a-c2",
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-48a-c2 (sonnet) and mc1-48a-c1 (opus) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
-    "reviewId": "mc1-48a-d1",
-    "reviewedSemanticFingerprint": "7882cc3c0ad1a760a35839752b1065a19fd98ab26f28fefea9b6d3170db5795a",
-    "reviewedSourceFingerprint": "167fde1a196be26446c7bcdef2b69eb8ee8f634e7924be8c7b9c3c891874ff53",
-    "reviewerContextId": "a730c956c4e9f9dd0",
+    "reviewId": "mc1-48a-c2",
+    "reviewedSemanticFingerprint": "b606fe68b1a025c9c1a7f918ce92af928e211beafbe765cb62d2d90d937dffdd",
+    "reviewedSourceFingerprint": "3dcc812e1fab71dfb22a4380d18ecb42615b4c2c287d93148474e33ac991f963",
+    "reviewerContextId": "a46faf8e7704cfd9d",
     "sourceFirst": true,
     "verdict": "REPAIR_REQUIRED"
    },
-   "repairRef": "d4e77ade41d205f6ef6ba4efcaa5ac11c0c54a7b",
+   "repairRef": "e11c44cf08aeaf3d143fc2d0de1f6cca670586b0",
    "secondPass": {
     "evidence": {
-     "reviewId": "mc1-48a-c1",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-48a-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-48a-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "reviewId": "mc1-48a-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-48a-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-48a-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
     },
-    "reviewId": "mc1-48a-c1",
-    "reviewedSemanticFingerprint": "b606fe68b1a025c9c1a7f918ce92af928e211beafbe765cb62d2d90d937dffdd",
+    "reviewId": "mc1-48a-c5",
+    "reviewedSemanticFingerprint": "8e3bc2936e3f01588d409ddba28c57cf08c3d36f15d9ae76ce00d2e30d05a9fa",
     "reviewedSourceFingerprint": "3dcc812e1fab71dfb22a4380d18ecb42615b4c2c287d93148474e33ac991f963",
-    "reviewerContextId": "a4165fde457967e57",
+    "reviewerContextId": "a915d2199ceecdcba",
     "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "b606fe68b1a025c9c1a7f918ce92af928e211beafbe765cb62d2d90d937dffdd",
+   "semanticFingerprint": "8e3bc2936e3f01588d409ddba28c57cf08c3d36f15d9ae76ce00d2e30d05a9fa",
    "sourceFingerprint": "3dcc812e1fab71dfb22a4380d18ecb42615b4c2c287d93148474e33ac991f963",
    "state": "CERTIFIED",
    "sugyaId": "yoma-048a-s04"
   },
   "yoma-048a-s05": {
-   "certifiedAtCommit": "dcd7f2f1b5e1e2d97d0bf4532821694c65f88794",
+   "certifiedAtCommit": "e21acc8f95123aadb660ff21a01176dea882a096",
    "daf": "48a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "f5e96e60f429ad1b96eedc1e1617abc548145bbb4042f9a08f03a45a8c0099db",
-    "auditedSourceFingerprint": "ff01adfda48c514450a6ff6c139354219fe1a589087f19ed632b1cd94170f0c2",
-    "auditorContextId": "ae6bae6fea41c7507",
+    "auditedSemanticFingerprint": "250551f254f18f5b4fc391b5fbf9eaac6a5edba89fc6a59796438168d38f35f2",
+    "auditedSourceFingerprint": "4ef0b2e76e645d76036baa0cc2be13f1db3ba3e5b829cd69d06cc80c634ed80f",
+    "auditorContextId": "adf2ef61bb0e14d59",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -548752,7 +549485,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 23 to 27 ask whether a verbal analogy applies, so question fits.",
+      "note": "Line 24 asks מהו about a thought at the scooping, so question fits.",
       "path": "argumentFlow[yoma-048a-l23].type"
      },
      {
@@ -548772,7 +549505,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "It is brought with the come-and-hear formula to resolve the query, so proof fits.",
+      "note": "The words תא שמע introduce a teaching offered to decide the question, so proof fits.",
       "path": "argumentFlow[yoma-048a-l27].type"
      },
      {
@@ -548792,12 +549525,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 30 to 32 spell out the chain of inference, so reasoning fits.",
+      "note": "Lines 30 to 32 lay out the chain of inference behind the proof, so reasoning fits.",
       "path": "argumentFlow[yoma-048a-l30].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "A verbal analogy followed by a two-step inference from purity law suits an advanced label.",
+      "note": "A verbal analogy, a cited teaching and a two-step inference to the law of thought make it advanced.",
       "path": "difficulty"
      },
      {
@@ -548902,7 +549635,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The lines argue how one disqualification implies another rather than issuing a ruling, so conceptual fits.",
+      "note": "The takeaway is a chain linking touch, overnight leaving and thought, a conceptual relation that states no ruling.",
       "path": "learning.takeaway.type"
      },
      {
@@ -548952,7 +549685,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The three links follow one from another, so sequence fits.",
+      "note": "Three links that follow one from another form a sequence.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -548962,7 +549695,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "It depicts a person touching the contents, so action fits.",
+      "note": "A person touching the incense is an event, so action fits.",
       "path": "visualizableElements[1].type"
      }
     ],
@@ -548991,7 +549724,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא מהו | הוסיף רבי עקיבא (הקומץ) והקטורת",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | לקומץ בארעיתיה דמנא | (הקומץ) והקטורת",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
@@ -549020,8 +549753,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        }
       ],
       "verdict": "SUPPORTED"
@@ -549043,9 +549776,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מחוקות ולא גדושות אלא טפופות | נתפזר הקטורת ממלוא חפניו מהו",
+      "note": "Verified Hebrew: בעי רב פפא מלא חפניו | מחוקות ולא גדושות אלא טפופות | נתפזר הקטורת ממלוא חפניו מהו",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
        {
         "daf": "48a",
         "endVilnaLine": 10,
@@ -549081,8 +549819,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 7,
-        "startVilnaLine": 7
+        "endVilnaLine": 9,
+        "startVilnaLine": 9
        }
       ],
       "verdict": "SUPPORTED"
@@ -549090,7 +549828,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והא ליכא תיקו | בעינן וליכא תיקו | ולא פסולה תיקו",
+      "note": "Verified Hebrew: והא ליכא תיקו | וליכא תיקו | ולא פסולה תיקו",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
@@ -549133,8 +549871,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
        }
       ],
       "verdict": "SUPPORTED"
@@ -549142,7 +549880,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | הוסיף רבי עקיבא (הקומץ) והקטורת",
+      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | הוסיף רבי עקיבא (הקומץ) והקטורת | בטבול יום",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
@@ -549159,6 +549897,11 @@
         "daf": "48a",
         "endVilnaLine": 28,
         "startVilnaLine": 28
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -549185,8 +549928,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 29,
-        "startVilnaLine": 29
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
        }
       ],
       "verdict": "SUPPORTED"
@@ -549194,9 +549937,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
+      "note": "Verified Hebrew: נמי מחשבה | חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
       "path": "dafLevel.glossary[4].en",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
+       },
        {
         "daf": "48a",
         "endVilnaLine": 24,
@@ -549232,8 +549980,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 26,
-        "startVilnaLine": 26
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
        }
       ],
       "verdict": "SUPPORTED"
@@ -549241,13 +549989,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | בעי מר בר רב אשי אפכיה למנא ודבקיה | והא ליכא תיקו | בעינן וליכא תיקו | שאמרו מחוקות או גדושות | לרב אשי ת\"ש מלא חפניו שאמרו | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט | נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | דת\"ר ולקח מדם הפר מדם הנפש | אלא ש\"מ מאי מדם הפר דם מהפר | וקסבר גורעין ומוסיפין ודורשין | נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ולא פסולה תיקו | פפא חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | לא א\"ל רב שימי בר אשי לרב פפא ת\"ש | והלבונה והגחלים שאם נגע טבול יום | בעי רב פפא",
+      "note": "Verified Hebrew: דבקיה לקומץ בדופניה דמנא | רב פפא דבקיה | בעי מר בר רב אשי | לקומץ בארעיתיה דמנא | אפכיה למנא ודבקיה | והא ליכא תיקו | וליכא תיקו | בעי רב פפא מלא חפניו | מחוקות או גדושות | א\"ל רבי אבא | לרב אשי ת\"ש | מחוקות ולא גדושות אלא טפופות | צף בגובה מעט | נשפך הדם על הרצפה ואספו פסול | מן הכלי על הרצפה ואספו כשר | דת\"ר ולקח מדם הפר | מדם הפר דם | מהפר יקבלנו | וקסבר גורעין ומוסיפין ודורשין | נתפזר הקטורת ממלוא חפניו מהו | ידו כצואר בהמה דמי ופסולה | ככלי שרת דמי ולא פסולה | ולא פסולה תיקו | חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | מה התם מהניא בה | א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת | והלבונה והגחלים שאם נגע טבול יום | בעי רב פפא",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 1,
         "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 4,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        },
        {
         "daf": "48a",
@@ -549263,6 +550026,16 @@
         "daf": "48a",
         "endVilnaLine": 7,
         "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
        },
        {
         "daf": "48a",
@@ -549301,8 +550074,13 @@
        },
        {
         "daf": "48a",
-        "endVilnaLine": 19,
-        "startVilnaLine": 19
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
        },
        {
         "daf": "48a",
@@ -549326,6 +550104,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 24,
         "startVilnaLine": 24
        },
@@ -549336,8 +550119,18 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 27,
         "startVilnaLine": 27
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
        },
        {
         "daf": "48a",
@@ -549363,7 +550156,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב | פפא חישב בחפינת קטורת מהו",
+      "note": "Verified Hebrew: פפא חישב בחפינת | חישב בחפינת קטורת מהו",
       "path": "argumentFlow[yoma-048a-l23].label",
       "supportingLines": [
        {
@@ -549454,13 +550247,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: בעי רב",
+      "note": "Verified Hebrew: פפא חישב בחפינת",
       "path": "argumentFlow[yoma-048a-l23].speaker",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 23
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
        }
       ],
       "verdict": "SUPPORTED"
@@ -549468,7 +550261,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | מה התם מהניא בה | הכא נמי מהניא בה מחשבה | על מנת להקטירה למחר",
+      "note": "Verified Hebrew: חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | מה התם מהניא בה | מחשבה הכא נמי מהניא בה מחשבה או | על מנת להקטירה למחר",
       "path": "argumentFlow[yoma-048a-l23].text",
       "supportingLines": [
        {
@@ -549502,7 +550295,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 23 to 27 ask whether a verbal analogy applies, so question fits.",
+      "note": "Line 24 asks מהו about a thought at the scooping, so question fits.",
       "path": "argumentFlow[yoma-048a-l23].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -549518,7 +550311,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לא א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת",
+      "note": "Verified Hebrew: א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת",
       "path": "argumentFlow[yoma-048a-l27].label",
       "supportingLines": [
        {
@@ -549609,7 +550402,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לא א\"ל רב שימי בר אשי לרב פפא ת\"ש",
+      "note": "Verified Hebrew: א\"ל רב שימי בר אשי לרב פפא ת\"ש",
       "path": "argumentFlow[yoma-048a-l27].speaker",
       "supportingLines": [
        {
@@ -549623,9 +550416,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוסיף רבי עקיבא (הקומץ) והקטורת | והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | מאחת עשרה מעלות | מצרף כל מה שבתוכו | נגע בכולו",
+      "note": "Verified Hebrew: א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת | והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | שזו היא מאחת עשרה מעלות | מצרף כל מה שבתוכו להיות כאלו | נגע בכולו",
       "path": "argumentFlow[yoma-048a-l27].text",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
+       },
        {
         "daf": "48a",
         "endVilnaLine": 28,
@@ -549662,7 +550460,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "It is brought with the come-and-hear formula to resolve the query, so proof fits.",
+      "note": "The words תא שמע introduce a teaching offered to decide the question, so proof fits.",
       "path": "argumentFlow[yoma-048a-l27].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -549678,9 +550476,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה",
+      "note": "Verified Hebrew: מדפסל טבול יום פסלה נמי לינה | ומדלינה | פסלה פסלה נמי מחשבה",
       "path": "argumentFlow[yoma-048a-l30].label",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
+       },
        {
         "daf": "48a",
         "endVilnaLine": 31,
@@ -549769,13 +550572,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קא סלקא דעתך",
+      "note": "Verified Hebrew: קא סלקא דעתך | מדפסל טבול יום פסלה נמי לינה",
       "path": "argumentFlow[yoma-048a-l30].speaker",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 30,
         "startVilnaLine": 30
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
        }
       ],
       "verdict": "SUPPORTED"
@@ -549783,13 +550591,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קא סלקא דעתך | מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה | אלמא קידשה הכלי קדושת | לינה פסלה נמי מחשבת לינה כשחישב",
+      "note": "Verified Hebrew: קא סלקא דעתך | מדפסל טבול יום פסלה נמי לינה | ומדלינה | פסלה פסלה נמי מחשבה | אלמא קידשה הכלי קדושת | מחשבת לינה כשחישב | להקטירה למחר",
       "path": "argumentFlow[yoma-048a-l30].text",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 30,
         "startVilnaLine": 30
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
        },
        {
         "daf": "48a",
@@ -549810,6 +550623,11 @@
         "daf": "48a",
         "endVilnaLine": 30,
         "startVilnaLine": 30
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -549817,7 +550635,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 30 to 32 spell out the chain of inference, so reasoning fits.",
+      "note": "Lines 30 to 32 lay out the chain of inference behind the proof, so reasoning fits.",
       "path": "argumentFlow[yoma-048a-l30].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -549825,7 +550643,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "A verbal analogy followed by a two-step inference from purity law suits an advanced label.",
+      "note": "A verbal analogy, a cited teaching and a two-step inference to the law of thought make it advanced.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -549833,8 +550651,37 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו | יליף מלא מלא ממנחה | על מנת להקטירה למחר",
+      "note": "Verified Hebrew: חישב בחפינת קטורת מהו | על מנת להקטירה למחר | מה התם מהניא בה | מחשבה הכא נמי מהניא בה מחשבה או",
       "path": "display.hint",
+      "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 23,
+        "startVilnaLine": 23
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: חישב בחפינת קטורת מהו | מה התם מהניא בה",
+      "path": "display.title",
       "supportingLines": [
        {
         "daf": "48a",
@@ -549845,11 +550692,6 @@
         "daf": "48a",
         "endVilnaLine": 25,
         "startVilnaLine": 25
-       },
-       {
-        "daf": "48a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 23
        }
       ],
       "verdict": "SUPPORTED"
@@ -549857,21 +550699,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו",
-      "path": "display.title",
-      "supportingLines": [
-       {
-        "daf": "48a",
-        "endVilnaLine": 24,
-        "startVilnaLine": 24
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו | על מנת להקטירה למחר | יליף מלא מלא ממנחה | הכא נמי מהניא בה מחשבה | לא א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת | במקצתן פסל את כולן | קא סלקא דעתך | מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה | למתניתין דמעילה | ובמחוסר כפורים ובלינה | בעי רב פפא",
+      "note": "Verified Hebrew: פפא חישב בחפינת | חישב בחפינת קטורת מהו | על מנת להקטירה למחר | יליף מלא מלא ממנחה | מה התם מהניא בה | מחשבה הכא נמי מהניא בה מחשבה או | א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת | והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | קא סלקא דעתך | מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה | למתניתין דמעילה | ובמחוסר כפורים ובלינה | בעי רב פפא",
       "path": "display.whats",
       "supportingLines": [
        {
@@ -549881,8 +550709,18 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 23,
         "startVilnaLine": 23
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
        },
        {
         "daf": "48a",
@@ -549906,6 +550744,11 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 30,
         "startVilnaLine": 30
        },
@@ -549945,7 +550788,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
+      "note": "Verified Hebrew: חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
       "path": "glossary[0].en",
       "supportingLines": [
        {
@@ -549978,13 +550821,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מחשבה",
+      "note": "Verified Hebrew: נמי מחשבה",
       "path": "glossary[0].translit",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 26,
-        "startVilnaLine": 26
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
        }
       ],
       "verdict": "SUPPORTED"
@@ -550025,7 +550868,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לינה",
+      "note": "Verified Hebrew: ומדלינה",
       "path": "glossary[1].translit",
       "supportingLines": [
        {
@@ -550039,7 +550882,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | הוסיף רבי עקיבא (הקומץ) והקטורת | במקצתן פסל את כולן",
+      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | הוסיף רבי עקיבא (הקומץ) והקטורת",
       "path": "glossary[2].en",
       "supportingLines": [
        {
@@ -550049,13 +550892,13 @@
        },
        {
         "daf": "48a",
-        "endVilnaLine": 28,
-        "startVilnaLine": 28
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        },
        {
         "daf": "48a",
-        "endVilnaLine": 30,
-        "startVilnaLine": 30
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
        }
       ],
       "verdict": "SUPPORTED"
@@ -550082,8 +550925,8 @@
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 29,
-        "startVilnaLine": 29
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
        }
       ],
       "verdict": "SUPPORTED"
@@ -550115,13 +550958,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: יליף מלא מלא ממנחה | לא א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת | מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה",
+      "note": "Verified Hebrew: פפא חישב בחפינת | יליף מלא מלא ממנחה | מחשבה הכא נמי מהניא בה מחשבה או | א\"ל רב שימי בר אשי לרב פפא ת\"ש | הוסיף רבי עקיבא (הקומץ) והקטורת | במקצתן פסל את כולן | מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה",
       "path": "learning.coreMove",
       "supportingLines": [
        {
         "daf": "48a",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 25,
         "startVilnaLine": 25
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
        },
        {
         "daf": "48a",
@@ -550132,6 +550985,11 @@
         "daf": "48a",
         "endVilnaLine": 28,
         "startVilnaLine": 28
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        },
        {
         "daf": "48a",
@@ -550149,7 +551007,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מה התם מהניא בה | יליף מלא מלא ממנחה | הכא נמי מהניא בה מחשבה",
+      "note": "Verified Hebrew: מה התם מהניא בה | יליף מלא מלא ממנחה | מחשבה הכא נמי מהניא בה מחשבה או",
       "path": "learning.coreTension",
       "supportingLines": [
        {
@@ -550173,7 +551031,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
+      "note": "Verified Hebrew: חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
@@ -550192,9 +551050,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: על מנת להקטירה למחר",
+      "note": "Verified Hebrew: חישב בחפינת קטורת מהו | על מנת להקטירה למחר",
       "path": "learning.learningBlocker",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
        {
         "daf": "48a",
         "endVilnaLine": 23,
@@ -550225,13 +551088,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לא א\"ל רב שימי בר אשי לרב פפא ת\"ש | פסלה פסלה נמי מחשבה | בעי רב פפא",
+      "note": "Verified Hebrew: א\"ל רב שימי בר אשי לרב פפא ת\"ש | קא סלקא דעתך | מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה | בעי רב פפא",
       "path": "learning.resolution",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 27,
         "startVilnaLine": 27
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
        },
        {
         "daf": "48a",
@@ -550249,7 +551122,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לא א\"ל רב שימי בר אשי לרב פפא ת\"ש | מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה | לינה פסלה נמי מחשבת לינה כשחישב",
+      "note": "Verified Hebrew: א\"ל רב שימי בר אשי לרב פפא ת\"ש | מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה | מחשבת לינה כשחישב | להקטירה למחר",
       "path": "learning.takeaway.text",
       "supportingLines": [
        {
@@ -550271,6 +551144,11 @@
         "daf": "48a",
         "endVilnaLine": 30,
         "startVilnaLine": 30
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -550278,7 +551156,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The lines argue how one disqualification implies another rather than issuing a ruling, so conceptual fits.",
+      "note": "The takeaway is a chain linking touch, overnight leaving and thought, a conceptual relation that states no ruling.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -550294,13 +551172,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: על מנת להקטירה למחר",
+      "note": "Verified Hebrew: יליף מלא מלא ממנחה | מחשבה הכא נמי מהניא בה מחשבה או",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 23
+        "endVilnaLine": 25,
+        "startVilnaLine": 25
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
        }
       ],
       "verdict": "SUPPORTED"
@@ -550308,13 +551191,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו",
+      "note": "Verified Hebrew: פפא חישב בחפינת | מחשבה הכא נמי מהניא בה מחשבה או",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 24,
         "startVilnaLine": 24
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 26,
+        "startVilnaLine": 26
        }
       ],
       "verdict": "SUPPORTED"
@@ -550330,13 +551218,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה",
+      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | קא סלקא דעתך | מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה",
       "path": "misconceptions[1].correction",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 29,
         "startVilnaLine": 29
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        },
        {
         "daf": "48a",
@@ -550354,13 +551252,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: במקצתן פסל את כולן",
+      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | פסלה פסלה נמי מחשבה",
       "path": "misconceptions[1].misconception",
       "supportingLines": [
        {
         "daf": "48a",
-        "endVilnaLine": 30,
-        "startVilnaLine": 30
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
        }
       ],
       "verdict": "SUPPORTED"
@@ -550368,7 +551271,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: יליף מלא מלא ממנחה | מה התם מהניא בה | הכא נמי מהניא בה מחשבה",
+      "note": "Verified Hebrew: יליף מלא מלא ממנחה | מה התם מהניא בה | מחשבה הכא נמי מהניא בה מחשבה או",
       "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
@@ -550392,9 +551295,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפא חישב בחפינת קטורת מהו",
+      "note": "Verified Hebrew: פפא חישב בחפינת | חישב בחפינת קטורת מהו",
       "path": "quizSeeds[0].question",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
        {
         "daf": "48a",
         "endVilnaLine": 24,
@@ -550454,9 +551362,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה",
+      "note": "Verified Hebrew: מדפסל טבול יום פסלה נמי לינה | ומדלינה | פסלה פסלה נמי מחשבה",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
+       },
        {
         "daf": "48a",
         "endVilnaLine": 31,
@@ -550473,13 +551386,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוסיף רבי עקיבא (הקומץ) והקטורת | פסלה פסלה נמי מחשבה",
+      "note": "Verified Hebrew: הוסיף רבי עקיבא (הקומץ) והקטורת | והלבונה והגחלים שאם נגע טבול יום | פסלה פסלה נמי מחשבה",
       "path": "quizSeeds[1].question",
       "supportingLines": [
        {
         "daf": "48a",
         "endVilnaLine": 28,
         "startVilnaLine": 28
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 29,
+        "startVilnaLine": 29
        },
        {
         "daf": "48a",
@@ -550596,9 +551514,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מדפסל טבול יום פסלה נמי לינה | פסלה פסלה נמי מחשבה",
+      "note": "Verified Hebrew: מדפסל טבול יום פסלה נמי לינה | ומדלינה | פסלה פסלה נמי מחשבה",
       "path": "visualizableElements[0].item",
       "supportingLines": [
+       {
+        "daf": "48a",
+        "endVilnaLine": 31,
+        "startVilnaLine": 31
+       },
        {
         "daf": "48a",
         "endVilnaLine": 31,
@@ -550615,7 +551538,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The three links follow one from another, so sequence fits.",
+      "note": "Three links that follow one from another form a sequence.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -550623,14 +551546,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: במקצתן פסל את כולן | והלבונה והגחלים שאם נגע טבול יום | מצרף כל מה שבתוכו",
+      "note": "Verified Hebrew: והלבונה והגחלים שאם נגע טבול יום | במקצתן פסל את כולן | מצרף כל מה שבתוכו להיות כאלו | נגע בכולו",
       "path": "visualizableElements[1].item",
       "supportingLines": [
-       {
-        "daf": "48a",
-        "endVilnaLine": 30,
-        "startVilnaLine": 30
-       },
        {
         "daf": "48a",
         "endVilnaLine": 29,
@@ -550638,7 +551556,17 @@
        },
        {
         "daf": "48a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
+       },
+       {
+        "daf": "48a",
         "endVilnaLine": 27,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "48a",
+        "endVilnaLine": 30,
         "startVilnaLine": 27
        }
       ],
@@ -550647,125 +551575,125 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "It depicts a person touching the contents, so action fits.",
+      "note": "A person touching the incense is an event, so action fits.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-48a-l1",
+    "reviewId": "mc1-48a-l3",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared every field with lines 23 to 32; no leftover wrong wording found."
+       "note": "Checked the incense thought topic against lines 23-32; no wrong fact carried over."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked the named askers and sources against lines 23 to 32."
+       "note": "Checked the speakers in the incense thought topic against the names on lines 23-32: Rav Pappa, Rav Shimi bar Ashi and Rabbi Akiva."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared speakers across steps, quiz and prose for lines 23 to 32; they agree."
+       "note": "Compared speaker fields, labels, whats and quiz text in the incense thought topic; they agree on Rav Pappa, Rav Shimi bar Ashi and Rabbi Akiva."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Read takeaway, memory anchor and quiz against the resolution for lines 23 to 32."
+       "note": "Read takeaway, memory anchor and aha in the incense thought topic; each matches the ending: a proof is offered and no ruling follows before the next question."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "Checked teiku or open endings against resolution and bottom line for lines 23 to 32."
+       "note": "Compared resolution and finalRuling in the incense thought topic with the ending: a proof is offered and no ruling follows before the next question."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Compared fields with 48b opening lines; nothing from there is stated."
+       "note": "Looked for anything from 48b (coals raking, carrying in the left hand) in the incense thought topic; none present."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Matched each field to Gemara or Rashi words for lines 23 to 32."
+       "note": "Matched each sentence of the incense thought topic to lines 23-32 or the Rashi shown on them."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Read each quiz question and answer against lines 23 to 32."
+       "note": "Read every quiz question and answer in the incense thought topic against lines 23-32."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "Checked the finalRuling field, filled or empty, against lines 23 to 32."
+       "note": "Checked finalRuling: empty, as no line states a ruling."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Read title, what's-here text and daf summary against lines 23 to 32."
+       "note": "Read display.whats and the page summary sentences on the incense thought topic against lines 23-32."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Read all learning fields against lines 23 to 32; strawman wording noted only as S3 entries where present."
+       "note": "Read all learning fields of the incense thought topic against lines 23-32."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Read misconceptions and corrections against lines 23 to 32."
+       "note": "Read the misconception and correction pairs of the incense thought topic against lines 23-32."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "Checked any related-topic reason against the named topic."
+       "note": "No related topics are listed for this topic."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Checked each visual item against lines 23 to 32."
+       "note": "Read the visualizable element prose of the incense thought topic against lines 23-32 and the Rashi there."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Checked step and quiz line links; some omit a shared last line, allowed under P2."
+       "note": "Followed step and quiz links of the incense thought topic; each lands on the named segment within lines 23-32."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All step and quiz links fall within lines 23 to 32."
+       "note": "Checked every step and quiz line number of the incense thought topic falls within 23-32."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-48a-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-48a-d1 (opus) and mc1-48a-d2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
+     "reviewId": "mc1-48a-c2",
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-48a-c2 (sonnet) and mc1-48a-c1 (opus) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
-    "reviewId": "mc1-48a-d1",
-    "reviewedSemanticFingerprint": "eea4c01b54da3c3a043eedc71d86c7655d5f420b068de10eaeaf82df51d20247",
-    "reviewedSourceFingerprint": "ab77bb50066ce31eaec77b78e132adb6d7daf459cd1437e0000f42e60f4493f3",
-    "reviewerContextId": "a730c956c4e9f9dd0",
+    "reviewId": "mc1-48a-c2",
+    "reviewedSemanticFingerprint": "f5e96e60f429ad1b96eedc1e1617abc548145bbb4042f9a08f03a45a8c0099db",
+    "reviewedSourceFingerprint": "ff01adfda48c514450a6ff6c139354219fe1a589087f19ed632b1cd94170f0c2",
+    "reviewerContextId": "a46faf8e7704cfd9d",
     "sourceFirst": true,
     "verdict": "REPAIR_REQUIRED"
    },
-   "repairRef": "d4e77ade41d205f6ef6ba4efcaa5ac11c0c54a7b",
+   "repairRef": "e11c44cf08aeaf3d143fc2d0de1f6cca670586b0",
    "secondPass": {
     "evidence": {
-     "reviewId": "mc1-48a-c1",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-48a-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-48a-c2 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "reviewId": "mc1-48a-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-48a-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-48a-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
     },
-    "reviewId": "mc1-48a-c1",
-    "reviewedSemanticFingerprint": "f5e96e60f429ad1b96eedc1e1617abc548145bbb4042f9a08f03a45a8c0099db",
-    "reviewedSourceFingerprint": "ff01adfda48c514450a6ff6c139354219fe1a589087f19ed632b1cd94170f0c2",
-    "reviewerContextId": "a4165fde457967e57",
+    "reviewId": "mc1-48a-c5",
+    "reviewedSemanticFingerprint": "250551f254f18f5b4fc391b5fbf9eaac6a5edba89fc6a59796438168d38f35f2",
+    "reviewedSourceFingerprint": "4ef0b2e76e645d76036baa0cc2be13f1db3ba3e5b829cd69d06cc80c634ed80f",
+    "reviewerContextId": "a915d2199ceecdcba",
     "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "f5e96e60f429ad1b96eedc1e1617abc548145bbb4042f9a08f03a45a8c0099db",
-   "sourceFingerprint": "ff01adfda48c514450a6ff6c139354219fe1a589087f19ed632b1cd94170f0c2",
+   "semanticFingerprint": "250551f254f18f5b4fc391b5fbf9eaac6a5edba89fc6a59796438168d38f35f2",
+   "sourceFingerprint": "4ef0b2e76e645d76036baa0cc2be13f1db3ba3e5b829cd69d06cc80c634ed80f",
    "state": "CERTIFIED",
    "sugyaId": "yoma-048a-s05"
   },

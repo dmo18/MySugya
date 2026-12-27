@@ -3,13 +3,13 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "48a",
- "candidateFingerprint": "d62d1cc9216705dcfcec1a172841ef9c073884f3e8a40fff7308956696bb3e02",
+ "candidateFingerprint": "d0183a95b1991248e9ae6dc4279fff783cdc63cc560a1e1d7a2748804d4a94f0",
  "layerFingerprints": {
-  "writeup": "00918f2dc302beb1578a1d6a8fd599430638b53bbdb1bada368fe1e68361c631",
+  "writeup": "3e7b40df6205a026ad5c779183c9f63a2f3a5dee422acdd57f753606dcd5e39c",
   "rashiEn": "349c161975a2711aac0264fdd41184954224ceb4432df41141949a1c0acebcfa",
-  "rashiLink": "6047dd4106a2daf60b5b1936f3fc448aaf6f15af31f08475b8adf0de8cf06daf",
-  "segmentEn": "09289dbd2f300b1d528fa535503c391072ead790769fff86723a6a07f958f563",
-  "layout": "72ce73fdbc4de50ffc0d525a9caf6bdddfd5573512b16ac982c0bd151a6ef26a",
+  "rashiLink": "e03c684964a313845b533df34ef50aa9f9d8581e3b069fee4bfe03dbf804b911",
+  "segmentEn": "0199c92d2697d5b0ebf8734640970eda157b534d7f82efb04775bd5252c0c9d2",
+  "layout": "4dac83d73585307c7682813cd289c94c6314d54c07b6364f386cc7e7cf2e3675",
   "rashiHe": "8148b83e362e033d554e49a8fe164b1033453b99ecafc75e1ca1c87f235a1469"
  },
  "reviews": [
@@ -126,22 +126,158 @@
     "handback": "b7a9438b144b6c5b7eaf1d33c37fa40c1395d2afb655a931c661c9c16c194a9b"
    },
    "ledgerEntries": 222,
-   "ledgerClaims": 431,
+   "ledgerClaims": 431
+  },
+  {
+   "reviewId": "mc1-48a-c3",
+   "contextId": "a5b3f4f3b471bf9d8",
+   "role": "discovery",
+   "candidateFingerprint": "8be0805bc0f92fe7e54c2d30ab3e4f96226386667bc268eb394ea25d8b39a366",
+   "reviewerModel": "opus",
+   "agentId": "a5b3f4f3b471bf9d8",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "b0cc9c6b2f0446cba127334c4ec2bbe4cb61d2f1fafd71c9ad2ebf3501163ac0",
+    "handback": "49f5bef72f924abcc37501dce8561d9548c1c78e048b27a851dd021c193a9a95",
+    "key": "8fbc5db68f982c3161082f306ef5792f22c9fdab6d8f9dbe2ec3ba2524856c3a"
+   }
+  },
+  {
+   "reviewId": "mc1-48a-c4",
+   "contextId": "a8d80106766715255",
+   "role": "discovery",
+   "candidateFingerprint": "8be0805bc0f92fe7e54c2d30ab3e4f96226386667bc268eb394ea25d8b39a366",
+   "reviewerModel": "sonnet",
+   "agentId": "a8d80106766715255",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "5aa2ec2bd15ca409c41fa07fcd50c976fc6bd9cc7076621c38e0e38def05d584",
+    "handback": "72b391774fed609100b15785af83e71024694e3701f8485def315d51a09ae87c",
+    "key": "21f107775640e7cf4a63385ac0f7f70e2165b33400fea69bcfa1d2dec771ea42"
+   }
+  },
+  {
+   "reviewId": "mc1-48a-l2",
+   "contextId": "a05e51d31a8e535b7",
+   "role": "ledger",
+   "candidateFingerprint": "8be0805bc0f92fe7e54c2d30ab3e4f96226386667bc268eb394ea25d8b39a366",
+   "reviewerModel": "sonnet",
+   "agentId": "a05e51d31a8e535b7",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "6c6d52e452886d342e0a44973e32187f70623738c2d9a9a78de0a2a00c53e49a",
+    "handback": "dd98878ed681588d07f9df7f15e08bd9c36da979e0a44f6c1a53ed75dd9cc397"
+   },
+   "ledgerEntries": 222,
+   "ledgerClaims": 436
+  },
+  {
+   "reviewId": "mc1-48a-c5",
+   "contextId": "a915d2199ceecdcba",
+   "role": "confirmation",
+   "candidateFingerprint": "d0183a95b1991248e9ae6dc4279fff783cdc63cc560a1e1d7a2748804d4a94f0",
+   "reviewerModel": "opus",
+   "agentId": "a915d2199ceecdcba",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "e78b2ec5a5b3704df1f71c541b5540bef158697a19c98bde6febf72217236ae7",
+    "handback": "303867e7c69395082582d66f2100fff12717a331e17a094344739fc393d1ae4e",
+    "key": "a55d46905cd4b3b71af53aec3ad095e97921a6c65a87b6c06fe61db7bb6a6e1c"
+   }
+  },
+  {
+   "reviewId": "mc1-48a-c6",
+   "contextId": "a2785becb65b2d883",
+   "role": "confirmation",
+   "candidateFingerprint": "d0183a95b1991248e9ae6dc4279fff783cdc63cc560a1e1d7a2748804d4a94f0",
+   "reviewerModel": "sonnet",
+   "agentId": "a2785becb65b2d883",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "ffd184dcb3d6c61e4cbb89f693ae2093d5b2fadb90b3abcdff8aa85636367a8f",
+    "handback": "38473f381191eddbda1ba69a9d5d4b41823614694c0a2c2ef9483a45753f6ac5",
+    "key": "cce83ae18ec8e31b09bae9e17ff084c34fba8fc0b55b1ef43597b97ac4b5fcf6"
+   }
+  },
+  {
+   "reviewId": "mc1-48a-l3",
+   "contextId": "adf2ef61bb0e14d59",
+   "role": "ledger",
+   "candidateFingerprint": "d0183a95b1991248e9ae6dc4279fff783cdc63cc560a1e1d7a2748804d4a94f0",
+   "reviewerModel": "sonnet",
+   "agentId": "adf2ef61bb0e14d59",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "c4be77c2299e68d192328c0d35ce88432f28e8df4f2d3e3555781d9e33a090e0",
+    "handback": "f228aa6522418fd72878a43678f7cbcfaa0d23a41ca436438cb05350efba2001"
+   },
+   "ledgerEntries": 222,
+   "ledgerClaims": 560,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "05ef0add616a8f82dc26dc0c25246b08add17164466fe8848e3bf8f64d792371",
- "independentRulingsSha256": "4e9f12957b8684b48aef867b21100cf019feb71ada98d25bfaecd7d8ee32fbf6",
+ "adjudicationSha256": "9100780baa2ad1fae1d625b38e908820dadde34581f482458a2a2d0d186efc05",
+ "independentRulingsSha256": "1ea9bf1a2855b27b2197e116cfdbf96a95b98a531d63d98a7f45f916412f2356",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 5
+  "S3": 3
  },
  "ownerFlaggedFindings": [
   "mc1-48a-d1 F126"
  ],
  "ownerLayerFlags": [
-  "mc1-48a-d1 F126: Sefaria's English on yoma-048a-l23: The words compared are \"full\" and \"full\"; the meal offering has a fist, not handfuls. (version 1 of the page; the line was corrected through the correction file before the final version)"
+  "mc1-48a-d1 F126: Sefaria's English on yoma-048a-l23: The words compared are \"full\" and \"full\"; the meal offering has a fist, not handfuls. (version 1 of the page; the line was corrected through the correction file before the final version)",
+  "mc1-48a-c3 F17: Sefaria's English on yoma-048a-l10 places both cited clauses in Zevachim 32a; by Rashi only the second is there.",
+  "mc1-48a-c5 F13 and mc1-48a-c6 F11: the same Zevachim 32a gloss on yoma-048a-l10 in the final version."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
@@ -153,6 +289,8 @@
  "notes": [
   "The page as found largely described material that is not on this amud; it was rewritten from the Hebrew before the first repaired version was reviewed.",
   "The Rashi helper English of 41a to 50b was corrected in one batch pull request (docs/reports/rashi-step6-batch-measured-41a-50b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 41a to 50b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md)."
+  "The shown Sefaria English of 41a to 50b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-41a-50b-2026-12-22.md).",
+  "Opened again on 2026-12-27 to add the one Gemara segment the page lacked (Yoma 48a.12, printed line 32, found by the outside audit). In the same pass three weak learner-error texts were replaced and two source links were extended to line 10; the whole page was then measured again.",
+  "The reviews of version 3 showed that the page-end Rashi catchword (line 42) has to follow the new last line. Version 4 moves that one link and completes the tevul yom glossary entry."
  ]
 }

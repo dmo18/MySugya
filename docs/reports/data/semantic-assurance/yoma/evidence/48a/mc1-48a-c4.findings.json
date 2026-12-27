@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-48a-c4",
+ "daf": "48a",
+ "pageReading": "L1-3: Rav Pappa (continued from 47b) asks about a kometz stuck to the side of the vessel: within the vessel (met) or properly placed (not met); teiku. L4-7: Mar bar Rav Ashi asks about an overturned vessel with the kometz stuck to its underside; same two sides; teiku. L7-10: Rav Pappa asks whether the full handfuls are level or heaped; Rabbi Abba tells Rav Ashi: neither, but tefufot. L10-12: cited teaching (tenan hatam): blood spilled on the floor and gathered is disqualified, from the vessel to the floor and gathered is valid. L12-20: Gemara asks the source; baraita on 'and he shall take from the blood of the bull'; blood from the bull he shall receive, since Rav Yehuda requires all the blood; one subtracts, adds and expounds. L20-23: Rav Pappa: scattered incense from his handfuls, is the hand like a neck or a service vessel; teiku. L23-27: Rav Pappa: a thought at the scooping of the incense, by gezera shava melo melo from the meal offering? L27-32: Rav Shimi bar Ashi cites Rabbi Akiva on tevul yom; assumption: tevul yom, so overnight, so thought. L32-33: Rav Pappa opens another question (hishev), cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].glossary[0].en",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi raises it. Rabbi Abba cites the teaching to Rav Pappa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "בעי רב פפא מלא חפניו"
+   },
+   "problem": "Rav Pappa raises the level-or-heaped question, and Rabbi Abba says 'come and hear' to Rav Ashi (א\"ל רבי אבא לרב אשי). The topic exchanges the two sages throughout, and contradicts the page summary.",
+   "fix": "Rav Pappa asks; Rabbi Abba cites the teaching to Rav Ashi (in every listed field)."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three rules are separate mishnayot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "נשפך הדם על הרצפה ואספו פסול"
+   },
+   "problem": "The cited text has two cases (spilled on the floor: disqualified; from the vessel onto the floor: valid), and Rashi says 'both of them' (ושתיהן). There is no third rule or case.",
+   "fix": "Say 'the two rules' / 'the two cases'."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "כשר מה\"מ"
+   },
+   "problem": "The question 'from where are these matters derived?' is asked by the anonymous Gemara; the baraita only begins after it with דת\"ר. The step's own text also says the Gemara asks.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Mishnah expounds the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "דת\"ר ולקח מדם הפר"
+   },
+   "problem": "The exposition of the verse is a baraita (דת\"ר), not the Mishnah.",
+   "fix": "The baraita expounds the verse"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts this reading",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "דאי סלקא דעתך מדם הפר"
+   },
+   "problem": "The Gemara rejects the reading that some of the blood is enough, because Rav Yehuda requires all of it. The correction says the opposite.",
+   "fix": "The Gemara rejects this reading because of Rav Yehuda's statement that the one who receives must receive all the blood of the bull."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line on an unresolved topic",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בעינן וליכא תיקו"
+   },
+   "problem": "Both questions end in teiku, so there is no ruling; the field must be empty and the page states no halakhic conclusion.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later ruling added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ולא פסולה תיקו"
+   },
+   "problem": "Nothing on the amud mentions the Rambam or any ruling; the question is left as teiku and 'this view' names no view.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation that reverses the meaning",
+   "quote": "and the two are taught alongside each other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ואינן זו בצד זו"
+   },
+   "problem": "Rashi says the two are NOT next to each other.",
+   "fix": "in another chapter (32a), and they are not next to each other,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "analogy regarding 'in his fist', perhaps one does expound it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מילי. דבעינן שירד מצואר בהמה"
+   },
+   "problem": "The English of Rashi lines 9 and 26 is exchanged. Line 9 says 'matters - that we require that it descend from the animal's neck'; line 26 (שוה לענין בקומצו דילמא דרשי לה) says 'analogy regarding in his fist, perhaps one does expound it'.",
+   "fix": "Swap the English of rashi[9] and rashi[26]."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "explicitly: the kometz, the incense, and the meal offering of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שזו היא מאחת עשרה מעלות"
+   },
+   "problem": "The English of Rashi lines 28 and 37 is exchanged. Line 28 says 'for this is one of the eleven stringencies stated'; line 37 (בהדיא הקומץ והקטורת ומנחת) says 'explicitly: the kometz, the incense, and the meal offering of'.",
+   "fix": "Swap the English of rashi[28] and rashi[37]."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "glossary[3].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 secondary detail narrowed",
+   "quote": "touching part of the incense and disqualifying all of it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29,
+     30
+    ],
+    "quote": "במקצתן פסל את כולן"
+   },
+   "problem": "Rabbi Akiva speaks of touching part of any of the listed items (kometz, incense, frankincense, coals), not only the incense.",
+   "fix": "his touching part of the kometz, incense, frankincense or coals and disqualifying all of them"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[42].links"
+   ],
+   "severity": "S3",
+   "rule": "P14 Rashi catchword placement",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "חישב"
+   },
+   "problem": "The Rashi catchword at the foot of the page is shown under yoma-048a-l30, whose text does not contain it; the natural place is under the last Gemara segment, yoma-048a-l32.",
+   "fix": "Link to yoma-048a-l32.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 385,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Which verse the baraita's 'and he shall take from the blood of the bull' cites (the shown English says Leviticus 4:5; the bare words also match Leviticus 16:14): cannot be decided from the packet.",
+  "Page references that Rashi or the English give to Menachot, Zevachim, Chagigah and Me'ilah were compared only with Rashi's own words, not looked up."
+ ]
+}

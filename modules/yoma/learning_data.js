@@ -131590,8 +131590,8 @@ const DAF_CONTENT = {
             correctedByStepId: "yoma-048a-l01"
           },
           {
-            misconception: "Mar bar Rav Ashi's case is settled because it is more unusual than Rav Pappa's.",
-            correction: "It too ends in teiku.",
+            misconception: "A kometz stuck to the bottom of an overturned vessel has not been placed inside the vessel.",
+            correction: "The Gemara says that if being placed inside it is what we need, that is met here (והא איכא). The doubt, left as teiku, is whether it must be placed in its proper way.",
             correctedByStepId: "yoma-048a-l04"
           }
         ],
@@ -131723,6 +131723,11 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-048a-l07",
                 vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-048a-l07",
+                vilnaLine: 10
               }
             ]
           }
@@ -131764,6 +131769,11 @@ const DAF_CONTENT = {
                 sourceType: "gemara",
                 lineId: "yoma-048a-l07",
                 vilnaLine: 9
+              },
+              {
+                sourceType: "gemara",
+                lineId: "yoma-048a-l07",
+                vilnaLine: 10
               }
             ]
           },
@@ -132124,7 +132134,7 @@ const DAF_CONTENT = {
         sugyaNumber: 5,
         lineRange: {
           startLineId: "yoma-048a-l23",
-          endLineId: "yoma-048a-l30",
+          endLineId: "yoma-048a-l32",
           startVilnaLine: 23,
           endVilnaLine: 32
         },
@@ -132143,7 +132153,7 @@ const DAF_CONTENT = {
             text: "Rav Shimi bar Ashi offers a proof that thought disqualifies the incense: it can be disqualified by a tevul yom, so also by being left overnight, so also by thought. Rashi: a thought of leaving it over, when he intended to burn it tomorrow."
           },
           ahaMoment: "Rabbi Akiva's teaching says nothing about thought. The proof reaches thought in two steps, by way of being left overnight.",
-          learningBlocker: "Learners may take the thought to be about a different offering. Rashi explains that he intended to burn the incense tomorrow.",
+          learningBlocker: "The Gemara says only that he had a thought, not what the thought was. Rashi explains that he intended to burn the incense tomorrow.",
           memoryAnchor: "Tevul yom, so overnight; overnight, so thought."
         },
         lines: [
@@ -132155,7 +132165,10 @@ const DAF_CONTENT = {
             sefaria_ref: "Yoma.48a.10", commentaries: { rashi: [], tosafot: [] } },
           { id: "yoma-048a-l30", kind: "gemara", he: "קָא סָלְקָא דַּעְתָּךְ:\nמִדְּפָסַל טְבוּל יוֹם — פָּסְלָה נָמֵי לִינָה. וּמִדְּלִינָה\nפָּסְלָה — פָּסְלָה נָמֵי מַחְשָׁבָה.",
             vilna_line: 30, en: "The Gemara explains: <b>It enters your mind</b> that <b>from</b> the fact that <b>one who immersed himself during the day disqualifies</b> these items by touch, therefore <b>leaving</b> them after their permitted time <b>likewise disqualifies</b> them; <b>and from</b> the fact that <b>leaving</b> them after their time <b>disqualifies</b> them, therefore <b>thought likewise disqualifies</b> them. Consequently, as incense is similar to flour with regard to ritual impurity, it is also disqualified by the priest’s improper thought.", en_lit: "It enters your mind from one who immersed himself during the day disqualifies leaving likewise disqualifies and from leaving disqualifies thought likewise disqualifies",
-            sefaria_ref: "Yoma.48a.11", commentaries: { rashi: [], tosafot: [] } }
+            sefaria_ref: "Yoma.48a.11", commentaries: { rashi: [], tosafot: [] } },
+          { id: "yoma-048a-l32", kind: "gemara", he: "בָּעֵי רַב פָּפָּא:",
+            vilna_line: 32, en: "§ <b>Rav Pappa raised</b> another <b>dilemma:</b>", en_lit: "Rav Pappa raised dilemma:",
+            sefaria_ref: "Yoma.48a.12", commentaries: { rashi: [], tosafot: [] } }
         ],
         argumentFlow: [
           {
@@ -132236,8 +132249,8 @@ const DAF_CONTENT = {
         prerequisiteKnowledge: [],
         misconceptions: [
           {
-            misconception: "Rav Pappa asks about scooping incense while thinking of a different offering.",
-            correction: "Rashi explains the thought as an intention to burn the incense tomorrow.",
+            misconception: "Rav Pappa states as settled that 'full', 'full' carries the law of thought from the meal offering to the incense.",
+            correction: "He raises it as a question: do we say that it is derived, so that thought takes effect here too, or not?",
             correctedByStepId: "yoma-048a-l23"
           },
           {
@@ -132325,7 +132338,7 @@ const DAF_CONTENT = {
       {
         he: "טְבוּל יוֹם",
         translit: "tevul yom",
-        en: "One who immersed that day; Rabbi Akiva's teaching speaks of his touching part of the incense and disqualifying all of it."
+        en: "One who immersed that day; Rabbi Akiva's teaching speaks of his touching part of the kometz, incense, frankincense or coals and disqualifying all of it."
       },
       {
         he: "מַחְשָׁבָה",
@@ -132926,7 +132939,7 @@ const DAF_CONTENT = {
         source: "talmud.dev",
         confidence: "helper",
         linkedGemaraLineIds: [
-          "yoma-048a-l30"
+          "yoma-048a-l32"
         ]
       }
     ],
