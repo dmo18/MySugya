@@ -1,0 +1,12 @@
+I wrote rulings on all 24 findings (13 from c5, 11 from c6) to /tmp/rv/mc1-48a-i3/rulings.json. There are no S1 or S2 confirmations and no ledger rulings.
+
+Counts: CONFIRMED 3, REJECTED 21, SPILLOVER 0.
+
+Confirmed findings:
+- mc1-48a-c5 F12, S3 (P2): in sugya 2, argumentFlow[0] and quizSeeds[0] link only line 11, but 'מן הכלי על הרצפה ואספו כשר' stands on line 12.
+- mc1-48a-c5 F13, S3, ownerLayer true: Sefaria's English on segments[yoma-048a-l10].en cites both rules as one mishna at Zevaḥim 32a. Rashi says the second is its own mishna: 'משנה היא לעצמה בפרק אחר (דף לב.) ואינן זו בצד זו'.
+- mc1-48a-c6 F11, S3, ownerLayer true: the same Sefaria gloss as c5 F13.
+
+The other 21 findings describe only planted changes, and the clean text at those places is correct.
+
+The Zevaḥim gloss is a judgment call. It could be argued as S2, because it sits beside a write-up that says the two rules are separate mishnayot. I kept it at S3 because both rules and their outcomes are translated correctly and only the source reference is off.

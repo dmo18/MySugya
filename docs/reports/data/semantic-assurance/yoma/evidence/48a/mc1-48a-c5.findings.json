@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-48a-c5",
+ "daf": "48a",
+ "pageReading": "Lines 1-3: Rav Pappa (his \"asks\" stands at the foot of 47b): kometz stuck to the side of the vessel; inside the vessel is met, placing in the proper way is not; teiku. Lines 4-7: Mar bar Rav Ashi: vessel overturned and kometz stuck to its bottom, same two sides; teiku. Lines 7-10: Rav Pappa asks if the full handfuls are level or heaped; Rabbi Abba to Rav Ashi cites: neither, but tefufot (Rashi: rising slightly). Lines 10-12: Mishnah: blood spilled on the floor and gathered is disqualified, from the vessel to the floor and gathered is valid (Rashi: two separate mishnayot in Zevachim). Lines 12-20: source: baraita on \"and he shall take from the blood of the bull\": blood of the life, not of the skin or tamtzit; blood from the bull he shall receive. It cannot mean some of the blood, since Rav Yehuda requires receiving all of it, from \"and all the blood of the bull\"; so he holds one subtracts, adds and expounds. Lines 20-23: Rav Pappa: incense scattered from his handfuls, hand like an animal's neck (disqualified) or like a service vessel (not); teiku. Lines 23-27: Rav Pappa: a thought at the scooping of incense (Rashi: to burn it tomorrow), is it derived full-full from the meal offering. Lines 27-30: Rav Shimi bar Ashi to Rav Pappa: Rabbi Akiva added kometz, incense, frankincense and coals to what a tevul yom disqualifies wholly by touching part. Lines 30-32: the Gemara explains: from tevul yom to overnight, from overnight to thought. Rashi finds it difficult that the Me'ilah mishnah was not cited. Lines 32-33: a new question of Rav Pappa opens and is cut off; line 33 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].answer",
+    "sugyot[1].finalRuling",
+    "sugyot[1].glossary[0].en",
+    "sugyot[1].glossary[1].en",
+    "sugyot[1].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Abba asks whether the 'full handfuls' the Sages spoke of are level or heaped. Rav Pappa said to Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "בעי רב פפא מלא חפניו שאמרו מחוקות או גדושות א\"ל רבי אבא לרב אשי"
+   },
+   "problem": "The two sages are exchanged through the whole topic. Rav Pappa raises the question and Rabbi Abba cites the teaching to Rav Ashi. The page summary and the shown English have it right, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every listed field: Rav Pappa asks; Rabbi Abba, to Rav Ashi, cites the teaching."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion: Whether the kometz only has to be inside the vessel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     7
+    ],
+    "quote": "בעינן והא ליכא תיקו"
+   },
+   "problem": "Both questions end in teiku and the topic's own resolution says neither is resolved. There is no halachic conclusion here.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Spilled from the vessel: invalid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "מן הכלי על הרצפה ואספו כשר"
+   },
+   "problem": "The Mishnah says blood that spilled from the vessel onto the floor and was gathered is valid.",
+   "fix": "Spilled from the vessel: valid."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita expounds the Mishnah: from the blood of the life",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "דת\"ר ולקח מדם הפר מדם הנפש"
+   },
+   "problem": "The baraita expounds the verse \"and he shall take from the blood of the bull\", not the Mishnah. The step's own label and the topic's other fields quote the verse.",
+   "fix": "The baraita expounds the verse: from the blood of the life ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "ומדלינה פסלה פסלה נמי מחשבה"
+   },
+   "problem": "Nothing on the page speaks of later practice, and the topic's resolution says there is no closing ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Shimi bar Ashi, to Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     32
+    ],
+    "quote": "קא סלקא דעתך מדפסל טבול יום פסלה נמי לינה"
+   },
+   "problem": "The words \"it enters your mind\" are the Gemara's explanation of the assumption behind the proof, not Rav Shimi bar Ashi's speech. The topic's whats, coreMove, second misconception and second quiz question all credit the Gemara, as does the shown English.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "regarding wrong intent. 'He invalidates all of them' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "דבקיה לקומץ בדופניה דמנא קיימא לן במסכת מנחות"
+   },
+   "problem": "This English belongs to Rashi 27. The Hebrew says he stuck the kometz to the side of the vessel, and that we hold in Menachot 26a.",
+   "fix": "'He stuck the kometz to the walls of the vessel' - we hold in tractate Menachot (26a)"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "'He stuck the kometz to the walls of the vessel' - we hold in tractate Menachot (26a)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     27
+    ],
+    "quote": "לענין מחשבה פוסל את כולם"
+   },
+   "problem": "This English belongs to Rashi 1. The Hebrew ends the comment on the verbal analogy and opens the comment on \"he disqualifies all of them\".",
+   "fix": "regarding wrong intent. 'He invalidates all of them' -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "priests, one commits sacrilege with them from when they were consecrated; once sanctified",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     22
+    ],
+    "quote": "כדאקשי לעיל דהנהו תרוייהו בעיי הוו"
+   },
+   "problem": "This English belongs to Rashi 38. The Hebrew says: as he objected above, for those two questions had.",
+   "fix": "as he objected above, for those two questions had"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "as he objected above, for those two questions had",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "כהנים מועלין בהן משהוקדשו קדשו"
+   },
+   "problem": "This English belongs to Rashi 22. The Hebrew is from the Mishnah in Me'ilah: priests, one commits sacrilege with them from when they were consecrated; once sanctified.",
+   "fix": "priests, one commits sacrilege with them from when they were consecrated; once sanctified"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "even if one does expound the verbal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "ואי נמי לא דרשי גזירה שוה לענין בקומצו דילמא דרשי לה לענין מחשבה"
+   },
+   "problem": "The Hebrew has a negative: even if one does NOT expound the verbal analogy regarding the fistful, perhaps one does expound it regarding wrong intent. The English drops the \"not\", which reverses the clause and removes the contrast.",
+   "fix": "is a different one, and even if one does not expound the verbal"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].sourceRefs",
+    "sugyot[2].quizSeeds[0].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2",
+   "quote": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "מן הכלי על הרצפה ואספו כשר"
+   },
+   "problem": "Both quote the second rule (from the vessel, valid), which stands on line 12, but link only to line 11. The segment named is right, so the learner still lands on the right text.",
+   "fix": "Add line 12 if the checker allows it."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-048a-l10].en"
+   ],
+   "severity": "S3",
+   "rule": "segmentEn, gloss against Rashi",
+   "quote": "We learned in a mishna there, in Zevaḥim 32a",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-048a-l10",
+    "quote": "מִן הַכְּלִי עַל הָרִצְפָּה וַאֲסָפוֹ — כָּשֵׁר"
+   },
+   "problem": "The gloss presents both rules as one mishna at Zevachim 32a. Rashi here (entries 6 to 8) says \"from the vessel\" is its own mishna in another chapter (32a) and that the two do not stand together, so 32a fits only the second rule.",
+   "fix": "Give 32a for the second rule only and say the two are separate mishnayot in Zevachim.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 279,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's references to Menachot, Zevachim, Chagigah and Me'ilah were checked only against the wording on this page, not against those tractates.",
+  "The Hebrew letters were not compared with a scan of the printed page."
+ ]
+}

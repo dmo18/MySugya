@@ -1,0 +1,13 @@
+I ruled on all 29 findings (17 from mc1-48a-c3, 12 from mc1-48a-c4) and wrote /tmp/rv/mc1-48a-i2/rulings.json. There were no ledger defects.
+
+**Counts:** CONFIRMED 4, REJECTED 25, SPILLOVER 0.
+
+**Confirmed, all S3 (no S1 or S2):**
+- **c3 F16, S3 (P14):** the Rashi catchword "חישב" (rashi[42].links) is linked to yoma-048a-l30, which does not hold it. It should sit at l32, the last Gemara segment, since the catchword row has no segment of its own.
+- **c3 F17, S3, ownerLayer true:** Sefaria's English on segments[yoma-048a-l10].en cites both spilled-blood clauses as one mishna in Zevachim 32a. Rashi says the second clause is a separate mishna in another chapter (32a).
+- **c4 F11, S3:** glossary[3].en (tevul yom) mentions only the incense. Rabbi Akiva's list also has the kometz, frankincense and coals.
+- **c4 F12, S3 (P14):** the same catchword link as c3 F16.
+
+**Rejected (25):** c3 F1 to F15 and c4 F1 to F10. In each case the clean text is correct and the finding describes only a planted change.
+
+I opened only files in my folder and wrote only there.
