@@ -565,6 +565,10 @@ def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) 
         raise SystemExit("the final page needs its own reviews; a frozen version can only be an earlier one")
     old = adir / f"{daf}.json"
     committed = json.loads(old.read_text(encoding="utf-8")) if old.exists() else {}
+    # A page opened again keeps the role each review was committed with
+    # (history-check): the final reviews of an earlier record stay confirmations
+    # of that version. Only reviews of the live page count as final ones.
+    roles = {r["reviewId"]: r["role"] for r in committed.get("reviews") or []}
     for vi, v in enumerate(versions):
         if v.get("frozen"):
             reviews += frozen_rows(module, daf, v, committed)
@@ -582,7 +586,7 @@ def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) 
             raise SystemExit(f"version {v['packet']}: no candidateFingerprint and no ledger to read it from")
         role = "confirmation" if vi == len(versions) - 1 else "discovery"
         for rid in v["reviews"]:
-            reviews.append(file_review(rid, agents[rid], role, fp, work, ev))
+            reviews.append(file_review(rid, agents[rid], roles.get(rid, role), fp, work, ev))
         for lid in v.get("ledgers") or []:
             reviews.append({"reviewId": lid, "contextId": agents[lid]["agentId"], "agentId": agents[lid]["agentId"],
                             "reviewerModel": agents[lid]["model"], "role": "ledger", "candidateFingerprint": fp})

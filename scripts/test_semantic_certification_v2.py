@@ -1087,6 +1087,11 @@ def test_38b_missing_segment_adds_exactly_the_stored_sefaria_segment():
         assert "not listed as missing" in errors(base={"exceptions": []})
         assert "remove Yoma.48a.2" in errors(head=listed)
         assert "vilnaLine" in errors(vilnaLine=31)
+        # The same letters with two vowel marks stored in the other order pass; another mark does not.
+        snap["he"][1] = "\u05d1\u05bc\u05b8 \u05d2 \u05d3"
+        assert errors(rows=[row[0].replace("\u05d1", "\u05d1\u05b8\u05bc"), row[1]]) == ""
+        assert "Hebrew is not" in errors(rows=[row[0].replace("\u05d1", "\u05d1\u05b7\u05bc"), row[1]])
+        snap["he"][1] = "\u05d1 \u05d2 \u05d3"
         assert "Hebrew is not" in errors(rows=[row[0].replace("\u05d3", "\u05d4"), row[1]])
         assert "English is not" in errors(rows=[row[0], row[1].replace("<b>b", "<b>c")])
         assert "two-line shape" in errors(rows=[row[0], row[1] + " { x: 1 },"])

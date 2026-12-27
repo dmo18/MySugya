@@ -12,6 +12,7 @@ import argparse
 import json
 import re
 import subprocess
+import unicodedata
 import sys
 from pathlib import Path
 from typing import Any, Dict
@@ -438,7 +439,8 @@ def missing_segment_errors(base: str, module: str, manifest: Dict[str, Any]) -> 
     two = re.fullmatch(r'\s*vilna_line: (\d+), en: ("(?:[^"\\]|\\.)*") \},', added[1])
     if not one or not two:
         return [*errors, "source_store.js: the added lines are not one Gemara segment in the usual two-line shape"]
-    if re.sub(r"\s+", " ", json.loads(one.group(1))) != he[k]:
+    # The source store keeps vowel marks in Unicode's own order, Sefaria does not.
+    if unicodedata.normalize("NFC", re.sub(r"\s+", " ", json.loads(one.group(1)))) != unicodedata.normalize("NFC", he[k]):
         errors.append("missingSegment: the added Hebrew is not the stored Sefaria segment")
     if json.loads(two.group(2)) != en[k]:
         errors.append("missingSegment: the added English is not the stored Sefaria segment")
