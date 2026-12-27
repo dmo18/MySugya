@@ -137,6 +137,10 @@ Rules for the file:
   `sugyot[i].<field>` with `i` counted from 0, without `writeup.` and
   without `.authored`. Rashi lines are `rashi[n]` with the `n` printed in
   the packet's rashi list, which starts at 1 (not the position in the list).
+- `counts` says how many segments and Rashi lines you read. It must equal
+  the number in the packet, lines without English included. If you skipped
+  one, go back and read it; never write a number you did not reach.
+- Hebrew quotes are whole words: שניהם נותנים, not הם נותנים.
 - Before you hand in, run `python3 reviewer_selfcheck.py packet.json
   <your findings file>` in your folder and fix every form problem it prints
   (a path that does not exist, an English quote that is not at its paths,

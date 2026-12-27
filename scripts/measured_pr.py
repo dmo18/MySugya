@@ -95,6 +95,11 @@ page, docs/operator-recipes.md) adds to plan.json:
                 "changes": ["<each change in words>"],
                 "lineIdRenames": {"<old line id>": "<new line id>"}}
 
+A page that gets the one Sefaria segment no line carries (owner approval,
+Yoma 48a, 2026-12-27) adds instead:
+
+  "missingSegment": {"sefariaRef": "Yoma.48a.12", "vilnaLine": 32, "approval": "<owner decision>"}
+
 The renames are then also applied to the other files that store line ids.
 
 Usage:
@@ -434,6 +439,12 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
         for old_id, new_id in renames.items():
             placement_args += ["--rename-line-id", f"{old_id}={new_id}"]
         placement_args += ["--authorize", scope.SEGMENT_PLACEMENT_AUTHORIZATION, "--approval", placement["approval"]]
+    missing = plan.get("missingSegment")
+    if missing:
+        if placement or not (work / "files" / source_store).is_file():
+            raise SystemExit(f"a missing segment needs files/{source_store} and no placement block")
+        placement_args += ["--missing-segment", f"{missing['sefariaRef']}={missing['vilnaLine']}",
+                           "--authorize", scope.MISSING_SEGMENT_AUTHORIZATION, "--approval", missing["approval"]]
     write_json(tmp / "first-verified.json", {"reviewId": first, "summary": (
         f"First source-first pass under the measured process. Blind reviewer {first} ({agents[first]['model']})"
         " read the Hebrew first from a seeded packet of the page as found. No S1 or S2 was confirmed on this topic"
@@ -454,7 +465,10 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
     registry = ROOT / "docs" / "reports" / "data" / f"{module}-semantic-certifications.json"
     commit(f"{TITLE} {daf}: first pass on the page as found ({first})", (registry,))
 
-    if cand.get("rashiTranslations") != scope._apply_renames(doc.get("rashiTranslations"), renames):
+    allowed = [scope._apply_renames(doc.get("rashiTranslations"), renames)]
+    if missing:
+        allowed.append(scope.catchword_follows_missing_segment(doc, module, {"daf": daf, "missingSegment": missing}))
+    if cand.get("rashiTranslations") not in allowed:
         raise SystemExit("candidate Rashi English differs from main: land it first in a rashi-translation-review PR")
     write_json(learning, cand, json_indent(learning))
     extra = work / "files"
@@ -466,7 +480,7 @@ def content(work: Path, plan: dict, module: str, base: str, batch_pages: list | 
                     raise SystemExit(f"files/{rel} is not a tracked file; the write-up PR only changes existing files")
                 if KNOWN_FINDING_LIST.match(rel):
                     apply_known_finding_removals(f, rel, daf)
-                elif placement and rel == source_store:
+                elif (placement or missing) and rel == source_store:
                     apply_placement(f, module, daf, placement)
                 else:
                     shutil.copy(f, ROOT / rel)

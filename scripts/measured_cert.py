@@ -297,7 +297,7 @@ def heb_norm(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def verify_hebrew(packet: Dict[str, Any], hebrew: Any) -> str | None:
+def verify_hebrew(packet: Dict[str, Any], hebrew: Any, whole_words: bool = False) -> str | None:
     """Return None when the quoted Hebrew really is on the cited lines.
 
     `hebrew` is {src: "g"|"r"|"s"|"p", lines: [a, b] | n, quote: "..."} where g
@@ -307,6 +307,10 @@ def verify_hebrew(packet: Dict[str, Any], hebrew: Any) -> str | None:
     of at least two Hebrew words (one is enough when the word has four or
     more letters, or when it is the whole text of a single cited line) found
     on those lines after stripping vowels and punctuation.
+    `whole_words` also refuses a quote that starts or ends inside a word (the
+    outside audit of 2026-12-27: "they" was accepted out of "both of them").
+    It is asked of every new findings file and ledger, not of the committed
+    ones, where about one quote in 600 leaves off a one-letter prefix.
     """
     if not isinstance(hebrew, dict):
         return "hebrew evidence must be an object {src, lines, quote}"
@@ -342,6 +346,8 @@ def verify_hebrew(packet: Dict[str, Any], hebrew: Any) -> str | None:
         return "hebrew.quote is too short to identify a place on the page"
     if q not in hay:
         return f"quoted Hebrew is not on the cited lines ({src} {lines})"
+    if whole_words and f" {q} " not in f" {hay} ":
+        return f"quoted Hebrew starts or ends inside a word ({src} {lines}); copy whole words, with their prefixes"
     return None
 
 
@@ -619,7 +625,7 @@ def seed_avoiding(packet: Dict[str, Any], rng_seed: int, avoid: List[str], tries
 
 # ----------------------------------------------------------------- findings
 
-def check_findings(packet: Dict[str, Any], findings_doc: Any) -> List[str]:
+def check_findings(packet: Dict[str, Any], findings_doc: Any, whole_words: bool = False) -> List[str]:
     problems: List[str] = []
     if not isinstance(findings_doc, dict) or not isinstance(findings_doc.get("findings"), list):
         return ["findings file must be an object with a findings array"]
@@ -643,7 +649,7 @@ def check_findings(packet: Dict[str, Any], findings_doc: Any) -> List[str]:
             if not isinstance(f.get(k), str) or not f[k].strip():
                 problems.append(f"{fid}: missing nonblank {k}")
         if f.get("severity") in BLOCKING:
-            err = verify_hebrew(packet, f.get("hebrew"))
+            err = verify_hebrew(packet, f.get("hebrew"), whole_words)
             if err:
                 problems.append(f"{fid}: {err}")
     return problems
@@ -875,9 +881,15 @@ def ledger_shape_problems(module: str, daf: str, ledger: Dict[str, Any]) -> List
     return probs
 
 
-def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
+def ledger_check(module: str, daf: str, ledger: Any, new: bool = False) -> List[str]:
     """Every SEMANTIC path needs at least one claim whose Hebrew quote is
-    really on the cited lines, inside the topic's own range."""
+    really on the cited lines, inside the topic's own range.
+
+    `new` adds the rules of 2026-12-27 for a ledger that is being written now:
+    whole words, and no quote whose place the final audit would have to make
+    up (a Rashi entry shown under none of the topic's lines, a segment that
+    starts outside its range). Committed ledgers keep the meaning they were
+    accepted with: seven claims on Yoma 2a and 3a quote a page-end line that way."""
     problems: List[str] = []
     packet = build_packet(module, daf)
     if not isinstance(ledger, dict) or not isinstance(ledger.get("topics"), list):
@@ -924,7 +936,7 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
                 if not isinstance(c, dict) or not isinstance(c.get("claim"), str) or not c["claim"].strip():
                     problems.append(f"{where} claim {i}: missing claim text")
                     continue
-                err = verify_hebrew(packet, c.get("hebrew"))
+                err = verify_hebrew(packet, c.get("hebrew"), new)
                 if err:
                     problems.append(f"{where} claim {i}: {err}")
                     continue
@@ -949,6 +961,9 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
                     seg = next(x for x in packet["segments"] if x["id"] == hb["lines"])
                     if seg.get("topic") != sid:
                         problems.append(f"{where} claim {i}: segment {hb['lines']} belongs to another topic")
+                    elif new and not (lo <= seg["startVilnaLine"] <= hi):
+                        problems.append(f"{where} claim {i}: segment {hb['lines']} starts on line {seg['startVilnaLine']}, outside the "
+                                        f"topic's range {lo}-{hi}; quote it by its printed line (src g)")
                     continue
                 if hb["src"] == "g":
                     a, b = _span(hb["lines"])
@@ -959,7 +974,8 @@ def ledger_check(module: str, daf: str, ledger: Any) -> List[str]:
                 else:
                     a, b = _span(hb["lines"])
                     starts = _rashi_start_lines(packet, a, b)
-                    if starts and not any(lo <= s <= hi for s in starts):
+                    # An entry shown under no line has no place on this topic either.
+                    if (starts or new) and not any(lo <= s <= hi for s in starts):
                         problems.append(f"{where} claim {i}: Rashi entries {a}-{b} are not linked to this topic's lines")
     problems.extend(_stock_problems(ledger))
     return problems
@@ -1060,17 +1076,19 @@ def ledger_to_final_audits(module: str, daf: str, ledger: Dict[str, Any]) -> Dic
                             xref = True
                     elif hb["src"] == "r":
                         r0, r1 = _span(hb["lines"])
-                        starts = [s for s in _rashi_start_lines(packet, r0, r1) if path.startswith("dafLevel.") or lo <= s <= hi] or [lo]
+                        starts = [s for s in _rashi_start_lines(packet, r0, r1) if path.startswith("dafLevel.") or lo <= s <= hi]
+                        if not starts:
+                            # Never invent a place (outside audit 2026-12-27, V10).
+                            if not path.startswith("dafLevel."):
+                                raise ValueError(f"{sid} {path}: Rashi {r0}-{r1} is shown under none of this topic's lines")
+                            starts = [lo]
                         a, b = min(starts), max(starts)
                     else:
                         seg = next(s for s in packet["segments"] if s["id"] == hb["lines"])
                         a = b = seg["startVilnaLine"]
                         if not path.startswith("dafLevel.") and not (lo <= a <= hi):
-                            # Never move a quote into range. A segment of this topic can start one
-                            # line early only when the topics share that line (standard P11).
-                            if seg.get("topic") != sid:
-                                raise ValueError(f"{sid} {path}: segment {hb['lines']} is outside the topic")
-                            a = b = lo
+                            # Never move a quote into range (ledger_check asks for the printed line).
+                            raise ValueError(f"{sid} {path}: segment {hb['lines']} is outside the topic")
                     spans.append({"daf": daf, "startVilnaLine": a, "endVilnaLine": b})
                 role = next((r for pat, r in CONTEXT_CROSS_REFERENCE_PATHS if pat.match(path)), None)
                 entry = {"path": path, "verdict": "SUPPORTED", "boundarySafe": True, "crossReference": bool(prev_spans) or xref,
@@ -2535,13 +2553,13 @@ def main() -> int:
             return 1
     elif args.cmd == "check-findings":
         packet_doc, findings_doc = _load(args.packet), _load(args.findings)
-        problems = check_findings(packet_doc, findings_doc)
+        problems = check_findings(packet_doc, findings_doc, whole_words=True)
         # Path form (not part of validate, so records assembled before
         # 2026-12-16 keep their meaning): every path must exist in this packet
         # and an English quote must stand at one of its paths.
         sys.path.insert(0, str(Path(__file__).resolve().parent))
-        from reviewer_selfcheck import path_problems
-        problems += path_problems(packet_doc, findings_doc)
+        from reviewer_selfcheck import coverage_problems, path_problems
+        problems += path_problems(packet_doc, findings_doc) + coverage_problems(packet_doc, findings_doc)
         for x in problems:
             print("PROBLEM:", x)
         return 1 if problems else 0
@@ -2552,7 +2570,7 @@ def main() -> int:
     elif args.cmd == "ledger-template":
         _dump(ledger_template(args.module, args.daf), args.out)
     elif args.cmd == "ledger-check":
-        problems = ledger_check(args.module, args.daf, _load(args.ledger))
+        problems = ledger_check(args.module, args.daf, _load(args.ledger), new=True)
         for x in problems:
             print("PROBLEM:", x)
         print("ledger check:", "FAIL" if problems else "PASS")

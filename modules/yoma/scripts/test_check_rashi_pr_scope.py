@@ -219,6 +219,11 @@ class CheckAllowlistRatchetTestCase(unittest.TestCase):
         self.assertFalse(scope.placement_declares_renames({}))
         self.assertFalse(scope.placement_declares_renames(None))
 
+    def test_source_store_opens_only_for_an_authorized_missing_segment(self):
+        self.assertTrue(scope.missing_segment_authorized({"authorization": "ownerApprovedMissingSegment"}))
+        for bad in (None, {}, "ownerApprovedMissingSegment", {"authorization": "self"}):
+            self.assertFalse(scope.missing_segment_authorized(bad))
+
 
 if __name__ == "__main__":
     unittest.main()

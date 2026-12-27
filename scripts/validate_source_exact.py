@@ -48,6 +48,8 @@ import unicodedata
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "scripts"))
+from sefaria_shape import pair_problems  # noqa: E402
 TITLES = {"yoma": "Yoma", "kiddushin": "Kiddushin", "bavakamma": "Bava_Kamma"}
 
 DUMP_JS = r"""
@@ -187,6 +189,11 @@ def check(module: str, data: dict, snap_dir: Path, with_markup: bool) -> tuple[l
             findings.append(("no-snapshot", daf, f"{daf}: no Sefaria snapshot at {p.relative_to(REPO)}"))
             continue
         snaps[daf] = json.loads(p.read_text(encoding="utf-8"))
+        # The page's English is paired with its Hebrew by position, here and in
+        # the builders, so a snapshot that lost a segment would agree with
+        # itself (outside audit 2026-12-27, SRC2).
+        for problem in pair_problems(snaps[daf].get("he"), snaps[daf].get("en")):
+            findings.append(("snapshot-shape", daf, f"{daf}: stored Sefaria page cannot be paired: {problem}"))
     index = [d for d in data["index"] if d in set(order)]
     if index and index != order:
         findings.append(("index-order", module, "DAF_INDEX order differs from DAF_CONTENT order"))
@@ -257,6 +264,12 @@ def check(module: str, data: dict, snap_dir: Path, with_markup: bool) -> tuple[l
                   and any(st == ours or st.startswith(ours + " ") for st in starts))
             if ok and (line.get("en_lit") or "").strip():
                 findings.append(("en-lit-mismatch", line["id"], f"{line['id']}: catchword carries en_lit"))
+            # A catchword is no segment. Its reference is empty, the first segment of
+            # the next amud (Yoma), or the number after this page's last segment
+            # (Kiddushin and Bava Kamma, an internal number).
+            if ok and (line.get("ref") or "") not in ("", f"{title}.{nxt}.1", f"{title}.{daf}.{n_seg + 1}"):
+                findings.append(("catchword-ref", line["id"],
+                                 f"{line['id']}: the page-end catchword names {line.get('ref')!r}, which is not where it comes from"))
             if ok:
                 stats["catchwords"] += 1
             else:

@@ -63,6 +63,18 @@ def test_hebrew() -> None:
     check(mc.verify_hebrew(p, {"src": "g", "lines": [2, 3], "quote": "דכל"}) is not None, "a short quote inside a longer span is refused")
     check(mc.verify_hebrew(p, {"src": "g", "lines": 9, "quote": "רב נחמן"}) is not None, "line past the end is refused")
     check(mc.verify_hebrew(p, "see line 1") is not None, "free-text evidence is refused")
+    part = {"src": "g", "lines": 1, "quote": "רב נחמן"[1:]}
+    check(mc.verify_hebrew(p, part) is None, "a committed quote that leaves off a prefix keeps its meaning")
+    check(mc.verify_hebrew(p, part, whole_words=True) is not None, "a new quote that starts inside a word is refused")
+    check(mc.verify_hebrew(p, {"src": "g", "lines": 1, "quote": "רב נחמן"}, whole_words=True) is None, "whole words pass")
+    import reviewer_selfcheck as rs
+    check(rs.hebrew_problem(p, part) is not None, "the reviewer's own check refuses it too")
+    check(rs.hebrew_problem(p, {"src": "g", "lines": 1, "quote": "רב"}) is not None, "and a too-short quote")
+    full = {"segmentsChecked": len(p["segments"]), "rashiLinesChecked": len(p["rashi"])}
+    check(rs.coverage_problems(p, {"counts": full}) == [], "counts of the whole packet pass")
+    for k in full:
+        check(rs.coverage_problems(p, {"counts": dict(full, **{k: full[k] - 1})}) != [], f"an incomplete {k} is refused")
+    check(len(rs.coverage_problems(p, {})) == 2, "missing counts are refused")
     check(mc.verify_hebrew(p, {"src": "p", "lines": 1, "quote": "רב נחמן"}) is not None, "previous-amud quote is refused when the packet has no such line")
     p["context"] = {"previousAmudLines": [{"n": 1, "he": "תנו רבנן מפרישין כהן גדול"}]}
     check(mc.verify_hebrew(p, {"src": "p", "lines": 1, "quote": "מפרישין כהן גדול"}) is None, "previous-amud quote by its own line number")

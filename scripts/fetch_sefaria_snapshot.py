@@ -24,6 +24,9 @@ import urllib.request
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "scripts"))
+from sefaria_shape import pair_problems, response_problems  # noqa: E402
+
 # module: (Sefaria title, first daf number, last amud of the tractate)
 TRACTATE = {"yoma": ("Yoma", 2, "88a"), "kiddushin": ("Kiddushin", 2, "82b"),
             "bavakamma": ("Bava Kamma", 2, "119b")}
@@ -67,6 +70,13 @@ def fetch(title: str, daf: str) -> dict:
             req = urllib.request.Request(url, headers={"User-Agent": "MySugyaValidator/1.0"})
             with urllib.request.urlopen(req, timeout=30) as r:
                 j = json.loads(r.read().decode("utf-8"))
+            problems = response_problems(j, title, daf)
+            if commentary and not problems and not (j.get("versions") or [{}])[0].get("text"):
+                problems = ["no Hebrew version in the answer"]
+            if not commentary and not problems:
+                problems = pair_problems(j.get("he"), j.get("text"))
+            if problems:
+                raise ValueError("; ".join(problems))
             if commentary:
                 v = (j.get("versions") or [{}])[0]
                 return {
@@ -115,6 +125,7 @@ def main() -> int:
     out_dir = REPO / "verification" / a.module / sub
     out_dir.mkdir(parents=True, exist_ok=True)
     drift = []
+    fetched = {}
     for daf in a.daf or daf_list(a.module):
         live = fetch(title, daf)
         path = out_dir / f"{daf}.json"
@@ -124,13 +135,19 @@ def main() -> int:
                 if old.get(key) != live.get(key):
                     drift.append(f"{daf}: {key} differs from the snapshot of {old.get('fetched')}")
         else:
-            path.write_text(json.dumps(live, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
+            fetched[path] = json.dumps(live, ensure_ascii=False, indent=0) + "\n"
         time.sleep(0.2)
     if a.compare:
         for d in drift:
             print("DRIFT", d)
         print(f"{len(drift)} drift finding(s)")
         return 1 if drift else 0
+    # Written only after every page arrived whole, so a refresh that stops
+    # half way leaves the stored set as it was.
+    for path, text in fetched.items():
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(text, encoding="utf-8")
+        tmp.replace(path)
     print(f"wrote snapshot for {len(a.daf or daf_list(a.module))} daf to {out_dir.relative_to(REPO)}")
     return 0
 

@@ -27,7 +27,8 @@ The one command you may run is the ledger checker you were given.
      a pointed segment (then `lines` is the segment id). Quotes need at least
      two consecutive Hebrew words (one word of four letters or more is
      enough for a single term, and a shorter word is enough when it is the
-     whole text of the one line cited, such as a page-end catchword). Gemara lines must be inside the topic's own
+     whole text of the one line cited, such as a page-end catchword). Copy whole words with
+     their prefixes: the checker refuses a quote that starts or ends inside a word. Gemara lines must be inside the topic's own
      line range (a page-end catchword line outside that range cannot be
      cited from a topic field; quote the last line inside it instead); Rashi entries must be shown under that topic's lines. Page
      summary and glossary entries (`dafLevel.`) may use any line of the page.

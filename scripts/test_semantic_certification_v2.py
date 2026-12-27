@@ -1057,6 +1057,62 @@ def test_38_catchword_row_is_the_only_source_store_change_a_semantic_pr_may_make
         shutil.rmtree(dest.parent, ignore_errors=True)
 
 
+def test_38b_missing_segment_adds_exactly_the_stored_sefaria_segment():
+    import semantic_repair_scope_v2 as scope
+    block = ['  "48a": {', '          { kind: "gemara", he: "\u05d0",', '          vilna_line: 1, en: "a" },', "        ],"]
+    after = ['  "48b": {', "  },"]
+    old = "\n".join(block + after)
+    row = ['          { kind: "gemara", he: "\u05d1 \u05d2\\n\u05d3",', '          vilna_line: 32, en: "<b>b</b> \\"q\\"" },']
+    snap = {"he": ["\u05d0", "\u05d1 \u05d2 \u05d3"], "en": ["a", '<b>b</b> "q"']}
+    listed = {"exceptions": [{"kind": "missing-segment", "key": "Yoma.48a.2"}]}
+    good = {"sefariaRef": "Yoma.48a.2", "vilnaLine": 32, "authorization": "ownerApprovedMissingSegment",
+            "approval": "Owner approved on a decision card, 2026-12-27."}
+    keep = scope.ROOT, scope.run, scope.git_json
+    root = Path(tempfile.mkdtemp())
+    try:
+        (root / "modules/yoma").mkdir(parents=True)
+        (root / "verification/yoma").mkdir(parents=True)
+        scope.ROOT = root
+        scope.run = lambda *a: subprocess.CompletedProcess(a, 0, old, "")
+
+        def errors(rows=row, block_=block, after_=after, base=listed, head=None, **change):
+            scope.git_json = lambda ref, path: snap if "/sefaria/" in path else base
+            (root / "verification/yoma/source_exceptions.json").write_text(json.dumps(head or {"exceptions": []}), encoding="utf-8")
+            (root / "modules/yoma/source_store.js").write_text("\n".join(block_[:3] + rows + block_[3:] + after_), encoding="utf-8")
+            return " ".join(scope.missing_segment_errors("base", "yoma", {"daf": "48a", "missingSegment": dict(good, **change)}))
+
+        assert errors() == "", errors()
+        assert "needs sefariaRef" in errors(authorization="self")
+        assert "not a segment of 48a" in errors(sefariaRef="Yoma.48b.2")
+        assert "not listed as missing" in errors(base={"exceptions": []})
+        assert "remove Yoma.48a.2" in errors(head=listed)
+        assert "vilnaLine" in errors(vilnaLine=31)
+        assert "Hebrew is not" in errors(rows=[row[0].replace("\u05d3", "\u05d4"), row[1]])
+        assert "English is not" in errors(rows=[row[0], row[1].replace("<b>b", "<b>c")])
+        assert "two-line shape" in errors(rows=[row[0], row[1] + " { x: 1 },"])
+        assert "changes nothing else" in errors(rows=row + row)
+        assert "changes nothing else" in errors(block_=[*block[:2], block[2].replace('"a"', '"z"'), block[3]])
+        assert "outside the 48a block" in errors(after_=[after[0], "  x,"])
+    finally:
+        scope.ROOT, scope.run, scope.git_json = keep
+        shutil.rmtree(root, ignore_errors=True)
+
+
+def test_38c_only_the_page_end_rashi_catchword_follows_a_missing_segment():
+    import semantic_repair_scope_v2 as scope
+    page = {"sugyot": [{"lines": [{"vilnaLine": 1}, {"vilnaLine": 30}]}],
+            "rashiTranslations": [{"en": "a", "linkedGemaraLineIds": ["yoma-048a-l30"]}, {"en": "b", "linkedGemaraLineIds": ["yoma-048a-l30"]}]}
+    follow = lambda doc, line=32, daf="48a": scope.catchword_follows_missing_segment(doc, "yoma", {"daf": daf, "missingSegment": {"vilnaLine": line}})
+    out = follow(page)
+    assert out[1] == {"en": "b", "linkedGemaraLineIds": ["yoma-048a-l32"]} and out[0] == page["rashiTranslations"][0], out
+    assert page["rashiTranslations"][1]["linkedGemaraLineIds"] == ["yoma-048a-l30"], "the input is not changed"
+    assert follow(page, 20) == page["rashiTranslations"], "only a new last line moves the catchword"
+    two = json.loads(json.dumps(page))
+    two["rashiTranslations"][1]["linkedGemaraLineIds"] = ["yoma-048a-l01", "yoma-048a-l30"]
+    assert follow(two) == two["rashiTranslations"], "an entry with another link stays"
+    assert scope.catchword_follows_missing_segment(page, "yoma", {"daf": "48a"}) == page["rashiTranslations"], "no missing segment, no change"
+
+
 def test_39_segment_placement_may_move_a_segment_but_never_a_letter():
     """Owner decision 2026-12-10: with ownerApprovedSegmentPlacement a semantic
     repair PR may move a segment between topics, renumber its printed line or
