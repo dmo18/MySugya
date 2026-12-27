@@ -1112,7 +1112,7 @@ body::before {
   white-space: nowrap;
 }
 .line-en b { color: var(--ink); font-weight: 600; }
-.line-en .src-flag {
+.line-en .src-flag, .vpage-en-seg .src-flag {
   display: inline-flex; align-items: center; gap: 4px;
   font-family: var(--ff-mono);
   font-size: calc(10px * var(--note-scale));
@@ -2931,7 +2931,7 @@ body::before {
 .shas-cell-live:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px var(--accent), 0 10px 22px -10px color-mix(in oklab, var(--accent) 70%, transparent); }
 .shas-cell-live .shas-cell-he { font-family: var(--ff-hebrew); font-size: 0.95rem; color: var(--accent); font-weight: 700; }
 .shas-cell-live .shas-cell-en { color: var(--ink); font-weight: 600; }
-.line-en .src-flag.en-corrected {
+.line-en .src-flag.en-corrected, .vpage-en-seg .src-flag.en-corrected {
   color: #3d6a9e;
   background: rgba(61, 106, 158, 0.10);
   cursor: help;

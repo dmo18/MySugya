@@ -77,7 +77,7 @@ function loadDafPart(mod, idx, daf) {
       if (!part || part.daf !== daf || !part.content) throw new Error("malformed daf file " + daf);
       if (part.v !== want.v) {
         let tried = null;
-        try { tried = sessionStorage.getItem("mysugya:reloaded"); sessionStorage.setItem("mysugya:reloaded", idx.dataVersion + part.v); } catch { tried = "1"; }
+        try { tried = sessionStorage.getItem("mysugya:reloaded"); sessionStorage.setItem("mysugya:reloaded", idx.dataVersion + part.v); } catch { tried = idx.dataVersion + part.v; } // nothing can be remembered: never reload by itself
         if (tried !== idx.dataVersion + part.v) { window.location.reload(); return new Promise(() => {}); }
         throw new Error("daf " + daf + " is from another version");
       }
@@ -133,9 +133,10 @@ function dafIdx(dafId)   { return DAF_INDEX.findIndex(d => d.id === dafId); }
 function hebrewNum(n) {
   const ones = ["", "א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט"];
   const tens = ["", "י", "כ", "ל", "מ", "נ", "ס", "ע", "פ", "צ"];
-  if (n === 15) return "טו";
-  if (n === 16) return "טז";
-  return (tens[Math.floor(n / 10)] || "") + (ones[n % 10] || "");
+  const hundreds = ["", "ק", "ר", "ש", "ת"];
+  const rest = n % 100;
+  const low = rest === 15 ? "טו" : rest === 16 ? "טז" : tens[Math.floor(rest / 10)] + ones[rest % 10];
+  return hundreds[Math.floor(n / 100)] + low;
 }
 
 function hebrewizeDaf(id) {
@@ -954,7 +955,7 @@ function useVilnaPrintLines(daf, enabled) {
     let live = true;
     fetch("modules/" + TRACTATE_META.id + "/assets/talmuddev/" + daf + ".json" + PAGE_LAYER_KEY)
       .then(r => (r.ok ? r.json() : null))
-      .then(j => { if (live) setState({ daf, lines: j && Array.isArray(j.lines) && j.lines.every(x => typeof x === "string") ? j.lines : null }); })
+      .then(j => { if (live) setState({ daf, lines: j && j.daf === daf && Array.isArray(j.lines) && j.lines.every(x => typeof x === "string") ? j.lines : null }); })
       .catch(() => { if (live) setState({ daf, lines: null }); });
     return () => { live = false; };
   }, [daf, enabled]);
@@ -973,7 +974,7 @@ function useVilnaTosafot(daf, enabled) {
       l.runs.every(r => Array.isArray(r) && r.length === 2 && ["", "big", "dh"].includes(r[0]) && typeof r[1] === "string");
     fetch("modules/" + TRACTATE_META.id + "/assets/tosafot/" + daf + ".json" + PAGE_LAYER_KEY)
       .then(r => (r.ok ? r.json() : null))
-      .then(j => { if (live) setState({ daf, lines: j && Array.isArray(j.lines) && j.lines.every(ok) ? j.lines : null }); })
+      .then(j => { if (live) setState({ daf, lines: j && j.daf === daf && Array.isArray(j.lines) && j.lines.every(ok) ? j.lines : null }); })
       .catch(() => { if (live) setState({ daf, lines: null }); });
     return () => { live = false; };
   }, [daf, enabled]);
@@ -983,6 +984,19 @@ function useVilnaTosafot(daf, enabled) {
 
 function HeRuns({ runs }) {
   return runs.map((r, i) => r.strong ? <strong key={i} className="vilna-strong">{r.text}</strong> : <React.Fragment key={i}>{r.text}</React.Fragment>);
+}
+
+// Marks English that MySugya corrected, in the study view and beside the Vilna page.
+function CorrectedMark({ line }) {
+  if (!line.enCorrection) return null;
+  return (
+    <span
+      className="src-flag en-corrected"
+      title={"Corrected by MySugya. " + line.enCorrection.reason + " Sefaria's English reads: " + stripHtml(line.enCorrection.sefariaEn)}
+    >
+      ✎ Corrected
+    </span>
+  );
 }
 
 function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral, hasRashi, onRashiToggle, rashiActive, note, vilnaPlace }) {
@@ -1032,14 +1046,7 @@ function Line({ line, idx, showNekudot, showVilnaLines, showEnglish, boldLiteral
           {note
             ? <span className="line-note">{note}</span>
             : <span dangerouslySetInnerHTML={{__html: boldLiteral !== false ? enHtml(line.en) : enHtml(line.en).replace(/<\/?b>/g, "")}}/>}
-          {line.enCorrection && (
-            <span
-              className="src-flag en-corrected"
-              title={"Corrected by MySugya. " + line.enCorrection.reason + " Sefaria's English reads: " + stripHtml(line.enCorrection.sefariaEn)}
-            >
-              ✎ Corrected
-            </span>
-          )}
+          <CorrectedMark line={line}/>
           {line.flag && (
             <span className="src-flag" title={line.flag}>
               ⚠ Sources differ
@@ -1264,6 +1271,7 @@ function VilnaPage({ daf, perek, content, tweaks, setTweak, linkedRashiMap }) {
                 {note
                   ? <span className="line-note">{note}</span>
                   : <span dangerouslySetInnerHTML={{__html: tweaks.boldLiteral !== false ? enHtml(line.en) : enHtml(line.en).replace(/<\/?b>/g, "")}}/>}
+                <CorrectedMark line={line}/>
                 {isSel && selRashi.length > 0 && (
                   <div className="vpage-en-rashi" onClick={e => e.stopPropagation()}>
                     <p className="vpage-en-rashi-label">Rashi on this passage</p>
@@ -3947,6 +3955,10 @@ function applyTheme(theme) {
       }
       if (!TRACTATE_META || !TRACTATE_META.id) {
         showRootError("Module \"" + mod.id + "\" has malformed TRACTATE_META. Check " + mod.dataScript + ".");
+        return;
+      }
+      if (TRACTATE_META.id !== mod.id) {
+        showRootError("Module \"" + mod.id + "\" received the data of another tractate. Check " + mod.dataScript + ".");
         return;
       }
       let running = null;

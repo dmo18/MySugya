@@ -57,6 +57,7 @@
 
   // Result rows: { mod, daf, sugya, text, he }.
   function search(q, mods, indexes, words) {
+    const numbered = []; // the page a number names, always above matches in the text
     const rows = [];
     const tokens = q.text.split(" ").filter(Boolean);
     const all = (hay) => tokens.every(t => hay.includes(t));
@@ -65,7 +66,7 @@
       if (!idx || (q.mod && q.mod !== mod)) continue;
       const pages = idx.dafIndex.filter(d => d.status !== "title");
       const add = (d) => rows.push({ mod, daf: d.id, text: d.topic });
-      if (q.n) pages.filter(d => parseInt(d.id, 10) === q.n && (!q.side || d.id.endsWith(q.side))).forEach(add);
+      if (q.n) pages.filter(d => parseInt(d.id, 10) === q.n && (!q.side || d.id.endsWith(q.side))).forEach(d => numbered.push({ mod, daf: d.id, text: d.topic }));
       else if (q.perek) pages.filter(d => d.perek === q.perek).forEach(add);
       if ((q.n && !q.hebrew) || q.perek || !tokens.length) {
         if (!tokens.length && q.mod) pages.forEach(add);
@@ -81,7 +82,7 @@
         }
       }
     }
-    return rows;
+    return numbered.concat(rows);
   }
 
   // ----- picker ------------------------------------------------------------

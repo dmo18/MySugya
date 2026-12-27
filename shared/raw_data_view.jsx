@@ -789,6 +789,7 @@
       if (!g.meta || !g.perakim || !g.dafIndex || !g.dafContent) {
         throw new Error("the data file loaded but parts of it are missing");
       }
+      if (g.meta.id !== mod.id) throw new Error("the data file belongs to another tractate");
       const data = {
         meta: g.meta,
         perakim: g.perakim,
