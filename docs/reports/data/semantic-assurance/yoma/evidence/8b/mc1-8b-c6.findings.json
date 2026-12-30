@@ -1,0 +1,198 @@
+{
+ "reviewId": "mc1-8b-c6",
+ "daf": "8b",
+ "pageReading": "Lines 1-4: end of the baraita begun on 8a: one priest's separation is for holiness and his brethren touch him, the other's for purity and they do not; the Gemara assigns it to R. Meir or R. Yosei, since for R. Chanina Segan there is a further difference. Lines 4-10: R. Yosei b'R. Chanina objects: days 1-3 may be the third of impurity and 5-7 the seventh, but why sprinkle on the fourth? Lines 10-14: the Gemara answers that sprinkling is a shvut not overriding Shabbat, so seven excludes Shabbat, and likewise the fourth. Lines 14-21: Rava: the Yom Kippur High Priest is separated on 3 Tishrei whenever it falls; the parah priest on Wednesday so his fourth day is Shabbat. Lines 21-28: on Lishkat Parhedrin, baraita of R. Yehuda: first called Balvati; since money was given for the priesthood and it was changed yearly like parhedrin, called Parhedrin. Lines 29-32: Mishnah: bakers separate only terumat maaser and challah; Gemara grants terumah gedolah, citing a baraita, cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Meir b'R. Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "רבי יוסי ברבי חנינא"
+   },
+   "problem": "The objection about the fourth day is raised by R. Yosei b'R. Chanina, not R. Meir b'R. Chanina; the page summary names R. Yosei, so the screen also contradicts itself.",
+   "fix": "R. Yosei b'R. Chanina"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yosei b'R. Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "כמאן או ר\"מ או רבי יוסי"
+   },
+   "problem": "The question whose view the teaching follows is the anonymous Gemara; R. Yosei b'R. Chanina enters only at the later objection (line 5).",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "R. Yehuda's baraita explains that the Mishnah's name 'Chamber of Parhedrin' replaced an earlier name",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+   },
+   "problem": "The first topic (lines 1-21) carries the Parhedrin chamber history, which stands on lines 22-28 in the second topic and has nothing to do with the separation dates.",
+   "fix": "Delete the Parhedrin sentence from this topic."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.shortSummary"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "a Mishnah brings R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "תניא רבי יהודה"
+   },
+   "problem": "R. Yehuda's question is brought in a baraita (tanya), not a Mishnah.",
+   "fix": "a baraita brings R. Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the topic's lines",
+   "quote": "R. Yehuda's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "וכי לשכת פרהדרין היתה"
+   },
+   "problem": "The topic is a historical account of the chamber's name; no line states any halachic ruling or that the halacha follows R. Yehuda.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "They were not exempt to bring up the second tithe of demai to Jerusalem",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "לא חייבו עליהן להעלות"
+   },
+   "problem": "Rashi says the bakers were not obligated to bring up the second tithe of demai, i.e. they were exempt; the text says they were not exempt.",
+   "fix": "They were not obligated to bring up the second tithe of demai to Jerusalem"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed meaning",
+   "quote": "therefore they were lenient in his purity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לכך החמירו בטהרתו"
+   },
+   "problem": "Hechmiru means they were stringent, not lenient.",
+   "fix": "therefore they were stringent in his purity"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en",
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 dropped negation",
+   "quote": "its time is fixed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "שאין זמנה קבוע"
+   },
+   "problem": "Read with the previous line, Rashi says its time is NOT fixed; the English reads 'since its time is fixed', the opposite.",
+   "fix": "rashi[24]: '... since its'; rashi[25]: 'time is not fixed.'"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en",
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation: the two lines' English is swapped",
+   "quote": "a building finer than the first, so that it should be called",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "בית שני היו עומדין"
+   },
+   "problem": "Rashi 33 (Second Temple priests held office through money) shows the English of Rashi 39 (a finer building), and Rashi 39 shows that of Rashi 33.",
+   "fix": "Swap the English of rashi[33] and rashi[39]."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 257,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Outside sources for the Sefaria English glosses were not consulted; only the page and packet were used."
+ ]
+}

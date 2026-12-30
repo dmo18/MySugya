@@ -1,0 +1,7488 @@
+{
+ "module": "yoma",
+ "daf": "8b",
+ "candidateFingerprint": "7ca60d2e7ab52b09ecefdb80f72369ddf5a9c71e9021a86cf4f7963f019f2e71",
+ "topics": [
+  {
+   "sugyaId": "yoma-008b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 21
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "8a",
+    "startVilnaLine": 14,
+    "endVilnaLine": 41,
+    "justification": "8a line 39 opens the baraita with ha detanu rabanan and line 41 ends on shezeh; 8b line 1 finishes it and the sprinkling dispute of 8a lines 14 to 20 underlies the discussion."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked the step texts and both summaries against lines 1-21 and found no leftover wrong reading of the two priests or the day count."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked speakers: cited teaching, Gemara, R. Yosei b'R. Chanina and Rava match lines 1-14 and the 8a lead-in."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared step speakers with display, quiz and resolution; the objection is always R. Yosei b'R. Chanina and the conclusion Rava."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked memoryAnchor, takeaway, finalRuling and visual items; all give 3 Tishrei and the fourth day of the week as Rava does."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The objection is answered on lines 10-14 and Rava's conclusion ends at line 21, so no field closes something left open."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked at all s01 fields for anything from 9a, which deals with tithes, and found none."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked each parenthetical attributed to Rashi against entries 1-27; the teaching's opening is marked as background."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked the four quiz pairs against lines 5-21 and Rashi 10-21."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling repeats only Rava's two dates from lines 14-21."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the page summary's first unit, oneLine and shortSummary against lines 1-21."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked ahaMoment, coreMove, coreTension, learnerQuestion, blocker and resolution for the fourth-day argument."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions are corrected consistently with lines 12-21."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The two related reasons point to the 8a sprinkling dispute and the Parhedrin passage that follows."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Counted the timeline from Wednesday so day four is Shabbat, and checked the comparison against lines 15-20."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked the five source ref notes against the steps' Hebrew on lines 1-21."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Looked for claims resting outside lines 1-21; only the marked 8a background and the pointer to the next topic."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "A Rabbinic Shabbat prohibition. The Gemara here states that sprinkling (hazaah) is a shvut and does not override Shabbat.",
+     "claims": [
+      {
+       "claim": "sprinkling is a shvut and does not override Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דהזאה שבות ואינה דוחה את השבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "שְׁבוּת",
+     "claims": [
+      {
+       "claim": "the term shvut",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דהזאה שבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "Shvut",
+     "claims": [
+      {
+       "claim": "the term transliterated Shvut, used of sprinkling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "דהזאה שבות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "Per Rashi, officials of the king. The baraita describes them as changed every twelve months and explains the chamber's name by comparison to them.",
+     "claims": [
+      {
+       "claim": "Rashi: parhedrin are the king's officials",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "פרהדרין. פקידי המלך"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "פַּרְהֶדְרִין",
+     "claims": [
+      {
+       "claim": "the term Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "Parhedrin",
+     "claims": [
+      {
+       "claim": "the chamber name transliterated Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "פרהדרין היתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Produce of doubtful tithe status; Rashi uses the term here for the grain bakers buy from an am haaretz, speaking of 'the second tithe of demai', which the chaver baker was not required to separate.",
+     "claims": [
+      {
+       "claim": "Rashi speaks of second tithe of demai",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "מעשר שני של דמאי"
+       }
+      },
+      {
+       "claim": "Rashi: they buy grain from an am haaretz to sell bread in the market",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "הלוקחין תבואה מעם הארץ למכור פת לשוק"
+       }
+      },
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      },
+      {
+       "claim": "Rashi: he need not separate second tithe of demai to bring up or redeem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "שאינו צריך להפריש עליו מעשר שני של דמאי לעלות לירושלים [או] לפדות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "דְּמַאי",
+     "claims": [
+      {
+       "claim": "the term demai",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "של דמאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "Dema'i",
+     "claims": [
+      {
+       "claim": "Rashi's word demai",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "של דמאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "8b has three units. (1) Lines 1-21: the cited teaching contrasting two separated priests concludes: the Yom Kippur kohen gadol's separation is for holiness and his fellow priests touch him, and the separation of the priest who burns the parah is for purity and his fellow priests do not touch him (Rashi: the kohen gadol enters the camp of the Divine Presence; the priest who burns the parah is kept strictly pure because they deliberately make him impure and immerse him that day, to counter the Sadducees). The Gemara assigns the teaching to R. Meir or R. Yosei, since for R. Chanina Segan HaKohanim there would be a further difference (Rashi: the priest who burns the parah is sprinkled all seven days and the kohen gadol is not). R. Yosei b'R. Chanina objects: sprinkling on the first, second and third days is understandable (perhaps it is the third day of his impurity), and on the fifth, sixth and seventh (perhaps it is the seventh), but why sprinkle on the fourth at all, when there is doubt neither of a third nor of a seventh? The Gemara answers: by your reasoning, is there sprinkling on all seven? Sprinkling is a shvut and does not override Shabbat; just as 'seven' must mean seven apart from Shabbat, here too it means seven apart from the fourth. Rava concludes: the Yom Kippur kohen gadol, whose timing depends not on us but on the fixing of the month, is separated on 3 Tishrei whenever it falls; the priest who burns the parah, whose timing depends on us, is separated on the fourth day of the week so that his fourth day falls on Shabbat (Rashi: so his sprinklings are interrupted for only one day). (2) Lines 21-28: on the Mishnah's 'Chamber of Parhedrin', a baraita brings R. Yehuda: was it not the Chamber of Balvati? At first it was called Balvati, but since money was given for the priesthood and they changed it every twelve months, like the parhedrin who are changed every twelve months, it came to be called the Chamber of Parhedrin (Rashi: parhedrin are the king's officials; the high priests bought the office, were wicked and did not finish their year, and each new one rebuilt the chamber to bear his own name). (3) Lines 29-32: the Gemara cites a Mishnah that the Sages obligated bakers to separate only terumat maaser and challah, and begins: 'Granted, terumah gedolah not, as it was taught: lefi...' The amud ends mid-citation; the discussion continues on the next amud.",
+     "claims": [
+      {
+       "claim": "the kohen gadol's separation is for holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שזה פרישתו לקדושה"
+       }
+      },
+      {
+       "claim": "his fellow priests touch him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ואחיו הכהנים נוגעין בו"
+       }
+      },
+      {
+       "claim": "the parah priest's separation is for purity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וזה פרישתו לטהרה"
+       }
+      },
+      {
+       "claim": "his fellow priests do not touch him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ואין אחיו הכהנים נוגעין בו"
+       }
+      },
+      {
+       "claim": "Rashi: the kohen gadol enters the camp of the Divine Presence",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ליכנס למחנה שכינה"
+       }
+      },
+      {
+       "claim": "Rashi: strictness in his purity because he is made impure that day and immersed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "להחמיר בטהרתו מפני קל שעושין בו לטמאו בו ביום להטבילו"
+       }
+      },
+      {
+       "claim": "Rashi: to counter the Sadducees",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "להוציא מלבן של צדוקים"
+       }
+      },
+      {
+       "claim": "the teaching is R. Meir's or R. Yosei's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "כמאן או ר\"מ או רבי יוסי"
+       }
+      },
+      {
+       "claim": "for R. Chanina Segan HaKohanim there would be a further difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דאי ר' חנינא סגן הכהנים הא איכא נמי הא"
+       }
+      },
+      {
+       "claim": "Rashi: one priest is sprinkled all seven and the other not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שזה מזין עליו כל שבעה וזה אין מזין עליו כל שבעה"
+       }
+      },
+      {
+       "claim": "R. Yosei b'R. Chanina objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מתקיף לה רבי יוסי ברבי חנינא"
+       }
+      },
+      {
+       "claim": "days one to three could each be the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בשלמא ראשון שמא שלישי שני שמא שלישי"
+       }
+      },
+      {
+       "claim": "days five to seven could each be the seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חמישי שמא שביעי ששי שמא שביעי"
+       }
+      },
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      },
+      {
+       "claim": "on the fourth there is doubt of neither third nor seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לא בשלישי איכא לספוקי ולא בשביעי איכא לספוקי"
+       }
+      },
+      {
+       "claim": "by your reasoning, is there sprinkling on all seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולטעמיך הזאה כל שבעה מי איכא"
+       }
+      },
+      {
+       "claim": "sprinkling is a shvut and does not override Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דהזאה שבות ואינה דוחה את השבת"
+       }
+      },
+      {
+       "claim": "seven means seven apart from Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "למימר שבעה לבר משבת"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      },
+      {
+       "claim": "Rava draws the consequence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמר רבא הלכך כהן גדול"
+       }
+      },
+      {
+       "claim": "the kohen gadol's timing depends not on us but on fixing the month",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דלא בדידן תליא מילתא אלא בקביעא דירחא תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "whenever 3 Tishrei falls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "וכל אימת דמתרמי תלתא בתשרי מפרשינן ליה"
+       }
+      },
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      },
+      {
+       "claim": "Rashi: sprinklings interrupted for only one day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ולא יפסקו הזיותיו אלא יום אחד"
+       }
+      },
+      {
+       "claim": "the Mishnah's words being expounded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ללשכת פרהדרין וכו'"
+       }
+      },
+      {
+       "claim": "R. Yehuda is cited in a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תניא רבי יהודה"
+       }
+      },
+      {
+       "claim": "was it not the Chamber of Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "והלא לשכת בלווטי היתה"
+       }
+      },
+      {
+       "claim": "at first they called it Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "money was given for the priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "it was changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "therefore called the Chamber of Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      },
+      {
+       "claim": "Rashi: parhedrin are the king's officials",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "פרהדרין. פקידי המלך"
+       }
+      },
+      {
+       "claim": "Rashi: Second Temple priests held office by money to the Hasmonean kings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "מתוך שכהני בית שני היו עומדין ע\"י ממון שנותנין על כהונה גדולה למלכי בית חשמונאי"
+       }
+      },
+      {
+       "claim": "Rashi: they were wicked and did not finish their year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שרשעים היו ולא היו מוציאין שנתן"
+       }
+      },
+      {
+       "claim": "Rashi: each new priest demolished and rebuilt the chamber finer, to bear his name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         40
+        ],
+        "quote": "וכל כהן המתחדש בה סותר אותה ובונה בנין נאה מן הראשון שתהא קרויה על שמו"
+       }
+      },
+      {
+       "claim": "a Mishnah from elsewhere is cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "תנן התם הנחתומין"
+       }
+      },
+      {
+       "claim": "the Sages obligated bakers to separate only terumat maaser and challah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "granted that terumah gedolah is not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא"
+       }
+      },
+      {
+       "claim": "as it was taught, a citation opens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "the citation's first word is the last on the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Separation for holiness vs. separation for purity",
+     "claims": [
+      {
+       "claim": "the kohen gadol's separation is for holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שזה פרישתו לקדושה"
+       }
+      },
+      {
+       "claim": "the parah priest's separation is for purity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וזה פרישתו לטהרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The teaching's two contrasting clauses",
+     "claims": [
+      {
+       "claim": "the kohen gadol's separation is for holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שזה פרישתו לקדושה"
+       }
+      },
+      {
+       "claim": "the parah priest's separation is for purity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וזה פרישתו לטהרה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Cited teaching",
+     "claims": [
+      {
+       "claim": "the passage cites a teaching begun on the previous amud",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         39,
+         39
+        ],
+        "quote": "הא דתנו רבנן"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "the kohen gadol's separation is for holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שזה פרישתו לקדושה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "The cited teaching concludes: this one's separation (the Yom Kippur kohen gadol's) is for holiness and his fellow priests touch him; that one's separation (that of the priest who burns the parah) is for purity and his fellow priests do not touch him. Rashi: the kohen gadol is separated to enter the camp of the Divine Presence; the priest who burns the parah is kept strictly pure because they deliberately make him impure that day and immerse him, to counter the Sadducees, so no one may touch him.",
+     "claims": [
+      {
+       "claim": "the kohen gadol's separation is for holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שזה פרישתו לקדושה"
+       }
+      },
+      {
+       "claim": "his fellow priests touch him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ואחיו הכהנים נוגעין בו"
+       }
+      },
+      {
+       "claim": "the parah priest's separation is for purity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וזה פרישתו לטהרה"
+       }
+      },
+      {
+       "claim": "his fellow priests do not touch him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ואין אחיו הכהנים נוגעין בו"
+       }
+      },
+      {
+       "claim": "Rashi: the kohen gadol enters the camp of the Divine Presence",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ליכנס למחנה שכינה"
+       }
+      },
+      {
+       "claim": "Rashi: strictness in his purity because he is made impure that day and immersed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "להחמיר בטהרתו מפני קל שעושין בו לטמאו בו ביום להטבילו"
+       }
+      },
+      {
+       "claim": "Rashi: to counter the Sadducees",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "להוציא מלבן של צדוקים"
+       }
+      },
+      {
+       "claim": "Rashi: so that no person touches him",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "שלא יהא אדם נוגע בו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "statement",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The step reports the two contrasting clauses of the cited teaching on lines 1-3 without asking or deciding anything, so statement fits."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Whose view: R. Meir or R. Yosei, not R. Chanina Segan HaKohanim",
+     "claims": [
+      {
+       "claim": "the teaching is R. Meir's or R. Yosei's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "כמאן או ר\"מ או רבי יוסי"
+       }
+      },
+      {
+       "claim": "for R. Chanina Segan HaKohanim there would be a further difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דאי ר' חנינא סגן הכהנים הא איכא נמי הא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Kman: either R. Meir or R. Yosei",
+     "claims": [
+      {
+       "claim": "the teaching is R. Meir's or R. Yosei's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "כמאן או ר\"מ או רבי יוסי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara asks and answers whose view it is",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "כמאן או ר\"מ"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Whose view is this? Either R. Meir or R. Yosei. For if it were R. Chanina Segan HaKohanim, there would be this further difference as well (Rashi: the priest who burns the parah is sprinkled all seven days and the Yom Kippur kohen gadol is not).",
+     "claims": [
+      {
+       "claim": "the teaching is R. Meir's or R. Yosei's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "כמאן או ר\"מ או רבי יוסי"
+       }
+      },
+      {
+       "claim": "for R. Chanina Segan HaKohanim there would be a further difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דאי ר' חנינא סגן הכהנים הא איכא נמי הא"
+       }
+      },
+      {
+       "claim": "Rashi: one priest is sprinkled all seven and the other not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שזה מזין עליו כל שבעה וזה אין מזין עליו כל שבעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "identification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 3-4 ask whose view the teaching follows and name R. Meir or R. Yosei, which is an identification."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "R. Yosei b'R. Chanina: why sprinkle on the fourth day?",
+     "claims": [
+      {
+       "claim": "R. Yosei b'R. Chanina objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מתקיף לה רבי יוסי ברבי חנינא"
+       }
+      },
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Granted days 1-3 and 5-7",
+     "claims": [
+      {
+       "claim": "days one to three could each be the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בשלמא ראשון שמא שלישי שני שמא שלישי"
+       }
+      },
+      {
+       "claim": "days five to seven could each be the seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חמישי שמא שביעי ששי שמא שביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "But the fourth, why sprinkling at all?",
+     "claims": [
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yosei b'R. Chanina",
+     "claims": [
+      {
+       "claim": "R. Yosei b'R. Chanina objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מתקיף לה רבי יוסי ברבי חנינא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Granted the first day: perhaps it is the third; the second: perhaps the third; the third: perhaps the third (Rashi: perhaps he became impure an hour before separating); the fifth, sixth and seventh: perhaps the seventh. But the fourth, why do I need sprinkling at all? There is doubt neither of a third nor of a seventh. Rashi: since separating he has not become impure through a corpse, and if the fourth were his seventh, the day before his separation was his third, on which he was not sprinkled, and a seventh-day sprinkling without a third is nothing.",
+     "claims": [
+      {
+       "claim": "days one to three could each be the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בשלמא ראשון שמא שלישי שני שמא שלישי"
+       }
+      },
+      {
+       "claim": "Rashi: even the third, if impure an hour before separating",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "וכן שלישי שמא שעה אחת קודם פרישתו נטמא"
+       }
+      },
+      {
+       "claim": "days five to seven could each be the seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חמישי שמא שביעי ששי שמא שביעי"
+       }
+      },
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      },
+      {
+       "claim": "on the fourth there is doubt of neither third nor seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לא בשלישי איכא לספוקי ולא בשביעי איכא לספוקי"
+       }
+      },
+      {
+       "claim": "Rashi: since separating he has not become impure through a corpse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "משפירש לא נטמא במת"
+       }
+      },
+      {
+       "claim": "Rashi: were it the seventh, the day before separating was the third, unsprinkled",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "שאם היה שביעי לטומאתו הרי יום אחד לפני פרישתו שלישי לטומאה"
+       }
+      },
+      {
+       "claim": "Rashi: a seventh-day sprinkling without a third is nothing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "והזאת שביעי בלא שלישי אינו כלום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "challenge",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 4-10 open with matkif lah and press why the fourth day is sprinkled at all, which is a challenge."
+    },
+    {
+     "path": "argumentFlow[step-04].label",
+     "class": "SEMANTIC",
+     "value": "Seven apart from Shabbat, so also seven apart from the fourth",
+     "claims": [
+      {
+       "claim": "seven means seven apart from Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "למימר שבעה לבר משבת"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Sprinkling is a shvut; seven apart from the fourth",
+     "claims": [
+      {
+       "claim": "sprinkling is a shvut and does not override Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דהזאה שבות ואינה דוחה את השבת"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "by your reasoning, is there sprinkling on all seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולטעמיך הזאה כל שבעה מי איכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].text",
+     "class": "SEMANTIC",
+     "value": "And by your reasoning, is there sprinkling on all seven? We hold that sprinkling is a shvut and does not override Shabbat! Rather, what must you say: seven apart from Shabbat. Here too: seven apart from the fourth.",
+     "claims": [
+      {
+       "claim": "by your reasoning, is there sprinkling on all seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולטעמיך הזאה כל שבעה מי איכא"
+       }
+      },
+      {
+       "claim": "sprinkling is a shvut and does not override Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דהזאה שבות ואינה דוחה את השבת"
+       }
+      },
+      {
+       "claim": "seven means seven apart from Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "למימר שבעה לבר משבת"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 10-14 respond to that objection from the Shabbat case, so answer fits."
+    },
+    {
+     "path": "argumentFlow[step-05].label",
+     "class": "SEMANTIC",
+     "value": "Rava: 3 Tishrei for the kohen gadol, the fourth day of the week for the parah priest",
+     "claims": [
+      {
+       "claim": "Rava draws the consequence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמר רבא הלכך כהן גדול"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rava's ruling on when each priest is separated",
+     "claims": [
+      {
+       "claim": "Rava draws the consequence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמר רבא הלכך כהן גדול"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava draws the consequence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמר רבא הלכך כהן גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].text",
+     "class": "SEMANTIC",
+     "value": "Therefore the Yom Kippur kohen gadol, whose matter depends not on us but on the fixing of the month, must be separated on 3 Tishrei, and whenever 3 Tishrei falls we separate him (Rashi: even when his fourth day is not on Shabbat, so his sprinkling is void for two days). But the priest who burns the parah, whose matter depends on us (Rashi: its time is not fixed), we separate on the fourth day of the week, so that his fourth day falls on Shabbat (Rashi: so his sprinklings are interrupted for only one day).",
+     "claims": [
+      {
+       "claim": "the kohen gadol's timing depends not on us but on fixing the month",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דלא בדידן תליא מילתא אלא בקביעא דירחא תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "whenever 3 Tishrei falls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "וכל אימת דמתרמי תלתא בתשרי מפרשינן ליה"
+       }
+      },
+      {
+       "claim": "Rashi: even if his fourth is not Shabbat and sprinkling lapses two days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "ואע\"ג דלא הוי רביעי שלו בשבת ונמצאת הזאתו בטלה שני ימים"
+       }
+      },
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      },
+      {
+       "claim": "Rashi: its time is not fixed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "שאין זמנה קבוע"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      },
+      {
+       "claim": "Rashi: sprinklings interrupted for only one day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ולא יפסקו הזיותיו אלא יום אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-05].type",
+     "class": "METADATA",
+     "value": "resolution",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava on lines 14-21 draws the practical conclusion with hilchakh for each priest's separation date, which fits resolution."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The calendar of doubtful third and seventh days with Rashi's reasoning takes some work but is a short sugya, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Why does R. Yosei b'R. Chanina say the fourth day needs no sprinkling, and how does Rava use the answer to set when each priest is separated?",
+     "claims": [
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      },
+      {
+       "claim": "Rava draws the consequence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמר רבא הלכך כהן גדול"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "The teaching contrasting the two separated priests is assigned to R. Meir or R. Yosei; R. Yosei b'R. Chanina asks why sprinkling is needed on the fourth day, the Gemara answers that 'seven' already excludes Shabbat and so can exclude the fourth, and Rava concludes when each priest is separated.",
+     "claims": [
+      {
+       "claim": "the teaching is R. Meir's or R. Yosei's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "כמאן או ר\"מ או רבי יוסי"
+       }
+      },
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      },
+      {
+       "claim": "by your reasoning, is there sprinkling on all seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולטעמיך הזאה כל שבעה מי איכא"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      },
+      {
+       "claim": "Rava draws the consequence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמר רבא הלכך כהן גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "The cited teaching concludes: the Yom Kippur kohen gadol's separation is for holiness and his fellow priests touch him; that of the priest who burns the parah is for purity and his fellow priests do not touch him (Rashi: the kohen gadol enters the camp of the Divine Presence; the priest who burns the parah is kept strictly pure because they deliberately make him impure and immerse him that day, to counter the Sadducees). The Gemara asks whose view this is: R. Meir or R. Yosei, since for R. Chanina Segan HaKohanim there would be another difference as well (Rashi: the priest who burns the parah is sprinkled all seven days and the kohen gadol is not). R. Yosei b'R. Chanina objects: granted the first, second and third days (perhaps it is the third of his impurity) and the fifth, sixth and seventh (perhaps it is the seventh), but why sprinkle on the fourth at all? There is doubt neither of a third nor of a seventh. The Gemara answers: by your reasoning, is there sprinkling on all seven? We hold that sprinkling is a shvut and does not override Shabbat. Just as you must say 'seven apart from Shabbat', here too 'seven apart from the fourth'. Rava: therefore the Yom Kippur kohen gadol, whose timing depends not on us but on the fixing of the month, must be separated on 3 Tishrei, whenever it falls; but the priest who burns the parah, whose timing depends on us, is separated on the fourth day of the week, so that his fourth day falls on Shabbat.",
+     "claims": [
+      {
+       "claim": "the kohen gadol's separation is for holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שזה פרישתו לקדושה"
+       }
+      },
+      {
+       "claim": "his fellow priests touch him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ואחיו הכהנים נוגעין בו"
+       }
+      },
+      {
+       "claim": "the parah priest's separation is for purity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וזה פרישתו לטהרה"
+       }
+      },
+      {
+       "claim": "his fellow priests do not touch him",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ואין אחיו הכהנים נוגעין בו"
+       }
+      },
+      {
+       "claim": "Rashi: the kohen gadol enters the camp of the Divine Presence",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ליכנס למחנה שכינה"
+       }
+      },
+      {
+       "claim": "Rashi: strictness in his purity because he is made impure that day and immersed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "להחמיר בטהרתו מפני קל שעושין בו לטמאו בו ביום להטבילו"
+       }
+      },
+      {
+       "claim": "Rashi: to counter the Sadducees",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "להוציא מלבן של צדוקים"
+       }
+      },
+      {
+       "claim": "the teaching is R. Meir's or R. Yosei's",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "כמאן או ר\"מ או רבי יוסי"
+       }
+      },
+      {
+       "claim": "for R. Chanina Segan HaKohanim there would be a further difference",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "דאי ר' חנינא סגן הכהנים הא איכא נמי הא"
+       }
+      },
+      {
+       "claim": "Rashi: one priest is sprinkled all seven and the other not",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שזה מזין עליו כל שבעה וזה אין מזין עליו כל שבעה"
+       }
+      },
+      {
+       "claim": "R. Yosei b'R. Chanina objects",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מתקיף לה רבי יוסי ברבי חנינא"
+       }
+      },
+      {
+       "claim": "days one to three could each be the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בשלמא ראשון שמא שלישי שני שמא שלישי"
+       }
+      },
+      {
+       "claim": "days five to seven could each be the seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חמישי שמא שביעי ששי שמא שביעי"
+       }
+      },
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      },
+      {
+       "claim": "on the fourth there is doubt of neither third nor seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לא בשלישי איכא לספוקי ולא בשביעי איכא לספוקי"
+       }
+      },
+      {
+       "claim": "by your reasoning, is there sprinkling on all seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולטעמיך הזאה כל שבעה מי איכא"
+       }
+      },
+      {
+       "claim": "sprinkling is a shvut and does not override Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דהזאה שבות ואינה דוחה את השבת"
+       }
+      },
+      {
+       "claim": "seven means seven apart from Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "למימר שבעה לבר משבת"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      },
+      {
+       "claim": "the kohen gadol's timing depends not on us but on fixing the month",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דלא בדידן תליא מילתא אלא בקביעא דירחא תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "whenever 3 Tishrei falls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "וכל אימת דמתרמי תלתא בתשרי מפרשינן ליה"
+       }
+      },
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Separation for holiness vs. purity; why sprinkle on day four; Rava on when each priest is separated",
+     "claims": [
+      {
+       "claim": "the kohen gadol's separation is for holiness",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שזה פרישתו לקדושה"
+       }
+      },
+      {
+       "claim": "the parah priest's separation is for purity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "וזה פרישתו לטהרה"
+       }
+      },
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      },
+      {
+       "claim": "Rava draws the consequence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמר רבא הלכך כהן גדול"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rava distinguishes the two priests by who controls the timing. The Yom Kippur kohen gadol's timing depends on the fixing of the month, so he is separated on 3 Tishrei whenever it falls; the parah priest's timing depends on us, so he is separated on the fourth day of the week so that his fourth day falls on Shabbat.",
+     "claims": [
+      {
+       "claim": "Rava draws the consequence",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         14
+        ],
+        "quote": "אמר רבא הלכך כהן גדול"
+       }
+      },
+      {
+       "claim": "the kohen gadol's timing depends not on us but on fixing the month",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דלא בדידן תליא מילתא אלא בקביעא דירחא תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "whenever 3 Tishrei falls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "וכל אימת דמתרמי תלתא בתשרי מפרשינן ליה"
+       }
+      },
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "finalRuling",
+     "class": "SEMANTIC",
+     "value": "Rava: the Yom Kippur kohen gadol is separated on 3 Tishrei whenever it falls; the priest who burns the parah is separated on the fourth day of the week, so that his fourth day falls on Shabbat.",
+     "claims": [
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "whenever 3 Tishrei falls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "וכל אימת דמתרמי תלתא בתשרי מפרשינן ליה"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The fourth day, which needs no sprinkling, and Shabbat, on which sprinkling is not done, can be made the same day: separating the parah priest on the fourth day of the week puts his fourth day on Shabbat (Rashi: so his sprinklings stop for only one day).",
+     "claims": [
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      },
+      {
+       "claim": "Rashi: sprinklings interrupted for only one day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ולא יפסקו הזיותיו אלא יום אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers from Shabbat: sprinkling is a shvut that does not override Shabbat, so 'seven' already means seven apart from Shabbat; likewise it can mean seven apart from the fourth.",
+     "claims": [
+      {
+       "claim": "by your reasoning, is there sprinkling on all seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולטעמיך הזאה כל שבעה מי איכא"
+       }
+      },
+      {
+       "claim": "sprinkling is a shvut and does not override Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דהזאה שבות ואינה דוחה את השבת"
+       }
+      },
+      {
+       "claim": "seven means seven apart from Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "למימר שבעה לבר משבת"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Sprinkling on the separation days covers doubt: the first three days could each be the third day of an earlier impurity, and the fifth to seventh could each be its seventh. R. Yosei b'R. Chanina argues the fourth can be neither (Rashi: since separating he contracted no corpse impurity, and if the fourth were his seventh, his third fell before separation without sprinkling, and a seventh-day sprinkling without a third is nothing). So why sprinkle on the fourth?",
+     "claims": [
+      {
+       "claim": "days one to three could each be the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בשלמא ראשון שמא שלישי שני שמא שלישי"
+       }
+      },
+      {
+       "claim": "days five to seven could each be the seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חמישי שמא שביעי ששי שמא שביעי"
+       }
+      },
+      {
+       "claim": "on the fourth there is doubt of neither third nor seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לא בשלישי איכא לספוקי ולא בשביעי איכא לספוקי"
+       }
+      },
+      {
+       "claim": "Rashi: since separating he has not become impure through a corpse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "משפירש לא נטמא במת"
+       }
+      },
+      {
+       "claim": "Rashi: were it the seventh, the day before separating was the third, unsprinkled",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "שאם היה שביעי לטומאתו הרי יום אחד לפני פרישתו שלישי לטומאה"
+       }
+      },
+      {
+       "claim": "Rashi: a seventh-day sprinkling without a third is nothing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "והזאת שביעי בלא שלישי אינו כלום"
+       }
+      },
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why is the priest who burns the parah separated on the fourth day of the week, while the Yom Kippur kohen gadol is separated on 3 Tishrei whatever day it falls?",
+     "claims": [
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "whenever 3 Tishrei falls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "וכל אימת דמתרמי תלתא בתשרי מפרשינן ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Do not read the Gemara's answer as 'the fourth day is sprinkled anyway.' The answer is that 'seven' can mean seven apart from the fourth, just as it already means seven apart from Shabbat. Per Rashi, the Yom Kippur kohen gadol, whose fourth day is not always Shabbat, can lose two days of sprinkling, while the parah priest loses only one.",
+     "claims": [
+      {
+       "claim": "seven means seven apart from Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "למימר שבעה לבר משבת"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      },
+      {
+       "claim": "Rashi: even if his fourth is not Shabbat and sprinkling lapses two days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "ואע\"ג דלא הוי רביעי שלו בשבת ונמצאת הזאתו בטלה שני ימים"
+       }
+      },
+      {
+       "claim": "Rashi: sprinklings interrupted for only one day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ולא יפסקו הזיותיו אלא יום אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Fourth day: neither a doubtful third nor a doubtful seventh. 'Seven apart from Shabbat', so also 'seven apart from the fourth'. Parah priest: separated on the fourth day of the week, his fourth day lands on Shabbat. Yom Kippur kohen gadol: 3 Tishrei, whatever day it is.",
+     "claims": [
+      {
+       "claim": "on the fourth there is doubt of neither third nor seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לא בשלישי איכא לספוקי ולא בשביעי איכא לספוקי"
+       }
+      },
+      {
+       "claim": "seven means seven apart from Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "למימר שבעה לבר משבת"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "whenever 3 Tishrei falls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "וכל אימת דמתרמי תלתא בתשרי מפרשינן ליה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "practical",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava's conclusion on lines 14-21 sets when each priest is actually separated, so practical fits."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "Rava distinguishes the two priests by whether the timing depends on us (the parah priest) or on the fixing of the month (the Yom Kippur kohen gadol).",
+     "claims": [
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      },
+      {
+       "claim": "the kohen gadol's timing depends not on us but on fixing the month",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דלא בדידן תליא מילתא אלא בקביעא דירחא תליא מילתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rava: therefore the Yom Kippur kohen gadol, whose timing depends on the fixing of the month, is separated on 3 Tishrei whenever it falls (Rashi: even when his fourth day is not Shabbat, so his sprinkling lapses for two days). The priest who burns the parah, whose timing depends on us, is separated on the fourth day of the week so that his fourth day falls on Shabbat (Rashi: so his sprinklings are interrupted for only one day).",
+     "claims": [
+      {
+       "claim": "the kohen gadol's timing depends not on us but on fixing the month",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דלא בדידן תליא מילתא אלא בקביעא דירחא תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "Rashi: even if his fourth is not Shabbat and sprinkling lapses two days",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "ואע\"ג דלא הוי רביעי שלו בשבת ונמצאת הזאתו בטלה שני ימים"
+       }
+      },
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      },
+      {
+       "claim": "Rashi: sprinklings interrupted for only one day",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "ולא יפסקו הזיותיו אלא יום אחד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rava rules that the priest who burns the parah is separated on the fourth day of the week so that his fourth day of separation falls on Shabbat, while the Yom Kippur kohen gadol is separated on 3 Tishrei whenever it falls, since his timing depends on the fixing of the month.",
+     "claims": [
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "the kohen gadol's timing depends not on us but on fixing the month",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דלא בדידן תליא מילתא אלא בקביעא דירחא תליא מילתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava's hilchakh states a rule for when each priest is separated, so legal_principle fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara says 'seven' means seven apart from the fourth, just as it already means seven apart from Shabbat.",
+     "claims": [
+      {
+       "claim": "seven means seven apart from Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "למימר שבעה לבר משבת"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara answers that the fourth day is sprinkled anyway as part of a seven-day schedule.",
+     "claims": [
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "Only the parah priest, whose timing depends on us. The kohen gadol is separated on 3 Tishrei whenever it falls, since his timing depends on the fixing of the month.",
+     "claims": [
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "whenever 3 Tishrei falls",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "וכל אימת דמתרמי תלתא בתשרי מפרשינן ליה"
+       }
+      },
+      {
+       "claim": "the kohen gadol's timing depends not on us but on fixing the month",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דלא בדידן תליא מילתא אלא בקביעא דירחא תליא מילתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rava has the Yom Kippur kohen gadol separated so that his fourth day falls on Shabbat.",
+     "claims": [
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background only, from the previous amud: the teaching that contrasts the priest who burns the parah with the Yom Kippur kohen gadol, and the dispute over sprinkling on all seven days of separation",
+     "claims": [
+      {
+       "claim": "previous amud: teaching contrasting the two priests",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "הא דתנו רבנן אין בין כהן השורף את הפרה לכהן גדול ביום הכפורים"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "previous amud: dispute over sprinkling all seven days",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "זה ואחד זה מזין עליו כל שבעה"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "What shvut means as a category of Rabbinic Shabbat prohibition",
+     "claims": [
+      {
+       "claim": "shvut as used on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דהזאה שבות ואינה דוחה את השבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Each of them might be the third day of his impurity (Rashi: even the third, since he might have become impure an hour before separating).",
+     "claims": [
+      {
+       "claim": "days one to three could each be the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בשלמא ראשון שמא שלישי שני שמא שלישי"
+       }
+      },
+      {
+       "claim": "Rashi: even the third, if impure an hour before separating",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "וכן שלישי שמא שעה אחת קודם פרישתו נטמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to R. Yosei b'R. Chanina, why may sprinkling be needed on the first, second and third days?",
+     "claims": [
+      {
+       "claim": "days one to three could each be the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בשלמא ראשון שמא שלישי שני שמא שלישי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "If the fourth were the seventh of his impurity, the day before his separation was his third, on which he was not sprinkled, and a seventh-day sprinkling without a third is nothing.",
+     "claims": [
+      {
+       "claim": "Rashi: were it the seventh, the day before separating was the third, unsprinkled",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "שאם היה שביעי לטומאתו הרי יום אחד לפני פרישתו שלישי לטומאה"
+       }
+      },
+      {
+       "claim": "Rashi: a seventh-day sprinkling without a third is nothing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "והזאת שביעי בלא שלישי אינו כלום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "According to Rashi, why does the fourth day raise no doubt of a seventh?",
+     "claims": [
+      {
+       "claim": "on the fourth there is doubt of neither third nor seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "לא בשלישי איכא לספוקי ולא בשביעי איכא לספוקי"
+       }
+      },
+      {
+       "claim": "Rashi: since separating he has not become impure through a corpse",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "משפירש לא נטמא במת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "By your reasoning there is no sprinkling on all seven anyway, since sprinkling is a shvut and does not override Shabbat; just as 'seven' means seven apart from Shabbat, here it means seven apart from the fourth.",
+     "claims": [
+      {
+       "claim": "by your reasoning, is there sprinkling on all seven",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ולטעמיך הזאה כל שבעה מי איכא"
+       }
+      },
+      {
+       "claim": "sprinkling is a shvut and does not override Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דהזאה שבות ואינה דוחה את השבת"
+       }
+      },
+      {
+       "claim": "seven means seven apart from Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "למימר שבעה לבר משבת"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "How does the Gemara answer the question about the fourth day?",
+     "claims": [
+      {
+       "claim": "why sprinkle on the fourth at all",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אלא רביעי למה לי הזאה כלל"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].answer",
+     "class": "SEMANTIC",
+     "value": "The parah priest's timing depends on us, so he is separated then so that his fourth day falls on Shabbat; the kohen gadol's timing depends on the fixing of the month, so he is separated on 3 Tishrei whenever it falls.",
+     "claims": [
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      },
+      {
+       "claim": "the kohen gadol's timing depends not on us but on fixing the month",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דלא בדידן תליא מילתא אלא בקביעא דירחא תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[3].question",
+     "class": "SEMANTIC",
+     "value": "Why does Rava have the parah priest separated on the fourth day of the week but not the Yom Kippur kohen gadol?",
+     "claims": [
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "The sprinkling discussion on the previous amud that this passage continues",
+     "claims": [
+      {
+       "claim": "previous amud: dispute over sprinkling all seven days",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "זה ואחד זה מזין עליו כל שבעה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "previous amud: the sprinkling dispute between R. Meir and R. Yosei continues here",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "יוסי אומר אין מזין עליו אלא שלישי"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "Immediately following: the Mishnah's Lishkat Parhedrin term is explained",
+     "claims": [
+      {
+       "claim": "the passage next turns to the Mishnah's Chamber of Parhedrin, whose words open at the end of line 21",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "בשבת: ללשכת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Seven-day separation of the parah priest begun on the fourth day of the week: separation days 1-3 fall Wednesday to Friday, day 4 falls on Shabbat with no sprinkling, and days 5-7 follow.",
+     "claims": [
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      },
+      {
+       "claim": "so that his fourth day falls on Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "כי היכי דניתרמי רביעי שלו בשבת"
+       }
+      },
+      {
+       "claim": "sprinkling is a shvut and does not override Shabbat",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "דהזאה שבות ואינה דוחה את השבת"
+       }
+      },
+      {
+       "claim": "days one to three could each be the third",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "בשלמא ראשון שמא שלישי שני שמא שלישי"
+       }
+      },
+      {
+       "claim": "days five to seven could each be the seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "חמישי שמא שביעי ששי שמא שביעי"
+       }
+      },
+      {
+       "claim": "here too seven apart from the fourth",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "הכא נמי שבעה לבר מרביעי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "Parah priest's separation week",
+     "claims": [
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "timeline",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The entry lays out the seven separation days in calendar order, which is a timeline."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Who sets the date: the Yom Kippur kohen gadol is separated on 3 Tishrei, which depends on the fixing of the month; the parah priest's date depends on us and is set on the fourth day of the week.",
+     "claims": [
+      {
+       "claim": "he is separated on 3 Tishrei",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בתלתא בתשרי בעי לאפרושי"
+       }
+      },
+      {
+       "claim": "the kohen gadol's timing depends not on us but on fixing the month",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דלא בדידן תליא מילתא אלא בקביעא דירחא תליא מילתא"
+       }
+      },
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      },
+      {
+       "claim": "he is separated on the fourth day of the week",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "מפרשינן ליה ברביעי בשבת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].label",
+     "class": "SEMANTIC",
+     "value": "Fixed by the month vs. set by us",
+     "claims": [
+      {
+       "claim": "the kohen gadol's timing depends not on us but on fixing the month",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "דלא בדידן תליא מילתא אלא בקביעא דירחא תליא מילתא"
+       }
+      },
+      {
+       "claim": "the parah priest's timing depends on us",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "השורף את הפרה דבדידן תליא מילתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The entry sets the month-fixed date of one priest against the chosen weekday of the other, which is a comparison."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-008b-s02",
+   "lineRange": {
+    "startVilnaLine": 21,
+    "endVilnaLine": 28
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked the two names, money and twelve months against lines 22-28 and found no leftover error."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked that R. Yehuda, the baraita and Rashi are credited as on lines 22-28 and entries 27-42."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared fields: the wickedness and rebuilding are always Rashi's, never the baraita's."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked memoryAnchor, takeaway and visual items; all give Balvati first and Parhedrin later."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The baraita completes its explanation at line 28, so calling both names accounted for is right."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for 9a material, including the later link of parhedrin to tithes, and found none."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked Shimon HaTzaddik, Hasmonean kings and rebuilding against Rashi 29-42."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked the three quiz pairs against lines 24-27 and Rashi 30-40."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Looked for a finalRuling in this topic; none is present, fitting a narrative passage."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the summary's second unit, oneLine and shortSummary against lines 21-28."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked coreTension, coreMove, blocker and resolution against lines 22-28."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions match the split between the baraita and Rashi."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The related reason names the bakers' Mishnah, which starts on line 29."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked the name history and twelve-month comparison items against lines 24-28."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked the three source ref notes against the question, explanation and Rashi gloss."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Claims rest on lines 21-28 and Rashi shown there; only the related pointer mentions what follows."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda: was it really the Chamber of Parhedrin?",
+     "claims": [
+      {
+       "claim": "was it the Chamber of Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וכי לשכת פרהדרין היתה"
+       }
+      },
+      {
+       "claim": "was it not the Chamber of Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "והלא לשכת בלווטי היתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's question about the chamber's name",
+     "claims": [
+      {
+       "claim": "R. Yehuda is cited in a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תניא רבי יהודה"
+       }
+      },
+      {
+       "claim": "was it the Chamber of Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וכי לשכת פרהדרין היתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda",
+     "claims": [
+      {
+       "claim": "R. Yehuda is cited in a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תניא רבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "Was it the Chamber of Parhedrin? Was it not the Chamber of Balvati? (Rashi: parhedrin are the king's officials; balvati is a term for nobles.)",
+     "claims": [
+      {
+       "claim": "was it the Chamber of Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וכי לשכת פרהדרין היתה"
+       }
+      },
+      {
+       "claim": "was it not the Chamber of Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "והלא לשכת בלווטי היתה"
+       }
+      },
+      {
+       "claim": "Rashi: parhedrin are the king's officials",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "פרהדרין. פקידי המלך"
+       }
+      },
+      {
+       "claim": "Rashi: balvati is a term for nobles",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לשון שרים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 22-23 put two rhetorical questions about the chamber's name, so question fits."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Explanation: money for the priesthood and a yearly change",
+     "claims": [
+      {
+       "claim": "the step label names money paid for the priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "the step label names a yearly change",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The baraita's explanation of the name change",
+     "claims": [
+      {
+       "claim": "the ref note's change of name starts from Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "the ref note's explanation turns on payment for office",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "the ref note's change of name ends at Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Baraita",
+     "claims": [
+      {
+       "claim": "the explanation belongs to the baraita quoted",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תניא רבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Rather, at first they called it the Chamber of Balvati; and since they gave money for the priesthood and changed it every twelve months, like these parhedrin whom they change every twelve months, therefore they called it the Chamber of Parhedrin.",
+     "claims": [
+      {
+       "claim": "the step text restates that Balvati was the first name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "the step text restates that money was given",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "the step text restates the twelve-month turnover",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "the step text concludes with the name Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 24-28 account for how the name changed, which is an explanation."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Rashi explains 'at first' and the yearly change",
+     "claims": [
+      {
+       "claim": "Rashi: at first means all the days of Shimon HaTzaddik, who lived long",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בתחלה. כל ימי שמעון הצדיק שהאריך ימים"
+       }
+      },
+      {
+       "claim": "Rashi: so it changed every year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ונמצא מתחלפת כל שנה ושנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rashi's gloss on the baraita",
+     "claims": [
+      {
+       "claim": "Rashi: at first means all the days of Shimon HaTzaddik, who lived long",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בתחלה. כל ימי שמעון הצדיק שהאריך ימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rashi",
+     "claims": [
+      {
+       "claim": "Rashi's comment is the speaker here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "ימי שמעון הצדיק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Rashi: 'at first' means all the days of Shimon HaTzaddik, who lived long. The Second Temple priests held office through money given for the high priesthood to the Hasmonean kings; they were wicked and did not finish their year, and another was appointed in place; every new priest demolished the chamber and built a finer building so it would be called by his name, so it changed every year, like the parhedrin whom the king changes every year.",
+     "claims": [
+      {
+       "claim": "Rashi: at first means all the days of Shimon HaTzaddik, who lived long",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בתחלה. כל ימי שמעון הצדיק שהאריך ימים"
+       }
+      },
+      {
+       "claim": "Rashi: Second Temple priests held office by money to the Hasmonean kings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "מתוך שכהני בית שני היו עומדין ע\"י ממון שנותנין על כהונה גדולה למלכי בית חשמונאי"
+       }
+      },
+      {
+       "claim": "Rashi: they were wicked and did not finish their year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שרשעים היו ולא היו מוציאין שנתן"
+       }
+      },
+      {
+       "claim": "Rashi: another was appointed in place",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "ומעמידים אחר תחתיו"
+       }
+      },
+      {
+       "claim": "Rashi: each new priest demolished and rebuilt the chamber finer, to bear his name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         40
+        ],
+        "quote": "וכל כהן המתחדש בה סותר אותה ובונה בנין נאה מן הראשון שתהא קרויה על שמו"
+       }
+      },
+      {
+       "claim": "Rashi: so it changed every year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ונמצא מתחלפת כל שנה ושנה"
+       }
+      },
+      {
+       "claim": "Rashi: the king replaces parhedrin every year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "כפרהדרין הללו. שהמלך מחלפן בכל שנה ושנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rashi's comments here only clarify the words of the baraita on lines 24-28."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intro",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The passage is a short account of a chamber's two names with no legal argument, so intro fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "According to R. Yehuda's baraita, what was the chamber called at first, and why did it come to be called the Chamber of Parhedrin?",
+     "claims": [
+      {
+       "claim": "the hint asks for the original name, which was Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "the hint asks why it became the Chamber of Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda asks whether the chamber was not called Balvati; it was at first, but since money was given for the priesthood and they changed it every twelve months, like the parhedrin who are changed every twelve months, it came to be called the Chamber of Parhedrin.",
+     "claims": [
+      {
+       "claim": "was it not the Chamber of Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "והלא לשכת בלווטי היתה"
+       }
+      },
+      {
+       "claim": "the one-line summary says Balvati came first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "the one-line summary gives payment for the priesthood as a cause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "the one-line summary gives annual replacement as a cause",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "the one-line summary ends with the later name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "On the Mishnah's words 'to the Chamber of Parhedrin', a baraita brings R. Yehuda: was it the Chamber of Parhedrin? Was it not the Chamber of Balvati? Rather, at first they called it the Chamber of Balvati; and since they gave money for the priesthood and changed it every twelve months, like these parhedrin whom they change every twelve months, they therefore called it the Chamber of Parhedrin. Rashi: parhedrin are the king's officials and balvati is a term for nobles; 'at first' means all the days of Shimon HaTzaddik, who lived long; the Second Temple priests held office through money given for the high priesthood to the Hasmonean kings; they were wicked and did not finish their year, and every new priest demolished the chamber and built a finer one to be called by his name, so it changed every year.",
+     "claims": [
+      {
+       "claim": "the Mishnah's words being expounded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ללשכת פרהדרין וכו'"
+       }
+      },
+      {
+       "claim": "R. Yehuda is cited in a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תניא רבי יהודה"
+       }
+      },
+      {
+       "claim": "was it the Chamber of Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וכי לשכת פרהדרין היתה"
+       }
+      },
+      {
+       "claim": "was it not the Chamber of Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "והלא לשכת בלווטי היתה"
+       }
+      },
+      {
+       "claim": "the short summary reports the opening name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "the short summary reports the money",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "the short summary reports the yearly change",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "the short summary reports the resulting name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      },
+      {
+       "claim": "Rashi: parhedrin are the king's officials",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "פרהדרין. פקידי המלך"
+       }
+      },
+      {
+       "claim": "Rashi: balvati is a term for nobles",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לשון שרים"
+       }
+      },
+      {
+       "claim": "Rashi: at first means all the days of Shimon HaTzaddik, who lived long",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בתחלה. כל ימי שמעון הצדיק שהאריך ימים"
+       }
+      },
+      {
+       "claim": "Rashi: Second Temple priests held office by money to the Hasmonean kings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "מתוך שכהני בית שני היו עומדין ע\"י ממון שנותנין על כהונה גדולה למלכי בית חשמונאי"
+       }
+      },
+      {
+       "claim": "Rashi: they were wicked and did not finish their year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שרשעים היו ולא היו מוציאין שנתן"
+       }
+      },
+      {
+       "claim": "Rashi: each new priest demolished and rebuilt the chamber finer, to bear his name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         40
+        ],
+        "quote": "וכל כהן המתחדש בה סותר אותה ובונה בנין נאה מן הראשון שתהא קרויה על שמו"
+       }
+      },
+      {
+       "claim": "Rashi: so it changed every year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ונמצא מתחלפת כל שנה ושנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Lishkat Parhedrin: R. Yehuda on the chamber's earlier name, Balvati",
+     "claims": [
+      {
+       "claim": "was it the Chamber of Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וכי לשכת פרהדרין היתה"
+       }
+      },
+      {
+       "claim": "was it not the Chamber of Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "והלא לשכת בלווטי היתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "The baraita ties the name Parhedrin to two things: money was given for the priesthood, and it was changed every twelve months, like the parhedrin. Rashi explains the yearly change: the wicked high priests did not finish their year, and each successor rebuilt the chamber to bear his own name.",
+     "claims": [
+      {
+       "claim": "the 'what's here' note ties the name to money",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "the 'what's here' note ties the name to a yearly change",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "Rashi: they were wicked and did not finish their year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שרשעים היו ולא היו מוציאין שנתן"
+       }
+      },
+      {
+       "claim": "Rashi: each new priest demolished and rebuilt the chamber finer, to bear his name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         40
+        ],
+        "quote": "וכל כהן המתחדש בה סותר אותה ובונה בנין נאה מן הראשון שתהא קרויה על שמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Per Rashi, the yearly change was physical: each new high priest demolished the chamber and built a finer one so that it would be called by his name, and so it changed every year.",
+     "claims": [
+      {
+       "claim": "Rashi: each new priest demolished and rebuilt the chamber finer, to bear his name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         40
+        ],
+        "quote": "וכל כהן המתחדש בה סותר אותה ובונה בנין נאה מן הראשון שתהא קרויה על שמו"
+       }
+      },
+      {
+       "claim": "Rashi: so it changed every year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ונמצא מתחלפת כל שנה ושנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "The baraita explains the change of name: because money was given for the priesthood and it was changed every twelve months, like the parhedrin who are changed every twelve months, it was called the Chamber of Parhedrin.",
+     "claims": [
+      {
+       "claim": "core move: payment for office is one reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "core move: turnover each twelve months is another",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "core move: hence the name Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda objects to the Mishnah's name: the chamber was the Chamber of Balvati. The baraita must account for the name Parhedrin.",
+     "claims": [
+      {
+       "claim": "R. Yehuda is cited in a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         22
+        ],
+        "quote": "תניא רבי יהודה"
+       }
+      },
+      {
+       "claim": "was it not the Chamber of Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         23
+        ],
+        "quote": "והלא לשכת בלווטי היתה"
+       }
+      },
+      {
+       "claim": "the tension is that the name Parhedrin needs explaining",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Why does the Mishnah call the high priest's chamber the Chamber of Parhedrin?",
+     "claims": [
+      {
+       "claim": "the Mishnah's words being expounded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "ללשכת פרהדרין וכו'"
+       }
+      },
+      {
+       "claim": "was it the Chamber of Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וכי לשכת פרהדרין היתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda does not question that the chamber existed; he questions its name. Also, the baraita says only that money was given for the priesthood and they changed it every twelve months; that the high priests were wicked, did not finish their year, and rebuilt the chamber is Rashi's explanation.",
+     "claims": [
+      {
+       "claim": "was it the Chamber of Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וכי לשכת פרהדרין היתה"
+       }
+      },
+      {
+       "claim": "Rashi: they were wicked and did not finish their year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שרשעים היו ולא היו מוציאין שנתן"
+       }
+      },
+      {
+       "claim": "Rashi: Second Temple priests held office by money to the Hasmonean kings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "מתוך שכהני בית שני היו עומדין ע\"י ממון שנותנין על כהונה גדולה למלכי בית חשמונאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Balvati (nobles; Rashi: the days of Shimon HaTzaddik) -> Parhedrin (Rashi: the king's officials, changed yearly): money for the priesthood, changed every twelve months.",
+     "claims": [
+      {
+       "claim": "Rashi: at first means all the days of Shimon HaTzaddik, who lived long",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בתחלה. כל ימי שמעון הצדיק שהאריך ימים"
+       }
+      },
+      {
+       "claim": "at first they called it Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "Rashi: parhedrin are the king's officials",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "פרהדרין. פקידי המלך"
+       }
+      },
+      {
+       "claim": "Rashi: the king replaces parhedrin every year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "כפרהדרין הללו. שהמלך מחלפן בכל שנה ושנה"
+       }
+      },
+      {
+       "claim": "the memory line recalls the money",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "the memory line recalls the twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "aggadic",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The lines tell the history behind a name with no legal ruling, so aggadic fits."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "The baraita explains a name used in the Mishnah through its history: an earlier name, Balvati, and a later one, Parhedrin, by comparison to officials changed every twelve months.",
+     "claims": [
+      {
+       "claim": "the pattern note cites the earlier name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "the pattern note cites the later name",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Both names are accounted for: at first it was called Balvati (Rashi: all the days of Shimon HaTzaddik), and later Parhedrin because of the yearly change, which Rashi explains as wicked high priests who did not finish their year, each successor rebuilding the chamber to bear his own name.",
+     "claims": [
+      {
+       "claim": "resolution: the first name is accounted for",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "Rashi: at first means all the days of Shimon HaTzaddik, who lived long",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בתחלה. כל ימי שמעון הצדיק שהאריך ימים"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "Rashi: they were wicked and did not finish their year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שרשעים היו ולא היו מוציאין שנתן"
+       }
+      },
+      {
+       "claim": "Rashi: each new priest demolished and rebuilt the chamber finer, to bear his name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         40
+        ],
+        "quote": "וכל כהן המתחדש בה סותר אותה ובונה בנין נאה מן הראשון שתהא קרויה על שמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "R. Yehuda's baraita explains that the Mishnah's name 'Chamber of Parhedrin' replaced an earlier name, Balvati, because money was given for the priesthood and it was changed every twelve months, like the parhedrin.",
+     "claims": [
+      {
+       "claim": "takeaway: Balvati was the name replaced",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "takeaway: the replacement came from money for office",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "takeaway: and from the twelve-month change",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "takeaway: the Mishnah's name is Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The point to carry away is why the name changed, an idea and not a ruling, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita links the name to money given for the priesthood and to a yearly change, like the parhedrin, who per Rashi are the king's officials changed every year.",
+     "claims": [
+      {
+       "claim": "the correction links the name to money",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "Rashi: parhedrin are the king's officials",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "פרהדרין. פקידי המלך"
+       }
+      },
+      {
+       "claim": "Rashi: so it changed every year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ונמצא מתחלפת כל שנה ושנה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "'Parhedrin' is an honorary title for the high priest.",
+     "claims": [
+      {
+       "claim": "was it the Chamber of Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         22,
+         23
+        ],
+        "quote": "וכי לשכת פרהדרין היתה"
+       }
+      },
+      {
+       "claim": "therefore called the Chamber of Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "The baraita says only that money was given for the priesthood and they changed it every twelve months; the rest is Rashi's explanation.",
+     "claims": [
+      {
+       "claim": "the correction states what the baraita says about money",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "the correction states what the baraita says about twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "Rashi: they were wicked and did not finish their year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שרשעים היו ולא היו מוציאין שנתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The baraita itself says the high priests did not finish their year and rebuilt the chamber.",
+     "claims": [
+      {
+       "claim": "Rashi: they were wicked and did not finish their year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שרשעים היו ולא היו מוציאין שנתן"
+       }
+      },
+      {
+       "claim": "Rashi: each new priest demolished and rebuilt the chamber finer, to bear his name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         40
+        ],
+        "quote": "וכל כהן המתחדש בה סותר אותה ובונה בנין נאה מן הראשון שתהא קרויה על שמו"
+       }
+      },
+      {
+       "claim": "money was given for the priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Who Shimon HaTzaddik was (named by Rashi here)",
+     "claims": [
+      {
+       "claim": "Rashi: at first means all the days of Shimon HaTzaddik, who lived long",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בתחלה. כל ימי שמעון הצדיק שהאריך ימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The Chamber of Balvati (Rashi: a term for nobles), which Rashi places in all the days of Shimon HaTzaddik.",
+     "claims": [
+      {
+       "claim": "at first they called it Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "Rashi: balvati is a term for nobles",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לשון שרים"
+       }
+      },
+      {
+       "claim": "Rashi: at first means all the days of Shimon HaTzaddik, who lived long",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בתחלה. כל ימי שמעון הצדיק שהאריך ימים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "What did R. Yehuda say the chamber was called at first?",
+     "claims": [
+      {
+       "claim": "at first they called it Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "Money was given for the priesthood, and it was changed every twelve months, like the parhedrin who are changed every twelve months.",
+     "claims": [
+      {
+       "claim": "first quiz reason: money for the priesthood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "second quiz reason: annual change",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What two things does the baraita give as the reason for the name Parhedrin?",
+     "claims": [
+      {
+       "claim": "the question's first cause is payment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "the question concerns the name Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "The high priests, who obtained the office with money given to the Hasmonean kings, were wicked and did not finish their year; each new one demolished the chamber and built a finer one to be called by his name.",
+     "claims": [
+      {
+       "claim": "Rashi: Second Temple priests held office by money to the Hasmonean kings",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         34
+        ],
+        "quote": "מתוך שכהני בית שני היו עומדין ע\"י ממון שנותנין על כהונה גדולה למלכי בית חשמונאי"
+       }
+      },
+      {
+       "claim": "Rashi: they were wicked and did not finish their year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "שרשעים היו ולא היו מוציאין שנתן"
+       }
+      },
+      {
+       "claim": "Rashi: each new priest demolished and rebuilt the chamber finer, to bear his name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         40
+        ],
+        "quote": "וכל כהן המתחדש בה סותר אותה ובונה בנין נאה מן הראשון שתהא קרויה על שמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Per Rashi, how did the chamber come to change every year?",
+     "claims": [
+      {
+       "claim": "Rashi: so it changed every year",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "ונמצא מתחלפת כל שנה ושנה"
+       }
+      },
+      {
+       "claim": "Rashi: each new priest demolished and rebuilt the chamber finer, to bear his name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         40
+        ],
+        "quote": "וכל כהן המתחדש בה סותר אותה ובונה בנין נאה מן הראשון שתהא קרויה על שמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "Immediately following on this amud: the bakers' Mishnah",
+     "claims": [
+      {
+       "claim": "the bakers' Mishnah follows the Parhedrin passage",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "לשכת פרהדרין: הנחתומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Name history of the chamber: at first the Chamber of Balvati (Rashi: all the days of Shimon HaTzaddik); later the Chamber of Parhedrin, once money was given for the priesthood and it was changed every twelve months.",
+     "claims": [
+      {
+       "claim": "the name history begins with Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "Rashi: at first means all the days of Shimon HaTzaddik, who lived long",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "בתחלה. כל ימי שמעון הצדיק שהאריך ימים"
+       }
+      },
+      {
+       "claim": "the history's turning point is money given",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         25
+        ],
+        "quote": "שנותנין עליו ממון לכהונה"
+       }
+      },
+      {
+       "claim": "the history includes the yearly turnover",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "the history ends with Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "Balvati vs. Parhedrin",
+     "claims": [
+      {
+       "claim": "the label's first side is Balvati",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         24,
+         24
+        ],
+        "quote": "בתחלה היו קורין אותה לשכת בלווטי"
+       }
+      },
+      {
+       "claim": "the label's other side is Parhedrin",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         28,
+         28
+        ],
+        "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The entry sets the earlier name against the later one, which is a contrast."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "The comparison: parhedrin (Rashi: the king's officials) are changed every twelve months, and so was the chamber (Rashi: each new high priest rebuilt it to bear his own name).",
+     "claims": [
+      {
+       "claim": "Rashi: parhedrin are the king's officials",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "פרהדרין. פקידי המלך"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "the comparison item: the chamber too changed yearly",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "Rashi: each new priest demolished and rebuilt the chamber finer, to bear his name",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         40
+        ],
+        "quote": "וכל כהן המתחדש בה סותר אותה ובונה בנין נאה מן הראשון שתהא קרויה על שמו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].label",
+     "class": "SEMANTIC",
+     "value": "Changed every twelve months",
+     "claims": [
+      {
+       "claim": "the label names the twelve-month change",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "ומחליפין אותה כל שנים עשר חודש"
+       }
+      },
+      {
+       "claim": "like the parhedrin changed every twelve months",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         26,
+         27
+        ],
+        "quote": "כפרהדרין הללו שמחליפין אותם כל שנים עשר חודש"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "comparison",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The entry compares the chamber's yearly change to that of the parhedrin, which is a comparison."
+    }
+   ]
+  },
+  {
+   "sugyaId": "yoma-008b-s03",
+   "lineRange": {
+    "startVilnaLine": 29,
+    "endVilnaLine": 32
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Checked the list of obligations and the cut-off wording against lines 29-32 and found no leftover error."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked that the rule is the Mishnah's, the chaver and second-tithe reading Rashi's, and the question the Gemara's."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared steps, blocker and misconceptions; Rashi's explanation is never credited to the Mishnah."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Checked memoryAnchor, takeaway and visual item; none supplies an ending to the citation."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution says unresolved and every summary says the citation breaks off after lefi."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Looked for Yochanan Kohen Gadol's decree or the burden-of-proof reasoning from 9a and found neither."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked the tithe details against Rashi 43-49."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Checked the three quiz pairs against lines 29-32 and Rashi 47-49."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "Looked for a finalRuling in this topic; none is present, fitting an unfinished discussion."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Read the summary's third unit, oneLine and shortSummary against lines 29-32."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Checked ahaMoment, coreMove, coreTension, learnerQuestion and reasoning notes against lines 29-32 and Rashi."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Both misconceptions correct toward the Mishnah's words and the unfinished citation."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The reasons name the continuation on the next amud and the preceding Parhedrin passage."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Checked the Mishnah, Rashi, citation sequence item against entries 43-49."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Checked the four source ref notes against lines 29-32 and the Rashi gloss."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Claims rest on lines 29-32 and Rashi shown there, apart from the pointers to neighbouring passages."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[step-01].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah: bakers separate only terumat maaser and challah",
+     "claims": [
+      {
+       "claim": "the label gives the two bakers' obligations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "The Mishnah cited from elsewhere",
+     "claims": [
+      {
+       "claim": "a Mishnah from elsewhere is cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "תנן התם הנחתומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Mishnah",
+     "claims": [
+      {
+       "claim": "a Mishnah from elsewhere is cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "תנן התם הנחתומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].text",
+     "class": "SEMANTIC",
+     "value": "We learned there: bakers - the Sages did not obligate them to separate anything except terumat maaser and challah.",
+     "claims": [
+      {
+       "claim": "a Mishnah from elsewhere is cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "תנן התם הנחתומין"
+       }
+      },
+      {
+       "claim": "the step text renders the Mishnah's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-01].type",
+     "class": "METADATA",
+     "value": "statement",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 29-30 report the Mishnah's rule for bakers as given, so statement fits."
+    },
+    {
+     "path": "argumentFlow[step-02].label",
+     "class": "SEMANTIC",
+     "value": "Rashi: the leniency concerns the second tithe of demai",
+     "claims": [
+      {
+       "claim": "Rashi: not obligated to bring up second tithe of demai to Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לא חייבו עליהן להעלות מעשר שני של דמאי לירושלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rashi's gloss on the Mishnah",
+     "claims": [
+      {
+       "claim": "Rashi: not obligated to bring up second tithe of demai to Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לא חייבו עליהן להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rashi",
+     "claims": [
+      {
+       "claim": "Rashi's gloss on the bakers",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "הנחתומין. הלוקחין תבואה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].text",
+     "class": "SEMANTIC",
+     "value": "Rashi: these bakers buy grain from an am haaretz to sell bread in the market. They were not obligated to bring up the second tithe of demai to Jerusalem, only terumat maaser, which is one in a hundred, and challah, which are given to the kohen. Every other person was required to bring up the second tithe of demai, and first tithe and poor man's tithe are separated but not given. The case is a baker who is a chaver; since he regularly sells at every hour, they were lenient that he need not separate the second tithe of demai to bring up to Jerusalem or redeem.",
+     "claims": [
+      {
+       "claim": "Rashi: they buy grain from an am haaretz to sell bread in the market",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "הלוקחין תבואה מעם הארץ למכור פת לשוק"
+       }
+      },
+      {
+       "claim": "Rashi: not obligated to bring up second tithe of demai to Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לא חייבו עליהן להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "Rashi: only terumat maaser, one in a hundred, and challah go to the kohen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אלא תרומת מעשר שהוא אחד ממאה וחלה יתן לכהן"
+       }
+      },
+      {
+       "claim": "Rashi: everyone else must bring up the second tithe of demai",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "שאר כל אדם הטילו עליו להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "Rashi: first and poor man's tithe are separated but not given",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ומעשר ראשון ומעשר עני מפרישין אותן ואין נותנים"
+       }
+      },
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      },
+      {
+       "claim": "Rashi: since he sells at every hour they were lenient",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ומתוך שהוא רגיל למכור כל שעה הקילו עליו"
+       }
+      },
+      {
+       "claim": "Rashi: he need not separate second tithe of demai to bring up or redeem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "שאינו צריך להפריש עליו מעשר שני של דמאי לעלות לירושלים [או] לפדות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-02].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rashi entries 43-49 explain what the Mishnah's leniency covers, which is a clarification."
+    },
+    {
+     "path": "argumentFlow[step-03].label",
+     "class": "SEMANTIC",
+     "value": "Gemara begins a citation; the amud ends",
+     "claims": [
+      {
+       "claim": "the label says a citation is begun",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "the label says the amud then ends",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Granted, terumah gedolah not",
+     "claims": [
+      {
+       "claim": "granted that terumah gedolah is not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Citation cut off after its first word",
+     "claims": [
+      {
+       "claim": "the ref note points to the opening of the citation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "the ref note says one word of it is here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "the Gemara's own question opens with bishlama",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].text",
+     "class": "SEMANTIC",
+     "value": "Granted, terumah gedolah is not required, as it was taught: 'lefi...' The amud ends after this word; the discussion continues on the next amud.",
+     "claims": [
+      {
+       "claim": "granted that terumah gedolah is not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא"
+       }
+      },
+      {
+       "claim": "the step text quotes the introduction to the baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "the step text quotes lefi as the final word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[step-03].type",
+     "class": "METADATA",
+     "value": "citation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 31-32 introduce a baraita with detanya and give its first word, so citation fits."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "intermediate",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Following Rashi through the several tithes takes some background, so intermediate fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Which two items did the Sages obligate bakers to separate, and how far does the Gemara's discussion get before the amud ends?",
+     "claims": [
+      {
+       "claim": "the hint asks which two items the Mishnah requires",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "the hint asks how far the amud goes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.oneLine",
+     "class": "SEMANTIC",
+     "value": "The Gemara cites a Mishnah that the Sages obligated bakers to separate only terumat maaser and challah, and begins: 'Granted, terumah gedolah not, as it was taught: lefi...' The amud ends mid-citation.",
+     "claims": [
+      {
+       "claim": "one-line summary: the Mishnah's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "granted that terumah gedolah is not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא"
+       }
+      },
+      {
+       "claim": "one-line summary: the Gemara starts a citation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "one-line summary: it breaks off at lefi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.shortSummary",
+     "class": "SEMANTIC",
+     "value": "The Gemara quotes a Mishnah from elsewhere: the Sages did not obligate bakers to separate anything except terumat maaser and challah. Rashi explains: these bakers buy grain from an am haaretz to sell bread in the market; they were not obligated to bring up the second tithe of demai to Jerusalem, only terumat maaser (one in a hundred) and challah, which are given to the kohen; every other person was required to bring up the second tithe of demai, and first tithe and poor man's tithe are separated but not given; the case is a baker who is a chaver, and since he regularly sells at every hour they were lenient that he need not separate the second tithe of demai to bring up to Jerusalem or redeem. The Gemara then begins: 'Granted, terumah gedolah not, as it was taught: lefi...' The amud ends here, mid-citation; the discussion continues on the next amud.",
+     "claims": [
+      {
+       "claim": "a Mishnah from elsewhere is cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "תנן התם הנחתומין"
+       }
+      },
+      {
+       "claim": "short summary opens with the two obligations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "Rashi: they buy grain from an am haaretz to sell bread in the market",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "הלוקחין תבואה מעם הארץ למכור פת לשוק"
+       }
+      },
+      {
+       "claim": "Rashi: not obligated to bring up second tithe of demai to Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לא חייבו עליהן להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "Rashi: only terumat maaser, one in a hundred, and challah go to the kohen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         45,
+         45
+        ],
+        "quote": "אלא תרומת מעשר שהוא אחד ממאה וחלה יתן לכהן"
+       }
+      },
+      {
+       "claim": "Rashi: everyone else must bring up the second tithe of demai",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "שאר כל אדם הטילו עליו להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "Rashi: first and poor man's tithe are separated but not given",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ומעשר ראשון ומעשר עני מפרישין אותן ואין נותנים"
+       }
+      },
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      },
+      {
+       "claim": "Rashi: since he sells at every hour they were lenient",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ומתוך שהוא רגיל למכור כל שעה הקילו עליו"
+       }
+      },
+      {
+       "claim": "Rashi: he need not separate second tithe of demai to bring up or redeem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "שאינו צריך להפריש עליו מעשר שני של דמאי לעלות לירושלים [או] לפדות"
+       }
+      },
+      {
+       "claim": "granted that terumah gedolah is not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא"
+       }
+      },
+      {
+       "claim": "short summary reports the citation formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "short summary reports the break",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Bakers and the tithes they must separate; a citation cut off at the amud's end",
+     "claims": [
+      {
+       "claim": "the title refers to the bakers' tithes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "the title refers to the cut-off citation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Within this amud the Mishnah's rule and Rashi's explanation of it are complete, but the Gemara's own discussion has only begun: it grants that terumah gedolah is not required and starts to cite a baraita when the amud ends.",
+     "claims": [
+      {
+       "claim": "what's here: the Mishnah's rule is complete",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "Rashi: not obligated to bring up second tithe of demai to Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לא חייבו עליהן להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "granted that terumah gedolah is not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא"
+       }
+      },
+      {
+       "claim": "what's here: a baraita is started",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rashi narrows the Mishnah's 'did not obligate them to separate' to the second tithe of demai: other people must bring it up to Jerusalem, but the chaver baker, who sells at every hour, was spared.",
+     "claims": [
+      {
+       "claim": "Rashi: not obligated to bring up second tithe of demai to Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לא חייבו עליהן להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "Rashi: everyone else must bring up the second tithe of demai",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "שאר כל אדם הטילו עליו להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      },
+      {
+       "claim": "Rashi: since he sells at every hour they were lenient",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ומתוך שהוא רגיל למכור כל שעה הקילו עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rashi reads the Mishnah's leniency as concerning the second tithe of demai: a chaver baker, who regularly sells at every hour, need not separate it to bring up to Jerusalem or redeem.",
+     "claims": [
+      {
+       "claim": "Rashi: not obligated to bring up second tithe of demai to Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לא חייבו עליהן להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      },
+      {
+       "claim": "Rashi: since he sells at every hour they were lenient",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ומתוך שהוא רגיל למכור כל שעה הקילו עליו"
+       }
+      },
+      {
+       "claim": "Rashi: he need not separate second tithe of demai to bring up or redeem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "שאינו צריך להפריש עליו מעשר שני של דמאי לעלות לירושלים [או] לפדות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The Mishnah lists only terumat maaser and challah as the bakers' obligations. The Gemara opens with 'Granted, terumah gedolah not, as it was taught: lefi...', and the amud ends before the rest of the statement.",
+     "claims": [
+      {
+       "claim": "core tension: only two items are listed",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "granted that terumah gedolah is not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא"
+       }
+      },
+      {
+       "claim": "core tension: the Gemara introduces a teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "core tension: the statement is unfinished",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "What does the Mishnah require of bakers, and what does Rashi say their leniency is?",
+     "claims": [
+      {
+       "claim": "the learner question asks what bakers must give",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "Rashi: not obligated to bring up second tithe of demai to Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לא חייבו עליהן להעלות מעשר שני של דמאי לירושלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "Do not assume the Gemara's discussion is complete here: it stops after 'as it was taught: lefi'. Also, that the bakers are chaverim who buy from an am haaretz, and that the leniency concerns the second tithe of demai, is Rashi's explanation, not wording of the Mishnah.",
+     "claims": [
+      {
+       "claim": "Rashi: they buy grain from an am haaretz to sell bread in the market",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "הלוקחין תבואה מעם הארץ למכור פת לשוק"
+       }
+      },
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      },
+      {
+       "claim": "Rashi: not obligated to bring up second tithe of demai to Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לא חייבו עליהן להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "the blocker warns that the text stops at lefi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Bakers: terumat maaser + challah only (Mishnah). Rashi: chaver baker, sells at every hour, spared the second tithe of demai. Gemara: 'Granted, terumah gedolah not, as it was taught: lefi...' - cut off.",
+     "claims": [
+      {
+       "claim": "memory line: two items only",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      },
+      {
+       "claim": "Rashi: since he sells at every hour they were lenient",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ומתוך שהוא רגיל למכור כל שעה הקילו עליו"
+       }
+      },
+      {
+       "claim": "Rashi: he need not separate second tithe of demai to bring up or redeem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "שאינו צריך להפריש עליו מעשר שני של דמאי לעלות לירושלים [או] לפדות"
+       }
+      },
+      {
+       "claim": "granted that terumah gedolah is not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא"
+       }
+      },
+      {
+       "claim": "memory line: the Gemara's citation formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "memory line: cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.reasoningPattern.category",
+     "class": "METADATA",
+     "value": "structural",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The note concerns where the amud breaks the citation off, a matter of structure."
+    },
+    {
+     "path": "learning.reasoningPattern.notes",
+     "class": "SEMANTIC",
+     "value": "The amud ends after the first word of a cited baraita ('lefi'); the rest of the citation and the discussion are on the next amud.",
+     "claims": [
+      {
+       "claim": "the note says a baraita is being cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "the note says only its first word is here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Unresolved on this amud: the Gemara's statement breaks off after 'as it was taught: lefi' and continues on the next amud.",
+     "claims": [
+      {
+       "claim": "resolution: the statement was just introduced",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "resolution: it breaks off, so unresolved",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "The Mishnah states that the Sages obligated bakers to separate only terumat maaser and challah; Rashi explains that the leniency concerns the second tithe of demai, for a chaver baker who sells at every hour.",
+     "claims": [
+      {
+       "claim": "takeaway states the Mishnah's two obligations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "Rashi: not obligated to bring up second tithe of demai to Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לא חייבו עליהן להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      },
+      {
+       "claim": "Rashi: since he sells at every hour they were lenient",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ומתוך שהוא רגיל למכור כל שעה הקילו עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "legal_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Mishnah on lines 29-30 states what bakers are obligated to separate, a legal rule."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "It only grants that terumah gedolah is not required and begins a citation that breaks off after 'lefi'.",
+     "claims": [
+      {
+       "claim": "granted that terumah gedolah is not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא"
+       }
+      },
+      {
+       "claim": "the correction: a citation is only begun",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "the correction: it breaks after lefi",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "The Gemara fully explains the bakers' rule within this amud.",
+     "claims": [
+      {
+       "claim": "the Sages obligated bakers to separate only terumat maaser and challah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "as it was taught, a citation opens",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "That is Rashi's explanation; the Mishnah says only that the Sages obligated bakers to separate only terumat maaser and challah.",
+     "claims": [
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      },
+      {
+       "claim": "Rashi: they buy grain from an am haaretz to sell bread in the market",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         44
+        ],
+        "quote": "הלוקחין תבואה מעם הארץ למכור פת לשוק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "The Mishnah itself says the bakers are chaverim who buy from an am haaretz.",
+     "claims": [
+      {
+       "claim": "the Sages obligated bakers to separate only terumat maaser and challah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "What dema'i is (the term Rashi uses here)",
+     "claims": [
+      {
+       "claim": "the term dema'i that Rashi uses",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "של דמאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "What a chaver is in the context of tithe-trustworthiness",
+     "claims": [
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "Terumat maaser and challah.",
+     "claims": [
+      {
+       "claim": "the answer names terumat maaser and challah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Which two items did the Sages obligate bakers to separate?",
+     "claims": [
+      {
+       "claim": "the question asks for the two obligatory separations",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The case is a chaver baker who regularly sells at every hour, so they were lenient that he need not separate the second tithe of demai to bring up to Jerusalem or redeem.",
+     "claims": [
+      {
+       "claim": "Rashi: the case is a chaver baker",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         48
+        ],
+        "quote": "ובנחתום חבר עסקינן"
+       }
+      },
+      {
+       "claim": "Rashi: since he sells at every hour they were lenient",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ומתוך שהוא רגיל למכור כל שעה הקילו עליו"
+       }
+      },
+      {
+       "claim": "Rashi: he need not separate second tithe of demai to bring up or redeem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "שאינו צריך להפריש עליו מעשר שני של דמאי לעלות לירושלים [או] לפדות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Per Rashi, why were the bakers treated leniently?",
+     "claims": [
+      {
+       "claim": "Rashi: since he sells at every hour they were lenient",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         48
+        ],
+        "quote": "ומתוך שהוא רגיל למכור כל שעה הקילו עליו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "After the Gemara says 'Granted, terumah gedolah not, as it was taught:' and the first word of the citation, 'lefi'; the rest continues on the next amud.",
+     "claims": [
+      {
+       "claim": "granted that terumah gedolah is not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא"
+       }
+      },
+      {
+       "claim": "the quiz answer recalls the citation formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "the quiz answer names lefi as the last word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Where does the amud end?",
+     "claims": [
+      {
+       "claim": "the question concerns where the text stops",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "The cut-off citation continues at the start of the next amud",
+     "claims": [
+      {
+       "claim": "the continuing citation is introduced here",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "the citation's first word is the last on the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[1].reason",
+     "class": "SEMANTIC",
+     "value": "Lishkat Parhedrin discussion that immediately precedes this bakers passage",
+     "claims": [
+      {
+       "claim": "the bakers' Mishnah follows the Parhedrin passage",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "לשכת פרהדרין: הנחתומין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Mishnah: bakers separate only terumat maaser and challah. Rashi: everyone else brings the second tithe of demai to Jerusalem, and first tithe and poor man's tithe are separated but not given; the chaver baker is spared the second tithe of demai. Gemara: 'Granted, terumah gedolah not, as it was taught: lefi...' (cut off).",
+     "claims": [
+      {
+       "claim": "the visual starts from the Mishnah's rule",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "Rashi: everyone else must bring up the second tithe of demai",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         46,
+         46
+        ],
+        "quote": "שאר כל אדם הטילו עליו להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "Rashi: first and poor man's tithe are separated but not given",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         47,
+         47
+        ],
+        "quote": "ומעשר ראשון ומעשר עני מפרישין אותן ואין נותנים"
+       }
+      },
+      {
+       "claim": "Rashi: he need not separate second tithe of demai to bring up or redeem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         48,
+         49
+        ],
+        "quote": "שאינו צריך להפריש עליו מעשר שני של דמאי לעלות לירושלים [או] לפדות"
+       }
+      },
+      {
+       "claim": "granted that terumah gedolah is not required",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "בשלמא תרומה גדולה לא"
+       }
+      },
+      {
+       "claim": "the visual includes the citation formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         31,
+         31
+        ],
+        "quote": "לא דתניא"
+       }
+      },
+      {
+       "claim": "the visual ends at the break",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].label",
+     "class": "SEMANTIC",
+     "value": "Mishnah, Rashi, and the cut-off citation",
+     "claims": [
+      {
+       "claim": "the Sages obligated bakers to separate only terumat maaser and challah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         29,
+         30
+        ],
+        "quote": "הנחתומין לא חייבו אותן חכמים להפריש אלא תרומת מעשר וחלה"
+       }
+      },
+      {
+       "claim": "Rashi: not obligated to bring up second tithe of demai to Jerusalem",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         44,
+         44
+        ],
+        "quote": "לא חייבו עליהן להעלות מעשר שני של דמאי לירושלים"
+       }
+      },
+      {
+       "claim": "the citation's first word is the last on the amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "לפי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The entry runs in order from the Mishnah through Rashi to the cut-off citation, which is a sequence."
+    }
+   ]
+  }
+ ]
+}
