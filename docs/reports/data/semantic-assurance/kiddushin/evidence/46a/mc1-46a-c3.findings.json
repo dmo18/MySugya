@@ -1,0 +1,246 @@
+{
+ "reviewId": "mc1-46a-c3",
+ "daf": "46a",
+ "pageReading": "Line 1 ends Ulla's statement from 45b: the student's words seem right (Rashi: Rav Yirmeya against his teacher Rav Huna). Lines 1-3: Rava gives Rav Huna's reason, an act of an orphan in the father's lifetime. Lines 3-5: a minor betrothed without her father's consent; Rav: she or her father can prevent it; Rav Asi: her father and not she. Lines 6-9: Rav Huna (or Chiya bar Rav) objects to Rav Asi from the teaching that a seduced girl can herself refuse. Lines 9-11: Rav says Rav Asi can answer that he seduced her not for marriage. Lines 11-13: is a verse needed then? Rav Nachman bar Yitzchak: to say he pays the fine. Lines 13-16: Rav Yosef supports that reading from the teaching that she needs kiddushin from him. Lines 16-17: Abaye: she needs kiddushin with her father's consent. Lines 17-24, Mishnah: separate \"be betrothed\" needs one date worth a perutah; \"with this and with this\" combines; eating one by one needs a perutah in one. Lines 24-26: Rabbah: the tanna is Rabbi Shimon. Lines 26-32: to which clause does eating refer? Not the first, since putting down is the same; the latter, but then the first date is a loan; Rabbi Yochanan: table, meat, knife and no mouth to eat. Lines 32-36: Rav and Shmuel: the first clause, a new point about eating. Lines 37-39: Rabbi Ami: the latter clause, and the last date must be worth a perutah. Lines 39-43: Rava draws three conclusions from Rabbi Ami; a loan does not betroth; with a loan and a perutah her mind is on the perutah; the third is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ורב אסי אמר אביה ולא היא"
+   },
+   "problem": "The one who disputes Rav, holding that the father and not she can prevent the betrothal, and against whom the objection is raised, is Rav Asi. The topic names Rav Yosef throughout, against the Hebrew, the page summary and its own source notes.",
+   "fix": "Replace \"Rav Yosef\" with \"Rav Asi\" in all these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "א\"ל רב יוסף"
+   },
+   "problem": "The one who says \"if so, this is what we learned\" and whom Abaye answers is Rav Yosef, not Rav Asi. The two names were exchanged.",
+   "fix": "Replace \"Rav Asi\" with \"Rav Yosef\" in all these fields (the source notes naming Rav Asi on line 5 are right and stay)."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "נראין דברי תלמיד אמר רבא מאי טעמא"
+   },
+   "problem": "Nothing on the page, in the Gemara or Rashi, mentions the Rambam or any ruling. The page in fact says the student's words, against Rav Huna, seem right.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, P17",
+   "quote": "The baraita speaks of a man who betroths a woman with dates.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מתני' האומר לאשה התקדשי לי בתמרה זו"
+   },
+   "problem": "The text is the Mishnah, headed so in the print, and not a baraita.",
+   "fix": "The Mishnah speaks of a man who betroths a woman with dates."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer, P17",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בזו ובזו ובזו אם יש שוה פרוטה בכולן מקודשת"
+   },
+   "problem": "This clause is part of the Mishnah; the Gemara opens only on line 24.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "explained in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "רבי אמי אמר לעולם אסיפא"
+   },
+   "problem": "Only two explanations are given: Rav and Shmuel (the first case) and Rabbi Ami (the latter case). The sentence itself lists only two.",
+   "fix": "The same words of the Mishnah are explained in two ways"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "רבי אמי אמר לעולם אסיפא"
+   },
+   "problem": "The page states no halachic decision between the two explanations, and the topic's own resolution says the Gemara does not choose. The field must be empty.",
+   "fix": "Empty the field."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "from it. \"Do not go after the opposite\" - a thing",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "בחדא שתיקה מרתח רתח אבל כולי"
+   },
+   "problem": "The English belongs to Rashi line 15. This line says: about a single silence [one can say] he is angry, but this much.",
+   "fix": "about a single silence that he is angry; but this"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "about a single silence that he is angry; but this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "לא תיזלו בתר איפכא"
+   },
+   "problem": "The English belongs to Rashi line 7. This line ends the previous comment and opens the comment on \"do not go after the opposite\".",
+   "fix": "from it. \"Do not go after the opposite\" - a thing"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "a seduction that is for the sake of kiddushin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בפיתוי שלא לשם קידושין משתעי"
+   },
+   "problem": "Rashi says the verse speaks of a seduction that is not for the sake of kiddushin; the English drops the negative.",
+   "fix": "speaks of a seduction that is not for the sake of kiddushin."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "to make her permitted [to others]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ומהיכא תיתי לן לאוסרה"
+   },
+   "problem": "לאוסרה means to make her prohibited; the English says permitted.",
+   "fix": "And from where would it come to us to make her prohibited [to others]"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 431,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Outside sources named on the page (Shevuot 36b, the full baraita on the seduced girl) were not opened; Exodus verse numbers were checked from memory only."
+ ]
+}

@@ -1,0 +1,259 @@
+{
+ "reviewId": "mc1-47a-c3",
+ "daf": "47a",
+ "pageReading": "Lines 1-3: Rava's statement, begun at the foot of 46b: the teaching applies to 'with this and with this and with this', but with 'with these' she is betrothed even if she eats, since she eats her own. Lines 3-11: a baraita supports Rava: acorn, pomegranate and nut or 'with these', all together worth a perutah; 'with this and with this and with this', the same; 'with this' and she took and ate it, not until one of them is worth a perutah. Lines 11-25: the Gemara asks what the first clause means, rejects 'or' and 'and', proposes 'with these', objects from 'or if he said', answers that the baraita explains itself, and proves Rava's point because the first clause does not separate eating from leaving. Lines 25-32: this fits the view (Rashi: Rabbi Ami) that the Mishnah's eating case is on the latter clause, 'one of them' being the last; for Rav and Shmuel, who put it on the first clause, it is hard since the baraita lists general statements; answer: it is Rabbi, for whom with or without 'and' it is an individual statement. Lines 32-36: Rav: betrothing with a loan fails, a loan is given to be spent; perhaps a dispute of tannaim; rejected from the agreement about a sale. Lines 36-39: Rav Nachman: Huna explains the dispute as a maneh one dinar short, and whether she is embarrassed to ask. Lines 39-43: Rabbi Elazar's ruling about one dinar given for a maneh; one short she is embarrassed, ninety-nine short she is not. Lines 43-47: objection from a baraita: deposit, only if a perutah's worth is left; loan, even if not left; Rabbi Shimon ben Elazar in the name of Rabbi Meir begins on a loan and is cut off; line 47 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רישא לא קא מפליג בין"
+   },
+   "problem": "Nothing on this amud, in the Gemara or in Rashi, speaks of later practice. The page only infers the point from the silence of the first clause.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava (continued from 46b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "וקתני סיפא בזו נטלתו ואכלתו"
+   },
+   "problem": "The comparison of the two clauses is the Gemara's own proof from the baraita brought to support Rava. Rava's statement ended on line 3, before 'it is taught in accordance with Rava'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav and Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "אלא לרב ושמואל"
+   },
+   "problem": "The Gemara names Rav and Shmuel as the two who refer the teaching to the first clause, not Rav and Rava. The source note on the same step and the page summary also say Rav and Shmuel.",
+   "fix": "Rav and Shmuel"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "This question can look like an attack on Shmuel. Rashi explains that it is not against Shmuel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "לאו לרבא פרכינן אלא לעיל קאי"
+   },
+   "problem": "Rashi says that the question is not against Rava. For Shmuel the question is in fact a difficulty (line 28).",
+   "fix": "This question can look like an attack on Rava. Rashi explains that it is not against Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer (Mishnah called baraita)",
+   "quote": "speaking of the baraita's case of a woman who was eating",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "דאוקמה להיתה אוכלת דמתניתין אסיפא"
+   },
+   "problem": "Rashi says that Rabbi Ami placed 'she was eating' of our Mishnah on the latter clause. The baraita is only then read the same way, in the next step. The topic's own overview also calls it the Mishnah's case.",
+   "fix": "speaking of the Mishnah's case of a woman who was eating"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "הא מני רבי היא"
+   },
+   "problem": "The topic's lines state no halachic ruling. They only explain how one phrase of the baraita is read by two views, and identify its last clause as Rabbi's. The field presents an analytical point as decided halacha.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[6].label",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "ninety-ten",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מנה חסר תשעים ותשע"
+   },
+   "problem": "The Gemara speaks of a maneh short by ninety-nine, since he gave one dinar out of a hundred. 'Ninety-ten' is not the number, and the step's own source note says ninety-nine.",
+   "fix": "ninety-nine"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the seller rejects",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "ונתרצה לו קנה הלוקח"
+   },
+   "problem": "Rashi says that the seller agreed to the buyer's offer, and that is why the buyer acquires. The write-up says the opposite.",
+   "fix": "the seller agrees"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and all the more so where it teaches",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "וכי אכלה מדידה קא אכלה ואפילו"
+   },
+   "problem": "The English does not belong to this line. The Hebrew says that when she eats, she eats of her own, and even if; the English given translates line 39.",
+   "fix": "and when she eats, she eats of her own, and even if"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and when she eats, she eats of her own, and even if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "היכא דקתני ועוד בזו ועוד"
+   },
+   "problem": "The English does not belong to this line. The Hebrew says all the more so where it teaches 'and also with this and also'; the English given translates line 6 and reverses the argument, which is that these foods were a loan.",
+   "fix": "and all the more so where it teaches \"and also with this and also"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term, P7",
+   "quote": "it is an communal statement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "כזית וכזית פרטא הוי"
+   },
+   "problem": "פרטא is an individual statement, the opposite of a general one. 'Communal' reverses Rabbi's view.",
+   "fix": "it is an individual statement"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "\"She is betrothed\" - even if it is still there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "אינה מקודשת אפילו ישנה בעין"
+   },
+   "problem": "The Hebrew heading is 'she is not betrothed', even if the loan money is still there. The negative was dropped.",
+   "fix": "\"She is not betrothed\" - even if it is still there"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 426,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "The words of the Mishnah and the explanations of Rav, Shmuel and Rabbi Ami as first given on the earlier amud, which are not in the packet.",
+  "Rashi's reference to Zevachim chapter 2, and the Hebrew letters against a printed page."
+ ]
+}

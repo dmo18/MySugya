@@ -27,6 +27,14 @@ written down so every later page and tractate gets the same treatment.
    cannot see: a gloss that says the opposite of the Hebrew or of Rashi
    (Yoma 13a l29a, 15b l09), or a verse number that points to a verse which
    also shares a word (Yoma 14b l28, Exodus 30:8 for 30:7).
+3. **Gloss by gloss.** `python3 scripts/gloss_packet.py build` numbers every
+   explanation the translator added, and one reader gives each a verdict and
+   a reason (`check` proves none was skipped). Whole-page readers skim these
+   words: on Kiddushin 42a to 50b (2026-12-30) two of them together saw 11 of
+   19 known errors, and this pass flagged all 19 and found 7 more lines that
+   an outside checker confirmed. Tell the reader that some lines are known to
+   be wrong, and use `--restore` on pages that have corrections so the catch
+   rate can be counted. Most other flags are readings that Steinsaltz holds.
 
 ## How a candidate is ruled
 

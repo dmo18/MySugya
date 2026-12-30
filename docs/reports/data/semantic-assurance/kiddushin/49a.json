@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "49a",
- "candidateFingerprint": "e78d0f0f1b8673cc6ad0e9b3a0c0efd7fdb5237e4887e12c1534dfc54a4c9d37",
+ "candidateFingerprint": "751682f275a579e3282f4a6271b74f76fc10fd7fc94baa516659e995461d61fd",
  "layerFingerprints": {
   "writeup": "6277cd276d4d1d7784429396fab054eda88feb0a52c4ec4becba62851efc2099",
   "rashiEn": "335faf152d194a89553311fc48c509b30b72098fdee75b1f5318430ce51956ca",
   "rashiLink": "d70f3d97aa251ed1eb33ea2156298dd2aff74207c3e69d70a53db05046a215f9",
-  "segmentEn": "711cdc9ee51d9401b0600701d56b7405a1e47a1b3f95c7210a0e49bcf22b6e0a",
+  "segmentEn": "5adb1dce4822467d0fa988baf377ef91669757e04a68e10c0233ad2be6d7b3e8",
   "layout": "a723c6135f1036aacc0a4fcaa403154f0bb59e33ff487b75774fd7b77f568c8e",
   "rashiHe": "9a62b70466e8095bebff023e7e45b3b00e4fbed322707adfe0c89aa27fa7d20f"
  },
@@ -122,16 +122,83 @@
     "handback": "4eda16c1dac0e35ac53a550bc97442a53224a61c95f6c4a1f63556eaed79d650"
    },
    "ledgerEntries": 259,
-   "ledgerClaims": 410,
+   "ledgerClaims": 410
+  },
+  {
+   "reviewId": "mc1-49a-c3",
+   "contextId": "ac2d13d1916d691bd",
+   "role": "confirmation",
+   "candidateFingerprint": "751682f275a579e3282f4a6271b74f76fc10fd7fc94baa516659e995461d61fd",
+   "reviewerModel": "opus",
+   "agentId": "ac2d13d1916d691bd",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "331f0d0d69fc548dd3c705ec04420c53ffd20776ab8d37aa1657d70dba4f4d42",
+    "handback": "4eaa307df903afca3a7c5874315f9f92a76b9df110868f6e307286781bb61b99",
+    "key": "39da92a6145afad3828f6452daa92b3a9a190daa6679b4f7235a6bfe2ce3ed32"
+   }
+  },
+  {
+   "reviewId": "mc1-49a-c4",
+   "contextId": "a8b738a0962135c3e",
+   "role": "confirmation",
+   "candidateFingerprint": "751682f275a579e3282f4a6271b74f76fc10fd7fc94baa516659e995461d61fd",
+   "reviewerModel": "sonnet",
+   "agentId": "a8b738a0962135c3e",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "543731e77ee813fcef9386f1646531ec329daa8867506e42011687ff0a284325",
+    "handback": "9f00f02d0f02dc83a27f5221a55527d5ccba2dbae51b83e1d90125a0b71327a3",
+    "key": "eced989cbb7ab6c8d03d0318fa0461f2894002d9fd31ab068c2170f2e3791286"
+   }
+  },
+  {
+   "reviewId": "mc1-49a-l2",
+   "contextId": "a91ca2a5f4d6cb5e3",
+   "role": "ledger",
+   "candidateFingerprint": "751682f275a579e3282f4a6271b74f76fc10fd7fc94baa516659e995461d61fd",
+   "reviewerModel": "opus",
+   "agentId": "a91ca2a5f4d6cb5e3",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "69d38a7564acc35efe344868205cfca5f7821529f9e0b844e3e4e4c9f9be2117",
+    "handback": "7d2853f77e6d715fe393634fbc2ef2b1dc0dcb447f97f62b8d1c88380f77a1a6"
+   },
+   "ledgerEntries": 259,
+   "ledgerClaims": 408,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "a1140ca0dcab7f4631f73fba8c0a0ef9803f2d00d6db91d7047cb0674ead977f",
- "independentRulingsSha256": "37cd296ddfdc2be6f88692447f7eeb89fe424b574d57fb7550f89cfd81729ad7",
+ "adjudicationSha256": "960168bc0649dbb014ffb76db2c025e0d46efd2f849db54d41732a072fc9ed90",
+ "independentRulingsSha256": "245f708375309047b791febe6b70e305edb1251c78d3869c0dbf157caa094adc",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -140,9 +207,7 @@
   "Planted errors are mechanical, so recall on real errors is lower than recall on planted ones.",
   "S3 (minor) findings left on the page are logged; they do not fail a page under the standard."
  ],
- "notes": [],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The accuracy run on Kiddushin 42a to 50b (2026-12-30) found Gemara English lines on this page whose added explanation is wrong or misleading; two blind outside checkers on two models accepted the new wording. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+ "notes": [
+  "2026-12-30, accuracy run on Kiddushin 42a to 50b: Gemara English on this page was corrected after two blind outside checks (docs/reports/accuracy-run-kiddushin-42a-50b-2026-12-30.md). The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected English."
+ ]
 }

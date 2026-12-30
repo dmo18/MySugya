@@ -85,6 +85,7 @@ MySugya/
     check_module_pages.py       Scope gate of the two pull request types that grow a partial tractate page by page
     terminology_lint.py         Common-terminology check of our own text, every module (list: scripts/terminology.json)
     sefaria_en_audit.py         Candidate finder for errors in Sefaria's Gemara English (docs/sefaria-english-corrections.md)
+    gloss_packet.py             Numbers every explanation the translator added to the Gemara English, for a one by one check
     vilna_break_audit.py        Word-level check of printed-line breaks against the cached Vilna lines; --apply moves breaks only
     check_line_break_only.py    Proves a source_store.js change moved line breaks and nothing else (vilna-line-breaks scope gate)
     vilna_scan/                 Compares printed-line Hebrew with scans of the Vilna page (docs/printed-page-check.md)

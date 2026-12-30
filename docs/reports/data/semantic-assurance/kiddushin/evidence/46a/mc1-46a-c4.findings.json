@@ -1,0 +1,219 @@
+{
+ "reviewId": "mc1-46a-c4",
+ "daf": "46a",
+ "pageReading": "Lines 1-3: continued from 45b, Ulla concludes that the student's (Rav Yirmeya bar Abba's) words seem right; Rava gives Rav Huna's reason, an orphan's act was done with her in the father's lifetime. Lines 3-9: a minor betrothed without her father's consent; Rav: she or her father can prevent; Rav Asi: her father, not she; Rav Huna (some say Chiya bar Rav) objects to Rav Asi from the seduced girl verse. Lines 9-17: Rav says Rav Asi can answer (seduction not for marriage); is a verse needed; Rav Nachman bar Yitzchak: to teach he pays the fine; Rav Yosef: if so, this is what we learned, she needs kiddushin from him; Abaye: kiddushin with her father's consent. Lines 17-24 Mishnah: several dates, separately or together, eating one by one. Lines 24-26: Rabba: it is Rabbi Shimon. Lines 26-43: which case does eating refer to; first case rejected, latter case challenged as a loan; Rabbi Yochanan cannot explain; Rav and Shmuel: first case; Rabbi Ami: latter case, the last one; Rava draws three conclusions, the third cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef says that it teaches that the man pays the fine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר ר\"נ בר יצחק לומר"
+   },
+   "problem": "Rav Nachman bar Yitzchak and Rav Yosef are exchanged throughout the topic. The Hebrew has Rav Nachman bar Yitzchak give the fine answer (lines 12-13), Rav Yosef answer \"if so, this is what we learned\" (lines 13-16), and Abaye reply to Rav Yosef.",
+   "fix": "Rav Nachman bar Yitzchak says the verse teaches that he pays the fine; Rav Yosef says this is what we learned, that she needs kiddushin from him; Abaye answers Rav Yosef."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 single word reverses the statement",
+   "quote": "and it is Rav, who agrees with him, who shows how Rav Asi can answer it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "אמר רב בין היא ובין אביה"
+   },
+   "problem": "Rav does not agree with Rav Asi: Rav says either she or her father can prevent it, while Rav Asi says her father and not she.",
+   "fix": "it is Rav, who disagrees with him, who shows how Rav Asi can answer it"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en",
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says something else than the line",
+   "quote": "'Be betrothed, be betrothed'\" - that this is a separate item,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ראה ושתק או הפקיר זכות"
+   },
+   "problem": "The English of Rashi 4 and Rashi 37 is exchanged: entry 4 (the orphan, the father saw and was silent) shows the text about 'be betrothed, be betrothed', and entry 37 shows the text about the orphan.",
+   "fix": "Rashi 4: she were an orphan, and he saw and was silent: either he gave up the right that he has in her, or his silence. Rashi 37: 'Be betrothed, be betrothed' - it is this that is a separate item,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "that is so.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "יכול לשנויי לכו"
+   },
+   "problem": "The Hebrew is \"a thing that is not [so]\" (דבר שאינו, across entries 15 and 16); the English says \"a thing that is so\", the opposite.",
+   "fix": "that is not so. \"He can answer you\" - the verse"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 permitted for forbidden",
+   "quote": "to make her permitted [to others]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "תיתי לן לאוסרה"
+   },
+   "problem": "לאוסרה means to forbid her; the English says to permit her, reversing the question.",
+   "fix": "to forbid her [to others]"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אינה מקודשת היתה אוכלת ראשונה"
+   },
+   "problem": "The case of eating the dates one by one is part of the Mishnah (lines 22-24, before גמ׳), not the Gemara.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואם לאו אינה מקודשת"
+   },
+   "problem": "Nothing on the page speaks of doubt or derives any general rule about treating doubt stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "we have a baraita that was taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "הרי לנו משנה שנויה"
+   },
+   "problem": "Rashi says a Mishnah was taught and we do not know how to explain it, not a baraita.",
+   "fix": "we have a Mishnah that was taught, and we do not know how to explain it."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "explained in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     37
+    ],
+    "quote": "רבי אמי אמר לעולם אסיפא"
+   },
+   "problem": "Only two explanations are given (Rav and Shmuel, Rabbi Ami), as the sentence itself and finalRuling list; Rabbi Yochanan offers none.",
+   "fix": "explained in two ways"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "רבי אמי אמר לעולם אסיפא"
+   },
+   "problem": "The page states no halachic decision between Rav and Shmuel and Rabbi Ami, and the topic resolution says the Gemara does not choose.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 500,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Shevuot 36b cited by Rashi was not looked up; only the packet was read.",
+  "Exodus 22:15-16 verse numbers were checked from memory, not from a source in the packet."
+ ]
+}

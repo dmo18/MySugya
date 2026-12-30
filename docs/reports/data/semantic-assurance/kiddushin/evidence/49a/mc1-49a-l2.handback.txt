@@ -1,0 +1,7 @@
+Claim ledger audit mc1-49a-l2, Kiddushin 49a, three topics.
+1. Entries filled: 259 of 259 (220 semantic, 39 metadata, each metadata entry with its own note).
+2. Claims quoted: 408, from the Gemara lines, the pointed segments, Rashi, and 48b lines 52 to 54 for the background item and the two "continued from 48b" speaker labels only.
+3. Defects recorded: S1 0, S2 0, S3 0. All 48 sweep categories were set to found: false, each with a note. No field states what only 49b shows. End states: topics 1 and 2 COMPLETE, topic 3 MID_ARGUMENT (an open objection, then the catchword).
+4. Checker result: PASS. The first run failed on six previous-amud quotes because the template's continuity field was null; I filled that field in for topic 1 (48b, lines 52 to 54, with a justification) in the form the checker asks for, and changed no quote. The brief does not mention this field, so please look at it.
+5. Not checked: this audit shows that quotes support the fields; it is not a search of the Sefaria English or the Rashi helper English. I read both in passing and have no problem to report there. No web, git or other files were used.
+Files: /home/user/run/m/49a-l2/ledger.json and the identical copy /home/user/run/m/49a-l2/mc1-49a-l2.ledger.json.

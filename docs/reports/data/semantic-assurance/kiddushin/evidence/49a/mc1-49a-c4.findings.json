@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-49a-c4",
+ "daf": "49a",
+ "pageReading": "Lines 1-6 (Mishnah, quoted within Abaye's statement begun on 48b): ordinary document witnesses inside, tied on the back; if switched both invalid; R. Chanina b. Gamliel validates a tied one signed inside since it can be made ordinary; Rabban Shimon b. Gamliel: all follows local custom. 6-14: does the first tanna not accept custom? Rav Ashi: where one custom was not followed all agree it was insisted on; they differ where both are used and he asked for ordinary and got tied: insistence or showing a place. 14-18: R. Elazar, from the Mishnah of a get received in another place, holds she was showing a place. 18-23: Ulla: dispute is in advantage of money, in lineage all agree not betrothed (shoe larger than my foot); baraita: R. Shimon concedes. 23-26: Rav Ashi: the Mishnah is precise too. 26-30: Mar bar Rav Ashi objects from the grown daughter or maidservant; rather he disputes the first clause and the same applies to the last, and so with lineage. 30-32: cannot compare; lineage would have been taught. 32-34: or the maidservant case is about lineage: gadelet, she will carry words to neighbors. 34-38: baraita: karyana, three verses in synagogue; R. Yehuda: reads and translates; not from his own mind (R. Yehuda's own teaching) but our translation. 38-39: kara ana needs Torah, Prophets, Writings precisely. 39-41: shoneh: Chizkiyah halachot, R. Yochanan Torah; objection from a teaching on mishnah: R. Meir halachot, R. Yehuda midrash; continues on 49b.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid/invalid)",
+   "quote": "both are valid",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "שניהם פסולים"
+   },
+   "problem": "The Mishnah says both documents are invalid; this step says the opposite and contradicts the topic's own whats field.",
+   "fix": "both are invalid."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page (later practice added)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "קפידא ומר סבר מראה מקום"
+   },
+   "problem": "Nothing on the page mentions the Rambam or any ruling, and the dispute is left undecided. It is also unclear which view is meant.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "תנו רבנן על מנת שאני"
+   },
+   "problem": "The three-verses ruling is the anonymous first opinion of the baraita, not Rabbi Yochanan.",
+   "fix": "First tanna (baraita)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ר' יהודה אומר עד שיקרא ויתרגם"
+   },
+   "problem": "The sage who requires translating, and who says that one who translates a verse as it stands is a liar, is Rabbi Yehuda, not Rabbi Yochanan.",
+   "fix": "Rabbi Yehuda in each of these places."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[6].speaker",
+    "sugyot[2].argumentFlow[6].text",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ור' יוחנן אמר תורה"
+   },
+   "problem": "The one who explains 'that I learn' as Torah is Rabbi Yochanan, not Rabbi Yehuda.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan says midrash",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ר' יהודה אומר מדרש"
+   },
+   "problem": "In the teaching about mishnah it is Rabbi Yehuda who says midrash, not Rabbi Yochanan.",
+   "fix": "Rabbi Yehuda says midrash"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ר' יהודה אומר"
+   },
+   "problem": "The page states no halachic decision; the baraita's two opinions are left undecided, as the topic's own resolution says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to the Gemara)",
+   "quote": "The Gemara states that a maidservant of standing often talks with her neighbors, and they will mock the wife.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "מצויה לספר עם שכינותיה"
+   },
+   "problem": "The Gemara says only that she will carry the wife's words to the neighbors. That she often talks with them, and the mockery, are Rashi's explanation.",
+   "fix": "Rashi explains that a maidservant of standing often talks with her neighbors, and they will mock the wife."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "the first blank part over the writing and sews it, and again",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "שיטה חלק וכותב שיטה ושיטה חלק"
+   },
+   "problem": "The English belongs to another line (Rashi 9). This line speaks of a blank line, writing a line, and a blank line.",
+   "fix": "a blank line, and writes a line, and [leaves] a blank line,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "a blank line, and writes a line, and [leaves] a blank line,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "חלק הראשון על הכתב ותופר וחוזר"
+   },
+   "problem": "The English belongs to Rashi 6. This line says he folds the first blank part over the writing, sews, and again.",
+   "fix": "the first blank part over the writing and sews it, and again"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term (valid/invalid)",
+   "quote": "ordinary, it is valid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "פשוט פסול דכי עבדיה"
+   },
+   "problem": "Rashi says the document is invalid (pasul).",
+   "fix": "ordinary, it is invalid, for when the husband made him an agent"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "he did need to go back and disagree in the last clause",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "לא איצטריך למהדר אפלוגי"
+   },
+   "problem": "Rashi says he did not need to go back and disagree in the last clause.",
+   "fix": "he did not need to go back and disagree in the last clause"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 420,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Printed letters of the Hebrew against a scan of the Vilna page",
+  "Outside citations in the shown English and Rashi (Tosefta, Bava Batra, Yevamot, Megillah locations) beyond what the packet shows"
+ ]
+}

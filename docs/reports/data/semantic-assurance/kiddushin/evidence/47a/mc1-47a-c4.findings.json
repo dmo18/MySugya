@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-47a-c4",
+ "daf": "47a",
+ "pageReading": "Lines 1-3: Rava (continued from 46b) limits the teaching about the woman who eats to 'with this and with this and with this'; with 'with these' she is betrothed even when she eats, since she eats her own. 3-11: baraita in support (acorn, pomegranate, nut or 'with these': the total must be worth a perutah; 'with this' thrice likewise; taking and eating each: only if one is worth a perutah). 11-25: Gemara analyses the first clause, rejects 'or' and 'and', concludes 'with these' explains it, and since it does not distinguish eating from leaving, she eats her own. 25-32: fits the view that it refers to the latter clause (the last one must be worth a perutah); for Rav and Shmuel the baraita lists general and not individual statements; answered that it is Rabbi's view that with or without 'and' each is individual. 32-35: Rav: betrothal with a loan is void, a loan is given to be spent; suggestion of a tannaitic dispute. 35-36: rejected because all agree a sale takes effect. 36-39: Rav Nachman: Huna explains it as a maneh found a dinar short; dispute whether she is embarrassed to claim it. 39-43: Gemara asks about Rabbi Elazar's ruling (maneh, gave a dinar); answered one dinar short versus ninety-nine short. 43-47: objection from a baraita: deposit needs a perutah left, a loan does not; Rabbi Shimon ben Elazar in the name of Rabbi Meir begins and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Elazar reports that Rav Huna explains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב נחמן הונא חברין"
+   },
+   "problem": "The one who reports that Rav Huna explains the baraita as another case is Rav Nachman, not Rabbi Elazar. The speaker fields of the interpretation and the dispute carry the same wrong name, and the summary of this page says Rav Nachman.",
+   "fix": "Rav Nachman, reporting Rav Huna"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].label",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Nachman's ruling",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ואלא הא דאמר רבי אלעזר"
+   },
+   "problem": "The ruling \"be betrothed to me with a maneh, and he gave her a dinar\" is Rabbi Elazar's, not Rav Nachman's. The same wrong name appears in the step text, the whats, the aha moment and the misconception correction.",
+   "fix": "Rabbi Elazar's ruling / Rabbi Elazar says"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: wrong speaker of the question (P8)",
+   "quote": "reporting Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "לימא כתנאי אמרה לשמעתיה"
+   },
+   "problem": "This step is the anonymous Gemara asking whether the amora said his ruling in line with a dispute of tannaim. Neither named amora is here reporting Rav Huna.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     46
+    ],
+    "quote": "מיתיבי האומר לאשה התקדשי לי"
+   },
+   "problem": "The page states no halachic conclusion, and the discussion is cut off in the middle of an objection to Rav. The bottom line must not declare a ruling.",
+   "fix": ""
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page (later authority)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "משום רבי מאיר מלוה"
+   },
+   "problem": "The page says nothing about the Rambam or later halachic practice; the amud ends mid-baraita.",
+   "fix": "Remove the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that for Rav and Shmuel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אלא לרב ושמואל דאמרי באחת אפילו אחדא מקמייתא"
+   },
+   "problem": "That \"one of them\" may be even one of the first ones, and the difficulty that those were a loan, is Rashi's explanation. The Gemara only says that general statements are listed and not individual ones; \"He adds\" also credits it to the Gemara.",
+   "fix": "Rashi explains that for Rav and Shmuel \"one of them\" can be even one of the first ones, and that this is difficult, since those were a loan."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "and the seller rejects",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "ונתרצה לו קנה הלוקח"
+   },
+   "problem": "Rashi says the seller agreed to it, and so the buyer acquired. \"Rejects\" is the opposite.",
+   "fix": "and the seller agrees"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation (P7)",
+   "quote": "for the kiddushin is complete",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "דלא גמרי קידושין ולא נקנה לה עד"
+   },
+   "problem": "The Hebrew says the kiddushin is NOT complete, and it is not made hers, until the last giving.",
+   "fix": "\"where he said to her: with this and with this and with this\" - for the kiddushin is not complete, and it is not made hers, until"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "there is in one of them\". And if it speaks also about the first ones",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דהא בזו ובזו ובזו כללא חשיב לה"
+   },
+   "problem": "This English belongs to Rashi line 41. Line 38 says that \"with this and with this and with this\" counts as a general statement.",
+   "fix": "since \"with this and with this and with this\" it counts as a general statement,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "it counts as a general statement,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "באחת מהן ואי אקמייתא"
+   },
+   "problem": "This English belongs to Rashi line 38. Line 41 says: there is in one of them; and if it speaks of the first ones.",
+   "fix": "there is in one of them\". And if it speaks also about the first ones,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation reversed across lines (P7)",
+   "quote": "exempt to keep it in business",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "ואינו חייב להעמידה בעיסקא"
+   },
+   "problem": "Line 61 ends \"and he is not\" and line 62 continues \"exempt\", so the comment reads \"he is not exempt\", the opposite of the Hebrew, which says he is not obligated to keep it in business.",
+   "fix": "obligated to keep it in business so that it will be available whenever he claims it from him; ..."
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[kiddushin-047a-l39].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 speaker named loosely",
+   "quote": "The Sages <b>say</b> to distinguish between the cases",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-047a-l39",
+    "quote": "אָמְרִי: מָנֶה חָסֵר דִּינָר"
+   },
+   "problem": "אמרי is the anonymous Gemara's \"they say\" in its answer; \"The Sages\" suggests a named body of tannaim or Mishnaic Sages.",
+   "fix": "The Gemara says, to distinguish between the cases",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 426,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verses, Zevachim source of Rabbi's statement and other outside sources were not looked up; only the packet was used.",
+  "The attribution of the Mishnah case views to Rabbi Ami, Rav and Shmuel was checked only against Rashi on this page."
+ ]
+}
