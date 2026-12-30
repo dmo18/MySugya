@@ -1,0 +1,245 @@
+{
+ "reviewId": "mc1-35a-c3",
+ "daf": "35a",
+ "pageReading": "Lines 1-5: on Rabbi Yochanan ben Beroka's view (procreation said to both), Torah study does not teach because it and redemption of the son, from which women are exempt, are two verses as one. 5-14: then fear and procreation should also be two verses as one; answer, both are necessary (conquering; ability to perform). 14-17: this suits the view that two verses do not teach; if they do teach? Rava: the people of Pafunya know. 17-24: Rav Acha bar Yaakov: Exodus 13:9 compares the whole Torah to tefillin, time-bound and women exempt; by inference women are obligated in what is not time-bound. 24-30: the Gemara asks about the view that tefillin are not time-bound; that is Rabbi Meir, who holds two verses do not teach. 30-34: Rabbi Yehuda holds two do teach and tefillin are not time-bound; matzah, rejoicing and assembly are three verses, and three do not teach. 34-39: source for the Mishnah's prohibitions: Rav Yehuda in the name of Rav and the school of Rabbi Yishmael, Numbers 5:6, all punishments. 39-41: school of Rabbi Eliezer, all judgments. 41-43: school of Chizkiyah, all deaths. 43-48: why they are needed: atonement, her very life, and the sentence on ransom is cut off; line 48 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "Three verses equate a woman to a man: one for all punishments, one for all judgments and one for all deaths in the Torah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "השוה הכתוב אשה לאיש לכל עונשים שבתורה"
+   },
+   "problem": "This sentence is the content of the third topic (lines 36 to 43). Nothing in lines 1 to 14 says it, and it is unrelated to the pairs discussed here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "she should not be exempt at all",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "לא תתחייב כלל"
+   },
+   "problem": "The Hebrew says she should not be obligated at all. The text says the opposite, and contradicts its own label.",
+   "fix": "And since she is not able to do it, she should not be obligated at all."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ולרבי יוחנן בן ברוקא דאמר על שניהם הוא אומר"
+   },
+   "problem": "No ruling is stated on these lines: the Gemara only works out Rabbi Yochanan ben Beroka's view. The field also names Rabbi Yochanan, a different person.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one do teach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "דאמר שני כתובים הבאים כאחד מלמדין"
+   },
+   "problem": "The dispute is about TWO verses that come as one (lines 14 to 16 and 28 to 31). The topic says three throughout, which makes Rabbi Yehuda say that three verses teach, against lines 33 to 34 and against his own answer, and calls matzah and assembly three verses.",
+   "fix": "Write two verses wherever the dispute, Rabbi Meir's view or Rabbi Yehuda's view is stated. Keep three only for matzah, rejoicing and assembly, which do not teach."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     26
+    ],
+    "quote": "הניחא למ\"ד תפילין מ\"ע שהזמן גרמא אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר"
+   },
+   "problem": "This is the Gemara's challenge to Rav Acha bar Yaakov's derivation, not his own statement.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "Fear of parents and procreation are not treated as two verses that come as one, since each had to be written.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "צריכי דאי כתב רחמנא מורא ולא כתב פריה ורביה"
+   },
+   "problem": "This is the conclusion of the first topic (lines 5 to 14). Nothing in lines 34 to 48 speaks of fear or procreation.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "Not every verse here is brought to explain the baraita.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "לאו לפרושי מתני' מייתי לה"
+   },
+   "problem": "Rashi says these teachings are not brought to explain the Mishnah. There is no baraita being explained: the topic opens with the Mishnah's words.",
+   "fix": "Not every verse here is brought to explain the Mishnah."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "for the fear of others is upon him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לכבד את אביו שאין אימת אחרים עליו"
+   },
+   "problem": "Rashi says the fear of others is NOT upon him, and that is why he is able to honor his father. The English says the opposite.",
+   "fix": "his father, for the fear of others is not upon him:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "to liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "הזמן גרמא לפטור"
+   },
+   "problem": "The question is whether to learn from Torah study and redemption of the son to EXEMPT women from the other mitzvot. The English says liable.",
+   "fix": "to exempt: \"The people of Pafunya know, etc.\" - the students"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "time-bound. \"What is there to say\" - from where would an exemption come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "למיפטרינהו מזמן גרמא מכלל דבשאר"
+   },
+   "problem": "The English belongs to Rashi 48. This line says that the comparison was needed to exempt them from what is time-bound, so by implication in the other mitzvot they are obligated.",
+   "fix": "to exempt them from what is time-bound, it follows that in the other"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "to exempt them from what is time-bound, it follows that in the other",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "הזמן גרמא מא\"ל מהיכא תיתי פטורא"
+   },
+   "problem": "The English belongs to Rashi 32. This line ends the phrase not time-bound and asks from where an exemption would come.",
+   "fix": "time-bound. \"What is there to say\" - from where would an exemption come"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 54,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's references to other tractates and verse numbers were checked from memory only, since the packet does not hold those texts."
+ ]
+}

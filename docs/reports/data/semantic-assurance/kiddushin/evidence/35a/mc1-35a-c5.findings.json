@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-35a-c5",
+ "daf": "35a",
+ "pageReading": "Lines 1-5: for Rabbi Yochanan ben Beroka, who applies 'be fruitful' to both man and woman, Torah study cannot be paired with procreation as an exemption; the Gemara pairs it with redemption of the son, and two verses that come as one do not teach. Lines 5-7: then procreation and fear, both obligations of women, should be such a pair and not teach. Lines 7-14: both are necessary: with fear alone, 'and conquer it' would limit procreation to a man; with procreation alone, fear would be limited to one able to do it, and a woman would not be obligated at all (Rashi: even unmarried). Lines 14-17: and if two verses do teach? Rava: the people of Pafunya know. Lines 17-24: that is Rav Acha bar Yaakov: a verse compares the whole Torah to tefillin; as women are exempt from tefillin, so from every time-bound positive mitzvah, and by inference they are obligated in those not time-bound. Lines 24-30: if tefillin are not time-bound? That is Rabbi Meir, who holds two verses do not teach (Rashi: matzah and assembly; he learns the exemption from appearing at the Temple). Lines 30-34: for Rabbi Yehuda, who says two do teach and tefillin are not time-bound, matzah, rejoicing and assembly are three, and three do not teach. Lines 34-39: the source for prohibitions: Rav Yehuda in the name of Rav, and the school of Rabbi Yishmael: 'a man or a woman', all punishments. Lines 39-41: school of Rabbi Eliezer: 'set before them', all judgments. Lines 41-43: school of Chizkiyah: 'and it kills a man or a woman', all deaths. Lines 43-47: all are needed: the first alone could be due to atonement; judgments alone, due to her very life; but ransom, say: the sentence is cut off. Line 48: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7",
+   "quote": "they intended. Rav Acha bar Yaakov expounded it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ופדיון הבן. דילפינן לעיל"
+   },
+   "problem": "This English belongs to Rashi line 22 (Satan and Peninnah). Rashi 1 says that women are exempt from redeeming their sons.",
+   "fix": "\"And redemption of the son\" - we learned above in our chapter (29a) that women are exempt from redeeming"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7",
+   "quote": "we learned above in our chapter (29a) that women are exempt from redeeming",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "נתכוונו דרשה רב אחא בר יעקב"
+   },
+   "problem": "This English belongs to Rashi line 1. Rashi 22 finishes 'for the sake of Heaven they intended' and says Rav Acha bar Yaakov expounded it.",
+   "fix": "they intended. Rav Acha bar Yaakov expounded it"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "for the fear of others is upon him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "שאין אימת אחרים עליו"
+   },
+   "problem": "The negative is dropped. Rashi says the man is able because the fear of others is NOT upon him; step 6 of the topic says so too.",
+   "fix": "his father, for the fear of others is not upon him:"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "the one who kills is exempt to death for them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "שיתחייב ההורגן עליהם מיתה"
+   },
+   "problem": "The Hebrew says the killer is liable to death, not exempt.",
+   "fix": "that the one who kills is liable to death for them, and likewise"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "In Torah study and redemption of the son women are liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "נשים פטורות מלפדות"
+   },
+   "problem": "Women are exempt from these two; that is the contrast with fear and procreation that the field draws.",
+   "fix": "In Torah study and redemption of the son women are exempt."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ולרבי יוחנן בן ברוקא דאמר"
+   },
+   "problem": "The lines only work out what follows on the view of Rabbi Yochanan ben Beroka; no ruling is stated. The name is also cut to 'Rabbi Yochanan', another sage.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Fear of parents and procreation are not treated as two verses that come as one, since each had to be written.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "פריה ורביה ומורא שני כתובים"
+   },
+   "problem": "This is the conclusion of the first topic (lines 5 to 14). Nothing in lines 14 to 34 speaks of fear or procreation, and here it reads as part of the answer for Rabbi Yehuda.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "the Mishnah compares the whole Torah to tefillin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר קרא והיה לך לאות"
+   },
+   "problem": "The comparison comes from a verse, not from the Mishnah.",
+   "fix": "the verse compares the whole Torah to tefillin"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael says in the name of Rav, and the school of Rav Yehuda taught the same",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רב יהודה אמר רב וכן תנא דבי ר' ישמעאל"
+   },
+   "problem": "The names are switched: Rav Yehuda speaks in the name of Rav, and the school is that of Rabbi Yishmael.",
+   "fix": "Rav Yehuda says in the name of Rav, and the school of Rabbi Yishmael taught the same"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael, in the name of Rav; the school of Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רב יהודה אמר רב וכן תנא דבי ר' ישמעאל"
+   },
+   "problem": "The names are switched in the speaker label.",
+   "fix": "Rav Yehuda, in the name of Rav; the school of Rabbi Yishmael"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda, in the name of Rav; the school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "דבי רבי אליעזר תנא"
+   },
+   "problem": "The teaching from 'set before them' is that of the school of Rabbi Eliezer.",
+   "fix": "The school of Rabbi Eliezer"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 added detail",
+   "quote": "beside a business dealing between three people",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "איש דבר משא ומתן"
+   },
+   "problem": "The Gemara speaks only of business dealing; no number of people is given.",
+   "fix": "An offering brought for atonement, beside a business dealing"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise partly supplied elsewhere in the topic",
+   "quote": "the Torah said \"and conquer it\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "לא קרינן בה פרו ורבו"
+   },
+   "problem": "The topic never says outright that 'and conquer it' stands with 'be fruitful and multiply', so that whoever is not addressed by the one is not addressed by the other, as Rashi 9 to 11 explains. The whats field says only that the word would suggest it.",
+   "fix": "Add: Rashi explains that since \"and conquer it\" is not read about her, \"be fruitful and multiply\" is not read about her either.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 81,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's cross references to other tractates (Shabbat, Eruvin, Sanhedrin, Bava Batra) were compared only with the Hebrew line, not with those tractates.",
+  "The Hebrew letters were not checked against a printed Vilna page."
+ ]
+}

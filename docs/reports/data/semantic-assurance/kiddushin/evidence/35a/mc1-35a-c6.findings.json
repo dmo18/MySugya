@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-35a-c6",
+ "daf": "35a",
+ "pageReading": "L1-5: on Rabbi Yochanan ben Beroka (procreation said to both), Torah study and redemption of the son are two verses as one and do not teach. L5-14: fear and procreation should be two as one; both are necessary (conquer; ability). L14-24: that works if two verses do not teach; if they do, Rava says the Pafunyans know: Rav Acha bar Yaakov compares the whole Torah to tefillin (time-bound, women exempt), so non-time-bound ones obligate women. L24-30: if tefillin are not time-bound, that view is Rabbi Meir's, who holds two verses as one do not teach. L30-34: for Rabbi Yehuda (two teach), matzah, rejoicing and assembly are three, which do not teach. L34-43: prohibitions: Rav and school of R Yishmael (punishments), school of R Eliezer (judgments), school of Chizkiyah (deaths). L43-48: why each is needed; cut off at ransom.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "Three verses equate a woman to a man: one for all punishments, one for all judgments and one for all deaths in the Torah.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "השוה הכתוב אשה לאיש"
+   },
+   "problem": "The first topic covers lines 1 to 14; the three verses stand on lines 37 to 43 and belong to the third topic.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false: exempt given as obligated",
+   "quote": "women are obligated from redeeming their sons",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "נשים פטורות מלפדות"
+   },
+   "problem": "Rashi says women are exempt from redeeming their sons.",
+   "fix": "women are exempt from redeeming their sons"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses that come as one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שני כתובים הבאים כאחד אין מלמדין"
+   },
+   "problem": "The objection after line 14 is about the view that TWO verses that come as one do teach, not three.",
+   "fix": "two verses that come as one (label: What if two verses do teach?)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "וסבר לה שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין"
+   },
+   "problem": "Rabbi Meir holds that there are TWO verses (matzah and assembly) and that two that come as one do not teach; the write-up says three.",
+   "fix": "Rabbi Meir holds that these are two verses that come as one, and two such verses do not teach."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין"
+   },
+   "problem": "Rabbi Yehuda says that TWO verses that come as one do teach. The write-up says he says three do teach, which also contradicts the answer that three do not teach.",
+   "fix": "Rabbi Yehuda says that two verses that come as one do teach; the answer is that here there are three, and three do not teach."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מאן שמעת ליה דאמר תפילין"
+   },
+   "problem": "Rava's statement is only that the people of Pafunya know the reason; the question and answer about Rabbi Meir are the anonymous Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "P21 missing premise",
+   "quote": "so the exemption from tefillin is applied to every time-bound positive mitzvah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "ולא שבקינן הקישא וגמרינן מבנין אב ממצה"
+   },
+   "problem": "No field says why the comparison answers the objection: Rashi says the comparison is not set aside in favor of a general derivation from matzah and assembly, or from Torah study and redemption of the son. Without this the learner cannot see why those verses no longer teach.",
+   "fix": "Add: Rashi explains that the comparison is preferred to a general derivation from matzah and assembly, or from Torah study and redemption of the son.",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דבי רבי אליעזר תנא אמר קרא אשר תשים לפניהם"
+   },
+   "problem": "The two schools are swapped: the school of Rabbi Yishmael (line 36) teaches the punishments verse with Rav, and the school of Rabbi Eliezer teaches 'that you shall set before them' for judgments.",
+   "fix": "School of Rabbi Yishmael with Rav Yehuda for punishments; school of Rabbi Eliezer for judgments; Rashi's note concerns the schools of Rabbi Eliezer and Chizkiyah."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that the punishment for prohibitions is lashes.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "ולאוין עונשין מלקות הן"
+   },
+   "problem": "Lashes are Rashi's explanation; the Gemara on these lines does not mention them.",
+   "fix": "Rashi explains that the punishment for prohibitions is lashes."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rabbi Yishmael.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "דבי רבי אליעזר תנא אמר קרא אשר תשים לפניהם"
+   },
+   "problem": "No line on the amud states a ruling, and no dispute is decided.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en",
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (two lines' English swapped)",
+   "quote": "(96b) that tefillin are a positive mitzvah that is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "נילף מת\"ת ופדיון"
+   },
+   "problem": "The English of Rashi 16 and Rashi 47 are swapped: 16 reads the line about 96b and tefillin, 47 reads 'of the son ... let us learn from Torah study and redemption'.",
+   "fix": "rashi 16: 'of the son, etc.: What is there to say - let us learn from Torah study and redemption'; rashi 47: '(96b) that tefillin are a positive mitzvah that is not'."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "and we do leave",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "ולא שבקינן"
+   },
+   "problem": "The Hebrew says we do NOT leave the comparison.",
+   "fix": "and we do not leave"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 exempt given as obligated",
+   "quote": "are obligated, in those that are not time-bound women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "פטורות שלא הזמן גרמא"
+   },
+   "problem": "The line begins with 'exempt', not 'obligated'.",
+   "fix": "are exempt, in those that are not time-bound women"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Outside sources and other editions; Rashi's cited tractate page references not opened."
+ ]
+}

@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "35a",
- "candidateFingerprint": "f378796fc70fdd953919e48b604fb347f1982f252286a014476ebd92270bb5a9",
+ "candidateFingerprint": "5d876edf5c19e06c0d9d63501dffe3e52bb643da1694700a6d7ca03c7fc3896b",
  "layerFingerprints": {
-  "writeup": "185705d1c7d646605f04aa6b37eac9f3b0018071f54e0c492bc4eb76dea4dfa4",
+  "writeup": "0e53da0d6fb3ced90415830e2b70b1c98a4a4986e659a1857c243911d605fc25",
   "rashiEn": "bcb21fc109bd586bb520dd18d8700e7fcb6df987cb1bc394380a6a4c8296b7bc",
   "rashiLink": "77f82067fe4861722cfc177c7c1ac778425fe86cec3be6b052ea48b0e653ab43",
   "segmentEn": "f12e2e2190eb00df23e7256e7a61321f04fca9274670c4dc6fb3af591ecbaef1",
@@ -123,16 +123,172 @@
     "handback": "2f24460d9c837e5346c9104b14ac0dd2693ec4c0f1d5cde78d2689a41427a40e"
    },
    "ledgerEntries": 258,
-   "ledgerClaims": 364,
+   "ledgerClaims": 364
+  },
+  {
+   "reviewId": "mc1-35a-c3",
+   "contextId": "ae0a303d8a685bd2e",
+   "role": "discovery",
+   "candidateFingerprint": "1ee378c96f4a4c7d599d2c9e3e230c0f32477307eb18ccdbcb2421220952a2b1",
+   "reviewerModel": "opus",
+   "agentId": "ae0a303d8a685bd2e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "e135054f07de194e3241352f4d061cee4ebc645376e72226b14c3d487ba45fd4",
+    "handback": "dfa318cfd9e5de828448f7767cd63deb26f243d3254469e2291583fe6e6e8658",
+    "key": "4812c702fb2a4425c94c6eeb823c91347fa8db27b17871710a3445b10dfbff68"
+   }
+  },
+  {
+   "reviewId": "mc1-35a-c4",
+   "contextId": "a407d45712fd3d280",
+   "role": "discovery",
+   "candidateFingerprint": "1ee378c96f4a4c7d599d2c9e3e230c0f32477307eb18ccdbcb2421220952a2b1",
+   "reviewerModel": "sonnet",
+   "agentId": "a407d45712fd3d280",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "fdaa35f7b428016de8fc3dcaaaa967ce35940b85c7b95359c8dee846f6cff50a",
+    "handback": "9ed76cc14567a55e99365925c58477f537369ad1ccad224c4535247fa843ec2d",
+    "key": "27e5724cf393b4bc91872c460e17780bc6a8758ca43fbb8dc7565cc2e3dfa0f1"
+   }
+  },
+  {
+   "reviewId": "mc1-35a-c5",
+   "contextId": "a221b4b68473dadb3",
+   "role": "discovery",
+   "candidateFingerprint": "8aad667fa4233531e829b081f2f2ba1bbbc65481ad1f2b4571007cc454e5c1b8",
+   "reviewerModel": "opus",
+   "agentId": "a221b4b68473dadb3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "b48c236d7abeb46ef01ed53db66ac954b08a0507babe97e9818b80c856b59ce6",
+    "handback": "9df27507d264aefe454bcd494fb9120ec29cc655261b97e7930ed9b32f8c3e96",
+    "key": "1c980e18dbf20440ad2539a8baa0d6542fe30f2d567bbcf64ee3bb3a741062ba"
+   }
+  },
+  {
+   "reviewId": "mc1-35a-c6",
+   "contextId": "a07ddd31758309bdc",
+   "role": "discovery",
+   "candidateFingerprint": "8aad667fa4233531e829b081f2f2ba1bbbc65481ad1f2b4571007cc454e5c1b8",
+   "reviewerModel": "sonnet",
+   "agentId": "a07ddd31758309bdc",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "bb6df4402cd7ba1f516fd45d78f1b2a4efcf61f2ce5bc915670467e56c1a0c7f",
+    "handback": "2e8cb3a503987a7f2234bc8325e4bc47bbb4b418b02ed13a5f0526302b4ad5e2",
+    "key": "0d1bfc86e24c290d88bdfcda8287820f98216f03c6c039f31bd9001eb34be80e"
+   }
+  },
+  {
+   "reviewId": "mc1-35a-c7",
+   "contextId": "acf17959dee10bcbc",
+   "role": "confirmation",
+   "candidateFingerprint": "5d876edf5c19e06c0d9d63501dffe3e52bb643da1694700a6d7ca03c7fc3896b",
+   "reviewerModel": "opus",
+   "agentId": "acf17959dee10bcbc",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "dd0faa83762b43e865108cc88d0808d04635f1a6937a876e536beb59bd2f17bc",
+    "handback": "50b21274eda30f1e05830a42dc939017b553067547a0a5e59a8b086286b58a0d",
+    "key": "98346b328df93b5a83c7ae0893cceac011828e0de2a1c237bf115c1b7331a93b"
+   }
+  },
+  {
+   "reviewId": "mc1-35a-c8",
+   "contextId": "a9674a4a30bb7b068",
+   "role": "confirmation",
+   "candidateFingerprint": "5d876edf5c19e06c0d9d63501dffe3e52bb643da1694700a6d7ca03c7fc3896b",
+   "reviewerModel": "sonnet",
+   "agentId": "a9674a4a30bb7b068",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "05cb8d0d918401c60314ecf3d060100842298e30e6c9ca8fdbc66966f85ff4f7",
+    "handback": "2a492cd0bbf2fe22e6815403dce3f43021425505996220b0387a666e413cdede",
+    "key": "23d4811cfb75b230e6446fa24ea8ba6829f9f180aae30e7795be386a5844fe6c"
+   }
+  },
+  {
+   "reviewId": "mc1-35a-l4",
+   "contextId": "a259c4830e882ef94",
+   "role": "ledger",
+   "candidateFingerprint": "5d876edf5c19e06c0d9d63501dffe3e52bb643da1694700a6d7ca03c7fc3896b",
+   "reviewerModel": "sonnet",
+   "agentId": "a259c4830e882ef94",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "3e29a21b00a67f22f044c4df3ba4207ea98b48aa7d189010ab7af5314e286a45",
+    "handback": "e4845eebdbb5dd79b0a228876e72676e4fef7001ea14de167c16a8ca5a451144"
+   },
+   "ledgerEntries": 258,
+   "ledgerClaims": 407,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "165f1946a53ba8074e6bc4730477577dc4b5af2cafcb4da91ff7554ec80816f3",
- "independentRulingsSha256": "f7edf81efd82ad37bcec62fe43054a3c89f7cb2b3fc563fc5f53b657d938ac40",
+ "adjudicationSha256": "db55cd1235200bca8ac078c13fa17c1b1921ae72beb5dcdf3cc4e994dfc3fc0f",
+ "independentRulingsSha256": "a766bfaac94cbd8bf9ed1ca7e700d92167a7873d3adc08bd7179768dc5121a0c",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 1
  },
  "ownerLayerFlags": [
   "mc1-35a-d1 F15: segments[kiddushin-035a-l46].en: The gloss rests 'her life' on occasional business. Rashi (61, 62) explains that without the protection of judgments she could not live, since everyone would rob her and keep away from her. (corrected in a later version of the page)"
@@ -147,6 +303,22 @@
   "New page: written from the Hebrew, then read in full a second time before the first blind reviews.",
   "The first round of two blind reviews was used to repair the page; every later version was reviewed by fresh readers.",
   "Every line of the Rashi English was swept by two readers on two models before the final version, and every Rashi comment with a negative was read whole by two more.",
-  "The shown Sefaria English was checked against outside sources by two blind checkers on two models where the first reviews or the lead flagged it."
- ]
+  "The shown Sefaria English was checked against outside sources by two blind checkers on two models where the first reviews or the lead flagged it.",
+  "Opened again on 2026-12-30: two critics (docs/reports/two-critics-2026-12-30.md) found that the write-up never said women are obligated in matzah, rejoicing and assembly (precedent P21).",
+  "One auditor filled the ledger for version 3 and carried it on to versions 4 and 5, redoing every changed entry; it is recorded once, for version 5. On version 3 it recorded an S2 in the background field (34b asks why not learn exemption from Torah study), confirmed by mc1-35a-i2 and repaired in version 4.",
+  "The escalation adjudicator rated mc1-35a-c6 F7 S3; the lead and mc1-35a-i3 rated it S2. It was repaired in version 5 either way."
+ ],
+ "escalation": {
+  "adjudicatorId": "mc1-35a-x1",
+  "adjudicatorModel": "haiku",
+  "agentId": "a3281c42e7c56d432",
+  "reviewerModels": [
+   "opus",
+   "sonnet"
+  ],
+  "file": "mc1-35a-x1.json",
+  "date": "2026-12-30",
+  "reason": "Version 5 is past the four-version limit: version 4 drew an S2 under P21 (mc1-35a-c6 F7). A blind adjudicator on a model that reviewed none of the page ruled on the open finding.",
+  "sha256": "4b73f96bf6b432e8e814be189ec9fa62324432695ee79478c3ac6500487d6174"
+ }
 }

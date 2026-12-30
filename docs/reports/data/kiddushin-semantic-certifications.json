@@ -729873,12 +729873,12 @@
    "sugyaId": "kiddushin-034b-s04"
   },
   "kiddushin-035a-s01": {
-   "certifiedAtCommit": "53d94fe4cf4c77e5329869e3e90b79a4713ad619",
+   "certifiedAtCommit": "510462aa86612d14a589a445ba46d5e246afdce2",
    "daf": "35a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "49e289863d566fafcf7fe37c543a9318d4be9a4e2c69e6d7e0416d0e2e9971bc",
+    "auditedSemanticFingerprint": "b22cfd517e54b2634fadce5be514066f4b397bd1e7a9890b613062b4a79cf433",
     "auditedSourceFingerprint": "27cc7dc035234181deb0e38d2e2de80bdd014080d8e5c9da421bf10d52249272",
-    "auditorContextId": "ad82cff823693faa6",
+    "auditorContextId": "a259c4830e882ef94",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -730032,7 +730032,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 1-3 pose 'what is there to say' on R. Yochanan's view, so this is a question.",
+      "note": "Line 2 to 3 asks what can be said on Rabbi Yochanan ben Beroka's view, so it is a question.",
       "path": "argumentFlow[s01-step-01].type"
      },
      {
@@ -730062,7 +730062,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 3-5 reply with 'because' Torah study and redemption are two-as-one, which answers that question.",
+      "note": "Lines 3 to 5 reply with the second pair of verses, so it is an answer.",
       "path": "argumentFlow[s01-step-02].type"
      },
      {
@@ -730092,7 +730092,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 5-7 challenge the view by saying fear and procreation should likewise not teach, an objection.",
+      "note": "Lines 5 to 7 press that fear and procreation form a pair too, which is an objection.",
       "path": "argumentFlow[s01-step-03].type"
      },
      {
@@ -730117,7 +730117,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The word 'tzerichi' on line 7 rebuts the objection, so it is an answer.",
+      "note": "The word on line 7 rejects the objection by saying both are needed, so it is an answer.",
       "path": "argumentFlow[s01-step-04].type"
      },
      {
@@ -730152,7 +730152,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 8-10 give the reason procreation had to be written beside fear.",
+      "note": "Lines 8 to 10 give why procreation had to be written, so it is a reason.",
       "path": "argumentFlow[s01-step-05].type"
      },
      {
@@ -730182,7 +730182,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 10-13 give the parallel reason why fear had to be written beside procreation.",
+      "note": "Lines 11 to 13 give why fear had to be written, so it is a reason.",
       "path": "argumentFlow[s01-step-06].type"
      },
      {
@@ -730212,12 +730212,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 13-14 extend that reasoning to say she would not be obligated at all and conclude it is necessary.",
+      "note": "Lines 13 to 14 extend the previous argument to say she might not be obligated at all, so it elaborates.",
       "path": "argumentFlow[s01-step-07].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The passage turns on the two-verses rule in both directions with two hypothetical derivations, which suits an advanced label.",
+      "note": "Lines 1 to 14 layer a disputed principle over two objections and two counterfactuals, so advanced fits.",
       "path": "difficulty"
      },
      {
@@ -730277,7 +730277,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 3-14 decide which verse pairs can serve as a source for other mitzvot, a point about derivation.",
+      "note": "Lines 4 to 14 turn on the rule of two verses as one, so the takeaway is a principle of derivation.",
       "path": "learning.takeaway.type"
      },
      {
@@ -730342,14 +730342,14 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The picture sets a man who conquers against a woman who does not, which is a contrast as on lines 9-10.",
+      "note": "Lines 9 to 10 set a man who conquers against a woman who does not, which is a contrast.",
       "path": "visualizableElements[0].type"
      }
     ],
     "continuity": {
      "continuesFromPreviousAmud": true,
      "endVilnaLine": 33,
-     "justification": "34b ends on the word 'ulRabbi' of the question that 35a line 1 completes, and lines 27-32 give the derivation from fear and the Torah study answer that the background item reports.",
+     "justification": "The amud opens with the word ulRabbi, the continuation of the objection begun at the foot of 34b, and the background item rests on 34b lines 27 to 32.",
      "previousAmud": "34b",
      "startVilnaLine": 27
     },
@@ -730378,7 +730378,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שני כתובים הבאים כאחד | כתובים הבאים כאחד אין מלמדין | שני כתובים הבאים כאחד מלמדין",
+      "note": "Verified Hebrew: שני כתובים הבאים כאחד | הבאים כאחד אין מלמדין | דאמר שני כתובים הבאים כאחד מלמדין",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
@@ -730430,14 +730430,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פרו ורבו | ניהוו פריה ורביה",
+      "note": "Verified Hebrew: פריה ורביה",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
-       {
-        "daf": "35a",
-        "endVilnaLine": 2,
-        "startVilnaLine": 2
-       },
        {
         "daf": "35a",
         "endVilnaLine": 6,
@@ -730477,7 +730472,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מורא | לכבד את אביו",
+      "note": "Verified Hebrew: ומורא | סיפק בידו לעשות. לכבד",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
@@ -730496,7 +730491,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מורא",
+      "note": "Verified Hebrew: ומורא",
       "path": "dafLevel.glossary[2].he",
       "supportingLines": [
        {
@@ -730510,7 +730505,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מורא",
+      "note": "Verified Hebrew: ומורא",
       "path": "dafLevel.glossary[2].translit",
       "supportingLines": [
        {
@@ -730524,7 +730519,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ופדיון הבן | נשים פטורות מלפדות בניהם",
+      "note": "Verified Hebrew: ופדיון הבן | נשים פטורות מלפדות",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
@@ -730534,7 +730529,7 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        }
       ],
@@ -730571,13 +730566,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא",
+      "note": "Verified Hebrew: מ\"ע שהזמן גרמא",
       "path": "dafLevel.glossary[4].en",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 22
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -730585,13 +730580,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא",
+      "note": "Verified Hebrew: מ\"ע שהזמן גרמא",
       "path": "dafLevel.glossary[4].he",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 22
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -730599,13 +730594,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא",
+      "note": "Verified Hebrew: מ\"ע שהזמן גרמא",
       "path": "dafLevel.glossary[4].translit",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 22
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -730613,18 +730608,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע",
+      "note": "Verified Hebrew: הוקשה כל התורה כולה לתפילין",
       "path": "dafLevel.glossary[5].en",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 20,
         "startVilnaLine": 20
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 22,
-        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -730632,7 +730622,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוקשה כל התורה",
+      "note": "Verified Hebrew: הוקשה",
       "path": "dafLevel.glossary[5].he",
       "supportingLines": [
        {
@@ -730646,7 +730636,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוקשה כל התורה",
+      "note": "Verified Hebrew: הוקשה",
       "path": "dafLevel.glossary[5].translit",
       "supportingLines": [
        {
@@ -730660,7 +730650,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שמחה והקהל",
+      "note": "Verified Hebrew: והקהל",
       "path": "dafLevel.glossary[6].en",
       "supportingLines": [
        {
@@ -730702,7 +730692,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל כופר | כופר דשור המועד שהרג את האדם",
+      "note": "Verified Hebrew: כופר | כופר דשור המועד שהרג את האדם",
       "path": "dafLevel.glossary[7].en",
       "supportingLines": [
        {
@@ -730721,7 +730711,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל כופר",
+      "note": "Verified Hebrew: כופר",
       "path": "dafLevel.glossary[7].he",
       "supportingLines": [
        {
@@ -730735,7 +730725,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל כופר",
+      "note": "Verified Hebrew: כופר",
       "path": "dafLevel.glossary[7].translit",
       "supportingLines": [
        {
@@ -730749,23 +730739,38 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם הוא אומר | משום דהוה ת\"ת ופדיון הבן שני כתובים הבאים כאחד | צריכי דאי כתב רחמנא מורא ולא כתב פריה ורביה | אלא למ\"ד מלמדין מאי איכא למימר | אמר רבא פפונאי ידעי לה לטעמא | אמר קרא והיה לך לאות על ידך | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות | אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא | הזמן גרמא ר' מאיר | ולר' יהודה דאמר שני כתובים | וכל מצות לא תעשה וכו': מנהני מילי | השוה הכתוב אשה לאיש לכל עונשים | לאיש לכל דינים שבתורה | אשה לאיש לכל מיתות שבתורה | וצריכא דאי אשמעינן הך קמייתא | אבל כופר אימא",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם | ויברך אותם אלהים פרו ורבו | ת\"ת ופדיון הבן | וכל שני כתובים הבאים כאחד אין מלמדין | דאי כתב רחמנא מורא ולא כתב פריה ורביה | כתב פריה ורביה ולא כתב מורא | אלא למ\"ד מלמדין מאי איכא למימר | אמר רבא פפונאי ידעי לה לטעמא דהא מילתא | ומנו רב אחא בר יעקב | הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות | הניחא למ\"ד תפילין מ\"ע שהזמן גרמא אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר | מאן שמעת ליה דאמר תפילין מ\"ע שלא הזמן גרמא ר' מאיר | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן גרמא | וכל מצות לא תעשה וכו' | השוה הכתוב אשה לאיש לכל עונשים שבתורה | השוה הכתוב אשה לאיש לכל דינים שבתורה | השוה הכתוב אשה לאיש לכל מיתות שבתורה | וצריכא | אבל כופר אימא",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
         "daf": "35a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 3,
         "startVilnaLine": 3
        },
        {
         "daf": "35a",
-        "endVilnaLine": 9,
-        "startVilnaLine": 7
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        },
        {
         "daf": "35a",
@@ -730779,18 +730784,23 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 20,
-        "startVilnaLine": 18
+        "endVilnaLine": 18,
+        "startVilnaLine": 17
        },
        {
         "daf": "35a",
-        "endVilnaLine": 21,
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 22,
         "startVilnaLine": 20
        },
        {
         "daf": "35a",
         "endVilnaLine": 26,
-        "startVilnaLine": 25
+        "startVilnaLine": 24
        },
        {
         "daf": "35a",
@@ -730799,7 +730809,7 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 31,
+        "endVilnaLine": 32,
         "startVilnaLine": 30
        },
        {
@@ -730815,16 +730825,16 @@
        {
         "daf": "35a",
         "endVilnaLine": 41,
-        "startVilnaLine": 41
+        "startVilnaLine": 40
        },
        {
         "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 43
+        "startVilnaLine": 42
        },
        {
         "daf": "35a",
-        "endVilnaLine": 44,
+        "endVilnaLine": 43,
         "startVilnaLine": 43
        },
        {
@@ -730846,7 +730856,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם",
       "path": "argumentFlow[s01-step-01].label",
       "supportingLines": [
        {
@@ -730868,7 +730878,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: על שניהם הוא",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם",
       "path": "argumentFlow[s01-step-01].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -730936,13 +730946,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאי איכא למימר",
+      "note": "Verified Hebrew: פרו ורבו מאי איכא למימר",
       "path": "argumentFlow[s01-step-01].speaker",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 3,
-        "startVilnaLine": 1
+        "startVilnaLine": 2
        }
       ],
       "verdict": "SUPPORTED"
@@ -730950,13 +730960,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאמר על שניהם הוא אומר ויברך אותם אלהים פרו ורבו | מאי איכא למימר",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם | ויברך אותם אלהים פרו ורבו | מאי איכא למימר",
       "path": "argumentFlow[s01-step-01].text",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
        },
        {
         "daf": "35a",
@@ -730969,7 +730984,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 1-3 pose 'what is there to say' on R. Yochanan's view, so this is a question.",
+      "note": "Line 2 to 3 asks what can be said on Rabbi Yochanan ben Beroka's view, so it is a question.",
       "path": "argumentFlow[s01-step-01].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -731075,7 +731090,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: איכא למימר משום דהוה",
+      "note": "Verified Hebrew: משום דהוה ת\"ת ופדיון הבן",
       "path": "argumentFlow[s01-step-02].speaker",
       "supportingLines": [
        {
@@ -731089,12 +731104,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ת\"ת ופדיון הבן שני כתובים הבאים כאחד | וכל שני כתובים הבאים כאחד אין מלמדין | נשים פטורות מלפדות בניהם",
+      "note": "Verified Hebrew: ת\"ת ופדיון הבן | וכל שני כתובים הבאים כאחד אין מלמדין | נשים פטורות מלפדות",
       "path": "argumentFlow[s01-step-02].text",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 4,
+        "endVilnaLine": 3,
         "startVilnaLine": 3
        },
        {
@@ -731104,7 +731119,7 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        }
       ],
@@ -731113,7 +731128,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 3-5 reply with 'because' Torah study and redemption are two-as-one, which answers that question.",
+      "note": "Lines 3 to 5 reply with the second pair of verses, so it is an answer.",
       "path": "argumentFlow[s01-step-02].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -731129,7 +731144,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פריה ורביה ומורא שני כתובים הבאים כאחד",
+      "note": "Verified Hebrew: פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין",
       "path": "argumentFlow[s01-step-03].label",
       "supportingLines": [
        {
@@ -731189,7 +731204,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הבאים כאחד ואין מלמדין",
+      "note": "Verified Hebrew: ואין מלמדין",
       "path": "argumentFlow[s01-step-03].sourceRefs[1].note",
       "supportingLines": [
        {
@@ -731233,18 +731248,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ברוקא נמי ניהוו פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין | בפריה ורביה כתיב בנשים | היכי יליף תו שאר מצות עשה שלא הזמן גרמא לחיוב ממורא",
+      "note": "Verified Hebrew: פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין | היכי יליף תו שאר מצות עשה שלא הזמן גרמא לחיוב ממורא",
       "path": "argumentFlow[s01-step-03].text",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 7,
-        "startVilnaLine": 5
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 5,
-        "startVilnaLine": 1
+        "startVilnaLine": 6
        },
        {
         "daf": "35a",
@@ -731257,7 +731267,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 5-7 challenge the view by saying fear and procreation should likewise not teach, an objection.",
+      "note": "Lines 5 to 7 press that fear and procreation form a pair too, which is an objection.",
       "path": "argumentFlow[s01-step-03].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -731325,12 +731335,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: צריכי דאי כתב רחמנא",
+      "note": "Verified Hebrew: ואין מלמדין צריכי",
       "path": "argumentFlow[s01-step-04].speaker",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 8,
+        "endVilnaLine": 7,
         "startVilnaLine": 7
        }
       ],
@@ -731339,7 +731349,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואין מלמדין צריכי | כלומר לאו באין כאחד נינהו | דאי הוה כתב חד לא גמיר אידך מיניה",
+      "note": "Verified Hebrew: ואין מלמדין צריכי | כלומר לאו באין כאחד | דאי הוה כתב חד לא גמיר אידך מיניה",
       "path": "argumentFlow[s01-step-04].text",
       "supportingLines": [
        {
@@ -731363,7 +731373,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The word 'tzerichi' on line 7 rebuts the objection, so it is an answer.",
+      "note": "The word on line 7 rejects the objection by saying both are needed, so it is an answer.",
       "path": "argumentFlow[s01-step-04].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -731379,7 +731389,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאי כתב רחמנא מורא ולא כתב",
+      "note": "Verified Hebrew: דאי כתב רחמנא מורא ולא כתב פריה ורביה",
       "path": "argumentFlow[s01-step-05].label",
       "supportingLines": [
        {
@@ -731401,7 +731411,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מורא ולא כתב פריה ורביה",
+      "note": "Verified Hebrew: דאי כתב רחמנא מורא ולא כתב פריה ורביה",
       "path": "argumentFlow[s01-step-05].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -731477,7 +731487,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשה דאין דרכה לכבש לא",
+      "note": "Verified Hebrew: אשה דאין דרכה לכבש",
       "path": "argumentFlow[s01-step-05].sourceRefs[2].note",
       "supportingLines": [
        {
@@ -731521,7 +731531,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאי כתב רחמנא מורא ולא כתב פריה ורביה | הוה אמינא וכבשוה אמר רחמנא | איש דדרכו לכבש אין אשה דאין דרכה לכבש לא",
+      "note": "Verified Hebrew: דאי כתב רחמנא מורא ולא כתב פריה ורביה | וכבשוה אמר רחמנא איש דדרכו לכבש אין אשה דאין דרכה לכבש לא | וכיון דלא קרינן בה וכבשוה לא קרינן בה פרו ורבו",
       "path": "argumentFlow[s01-step-05].text",
       "supportingLines": [
        {
@@ -731531,13 +731541,13 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 9,
+        "endVilnaLine": 10,
         "startVilnaLine": 9
        },
        {
         "daf": "35a",
         "endVilnaLine": 10,
-        "startVilnaLine": 9
+        "startVilnaLine": 5
        }
       ],
       "verdict": "SUPPORTED"
@@ -731545,7 +731555,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 8-10 give the reason procreation had to be written beside fear.",
+      "note": "Lines 8 to 10 give why procreation had to be written, so it is a reason.",
       "path": "argumentFlow[s01-step-05].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -731561,13 +731571,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואי כתב פריה ורביה ולא כתב מורא",
+      "note": "Verified Hebrew: כתב פריה ורביה ולא כתב מורא",
       "path": "argumentFlow[s01-step-06].label",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 11,
-        "startVilnaLine": 10
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -731621,7 +731631,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דסיפק בידו לעשות אין אשה דאין סיפק בידה לעשות",
+      "note": "Verified Hebrew: דסיפק בידו לעשות אין אשה דאין סיפק בידה לעשות לא",
       "path": "argumentFlow[s01-step-06].sourceRefs[1].note",
       "supportingLines": [
        {
@@ -731665,18 +731675,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואי כתב פריה ורביה ולא כתב מורא | איש דסיפק בידו לעשות אין אשה דאין סיפק בידה לעשות לא | לכבד את אביו | שאין אימת אחרים עליו",
+      "note": "Verified Hebrew: כתב פריה ורביה ולא כתב מורא | דסיפק בידו לעשות אין אשה דאין סיפק בידה לעשות לא | סיפק בידו לעשות. לכבד | את אביו שאין אימת אחרים עליו",
       "path": "argumentFlow[s01-step-06].text",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 11,
-        "startVilnaLine": 10
+        "startVilnaLine": 11
        },
        {
         "daf": "35a",
         "endVilnaLine": 13,
-        "startVilnaLine": 11
+        "startVilnaLine": 12
        },
        {
         "daf": "35a",
@@ -731694,7 +731704,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 10-13 give the parallel reason why fear had to be written beside procreation.",
+      "note": "Lines 11 to 13 give why fear had to be written, so it is a reason.",
       "path": "argumentFlow[s01-step-06].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -731710,7 +731720,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לא תתחייב כלל",
+      "note": "Verified Hebrew: וכיון דאין סיפק בידה לעשות לא תתחייב כלל צריכא",
       "path": "argumentFlow[s01-step-07].label",
       "supportingLines": [
        {
@@ -731800,12 +731810,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וכיון דאין סיפק בידה",
+      "note": "Verified Hebrew: וכיון דאין סיפק בידה לעשות לא תתחייב כלל צריכא",
       "path": "argumentFlow[s01-step-07].speaker",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 13,
+        "endVilnaLine": 14,
         "startVilnaLine": 13
        }
       ],
@@ -731814,18 +731824,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וכיון דאין סיפק בידה לעשות לא תתחייב כלל | כלל צריכא | אפילו פנויה",
+      "note": "Verified Hebrew: וכיון דאין סיפק בידה לעשות לא תתחייב כלל צריכא | לא תתחייב כלל. אפילו פנויה",
       "path": "argumentFlow[s01-step-07].text",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 14,
         "startVilnaLine": 13
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 14,
-        "startVilnaLine": 14
        },
        {
         "daf": "35a",
@@ -731838,7 +731843,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 13-14 extend that reasoning to say she would not be obligated at all and conclude it is necessary.",
+      "note": "Lines 13 to 14 extend the previous argument to say she might not be obligated at all, so it elaborates.",
       "path": "argumentFlow[s01-step-07].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -731846,7 +731851,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The passage turns on the two-verses rule in both directions with two hypothetical derivations, which suits an advanced label.",
+      "note": "Lines 1 to 14 layer a disputed principle over two objections and two counterfactuals, so advanced fits.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -731854,12 +731859,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: על שניהם הוא אומר ויברך אותם אלהים פרו ורבו | ומורא שני כתובים הבאים כאחד ואין מלמדין",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם | פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין",
       "path": "display.hint",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
@@ -731873,13 +731878,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ברוקא דאמר על שניהם הוא אומר",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם | ויברך אותם אלהים פרו ורבו",
       "path": "display.title",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
        }
       ],
       "verdict": "SUPPORTED"
@@ -731887,18 +731897,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: על שניהם הוא אומר ויברך אותם | משום דהוה ת\"ת ופדיון הבן שני כתובים הבאים כאחד | פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין | ואין מלמדין צריכי | וכבשוה אמר רחמנא איש דדרכו לכבש אין | אשה דאין סיפק בידה לעשות לא וכיון דאין סיפק בידה לעשות לא תתחייב כלל",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם | ויברך אותם אלהים פרו ורבו | ת\"ת ופדיון הבן | וכל שני כתובים הבאים כאחד אין מלמדין | פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין | ואין מלמדין צריכי | דאי כתב רחמנא מורא ולא כתב פריה ורביה | וכבשוה אמר רחמנא איש דדרכו לכבש אין אשה דאין דרכה לכבש לא | כתב פריה ורביה ולא כתב מורא | דסיפק בידו לעשות אין אשה דאין סיפק בידה לעשות לא | וכיון דאין סיפק בידה לעשות לא תתחייב כלל צריכא",
       "path": "display.whats",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
         "daf": "35a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 3,
         "startVilnaLine": 3
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
        },
        {
         "daf": "35a",
@@ -731909,6 +731929,11 @@
         "daf": "35a",
         "endVilnaLine": 7,
         "startVilnaLine": 7
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
        },
        {
         "daf": "35a",
@@ -731917,8 +731942,18 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 14,
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 13,
         "startVilnaLine": 12
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 14,
+        "startVilnaLine": 13
        }
       ],
       "verdict": "SUPPORTED"
@@ -731926,13 +731961,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ת\"ת ופדיון הבן שני כתובים הבאים כאחד | ואין מלמדין צריכי",
+      "note": "Verified Hebrew: וכל שני כתובים הבאים כאחד אין מלמדין | ת\"ת ופדיון הבן | פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין | ואין מלמדין צריכי",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 4,
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 3,
         "startVilnaLine": 3
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 6
        },
        {
         "daf": "35a",
@@ -731945,13 +731990,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: צריכי דאי כתב רחמנא מורא ולא כתב | תרוייהו צריכי דאי הוה כתב חד לא",
+      "note": "Verified Hebrew: ואין מלמדין צריכי | דאי הוה כתב חד לא גמיר אידך מיניה | כלומר לאו באין כאחד",
       "path": "learning.coreMove",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 8,
+        "endVilnaLine": 7,
         "startVilnaLine": 7
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        },
        {
         "daf": "35a",
@@ -731964,12 +732014,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: על שניהם הוא אומר ויברך אותם אלהים פרו ורבו | פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם | פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין",
       "path": "learning.coreTension",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
@@ -731983,7 +732033,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא | וכל שני כתובים הבאים כאחד אין מלמדין",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם | וכל שני כתובים הבאים כאחד אין מלמדין",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
@@ -732002,7 +732052,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ת\"ת ופדיון הבן | נשים פטורות מלפדות בניהם | חיובא בפריה ורביה כתיב בנשים",
+      "note": "Verified Hebrew: ת\"ת ופדיון הבן | נשים פטורות מלפדות | פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין | ולרבי יוחנן בן ברוקא דאמר על שניהם",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
@@ -732012,12 +732062,17 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
         "daf": "35a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 7,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        }
       ],
@@ -732026,37 +732081,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וכבשוה אמר רחמנא | דסיפק בידו לעשות | כלל צריכא",
+      "note": "Verified Hebrew: וכבשוה אמר רחמנא איש דדרכו לכבש אין אשה דאין דרכה לכבש לא | דסיפק בידו לעשות אין אשה דאין סיפק בידה לעשות לא | ואין מלמדין צריכי",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 9,
+        "endVilnaLine": 10,
         "startVilnaLine": 9
        },
        {
         "daf": "35a",
-        "endVilnaLine": 12,
+        "endVilnaLine": 13,
         "startVilnaLine": 12
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 14,
-        "startVilnaLine": 14
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: ת\"ת ופדיון הבן שני כתובים הבאים כאחד | ואין מלמדין צריכי",
-      "path": "learning.resolution",
-      "supportingLines": [
-       {
-        "daf": "35a",
-        "endVilnaLine": 5,
-        "startVilnaLine": 3
        },
        {
         "daf": "35a",
@@ -732069,18 +732105,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: צריכי דאי כתב רחמנא מורא | כלל צריכא",
-      "path": "learning.takeaway.text",
+      "note": "Verified Hebrew: ת\"ת ופדיון הבן | וכל שני כתובים הבאים כאחד אין מלמדין | ואין מלמדין צריכי",
+      "path": "learning.resolution",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
        },
        {
         "daf": "35a",
-        "endVilnaLine": 14,
-        "startVilnaLine": 14
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
        }
       ],
       "verdict": "SUPPORTED"
@@ -732088,7 +732129,26 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 3-14 decide which verse pairs can serve as a source for other mitzvot, a point about derivation.",
+      "note": "Verified Hebrew: פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין | ואין מלמדין צריכי",
+      "path": "learning.takeaway.text",
+      "supportingLines": [
+       {
+        "daf": "35a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Lines 4 to 14 turn on the rule of two verses as one, so the takeaway is a principle of derivation.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -732096,13 +732156,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ברוקא נמי ניהוו פריה ורביה | דאי הוה כתב חד לא גמיר אידך מיניה",
+      "note": "Verified Hebrew: פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין | ואין מלמדין צריכי | דאי הוה כתב חד לא גמיר אידך מיניה",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "endVilnaLine": 7,
+        "startVilnaLine": 6
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
        },
        {
         "daf": "35a",
@@ -732115,7 +732180,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומורא שני כתובים הבאים כאחד ואין מלמדין | ואין מלמדין צריכי",
+      "note": "Verified Hebrew: פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין | ואין מלמדין צריכי",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
@@ -732135,7 +732200,7 @@
       "backgroundOnly": true,
       "boundarySafe": true,
       "crossReference": true,
-      "note": "Verified Hebrew: שלא הזמן גרמא נשים חייבות מנלן דיליף ממורא | ונילף מתלמוד תורה | משום דהוה ליה תלמוד תורה ופריה ורביה שני כתובים הבאים כאחד",
+      "note": "Verified Hebrew: שלא הזמן גרמא נשים חייבות מנלן דיליף ממורא | עשה שלא הזמן גרמא נשים חייבות ונילף מתלמוד תורה | משום דהוה ליה תלמוד תורה ופריה ורביה שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדים",
       "path": "prerequisiteKnowledge[0]",
       "supportRole": "background",
       "supportingLines": [
@@ -732174,13 +732239,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: משום דהוה ת\"ת ופדיון הבן שני כתובים הבאים כאחד",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם | ת\"ת ופדיון הבן",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 4,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 3,
+        "startVilnaLine": 3
        }
       ],
       "verdict": "SUPPORTED"
@@ -732226,14 +732296,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וכבשוה אמר רחמנא | איש דדרכו לכבש אין אשה דאין דרכה לכבש לא",
+      "note": "Verified Hebrew: וכבשוה אמר רחמנא איש דדרכו לכבש אין אשה דאין דרכה לכבש לא",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
-       {
-        "daf": "35a",
-        "endVilnaLine": 9,
-        "startVilnaLine": 9
-       },
        {
         "daf": "35a",
         "endVilnaLine": 10,
@@ -732245,13 +732310,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאי כתב רחמנא מורא ולא כתב פריה ורביה",
+      "note": "Verified Hebrew: דאי כתב רחמנא מורא ולא כתב פריה ורביה | וכבשוה אמר רחמנא איש דדרכו לכבש אין אשה דאין דרכה לכבש לא",
       "path": "quizSeeds[1].question",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 8,
         "startVilnaLine": 8
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 10,
+        "startVilnaLine": 9
        }
       ],
       "verdict": "SUPPORTED"
@@ -732267,7 +732337,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוה אמינא וכבשוה",
+      "note": "Verified Hebrew: וכבשוה אמר רחמנא",
       "path": "quizSeeds[1].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -732305,7 +732375,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשה דאין דרכה לכבש לא",
+      "note": "Verified Hebrew: אשה דאין דרכה לכבש",
       "path": "quizSeeds[1].sourceRefs[1].note",
       "supportingLines": [
        {
@@ -732343,7 +732413,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: צריכא הניחא למ\"ד שני",
+      "note": "Verified Hebrew: הניחא למ\"ד שני",
       "path": "relatedSugyot[0].reason",
       "supportingLines": [
        {
@@ -732421,7 +732491,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: איש דדרכו לכבש אין אשה דאין דרכה לכבש | את הארץ במלחמה",
+      "note": "Verified Hebrew: וכבשוה אמר רחמנא איש דדרכו לכבש אין אשה דאין דרכה לכבש לא | דרכו לכבש. את הארץ במלחמה",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
@@ -732440,134 +732510,135 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The picture sets a man who conquers against a woman who does not, which is a contrast as on lines 9-10.",
+      "note": "Lines 9 to 10 set a man who conquers against a woman who does not, which is a contrast.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-35a-l1",
+    "reviewId": "mc1-35a-l4",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared all s01 fields with lines 1-14 for leftover wrong readings."
+       "note": "Re-read the reworded fields against this topic's lines and its Rashi, including each sentence credited to Rashi; nothing contradicts them."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked step speakers; lines 1-14 are unnamed Gemara apart from R. Yochanan's view."
+       "note": "Checked speakers against the amar formulas on these lines."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared the steps, whats and quiz on who holds the view of both."
+       "note": "Compared speakers across steps, summary and quiz."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Checked takeaway, aha, memory anchor and resolution against lines 7 and 14."
+       "note": "Read takeaway, memory anchor and aha moment against the steps."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "Resolution claims only the answers given on lines 3-14."
+       "note": "Checked that nothing closes what the last lines leave open."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Looked for 35b matter in s01 fields; none."
+       "note": "Looked for any answer about ransom that belongs to 35b."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Checked hypotheticals and Rashi clarifications against lines 7-14 and Rashi 1-13."
+       "note": "Re-read the reworded fields against this topic's lines and its Rashi, including each sentence credited to Rashi; nothing contradicts them."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Read both quiz pairs against lines 3 and 8-10."
+       "note": "Read each quiz question and answer against the lines."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "finalRuling is empty; no ruling stated on lines 1-14."
+       "note": "The final ruling is empty."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Read the page summary and whats against the amud; the only wording point is logged S3 on whats."
+       "note": "Re-read the reworded fields against this topic's lines and its Rashi, including each sentence credited to Rashi; nothing contradicts them."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Read every learning field against lines 1-14."
+       "note": "Re-read the reworded 34b background item against 34b lines 27 to 32; it now matches."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Read the misconception and correction against lines 6-7."
+       "note": "Read misconception and correction pairs against the lines."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "Related reason matches the question opened on lines 14-16."
+       "note": "Read the related topic reason, where there is one."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Conquest image matches lines 9-10 and Rashi 8-9."
+       "note": "Read the visual element text against the lines."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Checked each source ref line in steps and quiz, lines 1-14."
+       "note": "Checked each source note against its cited Vilna line."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All refs sit within lines 1-14; prerequisite uses the previous amud as background."
+       "note": "Checked that cited lines fall inside the topic range."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-35a-c1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-35a-c1 (opus) read the Hebrew first from a seeded packet of this exact page, which is new in this pull request, and reported no S1 or S2 against the page as it stands. Earlier versions, their reviews, rulings and hand-backs are in the assurance record evidence."
+     "reviewId": "mc1-35a-c5",
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-35a-c5 (opus) and mc1-35a-c6 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
-    "reviewId": "mc1-35a-c1",
+    "reviewId": "mc1-35a-c5",
     "reviewedSemanticFingerprint": "49e289863d566fafcf7fe37c543a9318d4be9a4e2c69e6d7e0416d0e2e9971bc",
     "reviewedSourceFingerprint": "27cc7dc035234181deb0e38d2e2de80bdd014080d8e5c9da421bf10d52249272",
-    "reviewerContextId": "a7c869c82073cc90c",
+    "reviewerContextId": "a221b4b68473dadb3",
     "sourceFirst": true,
-    "verdict": "VERIFIED"
+    "verdict": "REPAIR_REQUIRED"
    },
+   "repairRef": "286f7fbb6fbde9bf05ff57555a4853d3decd9e08",
    "secondPass": {
     "evidence": {
-     "reviewId": "mc1-35a-c2",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-35a-c2 (sonnet) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-35a-c1 (opus) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "reviewId": "mc1-35a-c7",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-35a-c7 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-35a-c8 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
     },
-    "reviewId": "mc1-35a-c2",
-    "reviewedSemanticFingerprint": "49e289863d566fafcf7fe37c543a9318d4be9a4e2c69e6d7e0416d0e2e9971bc",
+    "reviewId": "mc1-35a-c7",
+    "reviewedSemanticFingerprint": "b22cfd517e54b2634fadce5be514066f4b397bd1e7a9890b613062b4a79cf433",
     "reviewedSourceFingerprint": "27cc7dc035234181deb0e38d2e2de80bdd014080d8e5c9da421bf10d52249272",
-    "reviewerContextId": "a4d9b54f90f620819",
+    "reviewerContextId": "acf17959dee10bcbc",
     "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "49e289863d566fafcf7fe37c543a9318d4be9a4e2c69e6d7e0416d0e2e9971bc",
+   "semanticFingerprint": "b22cfd517e54b2634fadce5be514066f4b397bd1e7a9890b613062b4a79cf433",
    "sourceFingerprint": "27cc7dc035234181deb0e38d2e2de80bdd014080d8e5c9da421bf10d52249272",
    "state": "CERTIFIED",
    "sugyaId": "kiddushin-035a-s01"
   },
   "kiddushin-035a-s02": {
-   "certifiedAtCommit": "53d94fe4cf4c77e5329869e3e90b79a4713ad619",
+   "certifiedAtCommit": "510462aa86612d14a589a445ba46d5e246afdce2",
    "daf": "35a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "a76b2e761ec5f22319becc4d5795d6f85b4bd390a121c5f7ed730aa91507045e",
+    "auditedSemanticFingerprint": "6d94bd3749e5d5b8daabae2b368be7140c1578337d7c632a7eaf673fa084f326",
     "auditedSourceFingerprint": "9a1c4c9bae4a06df2c8379db364216cf2fbd4a2b2aca4e8e60f3cb0d87e70fce",
-    "auditorContextId": "ad82cff823693faa6",
+    "auditorContextId": "a259c4830e882ef94",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -732721,7 +732792,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 14-16 press the earlier answer for the opposing view, which is a challenge.",
+      "note": "Lines 14 to 16 press the earlier answer for the other view, so it is a challenge.",
       "path": "argumentFlow[s02-step-01].type"
      },
      {
@@ -732751,7 +732822,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Rava's reply on lines 16-17 responds to the challenge by saying who knows the reason.",
+      "note": "Rava on lines 16 to 17 introduces the solution to the challenge, so it is an answer.",
       "path": "argumentFlow[s02-step-02].type"
      },
      {
@@ -732776,7 +732847,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Line 17 identifies who is meant by the people of Pafunya, a clarification.",
+      "note": "Lines 17 to 18 identify who is meant by the nickname, which is a clarification.",
       "path": "argumentFlow[s02-step-03].type"
      },
      {
@@ -732811,7 +732882,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 18-20 derive from a verse that the whole Torah is compared to tefillin.",
+      "note": "Lines 18 to 20 draw a comparison out of a verse, so it is a derivation.",
       "path": "argumentFlow[s02-step-04].type"
      },
      {
@@ -732841,7 +732912,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 20-22 carry the exemption from tefillin to all time-bound mitzvot by derivation.",
+      "note": "Lines 20 to 22 apply the comparison with tefillin to all such mitzvot, so it is a derivation.",
       "path": "argumentFlow[s02-step-05].type"
      },
      {
@@ -732871,7 +732942,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 22-24 say 'from this it follows', so it is an inference.",
+      "note": "Lines 22 to 24 conclude by implication with mikhlal, so it is an inference.",
       "path": "argumentFlow[s02-step-06].type"
      },
      {
@@ -732901,7 +732972,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 24-26 press the derivation for the view that tefillin are not time-bound, a challenge.",
+      "note": "Lines 24 to 26 press the answer for the view that tefillin are not time-bound, so it is a challenge.",
       "path": "argumentFlow[s02-step-07].type"
      },
      {
@@ -732936,7 +733007,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 27-30 reply that the holder of that view is Rabbi Meir, who holds two verses do not teach.",
+      "note": "Lines 27 to 30 resolve that challenge through Rabbi Meir, so it is an answer.",
       "path": "argumentFlow[s02-step-08].type"
      },
      {
@@ -732966,7 +733037,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 30-32 press again for Rabbi Yehuda's view, a challenge.",
+      "note": "Lines 30 to 32 press the matter for Rabbi Yehuda, so it is a challenge.",
       "path": "argumentFlow[s02-step-09].type"
      },
      {
@@ -733001,12 +733072,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 32-34 reply that three verses do not teach, an answer.",
+      "note": "Lines 32 to 34 reply with three verses, so it is an answer.",
       "path": "argumentFlow[s02-step-10].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Several positions on tefillin and on the two-verses rule must be tracked, which justifies advanced.",
+      "note": "Lines 14 to 34 run a derivation through two disputes about verses and tefillin, so advanced fits.",
       "path": "difficulty"
      },
      {
@@ -733066,7 +733137,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The takeaway states what is derived from the comparison on lines 20-24, a principle of derivation.",
+      "note": "Lines 18 to 24 state how a comparison of verses yields a rule, which is a principle of derivation.",
       "path": "learning.takeaway.type"
      },
      {
@@ -733141,7 +733212,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Tefillin are a physical thing pictured from lines 18-19.",
+      "note": "Lines 18 to 20 speak of tefillin on the arm and head, which are physical objects.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -733151,7 +733222,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Three named mitzvot set side by side on line 32 form a list.",
+      "note": "Line 32 lists matzah, rejoicing and assembly, so a list fits.",
       "path": "visualizableElements[1].type"
      }
     ],
@@ -733180,7 +733251,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שני כתובים הבאים כאחד | כתובים הבאים כאחד אין מלמדין | שני כתובים הבאים כאחד מלמדין",
+      "note": "Verified Hebrew: שני כתובים הבאים כאחד | הבאים כאחד אין מלמדין | דאמר שני כתובים הבאים כאחד מלמדין",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
@@ -733232,14 +733303,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פרו ורבו | ניהוו פריה ורביה",
+      "note": "Verified Hebrew: פריה ורביה",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
-       {
-        "daf": "35a",
-        "endVilnaLine": 2,
-        "startVilnaLine": 2
-       },
        {
         "daf": "35a",
         "endVilnaLine": 6,
@@ -733279,7 +733345,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מורא | לכבד את אביו",
+      "note": "Verified Hebrew: ומורא | סיפק בידו לעשות. לכבד",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
@@ -733298,7 +733364,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מורא",
+      "note": "Verified Hebrew: ומורא",
       "path": "dafLevel.glossary[2].he",
       "supportingLines": [
        {
@@ -733312,7 +733378,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מורא",
+      "note": "Verified Hebrew: ומורא",
       "path": "dafLevel.glossary[2].translit",
       "supportingLines": [
        {
@@ -733326,7 +733392,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ופדיון הבן | נשים פטורות מלפדות בניהם",
+      "note": "Verified Hebrew: ופדיון הבן | נשים פטורות מלפדות",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
@@ -733336,7 +733402,7 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        }
       ],
@@ -733373,13 +733439,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא",
+      "note": "Verified Hebrew: מ\"ע שהזמן גרמא",
       "path": "dafLevel.glossary[4].en",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 22
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -733387,13 +733453,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא",
+      "note": "Verified Hebrew: מ\"ע שהזמן גרמא",
       "path": "dafLevel.glossary[4].he",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 22
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -733401,13 +733467,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא",
+      "note": "Verified Hebrew: מ\"ע שהזמן גרמא",
       "path": "dafLevel.glossary[4].translit",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 22
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -733415,18 +733481,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע",
+      "note": "Verified Hebrew: הוקשה כל התורה כולה לתפילין",
       "path": "dafLevel.glossary[5].en",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 20,
         "startVilnaLine": 20
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 22,
-        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -733434,7 +733495,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוקשה כל התורה",
+      "note": "Verified Hebrew: הוקשה",
       "path": "dafLevel.glossary[5].he",
       "supportingLines": [
        {
@@ -733448,7 +733509,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוקשה כל התורה",
+      "note": "Verified Hebrew: הוקשה",
       "path": "dafLevel.glossary[5].translit",
       "supportingLines": [
        {
@@ -733462,7 +733523,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שמחה והקהל",
+      "note": "Verified Hebrew: והקהל",
       "path": "dafLevel.glossary[6].en",
       "supportingLines": [
        {
@@ -733504,7 +733565,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל כופר | כופר דשור המועד שהרג את האדם",
+      "note": "Verified Hebrew: כופר | כופר דשור המועד שהרג את האדם",
       "path": "dafLevel.glossary[7].en",
       "supportingLines": [
        {
@@ -733523,7 +733584,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל כופר",
+      "note": "Verified Hebrew: כופר",
       "path": "dafLevel.glossary[7].he",
       "supportingLines": [
        {
@@ -733537,7 +733598,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל כופר",
+      "note": "Verified Hebrew: כופר",
       "path": "dafLevel.glossary[7].translit",
       "supportingLines": [
        {
@@ -733551,23 +733612,38 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם הוא אומר | משום דהוה ת\"ת ופדיון הבן שני כתובים הבאים כאחד | צריכי דאי כתב רחמנא מורא ולא כתב פריה ורביה | אלא למ\"ד מלמדין מאי איכא למימר | אמר רבא פפונאי ידעי לה לטעמא | אמר קרא והיה לך לאות על ידך | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות | אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא | הזמן גרמא ר' מאיר | ולר' יהודה דאמר שני כתובים | וכל מצות לא תעשה וכו': מנהני מילי | השוה הכתוב אשה לאיש לכל עונשים | לאיש לכל דינים שבתורה | אשה לאיש לכל מיתות שבתורה | וצריכא דאי אשמעינן הך קמייתא | אבל כופר אימא",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם | ויברך אותם אלהים פרו ורבו | ת\"ת ופדיון הבן | וכל שני כתובים הבאים כאחד אין מלמדין | דאי כתב רחמנא מורא ולא כתב פריה ורביה | כתב פריה ורביה ולא כתב מורא | אלא למ\"ד מלמדין מאי איכא למימר | אמר רבא פפונאי ידעי לה לטעמא דהא מילתא | ומנו רב אחא בר יעקב | הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות | הניחא למ\"ד תפילין מ\"ע שהזמן גרמא אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר | מאן שמעת ליה דאמר תפילין מ\"ע שלא הזמן גרמא ר' מאיר | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן גרמא | וכל מצות לא תעשה וכו' | השוה הכתוב אשה לאיש לכל עונשים שבתורה | השוה הכתוב אשה לאיש לכל דינים שבתורה | השוה הכתוב אשה לאיש לכל מיתות שבתורה | וצריכא | אבל כופר אימא",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
         "daf": "35a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 3,
         "startVilnaLine": 3
        },
        {
         "daf": "35a",
-        "endVilnaLine": 9,
-        "startVilnaLine": 7
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        },
        {
         "daf": "35a",
@@ -733581,18 +733657,23 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 20,
-        "startVilnaLine": 18
+        "endVilnaLine": 18,
+        "startVilnaLine": 17
        },
        {
         "daf": "35a",
-        "endVilnaLine": 21,
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 22,
         "startVilnaLine": 20
        },
        {
         "daf": "35a",
         "endVilnaLine": 26,
-        "startVilnaLine": 25
+        "startVilnaLine": 24
        },
        {
         "daf": "35a",
@@ -733601,7 +733682,7 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 31,
+        "endVilnaLine": 32,
         "startVilnaLine": 30
        },
        {
@@ -733617,16 +733698,16 @@
        {
         "daf": "35a",
         "endVilnaLine": 41,
-        "startVilnaLine": 41
+        "startVilnaLine": 40
        },
        {
         "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 43
+        "startVilnaLine": 42
        },
        {
         "daf": "35a",
-        "endVilnaLine": 44,
+        "endVilnaLine": 43,
         "startVilnaLine": 43
        },
        {
@@ -733670,12 +733751,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הניחא למ\"ד שני כתובים הבאים כאחד אין מלמדין",
+      "note": "Verified Hebrew: הניחא למ\"ד שני",
       "path": "argumentFlow[s02-step-01].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 15,
+        "endVilnaLine": 14,
         "startVilnaLine": 14
        }
       ],
@@ -733738,7 +733819,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הניחא למ\"ד שני",
+      "note": "Verified Hebrew: הניחא למ\"ד שני כתובים הבאים כאחד אין מלמדין",
       "path": "argumentFlow[s02-step-01].speaker",
       "supportingLines": [
        {
@@ -733776,7 +733857,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 14-16 press the earlier answer for the opposing view, which is a challenge.",
+      "note": "Lines 14 to 16 press the earlier answer for the other view, so it is a challenge.",
       "path": "argumentFlow[s02-step-01].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -733792,7 +733873,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפונאי ידעי לה לטעמא",
+      "note": "Verified Hebrew: אמר רבא פפונאי ידעי לה לטעמא דהא מילתא",
       "path": "argumentFlow[s02-step-02].label",
       "supportingLines": [
        {
@@ -733896,7 +733977,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פפונאי ידעי לה לטעמא דהא מילתא",
+      "note": "Verified Hebrew: אמר רבא פפונאי ידעי לה לטעמא דהא מילתא",
       "path": "argumentFlow[s02-step-02].text",
       "supportingLines": [
        {
@@ -733910,7 +733991,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Rava's reply on lines 16-17 responds to the challenge by saying who knows the reason.",
+      "note": "Rava on lines 16 to 17 introduces the solution to the challenge, so it is an answer.",
       "path": "argumentFlow[s02-step-02].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -733926,12 +734007,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומנו רב אחא",
+      "note": "Verified Hebrew: ומנו רב אחא בר יעקב",
       "path": "argumentFlow[s02-step-03].label",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 17,
+        "endVilnaLine": 18,
         "startVilnaLine": 17
        }
       ],
@@ -733948,12 +734029,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רב אחא בר יעקב",
+      "note": "Verified Hebrew: רב אחא",
       "path": "argumentFlow[s02-step-03].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 18,
+        "endVilnaLine": 17,
         "startVilnaLine": 17
        }
       ],
@@ -734011,7 +734092,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Line 17 identifies who is meant by the people of Pafunya, a clarification.",
+      "note": "Lines 17 to 18 identify who is meant by the nickname, which is a clarification.",
       "path": "argumentFlow[s02-step-03].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -734087,7 +734168,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תהיה תורת ה' בפיך",
+      "note": "Verified Hebrew: תורת ה' בפיך",
       "path": "argumentFlow[s02-step-04].sourceRefs[1].note",
       "supportingLines": [
        {
@@ -734125,7 +734206,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוקשה כל התורה כולה לתפילין",
+      "note": "Verified Hebrew: התורה כולה לתפילין",
       "path": "argumentFlow[s02-step-04].sourceRefs[2].note",
       "supportingLines": [
        {
@@ -734155,13 +734236,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רב אחא בר יעקב אמר קרא",
+      "note": "Verified Hebrew: בר יעקב אמר קרא",
       "path": "argumentFlow[s02-step-04].speaker",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 18,
-        "startVilnaLine": 17
+        "startVilnaLine": 18
        }
       ],
       "verdict": "SUPPORTED"
@@ -734169,7 +734250,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והיה לך לאות על ידך ולזכרון בין עיניך למען תהיה תורת ה' בפיך | הוקשה כל התורה כולה לתפילין",
+      "note": "Verified Hebrew: והיה לך לאות על ידך ולזכרון בין עיניך למען תהיה תורת ה' בפיך | הוקשה כל התורה כולה לתפילין | ולא שבקינן הקישא וגמרינן מבנין אב | ממצה והקהל לזמן גרמא | ולא מתלמוד תורה ופדיון הבן לשלא הזמן גרמא",
       "path": "argumentFlow[s02-step-04].text",
       "supportingLines": [
        {
@@ -734181,6 +734262,21 @@
         "daf": "35a",
         "endVilnaLine": 20,
         "startVilnaLine": 20
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 17,
+        "startVilnaLine": 17
        }
       ],
       "verdict": "SUPPORTED"
@@ -734188,7 +734284,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 18-20 derive from a verse that the whole Torah is compared to tefillin.",
+      "note": "Lines 18 to 20 draw a comparison out of a verse, so it is a derivation.",
       "path": "argumentFlow[s02-step-04].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -734204,13 +734300,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אף כל מ\"ע שהזמן גרמא נשים פטורות",
+      "note": "Verified Hebrew: מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות",
       "path": "argumentFlow[s02-step-05].label",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 22,
-        "startVilnaLine": 21
+        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -734226,13 +734322,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מה תפילין מ\"ע שהזמן גרמא",
+      "note": "Verified Hebrew: ונשים פטורות אף כל מ\"ע",
       "path": "argumentFlow[s02-step-05].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 21,
-        "startVilnaLine": 20
+        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -734294,13 +734390,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רב אחא בר יעקב אמר קרא",
+      "note": "Verified Hebrew: בר יעקב אמר קרא",
       "path": "argumentFlow[s02-step-05].speaker",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 18,
-        "startVilnaLine": 17
+        "startVilnaLine": 18
        }
       ],
       "verdict": "SUPPORTED"
@@ -734308,18 +734404,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מה תפילין מ\"ע שהזמן גרמא ונשים פטורות | אף כל מ\"ע שהזמן גרמא נשים פטורות",
+      "note": "Verified Hebrew: מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות",
       "path": "argumentFlow[s02-step-05].text",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 21,
-        "startVilnaLine": 20
-       },
-       {
-        "daf": "35a",
         "endVilnaLine": 22,
-        "startVilnaLine": 21
+        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -734327,7 +734418,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 20-22 carry the exemption from tefillin to all time-bound mitzvot by derivation.",
+      "note": "Lines 20 to 22 apply the comparison with tefillin to all such mitzvot, so it is a derivation.",
       "path": "argumentFlow[s02-step-05].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -734343,13 +734434,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מכלל דמ\"ע שלא הזמן גרמא נשים חייבות",
+      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא נשים פטורות מכלל דמ\"ע שלא הזמן גרמא נשים חייבות",
       "path": "argumentFlow[s02-step-06].label",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 24,
-        "startVilnaLine": 23
+        "startVilnaLine": 22
        }
       ],
       "verdict": "SUPPORTED"
@@ -734403,7 +734494,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הזמן גרמא נשים חייבות",
+      "note": "Verified Hebrew: נשים חייבות",
       "path": "argumentFlow[s02-step-06].sourceRefs[1].note",
       "supportingLines": [
        {
@@ -734433,12 +734524,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא",
+      "note": "Verified Hebrew: בר יעקב אמר קרא | ומדמצות עשה שהזמן גרמא נשים פטורות מכלל דמ\"ע שלא הזמן גרמא נשים חייבות",
       "path": "argumentFlow[s02-step-06].speaker",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 24,
         "startVilnaLine": 22
        }
       ],
@@ -734447,18 +734543,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא נשים פטורות | מכלל דמ\"ע שלא הזמן גרמא נשים חייבות",
+      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא נשים פטורות מכלל דמ\"ע שלא הזמן גרמא נשים חייבות | מדאיצטריך למיכתב היקישא למיפטרינהו מזמן גרמא מכלל דבשאר מצות חייבות",
       "path": "argumentFlow[s02-step-06].text",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
+        "endVilnaLine": 24,
         "startVilnaLine": 22
        },
        {
         "daf": "35a",
         "endVilnaLine": 24,
-        "startVilnaLine": 23
+        "startVilnaLine": 17
        }
       ],
       "verdict": "SUPPORTED"
@@ -734466,7 +734562,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 22-24 say 'from this it follows', so it is an inference.",
+      "note": "Lines 22 to 24 conclude by implication with mikhlal, so it is an inference.",
       "path": "argumentFlow[s02-step-06].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -734482,13 +734578,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא",
+      "note": "Verified Hebrew: הניחא למ\"ד תפילין מ\"ע שהזמן גרמא אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר",
       "path": "argumentFlow[s02-step-07].label",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 26,
-        "startVilnaLine": 25
+        "startVilnaLine": 24
        }
       ],
       "verdict": "SUPPORTED"
@@ -734504,13 +734600,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הניחא למ\"ד תפילין מ\"ע שהזמן גרמא",
+      "note": "Verified Hebrew: תפילין מ\"ע שהזמן גרמא",
       "path": "argumentFlow[s02-step-07].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 25,
-        "startVilnaLine": 24
+        "startVilnaLine": 25
        }
       ],
       "verdict": "SUPPORTED"
@@ -734542,13 +734638,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא",
+      "note": "Verified Hebrew: מ\"ע שלא הזמן גרמא",
       "path": "argumentFlow[s02-step-07].sourceRefs[1].note",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 26,
-        "startVilnaLine": 25
+        "startVilnaLine": 26
        }
       ],
       "verdict": "SUPPORTED"
@@ -734572,13 +734668,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאי איכא למימר",
+      "note": "Verified Hebrew: הניחא למ\"ד תפילין מ\"ע שהזמן גרמא אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר",
       "path": "argumentFlow[s02-step-07].speaker",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 26,
-        "startVilnaLine": 26
+        "startVilnaLine": 24
        }
       ],
       "verdict": "SUPPORTED"
@@ -734586,18 +734682,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הניחא למ\"ד תפילין מ\"ע שהזמן גרמא | אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר | איפכא איכא למילף דשלא הזמן גרמא נשים פטורות",
+      "note": "Verified Hebrew: הניחא למ\"ד תפילין מ\"ע שהזמן גרמא אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר | א\"כ איפכא איכא למילף דשלא הזמן גרמא נשים פטורות",
       "path": "argumentFlow[s02-step-07].text",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 25,
-        "startVilnaLine": 24
-       },
-       {
-        "daf": "35a",
         "endVilnaLine": 26,
-        "startVilnaLine": 25
+        "startVilnaLine": 24
        },
        {
         "daf": "35a",
@@ -734610,7 +734701,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 24-26 press the derivation for the view that tefillin are not time-bound, a challenge.",
+      "note": "Lines 24 to 26 press the answer for the view that tefillin are not time-bound, so it is a challenge.",
       "path": "argumentFlow[s02-step-07].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -734626,9 +734717,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ר' מאיר וסבר לה שני כתובים הבאים כאחד",
+      "note": "Verified Hebrew: מאן שמעת ליה דאמר תפילין מ\"ע שלא הזמן גרמא ר' מאיר | וסבר לה שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין",
       "path": "argumentFlow[s02-step-08].label",
       "supportingLines": [
+       {
+        "daf": "35a",
+        "endVilnaLine": 28,
+        "startVilnaLine": 27
+       },
        {
         "daf": "35a",
         "endVilnaLine": 30,
@@ -734686,7 +734782,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הזמן גרמא ר' מאיר",
+      "note": "Verified Hebrew: ר' מאיר",
       "path": "argumentFlow[s02-step-08].sourceRefs[1].note",
       "supportingLines": [
        {
@@ -734754,12 +734850,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן שמעת ליה דאמר",
+      "note": "Verified Hebrew: מאן שמעת ליה דאמר תפילין מ\"ע שלא הזמן גרמא ר' מאיר",
       "path": "argumentFlow[s02-step-08].speaker",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 27,
+        "endVilnaLine": 28,
         "startVilnaLine": 27
        }
       ],
@@ -734768,7 +734864,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן שמעת ליה דאמר תפילין מ\"ע שלא הזמן גרמא | ר' מאיר וסבר לה שני כתובים הבאים כאחד | וכל שני כתובים הבאים כאחד אין מלמדין | ונילף ממצה והקהל לחיובא ר\"מ סבר שני כתובין הבאים כאחד אין מלמדין",
+      "note": "Verified Hebrew: מאן שמעת ליה דאמר תפילין מ\"ע שלא הזמן גרמא ר' מאיר | וסבר לה שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין | ונילף ממצה והקהל לחיובא ר\"מ סבר שני כתובין הבאים כאחד אין מלמדין | ולדידיה לא איצטריך היקישא אלא כדגמרינן ברישא מבנין אב וגמר מראיה דהוי מצות עשה שהזמן גרמא ונשים פטורות",
       "path": "argumentFlow[s02-step-08].text",
       "supportingLines": [
        {
@@ -734778,17 +734874,17 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 29,
+        "endVilnaLine": 30,
         "startVilnaLine": 28
        },
        {
         "daf": "35a",
         "endVilnaLine": 30,
-        "startVilnaLine": 29
+        "startVilnaLine": 24
        },
        {
         "daf": "35a",
-        "endVilnaLine": 30,
+        "endVilnaLine": 24,
         "startVilnaLine": 24
        }
       ],
@@ -734797,7 +734893,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 27-30 reply that the holder of that view is Rabbi Meir, who holds two verses do not teach.",
+      "note": "Lines 27 to 30 resolve that challenge through Rabbi Meir, so it is an answer.",
       "path": "argumentFlow[s02-step-08].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -734813,12 +734909,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולר' יהודה דאמר שני כתובים",
+      "note": "Verified Hebrew: ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן גרמא",
       "path": "argumentFlow[s02-step-09].label",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 30,
+        "endVilnaLine": 32,
         "startVilnaLine": 30
        }
       ],
@@ -734835,7 +734931,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולר' יהודה דאמר",
+      "note": "Verified Hebrew: ולר' יהודה",
       "path": "argumentFlow[s02-step-09].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -734873,13 +734969,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שני כתובים הבאים כאחד מלמדין ותפילין",
+      "note": "Verified Hebrew: הבאים כאחד מלמדין ותפילין",
       "path": "argumentFlow[s02-step-09].sourceRefs[1].note",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 31,
-        "startVilnaLine": 30
+        "startVilnaLine": 31
        }
       ],
       "verdict": "SUPPORTED"
@@ -734903,13 +734999,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גרמא מא\"ל",
+      "note": "Verified Hebrew: ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן גרמא",
       "path": "argumentFlow[s02-step-09].speaker",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 32,
-        "startVilnaLine": 32
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -734917,18 +735013,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין | ותפילין מ\"ע שלא הזמן גרמא מא\"ל | מהיכא תיתי פטורא למצות עשה שהזמן גרמא",
+      "note": "Verified Hebrew: ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן גרמא | מהיכא תיתי פטורא למצות עשה שהזמן גרמא",
       "path": "argumentFlow[s02-step-09].text",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 31,
-        "startVilnaLine": 30
-       },
-       {
-        "daf": "35a",
         "endVilnaLine": 32,
-        "startVilnaLine": 31
+        "startVilnaLine": 30
        },
        {
         "daf": "35a",
@@ -734941,7 +735032,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 30-32 press again for Rabbi Yehuda's view, a challenge.",
+      "note": "Lines 30 to 32 press the matter for Rabbi Yehuda, so it is a challenge.",
       "path": "argumentFlow[s02-step-09].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -735085,12 +735176,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: משום דהואי מצה",
+      "note": "Verified Hebrew: משום דהואי מצה שמחה והקהל שלשה כתובים הבאים כאחד",
       "path": "argumentFlow[s02-step-10].speaker",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 32,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
        }
       ],
@@ -735099,7 +735190,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: משום דהואי מצה שמחה והקהל שלשה כתובים הבאים כאחד | ושלשה כתובים הבאים כאחד אין מלמדין",
+      "note": "Verified Hebrew: משום דהואי מצה שמחה והקהל שלשה כתובים הבאים כאחד | ושלשה כתובים הבאים כאחד אין מלמדין | ולא סבירא לן כאביי דאמר לעיל אשה בעלה משמחה",
       "path": "argumentFlow[s02-step-10].text",
       "supportingLines": [
        {
@@ -735111,6 +735202,11 @@
         "daf": "35a",
         "endVilnaLine": 34,
         "startVilnaLine": 33
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        }
       ],
       "verdict": "SUPPORTED"
@@ -735118,7 +735214,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 32-34 reply that three verses do not teach, an answer.",
+      "note": "Lines 32 to 34 reply with three verses, so it is an answer.",
       "path": "argumentFlow[s02-step-10].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -735126,7 +735222,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Several positions on tefillin and on the two-verses rule must be tracked, which justifies advanced.",
+      "note": "Lines 14 to 34 run a derivation through two disputes about verses and tefillin, so advanced fits.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -735134,7 +735230,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אמר קרא והיה לך לאות על ידך | מכלל דמ\"ע שלא הזמן גרמא נשים חייבות",
+      "note": "Verified Hebrew: והיה לך לאות על ידך ולזכרון בין עיניך למען תהיה תורת ה' בפיך | הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות",
       "path": "display.hint",
       "supportingLines": [
        {
@@ -735144,8 +735240,13 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 24,
-        "startVilnaLine": 23
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 22,
+        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -735167,7 +735268,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הניחא למ\"ד שני כתובים הבאים כאחד אין מלמדין | אלא למ\"ד מלמדין מאי איכא למימר | אמר רבא פפונאי ידעי לה לטעמא דהא מילתא ומנו רב אחא | למען תהיה תורת ה' בפיך | הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע | מכלל דמ\"ע שלא הזמן גרמא נשים חייבות | אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא | ר' מאיר וסבר לה שני כתובים הבאים כאחד | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין | מצה שמחה והקהל שלשה כתובים",
+      "note": "Verified Hebrew: הניחא למ\"ד שני כתובים הבאים כאחד אין מלמדין | אלא למ\"ד מלמדין מאי איכא למימר | אמר רבא פפונאי ידעי לה לטעמא דהא מילתא | ומנו רב אחא בר יעקב | למען תהיה תורת ה' בפיך | הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות | מכלל דמ\"ע שלא הזמן גרמא נשים חייבות | אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר | א\"כ איפכא איכא למילף דשלא הזמן גרמא נשים פטורות | ונילף ממצה והקהל לחיובא ר\"מ סבר שני כתובין הבאים כאחד אין מלמדין | מאן שמעת ליה דאמר תפילין מ\"ע שלא הזמן גרמא ר' מאיר | וסבר לה שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין | משום דהואי מצה שמחה והקהל שלשה כתובים הבאים כאחד | ושלשה כתובים הבאים כאחד אין מלמדין | ולדידיה לא איצטריך היקישא אלא כדגמרינן ברישא מבנין אב וגמר מראיה דהוי מצות עשה שהזמן גרמא ונשים פטורות",
       "path": "display.whats",
       "supportingLines": [
        {
@@ -735182,8 +735283,13 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 18,
+        "endVilnaLine": 17,
         "startVilnaLine": 16
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 18,
+        "startVilnaLine": 17
        },
        {
         "daf": "35a",
@@ -735212,6 +735318,21 @@
        },
        {
         "daf": "35a",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 28,
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "35a",
         "endVilnaLine": 30,
         "startVilnaLine": 28
        },
@@ -735224,6 +735345,16 @@
         "daf": "35a",
         "endVilnaLine": 33,
         "startVilnaLine": 32
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
        }
       ],
       "verdict": "SUPPORTED"
@@ -735231,12 +735362,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הניחא למ\"ד תפילין מ\"ע שהזמן גרמא | תפילין מ\"ע שלא הזמן גרמא ר' מאיר | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן",
+      "note": "Verified Hebrew: מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות | הניחא למ\"ד תפילין מ\"ע שהזמן גרמא אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר | מאן שמעת ליה דאמר תפילין מ\"ע שלא הזמן גרמא ר' מאיר | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן גרמא",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 25,
+        "endVilnaLine": 22,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 26,
         "startVilnaLine": 24
        },
        {
@@ -735246,7 +735382,7 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 31,
+        "endVilnaLine": 32,
         "startVilnaLine": 30
        }
       ],
@@ -735255,18 +735391,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אמר קרא והיה לך לאות | אף כל מ\"ע שהזמן גרמא נשים פטורות",
+      "note": "Verified Hebrew: והיה לך לאות על ידך ולזכרון בין עיניך למען תהיה תורת ה' בפיך | הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות",
       "path": "learning.coreMove",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 20,
+        "endVilnaLine": 19,
         "startVilnaLine": 18
        },
        {
         "daf": "35a",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "35a",
         "endVilnaLine": 22,
-        "startVilnaLine": 21
+        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -735274,7 +735415,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא למ\"ד מלמדין | נילף מת\"ת ופדיון הבן שאר מצות עשה שלא הזמן גרמא לפטור",
+      "note": "Verified Hebrew: אלא למ\"ד מלמדין מאי איכא למימר | נילף מת\"ת ופדיון הבן שאר מצות עשה שלא הזמן גרמא לפטור",
       "path": "learning.coreTension",
       "supportingLines": [
        {
@@ -735293,13 +735434,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא למ\"ד מלמדין מאי איכא למימר",
+      "note": "Verified Hebrew: אלא למ\"ד מלמדין מאי איכא למימר | אמר רבא פפונאי ידעי לה לטעמא דהא מילתא",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 16,
         "startVilnaLine": 15
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 17,
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -735307,7 +735453,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תפילין מ\"ע שלא הזמן גרמא ר' מאיר | וכל שני כתובים הבאים כאחד אין מלמדין | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן | ושלשה כתובים הבאים כאחד אין מלמדין",
+      "note": "Verified Hebrew: מאן שמעת ליה דאמר תפילין מ\"ע שלא הזמן גרמא ר' מאיר | וסבר לה שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן גרמא",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
@@ -735318,17 +735464,12 @@
        {
         "daf": "35a",
         "endVilnaLine": 30,
-        "startVilnaLine": 29
+        "startVilnaLine": 28
        },
        {
         "daf": "35a",
-        "endVilnaLine": 31,
+        "endVilnaLine": 32,
         "startVilnaLine": 30
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 34,
-        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -735336,7 +735477,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לאות על ידך ולזכרון בין עיניך | הוקשה כל התורה כולה לתפילין",
+      "note": "Verified Hebrew: והיה לך לאות על ידך ולזכרון בין עיניך למען תהיה תורת ה' בפיך | הוקשה כל התורה כולה לתפילין",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
@@ -735355,18 +735496,94 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הניחא למ\"ד תפילין מ\"ע שהזמן גרמא | ר' מאיר וסבר לה שני כתובים הבאים כאחד | ושלשה כתובים הבאים כאחד אין מלמדין",
+      "note": "Verified Hebrew: מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות | הניחא למ\"ד תפילין מ\"ע שהזמן גרמא אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר | ונילף ממצה והקהל לחיובא ר\"מ סבר שני כתובין הבאים כאחד אין מלמדין | וסבר לה שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין | משום דהואי מצה שמחה והקהל שלשה כתובים הבאים כאחד | ושלשה כתובים הבאים כאחד אין מלמדין | ולדידיה לא איצטריך היקישא אלא כדגמרינן ברישא מבנין אב וגמר מראיה דהוי מצות עשה שהזמן גרמא ונשים פטורות",
       "path": "learning.resolution",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 25,
+        "endVilnaLine": 22,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 26,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 30,
         "startVilnaLine": 24
        },
        {
         "daf": "35a",
         "endVilnaLine": 30,
         "startVilnaLine": 28
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 33,
+        "startVilnaLine": 32
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 34,
+        "startVilnaLine": 33
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות | ומדמצות עשה שהזמן גרמא נשים פטורות מכלל דמ\"ע שלא הזמן גרמא נשים חייבות",
+      "path": "learning.takeaway.text",
+      "supportingLines": [
+       {
+        "daf": "35a",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 22,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 24,
+        "startVilnaLine": 22
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Lines 18 to 24 state how a comparison of verses yields a rule, which is a principle of derivation.",
+      "path": "learning.takeaway.type",
+      "supportingLines": [],
+      "verdict": "REVIEWED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: וסבר לה שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן גרמא | ושלשה כתובים הבאים כאחד אין מלמדין",
+      "path": "misconceptions[0].correction",
+      "supportingLines": [
+       {
+        "daf": "35a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 28
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 32,
+        "startVilnaLine": 30
        },
        {
         "daf": "35a",
@@ -735379,40 +735596,8 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רב אחא בר יעקב אמר קרא | אף כל מ\"ע שהזמן גרמא נשים פטורות | מכלל דמ\"ע שלא הזמן גרמא נשים חייבות",
-      "path": "learning.takeaway.text",
-      "supportingLines": [
-       {
-        "daf": "35a",
-        "endVilnaLine": 18,
-        "startVilnaLine": 17
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 22,
-        "startVilnaLine": 21
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 24,
-        "startVilnaLine": 23
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "The takeaway states what is derived from the comparison on lines 20-24, a principle of derivation.",
-      "path": "learning.takeaway.type",
-      "supportingLines": [],
-      "verdict": "REVIEWED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: ר' מאיר וסבר לה שני כתובים הבאים כאחד | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין | שלשה כתובים הבאים כאחד",
-      "path": "misconceptions[0].correction",
+      "note": "Verified Hebrew: וסבר לה שני כתובים הבאים כאחד וכל שני כתובים הבאים כאחד אין מלמדין | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן גרמא",
+      "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "35a",
@@ -735421,13 +735606,8 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 31,
+        "endVilnaLine": 32,
         "startVilnaLine": 30
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 33,
-        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -735435,21 +735615,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וכל שני כתובים הבאים כאחד אין מלמדין",
-      "path": "misconceptions[0].misconception",
-      "supportingLines": [
-       {
-        "daf": "35a",
-        "endVilnaLine": 30,
-        "startVilnaLine": 29
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: מכלל דמ\"ע שלא הזמן גרמא נשים חייבות",
+      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא נשים פטורות מכלל דמ\"ע שלא הזמן גרמא נשים חייבות",
       "path": "misconceptions[1].correction",
       "supportingLines": [
        {
@@ -735463,13 +735629,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מכלל דמ\"ע שלא",
+      "note": "Verified Hebrew: והיה לך לאות על ידך ולזכרון בין עיניך למען תהיה תורת ה' בפיך | ומדמצות עשה שהזמן גרמא נשים פטורות מכלל דמ\"ע שלא הזמן גרמא נשים חייבות",
       "path": "misconceptions[1].misconception",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 23
+        "endVilnaLine": 19,
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 24,
+        "startVilnaLine": 22
        }
       ],
       "verdict": "SUPPORTED"
@@ -735477,7 +735648,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוקשה כל התורה כולה לתפילין | אף כל מ\"ע שהזמן גרמא נשים פטורות",
+      "note": "Verified Hebrew: הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות",
       "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
@@ -735488,7 +735659,7 @@
        {
         "daf": "35a",
         "endVilnaLine": 22,
-        "startVilnaLine": 21
+        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -735496,13 +735667,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תהיה תורת ה' בפיך",
+      "note": "Verified Hebrew: והיה לך לאות על ידך ולזכרון בין עיניך למען תהיה תורת ה' בפיך | ומנו רב אחא בר יעקב",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 19,
-        "startVilnaLine": 19
+        "startVilnaLine": 18
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 18,
+        "startVilnaLine": 17
        }
       ],
       "verdict": "SUPPORTED"
@@ -735556,12 +735732,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אף כל מ\"ע שהזמן גרמא",
+      "note": "Verified Hebrew: אף כל מ\"ע",
       "path": "quizSeeds[0].sourceRefs[1].note",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 21,
         "startVilnaLine": 21
        }
       ],
@@ -735586,7 +735762,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מצה שמחה והקהל שלשה כתובים | ושלשה כתובים הבאים כאחד אין מלמדין",
+      "note": "Verified Hebrew: משום דהואי מצה שמחה והקהל שלשה כתובים הבאים כאחד | ושלשה כתובים הבאים כאחד אין מלמדין",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
        {
@@ -735605,17 +735781,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין | מצה שמחה והקהל",
+      "note": "Verified Hebrew: ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן גרמא | משום דהואי מצה שמחה והקהל שלשה כתובים הבאים כאחד",
       "path": "quizSeeds[1].question",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 31,
+        "endVilnaLine": 32,
         "startVilnaLine": 30
        },
        {
         "daf": "35a",
-        "endVilnaLine": 32,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
        }
       ],
@@ -735708,13 +735884,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הניחא למ\"ד שני כתובים הבאים כאחד אין מלמדין | לעיל קאי דאותיבנא נילף מת\"ת",
+      "note": "Verified Hebrew: הניחא למ\"ד שני כתובים הבאים כאחד אין מלמדין | אלא למ\"ד מלמדין מאי איכא למימר | נילף מת\"ת ופדיון הבן שאר מצות עשה שלא הזמן גרמא לפטור",
       "path": "relatedSugyot[0].reason",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 16,
+        "endVilnaLine": 15,
         "startVilnaLine": 14
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 16,
+        "startVilnaLine": 15
        },
        {
         "daf": "35a",
@@ -735815,7 +735996,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לאות על ידך ולזכרון בין עיניך | הוקשה כל התורה כולה לתפילין",
+      "note": "Verified Hebrew: והיה לך לאות על ידך ולזכרון בין עיניך למען תהיה תורת ה' בפיך | הוקשה כל התורה כולה לתפילין",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
@@ -735834,7 +736015,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Tefillin are a physical thing pictured from lines 18-19.",
+      "note": "Lines 18 to 20 speak of tefillin on the arm and head, which are physical objects.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -735842,12 +736023,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מצה שמחה והקהל",
+      "note": "Verified Hebrew: משום דהואי מצה שמחה והקהל שלשה כתובים הבאים כאחד",
       "path": "visualizableElements[1].item",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 32,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
        }
       ],
@@ -735856,134 +736037,135 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Three named mitzvot set side by side on line 32 form a list.",
+      "note": "Line 32 lists matzah, rejoicing and assembly, so a list fits.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-35a-l1",
+    "reviewId": "mc1-35a-l4",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared all s02 fields with lines 14-34."
+       "note": "Re-read the reworded fields against this topic's lines and its Rashi, including each sentence credited to Rashi; nothing contradicts them."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked Rava on line 16, Rav Acha on 17-18, R. Meir on 28 and R. Yehuda on 30."
+       "note": "Checked speakers against the amar formulas on these lines."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared speakers across steps, whats and quizzes."
+       "note": "Compared speakers across steps, summary and quiz."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Checked resolution, takeaway and aha against lines 27-34."
+       "note": "Read takeaway, memory anchor and aha moment against the steps."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "The three-verses answer closes on line 34, as resolution says."
+       "note": "Checked that nothing closes what the last lines leave open."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Nothing from 35b appears in s02 fields."
+       "note": "Looked for any answer about ransom that belongs to 35b."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Checked Rashi-based sentences against Rashi 14-51."
+       "note": "Re-read the reworded fields against this topic's lines and its Rashi, including each sentence credited to Rashi; nothing contradicts them."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Read both quiz pairs against lines 19-22 and 30-34."
+       "note": "Read each quiz question and answer against the lines."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "finalRuling is empty; the lines rule nothing."
+       "note": "The final ruling is empty."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Read whats against lines 14-34."
+       "note": "Re-read the reworded fields against this topic's lines and its Rashi, including each sentence credited to Rashi; nothing contradicts them."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Read every learning field against lines 14-34."
+       "note": "Read every learning field and the prerequisite item."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Read both misconceptions against lines 22-34."
+       "note": "Read misconception and correction pairs against the lines."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "Related reason matches the Torah study answer on lines 3-5 and Rashi 14-16."
+       "note": "Read the related topic reason, where there is one."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Tefillin and three-mitzvot items match lines 18-20 and 32."
+       "note": "Read the visual element text against the lines."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Checked each step and quiz ref line, 14-34."
+       "note": "Checked each source note against its cited Vilna line."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All refs sit within lines 14-34."
+       "note": "Checked that cited lines fall inside the topic range."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-35a-c1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-35a-c1 (opus) read the Hebrew first from a seeded packet of this exact page, which is new in this pull request, and reported no S1 or S2 against the page as it stands. Earlier versions, their reviews, rulings and hand-backs are in the assurance record evidence."
+     "reviewId": "mc1-35a-c5",
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-35a-c5 (opus) and mc1-35a-c6 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
-    "reviewId": "mc1-35a-c1",
+    "reviewId": "mc1-35a-c5",
     "reviewedSemanticFingerprint": "a76b2e761ec5f22319becc4d5795d6f85b4bd390a121c5f7ed730aa91507045e",
     "reviewedSourceFingerprint": "9a1c4c9bae4a06df2c8379db364216cf2fbd4a2b2aca4e8e60f3cb0d87e70fce",
-    "reviewerContextId": "a7c869c82073cc90c",
+    "reviewerContextId": "a221b4b68473dadb3",
     "sourceFirst": true,
-    "verdict": "VERIFIED"
+    "verdict": "REPAIR_REQUIRED"
    },
+   "repairRef": "286f7fbb6fbde9bf05ff57555a4853d3decd9e08",
    "secondPass": {
     "evidence": {
-     "reviewId": "mc1-35a-c2",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-35a-c2 (sonnet) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-35a-c1 (opus) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "reviewId": "mc1-35a-c7",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-35a-c7 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-35a-c8 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
     },
-    "reviewId": "mc1-35a-c2",
-    "reviewedSemanticFingerprint": "a76b2e761ec5f22319becc4d5795d6f85b4bd390a121c5f7ed730aa91507045e",
+    "reviewId": "mc1-35a-c7",
+    "reviewedSemanticFingerprint": "6d94bd3749e5d5b8daabae2b368be7140c1578337d7c632a7eaf673fa084f326",
     "reviewedSourceFingerprint": "9a1c4c9bae4a06df2c8379db364216cf2fbd4a2b2aca4e8e60f3cb0d87e70fce",
-    "reviewerContextId": "a4d9b54f90f620819",
+    "reviewerContextId": "acf17959dee10bcbc",
     "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "a76b2e761ec5f22319becc4d5795d6f85b4bd390a121c5f7ed730aa91507045e",
+   "semanticFingerprint": "6d94bd3749e5d5b8daabae2b368be7140c1578337d7c632a7eaf673fa084f326",
    "sourceFingerprint": "9a1c4c9bae4a06df2c8379db364216cf2fbd4a2b2aca4e8e60f3cb0d87e70fce",
    "state": "CERTIFIED",
    "sugyaId": "kiddushin-035a-s02"
   },
   "kiddushin-035a-s03": {
-   "certifiedAtCommit": "53d94fe4cf4c77e5329869e3e90b79a4713ad619",
+   "certifiedAtCommit": "510462aa86612d14a589a445ba46d5e246afdce2",
    "daf": "35a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "c2b4c2e05071c93a58c08907b9f212bd3b592e35b26c67274b9ee51d6a9ba80b",
+    "auditedSemanticFingerprint": "17aad31414906f054a3c7f98ee8fc93b7533fd75163e92164c4d3cff2b2f725e",
     "auditedSourceFingerprint": "16d5a434c699341571951378c49c2260383a04b9657e923052c7154ec46d0c6e",
-    "auditorContextId": "ad82cff823693faa6",
+    "auditorContextId": "a259c4830e882ef94",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -736132,7 +736314,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 34-35 quote the Mishnah's words with 'and so on', a citation.",
+      "note": "Line 34 quotes the Mishnah's words, so it is a citation.",
       "path": "argumentFlow[s03-step-01].type"
      },
      {
@@ -736157,7 +736339,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Line 35 asks from where the rule is known, a question.",
+      "note": "Line 35 asks for the source, so it is a question.",
       "path": "argumentFlow[s03-step-02].type"
      },
      {
@@ -736192,7 +736374,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 36-39 derive the equality for punishments from a verse.",
+      "note": "Lines 35 to 39 learn equality from a verse, so it is a derivation.",
       "path": "argumentFlow[s03-step-03].type"
      },
      {
@@ -736222,7 +736404,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 39-41 are a tanna of the school of Rabbi Eliezer teaching from a verse.",
+      "note": "Lines 39 to 41 report a school's teaching from a verse, so it is a teaching.",
       "path": "argumentFlow[s03-step-04].type"
      },
      {
@@ -736252,7 +736434,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 41-43 are a tanna of the school of Chizkiyah teaching from a verse.",
+      "note": "Lines 41 to 43 report a school's teaching from a verse, so it is a teaching.",
       "path": "argumentFlow[s03-step-05].type"
      },
      {
@@ -736277,7 +736459,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Line 43 only announces that the verses are needed, a statement.",
+      "note": "The single word on line 43 asserts that all are needed, so it is a statement.",
       "path": "argumentFlow[s03-step-06].type"
      },
      {
@@ -736312,7 +736494,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 44-46 give the reason the first verse alone would not suffice.",
+      "note": "Lines 44 to 46 give why the judgments verse is needed, so it is a reason.",
       "path": "argumentFlow[s03-step-07].type"
      },
      {
@@ -736337,12 +736519,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Lines 46-47 give the reason the judgments verse alone would not suffice, cut off at the foot.",
+      "note": "Lines 46 to 47 begin why a further verse is needed, so it is a reason.",
       "path": "argumentFlow[s03-step-08].type"
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Three parallel derivations and a short necessity argument are of middle difficulty.",
+      "note": "Lines 34 to 47 give three verses and a plain why each is needed, so intermediate fits.",
       "path": "difficulty"
      },
      {
@@ -736402,7 +736584,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The takeaway states what the three verses cover, a conceptual point rather than a ruling.",
+      "note": "Lines 38 to 43 state the idea that a woman is equal to a man in three areas, which is conceptual.",
       "path": "learning.takeaway.type"
      },
      {
@@ -736462,7 +736644,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "A man and a woman set beside each other under three headings is a comparison.",
+      "note": "Lines 38 to 43 set man and woman side by side in three areas, which is a comparison.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -736472,7 +736654,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "An atonement offering set against a business dealing contrasts the two reasons on lines 44-46.",
+      "note": "Lines 44 to 46 set atonement against business dealings, which is a contrast.",
       "path": "visualizableElements[1].type"
      }
     ],
@@ -736501,7 +736683,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שני כתובים הבאים כאחד | כתובים הבאים כאחד אין מלמדין | שני כתובים הבאים כאחד מלמדין",
+      "note": "Verified Hebrew: שני כתובים הבאים כאחד | הבאים כאחד אין מלמדין | דאמר שני כתובים הבאים כאחד מלמדין",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
@@ -736553,14 +736735,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: פרו ורבו | ניהוו פריה ורביה",
+      "note": "Verified Hebrew: פריה ורביה",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
-       {
-        "daf": "35a",
-        "endVilnaLine": 2,
-        "startVilnaLine": 2
-       },
        {
         "daf": "35a",
         "endVilnaLine": 6,
@@ -736600,7 +736777,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מורא | לכבד את אביו",
+      "note": "Verified Hebrew: ומורא | סיפק בידו לעשות. לכבד",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
        {
@@ -736619,7 +736796,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מורא",
+      "note": "Verified Hebrew: ומורא",
       "path": "dafLevel.glossary[2].he",
       "supportingLines": [
        {
@@ -736633,7 +736810,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מורא",
+      "note": "Verified Hebrew: ומורא",
       "path": "dafLevel.glossary[2].translit",
       "supportingLines": [
        {
@@ -736647,7 +736824,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ופדיון הבן | נשים פטורות מלפדות בניהם",
+      "note": "Verified Hebrew: ופדיון הבן | נשים פטורות מלפדות",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
@@ -736657,7 +736834,7 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        }
       ],
@@ -736694,13 +736871,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא",
+      "note": "Verified Hebrew: מ\"ע שהזמן גרמא",
       "path": "dafLevel.glossary[4].en",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 22
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -736708,13 +736885,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא",
+      "note": "Verified Hebrew: מ\"ע שהזמן גרמא",
       "path": "dafLevel.glossary[4].he",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 22
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -736722,13 +736899,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומדמצות עשה שהזמן גרמא",
+      "note": "Verified Hebrew: מ\"ע שהזמן גרמא",
       "path": "dafLevel.glossary[4].translit",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 23,
-        "startVilnaLine": 22
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -736736,18 +736913,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע",
+      "note": "Verified Hebrew: הוקשה כל התורה כולה לתפילין",
       "path": "dafLevel.glossary[5].en",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 20,
         "startVilnaLine": 20
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 22,
-        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -736755,7 +736927,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוקשה כל התורה",
+      "note": "Verified Hebrew: הוקשה",
       "path": "dafLevel.glossary[5].he",
       "supportingLines": [
        {
@@ -736769,7 +736941,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוקשה כל התורה",
+      "note": "Verified Hebrew: הוקשה",
       "path": "dafLevel.glossary[5].translit",
       "supportingLines": [
        {
@@ -736783,7 +736955,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שמחה והקהל",
+      "note": "Verified Hebrew: והקהל",
       "path": "dafLevel.glossary[6].en",
       "supportingLines": [
        {
@@ -736825,7 +736997,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל כופר | כופר דשור המועד שהרג את האדם",
+      "note": "Verified Hebrew: כופר | כופר דשור המועד שהרג את האדם",
       "path": "dafLevel.glossary[7].en",
       "supportingLines": [
        {
@@ -736844,7 +737016,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל כופר",
+      "note": "Verified Hebrew: כופר",
       "path": "dafLevel.glossary[7].he",
       "supportingLines": [
        {
@@ -736858,7 +737030,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל כופר",
+      "note": "Verified Hebrew: כופר",
       "path": "dafLevel.glossary[7].translit",
       "supportingLines": [
        {
@@ -736872,23 +737044,38 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם הוא אומר | משום דהוה ת\"ת ופדיון הבן שני כתובים הבאים כאחד | צריכי דאי כתב רחמנא מורא ולא כתב פריה ורביה | אלא למ\"ד מלמדין מאי איכא למימר | אמר רבא פפונאי ידעי לה לטעמא | אמר קרא והיה לך לאות על ידך | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות | אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא | הזמן גרמא ר' מאיר | ולר' יהודה דאמר שני כתובים | וכל מצות לא תעשה וכו': מנהני מילי | השוה הכתוב אשה לאיש לכל עונשים | לאיש לכל דינים שבתורה | אשה לאיש לכל מיתות שבתורה | וצריכא דאי אשמעינן הך קמייתא | אבל כופר אימא",
+      "note": "Verified Hebrew: ולרבי יוחנן בן ברוקא דאמר על שניהם | ויברך אותם אלהים פרו ורבו | ת\"ת ופדיון הבן | וכל שני כתובים הבאים כאחד אין מלמדין | דאי כתב רחמנא מורא ולא כתב פריה ורביה | כתב פריה ורביה ולא כתב מורא | אלא למ\"ד מלמדין מאי איכא למימר | אמר רבא פפונאי ידעי לה לטעמא דהא מילתא | ומנו רב אחא בר יעקב | הוקשה כל התורה כולה לתפילין | מה תפילין מ\"ע שהזמן גרמא ונשים פטורות אף כל מ\"ע שהזמן גרמא נשים פטורות | הניחא למ\"ד תפילין מ\"ע שהזמן גרמא אלא למ\"ד תפילין מ\"ע שלא הזמן גרמא מאי איכא למימר | מאן שמעת ליה דאמר תפילין מ\"ע שלא הזמן גרמא ר' מאיר | ולר' יהודה דאמר שני כתובים הבאים כאחד מלמדין ותפילין מ\"ע שלא הזמן גרמא | וכל מצות לא תעשה וכו' | השוה הכתוב אשה לאיש לכל עונשים שבתורה | השוה הכתוב אשה לאיש לכל דינים שבתורה | השוה הכתוב אשה לאיש לכל מיתות שבתורה | וצריכא | אבל כופר אימא",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 2,
+        "endVilnaLine": 1,
         "startVilnaLine": 1
        },
        {
         "daf": "35a",
-        "endVilnaLine": 5,
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 3,
         "startVilnaLine": 3
        },
        {
         "daf": "35a",
-        "endVilnaLine": 9,
-        "startVilnaLine": 7
+        "endVilnaLine": 5,
+        "startVilnaLine": 4
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        },
        {
         "daf": "35a",
@@ -736902,18 +737089,23 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 20,
-        "startVilnaLine": 18
+        "endVilnaLine": 18,
+        "startVilnaLine": 17
        },
        {
         "daf": "35a",
-        "endVilnaLine": 21,
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 22,
         "startVilnaLine": 20
        },
        {
         "daf": "35a",
         "endVilnaLine": 26,
-        "startVilnaLine": 25
+        "startVilnaLine": 24
        },
        {
         "daf": "35a",
@@ -736922,7 +737114,7 @@
        },
        {
         "daf": "35a",
-        "endVilnaLine": 31,
+        "endVilnaLine": 32,
         "startVilnaLine": 30
        },
        {
@@ -736938,16 +737130,16 @@
        {
         "daf": "35a",
         "endVilnaLine": 41,
-        "startVilnaLine": 41
+        "startVilnaLine": 40
        },
        {
         "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 43
+        "startVilnaLine": 42
        },
        {
         "daf": "35a",
-        "endVilnaLine": 44,
+        "endVilnaLine": 43,
         "startVilnaLine": 43
        },
        {
@@ -736969,7 +737161,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וכל מצות לא תעשה",
+      "note": "Verified Hebrew: וכל מצות לא תעשה וכו'",
       "path": "argumentFlow[s03-step-01].label",
       "supportingLines": [
        {
@@ -736991,7 +737183,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וכל מצות לא תעשה",
+      "note": "Verified Hebrew: וכל מצות לא תעשה וכו'",
       "path": "argumentFlow[s03-step-01].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -737021,13 +737213,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: תעשה וכו'",
+      "note": "Verified Hebrew: וכל מצות לא תעשה וכו'",
       "path": "argumentFlow[s03-step-01].speaker",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 35,
-        "startVilnaLine": 35
+        "startVilnaLine": 34
        }
       ],
       "verdict": "SUPPORTED"
@@ -737049,7 +737241,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 34-35 quote the Mishnah's words with 'and so on', a citation.",
+      "note": "Line 34 quotes the Mishnah's words, so it is a citation.",
       "path": "argumentFlow[s03-step-01].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -737145,7 +737337,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Line 35 asks from where the rule is known, a question.",
+      "note": "Line 35 asks for the source, so it is a question.",
       "path": "argumentFlow[s03-step-02].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -737161,7 +737353,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל עונשים",
+      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל עונשים שבתורה",
       "path": "argumentFlow[s03-step-03].label",
       "supportingLines": [
        {
@@ -737183,13 +737375,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אמר רב וכן תנא דבי ר' ישמעאל",
+      "note": "Verified Hebrew: אמר רב יהודה אמר רב וכן תנא דבי ר' ישמעאל",
       "path": "argumentFlow[s03-step-03].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 36,
-        "startVilnaLine": 36
+        "startVilnaLine": 35
        }
       ],
       "verdict": "SUPPORTED"
@@ -737259,12 +737451,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לאיש לכל עונשים",
+      "note": "Verified Hebrew: לכל עונשים",
       "path": "argumentFlow[s03-step-03].sourceRefs[2].note",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 39,
+        "endVilnaLine": 38,
         "startVilnaLine": 38
        }
       ],
@@ -737327,7 +737519,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 36-39 derive the equality for punishments from a verse.",
+      "note": "Lines 35 to 39 learn equality from a verse, so it is a derivation.",
       "path": "argumentFlow[s03-step-03].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -737343,13 +737535,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לאיש לכל דינים שבתורה",
+      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל דינים שבתורה",
       "path": "argumentFlow[s03-step-04].label",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 41,
-        "startVilnaLine": 41
+        "startVilnaLine": 40
        }
       ],
       "verdict": "SUPPORTED"
@@ -737403,13 +737595,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל דינים",
+      "note": "Verified Hebrew: לאיש לכל דינים",
       "path": "argumentFlow[s03-step-04].sourceRefs[1].note",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 41,
-        "startVilnaLine": 40
+        "startVilnaLine": 41
        }
       ],
       "verdict": "SUPPORTED"
@@ -737433,12 +737625,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבי רבי אליעזר תנא",
+      "note": "Verified Hebrew: דבי רבי אליעזר תנא אמר קרא אשר תשים לפניהם",
       "path": "argumentFlow[s03-step-04].speaker",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 39,
+        "endVilnaLine": 40,
         "startVilnaLine": 39
        }
       ],
@@ -737447,13 +737639,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשר תשים לפניהם | השוה הכתוב אשה לאיש לכל דינים שבתורה | לדיני ממון",
+      "note": "Verified Hebrew: דבי רבי אליעזר תנא אמר קרא אשר תשים לפניהם | השוה הכתוב אשה לאיש לכל דינים שבתורה | דאייתינא עונשין מייתי נמי אגב מהיכא איתרבו לדיני ממון ומיתה",
       "path": "argumentFlow[s03-step-04].text",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 40,
-        "startVilnaLine": 40
+        "startVilnaLine": 39
        },
        {
         "daf": "35a",
@@ -737471,7 +737663,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 39-41 are a tanna of the school of Rabbi Eliezer teaching from a verse.",
+      "note": "Lines 39 to 41 report a school's teaching from a verse, so it is a teaching.",
       "path": "argumentFlow[s03-step-04].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -737487,13 +737679,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אשה לאיש לכל מיתות",
+      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל מיתות שבתורה",
       "path": "argumentFlow[s03-step-05].label",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 43
+        "startVilnaLine": 42
        }
       ],
       "verdict": "SUPPORTED"
@@ -737547,13 +737739,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל מיתות",
+      "note": "Verified Hebrew: לאיש לכל מיתות",
       "path": "argumentFlow[s03-step-05].sourceRefs[1].note",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 42
+        "startVilnaLine": 43
        }
       ],
       "verdict": "SUPPORTED"
@@ -737577,12 +737769,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבי חזקיה תנא",
+      "note": "Verified Hebrew: דבי חזקיה תנא אמר קרא והמית איש או אשה",
       "path": "argumentFlow[s03-step-05].speaker",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 41,
+        "endVilnaLine": 42,
         "startVilnaLine": 41
        }
       ],
@@ -737591,23 +737783,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והמית איש או אשה | השוה הכתוב אשה לאיש לכל מיתות שבתורה | שיתחייב ההורגן עליהם מיתה | וכן השור כופר",
+      "note": "Verified Hebrew: דבי חזקיה תנא אמר קרא והמית איש או אשה | השוה הכתוב אשה לאיש לכל מיתות שבתורה | שיתחייב ההורגן עליהם מיתה וכן השור כופר",
       "path": "argumentFlow[s03-step-05].text",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 42,
-        "startVilnaLine": 42
+        "startVilnaLine": 41
        },
        {
         "daf": "35a",
         "endVilnaLine": 43,
         "startVilnaLine": 42
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 39,
-        "startVilnaLine": 39
        },
        {
         "daf": "35a",
@@ -737620,7 +737807,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 41-43 are a tanna of the school of Chizkiyah teaching from a verse.",
+      "note": "Lines 41 to 43 report a school's teaching from a verse, so it is a teaching.",
       "path": "argumentFlow[s03-step-05].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -737688,12 +737875,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וצריכא דאי אשמעינן",
+      "note": "Verified Hebrew: וצריכא",
       "path": "argumentFlow[s03-step-06].speaker",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 44,
+        "endVilnaLine": 43,
         "startVilnaLine": 43
        }
       ],
@@ -737716,7 +737903,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Line 43 only announces that the verses are needed, a statement.",
+      "note": "The single word on line 43 asserts that all are needed, so it is a statement.",
       "path": "argumentFlow[s03-step-06].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -737732,12 +737919,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאי אשמעינן הך קמייתא",
+      "note": "Verified Hebrew: דאי אשמעינן הך קמייתא משום כפרה חס רחמנא עלה",
       "path": "argumentFlow[s03-step-07].label",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 44,
+        "endVilnaLine": 45,
         "startVilnaLine": 44
        }
       ],
@@ -737792,7 +737979,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אבל דינין אימא",
+      "note": "Verified Hebrew: אבל דינין",
       "path": "argumentFlow[s03-step-07].sourceRefs[1].note",
       "supportingLines": [
        {
@@ -737830,13 +738017,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: איש דבר משא ומתן",
+      "note": "Verified Hebrew: משא ומתן",
       "path": "argumentFlow[s03-step-07].sourceRefs[2].note",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 46,
-        "startVilnaLine": 45
+        "startVilnaLine": 46
        }
       ],
       "verdict": "SUPPORTED"
@@ -737860,12 +738047,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאי אשמעינן",
+      "note": "Verified Hebrew: דאי אשמעינן הך קמייתא משום כפרה חס רחמנא עלה",
       "path": "argumentFlow[s03-step-07].speaker",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 44,
+        "endVilnaLine": 45,
         "startVilnaLine": 44
        }
       ],
@@ -737874,7 +738061,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: משום כפרה חס רחמנא עלה | אבל דינין אימא איש דבר משא ומתן אין אשה לא | דמישתעי בקרבן",
+      "note": "Verified Hebrew: דאי אשמעינן הך קמייתא משום כפרה חס רחמנא עלה | אבל דינין אימא איש דבר משא ומתן אין אשה לא | הך קמייתא. דמישתעי בקרבן",
       "path": "argumentFlow[s03-step-07].text",
       "supportingLines": [
        {
@@ -737898,7 +738085,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 44-46 give the reason the first verse alone would not suffice.",
+      "note": "Lines 44 to 46 give why the judgments verse is needed, so it is a reason.",
       "path": "argumentFlow[s03-step-07].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -737914,7 +738101,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואי אשמועינן הא",
+      "note": "Verified Hebrew: ואי אשמועינן הא משום דחיותה היא",
       "path": "argumentFlow[s03-step-08].label",
       "supportingLines": [
        {
@@ -737966,12 +738153,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ואי אשמועינן",
+      "note": "Verified Hebrew: ואי אשמועינן הא משום דחיותה היא",
       "path": "argumentFlow[s03-step-08].speaker",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 46,
+        "endVilnaLine": 47,
         "startVilnaLine": 46
        }
       ],
@@ -737980,7 +738167,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הא משום דחיותה היא | אבל כופר אימא | דאי ליתא בכלל דינין אין לה חיים הכל גוזלין | והיא גוזלת את אחרים והכל בדילין הימנה",
+      "note": "Verified Hebrew: ואי אשמועינן הא משום דחיותה היא | אבל כופר אימא | דאי ליתא בכלל דינין אין לה חיים הכל גוזלין אותה והיא גוזלת את אחרים והכל בדילין הימנה",
       "path": "argumentFlow[s03-step-08].text",
       "supportingLines": [
        {
@@ -737997,11 +738184,6 @@
         "daf": "35a",
         "endVilnaLine": 46,
         "startVilnaLine": 43
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 46,
-        "startVilnaLine": 46
        }
       ],
       "verdict": "SUPPORTED"
@@ -738009,7 +738191,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Lines 46-47 give the reason the judgments verse alone would not suffice, cut off at the foot.",
+      "note": "Lines 46 to 47 begin why a further verse is needed, so it is a reason.",
       "path": "argumentFlow[s03-step-08].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -738017,7 +738199,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Three parallel derivations and a short necessity argument are of middle difficulty.",
+      "note": "Lines 34 to 47 give three verses and a plain why each is needed, so intermediate fits.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -738025,18 +738207,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: השוה הכתוב אשה לאיש | וצריכא",
+      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל עונשים שבתורה | השוה הכתוב אשה לאיש לכל דינים שבתורה | השוה הכתוב אשה לאיש לכל מיתות שבתורה",
       "path": "display.hint",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 39,
-        "startVilnaLine": 37
+        "startVilnaLine": 38
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 41,
+        "startVilnaLine": 40
        },
        {
         "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 43
+        "startVilnaLine": 42
        }
       ],
       "verdict": "SUPPORTED"
@@ -738044,7 +738231,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לא תעשה | השוה הכתוב אשה לאיש",
+      "note": "Verified Hebrew: וכל מצות לא תעשה וכו' | השוה הכתוב אשה לאיש לכל עונשים שבתורה",
       "path": "display.title",
       "supportingLines": [
        {
@@ -738063,7 +738250,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וכל מצות לא תעשה וכו': מנהני מילי | אמר רב יהודה אמר רב וכן תנא דבי ר' ישמעאל | איש או אשה כי יעשו מכל חטאת האדם | אשר תשים לפניהם השוה הכתוב אשה לאיש לכל דינים | דבי חזקיה תנא אמר קרא והמית איש או אשה | וצריכא דאי אשמעינן הך קמייתא | משום כפרה חס רחמנא עלה אבל דינין אימא איש דבר משא ומתן | הא משום דחיותה היא | אבל כופר אימא",
+      "note": "Verified Hebrew: וכל מצות לא תעשה וכו' | מנהני מילי | אמר רב יהודה אמר רב וכן תנא דבי ר' ישמעאל | איש או אשה כי יעשו מכל חטאת האדם | השוה הכתוב אשה לאיש לכל עונשים שבתורה | דבי רבי אליעזר תנא אמר קרא אשר תשים לפניהם | השוה הכתוב אשה לאיש לכל דינים שבתורה | דבי חזקיה תנא אמר קרא והמית איש או אשה | השוה הכתוב אשה לאיש לכל מיתות שבתורה | דאי אשמעינן הך קמייתא משום כפרה חס רחמנא עלה | אבל דינין אימא איש דבר משא ומתן אין אשה לא | ואי אשמועינן הא משום דחיותה היא | אבל כופר אימא",
       "path": "display.whats",
       "supportingLines": [
        {
@@ -738073,33 +738260,53 @@
        },
        {
         "daf": "35a",
+        "endVilnaLine": 35,
+        "startVilnaLine": 35
+       },
+       {
+        "daf": "35a",
         "endVilnaLine": 36,
         "startVilnaLine": 35
        },
        {
         "daf": "35a",
-        "endVilnaLine": 39,
+        "endVilnaLine": 37,
         "startVilnaLine": 37
        },
        {
         "daf": "35a",
-        "endVilnaLine": 41,
+        "endVilnaLine": 39,
+        "startVilnaLine": 38
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 40,
         "startVilnaLine": 39
        },
        {
         "daf": "35a",
-        "endVilnaLine": 43,
+        "endVilnaLine": 41,
+        "startVilnaLine": 40
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 42,
         "startVilnaLine": 41
        },
        {
         "daf": "35a",
-        "endVilnaLine": 44,
-        "startVilnaLine": 43
+        "endVilnaLine": 43,
+        "startVilnaLine": 42
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 45,
+        "startVilnaLine": 44
        },
        {
         "daf": "35a",
         "endVilnaLine": 46,
-        "startVilnaLine": 44
+        "startVilnaLine": 45
        },
        {
         "daf": "35a",
@@ -738117,18 +738324,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: משום כפרה | משום דחיותה היא",
+      "note": "Verified Hebrew: דאי אשמעינן הך קמייתא משום כפרה חס רחמנא עלה | ואי אשמועינן הא משום דחיותה היא",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 44,
+        "endVilnaLine": 45,
         "startVilnaLine": 44
        },
        {
         "daf": "35a",
         "endVilnaLine": 47,
-        "startVilnaLine": 47
+        "startVilnaLine": 46
        }
       ],
       "verdict": "SUPPORTED"
@@ -738136,12 +738343,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאי אשמעינן הך קמייתא | אבל דינין אימא איש דבר משא ומתן | ואי אשמועינן הא",
+      "note": "Verified Hebrew: דאי אשמעינן הך קמייתא משום כפרה חס רחמנא עלה | אבל דינין אימא איש דבר משא ומתן אין אשה לא | ואי אשמועינן הא משום דחיותה היא",
       "path": "learning.coreMove",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 44,
+        "endVilnaLine": 45,
         "startVilnaLine": 44
        },
        {
@@ -738160,13 +738367,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: השוה הכתוב אשה לאיש | וצריכא",
+      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל עונשים שבתורה | השוה הכתוב אשה לאיש לכל דינים שבתורה | השוה הכתוב אשה לאיש לכל מיתות שבתורה | וצריכא",
       "path": "learning.coreTension",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 39,
         "startVilnaLine": 38
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 41,
+        "startVilnaLine": 40
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 43,
+        "startVilnaLine": 42
        },
        {
         "daf": "35a",
@@ -738179,7 +738396,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לכל עונשים שבתורה | לכל דינים שבתורה | לכל מיתות שבתורה",
+      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל עונשים שבתורה | השוה הכתוב אשה לאיש לכל דינים שבתורה | השוה הכתוב אשה לאיש לכל מיתות שבתורה",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
@@ -738190,12 +738407,12 @@
        {
         "daf": "35a",
         "endVilnaLine": 41,
-        "startVilnaLine": 41
+        "startVilnaLine": 40
        },
        {
         "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 43
+        "startVilnaLine": 42
        }
       ],
       "verdict": "SUPPORTED"
@@ -738203,7 +738420,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לאו לפרושי מתני' מייתי לה | אלא איידי דאייתינא עונשין מייתי נמי אגב מהיכא איתרבו לדיני ממון ומיתה",
+      "note": "Verified Hebrew: לאו לפרושי מתני' מייתי לה | דאייתינא עונשין מייתי נמי אגב מהיכא איתרבו לדיני ממון ומיתה",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
@@ -738222,7 +738439,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לכל עונשים | לכל דינים | לכל מיתות",
+      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל עונשים שבתורה | השוה הכתוב אשה לאיש לכל דינים שבתורה | השוה הכתוב אשה לאיש לכל מיתות שבתורה",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
@@ -738233,12 +738450,12 @@
        {
         "daf": "35a",
         "endVilnaLine": 41,
-        "startVilnaLine": 41
+        "startVilnaLine": 40
        },
        {
         "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 43
+        "startVilnaLine": 42
        }
       ],
       "verdict": "SUPPORTED"
@@ -738246,13 +738463,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לכל דינים שבתורה | אבל כופר אימא",
+      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל עונשים שבתורה | השוה הכתוב אשה לאיש לכל דינים שבתורה | השוה הכתוב אשה לאיש לכל מיתות שבתורה | אבל כופר אימא",
       "path": "learning.resolution",
       "supportingLines": [
        {
         "daf": "35a",
+        "endVilnaLine": 39,
+        "startVilnaLine": 38
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 41,
+        "startVilnaLine": 40
+       },
+       {
+        "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 41
+        "startVilnaLine": 42
        },
        {
         "daf": "35a",
@@ -738265,7 +738492,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לאיש לכל עונשים | לאיש לכל דינים | אשה לאיש לכל מיתות",
+      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל עונשים שבתורה | השוה הכתוב אשה לאיש לכל דינים שבתורה | השוה הכתוב אשה לאיש לכל מיתות שבתורה",
       "path": "learning.takeaway.text",
       "supportingLines": [
        {
@@ -738276,12 +738503,12 @@
        {
         "daf": "35a",
         "endVilnaLine": 41,
-        "startVilnaLine": 41
+        "startVilnaLine": 40
        },
        {
         "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 43
+        "startVilnaLine": 42
        }
       ],
       "verdict": "SUPPORTED"
@@ -738289,7 +738516,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The takeaway states what the three verses cover, a conceptual point rather than a ruling.",
+      "note": "Lines 38 to 43 state the idea that a woman is equal to a man in three areas, which is conceptual.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -738297,7 +738524,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לכל מיתות שבתורה וצריכא | אבל דינין אימא איש דבר משא ומתן",
+      "note": "Verified Hebrew: וצריכא | אבל דינין אימא איש דבר משא ומתן אין אשה לא",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
@@ -738316,13 +738543,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וצריכא",
+      "note": "Verified Hebrew: וצריכא | דאי אשמעינן הך קמייתא משום כפרה חס רחמנא עלה",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 43,
         "startVilnaLine": 43
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 45,
+        "startVilnaLine": 44
        }
       ],
       "verdict": "SUPPORTED"
@@ -738330,18 +738562,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והמית איש או אשה | לכל מיתות שבתורה",
+      "note": "Verified Hebrew: דבי חזקיה תנא אמר קרא והמית איש או אשה | השוה הכתוב אשה לאיש לכל מיתות שבתורה",
       "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 42,
-        "startVilnaLine": 42
+        "startVilnaLine": 41
        },
        {
         "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 43
+        "startVilnaLine": 42
        }
       ],
       "verdict": "SUPPORTED"
@@ -738349,7 +738581,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבי חזקיה תנא אמר קרא",
+      "note": "Verified Hebrew: דבי חזקיה תנא אמר קרא והמית איש או אשה",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
@@ -738409,7 +738641,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לכל מיתות",
+      "note": "Verified Hebrew: לאיש לכל מיתות",
       "path": "quizSeeds[0].sourceRefs[1].note",
       "supportingLines": [
        {
@@ -738439,7 +738671,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: משום כפרה חס רחמנא עלה | אבל דינין אימא איש דבר משא ומתן",
+      "note": "Verified Hebrew: דאי אשמעינן הך קמייתא משום כפרה חס רחמנא עלה | אבל דינין אימא איש דבר משא ומתן אין אשה לא",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
        {
@@ -738458,13 +738690,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דאי אשמעינן הך קמייתא",
+      "note": "Verified Hebrew: דאי אשמעינן הך קמייתא משום כפרה חס רחמנא עלה | אבל דינין אימא איש דבר משא ומתן אין אשה לא",
       "path": "quizSeeds[1].question",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 44,
+        "endVilnaLine": 45,
         "startVilnaLine": 44
+       },
+       {
+        "daf": "35a",
+        "endVilnaLine": 46,
+        "startVilnaLine": 45
        }
       ],
       "verdict": "SUPPORTED"
@@ -738518,13 +738755,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דבר משא ומתן",
+      "note": "Verified Hebrew: משא ומתן",
       "path": "quizSeeds[1].sourceRefs[1].note",
       "supportingLines": [
        {
         "daf": "35a",
         "endVilnaLine": 46,
-        "startVilnaLine": 45
+        "startVilnaLine": 46
        }
       ],
       "verdict": "SUPPORTED"
@@ -738628,7 +738865,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: השוה הכתוב אשה לאיש | לכל דינים שבתורה",
+      "note": "Verified Hebrew: השוה הכתוב אשה לאיש לכל עונשים שבתורה | השוה הכתוב אשה לאיש לכל דינים שבתורה | השוה הכתוב אשה לאיש לכל מיתות שבתורה",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
@@ -738638,8 +738875,13 @@
        },
        {
         "daf": "35a",
+        "endVilnaLine": 41,
+        "startVilnaLine": 40
+       },
+       {
+        "daf": "35a",
         "endVilnaLine": 43,
-        "startVilnaLine": 41
+        "startVilnaLine": 42
        }
       ],
       "verdict": "SUPPORTED"
@@ -738647,7 +738889,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "A man and a woman set beside each other under three headings is a comparison.",
+      "note": "Lines 38 to 43 set man and woman side by side in three areas, which is a comparison.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -738655,23 +738897,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: משום כפרה | משא ומתן | דמישתעי בקרבן",
+      "note": "Verified Hebrew: דאי אשמעינן הך קמייתא משום כפרה חס רחמנא עלה | אבל דינין אימא איש דבר משא ומתן אין אשה לא",
       "path": "visualizableElements[1].item",
       "supportingLines": [
        {
         "daf": "35a",
-        "endVilnaLine": 44,
+        "endVilnaLine": 45,
         "startVilnaLine": 44
        },
        {
         "daf": "35a",
         "endVilnaLine": 46,
         "startVilnaLine": 45
-       },
-       {
-        "daf": "35a",
-        "endVilnaLine": 43,
-        "startVilnaLine": 39
        }
       ],
       "verdict": "SUPPORTED"
@@ -738679,123 +738916,124 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "An atonement offering set against a business dealing contrasts the two reasons on lines 44-46.",
+      "note": "Lines 44 to 46 set atonement against business dealings, which is a contrast.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-35a-l1",
+    "reviewId": "mc1-35a-l4",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Compared all s03 fields with lines 34-48."
+       "note": "Compared each step and summary with lines of this topic."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked the three schools and Rav Yehuda on lines 35-41."
+       "note": "Checked speakers against the amar formulas on these lines."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared step speakers, whats and quiz attributions."
+       "note": "Compared speakers across steps, summary and quiz."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Checked resolution, takeaway and anchor against lines 38-47."
+       "note": "Read takeaway, memory anchor and aha moment against the steps."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "Resolution and whats say the ransom sentence is cut off, matching line 47."
+       "note": "Checked that nothing closes what the last lines leave open."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "No field states how the sentence on line 47 continues."
+       "note": "Looked for any answer about ransom that belongs to 35b."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Checked Rashi sentences against Rashi 52-63; one S3 logged on the learning blocker."
+       "note": "Checked each claim against these lines and their Rashi."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Read both quiz pairs against lines 41-46."
+       "note": "Read each quiz question and answer against the lines."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "finalRuling is empty."
+       "note": "The final ruling is empty."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Read whats against lines 34-47."
+       "note": "Read the whats summary against the lines."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Read every learning field against lines 34-47."
+       "note": "Read every learning field and the prerequisite item."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Read the misconception against lines 43-46."
+       "note": "Read misconception and correction pairs against the lines."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "The topic lists no related sugyot."
+       "note": "Read the related topic reason, where there is one."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Both items match lines 38-46."
+       "note": "Read the visual element text against the lines."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Checked each step and quiz ref line, 34-47."
+       "note": "Checked each source note against its cited Vilna line."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All refs sit within lines 34-48; none cites the catchword."
+       "note": "Checked that cited lines fall inside the topic range."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-35a-c1",
-     "summary": "First source-first pass under the measured process. Blind reviewer mc1-35a-c1 (opus) read the Hebrew first from a seeded packet of this exact page, which is new in this pull request, and reported no S1 or S2 against the page as it stands. Earlier versions, their reviews, rulings and hand-backs are in the assurance record evidence."
+     "reviewId": "mc1-35a-c5",
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-35a-c5 (opus) and mc1-35a-c6 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
-    "reviewId": "mc1-35a-c1",
+    "reviewId": "mc1-35a-c5",
     "reviewedSemanticFingerprint": "c2b4c2e05071c93a58c08907b9f212bd3b592e35b26c67274b9ee51d6a9ba80b",
     "reviewedSourceFingerprint": "16d5a434c699341571951378c49c2260383a04b9657e923052c7154ec46d0c6e",
-    "reviewerContextId": "a7c869c82073cc90c",
+    "reviewerContextId": "a221b4b68473dadb3",
     "sourceFirst": true,
-    "verdict": "VERIFIED"
+    "verdict": "REPAIR_REQUIRED"
    },
+   "repairRef": "286f7fbb6fbde9bf05ff57555a4853d3decd9e08",
    "secondPass": {
     "evidence": {
-     "reviewId": "mc1-35a-c2",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-35a-c2 (sonnet) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-35a-c1 (opus) did the same. Planted-error scores and the independent rulings are in the assurance record."
+     "reviewId": "mc1-35a-c7",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-35a-c7 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-35a-c8 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
     },
-    "reviewId": "mc1-35a-c2",
-    "reviewedSemanticFingerprint": "c2b4c2e05071c93a58c08907b9f212bd3b592e35b26c67274b9ee51d6a9ba80b",
+    "reviewId": "mc1-35a-c7",
+    "reviewedSemanticFingerprint": "17aad31414906f054a3c7f98ee8fc93b7533fd75163e92164c4d3cff2b2f725e",
     "reviewedSourceFingerprint": "16d5a434c699341571951378c49c2260383a04b9657e923052c7154ec46d0c6e",
-    "reviewerContextId": "a4d9b54f90f620819",
+    "reviewerContextId": "acf17959dee10bcbc",
     "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "c2b4c2e05071c93a58c08907b9f212bd3b592e35b26c67274b9ee51d6a9ba80b",
+   "semanticFingerprint": "17aad31414906f054a3c7f98ee8fc93b7533fd75163e92164c4d3cff2b2f725e",
    "sourceFingerprint": "16d5a434c699341571951378c49c2260383a04b9657e923052c7154ec46d0c6e",
    "state": "CERTIFIED",
    "sugyaId": "kiddushin-035a-s03"
