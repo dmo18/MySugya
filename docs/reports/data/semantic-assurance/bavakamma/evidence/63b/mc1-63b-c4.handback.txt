@@ -1,0 +1,26 @@
+Blind review mc1-63b-c4 of Bava Kamma 63b is finished. The findings are in /tmp/rv/63b-c4/findings.json, and reviewer_selfcheck.py reports OK.
+
+Coverage: the whole packet, source first. That was all 37 Vilna lines, every Gemara segment with its shown English, all 61 Rashi lines with their links, and the summary, glossary and five topics (authored fields, source links, line ranges). I used only my folder, apart from writing this hand-back. I used no network and no subagents.
+
+Counts: S1 9, S2 3, S3 1.
+
+Main S1 findings:
+- rashi[11].en says the fifth "does come" without a guilt offering; the Hebrew says it does not.
+- rashi[19].en and rashi[48].en carry each other's English.
+- rashi[41].en says "obligated" where the Hebrew says exempt.
+- sugyot[3].argumentFlow[1].text says "liable from kefel even if he swore"; Rashi says exempt.
+- "Rabbi Yochanan bar Abba in the name of Rabbi Chiyya" reverses the names, in four fields of topic s04.
+- sugyot[3].argumentFlow[7].speaker says "divides the Mishnahs" instead of the verses.
+- sugyot[1].argumentFlow[1].speaker says Gemara; the statement is the first baraita.
+- sugyot[0].learning.coreMove says three cases and three conditions; there are two of each.
+
+S2 findings:
+- sugyot[1].finalRuling, "The halacha is in accordance with Rava", is not on the page.
+- sugyot[0].learning.takeaway.text includes Rava's reading, which lies outside that topic's lines.
+- sugyot[0].learning.learningBlocker says "lost" is used in three ways but gives two (marked doubtful).
+
+S3 finding (marked doubtful): the shown Sefaria English on l02 adds that the bailee admitted he "stole" the deposit, in the case where witnesses say he consumed it.
+
+Not checked: the Hebrew letters against a printed Vilna page. Verse numbers were checked from memory, not against a Bible text.
+
+Review id: mc1-63b-c4. Findings: S1 9, S2 3, S3 1.

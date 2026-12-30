@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-63b-c4",
+ "reviewerId": "mc1-63b-c4",
+ "daf": "63b",
+ "pageReading": "Lines 1-2: end of a statement begun on 63a (kefel for a claim of theft about a lost item, Exod 22:8). Lines 2-8: mishna quoted from elsewhere: claim of loss, oath, witnesses he ate it: principal; admission: principal, fifth, asham; claim of theft, oath, witnesses he stole it: kefel; admission: principal, fifth, asham. Lines 8-11: Gemara infers kefel only for the claim of theft and only with an oath. Lines 11-19: two baraitot on 'if the thief is found' (claimant or thief himself); all agree 'if not found' is the claimant; Rava explains. Lines 19-21: baraita: the householder approaches for an oath, by laying a hand below and above. Lines 22-31: how each view uses the two verses and gannav/hagannav (exclude claim of loss; Rabbi Chiyya bar Abba in Rabbi Yochanan's name on fourfold or fivefold); hekesh. Lines 31-37: source for the thief himself for the second view; kal vachomer blocked by dayyo; school of Chizkiyah teaching, cut off; line 37 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the fifth, too, does come without",
+   "problem": "Rashi says the fifth is not paid without a guilt offering; the English says it does come without one.",
+   "fix": "their sin\" etc. And the fifth, too, is not [paid] without",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "וחומש נמי אינו בלא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate its line",
+   "quote": "and the householder shall approach the judges, whether he did not lay his hand",
+   "problem": "The English of this line is unrelated to the Hebrew (it carries the content of entry 48: the householder approaching and excluding the claim of loss).",
+   "fix": "only about the thief himself\" - where the householder claimed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אלא בגנב עצמו"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate its line",
+   "quote": "only about the thief himself\" - where the householder claimed",
+   "problem": "The English of this line is unrelated to the Hebrew (it carries the content of entry 19). The Hebrew is about the householder approaching and excluding the claim of loss.",
+   "fix": "\"and the householder shall approach the judges, whether he did not lay his hand\". \"To exclude the claim of loss\" - if he claimed that it was lost from him, and witnesses testify that he stole it, he is exempt from kefel even",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "למעוטי טענת אבד"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "that it was stolen and is obligated",
+   "problem": "Rashi says he swears and is exempt; the English says he is obligated.",
+   "fix": "that it was stolen and is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "שנגנבה ויפטר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "he is liable from kefel even if he swore",
+   "problem": "Rashi says that one who claimed loss is exempt from kefel even if he swore; the write-up says liable.",
+   "fix": "he is exempt from kefel even if he swore",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "פטור מכפל אפילו נשבע"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan bar Abba",
+   "problem": "The names are reversed: the Hebrew has Rabbi Chiyya bar Abba in the name of Rabbi Yochanan.",
+   "fix": "Rabbi Chiyya bar Abba in the name of Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "לכדרבי חייא בר אבא אמר רבי יוחנן"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong term",
+   "quote": "the view that divides the Mishnahs",
+   "problem": "The view divides the two verses between the thief and the claimant; no Mishnahs are divided.",
+   "fix": "Gemara, for the view that divides the verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "חד בגנב וחד בטוען טענת גנב"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker or layer",
+   "quote": "Gemara",
+   "problem": "The statement that the verse speaks of one who claims that a thief took it is the first baraita (tanu rabbanan), not the Gemara.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דתנו רבנן אם"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha is in accordance with Rava.",
+   "problem": "Rava only explains the wording of the verse; no ruling for him is stated anywhere on the amud.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר רבא אם לא ימצא כמה שאמר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "Rava reads \"if the thief is not found\" as \"if it is not found as he said\"",
+   "problem": "Rava's reading stands on lines 18 to 19, in the next topic; this topic ends on line 11.",
+   "fix": "Delete the sentence about Rava from this takeaway.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "אמר רבא אם לא ימצא כמה שאמר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three cases of the mishna and draws out three conditions for kefel",
+   "problem": "The mishna as quoted has two claims (lost, stolen) and the Gemara draws two conditions (a claim of theft and an oath); the sentence itself lists only two.",
+   "fix": "The Gemara compares the two cases of the mishna and draws out two conditions for kefel: a claim that a thief took the item, and an oath.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "בטוען טענת גנב דמשלם תשלומי כפל"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number, lowered in doubt",
+   "quote": "The word \"lost\" is used in three ways here",
+   "problem": "Only two uses are given or present: the lost item of the opening line and the claim that the deposit was lost.",
+   "fix": "The word \"lost\" is used in two ways here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "אבל בטוען טענת אבד לא משלם"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-063b-l02].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss at odds with the case",
+   "quote": "that he stole the deposit before any witnesses testified",
+   "problem": "In the claim of loss case the witnesses say he consumed the deposit; the Hebrew only says he admitted on his own, and the added gloss says he admitted that he stole it.",
+   "fix": "that he had consumed the deposit",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-063b-l02",
+    "quote": "הוֹדָה עַל פִּי עַצְמוֹ"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 666,
+  "rashiLinesChecked": 61,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Verse numbers were checked from memory, not against a Bible text"
+ ]
+}
