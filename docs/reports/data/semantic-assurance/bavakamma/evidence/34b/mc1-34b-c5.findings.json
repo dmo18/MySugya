@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-34b-c5",
+ "reviewerId": "mc1-34b-c5",
+ "daf": "34b",
+ "pageReading": "Lines 1-4: Abaye's objection from 34a ends: for Rabbi Yehuda a tam would be stricter than a mu'ad. Perhaps he agrees, as in the mishnah where a tam is liable and a mu'ad exempt? That is about guarding, where there are verses, not payment. Lines 5-11: baraita: an ox worth a maneh gores one worth five sela, carcass worth a sela; an equal split is rejected because a mu'ad, singled out to be stricter, pays only the damage, and a tam all the more so. Lines 11-13: Rabbi Yochanan: they differ over the carcass's gain, all to the injured party (Rabbi Meir, per Rashi) or half (Rabbi Yehuda). Lines 13-20: hence Rabbi Yehuda's difficulty: a five sela ox gores a maneh ox, carcass worth fifty zuz; equal split rejected, since a damager does not profit, and 'he shall surely pay'. Lines 20-26: the verse is needed even where the injured party has no loss. Lines 26-34: Rav Acha bar Tachlifa to Rava: for Rabbi Yehuda a tam pays more than half the damage. Answer: Rabbi Yehuda also divides the loss caused by death from the live ox; source: 'too' teaches two things. Lines 34-44: Mishnah: shaming and slave's eye and tooth, exempt for ox, liable for self; father and mother and stack on Shabbat, liable for ox, exempt for self, because he is liable with his life. Lines 44-48: Rabbi Abbahu's teaching that destructive acts are exempt except wounding and kindling; Rabbi Yochanan rejects it, or limits it to need for his dog or for the ash. Lines 48-52: objection from our Mishnah, he is similar to his ox, which does not need it; cut off at 'so too'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[1].label",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda, to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "א\"ל רב אחא בר תחליפא לרבא"
+   },
+   "problem": "The two names are exchanged through the whole topic. Rav Acha bar Tachlifa asks Rava, and the view he questions is Rabbi Yehuda's (מצינו לרבי יהודה; אית ליה לר\"י). The topic makes Rabbi Yehuda the questioner and gives his view to Rav Acha. The summary and the step's own source note have it right.",
+   "fix": "Exchange the names in every listed field: Rav Acha bar Tachlifa asks Rava, 'we find that for Rabbi Yehuda a tam pays more than half the damage'; Rabbi Yehuda also holds that the loss caused by death is divided from the live ox."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3",
+   "quote": "The halacha follows Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "No ruling is stated anywhere in this topic, and nothing says the halacha follows Rava. The lines end with a derivation, that two things are learned from the verse.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וכי תימא הכי נמי כדתנן"
+   },
+   "problem": "This possible defense is raised and rejected inside Abaye's continued objection. No new speaker formula appears, and Rabbi Yochanan first speaks at lines 11 to 12. The next step is labelled Abaye (continued).",
+   "fix": "Abaye (continued)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Perhaps Rabbi Yehuda disagrees to this",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דס\"ל תם חמור"
+   },
+   "problem": "The suggestion is that Rabbi Yehuda agrees that a tam is stricter (הכי נמי, 'indeed so'; Rashi: he holds that a tam is stricter). The label says the opposite.",
+   "fix": "Perhaps Rabbi Yehuda agrees to this"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah \"he shall surely pay\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואומר שלם ישלם בעלים משלמין"
+   },
+   "problem": "\"He shall surely pay\" is a verse of the Torah (Exodus 21:36), not a Mishnah. The topic's own steps call it a verse.",
+   "fix": "Why did the baraita need the verse \"he shall surely pay\" ..."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In the next three cases it is reversed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "שורו שחבל באביו ובאמו חייב"
+   },
+   "problem": "Only two cases are reversed: wounding his father and mother, and the stack of grain on Shabbat. The next sentence itself lists two.",
+   "fix": "In the next two cases it is reversed."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In three of the Mishnah's four cases he is liable for the ox and exempt for himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "שורו שבייש פטור והוא שבייש חייב"
+   },
+   "problem": "Of the four cases, two (shaming, the slave's eye and tooth) are exempt for the ox and liable for himself, and two are the reverse. The topic's resolution also says two and two.",
+   "fix": "In two of the Mishnah's four cases he is liable for the ox and exempt for himself, and in the other two it is the reverse."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, screen contradicts itself",
+   "quote": "Four cases in three columns, his ox and himself",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "פטור על מעשה שורו וחייב על מעשה עצמו"
+   },
+   "problem": "The Mishnah compares two doers, his ox and himself, and the item names only those two, so there are two columns.",
+   "fix": "Four cases in two columns, his ox and himself, marked liable or exempt"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Here the extra word \"too\" in \"and the dead one too they shall divide\" allows two teachings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "מאי וגם ש\"מ תרתי"
+   },
+   "problem": "This sentence belongs to the previous topic (lines 33 to 34), about dividing the dead ox. It has nothing to do with wounding or kindling on Shabbat.",
+   "fix": "Delete the sentence. Keep: \"The amud ends in the middle of the discussion.\""
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "set fire to a stack of grain on Shabbat, he is liable\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "וכי היכן מצינו מזיק נשכר"
+   },
+   "problem": "The English is that of Rashi line 62. This line quotes 'you say: and where do we find one who damaged and gains'.",
+   "fix": "\"You say: and where do we find one who damaged and gains\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "You say: and where do we find one who damaged and gains",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שהדליק את הגדיש בשבת חייב"
+   },
+   "problem": "The English is that of Rashi line 22. This line continues 'if his ox' with 'set fire to a stack of grain on Shabbat, he is liable'.",
+   "fix": "set fire to a stack of grain on Shabbat, he is liable\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "it follows that one who makes any other wound is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "מכלל דשאר חובל חייב"
+   },
+   "problem": "The Hebrew says liable. Since a verse was needed to permit circumcision, any other wounding is liable; this is the reason for the exception. The write-up step says it correctly.",
+   "fix": "it follows that one who makes any other wound is liable"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "the blood gathered even though it did come out",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "נצרר הדם אע\"פ שלא יצא"
+   },
+   "problem": "The Hebrew says the blood gathered even though it did not come out. The negative is missing.",
+   "fix": "the blood gathered even though it did not come out"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "P16, P9",
+   "quote": "For Rabbi Yehuda, half of a drop in the carcass's value would fall on the owner of a tam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תם חמור ממועד"
+   },
+   "problem": "That Rabbi Yehuda puts half of a drop in value on the damager is Rava's explanation on 34a; here it stands in a step without saying so. The background item does give it as coming from 34a, so the learner is not misled about the content.",
+   "fix": "Mark it as Rava's explanation given in the background item, or keep it only there.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].display.whats",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S3",
+   "rule": "P1, P5, P13",
+   "quote": "That would go against Rabbi Yochanan, who says that one who kindles only to destroy is exempt.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "מה שורו דלא קבעי ליה אף"
+   },
+   "problem": "The amud stops at 'just as his ox does not need it, so too'. That the person too does not need it, is still liable with his life, and that this goes against Rabbi Yochanan is the continuation and point of the objection, completed only on 35a. It follows from the comparison and is worded as an inference, but it stands in a step whose speaker is the Gemara.",
+   "fix": "Stop at \"just as his ox does not need it\", or mark the rest plainly as our own inference and not the Gemara's words on this amud.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 557,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Passages Rashi and the shown English cite from elsewhere (10b, 26a, 45b, tractate Shabbat) were not opened.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

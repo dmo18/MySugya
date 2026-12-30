@@ -1,0 +1,419 @@
+{
+ "reviewId": "mc1-7a-c6",
+ "reviewerId": "mc1-7a-c6",
+ "daf": "7a",
+ "pageReading": "Lines 1-10: the objection begun on 6b ends (a creditor collects from middle land); even if Rabbi Akiva holds a creditor collects from the best, the Temple is weaker in damages; rather our ox gored a Temple ox, and Rabbi Akiva holds with Rabbi Shimon ben Menasya (baraita: Temple ox goring is exempt, ox goring Temple ox pays full, tam or muad). Lines 11-20: perhaps Rabbi Yishmael and Rabbi Akiva both appraise by the injured and dispute only like Rabbi Shimon ben Menasya and the Rabbis; rejected from 'the verse comes only', 'all the more so for the Temple', and the baraita Rav Ashi cites. Lines 21-27: Abaye asks Rava how 'the best of his field' fits a baraita allowing even bran; answer: willingly versus by force; Ulla son of Rav Ilai supports from 'he shall pay'; Abaye rejects (it is not 'shall be paid'). Lines 27-35: Abaye: rather as the Master said on the baraita of the landowner who cannot sell and is fed from the poor man's tithe up to half; Master: if all land fell, give him more; rather all land rose and his fell because he seeks money; cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava asks Abaye about a contradiction",
+   "problem": "Reversed: Abaye raises the contradiction to Rava.",
+   "fix": "Abaye asks Rava about a contradiction",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "רמי ליה אביי לרבא"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, to Abaye",
+   "problem": "The question and the baraita brought against the verse are Abaye's, put to Rava.",
+   "fix": "Abaye, to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "רמי ליה אביי לרבא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava objects: does it say",
+   "problem": "Abaye, not Rava, rejects the proof.",
+   "fix": "Abaye objects: does it say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "א\"ל אביי מי כתיב ישולם"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "The rejection is Abaye's.",
+   "fix": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "א\"ל אביי מי כתיב ישולם"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava tests it against the exact form of the word",
+   "problem": "Abaye tests the answer's proof, not Rava.",
+   "fix": "Abaye tests it against the exact form of the word",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "א\"ל אביי מי כתיב ישולם"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "is challenged by Rava from the wording of the verse",
+   "problem": "The challenge is Abaye's.",
+   "fix": "is challenged by Abaye from the wording of the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "א\"ל אביי מי כתיב ישולם"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava objects that \"he shall pay\" means willingly",
+   "problem": "Abaye objects.",
+   "fix": "Abaye objects that \"he shall pay\" means willingly",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "א\"ל אביי מי כתיב ישולם"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "It is Rava who says that it means willingly",
+   "problem": "Abaye says it.",
+   "fix": "It is Abaye who says that it means willingly",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "א\"ל אביי מי כתיב ישולם"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "How does Rava reject the proof",
+   "problem": "Abaye rejects Ulla's proof.",
+   "fix": "How does Abaye reject the proof",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "א\"ל אביי מי כתיב ישולם"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three Sages who seem to argue about land",
+   "problem": "The dispute about land is between two Sages, Rabbi Yishmael and Rabbi Akiva.",
+   "fix": "two Sages who seem to argue about land",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ר' ישמעאל ור\"ע ממאי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "would obligated damage to the Temple",
+   "problem": "Rashi says Rabbi Yishmael would exempt damage to the Temple; the text says the opposite (and is ungrammatical).",
+   "fix": "would exempt damage to the Temple",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "אבל בנזקי הקדש פטר ליה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's line range",
+   "quote": "A landowner who cannot find a buyer is fed from the tithe for the poor up to half. Rashi explains that this brings him to two hundred zuz",
+   "problem": "The landowner case (lines 28-35) belongs to the fourth topic and has nothing to do with this topic (lines 11-20).",
+   "fix": "Delete the sentences about the landowner; keep the first Rashi sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מאכילין אותו מעשר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha follows Rabbi Akiva.",
+   "problem": "The page records the two opinions and states no ruling.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ישמעאל ר\"ע אומר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah allows him up to half.",
+   "problem": "The up-to-half rule is a baraita (דתניא), not a Mishnah.",
+   "fix": "The baraita allows him up to half.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "כדמר דתניא הרי"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Master",
+   "problem": "This step quotes the baraita itself; the Master (Rabbah) only discusses it from the next step on.",
+   "fix": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "כדמר דתניא הרי"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and his lands he will sell for a hundred zuz",
+   "problem": "The English belongs to another line (entry 55); this line says 'at the beginning of the chapter An ox that gored four'.",
+   "fix": "at the beginning of the chapter \"An ox that gored [four",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "בריש פירקין דשור שנגח"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "at the beginning of the chapter \"An ox that gored [four",
+   "problem": "The English belongs to entry 6; this line says he sells his land for 100 zuz since land never falls by more than half.",
+   "fix": "and his lands he will sell for a hundred zuz, for land never falls in price by more than half, and so he has",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "וקרקעותיו ימכור במאה זוז"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "for Rabbi Akiva disagrees with Rabbi",
+   "problem": "מודה means agrees.",
+   "fix": "for Rabbi Akiva agrees with Rabbi",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "דמודה ר\"ע לר'"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "for he is a poor person, and so he robs the poor",
+   "problem": "The negation is lost: he is not a poor person.",
+   "fix": "for he is not a poor person, and so he robs the poor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "דלאו עני הוא"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "to cry out about him",
+   "problem": "Means to cry out against him.",
+   "fix": "to cry out against him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "לצעוק עליו"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis",
+   "quote": "His land lost value because he goes in and out for money.",
+   "problem": "Stated as fact, with no 'if' and no mention that it is one proposed case in the Master's question; 'his' is not identified.",
+   "fix": "In the Master's second case, everyone's land rose, but the needy owner's fell because he goes in and out for money.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ונפיק אזוזי זל ארעיה"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 411,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verse references in the Sefaria English were checked from memory, no text opened",
+  "Claims about the next amud beyond the context lines"
+ ]
+}

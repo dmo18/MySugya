@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-34b-c8",
+ "reviewerId": "mc1-34b-c8",
+ "daf": "34b",
+ "pageReading": "Lines 1-4 (continuing Abaye from 34a): a tam would be stricter than a mu'ad; the suggestion that Rabbi Yehuda holds so (tam liable, mu'ad exempt) is rejected, since that was about guarding, not payment. Lines 5-11: baraita, Rabbi Yehuda: ox worth 100 goring one worth 5 sela, is the split half and half? The mu'ad was singled out to be stricter, so a tam all the more so pays no more than the damage. Lines 11-13: Rabbi Yochanan: they differ over the carcass's gain (injured party, or half). Lines 13-20: what troubled Rabbi Yehuda; ox worth 5 sela goring one worth 100 zuz; where do we find a damager who gains, and shalem yeshalem. Lines 20-26: the verse is needed where the injured party has no loss. Lines 26-34: Rav Acha bar Tachlifa to Rava: a tam would pay more than half; answer: Rabbi Yehuda also divides the death loss from the live ox, learned with the split from 'and also'. Lines 34-44: Mishnah, two cases exempt for the ox and liable for himself (shaming, slave), two the reverse (parents, stack on Shabbat) because of capital liability. Lines 44-52: Rabbi Abbahu before Rabbi Yochanan: destructive acts exempt except wounding and kindling; Rabbi Yochanan: not a mishnah, or needs for dog or ash; comparison from the Mishnah, cut off at 'af'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava asks Rav Acha bar Tachlifa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "בר תחליפא לרבא"
+   },
+   "problem": "Line 26 to 27 has Rav Acha bar Tachlifa saying this to Rava (א\"ל רב אחא בר תחליפא לרבא); the write-up reverses the two.",
+   "fix": "Rav Acha bar Tachlifa asks Rava"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, to Rav Acha bar Tachlifa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "בר תחליפא לרבא"
+   },
+   "problem": "Line 26 to 27 has Rav Acha bar Tachlifa saying this to Rava (א\"ל רב אחא בר תחליפא לרבא); the write-up reverses the two.",
+   "fix": "Rav Acha bar Tachlifa, to Rava"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "What does Rava find difficult",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "בר תחליפא לרבא"
+   },
+   "problem": "The difficulty is raised by Rav Acha bar Tachlifa to Rava, not by Rava.",
+   "fix": "What does Rav Acha bar Tachlifa find difficult in Rabbi Yehuda's view?"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Answer to Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "בר תחליפא לרבא"
+   },
+   "problem": "The question was put to Rava, so the answer is not an answer to Rava; it is the reply to Rav Acha bar Tachlifa.",
+   "fix": "Rava, answering Rav Acha bar Tachlifa (or: Answer to Rav Acha)"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling the page does not state",
+   "quote": "The halacha is in accordance with Rav Acha bar Tachlifa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "אית ליה לר\"י פחת"
+   },
+   "problem": "The page states no ruling. Rav Acha only raises an objection, and it is answered (אית ליה לר\"י).",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "In the Mishnah's four cases, the result depends on whether the person or his ox did the act",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "חייב על מעשה שורו"
+   },
+   "problem": "The first topic (lines 1 to 26) ends with a sentence about the Mishnah, which begins on line 34 and has nothing to do with this discussion.",
+   "fix": "Delete the sentence from this field."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In the next three cases it is reversed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     42
+    ],
+    "quote": "שורו שחבל באביו ובאמו"
+   },
+   "problem": "After shaming and the slave's eye and tooth, only two cases are reversed: parents (lines 40 to 41) and the stack on Shabbat (lines 41 to 43).",
+   "fix": "In the next two cases it is reversed"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In three of the Mishnah's four cases he is liable for the ox and exempt for himself.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     39
+    ],
+    "quote": "והוא שבייש חייב"
+   },
+   "problem": "The Mishnah has two cases each way: for shaming and the slave he is exempt for the ox and liable for himself.",
+   "fix": "In two of the Mishnah's four cases he is liable for the ox and exempt for himself."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "א\"ל פוק תני לברא"
+   },
+   "problem": "The speaker who says go and teach it outside is Rabbi Yochanan (א\"ל to Rabbi Abbahu), not the anonymous Gemara.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: these two are also exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "דאינהו נמי פטירי"
+   },
+   "problem": "The statement that these two are also exempt is Rashi's explanation of Rabbi Yochanan; the Gemara does not say it.",
+   "fix": "Rashi explains: these two are also exempt."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says the opposite",
+   "quote": "that the injured party does take half the live one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "דלא שקיל ניזק"
+   },
+   "problem": "The Hebrew says the injured party does NOT take half the live ox.",
+   "fix": "that the injured party does not take half the live one, by an all-the-more-so argument,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says the opposite",
+   "quote": "it follows that one who is destructive in kindling is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "דמקלקל בהבערה חייב"
+   },
+   "problem": "The Hebrew says one who is destructive in kindling is liable, not exempt.",
+   "fix": "it follows that one who is destructive in kindling is liable"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "for they too are exempt. \"Where he needs it for his dog\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "חוץ מחובל ומבעיר"
+   },
+   "problem": "Entry 65 reads חוץ מחובל ומבעיר. כדמפרש, but its English is the text of entry 68 (the two are swapped).",
+   "fix": "\"Except for one who wounds and one who kindles\" - as is explained"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[68].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "\"Except for one who wounds and one who kindles\" - as is explained",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     68
+    ],
+    "quote": "דאינהו נמי פטירי"
+   },
+   "problem": "Entry 68 (they too are exempt; needs it for his dog; the blood that gathered) shows the English of entry 65 (swapped).",
+   "fix": "for they too are exempt. \"Where he needs it for his dog\" - for he is ruining in order to improve. And that which (we learned) ... it is on account of dyeing that he is liable."
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-034b-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 spelling",
+   "quote": "a person <b>humilation,</b>",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-034b-l37",
+    "quote": "שורו שבייש"
+   },
+   "problem": "Spelling error in the shown English: humilation.",
+   "fix": "humiliation"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 251,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The baraita reasons Rashi cites from tractate Shabbat and the page 10b and 26a references were not looked up (not on this page)."
+ ]
+}

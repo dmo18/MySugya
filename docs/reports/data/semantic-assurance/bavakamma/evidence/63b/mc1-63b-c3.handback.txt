@@ -1,0 +1,23 @@
+Review mc1-63b-c3, Bava Kamma 63b. I read the whole packet source first: 37 Vilna lines, all segments with their shown English, all 61 Rashi lines (whole comments, then line by line, with links), the summary, the glossary, and every field, source link and line range of the five topics. The findings are in /tmp/rv/63b-c3/findings.json, and reviewer_selfcheck.py reports OK.
+
+S1 findings (9):
+- F1: topic 1 coreMove says "three cases" and "three conditions". The mishna has two cases and the Gemara draws two conditions.
+- F2: topic 1 learningBlocker says "lost" is used in three ways, but there are only two.
+- F3: topic 1 step 1 names "Mishna" as speaker. The line continues Rabbi Chiyya bar Abba in the name of Rabbi Yochanan from 63a.
+- F4: topic 2 whats says the baraita asks about "the Mishnah". It asks about the verse.
+- F7: topic 4 step 2 says "liable from kefel". Rashi says exempt.
+- F9: Rashi 11 drops the negative. The fifth does not come without a guilt offering.
+- F10 and F11: the English of Rashi 22 and Rashi 35 is swapped.
+- F12: Rashi 41 says "obligated" where the Hebrew says exempt.
+
+S2 findings (3):
+- F5: topic 2 finalRuling says the halacha follows Rava. No line on the page says so.
+- F6: topic 3 ahaMoment contains the dayyo argument, which belongs to topic 5 (lines 33 to 34).
+- F8: topic 4 step 6 credits Rashi's words "like the thief himself" to the Gemara.
+
+S3 findings (1):
+- F13, marked doubtful: in the shown English of segment l12, the added gloss "no other thief was found" fits loosely with Rava's reading.
+
+I found no problem in the Rashi links, source links or line ranges. Not checked: verses and parallel passages against any outside text, since I had no network.
+
+mc1-63b-c3: S1 = 9, S2 = 3, S3 = 1, 13 findings in total.

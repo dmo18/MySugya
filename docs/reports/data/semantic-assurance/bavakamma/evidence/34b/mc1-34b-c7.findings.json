@@ -1,0 +1,265 @@
+{
+ "reviewId": "mc1-34b-c7",
+ "reviewerId": "mc1-34b-c7",
+ "daf": "34b",
+ "pageReading": "Line 1 to 4: Abaye's objection from 34a ends: a tam would be stricter than a mu'ad. If you say Rabbi Yehuda accepts that (tam liable, mu'ad exempt), that was about guarding, where there are verses, not payment. Lines 5 to 11: a baraita of Rabbi Yehuda: an ox worth a maneh gored one worth five sela, carcass a sela; an equal split is rejected, since a mu'ad is the stricter and pays only the damage, so all the more a tam. Lines 11 to 13: Rabbi Yochanan: the dispute is the carcass's gain, all the injured party's (Rabbi Meir, per Rashi) or half. Lines 13 to 20: hence Rabbi Yehuda's difficulty in the reverse case, a cheap ox goring an expensive one; rejected, a damager does not gain, and \"he shall surely pay\": owners pay and do not take. Lines 20 to 26: the Gemara explains the verse is needed where the injured party has no loss. Lines 26 to 34: Rav Acha bar Tachlifa to Rava: then a tam pays more than half the damage; answer: Rabbi Yehuda also holds the loss of death is divided from the live ox; source is \"too\", from which two things are learned (Rashi: the loss of death, and partnership in the gain). Lines 34 to 44: Mishnah, four pairs: shaming and slave's eye and tooth, exempt for ox and liable for self; parents and stack on Shabbat, liable for ox and exempt for self because liable with his life. Lines 44 to 48: Rabbi Abbahu taught before Rabbi Yochanan that destructive acts are exempt except wounding and kindling; Rabbi Yochanan: teach it outside, not a mishnah, and if it is, he needs it for his dog or the ash. Lines 48 to 52: the Gemara cites our Mishnah, he is like his ox, which does not need it; cut off at the catchword \"so too\".",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and for a mu'ad he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "ומועד פטור"
+   },
+   "problem": "Rashi repeats Rabbi Yehuda's words that for a mu'ad he is exempt. The English says he is obligated, the opposite, which also removes the point that a tam is stricter.",
+   "fix": "and for a mu'ad he is exempt."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "for they do have",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דלית להו שום שותפות"
+   },
+   "problem": "Read with entry 11 the English says the two sides do have a partnership. Rashi says they have none, which is why Rabbi Meir gives the whole gain to the injured party.",
+   "fix": "for they do not have"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "that it comes only for the loss that its death caused,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "אחד לתם ואחד למועד לומר בעלים"
+   },
+   "problem": "The English is not a translation of this line; it belongs to entry 56. The Hebrew says that one word of payment is for a tam and one for a mu'ad, to say that owners pay and do not take.",
+   "fix": "one for a tam and one for a mu'ad, to say: owners"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "one for a tam and one for a mu'ad, to say: owners",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "דלפחת שפחתתו מיתה לחוד אתא"
+   },
+   "problem": "The English is not a translation of this line; it belongs to entry 28. The Hebrew says: if the verse came only for the loss that its death caused.",
+   "fix": "that it comes only for the loss that its death caused,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "lets the verse teach three things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "ש\"מ תרתי"
+   },
+   "problem": "The Gemara says two things are learned from the word \"too\". Seven fields of the topic say three, against the Hebrew, the step's own label (\"Two things from one verse\"), the source note and the tag.",
+   "fix": "Two in every place: \"lets the verse teach two things\", \"two things are learned\", \"two teachings\", \"learn two things\", \"teaches two things\"."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Here the extra word \"too\" in \"and the dead one too they shall divide\" allows two teachings to be learned from the one verse.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "א\"כ נכתוב קרא ואת המת מאי וגם ש\"מ תרתי"
+   },
+   "problem": "This teaching from \"too\" stands on lines 33 to 34, in the next topic. Topic 1 ends at line 26 and its verse is \"he shall surely pay\", so the closing sentence is foreign to it and says \"Here\".",
+   "fix": "Delete the sentence; end with the explanation that the verse is needed even where the injured party has no loss."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[10].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye (continued)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "מאי ואומר וכי תימא"
+   },
+   "problem": "The answer closes the Gemara's own question \"what is 'and it says'?\" by returning to the baraita's verse. Abaye's objection ended with the first baraita, before Rabbi Yochanan's explanation on lines 11 to 13; he does not speak here. The question step is itself labelled Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan taught before Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "תני רבי אבהו קמיה דרבי יוחנן"
+   },
+   "problem": "The two sages are swapped through the whole topic. Rabbi Abbahu taught the teaching before Rabbi Yochanan, and Rabbi Yochanan told him to teach it outside and gave the fallback explanation. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Swap the names in every listed field: Rabbi Abbahu teaches before Rabbi Yochanan; Rabbi Yochanan rejects and explains."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita teaches \"he\" as similar to \"his ox\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     51
+    ],
+    "quote": "תנן שורו שהדליק את הגדיש"
+   },
+   "problem": "The text being compared is our Mishnah, introduced with תנן and quoted from lines 41 to 43. It is not a baraita, and the previous step calls it the Mishnah.",
+   "fix": "The Mishnah teaches \"he\" as similar to \"his ox\""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     52
+    ],
+    "quote": "וקתני הוא דומיא דשורו מה שורו דלא קבעי ליה אף"
+   },
+   "problem": "No ruling is stated on these lines. The discussion is cut off mid sentence and the topic's own resolution says the matter is still open, so the field must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "P5, P13",
+   "quote": "The comparison suggests that the person too has no need of the fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "מה שורו דלא קבעי ליה אף"
+   },
+   "problem": "This fills in the half of the comparison that stands on the next amud. It is worded as the write-up's inference and follows from \"similar to his ox\", so it is minor.",
+   "fix": "Stop at: \"The sentence is cut off here.\"",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-034b-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "a person <b>humilation,</b> he is",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-034b-l37",
+    "quote": "שׁוֹרוֹ שֶׁבִּיֵּישׁ"
+   },
+   "problem": "Spelling mistake in the shown English: \"humilation\".",
+   "fix": "humiliation"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 557,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page, and Rashi's references to other pages and tractates (10b, 26a, Shabbat, the later chapter), which are not in the packet."
+ ]
+}

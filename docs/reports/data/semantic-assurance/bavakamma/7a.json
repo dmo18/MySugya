@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "7a",
- "candidateFingerprint": "32fd1f95d20c8169b3ae6e6e021c03fc44e49f711bb9216985a2db412c7f5800",
+ "candidateFingerprint": "04f442d7977162cbec94b0f073663b839f2fadbf0e52a11cf3746186235cb154",
  "layerFingerprints": {
-  "writeup": "93a79b95f024450740bc9f93c19b7ca43378ea83256dd1cfbec5c216cf99f413",
+  "writeup": "8903ec1b95ddf7806d3bba872b126ba5ced321f4076c26aa1652011c77680395",
   "rashiEn": "796cafbf3b5fc68a90d34ae109fcf0180863f71a1793b441eba31edc379daa51",
   "rashiLink": "2eab756cca9bffc0576ef9da55f577b569992d13f4a40192f65368bb71209733",
   "segmentEn": "0461d6927f7b718ddf7e568e6a87c086589cb09540a445b40c09b29fcc5b4e32",
@@ -127,16 +127,83 @@
     "handback": "f95c3af4438a2b0110ed019a9bc0e3a5b3ae5ceddc673290a77967d6f3206250"
    },
    "ledgerEntries": 224,
-   "ledgerClaims": 333,
+   "ledgerClaims": 333
+  },
+  {
+   "reviewId": "mc1-7a-c5",
+   "contextId": "afe49eb34be942ee1",
+   "role": "confirmation",
+   "candidateFingerprint": "04f442d7977162cbec94b0f073663b839f2fadbf0e52a11cf3746186235cb154",
+   "reviewerModel": "opus",
+   "agentId": "afe49eb34be942ee1",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "f3a7e39df00f9f70742429d61411c1145298b7b6c93b5a570a9b86426a5ba62f",
+    "handback": "428dd1749951315172ccc5a6cbd628d23227e1129558ba8ed48bd60c460e31a6",
+    "key": "3a66df3ffcb38411c0dae85d915f03392098f2bf7ba052b13a8ce06564763832"
+   }
+  },
+  {
+   "reviewId": "mc1-7a-c6",
+   "contextId": "a948843b04ef27b2e",
+   "role": "confirmation",
+   "candidateFingerprint": "04f442d7977162cbec94b0f073663b839f2fadbf0e52a11cf3746186235cb154",
+   "reviewerModel": "sonnet",
+   "agentId": "a948843b04ef27b2e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "ee9de0be152cd35aaed61809a1cecf95b8e0f60b1be0920a03ecb3375e7c01d5",
+    "handback": "b1e723eb147bd9272fb4b63f31eeeed334bb7561ee74172ba4d99eeb7069fdf5",
+    "key": "af9464d6dfa8d858b69995acb1cbac6242c249ae7d0a29320c5a97572c630613"
+   }
+  },
+  {
+   "reviewId": "mc1-7a-l3",
+   "contextId": "ad827b89b412433f4",
+   "role": "ledger",
+   "candidateFingerprint": "04f442d7977162cbec94b0f073663b839f2fadbf0e52a11cf3746186235cb154",
+   "reviewerModel": "sonnet",
+   "agentId": "ad827b89b412433f4",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "c221d43612109b63154bedb2fd96e20489af3305fd87cc8f4591070c87f168c5",
+    "handback": "5c1850877e4d22a306a24b5c686574a0fe28dd1e29e45cc980e18e8c64302d75"
+   },
+   "ledgerEntries": 224,
+   "ledgerClaims": 308,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "adab7c3eff64ee115118a58f2fd191deef022a7e3119d23942e24789316648d4",
- "independentRulingsSha256": "006d38b09b93febc6cf9051dd65ad19b6b25bb47eba74222021ced091cf09884",
+ "adjudicationSha256": "b3669e830d3305e9b624c04c64b68969b023ebd2f0d99c2ebcc3d336e84246b3",
+ "independentRulingsSha256": "1962d2cd8dad8fcd0150defba776843c4beb3eecbad69cf51bae79474c989525",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 4
+  "S3": 3
  },
  "ownerFlaggedFindings": [
   "mc1-7a-c1 F14",
@@ -155,6 +222,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
-  "2 versions: the findings of the earlier reviews were corrected and the page was measured again."
+  "2 versions: the findings of the earlier reviews were corrected and the page was measured again.",
+  "Opened again on 2026-12-30: two critics (docs/reports/two-critics-2026-12-30.md) found explanations missing that this amud's own Hebrew supplies (precedent P21). Added: premises that Rashi supplies on this amud."
  ]
 }
