@@ -228274,7 +228274,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "He says it was lost",
             speaker: "Mishna",
-            text: "\"Where is my deposit?\" He said to him, \"It was lost.\" \"I make you swear\", and he said \"amen\". If witnesses testify that he ate it, he pays the principal.",
+            text: "\"Where is my deposit?\" He said to him, \"It was lost.\" \"I make you swear\", and he said \"amen\". If witnesses testify that he ate it, he pays the principal. Rashi explains that kefel is paid only for a claim of theft.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228301,7 +228301,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "He admits on his own",
             speaker: "Mishna",
-            text: "If he admitted on his own, he pays the principal and a fifth and brings a guilt offering.",
+            text: "If he admitted on his own, he pays the principal and a fifth and brings a guilt offering. Rashi explains that this offering comes only when a person admits with his own mouth, and that the fifth is not paid without it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228481,7 +228481,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"If the thief is found\": which thief does the verse mean?",
-          whats: "The Gemara asks for the source of these rules and brings two baraitot. The first says that \"if the thief is found\" speaks of one who claims that a thief took the item. It asks whether the verse might mean the thief himself, and answers from the words \"if the thief is not found\", which speak of one who makes that claim. The second baraita says that \"if the thief is found\" speaks of the thief himself: since \"if the thief is not found\" already states the case of the one who makes the claim, the other verse is about the thief himself. The Gemara notes that everyone agrees about \"if the thief is not found\". Rava explains how the words show it: if it is not found as he said, but he himself stole it, he shall pay double.",
+          whats: "The Gemara asks for the source of these rules and brings two baraitot. The first says that \"if the thief is found\" speaks of one who claims that a thief took the item. It asks whether the verse might mean the thief himself, and answers from the words \"if the thief is not found\", which speak of one who makes that claim. The second baraita says that \"if the thief is found\" speaks of the thief himself: since \"if the thief is not found\" already states the case of the one who makes the claim, the other verse is about the thief himself. The Gemara notes that everyone agrees about \"if the thief is not found\". Rava explains how the words show it: if it is not found as he said, but he himself stole it, he shall pay double. Rashi explains that he has already sworn that he did not lay his hand on it.",
           hint: "How can the words \"if the thief is not found\" speak of a person who has been caught as the thief?"
         },
         learning: {
@@ -228652,7 +228652,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Not as he said",
             speaker: "Rava",
-            text: "\"If it is not found\" as he said, but he himself stole it, \"he shall pay double\".",
+            text: "\"If it is not found\" as he said, but he himself stole it, \"he shall pay double\". Rashi explains the verses: \"and the householder shall approach\" means that he has already sworn that he did not lay his hand on it, and what is written after it is \"he shall pay double\". So the double payment is for a householder who swore and was then found to be the thief.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228716,7 +228716,7 @@ const DAF_CONTENT = {
           },
           {
             question: "How does Rava read \"if the thief is not found\"?",
-            answer: "If it is not found as he said, but he himself stole it, he shall pay double.",
+            answer: "If it is not found as he said, but he himself stole it, he shall pay double. Rashi explains that he had already sworn that he did not lay his hand on it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -228842,7 +228842,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Laying a hand, below and above",
             speaker: "Baraita",
-            text: "Laying a hand is stated below, and laying a hand is stated above. Just as there it is for an oath, here too it is for an oath. Rashi explains that the verse below is about a paid guardian: \"the oath of God shall be between them both\".",
+            text: "Laying a hand is stated below, and laying a hand is stated above. Just as there it is for an oath, here too it is for an oath. Rashi explains that the verse below is about a paid guardian: \"the oath of God shall be between them both\". The verse above is ours: \"and the householder shall approach the judges, whether he did not lay his hand\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -229133,7 +229133,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "It is a hekesh",
             speaker: "Gemara, for the view that divides the verses",
-            text: "He would say to you: it is a hekesh, and one does not raise a refutation against a hekesh. Rashi explains that the verses are next to each other, so the thief and the one who claims that a thief took it are compared. One could object that the thief himself is liable for kefel without an oath, but a hekesh is not refuted.",
+            text: "He would say to you: it is a hekesh, and one does not raise a refutation against a hekesh. Rashi explains that the verses are next to each other, so the thief and the one who claims that a thief took it are compared: just as a thief who slaughtered or sold pays the fourfold or fivefold payment, so does the one who makes the claim. One could object that the thief himself is liable for kefel without an oath, but a hekesh is not refuted.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -229310,7 +229310,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "It is enough to be like the source",
             speaker: "Gemara",
-            text: "It is enough for what comes from the argument to be like the case it is judged by. Just as there it is with an oath, here too it would be with an oath.",
+            text: "It is enough for what comes from the argument to be like the case it is judged by. Just as there it is with an oath, here too it would be with an oath. Then a thief would pay kefel only if he had sworn.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -229346,7 +229346,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "Would \"ox\" and \"theft\" be enough?",
             speaker: "The school of Chizkiyah",
-            text: "Let it say \"ox\" and \"theft\", and everything would be included. Rashi explains the question: why do I need \"donkey\" and \"sheep\"?",
+            text: "Let it say \"ox\" and \"theft\", and everything would be included. Rashi explains that \"everything\" is whatever is movable and is itself worth money. He explains the question: why do I need \"donkey\" and \"sheep\"?",
             sourceRefs: [
               {
                 sourceType: "gemara",
