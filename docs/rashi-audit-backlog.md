@@ -24,7 +24,7 @@ from the baseline.
 
 <!-- rashi-status-summary:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit) -->
 - Current VERSION: 15.997
-- Generated from commit: 0131560a (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
+- Generated from commit: 510462aa (the commit this doc was generated from, necessarily pre-merge for the PR that carries this change; it will differ from live main's HEAD immediately after that PR merges by design, since a PR's own merge commit does not exist yet at generation time. Not a staleness signal; see the freshness gate for what actually indicates staleness.)
 - Total scaffold-debt entries (all rules, current inventory): 0
 - Unique affected daf: 0
 - Tracked daf in status table: 93 (93 resolved, 0 open)
@@ -64,99 +64,99 @@ Context on the two rule families tracked in the table:
 <!-- scaffold-status-table:begin (regenerate with `python3 scripts/generate_rashi_docs.py`; do not hand-edit rows) -->
 | daf | contaminated | total | severity | task recommendation | status | last verified |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0131560a |
-| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0131560a |
-| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | 0131560a |
-| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0131560a |
-| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0131560a |
-| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | 0131560a |
-| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | 0131560a |
-| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | 0131560a |
+| 2b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 510462aa |
+| 3a | 0 | 38 | 0% | rashi-repair (after fresh semantic verification) | resolved | 510462aa |
+| 3b | 0 | 49 | 0% | rashi-reconstruction | resolved | 510462aa |
+| 4a | 0 | 56 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 7b | 0 | 18 | 0% | rashi-repair (after fresh semantic verification) | resolved | 510462aa |
+| 10a | 0 | 35 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 10b | 0 | 21 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 11a | 0 | 43 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 11b | 0 | 39 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 12a | 0 | 66 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 12b | 0 | 62 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 13a | 0 | 29 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 13b | 0 | 28 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 14a | 0 | 58 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 14b | 0 | 59 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 15a | 0 | 66 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 15b | 0 | 66 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 16a | 0 | 61 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 16b | 0 | 62 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 17a | 0 | 45 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 17b | 0 | 33 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 18a | 0 | 58 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 18b | 0 | 34 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 19a | 0 | 58 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 19b | 0 | 68 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 20a | 0 | 41 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 20b | 0 | 62 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 21a | 0 | 62 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 21b | 0 | 46 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 22a | 0 | 65 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 22b | 0 | 35 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 23a | 0 | 45 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 23b | 0 | 65 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 24a | 0 | 47 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 24b | 0 | 65 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 25a | 0 | 61 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 25b | 0 | 62 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 26a | 0 | 42 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 26b | 0 | 61 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 27a | 0 | 53 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 27b | 0 | 44 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 28a | 0 | 45 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 28b | 0 | 79 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 29a | 0 | 56 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 29b | 0 | 54 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 30a | 0 | 54 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 30b | 0 | 51 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 31a | 0 | 37 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 31b | 0 | 63 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 32a | 0 | 62 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 32b | 0 | 55 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 33a | 0 | 64 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 33b | 0 | 60 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 34a | 0 | 46 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 34b | 0 | 40 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 35a | 0 | 14 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 35b | 0 | 58 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 36a | 0 | 54 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 36b | 0 | 62 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 37a | 0 | 71 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 37b | 0 | 25 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 38a | 0 | 37 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 38b | 0 | 49 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 39a | 0 | 59 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 39b | 0 | 65 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 40a | 0 | 65 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 40b | 0 | 43 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 41b | 0 | 74 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 42a | 0 | 52 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 42b | 0 | 60 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 43a | 0 | 65 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 43b | 0 | 59 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 44a | 0 | 60 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 44b | 0 | 60 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 45a | 0 | 44 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 45b | 0 | 29 | 0% | rashi-repair (after fresh semantic verification) | resolved | 510462aa |
+| 46a | 0 | 32 | 0% | rashi-repair (after fresh semantic verification) | resolved | 510462aa |
+| 47a | 0 | 64 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 47b | 0 | 65 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 48a | 0 | 42 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 48b | 0 | 26 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 49a | 0 | 64 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 49b | 0 | 21 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 72a | 0 | 31 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 72b | 0 | 100 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 73a | 0 | 65 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 73b | 0 | 58 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 74a | 0 | 55 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 74b | 0 | 42 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 75a | 0 | 49 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 75b | 0 | 46 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 76a | 0 | 47 | 0% | none (repaired and verified) | resolved | 510462aa |
+| 76b | 0 | 44 | 0% | none (repaired and verified) | resolved | 510462aa |
 <!-- scaffold-status-table:end -->
 
 The remediation campaign runs one daf per PR (order and per-batch bounds in

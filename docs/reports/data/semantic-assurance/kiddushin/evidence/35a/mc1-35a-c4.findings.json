@@ -1,0 +1,567 @@
+{
+ "reviewId": "mc1-35a-c4",
+ "daf": "35a",
+ "pageReading": "Lines 1-5: for Rabbi Yochanan ben Beroka, Torah study does not teach because it and redemption of the son are two verses that come as one. 5-14: fear and procreation are not such a pair since both are necessary. 14-24: for the view that two such verses do teach, Rava refers to the people of Pafunya (Rav Acha bar Yaakov): Torah is compared to tefillin, so women are exempt from time-bound positive mitzvot and obligated in others. 24-30: if tefillin are not time-bound, that view is Rabbi Meir, who holds two verses do not teach. 30-34: for Rabbi Yehuda, who holds two teach, matzah, rejoicing and assembly are three, which do not teach. 34-48: source that women equal men in prohibitions: Rav Yehuda in Rav's name and school of Rabbi Yishmael (punishments), school of Rabbi Eliezer (judgments), school of Chizkiyah (deaths); why all are needed, breaking off at ransom; 48 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The answers so far fit the view that three verses that come as one do not teach",
+   "problem": "The Gemara's challenge is about two verses that come as one, not three.",
+   "fix": "...the view that two verses that come as one do not teach.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שני כתובים הבאים כאחד אין מלמדין"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Meir, who says that tefillin are not time-bound, holds that three verses that come as one do not teach",
+   "problem": "Rabbi Meir holds that two verses that come as one do not teach.",
+   "fix": "holds that two verses that come as one do not teach.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "וסבר לה שני כתובים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "For Rabbi Yehuda, who says that three do teach",
+   "problem": "Rabbi Yehuda says that two verses that come as one teach; three do not.",
+   "fix": "For Rabbi Yehuda, who says that two do teach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ולר' יהודה דאמר שני כתובים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "if three verses that come as one do teach",
+   "problem": "The challenge is for the view that two verses that come as one teach.",
+   "fix": "if two verses that come as one do teach?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "כתובים הבאים כאחד אין מלמדין אלא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "If three verses that come as one do teach, Torah study and redemption of the son could teach",
+   "problem": "Torah study and redemption of the son are two verses; the issue is whether two teach.",
+   "fix": "If two verses that come as one do teach, ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "כתובים הבאים כאחד אין מלמדין אלא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Meir holds that three verses do not teach",
+   "problem": "Rabbi Meir's principle here is that two verses that come as one do not teach.",
+   "fix": "Rabbi Meir holds that two verses do not teach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "וסבר לה שני כתובים"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "but not about three verses that come as one. Rabbi Meir says that they do not teach, and Rabbi Yehuda says that they do",
+   "problem": "Their dispute is about two verses; both agree three do not teach.",
+   "fix": "but not about two verses that come as one. ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ולר' יהודה דאמר שני כתובים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "This works for the one who says that three verses that come as one do not teach",
+   "problem": "The Gemara says two verses, and the label 'What if three verses do teach?' repeats the error.",
+   "fix": "two verses (text and label)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "כתובים הבאים כאחד אין מלמדין אלא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he holds that they are three verses that come as one, and any three verses that come as one do not teach",
+   "problem": "Rabbi Meir holds they are two verses, and any two do not teach (label also says three).",
+   "fix": "two verses (text and label)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "וכל שני כתובים הבאים כאחד אין מלמדין"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rashi explains that the three verses are matzah and assembly",
+   "problem": "Rashi calls matzah and assembly two verses.",
+   "fix": "the two verses are matzah and assembly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ממצה והקהל לחיובא ר\"מ סבר שני כתובין"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yehuda, who says that three verses that come as one do teach",
+   "problem": "Rabbi Yehuda says two verses that come as one teach.",
+   "fix": "who says that two verses that come as one do teach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ולר' יהודה דאמר שני כתובים"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number / reversed",
+   "quote": "Rabbi Meir holds that three do not teach. Rabbi Yehuda says that three do teach",
+   "problem": "The dispute is over two verses; Rabbi Yehuda agrees three do not teach. The 'misconception' and correction are both wrong.",
+   "fix": "Meir: two do not teach; Yehuda: two do teach, and here there are three.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ולר' יהודה דאמר שני כתובים"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yehuda says that three verses that come as one do teach",
+   "problem": "The quiz states the opposite of Rabbi Yehuda's position on three, contradicting its own answer.",
+   "fix": "Rabbi Yehuda says that two verses that come as one do teach.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "ולר' יהודה דאמר שני כתובים"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 single reversing word",
+   "quote": "In Torah study and redemption of the son women are liable",
+   "problem": "Women are exempt from both, not liable.",
+   "fix": "women are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "נשים פטורות מלפדות בניהם"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Yochanan.",
+   "problem": "No ruling is stated on these lines, and the name is Rabbi Yochanan ben Beroka, raised only as a view to be tested.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "ולרבי יוחנן בן ברוקא דאמר"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi credited to Gemara)",
+   "quote": "The Gemara states \"at all\": even an unmarried woman.",
+   "problem": "'Even an unmarried woman' is Rashi's explanation, not stated by the Gemara.",
+   "fix": "Rashi explains \"at all\": even an unmarried woman.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "לא תתחייב כלל. אפילו פנויה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer says in the name of Rav",
+   "problem": "The speaker is Rav Yehuda in the name of Rav.",
+   "fix": "Rav Yehuda says in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רב יהודה אמר רב"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "The school of Rav Yehuda brings",
+   "problem": "It is the school of Rabbi Eliezer.",
+   "fix": "The school of Rabbi Eliezer brings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "דבי רבי אליעזר תנא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer, in the name of Rav; the school of Rabbi Yishmael",
+   "problem": "The speaker is Rav Yehuda in the name of Rav.",
+   "fix": "Rav Yehuda, in the name of Rav; the school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רב יהודה אמר רב"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of Rav Yehuda",
+   "problem": "It is the school of Rabbi Eliezer.",
+   "fix": "The school of Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "דבי רבי אליעזר תנא"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "the teachings of the schools of Rav Yehuda and Chizkiyah",
+   "problem": "It is the school of Rabbi Eliezer, not Rav Yehuda.",
+   "fix": "the schools of Rabbi Eliezer and Chizkiyah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "דבי ר' אליעזר תנא"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / layer",
+   "quote": "Rav Yehuda, in the name of Rav; the school of Rabbi Yishmael",
+   "problem": "Step 1 is the Mishnah's words quoted by the Gemara; neither Rav Yehuda nor the school of Rabbi Yishmael says them.",
+   "fix": "Mishnah (quoted by the Gemara)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "וכל מצות לא תעשה"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside topic range",
+   "quote": "Fear of parents and procreation are not treated as two verses that come as one, since each had to be written.",
+   "problem": "This sentence belongs to lines 5 to 14 of the first topic, not to the topic on prohibitions.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "כתובים הבאים כאחד ואין מלמדין צריכי"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative",
+   "quote": "and it is her way",
+   "problem": "The Hebrew says it is NOT her way.",
+   "fix": "and it is not her way",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ואין דרכה כו'"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "chapter of Eruvin (95b): \"What is there to say\" - if so,",
+   "problem": "This English belongs to Rashi 35; line 20 says he lived in Pafunya, as said in HaShutafin.",
+   "fix": "who lived in Pafunya, as it says in [the chapter] HaShutafin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "שהיה דר בפפונא כדאמר בהשותפין"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (English of another line)",
+   "quote": "who lived in Pafunya, as it says in [the chapter] HaShutafin",
+   "problem": "This English belongs to Rashi 20; line 35 says 'chapter of Eruvin (95b): What is there to say - if so'.",
+   "fix": "chapter of Eruvin (95b): \"What is there to say\" - if so,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "בתרא דעירובין (דף צה:): מא\"ל. א\"כ"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "are obligated, in those that are not time-bound women",
+   "problem": "פטורות means exempt, not obligated.",
+   "fix": "are exempt, in those that are not time-bound women",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "פטורות שלא הזמן גרמא נשים"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis / omitted premise",
+   "quote": "Here the concern is the other way around.",
+   "problem": "Rashi's 'opposite' is learning exemption from non-time-bound mitzvot from tefillin; the summary uses 'the other way around' for learning obligation from matzah and assembly, which step 7 frames differently.",
+   "fix": "State Rashi's opposite inference first, then the matzah and assembly point.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "איפכא איכא למילף דשלא הזמן גרמא"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Rashi's cited folio references against their tractates",
+  "Hebrew letters against a printed Vilna scan"
+ ]
+}

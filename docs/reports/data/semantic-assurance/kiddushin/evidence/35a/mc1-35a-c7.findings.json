@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-35a-c7",
+ "daf": "35a",
+ "pageReading": "Lines 1 to 5: For Rabbi Yochanan ben Beroka procreation was commanded to both man and woman, so it no longer pairs with Torah study; the Gemara pairs Torah study with redemption of the son, from which women are exempt, and two verses that come as one do not teach. Lines 5 to 14: then procreation and fear, in which women are obligated, should also be such a pair; answer: each is needed (conquering; being able to do it). Lines 14 to 24: if two do teach, Rava points to Rav Acha bar Yaakov of Pafunya: the whole Torah is compared to tefillin, so women are exempt from time-bound positive mitzvot and by inference obligated in the others. Lines 24 to 30: if tefillin are not time-bound, that is Rabbi Meir, who holds that two do not teach. Lines 30 to 34: Rabbi Yehuda holds that two do teach and tefillin are not time-bound; answer: matzah, rejoicing and assembly are three, and three do not teach. Lines 34 to 43: source for prohibitions: Rav Yehuda in the name of Rav and the school of Rabbi Yishmael (punishments), the school of Rabbi Eliezer (judgments), the school of Chizkiyah (deaths). Lines 43 to 48: why they are needed: atonement, her very life; the sentence about ransom is cut off, and line 48 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "women are liable from redeeming their sons",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "נשים פטורות מלפדות"
+   },
+   "problem": "Rashi says women are exempt from redeeming their sons; \"liable\" reverses it and removes the reason the pair with Torah study works.",
+   "fix": "Rashi explains that women are exempt from redeeming their sons."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that since \"and conquer it\" is not read about her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     11
+    ],
+    "quote": "דלא קרינן בה וכבשוה לא קרינן בה"
+   },
+   "problem": "This explanation is Rashi's, not the Gemara's. The Gemara only says that conquering is a man's way and not a woman's.",
+   "fix": "Rashi explains that since \"and conquer it\" is not read about her, \"be fruitful and multiply\" is not read about her either."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[7].label",
+    "sugyot[1].argumentFlow[7].text",
+    "sugyot[1].argumentFlow[8].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "שני כתובים הבאים כאחד אין מלמדין אלא למ\"ד מלמדין"
+   },
+   "problem": "The dispute, and the views of Rabbi Meir and Rabbi Yehuda, are about TWO verses that come as one. Three verses appear only in the final answer (lines 32 to 34), where three do not teach even for Rabbi Yehuda. As written the topic makes him say that three both do and do not teach, calls matzah and assembly three verses, and contradicts the summary.",
+   "fix": "Write \"two verses that come as one\" (and \"two do teach\", \"two do not teach\") everywhere except where matzah, rejoicing and assembly are counted as three."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Fear of parents and procreation are not treated as two verses that come as one, since each had to be written.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "פריה ורביה ומורא שני כתובים הבאים כאחד ואין מלמדין צריכי"
+   },
+   "problem": "This sentence is about lines 5 to 14, the previous topic. Nothing in lines 14 to 34 speaks of fear or procreation, and it has no connection with the point about tefillin.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רב יהודה אמר רב וכן תנא דבי ר' ישמעאל"
+   },
+   "problem": "The speakers are swapped. Rav Yehuda speaks in the name of Rav, and it is the school of Rabbi Yishmael that taught the same.",
+   "fix": "Rav Yehuda, in the name of Rav; the school of Rabbi Yishmael (and in the overview: Rav Yehuda says in the name of Rav, and the school of Rabbi Yishmael taught the same)."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "דבי חזקיה תנא אמר קרא והמית איש או אשה"
+   },
+   "problem": "The teaching about deaths is stated by the school of Chizkiyah, as the overview and the quiz of this topic say, not by the Gemara.",
+   "fix": "The school of Chizkiyah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yishmael.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רב וכן תנא דבי ר' ישמעאל"
+   },
+   "problem": "No ruling is stated on these lines and there is no dispute to decide. The topic is a derivation and its resolution says it is cut off.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en",
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "mitzvot they are obligated: \"This works, etc.\" - it is a dispute",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "מצות חייבות: הניחא כו'. פלוגתא"
+   },
+   "problem": "The English of Rashi 33 and Rashi 63 is exchanged. Line 33 carries the words about ransom, and line 63 (איש או אשה דמשתעי גבי כופר) carries the words about the dispute.",
+   "fix": "rashi[33]: mitzvot they are obligated: \"This works, etc.\" - it is a dispute. rashi[63]: a man or a woman\", which speaks about the ransom of an ox known to be dangerous that killed a person:"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "and women are obligated.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "ונשים פטורות"
+   },
+   "problem": "Rashi says women are exempt from appearing at the Temple; that is the source from which Rabbi Meir learns the exemption.",
+   "fix": "a time-bound positive mitzvah, and women are exempt."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "as one do teach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "שני כתובין הבאים כאחד אין מלמדין"
+   },
+   "problem": "Rabbi Meir holds that two verses that come as one do NOT teach. The negative is missing, which makes him agree with Rabbi Yehuda.",
+   "fix": "as one do not teach: And we ask: \"And according to Rabbi"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 500,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Cross references to other tractates (Bava Batra 16a, Shabbat 61a, Eruvin 95b and 96b, Sanhedrin 67b) were not opened; only their agreement with the printed Rashi was checked."
+ ]
+}
