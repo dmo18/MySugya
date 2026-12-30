@@ -1,0 +1,293 @@
+{
+ "reviewId": "mc1-84a-c3",
+ "reviewerId": "mc1-84a-c3",
+ "daf": "84a",
+ "pageReading": "Lines 1-6: continuation of the reply to Rabbi Dostai from 83b: small and large killers show that equal law means life for life, so also sight for sight. 6-12: baraita of Rabbi Shimon ben Yochai: a blind person who blinded shows it is money; objection: where possible it is done, where not we exempt him, proved from a tereifah who killed. 13-17: school of Rabbi Yishmael, 'so shall it be given', giving is money; challenged from 'as he gives a blemish'; the first is extra, the second written alongside. 17-21: school of Rabbi Chiyya, 'hand for hand', given from hand to hand; same challenge and answer from 'foot for foot'; Rashi: conspiring witness. 22-27: Abaye from the school of Chizkiyah, not a life and an eye for an eye; rejected by estimating him and the lashes mishna. 27-31: Rav Zevid in the name of Rabbah, pain where there is damage; rejected by the difference between people. 31-35: Rav Pappa in the name of Rava, healing; rejected the same way. 35-39: Rav Ashi, tachat from ox; why not from a person; anonymous reply damages from damages; on the contrary, person from person; Rav Ashi then from 'for he afflicted her'. 39-41: Rabbi Eliezer 'actual'; Rabbah: not as a slave; Abaye objects; Rav Ashi: estimate on the one who injured. 41-45: donkey case before Rav Pappa bar Shmuel, objections of Rava and Abaye, estimate as a slave, the father refuses. 45-47: ox case before Rava, estimate in case he seizes. 47-49: Rava's list of what is collected in Babylonia; the question why is cut off at elohim.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].display.hint",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.takeaway.text",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[0].speaker",
+    "sugyot[4].argumentFlow[0].text",
+    "sugyot[4].argumentFlow[1].speaker",
+    "sugyot[4].argumentFlow[2].speaker",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].argumentFlow[5].speaker",
+    "sugyot[4].argumentFlow[8].speaker",
+    "sugyot[4].argumentFlow[8].text",
+    "sugyot[4].argumentFlow[9].label",
+    "sugyot[4].argumentFlow[9].speaker",
+    "sugyot[4].argumentFlow[10].speaker",
+    "sugyot[4].argumentFlow[11].speaker",
+    "sugyot[4].argumentFlow[11].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].misconceptions[0].correction",
+    "sugyot[4].visualizableElements[0].item",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "It came before Rava, and he said to them: go, estimate four things for him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אתא לקמיה דרב פפא בר שמואל"
+   },
+   "problem": "Rava and Rav Pappa bar Shmuel are exchanged throughout the topic. The donkey case came before Rav Pappa bar Shmuel, and Rava objected that we learned five (line 42). The ox case came before Rava (line 45 אתא לקמיה דרבא), and the rule and list about Babylonia are Rava's (line 47 רבא לטעמיה דאמר רבא). The page summary correctly says Rava's list, so the screen also contradicts itself.",
+   "fix": "Exchange the two names in every listed field: donkey case, answer 'apart from damage' and both rulings: Rav Pappa bar Shmuel; objection 'we learned five', the ox case, 'if he seizes', the rule and the list of what is collected in Babylonia: Rava."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "asking how the Mishnah could be fulfilled when a blind person blinded someone",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "היאך אני מקיים בזה עין תחת עין"
+   },
+   "problem": "Rabbi Shimon ben Yochai asks how the verse \"an eye for an eye\" can be fulfilled, not a Mishnah. No Mishnah is quoted in this topic.",
+   "fix": "asking how the verse could be fulfilled when a blind person blinded someone"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "where it is not possible, we liable him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "היכא דלא אפשר לא אפשר ופטרינן ליה"
+   },
+   "problem": "The Gemara says we exempt him; the anchor says the opposite.",
+   "fix": "Where it is possible, it is possible; where it is not possible, we exempt him."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "Rava says that damage to an ox by an ox or by a person is collected in Babylonia, and damage to a person by a person or by an ox is not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "נזקי שור בשור ונזקי שור באדם גובין אותו בבבל"
+   },
+   "problem": "This statement stands on lines 47 to 48, in the last topic. Nothing in lines 1 to 12 speaks of collecting in Babylonia.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אמרי דנין נזקין מנזקין"
+   },
+   "problem": "The reply is introduced by the anonymous אמרי, not by Rav Ashi. Rav Ashi speaks again only at line 38 (אלא אמר רב אשי), with a different verse. The write-up labels the same אמרי as Gemara elsewhere.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Ashi's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אלא אמר רב אשי לומר שאין שמין אותו בניזק אלא במזיק"
+   },
+   "problem": "No line of the topic states a halachic ruling. Rav Ashi gives a derivation and explains Rabbi Eliezer's words; the Gemara does not say the halacha follows him.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 the field contradicts itself; wrong number",
+   "quote": "The word \"for\" in four verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38
+    ],
+    "quote": "מתחת אשר ענה יליף ליה"
+   },
+   "problem": "The item says four verses and lists three: the ox, a life for a life, and \"for he afflicted her\".",
+   "fix": "The word \"for\" in three verses: ... (or add \"an eye for an eye\" as the fourth)",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "to obligated completely",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לפטור לגמרי"
+   },
+   "problem": "Rashi says to exempt him completely; the English says obligated.",
+   "fix": "to exempt completely."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "it is not collected in Babylonia, and the reason is explained",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "קטנים יעשה להם סגולה"
+   },
+   "problem": "The English belongs to Rashi line 35. This line cites 87b: for minors he makes a treasured property for them.",
+   "fix": "(87b): [if they are] minors, he makes a treasured property for them."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7: English of another line",
+   "quote": "(87b): [if they are] minors, he makes a treasured property for them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אין גובין אותו בבבל וטעמא מפרש"
+   },
+   "problem": "The English belongs to Rashi line 32. This line says it is not collected in Babylonia and the reason is explained below.",
+   "fix": "it is not collected in Babylonia, and the reason is explained"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "since it is a matter that is fixed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "הואיל ודבר שאין קצוב הוא"
+   },
+   "problem": "Rashi says the matter is not fixed. The negative was dropped, and the write-up of topic 5 gives Rashi correctly as no fixed amount.",
+   "fix": "as a slave\" - since it is a matter that is not fixed,"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, unnamed person not supplied by this page",
+   "quote": "if they estimated him and he died under his hand, he is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אמדוהו ומת תחת ידו פטור"
+   },
+   "problem": "\"His hand\" and \"he is exempt\" refer to the one who gives the lashes, who is not named in the topic, so it can sound as if the dead man is exempt. The page's own Hebrew does not name him either; the shown English does.",
+   "fix": "if they estimated him and he died under the hand of the officer giving the lashes, the officer is exempt?",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, person identified only in other fields",
+   "quote": "that one also has pain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "כי היכי דלהאי הוי ליה צערא להאי נמי אית ליה צערא"
+   },
+   "problem": "\"This one\" and \"that one\" are not named in the step. The hint of the topic makes it clear that the second is the one who caused the injury, so this is minor. The healing step has the same wording.",
+   "fix": "just as the injured person had pain, the one who caused the injury also has pain (and likewise for healing)"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 763,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Rashi's and the shown English's references to other pages (Sanhedrin 78a, Shabbat 119a, 26a, 87b, Makkot 22b) were not looked up. Verses were checked from memory only."
+ ]
+}

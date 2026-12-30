@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "84a",
- "candidateFingerprint": "8ec4af0c94926c3289ad72e7ecb135d771bfd2c17dceccb88c0495cd69cb2f1a",
+ "candidateFingerprint": "37aabeacad55b1866091a3a991e24a07dda3ba953d80aa1f111e6f4683d66987",
  "layerFingerprints": {
-  "writeup": "91ed3a08c7d543185ecdfecf6d8080a7a5ec2840549a6cac473bde54c2231f50",
+  "writeup": "98e34c2816b44611cfda5d0bb80bc13ad0ffa0c5b32c33175f3d0c1cacb6359a",
   "rashiEn": "979ff00d4ea4c23d46a9acb181429ba04937205250186f92e4c163077e6bafcd",
   "rashiLink": "0b2c0be8633aefebf0ff3559cc790eb21d5eac019c9e4e00af368ed15f6bf15b",
   "segmentEn": "bc6d27a55a470bc5e5ed1ee8d5d2babb7a3c91dca031d9cfa48f6a59d12a65b2",
@@ -78,16 +78,83 @@
     "handback": "79819f6ea93a78caa98f516f0fd45be05689cefc65c6b0d2ffa5acb57fe96675"
    },
    "ledgerEntries": 403,
-   "ledgerClaims": 637,
+   "ledgerClaims": 637
+  },
+  {
+   "reviewId": "mc1-84a-c3",
+   "contextId": "a4349ceb2492c6f51",
+   "role": "confirmation",
+   "candidateFingerprint": "37aabeacad55b1866091a3a991e24a07dda3ba953d80aa1f111e6f4683d66987",
+   "reviewerModel": "opus",
+   "agentId": "a4349ceb2492c6f51",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "05f7aa9a55c29257705d30cbc46407d3e43f70ccfd9467c6416189b8d9fb425f",
+    "handback": "760a9b5f28cdbbefe450454a5ad72979c6518180a1a86f408b08d61734b985da",
+    "key": "67b9e91d89981acdfbd6318bf7624530fd84ad19d41bc94132b8aec6f5abe838"
+   }
+  },
+  {
+   "reviewId": "mc1-84a-c4",
+   "contextId": "a7a93051a2afeb78b",
+   "role": "confirmation",
+   "candidateFingerprint": "37aabeacad55b1866091a3a991e24a07dda3ba953d80aa1f111e6f4683d66987",
+   "reviewerModel": "sonnet",
+   "agentId": "a7a93051a2afeb78b",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "0b94a254e806e87b948f4633937f16781ee96812dee9346ed98b54ccb2693b15",
+    "handback": "a15112134cc603e1f92aeb44ba16f9693850e5ff7740b11cf947479416048e66",
+    "key": "90991b7ee5b622080e2ce7027e2c66a16a850198cb3aae3d1e583c6c89b30315"
+   }
+  },
+  {
+   "reviewId": "mc1-84a-l2",
+   "contextId": "add4d2259241902ff",
+   "role": "ledger",
+   "candidateFingerprint": "37aabeacad55b1866091a3a991e24a07dda3ba953d80aa1f111e6f4683d66987",
+   "reviewerModel": "sonnet",
+   "agentId": "add4d2259241902ff",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+   },
+   "evidence": {
+    "ledger": "8bdf7a13d6830ef922530c0064805695477d7778fea2778423ac37112bad4d3e",
+    "handback": "9dc631e8ee29b922927bce8eaa632588dfb5ea39fc004a275dc1f1f4a309d152"
+   },
+   "ledgerEntries": 403,
+   "ledgerClaims": 546,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "eba2453f4ca493e7351034c2cf96c92bf3e1004774eecf130bd7a0ce169dfdf2",
- "independentRulingsSha256": "7ad8a1708b40714b6d5eec9df0eb2ab88a572920dbf84a42355bfed96bef8a44",
+ "adjudicationSha256": "f4199fa85be5c35cb3722e5f1a70033df7353a3b289e7fff605c68462aafb305",
+ "independentRulingsSha256": "646fe45607f71853ea747569d0ec3f831d4846027c99fb0303c922e99438f5d4",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 6
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -100,6 +167,7 @@
   "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no difference was found that needs a correction. One scan copy was used.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-30: two critics (docs/reports/two-critics-2026-12-30.md) found explanations missing that this amud's own Hebrew supplies (precedent P21). Added: premises that Rashi supplies on this amud, and who is meant by \"this one\" and \"that one\"."
  ]
 }

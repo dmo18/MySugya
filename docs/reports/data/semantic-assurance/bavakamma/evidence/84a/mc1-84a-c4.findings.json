@@ -1,0 +1,264 @@
+{
+ "reviewId": "mc1-84a-c4",
+ "reviewerId": "mc1-84a-c4",
+ "daf": "84a",
+ "pageReading": "Lines 1-6: the Gemara, continuing from 83b, answers the equal-law objection: whoever takes a life or sight has the same taken. Lines 6-12: baraita of Rabbi Shimon ben Yochai (money, from a blind, maimed or lame offender); objection that where impossible he is exempt, supported by a tereifah who killed. Lines 13-17: school of Rabbi Yishmael from 'so shall be given' (extra verse). Lines 17-21: school of Rabbi Chiyya from 'hand for hand' (conspiring witnesses; extra words). Lines 22-27: Abaye from the school of Chizkiyah, rejected via estimating him (mishna of lashes: exempt). Lines 27-31: Rav Zevid for Rabbah from pain; rejected. Lines 31-35: Rav Pappa for Rava from healing; rejected. Lines 35-39: Rav Ashi from the ox; anonymous challenge from a person; Rav Ashi retracts to 'for he afflicted her'. Lines 39-41: baraita of Rabbi Eliezer 'actual'; Rabbah; Abaye; Rav Ashi: estimate on the damager. Lines 41-45: donkey and child before Rav Pappa bar Shmuel; father's refusal. Lines 45-46: ox chewed a child's hand before Rava; if he seizes. Lines 47-49: Rava's list of what is collected in Babylonia; question cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[9].speaker",
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-084a-l35",
+    "quote": "רַב אָשֵׁי אָמַר"
+   },
+   "problem": "The derivation from the ox, the retraction to 'for he afflicted her' and the final explanation (estimate on the one who caused the injury) are Rav Ashi's on lines 35-41, but the topic gives them to Rabbi Eliezer.",
+   "fix": "Replace Rabbi Eliezer with Rav Ashi for the derivations (ox, afflicted her) and the final explanation; e.g. title: Rav Ashi's shared word, and Rabbi Eliezer's \"actual\"."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].display.hint",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "תניא ר\"א אומר עין תחת עין"
+   },
+   "problem": "The baraita saying 'an eye for an eye' is actual is Rabbi Eliezer's (pointed text: רַבִּי אֱלִיעֶזֶר), and it is his view that Rabbah and Rav Ashi explain; the topic attributes it to Rav Ashi (and the summary says the opposite of the topic).",
+   "fix": "Replace Rav Ashi with Rabbi Eliezer wherever the 'actual' statement is meant, e.g. 'Baraita, Rabbi Eliezer'; 'Does Rabbi Eliezer not hold like all these tannaim?'"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "אדרבה"
+   },
+   "problem": "The objection 'On the contrary, learn a person from a person' is the anonymous Gemara's; Rav Ashi is the one whose derivation is being challenged, and he answers it on line 38.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "מלקות אמדוהו ומת תחת ידו פטור"
+   },
+   "problem": "The mishna says the one administering lashes is exempt (פטור), not liable.",
+   "fix": "if they estimated him and he died under his hand, he is exempt?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rabbi Yishmael.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "דבי רבי חייא תנא אמר"
+   },
+   "problem": "No line of the page rules like Rabbi Yishmael's school; the page goes on to give the school of Rabbi Chiyya and further derivations without any ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's lines; two parts of the screen",
+   "quote": "Here the schools learn money from extra words, and the Gemara explains that the matching phrase was written because the first one was.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "למיתב ליה היאך דביני ביני"
+   },
+   "problem": "This sentence belongs to the previous topic (lines 13-21). No school learns from extra words or has a matching phrase in this topic's lines 22-35.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[9].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states: because it is a matter that has no fixed amount.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "כל הנישום כעבד אין גובין אותו בבבל"
+   },
+   "problem": "The Gemara here gives no reason for Rava's rule. The reason about a matter with no fixed amount is Rashi's.",
+   "fix": "Rashi explains: because it is a matter that has no fixed amount."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "since it is a matter that is fixed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "ודבר שאין קצוב הוא"
+   },
+   "problem": "The Hebrew says it is a matter that is NOT fixed (שאין קצוב).",
+   "fix": "as a slave\" - since it is a matter that is not fixed,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "he too is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "איהו נמי פטור"
+   },
+   "problem": "פטור means exempt, not liable.",
+   "fix": "he too is exempt. And so we say in [the chapter] \"These are"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "the child's and not yours, as is taught in a baraita below",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "אי משתכחי עדים זוממים פטורים"
+   },
+   "problem": "The English belongs to Rashi line 31; this line says that if the witnesses are found to be conspiring they are exempt.",
+   "fix": "if conspiring witnesses are found, they are exempt,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "if conspiring witnesses are found, they are exempt,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "תינוק הן ולא שלך כדתניא לקמן"
+   },
+   "problem": "The English belongs to Rashi line 6; this line says the payments are the child's and not yours, as taught below.",
+   "fix": "the child's and not yours, as is taught in a baraita below"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "The word \"for\" in four verses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "תחת תחת משור"
+   },
+   "problem": "It announces four verses but names three; 'an eye for an eye' is missing.",
+   "fix": "The word \"for\" in four verses: \"an eye for an eye\", \"an ox for the ox\", \"a life for a life\" and \"for he afflicted her\""
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 763,
+  "rashiLinesChecked": 43,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Rashi's cross-references (Shabbat 119a, Sanhedrin 78a, 26a, 87b) were not looked up; only the Hebrew on the Rashi lines was compared.",
+  "Verse chapter numbers in the shown English were checked from memory, not against a Bible text in the folder."
+ ]
+}
