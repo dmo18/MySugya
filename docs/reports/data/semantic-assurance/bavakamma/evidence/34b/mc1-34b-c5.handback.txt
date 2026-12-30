@@ -1,0 +1,27 @@
+Review mc1-34b-c5, Bava Kamma 34b. I read the whole packet, Hebrew first: 52 Vilna lines, 19 segments with the shown English, 69 Rashi lines with their links, the summary, the glossary, and every field, source link and line range of all four topics. Findings are in /tmp/rv/34b-c5/findings.json, and reviewer_selfcheck.py reports OK.
+
+Counts: S1 = 11, S2 = 2, S3 = 2 (15 findings). The page as given is not clean.
+
+S1:
+- F1: topic 2 exchanges Rabbi Yehuda and Rav Acha bar Tachlifa throughout. Rav Acha is the one who asks Rava, about Rabbi Yehuda's view.
+- F2: topic 2 finalRuling "The halacha follows Rava." is stated nowhere on the page. The field should be empty.
+- F3: topic 1 step 2 names Rabbi Yochanan as speaker. It is Abaye, continued.
+- F4: the label of that step says "disagrees" where the Hebrew means he agrees.
+- F5: a topic 1 quiz question calls the verse "he shall surely pay" a Mishnah.
+- F6: topic 3 says "the next three cases" are reversed. There are two.
+- F7: topic 3 says he is liable for the ox in "three of the Mishnah's four cases". It is two.
+- F10, F11: Rashi 22 and Rashi 62 have each other's English.
+- F12: Rashi 66 says "exempt" where the Hebrew says liable.
+- F13: Rashi 68 drops the "not" ("even though it did come out").
+
+S2:
+- F8: topic 3 describes a table of "three columns" but names only two, his ox and himself.
+- F9: the topic 4 takeaway carries a sentence about "too" that belongs to topic 2.
+
+S3, both marked doubtful:
+- F14: topic 1 step 1 gives Rava's explanation from 34a without saying where it comes from.
+- F15: topic 4 step 5, its "whats" text and a quiz answer spell out the conclusion of the comparison, which the Gemara completes only on 35a.
+
+I found no errors in the shown Sefaria English, Rashi placement, source links or line ranges. I did not open the passages cited from elsewhere (10b, 26a, 45b, tractate Shabbat), and I did not compare the Hebrew letters with a printed page.
+
+mc1-34b-c5: S1 11, S2 2, S3 2.

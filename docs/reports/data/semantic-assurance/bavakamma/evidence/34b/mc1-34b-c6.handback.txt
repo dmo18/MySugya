@@ -1,0 +1,24 @@
+Review id mc1-34b-c6, Bava Kamma 34b. I read the whole packet: all 19 segments, all 69 Rashi lines, and the summary, glossary and four topics with their fields, links and line ranges. The findings are in /tmp/rv/34b-c6/findings.json, and reviewer_selfcheck.py reports OK.
+
+Counts: S1 = 8, S2 = 5, S3 = 1.
+
+S1:
+- F1: Rabbi Abbahu and Rabbi Yochanan are swapped across topic 4, including speakers, text, a misconception and a quiz. Line 44 has Rabbi Abbahu teaching before Rabbi Yochanan.
+- F2: topic 3 says "the next three cases" are reversed; there are two.
+- F3: topic 3 says "three of the Mishnah's four cases"; it is two of four.
+- F4: the label "Perhaps Rabbi Yehuda disagrees to this" should say "agrees".
+- F9 and F10: the helper English of Rashi 8 and Rashi 24 is swapped.
+- F11: Rashi 35 drops the "not" (דלא דריש).
+- F12: Rashi 62 says "exempt" where the Hebrew says חייב (liable).
+
+S2:
+- F5: the finalRuling "The halacha follows Rabbi Meir" is nowhere on the page.
+- F6: a sentence about the Mishnah's cases sits in topic 2, outside its range.
+- F7: the Mishnah quotation on line 48 is credited to "the baraita".
+- F8: topic 4 states the continuation of the cut-off argument, which only 35a shows.
+- F13 (marked doubtful): the first step states Rava's premise from 34a with no attribution.
+
+S3:
+- F14: parts of topic 1 do not name which Sage holds which view.
+
+Not checked: the printed letters against a scan, and the sources Rashi cites elsewhere (10b, 26a, tractate Shabbat).

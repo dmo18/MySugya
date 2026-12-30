@@ -1,0 +1,291 @@
+{
+ "reviewId": "mc1-34b-c6",
+ "reviewerId": "mc1-34b-c6",
+ "daf": "34b",
+ "pageReading": "Lines 1-5: end of Abaye's objection from 34a (tam would be stricter than mu'ad); suggestion that R. Yehuda accepts this (mishnah on guarding) rejected: guarding, not payment. Lines 5-11: baraita, R. Yehuda: maneh ox gores five-sela ox, carcass a sela; mu'ad singled out to be stricter, so a tam all the more so. Lines 11-13: rather R. Yochanan: they differ over the carcass's gain (injured party, or half). Lines 13-20: this was R. Yehuda's difficulty; reverse case (five sela gores maneh, carcass 50 zuz); no damager gains; 'shalem yeshalem': owners pay, do not take. Lines 20-26: why 've-omer': even where the injured party loses nothing. Lines 26-34: Rav Acha b. Tachlifa to Rava: tam would pay more than half; R. Yehuda also divides death's loss from the live ox; source: 'vegam', learn two things. Lines 34-44: Mishnah, four paired cases, two each way, reason: liable with his life. Lines 44-52: R. Abbahu taught before R. Yochanan that destroyers are exempt except wounding and kindling; R. Yochanan: teach it outside, or else needs it for dog or ash; tnan the stack case, he is like his ox which does not need it, 'af' cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan taught before Rabbi Abbahu that all who act destructively are exempt",
+   "problem": "The two sages are swapped throughout the topic. Rabbi Abbahu taught the baraita before Rabbi Yochanan, and Rabbi Yochanan rejected it and gave the explanation about the dog and the ash. The page summary says this correctly and so contradicts the topic.",
+   "fix": "Rabbi Abbahu taught before Rabbi Yochanan; Rabbi Yochanan told him to go and teach it outside and explained the cases if it is a mishnah. Correct every listed speaker and sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "תני רבי אבהו קמיה דרבי"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In the next three cases it is reversed.",
+   "problem": "After shaming and the slave there are only two more cases (parents and the stack on Shabbat).",
+   "fix": "In the next two cases it is reversed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "שורו שחבל באביו ובאמו חייב"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "In three of the Mishnah's four cases he is liable for the ox and exempt for himself.",
+   "problem": "Only two of the four cases (parents, stack on Shabbat) are liable for the ox and exempt for himself; in shaming and the slave it is the reverse.",
+   "fix": "In two of the four cases he is liable for the ox and exempt for himself.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "שורו שבייש פטור והוא שבייש חייב"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Perhaps Rabbi Yehuda disagrees to this",
+   "problem": "The step suggests that Rabbi Yehuda indeed accepts that a tam is stricter (hachi nami), the opposite of disagreeing.",
+   "fix": "Perhaps Rabbi Yehuda agrees to this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "וכי תימא הכי נמי כדתנן"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the topic",
+   "quote": "The halacha follows Rabbi Meir.",
+   "problem": "Nothing on this amud or its Rashi rules for Rabbi Meir; the dispute is left as two opinions.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "דניזק הוי ומ\"ס פלגא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "In the Mishnah's four cases, the result depends on whether the person or his ox did the act",
+   "problem": "This sentence belongs to the Mishnah topic (lines 34 to 44, cases on lines 37 to 44), not to Rav Acha's question (lines 26 to 34); it does not follow from anything in this topic.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "שורו שבייש פטור והוא שבייש חייב"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Gemara, citing the baraita",
+   "problem": "The quotation opens with tnan and is our Mishnah, not a baraita; the step text itself calls it the Mishnah.",
+   "fix": "Gemara, citing the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "בצריך לאפרו תנן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].display.whats",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S2",
+   "rule": "P1 states the continuation that only 35a shows",
+   "quote": "By this comparison the person too does not need the fire or its ash, and still the Mishnah calls him liable with his life. That would go against Rabbi Abbahu",
+   "problem": "The amud stops at \"af\". What follows about the person, and that the Mishnah then contradicts the teaching, is only on 35a.",
+   "fix": "Stop at: just as his ox does not need it, so too... The sentence is cut off here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51
+    ],
+    "quote": "מה שורו דלא קבעי ליה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the Hebrew line",
+   "quote": "Rabbi Yehuda said above that the one who damaged takes a share of the gain,",
+   "problem": "The line reads: five sela. \"A tam, which is lighter, all the more so\" - so we see. The English shown belongs to another line (entry 24).",
+   "fix": "five sela. \"A tam, which is lighter, all the more so\" - so we see",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "תם הקל לא כ\"ש"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English says something else than the Hebrew line",
+   "quote": "five sela. \"For a tam, which is lighter, all the more so\" - so we see",
+   "problem": "The line reads that Rabbi Yehuda said above that the one who damaged takes a share of the gain. The English shown belongs to entry 8.",
+   "fix": "Rabbi Yehuda said above that the one who damaged takes a share of the gain,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "ר\"י לעיל דמזיק שקיל בשבחא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "if so, that Rabbi Yehuda does derive",
+   "problem": "The Hebrew says Rabbi Yehuda does NOT derive the rule (dela darish).",
+   "fix": "pays more than half the damage\" - if so, that Rabbi Yehuda does not derive",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "א\"כ דלא דריש"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong ruling",
+   "quote": "set fire to a stack of grain on Shabbat, he is exempt",
+   "problem": "The Hebrew says chayav (liable).",
+   "fix": "set fire to a stack of grain on Shabbat, he is liable\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "שהדליק את הגדיש בשבת חייב"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "P16 and S2: a claim that rests on another amud, outside a background item",
+   "quote": "For Rabbi Yehuda, half of a drop in the carcass's value would fall on the owner of a tam",
+   "problem": "This premise is Rava's explanation on 34a (and is rejected on line 11); it is stated as fact in a step with no attribution or continued-from mark.",
+   "fix": "Say that on Rava's explanation at the end of the previous amud this would follow, or leave it to the background item.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "תם חמור ממועד"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise present in another field of the topic",
+   "quote": "one Sage gives it to the injured party, and the other gives half",
+   "problem": "The two Sages are not named here; only step 6 says that the first is Rabbi Meir.",
+   "fix": "Rabbi Meir gives it to the injured party, and Rabbi Yehuda gives half."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 309,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Printed letters of the Vilna page and Rashi against a scan",
+  "Cross-references Rashi cites (10b, 26a, tractate Shabbat) beyond what the packet shows"
+ ]
+}
