@@ -1,0 +1,231 @@
+{
+ "reviewId": "mc1-42b-c7",
+ "daf": "42b",
+ "pageReading": "Lines 1-2: the answer begun on 42a: one ruling where they erred (by a sixth, Rashi), one where they did not. If no error, what is the protest? About directions; Rashi: south portion against north portion beside his mother's field.\nLines 2-5: Rav Nachman: brothers who divided are like purchasers; three rules (less than, more than, exactly a sixth).\nLines 5-20: Rava limits each: no agent appointed; no agreement on the court's appraisal (mishna, Rabban Shimon ben Gamliel: sale stands; Rashi: Rava follows him); movables only, as land has no overcharge, and land only if divided by value, not by measure, like Rabba: measure, weight and number go back even below the overcharge amount.\nLines 20-26: mishna of one who sends a fire through a deaf-mute, shoteh or minor: exempt in human law, liable in Heaven's; through a competent person, that person is liable. Why not agency? No agent for transgression: words of the master or of the student?\nLines 26-32: baraita on misuse: agent who carried out his agency, the householder committed misuse. Answer: misuse is learned from teruma, sin and sin.\nLines 32-36: derive from it generally? No: misuse and misappropriating a deposit are two verses that come as one and do not teach.\nLines 36-44: baraita: Beit Shammai, liable for thought as for deed; Beit Hillel, only when he puts forth his hand; the extra verse teaches his slave or agent.\nLines 44-46: fits Beit Hillel; for Beit Shammai the objection is cut off at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "יכולים למחות ברוחות"
+   },
+   "problem": "The page states no halachic ruling here. The lines only explain what Shmuel's \"they can protest\" means, against Rav Nachman who disagrees; the topic is analytical, so a bottom line must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "כדרבה דאמר רבה כל"
+   },
+   "problem": "Neither the Gemara nor Rashi on this amud mentions the Rambam or any later ruling.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava goes through Rav Nachman's four rules in order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "פחות משתות נקנה מקח יתר על שתות"
+   },
+   "problem": "Rav Nachman gives three rules (less than a sixth, more than a sixth, exactly a sixth), and Rava limits those three. The topic itself lists three.",
+   "fix": "Rava goes through Rav Nachman's three rules in order"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabba",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "והא דאמרן שתות קנה"
+   },
+   "problem": "This limit continues the series that opens with \"Rava said\" on lines 5 to 6. Rabba is quoted only from line 18, for the rule about measure, weight and number.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that no one can set a price exactly",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אין כל אדם יכול לצמצם הדמים"
+   },
+   "problem": "This reason is not in the Gemara, which gives only Rabba's rule. It is Rashi's explanation of \"it goes back\".",
+   "fix": "Rashi explains that no one can set a price exactly, but an error in measuring is a mistake."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page (later practice)",
+   "quote": "The Rambam rules in accordance with this view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "הניחא לב\"ה אלא לב\"ש"
+   },
+   "problem": "Nothing on this amud mentions the Rambam, and the discussion is still open at its foot, so there is no settled \"this view\".",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is obligated in human law and liable in the law of Heaven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "פטור מדיני אדם וחייב בדיני שמים"
+   },
+   "problem": "The mishna says the sender is exempt in human law. The step says the opposite, and contradicts the topic's own overview and misconception.",
+   "fix": "is exempt in human law and liable in the law of Heaven"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "if he carried out his agency, the householder committed misuse",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "שתות צריך להחזיר אונאה"
+   },
+   "problem": "The Hebrew is about an error of exactly a sixth, where the overcharge must be returned. The English is the translation of Rashi line 37 about misuse.",
+   "fix": "which we said, a sixth, he must return the overcharge\", they said it only"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "which we said, a sixth, he must return the overcharge",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "אם עשה שליחותו בעל הבית מעל"
+   },
+   "problem": "The Hebrew says that if the agent carried out his agency, the householder committed misuse. The English is the translation of Rashi line 16 about overcharge.",
+   "fix": "\"if he carried out his agency, the householder committed misuse\" -"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 dropped negative",
+   "quote": "after \"if he did put forth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "בתר אם לא שלח"
+   },
+   "problem": "Rashi quotes the verse \"if he did NOT put forth his hand\". The negative is missing, which reverses the verse.",
+   "fix": "\"For every matter of trespass\" - after \"if he did not put forth"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed term",
+   "quote": "that he becomes exempt for accidents by putting forth a hand",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55
+    ],
+    "quote": "שנתחייב באונסין בשליחות יד"
+   },
+   "problem": "The Hebrew says that he becomes liable for accidents through misappropriation, not exempt.",
+   "fix": "only\" - that he becomes liable for accidents by putting forth a hand"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 338,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page: no scan in the packet.",
+  "Parallel sources cited by page (Ketubot 99b, Bava Kamma 59b, Bava Metzia 49b, Meila 18b) and verses were judged from memory only, since no source texts are in the packet.",
+  "Whether the related sugya ids on 42a and 43a match those pages beyond the context lines given."
+ ]
+}

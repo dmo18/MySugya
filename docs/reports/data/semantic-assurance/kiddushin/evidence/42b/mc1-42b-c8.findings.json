@@ -1,0 +1,230 @@
+{
+ "reviewId": "mc1-42b-c8",
+ "daf": "42b",
+ "pageReading": "Lines 1-2 (continued from 42a): one ruling is where they erred, the other where they did not; if no error, what can they protest? The locations. Lines 2-5: Rav Nachman: brothers who divide are like purchasers; under a sixth the purchase stands, over a sixth it is void, a sixth it stands and the overcharge is returned. Lines 6-20: Rava limits each: under a sixth only if no agent was appointed (else 'I sent you to help, not harm'); over a sixth only if they did not say to divide by the court's appraisal (else the sale stands, citing the mishna on judges' appraisal, Sages versus Rabban Shimon ben Gamliel); a sixth is returned only for movables, land has no overcharge, and that only if divided by value, not by measure, as Rabba (measure, weight, number return even below overcharge). Lines 20-26: mishna on sending a fire by deaf-mute, imbecile, minor (exempt by man, liable by Heaven) or competent person (he is liable); why not agent like himself; no agent for transgression, master's words versus student's. Lines 26-30: baraita on misuse: householder liable when agent did his errand; misuse differs, gezera shava 'sin' from teruma (30-32). Lines 32-35: derive from it? Misuse and misappropriating a deposit are two verses as one and do not teach. Lines 35-44: baraita, Beit Shammai and Beit Hillel on 'every matter of trespass' (thought as deed versus actual use; slave or agent). Lines 44-46: fine for Beit Hillel; for Beit Shammai the question opens and breaks off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שהיתה לו שם שדה סמוכה לה"
+   },
+   "problem": "Neither the Gemara nor Rashi says anything about later practice; Rashi only gives the example of the north and south portions.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows this conclusion: A division can be free of error and still leave an heir with something to protest: where his portion lies.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "יכולים למחות ברוחות"
+   },
+   "problem": "The page states no halachic ruling here; the Gemara only reconciles the statements, and the write-up derives a ruling and calls it halacha.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "\"by the court's appraisal\" - that which was said, that with more than",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "חלק בדרום אומר נוח לי חלק בצפון"
+   },
+   "problem": "The English shown for this line translates Rashi line 6; the Hebrew speaks of one whose portion is in the south preferring the north beside his field.",
+   "fix": "a portion in the south says: a portion in the north suits me, for he had there a field next to it"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "a portion in the south says: a portion in the north suits me, for he had there a field next to it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "בשומא דבי דינא"
+   },
+   "problem": "The English shown for this line translates Rashi line 2; the Hebrew is the heading 'by the court's appraisal' and the start of the comment on more than a sixth.",
+   "fix": "\"By the court's appraisal\" - that which was said, that with more than"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava goes through Rav Nachman's four rules in order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     5
+    ],
+    "quote": "פחות משתות נקנה מקח יתר על שתות"
+   },
+   "problem": "Rav Nachman's ruling has three rules (less than, more than, exactly a sixth), and Rava qualifies those three; the land by value or measure limit is a limit on his own third qualification. The topic's own display says three limits.",
+   "fix": "Rava goes through Rav Nachman's three rules in order"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "is obligated in human law and liable in the law of Heaven",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "פטור מדיני אדם וחייב בדיני שמים"
+   },
+   "problem": "The mishna says he is exempt in human law.",
+   "fix": "is exempt in human law and liable in the law of Heaven"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דברי מי שומעים"
+   },
+   "problem": "Nothing on the page or in Rashi speaks of doubt or of treating doubts stringently.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita: Beit Shammai and Beit Hillel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ונילף מינה משום"
+   },
+   "problem": "The suggestion to derive from misuse is the anonymous Gemara's own question; the baraita of Beit Shammai and Beit Hillel only begins at line 36.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (Rashi's words credited to the Gemara)",
+   "quote": "The Gemara states: every matter of transgression, that there is an agent for it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "לכל דבר עבירה דיש שליח"
+   },
+   "problem": "These words are Rashi's explanation of 'let us derive from it', not a statement of the Gemara; the Gemara goes on to reject the derivation.",
+   "fix": "Rashi explains: for every matter of transgression, that there is an agent for it."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "to be exempt for all accidents that happen to it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "להתחייב בכל אונסין"
+   },
+   "problem": "The Hebrew says he becomes liable for all accidents, not exempt.",
+   "fix": "to be liable for all accidents that happen to it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S3",
+   "rule": "P14: the Rashi catchword is not a comment",
+   "quote": "it is a comment of its own",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ניליף"
+   },
+   "problem": "The lone word at the foot is the next amud's first Rashi word, a catchword, not a comment of its own.",
+   "fix": "Catchword: 'Let us derive', the first word of the next amud's Rashi.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 378,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 14
+ },
+ "notChecked": [
+  "Printed letters against a Vilna scan.",
+  "External references cited by Rashi or the English (Bava Metzia 49b, Ketubot 99b, Me'ila 18b, Bava Kamma 59b) beyond what the packet shows."
+ ]
+}

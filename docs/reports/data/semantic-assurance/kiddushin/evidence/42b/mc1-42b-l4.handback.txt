@@ -1,0 +1,8 @@
+Claim ledger audit mc1-42b-l4, Kiddushin 42b.
+1. Entries filled: 208 of 208 in three topics (59, 65 and 84): 177 semantic, 31 metadata with a specific note each.
+2. Claims quoted: 336 (287 from the Gemara lines, 39 from Rashi, 10 from 42a for background, the continued speaker label and related-topic reasons).
+3. Defects recorded: S1 0, S2 0, S3 0. All sweep categories are found: false.
+4. Checker result: ledger check PASS on the final file. The first run failed only because topic s01 had no continuity declaration for its 42a quotes; I added one (42a lines 32 to 42). No quote was changed.
+5. Judgement calls for the lead: (a) in topic s03, display.whats says the question for Beit Shammai "is raised again as the amud ends". I did not record it as a defect, because the word printed at the foot (line 46, "let us derive") repeats the question word of line 32 and the field does not say how it goes on; a strict reader of P1 could rate it otherwise. (b) dafEndState is filled per topic: s01 and s02 COMPLETE, because they close before the foot of the amud, and s03 MID_ARGUMENT, because the objection for Beit Shammai is cut off there. (c) I have no problem to report in the Sefaria English or the Hebrew layout, but I read those only as an aid and did not audit them.
+I worked only from the packet, the standard, the brief and the template. The checker proves that each quote stands on its cited line; that the quote supports the claim is my own reading.
+Files: /home/user/run/m/42b-l4/ledger.json and the identical copy /home/user/run/m/42b-l4/mc1-42b-l4.ledger.json.
