@@ -80,6 +80,11 @@ Rules of independence:
    "and he (the pure man) shall purify him (the impure man) on the seventh
    day", not "and he shall purify himself". Getting the actor or the person
    acted on wrong changes the meaning (S1 under P7).
+   Then ask of each topic whether a learner who sees only the write-up can
+   follow it: does every answer state the premise that makes it an answer, and
+   is every "this one", "that one" and "the other" identified? What is missing
+   and stands in this page's Gemara or Rashi is S2 under P21, with the Hebrew
+   quoted.
 5. Check each topic's line range and each source link.
 6. Compare the write-up with the English shown beside the same lines. If
    they disagree, decide from the Hebrew which one is wrong. Check the shown

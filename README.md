@@ -125,9 +125,9 @@ MySugya/
 - **Chapters:** 8
 - **Access:** `?module=yoma`, default module
 
-### Kiddushin (in part)
+### Kiddushin
 
-- **Daf Range:** 42a-44b only, 6 pages, 17 sugyot; a sugya shows "Not yet checked" until its page has a measured record
+- **Daf Range:** 2a-82b, the whole tractate, 162 pages
 - **Access:** `?module=kiddushin&daf=42a`
 - **Details and gates:** `modules/kiddushin/MODULE.md`, `npm run validate:offline:kiddushin`
 

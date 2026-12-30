@@ -607,11 +607,19 @@ def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) 
                     x["verdictAsWritten"] = "PLANTED"
                     x["verdict"] = "REJECTED"
                 rul[rid][fid] = x
+        row = {"adjudicatorId": aid, "adjudicatorModel": agents[aid]["model"], "agentId": agents[aid]["agentId"], "rulings": rul}
         if r.get("ledgerRulings"):
-            if not a.get("ledgerReview"):
+            # Rulings on a ledger draft that is not a review of its own (one
+            # auditor carried the same ledger on to a later version) are kept
+            # word for word with the reason. They never count for the page.
+            why = str(a.get("earlierLedgerDraft") or "").strip()
+            if a.get("ledgerReview"):
+                rul[a["ledgerReview"]] = r["ledgerRulings"]
+            elif len(why) >= 30:
+                row["earlierLedgerDraftRulings"] = {"why": why, "rulings": r["ledgerRulings"]}
+            else:
                 raise SystemExit(f"{aid} has ledger rulings but plan names no ledgerReview")
-            rul[a["ledgerReview"]] = r["ledgerRulings"]
-        ind.append({"adjudicatorId": aid, "adjudicatorModel": agents[aid]["model"], "agentId": agents[aid]["agentId"], "rulings": rul})
+        ind.append(row)
         shutil.copy(work / f"{aid}.handback.txt", ev / f"{aid}.handback.txt")
     for f in sorted(work.glob(f"mc1-{daf}-x*")):
         shutil.copy(f, ev / f.name)

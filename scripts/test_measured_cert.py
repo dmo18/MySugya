@@ -33,7 +33,7 @@ def packet() -> dict:
         "rashi": [
             {"n": 1, "he": "הותרה. אין צריך לחזר:", "en": "Permitted - there is no need to seek out pure priests at all.", "linkedGemaraLineIds": ["demo-002a-l01"]},
             {"n": 2, "he": "דחויה. בקושי:", "en": "Overridden - only with difficulty is the impurity set aside here.", "linkedGemaraLineIds": ["demo-002a-l01"]},
-        ] + [{"n": i, "he": "מלה אחת שתים", "en": f"Filler helper line number {i} that is long enough to be exchanged.", "linkedGemaraLineIds": ["demo-002a-l01"]} for i in range(3, 10)],
+        ] + [{"n": i, "he": "מלה אחת שתים", "en": f"Filler helper line number {i} that is long enough to be exchanged.", "linkedGemaraLineIds": ["demo-002a-l01"]} for i in range(3, 16)],
         "writeup": {"summary": "s", "glossary": [], "sugyot": [{
             "index": 0, "id": "t1", "lineRange": {"startVilnaLine": 1, "endVilnaLine": 3},
             "authored": {
@@ -98,7 +98,8 @@ def test_seeds() -> None:
     findings = {"findings": [{"id": f"F{i}", "severity": "S1", "paths": [s["paths"][0]]} for i, s in enumerate(k1["seeds"][:-1])]}
     sc = mc.score_seeds(k1, findings)
     check(sc["caught"] == sc["planted"] - 1, "score counts caught plants")
-    check(sc["valid"] is False, "a review with fewer than the minimum plants is not valid")
+    few = dict(k1, seeds=k1["seeds"][:4])
+    check(mc.score_seeds(few, findings)["valid"] is False, "a review with fewer than the minimum plants is not valid")
     # --avoid-path (16a to 20b, 2026-12-17): plants stay off the avoided paths,
     # and the key it returns is exactly seed_packet's for the seed it records.
     import re as _re
@@ -129,6 +130,15 @@ def test_seeds() -> None:
             break
     else:
         check(False, "no ruling-fill was planted on a null finalRuling in 29 tries")
+    # Scheme 3 (2026-12-30): no stock sentence is planted, and a key made
+    # under an older scheme still recomputes as it was.
+    stock = [x.strip() for x in mc.BEYOND_PAGE] + ["The halacha follows this conclusion"]
+    new = [e["after"] for r in range(1, 60) for sd in mc.seed_packet(p, r)[1]["seeds"] for e in sd["edits"]]
+    check(not any(s in str(x) for s in stock for x in new), "scheme 3 plants no stock sentence")
+    old = [mc.seed_packet(p, r, scheme=2)[1] for r in range(1, 60)]
+    check(all(k["seedScheme"] == 2 for k in old)
+          and any(s in str(e["after"]) for k in old for sd in k["seeds"] for e in sd["edits"] for s in stock),
+          "scheme 2 keys keep the errors they had")
     findings["findings"][0]["severity"] = "S3"
     check(mc.score_seeds(k1, findings)["underrated"] == 1, "a plant reported below the bar is counted as underrated")
     spam = {"findings": [{"id": f"S{i}", "severity": "S3", "paths": [s["paths"][0]]} for i, s in enumerate(k1["seeds"])]}
@@ -161,7 +171,7 @@ def evidence(root: Path, catch: dict | None = None, rulings: dict | None = None)
     ev = mc.evidence_dir("demo", "2a")
     ev.mkdir(parents=True, exist_ok=True)
     catch = catch or {}
-    for rid, rng in (("d1", 2), ("c1", 2), ("c2", 3)):
+    for rid, rng in (("d1", 2), ("c1", 2), ("c2", 5)):
         _, key = mc.seed_packet(packet(), rng)
         n = catch.get(rid, len(key["seeds"]) - 1)
         findings = {"reviewId": rid, "pageReading": "x", "findings": [
@@ -662,9 +672,11 @@ def test_v12() -> None:
                   "a planted-match S1 finding needs a ruling")
             # a finding about clean text cannot be dismissed as PLANTED alone
             key = mc._load(str(ev / "mc1-2a-c1.key.json"))
-            path0 = key["seeds"][0]["paths"][0]
+            # A plant whose old wording stands nowhere in the seeded text.
+            sd0 = next(x for x in key["seeds"] if x["kind"] == "layer-swap")
+            path0 = sd0["paths"][0]
             real = [{"id": "R1", "severity": "S1", "paths": [path0], "problem": "The speaker is wrong",
-                     "quote": str(key["seeds"][0]["edits"][0]["before"])}]
+                     "quote": str(sd0["edits"][0]["before"])}]
             meta = evidence_v12(root, extra={"mc1-2a-c1": real},
                                 rulings={"mc1-2a-c1": {"R1": {"verdict": "PLANTED", "reason": "Reports the planted error at this path."}}})
             check(any("independent adjudicator" in x or "only for a finding" in x for x in mc.build_record("demo", "2a", meta)[1]),

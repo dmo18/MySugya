@@ -53,6 +53,9 @@ glossary) may rest on any line of the same daf, and on nothing else.
 - The accepted coordinate convention that the final raw line of a daf
   may be owned by no sugya's lineRange.
 - Style preference alone.
+- A premise that this page's Gemara or Rashi supplies. Stating it is not
+  beyond the page, and leaving it out where a step depends on it is itself a
+  defect (P21 of `docs/certification-standard.md`, 2026-12-30).
 
 A reviewer who rejects a field must name the checklist item it violates.
 An observation that fits no item is an advisory and does not reject.
