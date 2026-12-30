@@ -1,0 +1,263 @@
+{
+ "reviewId": "mc1-47b-c4",
+ "daf": "47b",
+ "pageReading": "Lines 1-6: continuing Rabbi Shimon ben Elazar (a loan is like a deposit), the Gemara argues the tannaim differ only over a loan with less than a perutah left, and all agree betrothal with a loan works. Lines 6-16: Rava says the baraita is corrupt and corrects it: with a loan, even if a perutah is left, she is not betrothed. Lines 16-28: what do they dispute about a loan; Rabba reports the study hall view (owner's possession for retraction and for accidents) and answers that all agree on accidents, the dispute being retraction only. Lines 28-34: Rav Huna's borrowed ax does not depend on this. Lines 34-41: baraita of Rabbi Meir and the Sages on a promissory note; Gemara asks which note, proposes her own, rejects: a note of others, loan by document and oral loan. Lines 41-52: for a loan by document, Rabbi and the Sages on acquiring letters; or Rav Pappa's formula; or Shmuel's statement, cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "everyone disagrees that a woman betrothed with a loan is betrothed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "דכולי עלמא מקדש במלוה מקודשת"
+   },
+   "problem": "The Gemara says that everyone agrees a woman betrothed with a loan is betrothed. The text says the opposite.",
+   "fix": "everyone agrees that a woman betrothed with a loan is betrothed"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement; P7",
+   "quote": "But everyone disagrees",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "אבל דכ\"ע"
+   },
+   "problem": "דכולי עלמא opens the Gemara words \"but everyone [agrees]\" (lines 5 and 6: מקודשת). The English says everyone disagrees.",
+   "fix": "\"But everyone"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate its line; P7",
+   "quote": "a perutah's worth, he has taken hold of [the coins], and",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "כיון שנגנב ונתחייבה בו"
+   },
+   "problem": "The English does not translate this line. It belongs to the line about a perutah and taking hold of the coins (entry 28).",
+   "fix": "that if it is stolen she will pay him for it. \"It is the same as a loan\" - since it was stolen and she became obligated for it, it turns out to be"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English does not translate its line; P7",
+   "quote": "that if it is stolen she will pay him for it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שוה פרוטה הרי החזיק בהם"
+   },
+   "problem": "The English is that of entry 4 (stolen, she pays). This line says that a perutah worth, and he has taken hold of the coins.",
+   "fix": "a perutah's worth, he has taken hold of [the coins], and"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "it is stolen she is obligated for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "איגנוב לא אחייבא ביה"
+   },
+   "problem": "The Hebrew says that if it is stolen there is no liability for it (no responsibility was accepted). The English drops לא and reverses it.",
+   "fix": "it is stolen she is not obligated for it, but if she accepted"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 added claim about later practice",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "ובמלוה אע\"פ שנשתייר הימנה שוה פרוטה"
+   },
+   "problem": "Nothing on the page says that anything became accepted practice later. The lines only correct the wording of the baraita.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "difference between the three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     22
+    ],
+    "quote": "דמר סבר מלוה ברשות לוה קיימא"
+   },
+   "problem": "There are two opinions (מר and מר) and two issues (taking the loan back and accidents), not three. The number three appears across these fields (\"the three questions\", \"The three sides\", \"the three opinions\").",
+   "fix": "the two questions / The two sides / the difference between the two opinions"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that Rabbi Shimon ben Elazar holds that it is in the owner's possession, so the man is giving it to her now.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "השתא הוא דיהבה ניהליה"
+   },
+   "problem": "That the man is giving it to her now is Rashi's explanation. The Gemara on these lines says only מר and מר and does not say this.",
+   "fix": "Rashi explains that Rabbi Shimon ben Elazar holds that it is in the owner's possession, so it is only now that he gives it to her."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line filled in",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מלוה ברשות בעלים לחזרה איכא"
+   },
+   "problem": "The topic states no ruling. Rabbah only explains what the dispute is about.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rav Pappa for Rabbi Meir)",
+   "quote": "Rav Pappa says she is betrothed, and the Sages say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ר\"מ אומר מקודשת וחכ\"א אינה מקודשת"
+   },
+   "problem": "The one who says she is betrothed, against the Sages, is Rabbi Meir. The topic gives Rav Pappa throughout.",
+   "fix": "Rabbi Meir says she is betrothed, and the Sages say she is not; the dispute is between Rabbi Meir and the Sages."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[7].label",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[7].text",
+    "sugyot[2].argumentFlow[8].label",
+    "sugyot[2].argumentFlow[8].text",
+    "sugyot[2].argumentFlow[9].text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (Rabbi Meir for Rav Pappa)",
+   "quote": "Rabbi Meir said: one who sells a note to another must write for him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "דאמר רב פפא האי מאן"
+   },
+   "problem": "The rule about writing \"acquire it and all its lien\" is Rav Pappa's, not Rabbi Meir's, and the views held or not held are Rav Pappa's.",
+   "fix": "Rav Pappa's rule; Rav Pappa said; holds like Rav Pappa."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Baraita: Rabbi; the Sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "האי שטר חוב היכי דמי"
+   },
+   "problem": "The question of what note is meant is asked by the anonymous Gemara. No baraita, Rabbi or Sages speak on these lines.",
+   "fix": "Gemara"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 462,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi and Gemara letters against a printed Vilna page",
+  "Verse or outside-source comparison: none needed or available"
+ ]
+}
