@@ -1,33 +1,25 @@
 {
   "schemaVersion": "1.0",
   "type": "measured-batch",
-  "module": "yoma",
+  "module": "kiddushin",
   "pages": [
     {
       "schemaVersion": "1.0",
       "type": "semantic-daf-repair",
-      "module": "yoma",
-      "daf": "48a",
+      "module": "kiddushin",
+      "daf": "35a",
       "sugyaIds": [
-        "yoma-048a-s01",
-        "yoma-048a-s02",
-        "yoma-048a-s03",
-        "yoma-048a-s04",
-        "yoma-048a-s05"
+        "kiddushin-035a-s01",
+        "kiddushin-035a-s02",
+        "kiddushin-035a-s03"
       ],
-      "firstReviewId": "mc1-48a-c2",
+      "firstReviewId": "mc1-35a-c5",
       "policy": {
         "sourceFirst": true,
         "independentSecondPassRequired": true,
-        "rawSourceImmutable": "except the one Sefaria segment named in missingSegment",
+        "rawSourceImmutable": true,
         "rashiTranslationsImmutable": true,
         "certificationRegistryRequired": true
-      },
-      "missingSegment": {
-        "sefariaRef": "Yoma.48a.12",
-        "vilnaLine": 32,
-        "authorization": "ownerApprovedMissingSegment",
-        "approval": "Owner (D) chose 'Fix all, including 48a' on the decision card about the outside audit, 2026-12-27: add the missing Gemara line and review the page again."
       }
     }
   ]
