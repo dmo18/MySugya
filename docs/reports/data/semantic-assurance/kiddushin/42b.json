@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "42b",
- "candidateFingerprint": "1da403a3907814fcdea5f7b10924974a0565068faf9ca1586a4b4763fae9554d",
+ "candidateFingerprint": "ce8aae23bb2b3ad5a38824f0cf01661e2b6180067c497c38239e899371a744f4",
  "layerFingerprints": {
   "writeup": "30955fc377b3335cc6250ad84872bdd1137d08604df21850400a5c11940b6dca",
   "rashiEn": "14b1420733b5ccf4b404d3e10e99484d8b14491f6a26fabf826ce84e23d72624",
   "rashiLink": "393b72627198d1aa48075998e88913ac57891af6e56af805f0c1bf2e5be446e7",
-  "segmentEn": "560ac8761ea2c7cb863a6be1611266111c416b5daa44d0324427529ff581c1aa",
+  "segmentEn": "465ddf9bcbdd801a7839b47515e2e2a1e442ca5190a4b8befdea2d9cbacf62b8",
   "layout": "a45541a583e95d7035e009f3fc1999e053b572d0c171163187d5a6d57c32e85d",
   "rashiHe": "c2527a4c2eb391558ed049462fddcbb504c624cc42d2c5c90ca63a0f4a803eb2"
  },
@@ -256,16 +256,83 @@
     "handback": "d6e47c6931a454279c74bf2d6c341c9aa117f3573b352ad4b338ec7d640f07c6"
    },
    "ledgerEntries": 208,
-   "ledgerClaims": 322,
+   "ledgerClaims": 322
+  },
+  {
+   "reviewId": "mc1-42b-c7",
+   "contextId": "a67d8ecfe85bcaa11",
+   "role": "confirmation",
+   "candidateFingerprint": "ce8aae23bb2b3ad5a38824f0cf01661e2b6180067c497c38239e899371a744f4",
+   "reviewerModel": "opus",
+   "agentId": "a67d8ecfe85bcaa11",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "ff935269800a695c3a37b138a87f42c5b9ae71a3ed766634fa2b51709347c911",
+    "handback": "4b2ee5915d76ee629f621317a46561d3432ce48681ac92ef9b95874f931077e4",
+    "key": "0aab142191cdb9eebedbd9728f37b933f6d18997dc2a6995b08ea51679a5b92f"
+   }
+  },
+  {
+   "reviewId": "mc1-42b-c8",
+   "contextId": "af0eb4df251d6ffb2",
+   "role": "confirmation",
+   "candidateFingerprint": "ce8aae23bb2b3ad5a38824f0cf01661e2b6180067c497c38239e899371a744f4",
+   "reviewerModel": "sonnet",
+   "agentId": "af0eb4df251d6ffb2",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "2ecdbcbf9c2dc0abafca5b8f7b5e165fcc7f58ad6e1e537acb5773651c755556",
+    "handback": "ef81f3d6231ecf04b09975d6011f716cb9548157082d219abc38633e58ebb249",
+    "key": "880f2bf7d6913d2c8e2d2a255a5deb2be7c16658c3887fddb019ab91594dda55"
+   }
+  },
+  {
+   "reviewId": "mc1-42b-l4",
+   "contextId": "a4b609a8e23f80bf1",
+   "role": "ledger",
+   "candidateFingerprint": "ce8aae23bb2b3ad5a38824f0cf01661e2b6180067c497c38239e899371a744f4",
+   "reviewerModel": "opus",
+   "agentId": "a4b609a8e23f80bf1",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "c3526c77455b78d81cd9ac33c3cdc49e8975341c0f906eca65a8c263e5f9ccc6",
+    "handback": "a3f951fbd32221a2929d026788f028aa4385eea2f3f8fecb5fa6b6377689c0ec"
+   },
+   "ledgerEntries": 208,
+   "ledgerClaims": 336,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "444fa0c9db778e7fda6cd6efe3d83eff296ca20b64c40be5970766fb6fdfd442",
- "independentRulingsSha256": "d2b0e27c41c104d62b0c9b29a3f4b7b7aaca7eefd7ba2f2bfcb0d42ba7e741e1",
+ "adjudicationSha256": "77c44ae354f716a31c0ec931e0ae088c8a37c9d078e0decebdbe2314a28a9464",
+ "independentRulingsSha256": "9b16f7f89b2779ef39e836227e2113e0dd069f9a8d4bf2c011b1f230e3f41e04",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -277,10 +344,12 @@
  ],
  "notes": [
   "No Rashi helper English of this page was changed in the first three versions.",
-  "2026-12-22, fourth version: a check of every Rashi comment with a negative, read as a whole across its printed lines (run by the merge thread after the owner's spot-check of Yoma 51b), found that the English of Rashi lines 54 to 56 said the opposite of אין לי שנתחייב באונסין בשליחות יד אלא בזמן ששלח בה יד הוא עצמו. Line 56 was corrected in its own Rashi pull request. The four S3 points logged on the third version were fixed in the same pass (two source links, one sentence of step 10 of the third topic, one phrase of the first topic's ahaMoment). The page was then measured again in full. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+  "2026-12-22, fourth version: a check of every Rashi comment with a negative, read as a whole across its printed lines (run by the merge thread after the owner's spot-check of Yoma 51b), found that the English of Rashi lines 54 to 56 said the opposite of אין לי שנתחייב באונסין בשליחות יד אלא בזמן ששלח בה יד הוא עצמו. Line 56 was corrected in its own Rashi pull request. The four S3 points logged on the third version were fixed in the same pass (two source links, one sentence of step 10 of the third topic, one phrase of the first topic's ahaMoment). The page was then measured again in full. Lead rulings of this version were written on fable; leadModel is kept as first recorded.",
+  "2026-12-30, accuracy run on Kiddushin 42a to 50b: Gemara English on this page was corrected after two blind outside checks (docs/reports/accuracy-run-kiddushin-42a-50b-2026-12-30.md). The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected English."
  ],
- "withdrawn": {
+ "roundLimitWaiver": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2KEuCDy6qJv4an3TDdJFqjfM",
   "date": "2026-12-30",
-  "reason": "The accuracy run on Kiddushin 42a to 50b (2026-12-30) found one Gemara English line on this page (l09) whose added explanation is misleading. The owner allowed one more review round for it (decision card cmsg_01S9Qp6SdGLURg9CpaL7vX2KEuCDy6qJv4an3TDdJFqjfM). The shown English changes, so the record is withdrawn until the page is measured again."
+  "reason": "The owner allowed one more review round for 42b (decision card, option 'Allow one more round') so that one misleading Gemara English line (l09) could be corrected. The page had used its four versions and its last version was clean, so no open finding could be escalated."
  }
 }
