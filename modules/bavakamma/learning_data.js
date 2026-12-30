@@ -124076,11 +124076,11 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Who shares in the gain when a carcass rises in value?",
-          whats: "The amud opens with an objection: a tam (an ox that has not gored three times) would be stricter than a mu'ad (an ox whose owner has been warned). A possible defense, that Rabbi Yehuda does say so elsewhere, is rejected: he said it about guarding, not about payment. A baraita shows him saying that a mu'ad was singled out to be stricter, so the owner of a tam surely does not pay more than the damage. Rabbi Yochanan then explains the dispute as one about a gain in the carcass's value: one Sage gives it to the injured party, and the other gives half. The Gemara connects this to what was difficult for Rabbi Yehuda in a baraita: if the one who damaged shares in the gain, might he come out ahead? Rabbi Yehuda replies by asking where we find a damager who gains, and adds the verse \"he shall surely pay\": owners pay, and owners do not take. The Gemara explains that the verse is needed even where the injured party has no loss.",
+          whats: "The amud opens with an objection: a tam (an ox that has not gored three times) would be stricter than a mu'ad (an ox whose owner has been warned). A possible defense, that Rabbi Yehuda does say so elsewhere, is rejected: he said it about guarding, not about payment. A baraita shows him saying that a mu'ad was singled out to be stricter, so the owner of a tam surely does not pay more than the damage. Rabbi Yochanan then explains the dispute as one about a gain in the carcass's value: one Sage, whom Rashi names as Rabbi Meir, gives it to the injured party, and the other, Rabbi Yehuda, gives half. The Gemara connects this to what was difficult for Rabbi Yehuda in a baraita: if the one who damaged shares in the gain, might he come out ahead? Rabbi Yehuda replies by asking where we find a damager who gains, and adds the verse \"he shall surely pay\": owners pay, and owners do not take. The Gemara explains that the verse is needed even where the injured party has no loss.",
           hint: "If the owner of the ox that gored has a share in the carcass's gain, can he end up with a profit?"
         },
         learning: {
-          learnerQuestion: "What do the two Sages disagree about, and how far does the damager's share in the carcass go?",
+          learnerQuestion: "What do the two Sages, Rabbi Meir and Rabbi Yehuda, disagree about, and how far does the damager's share in the carcass go?",
           coreTension: "Rabbi Yehuda raises, and rejects, two cases in which each side might take half the live ox and half the dead one. In one, the owner of a tam would pay more than the damage. In the other, he would come out with a profit.",
           coreMove: "The opening objection rejects a reading that makes a tam stricter than a mu'ad in payment. Rabbi Yochanan explains the dispute through the gain in the carcass's value, and in two cases Rabbi Yehuda rejects an equal split of both oxen.",
           resolution: "By Rabbi Yochanan's explanation, one Sage gives the whole gain to the injured party and the other gives him half. For Rabbi Yehuda, the damager may share in the gain, but he does not come out with a profit.",
@@ -124127,7 +124127,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A tam stricter than a mu'ad",
             speaker: "Abaye (continued from 34a)",
-            text: "A tam would be stricter than a mu'ad. Rashi explains that with a mu'ad the owner of the dead ox deals with the carcass, as it is written \"and the dead one shall be his\", meaning the injured party's.",
+            text: "A tam would be stricter than a mu'ad. Rashi explains that with a mu'ad the owner of the dead ox deals with the carcass, as it is written \"and the dead one shall be his\", meaning the injured party's. So with a mu'ad a drop in the carcass's value is the injured party's loss.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -124184,7 +124184,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "An expensive ox gores a cheap one",
             speaker: "Rabbi Yehuda, in a baraita",
-            text: "One might have thought that if an ox worth a maneh gored an ox worth five sela, and the carcass is worth a sela, each side takes half the live ox and half the dead one. Rashi notes that half the live ox is worth twelve and a half sela, while the injured party's own ox was worth five.",
+            text: "One might have thought that if an ox worth a maneh gored an ox worth five sela, and the carcass is worth a sela, each side takes half the live ox and half the dead one. Rashi notes that half the live ox is worth twelve and a half sela, while the injured party's own ox was worth five. So he would receive more than twice what he lost.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -124286,7 +124286,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "A cheap ox gores an expensive one",
             speaker: "Rabbi Yehuda, in a baraita",
-            text: "One might have thought that if an ox worth five sela gored an ox worth a maneh, and the carcass is worth fifty zuz, each side takes half the live ox and half the dead one. Rashi counts the damager's share: two and a half sela from the live ox and six and a quarter from the dead one.",
+            text: "One might have thought that if an ox worth five sela gored an ox worth a maneh, and the carcass is worth fifty zuz, each side takes half the live ox and half the dead one. Rashi counts the damager's share: two and a half sela from the live ox and six and a quarter from the dead one. Together that is more than the five sela that his own ox was worth.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -124307,7 +124307,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Where do we find a damager who gains?",
             speaker: "Rabbi Yehuda, in a baraita",
-            text: "Where do we find a damager who gains, that this one should gain? And it says \"he shall surely pay\": owners pay, and owners do not take. Rashi explains that the verse is about a mu'ad, but it has two words of payment, one for a tam and one for a mu'ad.",
+            text: "Where do we find a damager who gains, that this one should gain? And it says \"he shall surely pay\": owners pay, and owners do not take. Rashi explains that the verse is about a mu'ad, but it has two words of payment, one for a tam and one for a mu'ad. He also explains what \"gains\" means: a damager may share in the carcass's gain when he still loses by paying half the damage, but here he would lose nothing at all.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -124401,8 +124401,8 @@ const DAF_CONTENT = {
         ],
         quizSeeds: [
           {
-            question: "According to Rabbi Yochanan, what do the two Sages disagree about?",
-            answer: "The gain in the carcass's value. One holds that it belongs to the injured party, and the other holds that it is half.",
+            question: "According to Rabbi Yochanan, what do the two Sages, Rabbi Meir and Rabbi Yehuda, disagree about?",
+            answer: "The gain in the carcass's value. Rabbi Meir, as Rashi names him, holds that it belongs to the injured party, and Rabbi Yehuda holds that it is half.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -124477,7 +124477,7 @@ const DAF_CONTENT = {
             type: "derivation_principle",
             text: "Here the extra word \"too\" in \"and the dead one too they shall divide\" allows two teachings to be learned from the one verse."
           },
-          ahaMoment: "In Rashi's case, the injured party would get twenty-five from the live ox and ten from the dead one. The damage was twenty, so the damager would pay more than half of it, though less than all of it.",
+          ahaMoment: "In Rashi's case the damage is twenty. The injured party would get twenty-five from the live ox and ten from the carcass, thirty-five in all. The carcass, worth twenty, was his to begin with, so the damager would really pay fifteen: more than half the damage of twenty, which is ten, and less than all of it.",
           learningBlocker: "The question may seem already answered by the argument from a mu'ad. Rashi explains that this argument helps only when half the live ox is more than the whole damage. Here the payment is less than the whole damage but more than half.",
           memoryAnchor: "\"And the dead one too\": learn two things from it."
         },
@@ -124501,7 +124501,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "More than half the damage",
             speaker: "Rav Acha bar Tachlifa, to Rava",
-            text: "If so, we find that for Rabbi Yehuda a tam pays more than half the damage, and the Torah said \"and they shall sell the live ox and divide its money\". Rashi gives a case: an ox worth fifty gored an ox worth forty, and the carcass is worth twenty.",
+            text: "If so, we find that for Rabbi Yehuda a tam pays more than half the damage, and the Torah said \"and they shall sell the live ox and divide its money\". Rashi gives a case: an ox worth fifty gored an ox worth forty, and the carcass is worth twenty. The injured party would get twenty-five from the live ox and ten from the carcass, thirty-five in all. The carcass, worth twenty, was his to begin with, so the damager would really pay fifteen: more than half the damage of twenty, which is ten, and less than all of it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -124663,7 +124663,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Mishnah: liable for his ox or liable for himself",
-          whats: "The Mishnah says that a person can be liable for what his ox does and exempt when he does the same thing himself, and the other way around. If his ox shamed someone he is exempt, and if he did it himself he is liable. The same is so if the ox, or he, blinded his slave's eye and knocked out his tooth. In the next two cases it is reversed. If his ox wounded his father and mother, or set fire to a stack of grain on Shabbat, he is liable, and if he did it himself he is exempt. The Mishnah gives the reason: he is liable with his life.",
+          whats: "The Mishnah says that a person can be liable for what his ox does and exempt when he does the same thing himself, and the other way around. If his ox shamed someone he is exempt, and if he did it himself he is liable. The same is so if the ox, or he, blinded his slave's eye and knocked out his tooth. In the next two cases it is reversed. If his ox wounded his father and mother, or set fire to a stack of grain on Shabbat, he is liable, and if he did it himself he is exempt. \"Exempt\" here means exempt from paying. The Mishnah gives the reason: he is liable with his life.",
           hint: "How can a person be exempt for doing the very thing that he would be liable for if his ox did it?"
         },
         learning: {
@@ -124759,7 +124759,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "His father and mother",
             speaker: "Mishnah",
-            text: "If his ox wounded his father and mother he is liable. If he himself wounded his father and mother he is exempt.",
+            text: "If his ox wounded his father and mother he is liable. If he himself wounded his father and mother he is exempt from paying.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -124780,7 +124780,7 @@ const DAF_CONTENT = {
             type: "case",
             label: "A stack of grain on Shabbat",
             speaker: "Mishnah",
-            text: "If his ox set fire to a stack of grain on Shabbat he is liable. If he himself set fire to a stack of grain on Shabbat he is exempt. Rashi explains that for the ox he pays half the damage, because this is unusual behavior.",
+            text: "If his ox set fire to a stack of grain on Shabbat he is liable. If he himself set fire to a stack of grain on Shabbat he is exempt from paying. Rashi explains that for the ox he pays half the damage, because this is unusual behavior.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -124801,7 +124801,7 @@ const DAF_CONTENT = {
             type: "reason",
             label: "Liable with his life",
             speaker: "Mishnah",
-            text: "The reason is that he is liable with his life.",
+            text: "The reason is that he is liable with his life. One who sets a fire on Shabbat is liable with his life for breaking Shabbat, and so he does not also pay for the stack.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -124820,7 +124820,9 @@ const DAF_CONTENT = {
         ],
         conceptRefs: [],
         requiresUnderstanding: [],
-        prerequisiteKnowledge: [],
+        prerequisiteKnowledge: [
+          "Background from the Torah (Exodus 21:26 to 27): a master who blinds his slave's eye or knocks out his tooth must set the slave free. This is what \"liable\" means in the case of the slave."
+        ],
         misconceptions: [
           {
             misconception: "Whenever a person is liable for what his ox did, he is also liable if he does the same thing himself.",
@@ -124904,7 +124906,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Is one who wounds or kindles destructively liable on Shabbat?",
-          whats: "Rabbi Abbahu taught before Rabbi Yochanan that all who act destructively are exempt, except for one who wounds and one who kindles. Rashi explains that this is about Shabbat. Rabbi Yochanan told him to go and teach it outside: the part about wounding and kindling is not a mishnah. If you do say that it is a mishnah, then the one who wounds needs it for his dog, and the one who kindles needs the ash. The Gemara then quotes our Mishnah about the stack of grain on Shabbat, and compares the person with his ox: just as his ox does not need it. The sentence is cut off at the foot of the amud.",
+          whats: "Rabbi Abbahu taught before Rabbi Yochanan that all who act destructively are exempt, except for one who wounds and one who kindles. Rashi explains that this is about Shabbat. Rabbi Yochanan told him to go and teach it outside: the part about wounding and kindling is not a mishnah. If you do say that it is a mishnah, then the one who wounds needs it for his dog, and the one who kindles needs the ash. The Gemara then quotes our Mishnah about the stack of grain on Shabbat, and compares the person with his ox: just as his ox does not need it. The person, as the Mishnah said, is exempt from paying because he is liable with his life for Shabbat. The sentence is cut off at the foot of the amud.",
           hint: "If someone wounds or kindles on Shabbat only to destroy, is he liable like one who does it for a use?"
         },
         learning: {
@@ -124937,7 +124939,7 @@ const DAF_CONTENT = {
             type: "position",
             label: "Destructive acts, with two exceptions",
             speaker: "Rabbi Abbahu, before Rabbi Yochanan",
-            text: "All who act destructively are exempt, except for one who wounds and one who kindles. Rashi explains that this is about Shabbat, and that the reasons for the exceptions are given in tractate Shabbat.",
+            text: "All who act destructively are exempt, except for one who wounds and one who kindles. Rashi explains that this is about Shabbat, and that the reasons for the exceptions are given in tractate Shabbat. One is that a verse was needed to permit circumcision on Shabbat, so any other wound makes a person liable. The other is that the Torah forbade carrying out a death by burning on Shabbat, so kindling makes a person liable even when it is destructive.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -125000,7 +125002,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The stack of grain in our Mishnah",
             speaker: "Gemara, citing the Mishnah",
-            text: "We learned: if his ox set fire to a stack of grain on Shabbat he is liable, and if he himself set fire to a stack of grain on Shabbat he is exempt.",
+            text: "We learned: if his ox set fire to a stack of grain on Shabbat he is liable, and if he himself set fire to a stack of grain on Shabbat he is exempt. He is exempt from paying because, as the Mishnah said, he is liable with his life for kindling on Shabbat.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -125021,7 +125023,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "He is compared with his ox",
             speaker: "Gemara",
-            text: "The Mishnah teaches \"he\" as similar to \"his ox\": just as his ox does not need it. The sentence is cut off here.",
+            text: "The Mishnah teaches \"he\" as similar to \"his ox\": just as his ox does not need it. The sentence is cut off here. The comparison suggests that the person too has no need of the fire, though what follows from that is not said on this amud.",
             sourceRefs: [
               {
                 sourceType: "gemara",
