@@ -1,0 +1,346 @@
+{
+ "reviewId": "mc1-75b-c4",
+ "reviewerId": "mc1-75b-c4",
+ "daf": "75b",
+ "pageReading": "Lines 1-5: conclusion of Rav Dimi's account begun on 75a: Rabbi Elazar follows Rabbi Yishmael (Kutim are lion converts) and Rabbi Yishmael follows Rabbi Akiva (child of a gentile or slave and a Jewish woman is a mamzer). Lines 5-11: objection from Rabbi Yochanan in the name of Rabbi Yishmael, who derives from 'widow or divorced' that a gentile or slave disqualifies a woman. Lines 11-13: if the child were a mamzer this need not be said. Lines 13-16: rather Rabbi Elazar holds both. Lines 16-19: objection from Rabbi Elazar: mamzer only from an ervah punished by karet. Lines 19-23: rather, Ravin: three disputes. Lines 23-28: Rabbi Yishmael: lion converts, priests unfit (thorns, Rabba bar bar Chana). Lines 28-33: Rabbi Akiva: true converts, priests fit (chosen ones); forbidden because they did yibum with betrothed women; continues on 76a. Line 34 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabba holds that Kutim are lion converts",
+   "problem": "The first opinion belongs to Rabbi Yishmael, not Rabba.",
+   "fix": "Rabbi Yishmael holds that Kutim are lion converts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ישמעאל סבר כותים גירי אריות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabba holds that the Kutim are lion converts",
+   "problem": "The first opinion belongs to Rabbi Yishmael.",
+   "fix": "Rabbi Yishmael holds that the Kutim are lion converts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ישמעאל סבר כותים גירי אריות"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabba",
+   "problem": "The speaker of this position is Rabbi Yishmael. The step label also says Rabba.",
+   "fix": "Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ישמעאל סבר כותים גירי אריות"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabba: lion converts, unfit priests",
+   "problem": "The position is Rabbi Yishmael's.",
+   "fix": "Rabbi Yishmael: lion converts, unfit priests",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ישמעאל סבר כותים גירי אריות"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabba",
+   "problem": "These fields all give Rabbi Yishmael's opinion to Rabba.",
+   "fix": "Replace Rabba (the holder of the first opinion) with Rabbi Yishmael.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "ישמעאל סבר כותים גירי אריות"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "Rabbi Yishmael bar bar Chana",
+   "problem": "The amora is Rabba bar bar Chana; there is no Rabbi Yishmael bar bar Chana on the page.",
+   "fix": "Rabba bar bar Chana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "רבה בר בר חנה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer: a verse called a Mishnah",
+   "quote": "in the Mishnah",
+   "problem": "The words 'from among them' are from a verse (II Kings 17:32), not a Mishnah.",
+   "fix": "in the verse",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ויעשו להם מקצותם כהני במות"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not on the page",
+   "quote": "The halacha is in accordance with Rabbi Akiva.",
+   "problem": "No line states a ruling; the two opinions stand undecided, and the topic's own resolution says so.",
+   "fix": "(empty)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "עקיבא סבר כותים גירי אמת"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that this is about the Kutim and the priests who mixed among them.",
+   "problem": "The Gemara says only 'three disputes in the matter'; it is Rashi who says the matter is the Kutim and the priests.",
+   "fix": "Rashi explains that this is about the Kutim and the priests who mixed among them.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "בכותים וכהנים האמורים בקרא"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses the statement",
+   "quote": "a man whose betrothal is invalid is the one who does not bar her",
+   "problem": "Rashi says the man whose betrothal takes effect is the one who does not disqualify her from returning. The text says the opposite.",
+   "fix": "a man whose betrothal takes effect is the one who does not bar her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "שיש לו קידושין הוא דאינו פוסלה בביאתו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker or layer",
+   "quote": "Gemara",
+   "problem": "The question 'from where' is Rabbi Yishmael's own derivation, reported by Rabbi Yochanan, not the Gemara's; the next step names it correctly.",
+   "fix": "Rabbi Yochanan, in the name of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "משום ר' ישמעאל מנין"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped (P7)",
+   "quote": "he is the one who does disqualify her by his relations with her",
+   "problem": "The Hebrew says he is the one who does not disqualify her.",
+   "fix": "betrothal, he is the one who does not disqualify her by his relations with her",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "הוא דאינו פוסלה בביאתו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "(page 13a). \"They agree\" with each other \"that there is no mamzer",
+   "problem": "This English belongs to entry 27. Entry 20 says the child is a mamzer, specifically where there is.",
+   "fix": "betrothal with him, the child is a mamzer\", is specifically where there is,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "קידושין הולד ממזר דוקא ביש"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation (P7)",
+   "quote": "betrothal with him, the child is a mamzer\", is specifically where there is,",
+   "problem": "This English belongs to entry 20. Entry 27 says (page 13a): they agree with each other that there is no mamzer.",
+   "fix": "(page 13a). \"They agree\" with each other \"that there is no mamzer",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "מודים זה לזה שאין ממזר"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses the statement (P7)",
+   "quote": "children of those permitted by a negative commandment",
+   "problem": "The Hebrew means those liable for, that is forbidden by, a negative commandment, not permitted.",
+   "fix": "children of those forbidden by a negative commandment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "בני חייבי לאוין"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S2 or S3: resolution omits that the explanation is withdrawn",
+   "quote": "these lines give no answer",
+   "problem": "The Gemara's 'rather, when Ravin came' drops the explanation and replaces it with Ravin's account; the topic only says the objection is unanswered, so a learner may think the claim is left open.",
+   "fix": "Add that the Gemara then sets this explanation aside and brings Ravin's account instead.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אלא כי אתא רבין"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 380,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Verse references and Rashi page references were checked from knowledge only; no outside texts were opened.",
+  "The third of the three opinions is on the next amud."
+ ]
+}
