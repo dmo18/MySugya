@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-8b-c5",
+ "daf": "8b",
+ "pageReading": "Lines 1-3: end of a teaching begun earlier: this one (the Yom Kippur kohen gadol) is separated for holiness and his fellow priests touch him; that one (the priest burning the parah) for purity and they do not. Lines 3-4: whose view? R. Meir or R. Yosei; for R. Chanina Segan HaKohanim there would also be the sprinkling difference (Rashi 6-7). Lines 4-10: R. Yosei b'R. Chanina objects: days 1-3 may be the third, days 5-7 may be the seventh, but the fourth is neither. Lines 10-14: Gemara: sprinkling is a shvut and does not override Shabbat, so seven means apart from Shabbat, and likewise apart from the fourth. Lines 14-21: Rava: the kohen gadol depends on the month, so 3 Tishrei whenever it falls; the parah priest depends on us, so he is separated on Wednesday and his fourth day is Shabbat. Lines 21-28: baraita, R. Yehuda: the chamber was Balvati at first; because of money for the priesthood and yearly change like parhedrin it was called Parhedrin; Rashi supplies Shimon HaTzaddik, the Hasmonean kings, wicked priests and rebuilding. Lines 29-30: Mishnah: bakers separate only terumat maaser and challah (two items); Rashi: a chaver baker buying from an am haaretz, treated leniently about second tithe of demai. Line 31: granted terumah gedolah not, as taught in a baraita; line 32 is the catchword. Left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].argumentFlow[1].label",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name (P8)",
+   "quote": "R. Meir or Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "או ר\"מ או רבי יוסי"
+   },
+   "problem": "The Gemara assigns the teaching to R. Meir or R. Yosei. Rava is an amora and is not one of the two; the step's own source note and the page summary say R. Yosei.",
+   "fix": "R. Meir or R. Yosei"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].label",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava b'R. Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "רבי יוסי ברבי חנינא"
+   },
+   "problem": "The objection about the fourth day is raised by R. Yosei son of R. Chanina, not by a \"Rava son of R. Chanina\".",
+   "fix": "R. Yosei b'R. Chanina"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.oneLine",
+    "sugyot[0].display.shortSummary",
+    "sugyot[0].display.whats",
+    "sugyot[0].display.hint",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.reasoningPattern.notes",
+    "sugyot[0].argumentFlow[4].label",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].quizSeeds[3].question",
+    "sugyot[0].misconceptions[1].misconception",
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "אמר רבא הלכך כהן גדול"
+   },
+   "problem": "The conclusion on when each priest is separated is stated by Rava, not R. Yosei. The page summary and the step's source note say Rava.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line; beyond the page",
+   "quote": "R. Yehuda's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "לפיכך היו קוראין אותה לשכת פרהדרין"
+   },
+   "problem": "The baraita explains the history of a chamber name. No line of the topic states a halachic ruling or decides for R. Yehuda.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim that rests on lines outside the topic range",
+   "quote": "Rava rules that the priest who burns the parah is separated on the fourth day of the week",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מפרשינן ליה ברביעי בשבת"
+   },
+   "problem": "This closing sentence is Rava's ruling from lines 14-21, the previous topic. It has nothing to do with the chamber name in lines 21-28.",
+   "fix": "Delete the sentence beginning \"Rava rules that the priest who burns the parah\"."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "starts to cite a Mishnah when the amud ends",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "תרומה גדולה לא דתניא"
+   },
+   "problem": "The citation that begins at the foot of the page is introduced by \"detanya\", a baraita. The Mishnah was the earlier quotation in line 29. The topic's reasoningPattern note says baraita.",
+   "fix": "starts to cite a baraita when the amud ends"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.hint",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which three items did the Sages obligate bakers to separate",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "אלא תרומת מעשר וחלה"
+   },
+   "problem": "The Mishnah lists two items, terumat maaser and challah, and the quiz answer gives two.",
+   "fix": "Which two items did the Sages obligate bakers to separate"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ובנחתום חבר עסקינן"
+   },
+   "problem": "The whole step is Rashi's explanation (buying from an am haaretz, chaver baker, second tithe of demai). The Mishnah says none of it, as the topic's own misconception states.",
+   "fix": "Rashi"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "so they were stringent that he need not separate",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "הקילו עליו שאינו צריך"
+   },
+   "problem": "Rashi says they were lenient with him. The answer says the opposite, and contradicts its own question.",
+   "fix": "so they were lenient that he need not separate"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "therefore they were lenient in his purity",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "לכך החמירו בטהרתו"
+   },
+   "problem": "The Hebrew says they were stringent about his purity, which is why nobody may touch him.",
+   "fix": "therefore they were stringent in his purity,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite",
+   "quote": "and upon that one they do sprinkle all seven.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "וזה אין מזין עליו כל שבעה"
+   },
+   "problem": "The negative was dropped. Rashi's point is that one priest is sprinkled all seven days and the other is not.",
+   "fix": "and upon that one they do not sprinkle all seven."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "by his name; and so it turns out to be changed every year",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "איכא לספוקי שאם היה שביעי"
+   },
+   "problem": "This English belongs to Rashi line 40 about the chamber. Line 17 explains why the fourth day raises no doubt of a seventh.",
+   "fix": "is there doubt, for if it were the seventh"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "is there doubt, for if it were the seventh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "על שמו ונמצא מתחלפת כל שנה"
+   },
+   "problem": "This English belongs to Rashi line 17 about sprinkling. Line 40 says the chamber is called by his name and so changes every year.",
+   "fix": "by his name; and so it turns out to be changed every year"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-008b-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose gloss",
+   "quote": "renovate the chamber to reflect his own more elaborate tastes",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-008b-l24",
+    "quote": "כׇּל שְׁנֵים עָשָׂר חוֹדֶשׁ"
+   },
+   "problem": "Rashi (38-40) says each new priest demolished the chamber and built a finer one so that it would be called by his name; the gloss gives a renovation and a motive of taste.",
+   "fix": "the new appointee would demolish the chamber and build a finer one to be called by his name",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "'This one too' -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "הא איכא נמי האי"
+   },
+   "problem": "The opening words, joined over lines 5 and 6, mean \"but there is also this [difference]\". \"This one too\" can sound like a person.",
+   "fix": "[there is also] 'this' [difference] -",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 268,
+  "rashiLinesChecked": 50,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "The Mishnah in Demai, the full teaching on 8a and the linked sugyot on 8a and 9a, beyond the context lines in the packet.",
+  "Printed page images; only the line list in the packet was available."
+ ]
+}

@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "8b",
- "candidateFingerprint": "f535f9c52dc20de2e096fad6b48ba0c97a6c5239a58900b7766a85e0429761e9",
+ "candidateFingerprint": "7ca60d2e7ab52b09ecefdb80f72369ddf5a9c71e9021a86cf4f7963f019f2e71",
  "layerFingerprints": {
-  "writeup": "e4e2cac3b80a9969b779760af318d2c3d29fad8dd57d757a3dde290cd90496ad",
+  "writeup": "6d4131e33a33570924eae4299cfd8b941a4dd21a67e53447c3d74fafbe05374f",
   "rashiEn": "809341b02a0606c922e544593611a2df1bccb75419c52bf73f17e90908ee67e9",
   "rashiLink": "a660fb846e6678124174f508f6b2d73f3abe5497b75b1fc3e2f9cf827b286fa9",
   "segmentEn": "3b732ffe8b9b29053e7c5ab61849cba11f463b4dbb4b646bc3784bf357b3db13",
@@ -210,17 +210,94 @@
     "handback": "842b5e681a17aa5199a780b4d4e35b86557b013db223dc93d31dccdd611cde74"
    },
    "ledgerEntries": 176,
-   "ledgerClaims": 422,
+   "ledgerClaims": 422
+  },
+  {
+   "reviewId": "mc1-8b-c5",
+   "contextId": "a86c8c3c64167fc02",
+   "role": "confirmation",
+   "candidateFingerprint": "7ca60d2e7ab52b09ecefdb80f72369ddf5a9c71e9021a86cf4f7963f019f2e71",
+   "reviewerModel": "opus",
+   "agentId": "a86c8c3c64167fc02",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "9d9e662a71c959fd4d9898ec91f6466fabdd9a469a6bba0c18eeac92bb04e256",
+    "handback": "bdcff9e3b88f0db799058dac0a5e1396eec457f854e714c0718f58b675de84b8",
+    "key": "452ccf0a3225ca6177ebba45e5d168958d55a5bb1597fa6bfd8ec9b8aa1b4594"
+   }
+  },
+  {
+   "reviewId": "mc1-8b-c6",
+   "contextId": "a08586f1fa9d0015f",
+   "role": "confirmation",
+   "candidateFingerprint": "7ca60d2e7ab52b09ecefdb80f72369ddf5a9c71e9021a86cf4f7963f019f2e71",
+   "reviewerModel": "sonnet",
+   "agentId": "a08586f1fa9d0015f",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "fa304e04b8b459cd78d3696c9a620b871f26001591538801fa0982b122b6e49b",
+    "handback": "94e8ac22a8515cf3fb9bf39bea09d44f93e9a664857d0a6818a7b0a005cb31da",
+    "key": "89843c122db759497491a87908db5f4322c48451af15a6d11bfed3cf78fe5ac0"
+   }
+  },
+  {
+   "reviewId": "mc1-8b-l2",
+   "contextId": "a0abf98ad3c6c5859",
+   "role": "ledger",
+   "candidateFingerprint": "7ca60d2e7ab52b09ecefdb80f72369ddf5a9c71e9021a86cf4f7963f019f2e71",
+   "reviewerModel": "sonnet",
+   "agentId": "a0abf98ad3c6c5859",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "4c7201b6a84fc75e319d35999476367fc4dd4f1b0306113f936aa3e19df6351b",
+    "handback": "01f375e8f62c9c2bb92fe07ff9d25a59570dfdd92ab49de0c2b7ab623a04a072"
+   },
+   "ledgerEntries": 176,
+   "ledgerClaims": 512,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "13e023aac46de9babeae335878c071e9fa61f5e8f7eb9535eb890dd21c88d785",
- "independentRulingsSha256": "be7ef6f20727f02be0e53764111b5c8a77c4d9480ee89ab9bad8a979c16a3283",
+ "adjudicationSha256": "fd9b4f7ea7d2db3248d4105a1b887a716cd59ad167938f70ab770b73643faeef",
+ "independentRulingsSha256": "b35bc323fc6642377f7a9eb72485bdff4602f3aa475a262a5c358b139badb07c",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
+ "ownerFlaggedFindings": [
+  "mc1-8b-c5 F14"
+ ],
+ "ownerLayerFlags": [
+  "mc1-8b-c5 F14: segments[yoma-008b-l24].en: the gloss says the new High Priest renovated the chamber to suit his own tastes. Rashi (38 to 40) says he built a finer one so that it would be called by his name."
+ ],
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
@@ -231,6 +308,12 @@
  "notes": [
   "This record replaces the one withdrawn on 2026-12-11. That record was withdrawn because the seed keys of the reviews it counted as final could not be bound to the committed page. The page itself has not changed since. On 2026-12-16 two new blind reviewers (mc1-8b-e1, mc1-8b-e2) each read a freshly seeded packet built from the committed page, and only these two are counted here. The earlier reviews (mc1-8b-d1, mc1-8b-d2, mc1-8b-c1, mc1-8b-c2, mc1-8b-recheck) are not counted and are not listed as reviews; their findings and key files stay in the evidence folder as history, and the repairs they led to are listed above.",
   "The claim ledger (mc1-8b-ledger) is the one written for this final page; the program check was run again on the committed page on 2026-12-16 and passes.",
-  "mc1-8b-c1 and mc1-8b-c2 were reviews of packet e1ba708d31df, not of the packet e1/e2 reviewed, although the 2026-12-11 record labelled both with version ee59a013d8c4 (the reason that record was withdrawn). They carry a label that names their own packet here."
- ]
+  "mc1-8b-c1 and mc1-8b-c2 were reviews of packet e1ba708d31df, not of the packet e1/e2 reviewed, although the 2026-12-11 record labelled both with version ee59a013d8c4 (the reason that record was withdrawn). They carry a label that names their own packet here.",
+  "Opened again on 2026-12-30: two critics (docs/reports/two-critics-2026-12-30.md) found \"this one\" and \"that one\" used without saying which priest is meant (precedent P21). Both priests are now named in the fields that contrast them."
+ ],
+ "roundLimitWaiver": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2K7wppcXHjMrC6movjLqoaGZ",
+  "date": "2026-12-30",
+  "reason": "The owner chose \"Allow it for 8b\" on a decision card that asked to allow a fifth version of Yoma 8b past the four-version limit, for this page only. The owner was asked after the fifth version had already been reviewed."
+ }
 }
