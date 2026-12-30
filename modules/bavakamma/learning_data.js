@@ -294366,7 +294366,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "A tereifah who killed",
             speaker: "Gemara",
-            text: "If you do not say so, what do we do to a tereifah who killed a healthy person? Rashi explains that the tereifah is considered a dead man, and that he is exempt because the testimony against him is testimony that you cannot refute as conspiring testimony.",
+            text: "If you do not say so, what do we do to a tereifah who killed a healthy person? Rashi explains that the tereifah is considered a dead man, and that he is exempt because the testimony against him is testimony that you cannot refute as conspiring testimony. If false witnesses testified against him they would be exempt, since they planned to kill a man who is already considered dead. Testimony whose witnesses cannot be punished in this way is not accepted, so he is exempt too.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -294829,7 +294829,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Pain where there is damage",
             speaker: "Rav Zevid, in the name of Rabbah",
-            text: "The verse says, \"a wound for a wound\", to give payment for pain where there is damage. If you think it means an actual eye, just as this one had pain, that one also has pain. Rashi explains that he pays for the pain even though there is payment for the damage.",
+            text: "The verse says, \"a wound for a wound\", to give payment for pain where there is damage. If you think it means an actual eye, just as this one had pain, that one also has pain. Rashi explains that he pays for the pain even though there is payment for the damage. He adds that \"a burn for a burn\" is already written, so \"a wound for a wound\" is extra. If both had pain, no payment for pain would be needed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -294877,7 +294877,7 @@ const DAF_CONTENT = {
             type: "derivation",
             label: "Healing where there is damage",
             speaker: "Rav Pappa, in the name of Rava",
-            text: "The verse says, \"and he shall surely heal\", to give payment for healing where there is damage. If you think it means an actual eye, just as this one needs healing, that one also needs healing.",
+            text: "The verse says, \"and he shall surely heal\", to give payment for healing where there is damage. If you think it means an actual eye, just as this one needs healing, that one also needs healing. If both needed healing, no payment for healing would be needed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -295002,14 +295002,14 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Rav Ashi's shared word, and Rabbi Eliezer's \"actual\"",
-          whats: "Rav Ashi compares \"an eye for an eye\" with \"an ox for the ox\": the same Hebrew word, tachat (for), stands in both, and there it means money. The Gemara asks why not compare it instead with \"a life for a life\", which is meant literally. Each comparison has an advantage: one is damages from damages, the other is a person from a person. Rav Ashi then learns from \"for he afflicted her\", which has both. A baraita says in the name of Rabbi Eliezer that \"an eye for an eye\" is actual, and the Gemara is surprised. Rabbah's explanation is challenged by Abaye, and Rav Ashi explains that the estimate is made not on the injured person but on the one who caused the injury.",
+          whats: "Rav Ashi compares \"an eye for an eye\" with \"an ox for the ox\": the same Hebrew word, tachat (for), stands in both, and there it means money. The Gemara asks why not compare it instead with \"a life for a life\", which is meant literally. Each comparison has an advantage: one is damages from damages, the other is a person from a person. Rav Ashi then learns from \"for he afflicted her\", which has both. In that verse (Deuteronomy 22:29) a man who raped a young woman pays her father fifty pieces of silver \"for he afflicted her\". A baraita says in the name of Rabbi Eliezer that \"an eye for an eye\" is actual, and the Gemara is surprised. Rabbah's explanation is challenged by Abaye, and Rav Ashi explains that the estimate is made not on the injured person but on the one who caused the injury.",
           hint: "When Rabbi Eliezer says \"an actual eye\", can he still mean a payment of money?"
         },
         learning: {
           learnerQuestion: "Which verse should \"an eye for an eye\" be compared with, and what does Rabbi Eliezer mean by \"actual\"?",
           coreTension: "The same word appears where the Torah means money and where it means an actual life. And Rabbi Eliezer's word \"actual\" sounds as if he disagrees with all these tannaim.",
           coreMove: "Rav Ashi finds a verse that is about a person and also about damages. He then explains \"actual\" as a rule about whose loss of value is estimated.",
-          resolution: "Rav Ashi learns from \"for he afflicted her\", a person from a person and damages from damages. He explains that Rabbi Eliezer means that the estimate is made on the one who caused the injury.",
+          resolution: "Rav Ashi learns from \"for he afflicted her\", where a man who raped a young woman pays money: a person from a person and damages from damages. He explains that Rabbi Eliezer means that the estimate is made on the one who caused the injury.",
           takeaway: {
             type: "derivation_principle",
             text: "Rav Ashi's final comparison matches on both points that were argued: a person from a person, and damages from damages."
@@ -295122,7 +295122,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "\"For he afflicted her\"",
             speaker: "Rav Ashi",
-            text: "Rather, he learns it from \"for he afflicted her\": a person from a person, and damages from damages.",
+            text: "Rather, he learns it from \"for he afflicted her\": a person from a person, and damages from damages. In that verse (Deuteronomy 22:29) a man who raped a young woman pays her father fifty pieces of silver \"for he afflicted her\". The same Hebrew word, tachat (for), stands there, and it means a payment of money. The one harmed is a person and not an animal, and the payment is for harm and not for a death.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -295173,7 +295173,7 @@ const DAF_CONTENT = {
             type: "proposal",
             label: "Not estimated as a slave",
             speaker: "Rabbah",
-            text: "He means to say that he is not estimated as a slave.",
+            text: "Rabbi Eliezer means to say that the injured person is not estimated as a slave.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -295209,7 +295209,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "On the one who caused the injury",
             speaker: "Rav Ashi",
-            text: "Rather, he means that the estimate is made not on the injured person but on the one who caused the injury. Rashi explains that we estimate how much the one who caused the injury is worth now, if he were sold, and how much he is worth without an eye.",
+            text: "Rather, he means that the estimate is made not on the injured person but on the one who caused the injury. Rashi explains that we estimate how much the one who caused the injury is worth now, if he were sold, and how much he is worth without an eye. This is his \"actual\": the eye of the one who caused the injury is estimated in place of the eye of the injured person.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -295229,7 +295229,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The words \"for he afflicted her\" are from Deuteronomy 22:29."
+          "The words \"for he afflicted her\" are from Deuteronomy 22:29. The verse says that a man who raped a young woman gives her father fifty pieces of silver, \"for he afflicted her\"."
         ],
         misconceptions: [
           {
@@ -295238,7 +295238,7 @@ const DAF_CONTENT = {
           },
           {
             misconception: "Rav Ashi's final source is the verse about an ox for an ox.",
-            correction: "After the objection that a person is not learned from an animal, Rav Ashi learns from \"for he afflicted her\"."
+            correction: "After the objection that a person is not learned from an animal, Rav Ashi learns from \"for he afflicted her\", said of a man who raped a young woman and pays money for it."
           }
         ],
         relatedSugyot: [],
@@ -295312,19 +295312,19 @@ const DAF_CONTENT = {
         },
         display: {
           title: "A child's hand: a donkey, an ox, and collecting in Babylonia",
-          whats: "A donkey cut off a child's hand, and Rav Pappa bar Shmuel said to estimate four things for him. Rava and Abaye each questioned him, and he ended by saying to estimate the damage, with the child estimated as a slave. The child's father did not want this, because it was degrading to the child, and said that he would appease him from his own money when he grew up. In a second case, an ox chewed a child's hand, and Rava said to estimate him as a slave. They asked how this fits Rava's own rule that whatever is estimated as a slave is not collected in Babylonia, and he answered that it matters if he seizes. The Gemara cites Rava's list of what is and is not collected in Babylonia, and its question about the reason for the difference is cut off at the foot of the amud.",
+          whats: "A donkey cut off a child's hand, and Rav Pappa bar Shmuel said to estimate four things for him. Rava and Abaye each questioned him, and he ended by saying to estimate the damage, with the child estimated as a slave. The child's father did not want this, because it was degrading to the child, and said that he would appease him from his own money when he grew up. In a second case, an ox chewed a child's hand, and Rava said to estimate him as a slave. They asked how this fits Rava's own rule that whatever is estimated as a slave is not collected in Babylonia, and he answered that it matters if he seizes: if the injured side seizes something belonging to the owner of the ox, Rashi explains, it may keep it. The Gemara cites Rava's list of what is and is not collected in Babylonia, and its question about the reason for the difference is cut off at the foot of the amud.",
           hint: "Why would Rava order an estimate for something that is not collected in Babylonia?"
         },
         learning: {
           learnerQuestion: "What is estimated when an animal injures a child, and is it collected in Babylonia?",
           coreTension: "To know the damage, the child must be estimated as a slave. The father finds this degrading, and Rava himself says that what is estimated as a slave is not collected in Babylonia.",
-          coreMove: "Rava separates the estimate from collection: the estimate is needed in case he seizes. Rashi explains that if he seizes property from the other, he may keep it.",
+          coreMove: "Rava separates the estimate from collection: the estimate is needed in case he seizes. Rashi explains that if the injured side seizes something belonging to the owner of the ox, it may keep it.",
           resolution: "Rava's order to estimate is explained by the case of seizing. The Gemara's question about why some damages are collected in Babylonia and others are not is still open when the amud ends.",
           takeaway: {
             type: "legal_principle",
             text: "Rava says that damage to an ox by an ox or by a person is collected in Babylonia, and damage to a person by a person or by an ox is not."
           },
-          ahaMoment: "An estimate can matter even where the payment is not collected: Rava says it is for a case where he seizes.",
+          ahaMoment: "An estimate can matter even where the payment is not collected: Rava says it is for a case where the injured side seizes something belonging to the owner of the ox.",
           learningBlocker: "Four, five and one are all mentioned about the donkey. The mishna lists five payments, Rav Pappa bar Shmuel first meant the four besides damage, and Abaye points out that a donkey pays only damage.",
           memoryAnchor: "\"When he grows up, I will appease him from my own.\""
         },
@@ -295435,7 +295435,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Estimated as a slave",
             speaker: "Unnamed; Rav Pappa bar Shmuel",
-            text: "But he needs to be estimated as a slave. He said to them: go, estimate him as a slave.",
+            text: "But he needs to be estimated as a slave. He said to them: go, estimate him as a slave. The damage is known by estimating his price as if he were a slave.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -295513,7 +295513,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Rava's own rule",
             speaker: "Those before Rava",
-            text: "But it is you who said that whatever is estimated as a slave is not collected in Babylonia.",
+            text: "But it is you who said that whatever is estimated as a slave is not collected in Babylonia. Rashi explains: because it is a matter that has no fixed amount.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -295528,7 +295528,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "If he seizes",
             speaker: "Rava",
-            text: "It is needed only for a case where he seizes. Rashi explains: if today or tomorrow he seizes something from the other's property, he may keep it.",
+            text: "It is needed only for a case where he seizes. Rashi explains: if today or tomorrow the injured side seizes something that belongs to the one who owes, here the owner of the ox, it may keep it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -295581,7 +295581,7 @@ const DAF_CONTENT = {
         misconceptions: [
           {
             misconception: "Rava ordered the estimate because the payment for the child's hand is collected in Babylonia.",
-            correction: "Rava says that whatever is estimated as a slave is not collected in Babylonia. The estimate is needed for a case where he seizes."
+            correction: "Rava says that whatever is estimated as a slave is not collected in Babylonia. The estimate is needed for a case where the injured side seizes something belonging to the owner of the ox."
           }
         ],
         relatedSugyot: [
