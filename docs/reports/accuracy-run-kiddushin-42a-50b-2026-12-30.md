@@ -40,7 +40,7 @@ Twelve lines went to two blind checkers on two models with outside sources (`ite
 
 Lead ruling where one checker said CONFIRMED and the other IMPROVE: moderate (S2). Both find the new wording right, and 46a l32 is the same mistake, in the same words, as 50b l21, which two checkers confirmed on 2026-12-22. 46a was opened again on that ground. The lines marked IMPROVE by both changed only because their page was measured again anyway.
 
-**42b.** The page has used its four versions, and its last version has no open finding of a page reviewer, so the escalation rule does not apply to it. A fifth version needs the owner's decision. The question was put to the owner on 2026-12-30.
+**42b.** The page has used its four versions, and its last version has no open finding of a page reviewer, so the escalation rule does not apply to it. A fifth version needs the owner's decision. The owner allowed one on 2026-12-30 (decision card `cmsg_01S9Qp6SdGLURg9CpaL7vX2KEuCDy6qJv4an3TDdJFqjfM`), so its record is withdrawn here and its correction and new review follow in their own pull requests.
 
 **Left as they are.** 10 points where Steinsaltz holds the shown reading and Rashi explains differently (42a l27, 43a l44, 43b l14, 43b l22, 48a l21, 48b l02, 49b l03, 50a l18, 50a l24, 50b l25). A finished page is not opened for a held reading. The other points are small wording matters.
 
