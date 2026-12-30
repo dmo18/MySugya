@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-7a-c5",
+ "reviewerId": "mc1-7a-c5",
+ "daf": "7a",
+ "pageReading": "Lines 1-4: the objection begun on 6b ends: a creditor collects from middle land. Even if Rabbi Akiva gives a creditor the best land, a creditor is strong in damages and the Temple is weak. 4-7: so the case is our ox that gored a Temple ox, and Rabbi Akiva follows Rabbi Shimon ben Menasya on 'the ox of his fellow'. 7-10: his baraita: Temple ox that gores is exempt; ordinary ox that gores a Temple ox pays in full, tam or mu'ad. 11-15: then perhaps all value by the one harmed, and Rabbi Akiva and Rabbi Yishmael dispute only the Temple. 15-20: rejected three ways: 'the verse comes only', 'all the more so for the Temple', and Rav Ashi's explicit baraita. 21-24: Abaye puts to Rava the best land against even bran; answer: willingly or against his will. 25-26: Ulla son of Rav Ilai supports from 'he shall pay'; 26-27 Abaye rejects: it is not 'it shall be paid'. 27-30: Abaye answers like the Master (Rabbah, by Rashi): baraita of the landowner who cannot sell, fed poor man's tithe up to half. 30-35: the Master asks the case: all land cheap, then give him even a lot; or all dear and only his cheap, cut off at the catchword 'even'.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "it has not gored four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "בין תם בין מועד"
+   },
+   "problem": "A tam stops being a tam after three gorings, not four. The page summary says 'an ox that has not gored three times' and the shown English of the same line also says three times, so the screen contradicts itself.",
+   "fix": "it has not gored three times"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah comes only",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לא בא הכתוב"
+   },
+   "problem": "The words are 'the verse comes only' (הכתוב). Rashi 25 says they disagree about the verse itself; no Mishnah is quoted here.",
+   "fix": "\"the verse comes only\""
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "would obligated damage to the Temple",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "אבל בנזקי הקדש פטר ליה"
+   },
+   "problem": "Rashi says that on this suggestion Rabbi Yishmael exempts one who damages the Temple's property. The text says the opposite, and so removes the dispute with Rabbi Akiva.",
+   "fix": "would exempt damage to the Temple"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla son of Rav Ilai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "רמי ליה אביי לרבא"
+   },
+   "problem": "The contradiction from 'the best of his field' is raised by Abaye to Rava. Ulla son of Rav Ilai speaks only on line 25.",
+   "fix": "Abaye, to Rava"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Ilai son of Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר עולא בריה דרב עילאי"
+   },
+   "problem": "The Hebrew names Ulla, the son of Rav Ilai. The write-up turns father and son around, and the correction then credits 'Rav Ilai' himself.",
+   "fix": "Ulla son of Rav Ilai (and in the correction: Ulla says that it means against his will)"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The first answer is that one who pays willingly may pay with anything worth money, and one who is forced pays from the best. Abaye objects that \"he shall pay\" means willingly.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "כאן מדעתו כאן בעל כרחו"
+   },
+   "problem": "These two sentences are the takeaway of the previous topic (lines 24 to 27). In this topic they read as if 'the first answer' solved the Master's question about the landowner, which is about something else.",
+   "fix": "Delete the two sentences; end at 'In what case this applies is still being asked.'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Abaye's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     35
+    ],
+    "quote": "דאוקיר ארעתא דכולי עלמא ודידיה איידי דעייל ונפיק אזוזי זל ארעיה אפילו"
+   },
+   "problem": "No line of the topic states a ruling like Abaye, and the topic's own resolution says that the discussion is still open at the foot of the amud.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "\"he shall pay\", which implies that he shall pay against his will: \"It shall be paid\" - implies by others, that the court",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "משלם מזיק נזק שלם ואפילו תם"
+   },
+   "problem": "This is the English of Rashi 46. Line 11 says that for a Temple ox the one who did damage pays the full damage, even for a tam.",
+   "fix": "the one who did damage pays the full damage, even for a tam."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "the one who did damage pays the full damage, even for a tam.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "ישלם דמשמע ישלם בעל כרחו"
+   },
+   "problem": "This is the English of Rashi 11. Line 46 explains 'he shall pay' as against his will and 'it shall be paid' as payment made by others.",
+   "fix": "\"he shall pay\", which implies that he shall pay against his will: \"It shall be paid\" - implies by others, that the court"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "it comes to be stringent",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "ולאקולי אתא"
+   },
+   "problem": "לאקולי means to be lenient: the one who did damage may give poor land. The write-up of step 4 correctly says leniency.",
+   "fix": "it comes to be lenient"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "one who has two hundred zuz may take",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "מי שיש לו מאתים זוז לא יטול"
+   },
+   "problem": "The Mishnah in Peah says that he may not take. The next line's reason (he is not poor and robs the poor) needs the negative.",
+   "fix": "one who has two hundred zuz may not take"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P10, speaker left unnamed",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     24
+    ],
+    "quote": "רמי ליה אביי לרבא"
+   },
+   "problem": "Abaye puts the contradiction to Rava, so the reply on line 24 is most naturally Rava's, as the shown English says ('Rava resolves the contradiction'). The Hebrew of line 24 names nobody, so 'Gemara' is loose, not contradicted.",
+   "fix": "Rava (replying to Abaye; not named on the line)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 425,
+  "rashiLinesChecked": 59,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page, and the outside sources Rashi cites (Gittin 48b, Peah 8:8), which are not in the packet."
+ ]
+}
