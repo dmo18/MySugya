@@ -18,18 +18,18 @@ A certificate is a measurement, not a promise. It says:
 
 1. which layers of the page were checked,
 2. against which fixed, written bar,
-3. by how many independent reviewers who each proved, on that same page, that
-   they catch planted errors,
-4. and what chance remains that an error above the bar is still there.
+3. and by how many independent reviewers who each proved, on that same page,
+   that they catch planted errors.
 
 Nobody may describe a page as "perfect", "error free" or "fully verified".
-The honest sentence is: "Measured at standard 1.1: no known error above the
-bar, N clean reviews, planted-error catch rate X of Y."
+The honest sentence is: "Measured at standard 1.2: no known error above the
+bar, N clean reviews. Reviewers caught X of Y planted errors; of the real
+errors on ten test pages one reviewer caught about 7 in 10."
 
-Zero errors cannot be promised for text this size. A bounded, published rate
-can, and a page that passes must also pass an equally strict recheck at about
-that rate. If rechecks find more than the published rate predicts, the process
-itself is failing and must be fixed before more pages are certified.
+Zero errors cannot be promised for text this size, and no chance that an
+error is left is published (see "Published numbers"). If rechecks keep finding
+errors above the bar, the process itself is failing and must be fixed before
+more pages are certified.
 
 ## Layers
 
@@ -81,12 +81,14 @@ a single case turned into a general rule, an undecided dispute presented as
 decided, the wrong layer (Mishnah, baraita, Gemara, Rashi) credited, a claim
 that rests on lines outside the topic's range or on another amud, a Rashi
 line shown under a Gemara line it does not explain, two parts of the same
-screen contradicting each other. The twelve rules of
+screen contradicting each other, or a step that cannot be followed because
+the premise that carries it is missing (P21). The twelve rules of
 `docs/reports/semantic-nothing-beyond-the-page.md` name the kinds.
 
 **S3, minor.** Everything else that could be better but would not change what
 a careful learner believes about the page: wording, emphasis, a step type or
-tag that fits loosely, a secondary detail left out, a strawman misconception,
+tag that fits loosely, a secondary detail left out (not a premise a step
+depends on, P21), a strawman misconception,
 a source link that lands on the right Vilna line but the neighbouring segment,
 transliteration style.
 
@@ -330,6 +332,21 @@ added here in the same pull request, and applies to all later pages.
   the Rosh have רבה, and Rav died before Abaye, who answers him, was born.
   Any other such line goes to the outside check first, and a name
   that matches neither text is S1 as before (P8).
+- **P21 Missing premise or unnamed person.** S2 when a step, answer or
+  resolution cannot be followed from the topic's write-up because the premise
+  that makes it work is absent from every field of the topic, and this page's
+  own Gemara or Rashi states that premise. Also S2 when "this one", "that
+  one", "the other" or "his father" stands for someone the topic never
+  identifies, or changes from one person to another without saying so. The
+  finding must quote the Hebrew that supplies the premise or the name; without
+  that quote it is not a finding, so a wish for more explanation is never one.
+  A premise that is in another field of the same topic is at most S3. Found by
+  two critics on 2026-12-30, after the usual reviewers had passed both pages:
+  Kiddushin 35a, "three verses do not teach", never said that women are
+  obligated in matzah, rejoicing and assembly (Rashi 42 to 43); Yoma 8b
+  contrasted "this one" and "that one" without naming the two priests, and
+  then used "this one" for the other of them. Applies to every page reviewed
+  from then on; a page already measured is not stale because of it.
 
 ## The process for one amud
 
@@ -435,32 +452,10 @@ added here in the same pull request, and applies to all later pages.
 
 ## Planted errors
 
-`measured_cert.py seed` plants about ten errors per packet from a fixed
-catalogue: a speaker changed on one step, two sages exchanged through a whole
-topic, a number changed through a whole topic, a reversed term (pure for
-impure), a wrong layer, a bottom line filled in, a sentence about later
-practice added, Rashi English exchanged between two lines or reversed. The
-key stays with the lead. The lead reads the key before use and re-rolls a
-plant that does not produce a real error.
-
-Plants are never put where the change would not be an error or cannot be
-checked from the packet (amended 2026-12-16, after 12 of the 23 missed plants
-on 2a to 10b turned out to be of these kinds): no polarity or layer plant in
-a quiz distractor or a misconception (both state something false on
-purpose) or in a background item about the previous amud; a speaker plant
-must name a different speaker, not drop a qualifier ("Gemara, citing a
-baraita" to "Gemara"); a name plant never exchanges two spellings of one
-sage. Reviewers check the form of their findings file with
-`reviewer_selfcheck.py` before hand-in, and the lead's `check-findings` runs
-the same path checks, so a catch is not lost to a path written in another
-convention.
-
-Short pages have fewer places to plant. The seeder then plants more than one
-error of a kind and fills from whichever layer has room; `seed` fails when it
-cannot plant eight, and the lead tries another `--rng` value. Every Yoma amud
-can take at least eight for some value. `seed --avoid-path <regex>` re-rolls in the same way
-until no plant touches a field the reviewer cannot judge from this amud
-(16a to 20b, 2026-12-17).
+`measured_cert.py seed` plants about ten errors in every reviewer's packet.
+What kinds, and where they may not go, is in `docs/planted-errors.md`. That
+file is for the lead and is never given to a reviewer (2026-12-30: this
+document used to list the kinds, and every reviewer reads this document).
 
 Planted errors are cruder than real ones, so the catch rate is an upper
 estimate of how well reviewers catch real errors. Two further measurements

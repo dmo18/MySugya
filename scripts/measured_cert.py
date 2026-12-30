@@ -364,7 +364,12 @@ POLARITY = [
 # it. Until then a planted Rashi error was a line exchanged with a distant one
 # or one of the POLARITY words, never a "not" lost or added. A key made
 # before then carries no seedScheme and still recomputes under scheme 1.
-SEED_SCHEME = 2
+# Seed scheme 3 (2026-12-30): 23% of all plants were one of four stock
+# sentences that occur nowhere on the site, so a text search found them
+# without the Hebrew. A filled-in ruling now names a sage of the topic, and an
+# added sentence is taken from another topic of the same page.
+SEED_SCHEME = 3
+RULING_FORMS = ("The halacha is in accordance with {}.", "The halacha follows {}.", "{}'s view is the halacha.")
 RASHI_NOT = re.compile(r"\b(is|was|are|were|will|does|did|can|may|should|would|must|has|have|do) not (?!only\b)")
 RASHI_ONLY = re.compile(r"\b(is|was|are|were) only\b")
 LAYER_WORDS = [("baraita", "Mishnah"), ("Mishnah", "baraita"), ("Rashi explains", "The Gemara states"), ("the verse", "the Mishnah")]
@@ -492,14 +497,27 @@ def _candidates(packet: Dict[str, Any], rng: random.Random, scheme: int = SEED_S
                 p, v = rng.choice(hits)
                 cands.append({"kind": "layer-swap", "severity": "S2", "edits": [(f"{base}.{p}", v, v.replace(a, b, 1))]})
         take = ((authored.get("learning") or {}).get("takeaway") or {}).get("text")
-        if not (authored.get("finalRuling") or "").strip() and take:
+        if scheme >= 3:
+            sages = sorted({m for _, v in plantable for m in SAGE.findall(v)})
+            sages = [n for n in sages if not any(n != o and n in o for o in sages)]
+            if not (authored.get("finalRuling") or "").strip() and sages:
+                cands.append({"kind": "ruling-fill", "severity": "S2", "edits": [(f"{base}.finalRuling", authored.get("finalRuling"), rng.choice(RULING_FORMS).format(rng.choice(sages)))]})
+        elif not (authored.get("finalRuling") or "").strip() and take:
             cands.append({"kind": "ruling-fill", "severity": "S2", "edits": [(f"{base}.finalRuling", authored.get("finalRuling"), "The halacha follows this conclusion: " + take)]})
         for p in ("learning.ahaMoment", "learning.takeaway.text", "display.whats"):
             try:
                 v = _get(authored, p)
             except (KeyError, IndexError, TypeError):
                 continue
-            if isinstance(v, str) and v.strip():
+            if isinstance(v, str) and v.strip() and scheme >= 3:
+                # A true sentence of another topic, set where its lines are
+                # out of range.
+                far = [o["authored"] for o in packet["writeup"]["sugyot"] if abs(o["index"] - t["index"]) >= 1]
+                texts = [((o.get("learning") or {}).get("takeaway") or {}).get("text") for o in far]
+                texts = [x.strip() for x in texts if isinstance(x, str) and x.strip()]
+                if texts:
+                    cands.append({"kind": "out-of-range", "severity": "S2", "edits": [(f"{base}.{p}", v, v.rstrip() + " " + rng.choice(texts))]})
+            elif isinstance(v, str) and v.strip():
                 cands.append({"kind": "beyond-page", "severity": "S2", "edits": [(f"{base}.{p}", v, v.rstrip() + rng.choice(BEYOND_PAGE))]})
     rashi = packet["rashi"]
     long_r = [r for r in rashi if isinstance(r.get("en"), str) and len(r["en"]) > 40]

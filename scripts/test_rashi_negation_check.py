@@ -100,7 +100,7 @@ check(plants == {"rashi[3].en": "and in the First Temple there was not only one 
       "a lost not and a not before only are planted, never beside a question", plants)
 _, key = mc.seed_packet(packet, 3)
 _, old = mc.seed_packet(packet, 3, scheme=1)
-check(key["seedScheme"] == 2 and "seedScheme" not in old and all(s["kind"] != "rashi-negation" for s in old["seeds"]),
+check(key["seedScheme"] == mc.SEED_SCHEME and "seedScheme" not in old and all(s["kind"] != "rashi-negation" for s in old["seeds"]),
       "keys made before scheme 2 keep the errors they had")
 
 print("rashi negation check tests: " + ("FAILED" if failures else "OK"))

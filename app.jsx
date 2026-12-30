@@ -3589,7 +3589,7 @@ function HelpOverlay({ open, onClose }) {
         <span className="help-beta-pill">Open beta · work in progress</span>
         <p className="help-lead">
           A free Talmud study companion, in active development. All of {wholeModulesText()} {wholeModulesVerb()}
-          live, its learning notes are being re-checked against the Hebrew source
+          live, with learning notes for every page
           {partialModulesText() ? ", and " + partialModulesText() + " is here too. " : ". "}
           More is being added over time.
         </p>
@@ -3600,6 +3600,9 @@ function HelpOverlay({ open, onClose }) {
           <li><strong>Track your place.</strong> Bookmark, mark complete, and resume where you left off - saved on your device.</li>
           <li><strong>Tune the page.</strong> Open Display settings (⚙) inside a daf for text sizes, reading aids, and ways to see your place.</li>
         </ul>
+        <p className="help-ai-notice" data-field="aiNotice">
+          The study notes and the English of Rashi were written by AI and checked against the Hebrew by other AI reviewers. No rabbi or scholar has reviewed them. They can still be wrong, so rely on the Hebrew and ask your teacher.
+        </p>
         <p className="help-foot">
           Because this is an early release, some daf are still being enriched and details may change.
           Feedback is always welcome.
@@ -3711,8 +3714,8 @@ function LandingPage() {
   const betaNote = (
       <p className="landing-beta-note">
         <span className="lbn-pill">Beta</span>
-        All of {wholeModulesText()} {wholeModulesVerb()} live. The learning notes are being re-checked against the
-        Hebrew source, page by page. {partialModulesText() ? partialModulesText() + " is here too, and more" : "More"} is
+        All of {wholeModulesText()} {wholeModulesVerb()} live. The learning notes are written and checked by AI against
+        the Hebrew source. {partialModulesText() ? partialModulesText() + " is here too, and more" : "More"} is
         on the way. A section that is not yet checked says so. This is an early,
         evolving release.
         <button type="button" className="lbn-link" onClick={() => setHelpOpen(true)}>
