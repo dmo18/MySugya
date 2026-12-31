@@ -954,6 +954,35 @@ def test_v12_redteam() -> None:
             mc._dump(dict(esc_doc, rulings=[dict(esc_doc["rulings"][0], finding="mc1-2a-d1/R99")]), str(ev / "mc1-2a-x1.json"))
             r8, _ = mc.build_record("demo", "2a", dict(meta, escalation=dict(esc, agentId="a" + "6" * 16)))
             check(st(r8)[0] != "MEASURED", "an escalation that rules on a made-up finding and skips the open one does not count")
+            # A defect of an earlier ledger draft that an independent
+            # adjudicator raised is open too, but only when the filed draft
+            # records it on the escalated version (Yoma 64b, 2026-12-30).
+            draft = {"candidateFingerprint": esc_doc["candidateFingerprint"], "topics": [{"sugyaId": "t1", "entries": [{"path": "p", "defect": "S3: x"}]}]}
+            dfile, lkey = ev / "earlier-ledger-mc1-2a-l1.json", {"mc1-2a-l1/t1|p"}
+            iold = (ev / "independent-rulings.json").read_text(encoding="utf-8")
+
+            def opened(d: dict, sev: str = "S2", sha: str = "") -> tuple:
+                mc._dump(d, str(dfile))
+                mc._dump({"adjudications": [{"adjudicatorId": "mc1-2a-i78", "earlierLedgerDraftRulings": {
+                    "ledgerId": "mc1-2a-l1", "file": dfile.name, "sha256": sha or mc.file_sha256(dfile),
+                    "rulings": {"t1|p": {"verdict": "CONFIRMED", "severity": sev, "reason": "x"}}}}]}, str(ev / "independent-rulings.json"))
+                probs: list = []
+                return mc.earlier_ledger_open("demo", "2a", esc_doc["candidateFingerprint"], probs), probs
+            check(opened(draft) == (lkey, []), "a raised defect of the escalated version's ledger draft is open")
+            check(opened(draft, "S3")[0] == set(), "a ledger defect left at S3 is not open")
+            check(opened(dict(draft, candidateFingerprint="0" * 64))[0] == set(), "a draft of another version opens nothing")
+            check(opened(dict(draft, topics=[]))[0] == set(), "a ruling on a defect the draft does not record opens nothing")
+            check(opened(draft, sha="0" * 64)[1] != [], "a changed ledger draft is refused")
+            opened(draft)
+            for ids, doc, names, bad, what in (
+                    ({"mc1-2a-l1"}, draft, {dfile.name}, False, "a filed ledger draft belongs to the evidence"),
+                    ({"mc1-2a-l9"}, draft, set(), False, "a draft of a ledger the record does not list does not belong"),
+                    ({"mc1-2a-l1"}, dict(draft, findings=[{"id": "R1"}]), {dfile.name}, True, "a review filed as a ledger draft is refused")):
+                opened(doc)
+                probs_f: list = []
+                check(mc.earlier_ledger_files("demo", "2a", ids, probs_f) == names and bool(probs_f) == bad, what)
+            dfile.unlink()
+            (ev / "independent-rulings.json").write_text(iold, encoding="utf-8")
             mc.MAX_CANDIDATES = saved[3]
             mc._dump(esc_doc, str(ev / "mc1-2a-x1.json"))
 

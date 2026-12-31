@@ -125,6 +125,7 @@ have as MEASURED yet.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -617,6 +618,13 @@ def record(work: Path, plan: dict, module: str, base: str, finish: bool = True) 
                 rul[a["ledgerReview"]] = r["ledgerRulings"]
             elif len(why) >= 30:
                 row["earlierLedgerDraftRulings"] = {"why": why, "rulings": r["ledgerRulings"]}
+                if a.get("earlierLedger"):
+                    # The draft itself, so that an escalation may rule on a
+                    # defect it found (measured_cert.earlier_ledger_open).
+                    draft = ev / f"earlier-ledger-{a['earlierLedger']}.json"
+                    shutil.copy(work / draft.name, draft)
+                    row["earlierLedgerDraftRulings"].update(
+                        ledgerId=a["earlierLedger"], file=draft.name, sha256=hashlib.sha256(draft.read_bytes()).hexdigest())
             else:
                 raise SystemExit(f"{aid} has ledger rulings but plan names no ledgerReview")
         ind.append(row)

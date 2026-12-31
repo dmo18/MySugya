@@ -1686,6 +1686,59 @@ def adjudication_template(module: str, daf: str, review_ids: List[str]) -> Dict[
     return out
 
 
+def earlier_ledger_files(module: str, daf: str, ledger_ids: set, probs: List[str]) -> set:
+    """The filed drafts of earlier ledgers that belong in the evidence folder:
+    each is named by an adjudication, carries the id of a ledger audit in the
+    record, is unchanged since it was filed, and is a ledger and no review."""
+    path = independent_rulings_path(module, daf)
+    out = set()
+    for a in json.loads(path.read_text(encoding="utf-8")).get("adjudications") or [] if path.exists() else []:
+        e = a.get("earlierLedgerDraftRulings") or {}
+        name = f"earlier-ledger-{e.get('ledgerId')}.json"
+        f = evidence_dir(module, daf) / name
+        if e.get("file") != name or e.get("ledgerId") not in ledger_ids or not f.exists():
+            continue
+        doc = json.loads(f.read_text(encoding="utf-8"))
+        if e.get("sha256") != file_sha256(f) or not isinstance(doc.get("topics"), list) or doc.get("findings"):
+            probs.append(f"{name}: not the ledger draft that was filed")
+        out.add(name)
+    return out
+
+
+def earlier_ledger_open(module: str, daf: str, fingerprint: Any, probs: List[str]) -> set:
+    """Defects a claim ledger found on the escalated version, as "<ledger id>/<topic>|<path>".
+
+    An auditor who carries one ledger on to a later version leaves a draft for
+    the earlier one. When an independent adjudicator confirmed a defect of
+    that draft as S1 or S2, it kept that version open as much as a reviewer's
+    finding does (Yoma 64b, 2026-12-30). Only a defect that the filed draft
+    itself records, on this exact version of the page, counts."""
+    path = independent_rulings_path(module, daf)
+    if not path.exists():
+        return set()
+    out = set()
+    for a in json.loads(path.read_text(encoding="utf-8")).get("adjudications") or []:
+        e = a.get("earlierLedgerDraftRulings") or {}
+        if not e.get("file"):
+            continue
+        lid = str(e.get("ledgerId") or "")
+        f = evidence_dir(module, daf) / f"earlier-ledger-{lid}.json"
+        if not re.fullmatch(rf"{MEASURED_ID_PREFIX}-{re.escape(daf)}-l\d+", lid) or e.get("file") != f.name or not f.exists():
+            probs.append(f"{a.get('adjudicatorId')}: the earlier ledger draft is missing or misnamed")
+            continue
+        if e.get("sha256") != file_sha256(f):
+            probs.append(f"{f.name} changed since it was filed")
+            continue
+        draft = json.loads(f.read_text(encoding="utf-8"))
+        if draft.get("candidateFingerprint") != fingerprint:
+            continue
+        defects = {f"{t.get('sugyaId')}|{x.get('path')}" for t in draft.get("topics") or []
+                   for x in t.get("entries") or [] if x.get("defect")}
+        out |= {f"{lid}/{k}" for k, v in (e.get("rulings") or {}).items() if k in defects
+                and v.get("verdict") == "CONFIRMED" and v.get("severity") in BLOCKING}
+    return out
+
+
 def escalation_problems(module: str, daf: str, rec: Dict[str, Any], candidates: set) -> List[str]:
     """Check the escalation block that lets a page past MAX_CANDIDATES.
 
@@ -1769,6 +1822,7 @@ def escalation_problems(module: str, daf: str, rec: Dict[str, Any], candidates: 
                        if f.get("severity") not in BLOCKING and f.get("id") not in planted | flagged
                        and (raised.get(f.get("id")) or {}).get("verdict") == "CONFIRMED"
                        and (raised.get(f.get("id")) or {}).get("severity") in BLOCKING}
+        lifted |= earlier_ledger_open(module, daf, doc.get("candidateFingerprint"), probs)
         got = {str(r.get("finding")) for r in rulings or [] if isinstance(r, dict)}
         # Lifted findings may always be ruled on, and must all be when they are
         # what keeps the version open. (21b was escalated before this rule and
@@ -2038,6 +2092,7 @@ def provenance_problems(module: str, daf: str, rec: Dict[str, Any], adjudication
                 allowed.add(packet_path(module, daf, dg).name)
     for oid in ind_ids:
         allowed.add(f"{oid}.handback.txt")
+    allowed |= earlier_ledger_files(module, daf, {str(r.get("reviewId")) for r in rec["reviews"] if r.get("role") == "ledger"}, probs)
     if esc_id:
         # The escalation file is always <adjudicatorId>.json and the block is
         # validated whenever present (fourth red-team 2026-12-17: an

@@ -101,7 +101,11 @@ which also lists the defects that are still open.
     background item from 83a was put on a topic that starts at line 4, which P9
     forbids, and cost 83b a fifth version. A page past four versions names its
     escalation in `plan.json` (`meta.escalation`), with `<id>.json` and
-    `<id>.handback.txt` in the work folder.
+    `<id>.handback.txt` in the work folder. When the open S2 of the escalated
+    version was found by its claim ledger, keep that draft in the work folder as
+    `earlier-ledger-<ledger id>.json`, name it with `earlierLedger` on the
+    `independent` entry that confirmed it, and let the escalation rule on
+    `<ledger id>/<topic>|<path>` (64b, 2026-12-30).
 
 ## Measuring a range of pages: lessons from 61a to 70b (2026-12-22)
 

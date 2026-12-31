@@ -3588,7 +3588,7 @@ function HelpOverlay({ open, onClose }) {
         </div>
         <span className="help-beta-pill">Open beta · work in progress</span>
         <p className="help-lead">
-          A free Talmud study companion, in active development. All of {wholeModulesText()} {wholeModulesVerb()}
+          A free Talmud study companion, in active development. All of {wholeModulesText()} {wholeModulesVerb()}{" "}
           live, with learning notes for every page
           {partialModulesText() ? ", and " + partialModulesText() + " is here too. " : ". "}
           More is being added over time.
