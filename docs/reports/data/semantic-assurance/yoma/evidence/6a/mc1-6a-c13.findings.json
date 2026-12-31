@@ -1,0 +1,328 @@
+{
+ "reviewId": "mc1-6a-c13",
+ "daf": "6a",
+ "pageReading": "Lines 1-2: continuing from 5b, the view that Aaron and his sons were girded together answers that the separate verses teach that the High Priest's belt is not the ordinary priest's (Rashi: kilaim against linen). Lines 2-5: the Aaron first view is asked about 'gird them' and answers that it teaches the belts are the same (both kilaim). Lines 6-8: the two girding verses then teach Aaron and then his sons; can 'at once' be found? Only that he girded first (Rashi: one after another in one sequence). Lines 8-11: the mishna's separation: why? Already explained by Rabbi Yochanan and Reish Lakish; the Gemara rereads it as why from his house. Lines 11-15: baraita of Rabbi Yehuda ben Beteira, lest she be found a doubtful niddah and he come upon her; rejected as assuming wicked people and reworded: he comes upon her and she is then found so (Rashi: impure seven days). Lines 15-21: the Sages before Rav Chisda say this is Rabbi Akiva only; Rav Chisda: the Rabbis disagree only in a further delay and agree in a single one. Lines 21-26: Rabbi Zeira infers that a bo'el niddah immerses by day, otherwise he would lack sunset. Lines 26-28: Rav Shimi of Nehardea: even if he is like a niddah, separate him an hour before sunset. Lines 28-31: objection from a baraita that only niddah and yoledet immerse at night; answer: niddah and whoever is included with her. Lines 31-35: second objection, a bo'el niddah is like one impure from a corpse, surely for immersion; no, for impurity; but that is explicit for both. The page ends at the catchword ela, unresolved.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "you must say, the Parhedrin chamber was not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "האמור בעשייה ויתן עליו את"
+   },
+   "problem": "The English belongs to another Rashi line. This line introduces the verse about the performance and says nothing of the Parhedrin chamber.",
+   "fix": "in the performance: 'and he placed on him"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "regarding the performance: 'and he placed on him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "כרחך לשכת פרהדרין לא היתה"
+   },
+   "problem": "The English belongs to Rashi line 22. This line says that perforce the Parhedrin chamber was not sanctified, which is why his wife could come there.",
+   "fix": "you must say, the Parhedrin chamber was not"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "for it is the way of a man to emit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "שאין דרך האיש לצאת"
+   },
+   "problem": "Negation lost. Rashi says it is not the way of a man to emit such blood, which is why the blood must be hers.",
+   "fix": "for it is not the way of a man to emit"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "they are uncertainly pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שהרחיקה בדיקה טמאים מספק"
+   },
+   "problem": "Rashi says they are impure out of doubt, not pure; Rashi lines 52 to 53 repeat it.",
+   "fix": "they are uncertainly impure"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].prerequisiteKnowledge[2]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "impure eight days",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "ובועל נדה טמא שבעת ימים"
+   },
+   "problem": "Rashi says a man who had relations with a niddah is impure seven days, not eight. The Gemara (line 34) and the glossary also say seven.",
+   "fix": "impure seven days"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yehuda ben Beteira (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "הכי קאמר מביתו למה פירש"
+   },
+   "problem": "The rereading of the question is the Gemara speaking. Rabbi Yehuda ben Beteira is quoted only afterward, from line 12.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.reasoningPattern.notes"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "rewords the Mishnah's answer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "תניא ר' יהודה בן בתירה אומר"
+   },
+   "problem": "The reworded answer is Rabbi Yehuda ben Beteira's in a baraita (introduced by תניא), not the Mishnah's.",
+   "fix": "rewords the baraita's answer"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The Gemara accepts that wording",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "אטו ברשיעי עסקינן אלא"
+   },
+   "problem": "The Gemara rejects that wording with its astonished question and replaces it with another. Saying it accepts it reverses the move.",
+   "fix": "The Gemara rejects that wording"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.oneLine",
+    "sugyot[2].display.shortSummary",
+    "sugyot[2].display.whats",
+    "sugyot[2].display.hint",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.reasoningPattern.notes",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].misconceptions[1].correction",
+    "sugyot[2].visualizableElements[2].item",
+    "sugyot[2].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "רב שימי מנהרדעא אמר"
+   },
+   "problem": "The answer about separating him one hour before sunset is by Rav Shimi of Nehardea. The topic names R. Akiva, who is a different sage cited on line 16; the summary and glossary correctly say Rav Shimi.",
+   "fix": "Rav Shimi of Nehardea"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].distractors[0]",
+    "sugyot[2].quizSeeds[0].distractors[1]",
+    "sugyot[2].quizSeeds[0].distractors[2]"
+   ],
+   "severity": "S3",
+   "rule": "S3, wrong name inside distractors",
+   "quote": "with Rav Shimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לא פליגי רבנן עליה דר\"ע"
+   },
+   "problem": "The question is about the Rabbis and Rabbi Akiva, but all the distractors name Rav Shimi, who is no party to that dispute. These are wrong choices anyway, so the learner is not taught the claim.",
+   "fix": "with Rabbi Akiva",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "S2, P3",
+   "quote": "The halacha is in accordance with Rav Chisda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לא פליגי רבנן עליה"
+   },
+   "problem": "No line on the page states a halachic ruling. Rav Chisda only explains how the concern fits the Rabbis, and the topic itself says the discussion is unsettled at the end of the amud.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2, claim outside the topic range",
+   "quote": "Rabbi Zeira infers from the separation that a bo'el niddah immerses by day, Rav Shimi of Nehardea answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר ר' זירא שמע מינה בועל נדה אינו כנדה"
+   },
+   "problem": "The last sentence of the belt topic reports the bo'el niddah discussion of lines 21 to 35, outside this topic's range (lines 1 to 8), and has nothing to do with the belts.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-006a-l15].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "creating uncertainty with regard to her status when she engaged in relations, <b>renders the man who had with relations with her",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-006a-l15",
+    "quote": "נִדָּה מְטַמְּאָה\nאֶת בּוֹעֲלָהּ"
+   },
+   "problem": "Garbled English: \"who had with relations with her\" (twice), and \"within twenty-fours\" for twenty-four hours. The meaning is recoverable.",
+   "fix": "renders the man who had relations with her"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "always means literally at once",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "לעולם קרא דצוואה דווקא בבת אחת"
+   },
+   "problem": "Here לעולם means \"in truth, still\", a term of argument, not \"always\".",
+   "fix": "in truth the verse of the command means precisely at once",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "of the High Priest - this is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "דאבנטו של כהן גדול לא זהו אבנטו"
+   },
+   "problem": "Read with line 7, \"the High Priest's belt / of the High Priest\" says the same words twice.",
+   "fix": "Drop \"of the High Priest\" here or \"High Priest's\" in line 7."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 348,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse and Talmud citations outside the packet were checked only from general knowledge, no source opened"
+ ]
+}
