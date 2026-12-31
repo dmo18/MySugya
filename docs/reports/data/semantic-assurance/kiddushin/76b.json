@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "76b",
- "candidateFingerprint": "8639694bbf5d34fa3c7b847ccc19c624050be17ecad44d7041b25e927bdb394c",
+ "candidateFingerprint": "9c84a67ca9a6f44d3491f66067c5bfc282336a77a79eb28625daad62e08fa0c8",
  "layerFingerprints": {
-  "writeup": "a4fbdf7fe4656cfd5bdab795f049103cb2d9ea0366fcdfbb9d621b6202ab4a19",
+  "writeup": "24db671dd252e516ef4718533a62ca6ae64ac03eccd679f4c23d88ddcdd29b51",
   "rashiEn": "e4677a95c8a9adb8aa0dacdf0f7d1c6f6810611a627ae7d38b5bc1a78c9f65e2",
   "rashiLink": "fd8a7aff685a2eaf4ffa123bb49c9b1b77e2d890e79fa175e2df6ad6d690c5c2",
   "segmentEn": "9493bf6f1be01e9b951e405ae288b4cddad7f9377e7c89fd5c85a42d6dfe2426",
@@ -123,16 +123,83 @@
     "handback": "0d4499e28ce671605fb9bd8ed0556efbb639949c522b55df0f93d99fb9fd2a33"
    },
    "ledgerEntries": 410,
-   "ledgerClaims": 609,
+   "ledgerClaims": 609
+  },
+  {
+   "reviewId": "mc1-76b-c3",
+   "contextId": "a7846c87a12331f6a",
+   "role": "confirmation",
+   "candidateFingerprint": "9c84a67ca9a6f44d3491f66067c5bfc282336a77a79eb28625daad62e08fa0c8",
+   "reviewerModel": "opus",
+   "agentId": "a7846c87a12331f6a",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "3572b5e647f703c3aa8916f1af3ab5160f90392d0bf2d989ab15406399407d5e",
+    "handback": "c2afb264117cb6632311c93bfbfdfbb20e0b2e0b1c0d6a8c0c473f4ca93f670b",
+    "key": "83d4fdd974c73744f2466ffbbf96fe90deba53892adbd907bd0ec613f6a54037"
+   }
+  },
+  {
+   "reviewId": "mc1-76b-c4",
+   "contextId": "a157f77b78cd1f733",
+   "role": "confirmation",
+   "candidateFingerprint": "9c84a67ca9a6f44d3491f66067c5bfc282336a77a79eb28625daad62e08fa0c8",
+   "reviewerModel": "sonnet",
+   "agentId": "a157f77b78cd1f733",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "101a1449b0c4277c1adade4cc16d58e738c69bd82ca64bc8237b209bb5cac53e",
+    "handback": "99f263043e57a3f09fbe8d5af73eca2e073f84541b633df72f913a73b43f5092",
+    "key": "f31bea92d2356095e7d4c19fc67699c7507a0b962d838ae53a77fb35a68660d2"
+   }
+  },
+  {
+   "reviewId": "mc1-76b-l2",
+   "contextId": "afe1801d9a6761b83",
+   "role": "ledger",
+   "candidateFingerprint": "9c84a67ca9a6f44d3491f66067c5bfc282336a77a79eb28625daad62e08fa0c8",
+   "reviewerModel": "sonnet",
+   "agentId": "afe1801d9a6761b83",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "7ab3f2c561896cdda6343ada67217f902c64196456e3619b94d41a75bbc04c3e",
+    "handback": "13c3bc753cf9343b8a44a4e9942173cda88d6254c95ee7b173bacd33c8ac2a77"
+   },
+   "ledgerEntries": 410,
+   "ledgerClaims": 647,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "7d9f0762ad155fc0f45a7d0c459547c14b8c90c7c4826a8f6c8b63013adc3481",
- "independentRulingsSha256": "3542ec809402c6d4a337c8f64499a443bae8ffa91e80bfed8002f225c00b5046",
+ "adjudicationSha256": "a88d96f6eed12663817e50d499843540702052080d67cca361d978b73985848c",
+ "independentRulingsSha256": "7f79e5c5ac4ec1888a05d35a752e540598dae7dd4507ae7902b8349314619214",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -143,6 +210,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day."
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: whose report each teaching is, what \"one more\" means, why the verse about a blemish needs a second verse, what the objections about Zelek and Ittai attack, and who the host and \"the Master\" are."
  ]
 }
