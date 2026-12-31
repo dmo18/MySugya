@@ -57615,7 +57615,7 @@ const DAF_CONTENT = {
   "23b": {
     canonicalRef: "Yoma 23b",
     daf: "23b",
-    summary: "The amud opens with the words 'it does not bring the egla arufa'; Rashi explains that the verse speaks of land given 'to possess it', and Jerusalem is not an inheritance, since it was not divided among the tribes. The Gemara adds that the verse says 'it is not known who struck him', and here it was known, so it was said only to increase the weeping. The boy's father found him still convulsing and said 'he is your atonement, and my son is still alive', which teaches that purity of vessels weighed on them more than bloodshed. The Gemara asks whether bloodshed had become light or purity of vessels had become severe, and concludes from the verse the teaching brings, 'And also innocent blood Manasseh shed', that bloodshed had become light. A baraita then reads 'and he shall take off his garments and put on other garments and carry out the ash': the garments for carrying out are sacred, but lesser; Rabbi Eliezer learns that blemished priests may carry out the ash; the school of Rabbi Yishmael's servant who does not mix his master's cup in the clothes he cooked in illustrates 'lesser'. Reish Lakish says the dispute over carrying out applies to lifting the ash as well, since no service is valid in two garments; Rabbi Yochanan says lifting is a service by all accounts, and the tunic and trousers named in the verse imply the mitre and belt. The Gemara proposes a tannaitic parallel over the extra 'he shall put on': Rabbi Yehuda, Rabbi Dosa, and Rebbi's two refutations of Rabbi Dosa. Rebbi's own reading begins at the foot of the amud and continues on the next amud.",
+    summary: "The amud opens with the words 'it does not bring the egla arufa'; Rashi explains that the verse speaks of land given 'to possess it', and Jerusalem is not an inheritance, since it was not divided among the tribes. The Gemara adds that the verse says 'it is not known who struck him', and here it was known, so it was said only to increase the weeping. The boy's father found him still convulsing and said 'he is your atonement, and my son is still alive', which teaches that purity of vessels weighed on them more than bloodshed. The Gemara asks whether bloodshed had become light or purity of vessels had become severe, and concludes from the verse the teaching brings, 'And also innocent blood Manasseh shed', that bloodshed had become light. A baraita then reads 'and he shall take off his garments and put on other garments and carry out the ash': the garments for carrying out are sacred, but lesser; Rabbi Eliezer learns that blemished priests may carry out the ash; 'lesser' is illustrated by a teaching of the school of Rabbi Yishmael, that a servant does not mix his master's cup in the clothes he cooked in. Reish Lakish says the dispute over carrying out applies to lifting the ash as well, since no service is valid in two garments; Rabbi Yochanan says lifting is a service by all accounts, and the tunic and trousers named in the verse imply the mitre and belt. The Gemara proposes a tannaitic parallel over the extra 'he shall put on': Rabbi Yehuda, Rabbi Dosa, and Rebbi's two refutations of Rabbi Dosa. Rebbi's own reading begins at the foot of the amud and continues on the next amud.",
     sugyot: [
       {
         id: "yoma-023b-s01",
@@ -57630,13 +57630,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "No egla arufa here, and the boy's father's words: had bloodshed become light?",
-          whats: "The amud opens with the words 'it does not bring the egla arufa'. Rashi: the verse says 'if a slain one is found in the land ... to possess it', and Jerusalem is not an inheritance, since he holds it was not divided among the tribes. The Gemara adds a second point: 'it is not known who struck him' is written, and here it was known who struck him. Rather, it was said only to increase the weeping. The boy's father came and found him still convulsing, and said: 'He is your atonement, and my son is still alive', etc. This teaches that purity of vessels weighed on them more than bloodshed. The Gemara asks: had bloodshed become light, while purity of vessels stayed as it was, or had bloodshed stayed as it was, while purity of vessels had become severe? It answers: since the teaching brings as proof (Rashi) the verse 'And also innocent blood Manasseh shed', conclude that bloodshed had become light, and purity of vessels stayed as it was.",
+          whats: "The amud opens with the words 'it does not bring the egla arufa'. Rashi: the verse says 'if a slain one is found in the land ... to possess it', and Jerusalem is not an inheritance, since this teaching holds that it was not divided among the tribes. The Gemara adds a second point: 'it is not known who struck him' is written, and here it was known who struck him. Rather, it was said only to increase the weeping. The boy's father came and found him still convulsing, and said: 'He is your atonement, and my son is still alive', etc. This teaches that purity of vessels weighed on them more than bloodshed. The Gemara asks: had bloodshed become light, while purity of vessels stayed as it was, or had bloodshed stayed as it was, while purity of vessels had become severe? It answers: since the teaching brings as proof (Rashi) the verse 'And also innocent blood Manasseh shed', conclude that bloodshed had become light, and purity of vessels stayed as it was.",
           hint: "When purity of vessels weighed on them more than bloodshed, had bloodshed become light in their eyes, or had purity of vessels become too severe?"
         },
         learning: {
           learnerQuestion: "What did the boy's father's words, 'my son is still alive', show about how they weighed purity of vessels against bloodshed?",
           coreTension: "The account teaches that purity of vessels weighed on them more than bloodshed. That could describe two different faults: bloodshed had become light in their eyes, or purity of vessels had become too severe.",
-          coreMove: "Before the father's words, the Gemara rules out that the egla arufa really applied: the verse says 'it is not known who struck him', and here it was known, so it was said only to increase the weeping (Rashi adds on line 1 that Jerusalem is not an inheritance). On the dilemma, the Gemara answers from the verse the teaching brings, 'And also innocent blood Manasseh shed': from this it concludes that bloodshed had become light, and purity of vessels stayed as it was.",
+          coreMove: "Before the father's words, the Gemara gives two reasons why the egla arufa did not really apply. Jerusalem does not bring one (Rashi gives the source: the verse says 'to possess it', and Jerusalem is not an inheritance). And the verse says 'it is not known who struck him', while here it was known. So it was said only to increase the weeping. On the dilemma, the Gemara answers from the verse the teaching brings, 'And also innocent blood Manasseh shed': from this it concludes that bloodshed had become light, and purity of vessels stayed as it was.",
           resolution: "The dilemma is resolved on the page (שמע מינה): bloodshed had become light, and purity of vessels stayed as it was. Earlier on the same lines the Gemara concludes that the egla arufa was spoken of only to increase the weeping, since here it was known who struck him.",
           takeaway: {
             type: "conceptual",
@@ -57662,7 +57662,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l01",
             type: "teaching",
             label: "The baraita (continued from 23a): it does not bring the egla arufa",
-            text: "The amud opens with the words 'it does not bring the egla arufa'. Rashi: the verse says 'if a slain one is found in the land ... to possess it', and Jerusalem is not an inheritance, since he holds that it was not divided among the tribes.",
+            text: "The amud opens with the words 'it', Jerusalem, 'does not bring the egla arufa', the heifer whose neck is broken for a slain person. Rashi: the verse says 'if a slain one is found in the land ... to possess it', and Jerusalem is not an inheritance, since this teaching holds that it was not divided among the tribes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -57675,7 +57675,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l02",
             type: "objection",
             label: "Besides, here it was known who struck him",
-            text: "The Gemara adds: 'it is not known who struck him' is written, and here it was known who struck him.",
+            text: "The Gemara adds a second reason why the egla arufa does not apply here: 'it is not known who struck him' is written, and here it was known who struck him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -57693,7 +57693,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l03",
             type: "answer",
             label: "Rather, to increase the weeping",
-            text: "Rather, it was said only in order to increase the weeping.",
+            text: "Rather, the egla arufa was spoken of only in order to increase the weeping.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -57784,7 +57784,7 @@ const DAF_CONTENT = {
           },
           {
             misconception: "The egla arufa actually applied in this case.",
-            correction: "The Gemara rejects that: the verse says 'it is not known who struck him', and here it was known who struck him, so it was said only to increase the weeping. Rashi on line 1 adds that Jerusalem is not an inheritance, since it was not divided among the tribes."
+            correction: "The Gemara rejects that for two reasons. Jerusalem does not bring one; Rashi gives the source, that Jerusalem is not an inheritance, since it was not divided among the tribes. And the verse says 'it is not known who struck him', and here it was known who struck him, so it was said only to increase the weeping."
           }
         ],
         relatedSugyot: [],
@@ -57800,7 +57800,7 @@ const DAF_CONTENT = {
         ],
         quizSeeds: [
           {
-            question: "Besides Rashi's point about inheritance, what does the Gemara say on lines 1 to 3 shows that the egla arufa did not apply here?",
+            question: "Besides the point that Jerusalem does not bring the egla arufa, what does the Gemara say on lines 1 to 3 shows that the egla arufa did not apply here?",
             answer: "The verse says 'it is not known who struck him', and here it was known who struck him. So it was said only to increase the weeping.",
             sourceRefs: [
               {
@@ -57848,13 +57848,13 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Other garments for carrying out the ash, and is lifting the ash a service?",
-          whats: "A baraita on 'and he shall take off his garments and put on other garments and carry out the ash': one might think that, as on Yom Kippur, he takes off sacred garments and puts on non-sacred ones. But the verse sets the garments he puts on beside those he takes off: as those are sacred garments, so these are sacred garments. 'Other' means lesser than them (Rashi: such as worn ones, since the ash soils them as he carries it outside the camp). Rabbi Eliezer reads 'other ... and carry out' as teaching that blemished priests are fit to carry out the ash. The Gemara explains 'lesser' by the school of Rabbi Yishmael: in clothes in which a servant cooked a pot for his master, he does not mix a cup for his master. Reish Lakish says the dispute over carrying out applies to lifting the ash as well; Rabbi Yochanan says that in lifting all agree it is a service. Reish Lakish's reason: is there any service valid in two garments? (Rashi: the verse for lifting names only 'his linen garment' and 'linen trousers'.) Rabbi Yochanan: the Torah revealed the tunic and trousers, and the same holds for the mitre and belt; the two are named to teach that the tunic is to his measure (middo kemidato) and that nothing comes before the trousers. Reish Lakish learns those two points from the word 'middo' and from 'upon his flesh'. The Gemara proposes that this matches a tannaitic dispute over the extra 'he shall put on': Rabbi Yehuda adds the mitre and belt for lifting; Rabbi Dosa adds that the High Priest's Yom Kippur garments are fit for an ordinary priest. Rebbi gives two refutations of Rabbi Dosa and begins his own reading, which is cut off at the foot of the amud and continues on the next amud.",
+          whats: "A baraita on 'and he shall take off his garments and put on other garments and carry out the ash': one might think that, as on Yom Kippur, he takes off sacred garments and puts on non-sacred ones. Rashi: only the duty to change between services is like Yom Kippur. There the High Priest changes between golden and white garments; an ordinary priest has no golden ones, so he would change into his own ordinary clothes. But the verse sets the garments he puts on beside those he takes off: as those are sacred garments, so these are sacred garments. 'Other' means lesser than them (Rashi: such as worn ones, since the ash soils them as he carries it outside the camp). Rabbi Eliezer reads 'other ... and carry out' as teaching that blemished priests are fit to carry out the ash. The Gemara explains 'lesser' by the school of Rabbi Yishmael: in clothes in which a servant cooked a pot for his master, he does not mix a cup for his master. Reish Lakish says the dispute over carrying out applies to lifting the ash as well; Rabbi Yochanan says that in lifting all agree it is a service. Reish Lakish's reason: is there any service valid in two garments? (Rashi: the verse for lifting names only 'his linen garment' and 'linen trousers'.) Rabbi Yochanan: the Torah revealed the tunic and trousers, and the same holds for the mitre and belt; the two are named to teach that the tunic is to his measure (middo kemidato) and that nothing comes before the trousers. Reish Lakish learns those two points from the word 'middo' and from 'upon his flesh'. The Gemara proposes that this matches a tannaitic dispute over the extra 'he shall put on': Rabbi Yehuda adds the mitre and belt for lifting; Rabbi Dosa adds that the High Priest's Yom Kippur garments are fit for an ordinary priest. Rebbi gives two refutations of Rabbi Dosa and begins his own reading, which is cut off at the foot of the amud and continues on the next amud.",
           hint: "If the verse for lifting the ash names only the tunic and the trousers, does that show lifting is not a service, or were those two named for another reason?"
         },
         learning: {
           learnerQuestion: "What garments does the priest wear to carry the ash out, and does the naming of only two garments for lifting the ash show that lifting is not a service?",
           coreTension: "The baraita makes the garments for carrying out sacred but lesser, and Rabbi Eliezer lets blemished priests carry out the ash. Reish Lakish says the same dispute applies to lifting the ash, asking whether any service is valid in two garments (Rashi: the verse names only two). Rabbi Yochanan holds that lifting is a service by all accounts, so he must explain why only two garments are named.",
-          coreMove: "Rabbi Yochanan answers that the Torah revealed the tunic and trousers, and the same holds for the mitre and belt (Rashi: naming them shows lifting is not done in his own non-sacred clothes, and from that you learn it is a service needing the mitre and belt too). The Gemara asks why these two are named, and answers: 'middo' teaches that the tunic is to his measure, and 'linen trousers' is named for the baraita that nothing comes before the trousers, from 'he shall put on upon his flesh'. Reish Lakish derives both points from the Torah's use of the word 'middo' and from 'upon his flesh'. The Gemara then proposes that the amoraim's dispute matches a tannaitic one over the extra 'he shall put on': Rabbi Yehuda adds the mitre and belt for lifting, Rabbi Dosa makes the High Priest's Yom Kippur garments fit for an ordinary priest, and Rebbi refutes Rabbi Dosa twice before beginning his own reading.",
+          coreMove: "Rabbi Yochanan answers that the Torah revealed the tunic and trousers, and the same holds for the mitre and belt (Rashi: naming them shows lifting is not done in his own non-sacred clothes, and from that you learn it is a service needing the mitre and belt too). The Gemara asks why these two are named, and answers: 'middo' teaches that the tunic is to his measure, and 'linen trousers' is named for the baraita that nothing comes before the trousers, from 'he shall put on upon his flesh'. Reish Lakish derives both points from the Torah's use of the word 'middo' and from 'upon his flesh'. The Gemara then proposes that the amoraim's dispute matches a tannaitic one over the extra 'he shall put on': Rabbi Yehuda adds the mitre and belt for lifting (like Rabbi Yochanan), Rabbi Dosa makes the High Priest's Yom Kippur garments fit for an ordinary priest and so adds nothing for lifting (like Reish Lakish), and Rebbi refutes Rabbi Dosa twice before beginning his own reading.",
           resolution: "Nothing is decided on this amud about lifting the ash. Reish Lakish and Rabbi Yochanan stay divided on whether lifting is a service, and the proposed tannaitic parallel is still being examined when Rebbi's own reading of 'he shall put on' is cut off at the foot of the amud; it continues on the next amud.",
           takeaway: {
             type: "conceptual",
@@ -57907,7 +57907,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l12",
             type: "proposal",
             label: "Baraita: one might think, as on Yom Kippur, sacred off and non-sacred on",
-            text: "The Sages taught: 'and he shall take off ... and put on other garments and carry out the ash'. I might understand it as on Yom Kippur, that he takes off sacred garments and puts on non-sacred garments.",
+            text: "The Sages taught: 'and he shall take off ... and put on other garments and carry out the ash'. I might understand it as on Yom Kippur, that he takes off sacred garments and puts on non-sacred garments. Rashi: what is like Yom Kippur is only the duty to change garments between one service and the next. There the High Priest changes between golden and white garments. An ordinary priest does not serve in golden garments, so one might think he changes from the sacred garments in which he lifted the ash into his own ordinary clothes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -57979,7 +57979,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l21",
             type: "proof",
             label: "The school of Rabbi Yishmael: the cooking clothes",
-            text: "The Master said: 'other' means lesser than them, as the school of Rabbi Yishmael taught: in clothes in which he cooked a pot for his master, he should not mix a cup for his master.",
+            text: "The Master said: 'other' means lesser than them, as the school of Rabbi Yishmael taught: in clothes in which a servant cooked a pot for his master, he should not mix a cup for his master.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -57997,7 +57997,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l24",
             type: "dispute",
             label: "Reish Lakish and Rabbi Yochanan: does the dispute reach lifting?",
-            text: "Reish Lakish: as there is a dispute about carrying out, so there is a dispute about lifting (Rashi: as Rabbi Eliezer validates blemished priests for carrying out, so for lifting). Rabbi Yochanan: the dispute is about carrying out, but about lifting all agree it is a service.",
+            text: "Reish Lakish: as there is a dispute about carrying out, so there is a dispute about lifting (Rashi: as Rabbi Eliezer validates blemished priests for carrying out, so for lifting). Rabbi Yochanan: the dispute is about carrying out, but about lifting all agree it is a service. So, for Rabbi Yochanan, blemished priests are unfit for lifting even according to Rabbi Eliezer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -58033,7 +58033,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l29",
             type: "answer",
             label: "Rabbi Yochanan: tunic and trousers named, mitre and belt the same",
-            text: "And Rabbi Yochanan? The Merciful One revealed the tunic and the trousers, and the same holds for the mitre and the belt. Rashi: this teaches that lifting is not valid in his own non-sacred clothes, and you learn on your own that it is a service and needs the mitre and belt as well.",
+            text: "And Rabbi Yochanan? The Merciful One revealed the tunic and the trousers, and the same holds for the mitre and the belt, four garments in all. Rashi: this teaches that lifting is not valid in his own non-sacred clothes, and you learn on your own that it is a service and needs the mitre and belt as well.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -58051,7 +58051,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l31",
             type: "question",
             label: "Why are these two named? To his measure; nothing before the trousers",
-            text: "And why are these two different? 'His linen garment' (middo): middo, to his measure. 'Linen trousers': for what was taught, from where is it that nothing comes before the trousers? As it says, 'and linen trousers he shall put on upon his flesh'.",
+            text: "And why are these two different? Rashi: since all the garments are needed, the verse could have named none of them, and the word 'priest' would show that it is a service. 'His linen garment' (middo): middo, to his measure. 'Linen trousers': for what was taught, from where is it that nothing comes before the trousers? As it says, 'and linen trousers he shall put on upon his flesh'.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -58069,7 +58069,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l34",
             type: "answer",
             label: "Reish Lakish's sources for the two points",
-            text: "And Reish Lakish? 'His garment to his measure' he learns from the Merciful One's use of the word 'middo'; 'nothing before the trousers' he derives from 'upon his flesh'.",
+            text: "And Reish Lakish? 'His garment to his measure' he learns from the Merciful One's use of the word 'middo'; 'nothing before the trousers' he derives from 'upon his flesh'. Rashi: for Reish Lakish the two garments are written precisely, to say that lifting does not require four.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -58087,7 +58087,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l36",
             type: "proposal",
             label: "Shall we say it is a tannaitic dispute? Rabbi Yehuda",
-            text: "Shall we say this is like tannaim: 'upon his flesh', what does 'he shall put on' teach? To include the mitre and belt for lifting; the words of Rabbi Yehuda.",
+            text: "Shall we say this is like tannaim: 'upon his flesh', what does 'he shall put on' teach? To include the mitre and belt for lifting; the words of Rabbi Yehuda. He would match Rabbi Yochanan: lifting needs all four garments.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -58105,7 +58105,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l39",
             type: "dispute",
             label: "Rabbi Dosa: the High Priest's Yom Kippur garments for an ordinary priest",
-            text: "Rabbi Dosa says: to include the High Priest's garments of Yom Kippur, that they are fit for an ordinary priest. Rashi: the four white garments, fit for an ordinary priest all year.",
+            text: "Rabbi Dosa says: to include the High Priest's garments of Yom Kippur, that they are fit for an ordinary priest. Rashi: the four white garments, fit for an ordinary priest all year. Since he uses 'he shall put on' for this and not to add the mitre and belt to lifting, he would match Reish Lakish.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -58123,7 +58123,7 @@ const DAF_CONTENT = {
             id: "yoma-023b-l41",
             type: "objection",
             label: "Rebbi: two refutations of Rabbi Dosa",
-            text: "Rebbi said: there are two refutations. One, the High Priest's belt is not the ordinary priest's belt (Rashi: his Yom Kippur belt is of fine linen, while the ordinary priest serves only in one of wool and linen). And further, garments you used for a severe sanctity, will you use them for a light sanctity?",
+            text: "Rebbi said: there are two refutations of Rabbi Dosa's reading. One, the High Priest's belt is not the ordinary priest's belt (Rashi: his Yom Kippur belt is of fine linen, while the ordinary priest serves only in one of wool and linen). And further, garments you used for a severe sanctity, will you use them for a light sanctity?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -58267,7 +58267,7 @@ const DAF_CONTENT = {
       {
         he: "הֲרָמָה",
         translit: "harama",
-        en: "Lifting the ash from the altar, as against hotzaa, carrying the ash out of the camp. Reish Lakish and Rabbi Yochanan dispute whether lifting is a service (avoda)."
+        en: "Lifting the ash, as against hotzaa, carrying the ash out of the camp. Reish Lakish and Rabbi Yochanan dispute whether lifting is a service (avoda)."
       },
       {
         he: "בַּעֲלֵי מוּמִין",
