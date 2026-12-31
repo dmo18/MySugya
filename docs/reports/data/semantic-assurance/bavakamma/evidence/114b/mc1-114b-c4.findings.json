@@ -1,0 +1,243 @@
+{
+ "reviewId": "mc1-114b-c4",
+ "daf": "114b",
+ "pageReading": "1: we hold, like R. Shimon's robber. 1-4: Rabbi: a thief is like a robber; which robber? 4-11: proof from customs collectors, rejected (armed bandit, R. Shimon). 11-17: proof from consecration, rejected likewise. 17-23: Rav Ashi to Rabba: Rabbi taught his son, a cow or donkey is returned for the father's honour, so he acquires; concluded. 23-28: and so a swarm: even though Rabbinic, only if despaired. 28-32: woman and minor believed; Shmuel: speaking in passing. 32-34: Rav Ashi only for a woman; Ravina from bees; Rabbinic. 34-37: childhood terumah story, Rabbinic. 37-41: captive child, lenient. 41-45: R. Yishmael b. R. Yochanan b. Beroka, court conditions. 45-47: Mishnah on recognized vessels. 47-55: report may be his own; Rav cases; Rav Kahana's tunnel; books; burglar exemption distinguished. 55-56: Rava, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name / P8",
+   "quote": "Rabbi Yochanan, the son of Rabbi Yishmael ben Beroka",
+   "problem": "The names are inverted: the speaker is Rabbi Yishmael, the son of Rabbi Yochanan ben Beroka.",
+   "fix": "Rabbi Yishmael, the son of Rabbi Yochanan ben Beroka (and \"Rabbi Yishmael\" where the topic says \"Rabbi Yochanan\")",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     41
+    ],
+    "quote": "תניא ר' ישמעאל בנו של רבי יוחנן בן ברוקה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "claim from outside the topic range",
+   "quote": "these are conditions of the court: the owner of the branch, the wine or the wood takes its value from the swarm",
+   "problem": "The second sentence belongs to the later topic (lines 41-45) and has nothing to do with which robber Rabbi meant.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "רבי גזלן דר\"ש קאמר ש\"מ"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 fabricated ruling",
+   "quote": "The halacha is in accordance with Rav Chana.",
+   "problem": "No halachic ruling is stated; Rav Chana only transmits the story of the child.",
+   "fix": "",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     38
+    ],
+    "quote": "רב דימי אמר רב חנא קרטיגנא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "with a captive woman they were stringent",
+   "problem": "The Gemara says they were lenient with a captive woman.",
+   "fix": "with a captive woman they were lenient",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "בשבויה הקילו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[10].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "The Gemara states the difficulty: this is a prohibition of Torah law, that of a zonah",
+   "problem": "The Gemara only asked about Torah law before the story; the zonah explanation is Rashi's.",
+   "fix": "Rashi explains the difficulty: this is a prohibition of Torah law, that of a zonah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "דאיסורא דאורייתא היא משום זונה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three cases with a tunnel.",
+   "problem": "There are two cases with a tunnel (Rav Kahana's case and Rav's ruling about the burglar), and the sentences that follow name only two.",
+   "fix": "There are two cases with a tunnel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53,
+     53
+    ],
+    "quote": "בא במחתרת ונטל כלים ויצא פטור"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "are subject to",
+   "problem": "Read across the two lines the English says doves are subject to the prohibition of robbery; the Hebrew says they are not subject to robbery, except because of the ways of peace.",
+   "fix": "are not subject to",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אין בהן משום גזל אלא מפני דרכי שלום"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "to another, why does the buyer return them?",
+   "problem": "The line says it is a Torah prohibition because of zonah; the English is another line's.",
+   "fix": "it is a prohibition of Torah law, because of zonah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "דאיסורא דאורייתא היא משום זונה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "it is a prohibition of Torah law, because of [the law of] a zonah",
+   "problem": "The line says \"to another, why does the buyer return them?\"; the English is another line's.",
+   "fix": "to another, why does the buyer return them?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     39
+    ],
+    "quote": "לאחר אמאי מהדר להו לוקח"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "With a captive woman they were stringent",
+   "problem": "הקילו means they were lenient.",
+   "fix": "With a captive woman they were lenient",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     21
+    ],
+    "quote": "בשבויה הקילו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-114b-l37a].en"
+   ],
+   "severity": "S3",
+   "rule": "added speaker the Hebrew does not name",
+   "quote": "Rav Ashi answers: Rabbi Yehuda HaNasi granted him the right",
+   "problem": "The answer is anonymous on the page; the English gives it to Rav Ashi.",
+   "fix": "The Gemara answers:",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-114b-l37a",
+    "quote": "בתרומה דרבנן"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 170,
+  "rashiLinesChecked": 40,
+  "segmentsChecked": 38
+ },
+ "notChecked": [
+  "Text of Mishnah 111b and Chullin 141b cited"
+ ]
+}
