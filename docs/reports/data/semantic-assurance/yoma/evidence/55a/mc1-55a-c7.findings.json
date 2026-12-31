@@ -1,0 +1,357 @@
+{
+ "reviewId": "mc1-55a-c7",
+ "daf": "55a",
+ "pageReading": "Line 1 finishes Rav Yehuda's gesture from 54b. Lines 1-4: a teaching (תנא) that he sprinkles not on the kapporet but against its thickness, hand down for upward and up for downward. Lines 4-9: Rav Acha bar Yaakov in the name of R. Zeira: the goat's 'below' is superfluous, so it makes 'on' like 'before', not on it. Lines 9-12: the reverse, from the bull's 'above'. Lines 12-19: rejected; the bull's 'above' is needed for the east rule, while the goat's 'below' would have no use. Lines 19-28: baraita on the goat's number below, two comparisons (seven or one), decided by 'as he did': seven. Lines 28-37: the same for the bull above: one. Lines 37-41: R. Meir counts one and two up to one and seven, R. Yehuda two and one up to seven and one; no dispute, each as in his place. Lines 41-45: all count the first with each; R. Elazar so he not err, R. Yochanan from the verse 'he shall sprinkle'; the difference is where he did not count and did not err. Lines 45-48: the golden stand; R. Yehuda: no boxes for obligatory bird-offerings because of mixtures; Rav Yosef: obligatory with voluntary; Abaye: make two and write on them. A sentence opening with R. Yehuda is cut off; line 49 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic range",
+   "quote": "Rav Yosef explains R. Yehuda's 'because of mixtures' as obligatory mixed with voluntary, and Abaye asks why the boxes could not simply be marked; this amud does not give the answer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "מפני תערובת חובה בנדבה"
+   },
+   "problem": "This is the content of topic 4 (lines 45 to 48). It does not belong to the sprinkling topic (lines 1 to 19).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "It then accepts the objection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "למטה דשעיר למאי אתא"
+   },
+   "problem": "The Gemara rejects the objection (האי מאי): in the reverse reading the goat's 'below' has no purpose. The resolution field also says it is rejected.",
+   "fix": "It then rejects the objection"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "או כלך לדרך זו"
+   },
+   "problem": "The baraita weighs two comparisons each time, about two services (bull and goat), and two numbers are unknown (goat below, bull above). The write-up says three throughout, though it lists only two and the summary says two.",
+   "fix": "'two' in every place"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number, misquoted count",
+   "quote": "one and three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "אחת אחת ואחת אחת ושתים אחת ושלש"
+   },
+   "problem": "The third count is 'one and two' for R. Meir (R. Yehuda: 'two and one', שתים ואחת). The topic replaces it with 'one and three' and 'three and one', so the count skips two and repeats three, against the summary.",
+   "fix": "'one and two' / 'two and one' for the third count, then 'one and three' / 'three and one'"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[2].question",
+    "sugyot[2].glossary[0].en",
+    "sugyot[2].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "רבי אלעזר אמר שלא יטעה"
+   },
+   "problem": "There are two ways of counting (R. Meir, R. Yehuda) and two reasons (R. Elazar, R. Yochanan), not three. The topic itself names only two.",
+   "fix": "'two' in every place"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source credited",
+   "quote": "for R. Yochanan because of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "רבי יוחנן אמר אמר קרא"
+   },
+   "problem": "R. Yochanan's reason is a verse, 'he shall sprinkle', not the Mishnah.",
+   "fix": "for R. Yochanan because of the verse"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[1].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "רבי יהודה אומר לא היו שופרות"
+   },
+   "problem": "The two names are exchanged throughout the topic. R. Yehuda says there were no boxes for obligatory bird-offerings; Abaye (אמר ליה אביי ונעביד תרי) asks Rav Yosef why not make two and write on them; the cut-off sentence opens with R. Yehuda's name.",
+   "fix": "Swap back: R. Yehuda for the statement and the cut-off sentence, Abaye for the question about two marked boxes"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Yosef.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אמר רב יוסף מפני תערובת חובה בנדבה"
+   },
+   "problem": "The page gives no ruling here. Rav Yosef explains a phrase, Abaye questions him, and the amud ends with the matter open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "Granted, its above-sprinkling was necessary to state explicitly,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "פניו אחת גבוהה ואחת בנמוך"
+   },
+   "problem": "The English belongs to Rashi line 22. This line says 'his face, one high and one lower'.",
+   "fix": "front of his face, one high and one lower"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English of another line",
+   "quote": "front of his face, one high and one lower",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "דבשלמא למעלה דידיה איצטריך"
+   },
+   "problem": "The English belongs to Rashi line 5. This line says that the goat's own 'above' had to be stated.",
+   "fix": "Granted, its above-sprinkling was necessary to state explicitly,"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 dropped negative",
+   "quote": "even though it does actually touch the kapporet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "אע\"ג דלא ממש נוגע בכפורת"
+   },
+   "problem": "The Hebrew says it does not actually touch the kapporet.",
+   "fix": "even though it does not actually touch the kapporet, but rather"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 opposite meaning",
+   "quote": "indicating that it is dispensable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "וכתיבא חוקה לעיכובא"
+   },
+   "problem": "לעיכובא means that it is indispensable, as the write-up of topic 3 says.",
+   "fix": "indicating that it is indispensable"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l12].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "it to “upward” stated with regard to the goat, ",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-055a-l12",
+    "quote": "אִי אָמְרַתְּ לְמַעְלָה דְפַר לְאַקּוֹשֵׁי"
+   },
+   "problem": "The added gloss says the bull's 'above' is juxtaposed to the goat's 'above'. The objection juxtaposes 'before' to 'on', and Rashi 35 says both are the bull's (לפני דפר לעל דפר).",
+   "fix": "to juxtapose \"before\" to \"upon\" in the bull's own verse",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l12].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 clause parsed against Rashi",
+   "quote": "to juxtapose it to upward</b> stated with regard <b>to the bull",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-055a-l12",
+    "quote": "לְמַטָּה דְשָׂעִיר לְאַקּוֹשֵׁי לְמַעְלָה דְפַר"
+   },
+   "problem": "By Rashi 40 to 42 the clause ends at 'to juxtapose', and 'the bull's above' begins the next clause: it is needed for the baraita. By Rashi 26 and 27 the goat's 'below' is juxtaposed to the goat's own 'above', not the bull's.",
+   "fix": "if you say that downward of the goat is to juxtapose, then upward of the bull is needed for that which the school of Rabbi Eliezer ben Ya'akov taught",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss points at the wrong word",
+   "quote": "sprinkling, as it states: “And sprinkle.”",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-055a-l19",
+    "quote": "כַּמָּה לְמַעְלָה בַּשָּׂעִיר"
+   },
+   "problem": "Rashi 43 and 44 learn the one from 'it' (דאותו חדא משמע), which the gloss leaves out of its quotation.",
+   "fix": "as it states: \"And sprinkle it\"",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l41b].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss differs from Rashi",
+   "quote": "he might mistakenly think that his calculation includes the first sprinkling",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-055a-l41b",
+    "quote": "שֶׁלֹּא יִטְעֶה בַּהַזָּאוֹת"
+   },
+   "problem": "Rashi 51 and 52 explain R. Elazar differently: the longer count gives him an interval to set his mind on the number.",
+   "fix": "Give Rashi's reason: the repeated count gives him time to concentrate",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 491,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Whether the statement of R. Yehuda introduced by תנן התם (line 46) stands in Mishnah Shekalim 6:6, as the shown English says, or is a baraita; the packet cannot decide it.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

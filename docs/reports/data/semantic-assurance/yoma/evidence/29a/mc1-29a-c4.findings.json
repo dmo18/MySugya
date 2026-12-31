@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-29a-c4",
+ "daf": "29a",
+ "pageReading": "Lines 1-6: four maxims with mnemonics, continuing Rav Nachman from 28b (transgression thoughts, end of summer, winter fever, relearning). Lines 6-8: R. Abbahu gives Rabbi's reason from ayelet hashachar. Lines 9-13: R. Zeira, Esther like a hind. Lines 13-15: R. Asi, Esther like dawn, end of miracles. Lines 15-19: Hanukkah objection, answered by miracles given to be written; for the other view, lines 19-23 R. Binyamin bar Yefet citing R. Elazar on prayer of the righteous. Lines 24-28: when was the tamid slaughtered; answer, Yom Kippur clause separate. Lines 28-31: father of R. Avin teaches night melika and kemitza are burned; bird granted, handful question begins and is left open. Line 32 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "is interpreted as an expression of prayer, like 'my spirit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בחום הקיץ שעבר עליו תמיד מתחמם"
+   },
+   "problem": "The English does not translate this line; it gives the content of a later line about prayer. The Hebrew says they are warmed by the summer heat that passed.",
+   "fix": "grown warm from the summer heat that passed over them; one constantly grows warmer"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "grown warm from the summer heat that passed over them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "לשון תפלה הוא דריש ליה כמו רוחי"
+   },
+   "problem": "The English belongs to line 5. This line says he interprets shachar as an expression of prayer, as in 'my spirit'.",
+   "fix": "is interpreted as an expression of prayer, like 'my spirit"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses the meaning",
+   "quote": "says it renders the hands pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "דאמר מטמאה את הידים"
+   },
+   "problem": "The Hebrew says it renders the hands impure, not pure.",
+   "fix": "says it renders the hands impure, and there is one"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses the meaning",
+   "quote": "who says it does render the hands impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "למ\"ד דאינה מטמאה את הידים"
+   },
+   "problem": "The Hebrew says it does not render the hands impure; the negative is lost.",
+   "fix": "who says it does not render the hands impure,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses the meaning",
+   "quote": "one says Esther renders the hands pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "מטמאה את הידים"
+   },
+   "problem": "Rashi's first opinion is that Esther renders the hands impure, not pure.",
+   "fix": "one says Esther renders the hands impure, one says it does not"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an oven fired three or three times in a day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "פעמים ושלש"
+   },
+   "problem": "Rashi says an oven fired two or three times in a day.",
+   "fix": "an oven fired two or three times in a day",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer and object",
+   "quote": "the Mishnah is read like R. Binyamin bar Yefet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "מוקים לה כרבי בנימין בר יפת"
+   },
+   "problem": "What is read like R. Binyamin bar Yefet is the verse 'ayelet hashachar' from Psalms, not a Mishnah.",
+   "fix": "the verse is read like R. Binyamin bar Yefet citing R. Elazar"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3 and S1 wrong ruling",
+   "quote": "The halacha follows R. Avin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "דרבי אבין לא זו בלבד אמרו"
+   },
+   "problem": "The page gives no ruling. The baraita is taught by R. Avin's father, and its handful case is questioned and left open at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests outside the topic's range",
+   "quote": "The Gemara answers 'when?' by reading 'they brought the High Priest down to the Hall of Immersion' as a separate Yom Kippur statement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ברקאי הורידו כ\"ג לבית הטבילה"
+   },
+   "problem": "This topic's takeaway states the second topic's answer, which stands on lines 27 to 28, outside lines 1 to 24.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests outside the topic's range",
+   "quote": "The words 'ayelet hashachar' carry several readings on this amud",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "על אילת השחר מה אילה"
+   },
+   "problem": "The second topic's description ends with the first topic's content (lines 6 to 23), outside its lines 24 to 31.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[2].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "a bird pinched and a handful taken (the Mishnah)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "תני אבוה דרבי אבין"
+   },
+   "problem": "The pinching and handful cases are added by the baraita taught by the father of R. Avin, not by the Mishnah.",
+   "fix": "a bird pinched and a handful taken (the baraita of the father of R. Avin)"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number about the previous amud (P9)",
+   "quote": "with three maxims about the sun",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "הרהורי עבירה קשו מעבירה"
+   },
+   "problem": "The context lines of 28b show Rav Nachman with two maxims about the sun (zuhama and shavrirei of the sun); the next, on thoughts of transgression, is not about the sun.",
+   "fix": "with two maxims about the sun, each said to be harder than the sun itself",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 152,
+  "rashiLinesChecked": 56,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "The cited Psalm, Isaiah and Megillah references were judged from memory and the packet only",
+  "Previous amud content beyond the context lines"
+ ]
+}

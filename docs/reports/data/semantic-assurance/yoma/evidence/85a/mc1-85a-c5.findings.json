@@ -1,0 +1,284 @@
+{
+ "reviewId": "mc1-85a-c5",
+ "daf": "85a",
+ "pageReading": "Lines 1-3: Shmuel's 'to clear the pile' is placed on the first clause: gentile majority, a gentile, but not for saving a life. 3-12: purpose of each clause: nevelot (Rav Pappa), lost object, damages (Reish Lakish), settled where his ox gored ours: he gives half and the claimant must prove the rest. 12-18: the Mishnah's doubts read as needless to say, but even. 18-19: found alive, even for a short while. 19-27: dead, leave him, needed for R. Yehuda ben Lakish, who allows saving a corpse from fire only lest one extinguish. 27-31: check to the nose, some say heart; upper dead does not prove lower dead. 31-39: suggested link to the fetus dispute, rejected: Abba Shaul agrees life is in the nose. 40-43: Rav Pappa: dispute is from below upward only. 43-50: on the road, source for saving life over Shabbat: R. Yishmael from the thief, R. Akiva from the altar; Rabba bar bar Chana in R. Yochanan's name is cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreTension",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.ahaMoment",
+    "sugyot[4].argumentFlow[2].label",
+    "sugyot[4].argumentFlow[2].text",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].misconceptions[0].misconception",
+    "sugyot[4].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "יהודה בן לקיש"
+   },
+   "problem": "The one who heard that a corpse is saved from a fire, and for whom the line is needed, is R. Yehuda ben Lakish, not Rav Pappa. The names are exchanged throughout this topic, against the page summary too.",
+   "fix": "R. Yehuda ben Lakish"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[8].label",
+    "sugyot[4].argumentFlow[8].text",
+    "sugyot[4].visualizableElements[1].item",
+    "sugyot[4].quizSeeds[3].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yehuda ben Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אמר רב פפא מחלוקת ממטה למעלה"
+   },
+   "problem": "The statement that the dispute is only from below upward is by Rav Pappa, not R. Yehuda ben Lakish.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha follows Rav Pappa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אמר רב פפא מחלוקת ממטה למעלה"
+   },
+   "problem": "No line says the halacha follows Rav Pappa. He only says where the dispute applies, and the topic itself says the dispute of nose and heart is not decided here.",
+   "fix": "Leave empty, or give only the Mishnah rule: if he is dead, they leave him."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita: if he is dead, they leave him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ואם מת יניחוהו"
+   },
+   "problem": "This is the next clause of the Mishnah being explained (as with \"found alive\" just before), not a baraita. The baraita is brought only afterwards with דתניא.",
+   "fix": "The Mishnah: if he is dead, they leave him"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "yet it is forbidden to save oneself at the cost of his life",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "ניתן להצילו בנפשו"
+   },
+   "problem": "The Hebrew says it is permitted. \"Forbidden\" reverses the premise and destroys the a fortiori argument, and contradicts the Rashi in the same step.",
+   "fix": "yet it is permitted to save oneself at the cost of his life"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "On the Gemara's placement, Shmuel separates two matters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולענין פקוח נפש אינו כן"
+   },
+   "problem": "This closing sentence is about Shmuel and saving a life, the subject of the previous topic. It is not said in the lines of this topic, which explain the purpose of each clause.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "On the Gemara's placement, Shmuel separates two matters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "ולענין פקוח נפש אינו כן"
+   },
+   "problem": "Shmuel and the gentile majority belong to lines 1 to 3. Nothing on lines 43 to 50 speaks of them, so the topic is credited with a statement it does not contain.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three classes of goring ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בין תם בין מועד"
+   },
+   "problem": "Rashi names two classes, innocuous and forewarned, and the sentence itself lists only two.",
+   "fix": "are two classes of goring ox"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "the land, in the passage about murderers. 'and causes'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ברוב ישראל טפי ממחצה על מחצה"
+   },
+   "problem": "This is the English of Rashi 52. The Hebrew here asks what an Israelite majority adds over half and half.",
+   "fix": "when the majority are Israelite, more so than in a case of half and half,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate this line",
+   "quote": "when the majority are Israelite, more so than in a case of half and half,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "הארץ גבי פרשת רוצחין"
+   },
+   "problem": "This is the English of Rashi 8. The Hebrew here finishes the verse about defiling the land and opens the next comment.",
+   "fix": "the land, in the passage about murderers. 'and causes'"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling (P7)",
+   "quote": "an Israelite's ox that gores a gentile's [kuti's] is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שור של ישראל שנגח של כותי פטור"
+   },
+   "problem": "פטור means exempt. The English says the opposite, and contradicts the write-up of the same Rashi.",
+   "fix": "an Israelite's ox that gores a gentile's [kuti's] is exempt,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 added negative",
+   "quote": "is not only from below upward",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "אמר עד חוטמו מלמטה למעלה"
+   },
+   "problem": "Rashi says the dispute is when he checks from below upward; there is no \"not only\". The added words reverse the limit Rav Pappa sets.",
+   "fix": "said 'until his nose,' is from below upward,"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "as it was taught about Shabbat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "דתניא אין מצילין את המת"
+   },
+   "problem": "The Hebrew says only \"as it was taught\", which introduces a baraita. \"About Shabbat\" is not in the quoted words, and the source layer is left unnamed.",
+   "fix": "as it was taught in a baraita",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 688,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page"
+ ]
+}

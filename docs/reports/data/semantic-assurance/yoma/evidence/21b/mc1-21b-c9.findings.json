@@ -1,0 +1,316 @@
+{
+ "reviewId": "mc1-21b-c9",
+ "daf": "21b",
+ "pageReading": "Lines 1-6: continuing Resh Lakish from 21a: the table is a wooden vessel made to rest, which does not receive impurity; rather, it was lifted for the pilgrims to show that the bread was as warm at removal as at arrangement (1 Sam 21:7). 6-14: are there no more miracles? Rav Oshaya on Solomon's golden trees; permanent miracles are not counted, and so also the Ark and cherubs. 15-19: smoke of the arrangement against a baraita of five things (no smoke); it is the ordinary fire's smoke. 19-21: lion or dog (R. Chanina), First and Second Temple. 21-25: fire in the Second Temple against Rav Shmuel bar Inya's missing heh and five things; it was there but did not assist. 25-31: baraita of six fires and their identification. 31-37: no wind moves the smoke against R. Yitzchak bar Avdimi's report of its lean after the Chag; it swayed like a palm but did not scatter. 37-41: east lean good and west lean bad against a source that the east wind is always good and the west always harsh, with north and south for wheat and olives; Rav Yosef or Mar Zutra gives the mnemonic; for us and for them (Rashi: Babylonia, land of Israel). 42: end of the chapter. Nothing is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (pure for impure)",
+   "quote": "ruling that the table cannot become pure",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "העשוי לנחת אינו מקבל טומאה"
+   },
+   "problem": "The rule is that such a vessel does not receive impurity, so the misreading is that the table cannot become impure. 'Pure' reverses it and contradicts misconceptions[0].",
+   "fix": "ruling that the table cannot become impure"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Gemara for Rashi)",
+   "quote": "The Gemara states the premise: a wooden vessel is compared to a sack",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "וכלי עץ לענין טומאה הוקש לשק"
+   },
+   "problem": "The comparison to a sack and the nullified gold overlay are Rashi's, not the Gemara's; the 'he says' that follows has no referent.",
+   "fix": "Rashi states the premise: a wooden vessel is compared to a sack"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rav Oshaya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "והאמר רב אושעיא בשעה שבנה שלמה"
+   },
+   "problem": "No ruling stands on these lines. Rav Oshaya reports a wonder of Solomon's Temple; the topic is narrative and analytical, so the field must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradicts itself (wrong number)",
+   "quote": "four stages of the golden trees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     12
+    ],
+    "quote": "והיו מוציאין פירותיהן בזמנן"
+   },
+   "problem": "The item announces four stages but lists three: bearing fruit, withering, restored in the future.",
+   "fix": "three stages of the golden trees",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "On this amud the smoke of the arrangement sways like a palm tree without scattering, so its lean after the Chag can signal the year's rains, and the conflicting reports on the east and west winds are settled as 'for us' and 'for them'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     41
+    ],
+    "quote": "דאזיל ואתי כדיקלי ואבדורי לא הוה מיבדר"
+   },
+   "problem": "This sentence belongs to the next topic (lines 31 to 41). Nothing in lines 15 to 31 speaks of the smoke swaying, the rain sign or the east and west winds.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "והאמר ר' יצחק בר אבדימי"
+   },
+   "problem": "The report that all watch the smoke after the last festival day is R. Yitzchak bar Avdimi's, not Rav Yosef's. The page summary names him correctly.",
+   "fix": "R. Yitzchak bar Avdimi"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].quizSeeds[2].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yitzchak bar Avdimi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "ואמר רב יוסף ואיתימא"
+   },
+   "problem": "The mnemonic of the table and the menorah is Rav Yosef's, or some say Mar Zutra's, not R. Yitzchak bar Avdimi's.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Gemara for Rashi)",
+   "quote": "The Gemara states three of the leans: leaning north means a south wind",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "נוטה כלפי צפון. שרוח דרומית נושבת"
+   },
+   "problem": "Which wind causes each lean, the cheap sale, the balanced west wind and the drying wind are all Rashi's explanations. The Gemara gives only the leans and the many or few rains.",
+   "fix": "Rashi explains three of the leans: leaning north means a south wind"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "that it is moved about; and a wooden vessel",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "שאינו מיטלטל וכלי עץ"
+   },
+   "problem": "The negative is dropped: a vessel made to rest is one that is NOT moved about.",
+   "fix": "that it is not moved about; and a wooden vessel"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "did not rest in it, and the holy spirit was not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "דומה לארי רובץ"
+   },
+   "problem": "The English is that of Rashi 15 (the Divine Presence did not rest). This line says the ember was like a crouching lion, and opens 'And it has substance'.",
+   "fix": "like a crouching lion. And it has substance -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "like a crouching lion. And it has substance -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "לא שרתה בו ורוח הקודש לא היתה"
+   },
+   "problem": "The English is that of Rashi 8. This line says the Presence did not rest in it and the holy spirit was not.",
+   "fix": "did not rest in it, and the holy spirit was not"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "loosens in the handle of a hoe. This one increases -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "כוליה חדא מילתא ושכינה"
+   },
+   "problem": "The English is that of Rashi 40. This line says the Ark, cover and cherubs are all one item, and opens the comment on the Divine Presence.",
+   "fix": "and cherubs - all of this is one matter; the Divine Presence"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "and cherubs - all of this is one matter; the Divine Presence",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "בקופינא דמרא רפיא"
+   },
+   "problem": "The English is that of Rashi 14. This line finishes the quotation about the peg loosening in the handle of a hoe, and opens 'This one increases'.",
+   "fix": "loosens in the handle of a hoe. This one increases -"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-021b-l31].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 bold words not in the Hebrew of this segment",
+   "quote": "all the winds in the world come and blow it",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-021b-l31",
+    "quote": "הָרוּחוֹת שֶׁבָּעוֹלָם אֵין מְזִיזוֹת אוֹתוֹ"
+   },
+   "problem": "'come and blow it' is bold, as if translated, but this segment does not have those words; they stand only in the wording on 21a. The sense is unchanged.",
+   "fix": "Unbold 'come and blow it'."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise present in another field of the topic",
+   "quote": "A baraita contradicts it: the east wind is always good, the west always harsh",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "הכל שמחים. שרוח מערבית שקולה היא"
+   },
+   "problem": "Read alone, 'east, all rejoice' and 'the east wind is always good' seem to agree. The step does not say that a lean to the east comes with a west wind; coreTension and the previous step do.",
+   "fix": "Add: (Rashi: a lean to the east comes with the west wind)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 389,
+  "rashiLinesChecked": 46,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse and tractate references were checked from memory only, since no outside source may be opened.",
+  "The Hebrew letters were not compared with a printed Vilna page."
+ ]
+}

@@ -9,7 +9,9 @@
  "independentReviewRequired": false,
  "reviewPolicy": "none",
  "escalationRole": "project-lead",
- "authorizations": [],
+ "authorizations": [
+  "ownerApprovedRoundLimitWaiver"
+ ],
  "maxBatch": null,
  "allowedFiles": [
   "docs/*",
@@ -70,5 +72,5 @@
  "repetitionDrain": null,
  "auditRecordIds": [],
  "migrationKinds": [],
- "purpose": "The certificate id test sets the older review ids itself instead of relying on a live page still having them"
+ "purpose": "The owner's round-limit approvals for Yoma 2b, 21b, 28b, 51a and 55a in the measured batch"
 }

@@ -1,0 +1,391 @@
+{
+ "reviewId": "mc1-9b-c7",
+ "daf": "9b",
+ "pageReading": "Lines 1-10: Eli's sons, end of the account from 9a: they delayed the women's bird-offerings, so scripture treats them as if they lay with them; degradation of offerings is shown from I Samuel 2 (raw meat demanded before the fat is burned). Lines 10-24: First Temple destroyed for idolatry (R. Yonatan on the short bed; R. Shmuel bar Nachmani reports his weeping at the cover verse), immorality (daughters of Zion, last phrase by R. Yitzchak), bloodshed (Manasseh). Lines 24-27: Second Temple, with Torah, mitzvot and kindness, destroyed for baseless hatred, equal to the three. Lines 27-32: the First Temple people were wicked but trusted in God (Micah 3:11); three decrees for three sins (3:12). Lines 32-35: challenge from Ezekiel as R. Eliezer expounds it; answer: among the princes, with a baraita. Lines 35-36: R. Yochanan and R. Elazar: sin revealed, end revealed; not revealed, not revealed. Lines 36-39: R. Yochanan prefers the earlier ones, Reish Lakish the later, R. Yochanan answers from the Temple. Lines 39-40: R. Elazar points to the Temple, two versions. Lines 40-43: Reish Lakish in the Jordan, wall and silver, door and cedar. Lines 43-45: Ulla: sasmagor; R. Abba: bat kol, with a baraita. Lines 45-47: would Reish Lakish speak with Rabba bar bar Chana? Lines 47-48: Rav Papa changes one man. Lines 48-49: R. Yochanan rejects the reason and cites Genesis 9:27. Line 50: catchword; the exposition is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.oneLine"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three sins of Eli's sons are completed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "כאילו שכבום בזיון קדשים"
+   },
+   "problem": "This topic has two sins of Eli's sons (the delayed bird-offerings, and degradation of offerings), and the topic's other fields say two. Three is the number for the First Temple.",
+   "fix": "The two sins of Eli's sons are completed"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "waiting to become impure after childbirth",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ימי לידתן ליטהר לאכול בקדשים"
+   },
+   "problem": "Rashi says the women brought the offerings to become pure so they could eat consecrated food. The text says the opposite.",
+   "fix": "waiting to become pure after childbirth"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "R. Yonatan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "מקדש ראשון מפני מה חרב"
+   },
+   "problem": "R. Yonatan speaks only from line 12, on the bed verse. The question why the First Temple was destroyed and its answer on lines 10 to 11 are not his; they continue the statement about Shiloh opened by R. Yochanan ben Torta on 9a.",
+   "fix": "R. Yochanan ben Torta (continued from 9a)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "supported by a verse and a Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "ותניא זעק והילל בן אדם"
+   },
+   "problem": "The source is introduced with vetanya, so it is a baraita, as the topic's other fields say.",
+   "fix": "supported by a verse and a baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows R. Eliezer.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אלו בני אדם שאוכלין ושותין זה עם זה ודוקרין זה את זה"
+   },
+   "problem": "The page states no ruling. R. Eliezer only expounds a verse, inside a challenge, in an aggadic passage.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The charge that the First Temple fell for idolatry, sexual immorality, and bloodshed is supported by separate passages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דברים שהיו בו ע\"ז וגלוי עריות ושפיכות דמים"
+   },
+   "problem": "This sentence belongs to topic 2 (lines 10 to 23). It rests on nothing in lines 35 to 40 and has no part in the dispute over the generations.",
+   "fix": "Delete the last sentence, from \"The charge that the First Temple fell\" to the end."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.oneLine",
+    "sugyot[5].display.shortSummary",
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].argumentFlow[2].label",
+    "sugyot[5].argumentFlow[2].speaker",
+    "sugyot[5].argumentFlow[2].text",
+    "sugyot[5].quizSeeds[0].question",
+    "sugyot[5].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Papa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "מאי ארז אמר עולא ססמגור"
+   },
+   "problem": "Ulla, not Rav Papa, answers sasmagor. The summary, the glossary and this step's own source note say Ulla.",
+   "fix": "Ulla answers sasmagor (step speaker: Ulla / R. Abba)"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.shortSummary",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].argumentFlow[4].label",
+    "sugyot[5].argumentFlow[4].speaker",
+    "sugyot[5].argumentFlow[4].text",
+    "sugyot[5].visualizableElements[1].item",
+    "sugyot[5].quizSeeds[1].question",
+    "sugyot[5].quizSeeds[1].answer",
+    "sugyot[5].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אמר רב פפא שדי גברא בינייהו"
+   },
+   "problem": "Rav Papa, not Ulla, proposes replacing one participant. The summary and this step's own source note say Rav Papa.",
+   "fix": "Rav Papa proposes replacing one participant (step speaker: Rav Papa)"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "the people of the Second Temple were wicked",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "ועיין חורבה במטאטא השמד"
+   },
+   "problem": "The line explains that iyin means ruin, citing Isaiah 14. The English is that of another line (Rashi 13) and says nothing the Hebrew says.",
+   "fix": "And 'iyin' means ruin, from 'with the broom of destruction' (Isaiah"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "And 'iyin' means ruin, from 'with the broom of destruction'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "בני מקדש שני רשעים היו"
+   },
+   "problem": "The line says that the later ones are the people of the Second Temple, who were wicked (in secret, next line). The English is that of Rashi 7.",
+   "fix": "'their sin' - the people of the Second Temple were wicked"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "all the people of Babylon who did go up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לכל בני בבל שלא עלו"
+   },
+   "problem": "The Hebrew says who did not go up. The English reverses it.",
+   "fix": "all the people of Babylon who did not go up"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "which does rot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ככסף שאינו נרקב כך לא הייתם"
+   },
+   "problem": "The Hebrew says silver does not rot. The English reverses it and destroys the comparison.",
+   "fix": "which does not rot"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-009b-l47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 gloss contradicts Rashi",
+   "quote": "who was in the river <b>and Rabbi Elazar</b> extended a hand to him",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-009b-l47",
+    "quote": "אוֹ רַבָּה בַּר בַּר חָנָה הֲוָה וְרַבִּי אֶלְעָזָר"
+   },
+   "problem": "The added words make Rabba bar bar Chana the bather and Rabbi Elazar the helper. Rashi 37 to 38 says the reverse: Rabba bar bar Chana gave the hand and Rabbi Elazar was the bather. The write-up follows Rashi, so the screen disagrees with itself.",
+   "fix": "or it was Rabba bar bar Chana who extended a hand and Rabbi Elazar who was in the river"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-009b-l47].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 gloss contradicts Rashi",
+   "quote": "the Sage who heard what Reish Lakish said",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-009b-l47",
+    "quote": "כִּי אֲתָא לְקַמֵּיהּ דְּרַבִּי יוֹחָנָן"
+   },
+   "problem": "The gloss has the listener come before Rabbi Yochanan. Rashi 38 to 40 says it was Reish Lakish himself, who reported what he had said to so-and-so.",
+   "fix": "when Reish Lakish came before Rabbi Yochanan and related what he had said",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P21 missing premise, rated down in doubt",
+   "quote": "too short for two companions to rule over it together",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "מהשתרע דריש בנוטריקון מהשתרר ריע אחד"
+   },
+   "problem": "No field of the topic says how the verse yields this: the word mehistare'a is split into mehistarer re'im (Rashi: notarikon), and tzarah (narrow) is read as a rival wife. Without it a learner cannot see how a short bed or a narrow cover becomes an idol and a rival.",
+   "fix": "Add: he splits mehistare'a into mehistarer re'im, 'companions ruling', and reads masseichah as molten image and tzarah as rival.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     24
+    ],
+    "quote": "אבל מקדש שני"
+   },
+   "problem": "These steps continue the statement opened on 9a by R. Yochanan ben Torta (why Shiloh was destroyed), with no new speaker formula for it. Nothing on the screen names the speaker.",
+   "fix": "R. Yochanan ben Torta (continued from 9a)",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.shortSummary",
+    "sugyot[5].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P20, P8",
+   "quote": "R. Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "ומה רבי (אליעזר) דמרא דארעא דישראל הוה"
+   },
+   "problem": "On this line both the print and the pointed text have Eliezer, in parentheses. The write-up gives R. Elazar with no note, though topic 4 notes the same parentheses for its R. Eliezer. Line 48 and Rashi support Elazar in substance.",
+   "fix": "Add a short note that the printed text has R. Eliezer in parentheses here.",
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].label"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "raw meat seized before fat was burned",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "עתה תתן ואם לא לקחתי בחזקה"
+   },
+   "problem": "The verse has a demand and a threat to take by force; the label says the meat was seized.",
+   "fix": "raw meat demanded before the fat was burned"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 477,
+  "rashiLinesChecked": 41,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse references were checked from memory, not looked up",
+  "Whether R. Eliezer or R. Elazar is right on lines 33 and 46, which needs outside witnesses",
+  "Related-topic ids on 9a, whose topics are not in the packet"
+ ]
+}

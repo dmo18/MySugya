@@ -1,0 +1,229 @@
+{
+ "reviewId": "mc1-74a-c5",
+ "daf": "74a",
+ "pageReading": "Lines 1-2: end of Reish Lakish's statement from 73b, the unspecified oath according to Rabbi Akiva (any amount). 2-3: the Gemara suggests that since a half-measure is permitted by Torah law the oath offering applies. 4-5: objection from the Mishnah, the oath of testimony applies only to those fit to testify; whom does it exclude? 6: Rav Pappa, a king. 6-7: Rav Acha bar Yaakov, a dice player. 7-9: he is fit by Torah law, only the Rabbis disqualified him, yet no oath applies. 10-11: testimony differs, 'if he does not tell', and he cannot tell at all. 11-12: does a text teaching karet never teach 'forbidden'? 12-15: a baraita uses both. 15-18: first answer, 'forbidden' is for a half-measure, a full measure has karet, only for eating, drinking and labor. 19: second answer, 'forbidden' is about the rest. 19-22: Rabba and Rav Yosef derive bathing, anointing, shoes and relations from shabbaton. 22-27: the half-measure dispute: Rabbi Yochanan, forbidden by Torah law, fit to combine; Reish Lakish, permitted, the Torah said eating. 27-31: Rabbi Yochanan objects from the baraita on 'all fat' (koy and half-measure); reply: rabbinic, the verse is a mere support. 31-34: support from the koy being a doubt; rejected, 'they hold', cut off. 35: catchword. Undecided at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "against. 'To exclude one who gambles with dice'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ר' שמעון אומר כל שהוא למכות ולא"
+   },
+   "problem": "The English belongs to Rashi 27. This line quotes Rabbi Shimon in Makkot: any amount suffices for lashes.",
+   "fix": "Rabbi Shimon says, any amount at all is punishable by lashes, and they did not"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "Rabbi Shimon says, any amount at all is punishable by lashes, and they did not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "אותו: למעוטי משחק בקוביא"
+   },
+   "problem": "The English belongs to Rashi 9. This line ends the comment on the king and opens the one on the dice player; nothing here is about Rabbi Shimon or lashes.",
+   "fix": "against. 'To exclude one who gambles with dice'"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 dropped negative",
+   "quote": "labors that were in the Tabernacle",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45
+    ],
+    "quote": "מלאכות שלא היו במשכן"
+   },
+   "problem": "The Hebrew says the labors were NOT in the Tabernacle; the English says they were.",
+   "fix": "labors that were not in the Tabernacle and are not"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "this refers to permitted fat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "גבי חלב קאי דעונשו ואזהרתו סמוכים"
+   },
+   "problem": "Rashi speaks of forbidden fat, which has a warning and a punishment. 'Permitted' is added and reverses the case.",
+   "fix": "this refers to [forbidden] fat"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "if he holds that a half-measure is permitted by the Rabbis",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דחצי שיעור אסור מדרבנן"
+   },
+   "problem": "Rashi says Reish Lakish holds a half-measure is forbidden by the Rabbis. The whole question (already bound by 'you shall not deviate') depends on that, and argumentFlow[0] says it correctly.",
+   "fix": "if he holds that a half-measure is forbidden by the Rabbis"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "which The Gemara states as acts such as bathing and anointing that carry no karet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "רחיצה וסיכה דליכא כרת תנא אסור"
+   },
+   "problem": "The Gemara says only 'about the rest'. It is Rashi who explains that this means bathing and anointing, which carry no karet.",
+   "fix": "which Rashi explains as acts such as bathing and anointing that carry no karet"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source",
+   "quote": "the word shabbaton from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "ת\"ל שבתון שבות"
+   },
+   "problem": "The word is cited from Scripture ('the verse says'), not from the Mishnah. The misconception being corrected is precisely about citing a verse.",
+   "fix": "They cite the word shabbaton from the verse, explained as rest (lines 20 to 22)."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The Gemara gives 'forbidden' two possible references here: a half-measure, or the rest of the acts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "כי קתני אסור אשארא"
+   },
+   "problem": "The last two sentences repeat the previous topic's takeaway. Lines 22 to 34 say nothing about two references of 'forbidden', bathing, anointing or labor.",
+   "fix": "End the takeaway after 'with the verse as a mere support.'"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ריש לקיש אמר מותר מן"
+   },
+   "problem": "The step gives Reish Lakish's view and reason, but the speaker is given as his opponent.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Reish Lakish's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "אי משום הא לא איריא"
+   },
+   "problem": "No line decides the dispute; the support for Reish Lakish's side is rejected and the amud ends mid sentence. The topic's own resolution says the dispute is not decided.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording, miscount",
+   "quote": "The answer is four words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "אם לא יגיד"
+   },
+   "problem": "The quoted Hebrew is three words, and the quoted English is five.",
+   "fix": "The answer is three Hebrew words, 'if he does not tell' (אם לא יגיד).",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 220,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Whether Rashi 46 quotes Leviticus 16:31 or 23:32, and so which verse the shown English on line 22 should cite: the page does not settle it.",
+  "Rashi's and the shown English's references to other tractates were not looked up."
+ ]
+}

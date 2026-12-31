@@ -1,0 +1,283 @@
+{
+ "reviewId": "mc1-59a-c6",
+ "daf": "59a",
+ "pageReading": "Lines 1-6: two accounts of an unnamed dispute on circling the inner altar (hand or foot; or all by hand, whether hand is derived from foot). 7-11: R. Yosei HaGelili cannot hold by hand given R. Eliezer's clause; back to first answer. 11-14: inner altar's surround like outer, or all one corner. 15-21: R. Yishmael's baraita of two High Priests. 22-30: the Mishnah follows R. Yehuda; R. Meir's and R. Yehuda's versions of R. Eliezer. 31-37: tohoro, half then exposed area (Rabba bar Rav Sheila). 37-41: Chananya north, R. Yosei south, by entrance; all agree on the top where corners end. 41-42: remainder to western base. 42-51: southern base for outer; R. Yishmael both west, R. Shimon ben Yochai both south; school version both south. 51-52: misuse of blood, R. Meir and R. Shimon against the Sages; left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "R. Yishmael HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "וסבר ר' יוסי הגלילי"
+   },
+   "problem": "The Hebrew and Rashi name R. Yosei HaGelili, not R. Yishmael.",
+   "fix": "R. Yosei HaGelili"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].display.whats",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "R. Yosei",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "תניא אמר ר' ישמעאל"
+   },
+   "problem": "The baraita of the two High Priests is R. Yishmael's, not R. Yosei's. The page summary says R. Yishmael, so the screen also contradicts itself.",
+   "fix": "R. Yishmael"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "From 'and he shall cleanse it and sanctify it': the place where he sanctified the altar is the place where he cleanses it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "וטהרו וקדשו מקום שקדשו"
+   },
+   "problem": "A derivation from lines 40-41, about the sprinkling on top of the altar, is placed in the topic of lines 1-6, which says nothing of it.",
+   "fix": "Delete the sentences from 'From and he shall cleanse it' to the end."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "all eight sprinklings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "כל שבע הזאות"
+   },
+   "problem": "Rashi says all seven sprinklings, not eight.",
+   "fix": "all seven sprinklings"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there he sprinkles eight times",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "יהיב שבע הזאות"
+   },
+   "problem": "Rashi says he gives seven sprinklings there.",
+   "fix": "there he sprinkles seven times"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "For the Mishnah says 'and all the blood of the bull he shall pour out'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "דאמר קרא ואת כל דם הפר ישפוך"
+   },
+   "problem": "The words quoted are a verse (Leviticus 4:7), cited with 'as the verse says', not the Mishnah.",
+   "fix": "For the verse says 'and all the blood of the bull he shall pour out'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[6].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The first Mishnah compares two walks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ת\"ר יסוד המזבח"
+   },
+   "problem": "The comparison of exit and descent is made by a baraita (ת\"ר), not by a Mishnah.",
+   "fix": "The first baraita compares two walks"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[7].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "R. Meir's R. Eliezer: all downward except the diagonal one. R. Yehuda's R. Eliezer: all upward except the one directly before him. The Mishnah follows R. Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "מועלין בדמים דברי ר' מאיר ור' שמעון"
+   },
+   "problem": "The topic on misuse of the blood (lines 51-52) carries the unrelated R. Eliezer versions of lines 22-30.",
+   "fix": "Delete those three sentences."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[7].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with R. Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     52
+    ],
+    "quote": "וחכ\"א אין מועלין בהן"
+   },
+   "problem": "No ruling is stated; R. Shimon is one side of a dispute the topic itself calls unresolved.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "since he does need to circle on foot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שאינו צריך להקיף ברגל"
+   },
+   "problem": "Rashi says he does not need to circle on foot.",
+   "fix": "since he does not need to circle on foot"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "to remain bent over and extend his arm until the application is",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "שהקרן של חיצון אמה על"
+   },
+   "problem": "The English belongs to another line (entry 26); this line says the corner of the outer altar is a cubit by.",
+   "fix": "of a single corner' - since the corner of the outer altar is a cubit by"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "of a single corner' - since the corner of the outer altar is a cubit by",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "להיות כפוף ופושט זרועו"
+   },
+   "problem": "The English belongs to entry 13; this line says to be bent over and stretch out his arm until the end of.",
+   "fix": "to be bent over and extend his arm until the application is"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "since that is where he was exempt to give it first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "משום דבהא איחייב ברישא"
+   },
+   "problem": "איחייב means he became obligated, not exempt.",
+   "fix": "since that is where he was obligated to give it first"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 758,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Vilna letters against a printed scan",
+  "Verses checked from memory only"
+ ]
+}

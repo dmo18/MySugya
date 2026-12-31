@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "51a",
- "candidateFingerprint": "a86c5020f3cb1789032e1d86773f14343b4cab12ea0533ab5a0b2524ea304e19",
+ "candidateFingerprint": "7020468968e9c508c2ea974e3aa019632ff12c33d1c1603e82d5735ad6008337",
  "layerFingerprints": {
-  "writeup": "455eae0d6f7c374d9ab6ad5381237e71a4165ea79f4270c4e4483893449e259f",
+  "writeup": "0caf05d0d50ae2e78aa7b922d1bc6215f36fcf00f54fa0cc409b0c911ebc2e8c",
   "rashiEn": "5814c5628c914d05260d093971b3987adf242eeb05df0c3871222147e1a662f7",
   "rashiLink": "18472ba5fa089a9fb33643acadb25ad38c68b4b501591ea22085d54f60556841",
-  "segmentEn": "9a60c4b8f92828d5b9177ff4aa6e9772587d8b894b4f9377f02a214cfe2391dd",
+  "segmentEn": "db88e4cf62766164e416e146c45781467c4e0819b98e2858945ee71db19c82a9",
   "layout": "c55fbb011f02daee8fa862ce7d70853fe231b17ea88f1dc51b14ca57b513d3a4",
   "rashiHe": "45f3f34f46426251aa752a7fdf589916be0b3350b8220c70ff5e6b494ea0b138"
  },
@@ -284,16 +284,83 @@
     "handback": "0978a39b38cee873d6f61e58656f254ef25c22c473b1ce7d8d2d2ee2026996f4"
    },
    "ledgerEntries": 131,
-   "ledgerClaims": 237,
+   "ledgerClaims": 237
+  },
+  {
+   "reviewId": "mc1-51a-c7",
+   "contextId": "a5cb46bf7cfae9cc4",
+   "role": "confirmation",
+   "candidateFingerprint": "7020468968e9c508c2ea974e3aa019632ff12c33d1c1603e82d5735ad6008337",
+   "reviewerModel": "opus",
+   "agentId": "a5cb46bf7cfae9cc4",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "4cd6a869e19e6819e77f4c62a7eedf8c5219eee8a14c0dccdae6d2ecaa25d691",
+    "handback": "bdac2da83b4a2258bbb5f3ae88fabd242d7a08cf4a634b4d6cbd1de8c689a89e",
+    "key": "76b4a10700bf31941f81eec80f77c8b9cb81fdda9dfd4740f25dfafeaa97753f"
+   }
+  },
+  {
+   "reviewId": "mc1-51a-c8",
+   "contextId": "a18d2d44a7cab754c",
+   "role": "confirmation",
+   "candidateFingerprint": "7020468968e9c508c2ea974e3aa019632ff12c33d1c1603e82d5735ad6008337",
+   "reviewerModel": "sonnet",
+   "agentId": "a18d2d44a7cab754c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "fb916905fbb9d510bdfcb8731d7d7d48afc332ed42cda0ec9f3e142816421f5c",
+    "handback": "be34f7f5addba308003147b7f83960e19405fd11a96cd483896dd0d5f2266482",
+    "key": "b2439d11e8cb0982f8a51e545c4984da8cb695408ab017dca9d59efcaaed6592"
+   }
+  },
+  {
+   "reviewId": "mc1-51a-l4",
+   "contextId": "a3d479620c6731745",
+   "role": "ledger",
+   "candidateFingerprint": "7020468968e9c508c2ea974e3aa019632ff12c33d1c1603e82d5735ad6008337",
+   "reviewerModel": "opus",
+   "agentId": "a3d479620c6731745",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "de2315387c1441665176a7a12a09690f841f92b447f48a26bfc2f935ddc514bf",
+    "handback": "5fb207913a65b0e0e87eaa16970257f899ead04a544d7f1c1b00d91b6a2e125a"
+   },
+   "ledgerEntries": 131,
+   "ledgerClaims": 303,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "7c5c99fc181e8b8f2e4d39a1d31a8dca6faeef4b7f9d1b2d18d931edc6e01e5a",
- "independentRulingsSha256": "2e82089dfd248df17b118511b04354cc657b20d61083baec0992066d5ce6b78d",
+ "adjudicationSha256": "37a9816cf0e7b0400b19adae9099c2e8bc371429b262a69dce6ff5d3f0748361",
+ "independentRulingsSha256": "578157fe712b9b51a5b089b1a423176a165068b3df72cd29286534e142eb2064",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-51a-d1 F70",
@@ -332,10 +399,12 @@
  "notes": [
   "The Rashi helper English of this page was corrected first in a batch pull request for 51a to 60b (docs/reports/rashi-step6-batch-measured-51a-60b-report.md); every reviewed version after the page as found carries it.",
   "One Sefaria English line of this page carries a correction confirmed by two blind outside checkers (docs/reports/english-correction-51a.md); the reviewed final version shows it.",
-  "2026-12-23, fourth version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page 'Paschal offering' and its variants became 'korban pesach' in 41 strings of the write-up, tags and Rashi helper English, and 'sabbath' became 'Shabbat'. The glossary entry kenufya was set to the pointed form on the page, kinufya (an S3 logged on the third version). Nothing else changed. The Rashi helper English lands first in its own pull request. Every Rashi comment with a negative was read whole again by two models. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
+  "2026-12-23, fourth version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page 'Paschal offering' and its variants became 'korban pesach' in 41 strings of the write-up, tags and Rashi helper English, and 'sabbath' became 'Shabbat'. The glossary entry kenufya was set to the pointed form on the page, kinufya (an S3 logged on the third version). Nothing else changed. The Rashi helper English lands first in its own pull request. Every Rashi comment with a negative was read whole again by two models. Lead rulings of this version were written on fable; leadModel is kept as first recorded.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text."
  ],
- "withdrawn": {
+ "roundLimitWaiver": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2K9oMbAwDNjztiMdc5m7jQ1X",
   "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
+  "reason": "The owner allowed one more full review round for this page on a decision card after its shown English was found wrong. The page had reached the version limit in earlier work."
  }
 }

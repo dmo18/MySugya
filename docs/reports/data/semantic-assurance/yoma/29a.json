@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "29a",
- "candidateFingerprint": "39a54aa84aab05b7632023094b1df40b0e116df02d04e5f7c3af8652e7347b77",
+ "candidateFingerprint": "14e14271b9ea84a5783ca9931dc558d9a7c5f98236458018d52980538e6c2726",
  "layerFingerprints": {
-  "writeup": "62c2c2f2273a8d7ddab57e4485cb73ad32e1303b8074dafff1cbabb20e31a322",
+  "writeup": "136ced682b5e5e941f3fb1a92c6d4caabbbd4890798c6c963414070879b2bb2a",
   "rashiEn": "e1a95309c15f1d79eea93f5668d31fdeb2937aa7ca6df7a7bbb6f1fb0ce6e4d3",
   "rashiLink": "64c201a89098fa3ff9a2adba2bb1392b02df5f6af7fe065ce85433ddc680b5ed",
-  "segmentEn": "28e4afa0af046b7601fcdf484744fed230d21fc52cfdd972c9bdbae07a8969a3",
+  "segmentEn": "3f36527a80dd4946eca3c084266084200b59c8ab82e44d46b0797d85971227de",
   "layout": "c0c95320da45e66a6635adfaa5a9caf355b8a04a9e3b752a970c89bfd90ba04f",
   "rashiHe": "b95d65f0ea6c95c0821c044139115c4b260e2f369b70b26d5f9bbf82970ddb08"
  },
@@ -122,16 +122,150 @@
     "handback": "7b922a3b7846e9ded00a71aab452c14f597d6149e57296e683b999c52c96d48b"
    },
    "ledgerEntries": 127,
-   "ledgerClaims": 448,
+   "ledgerClaims": 448
+  },
+  {
+   "reviewId": "mc1-29a-c3",
+   "contextId": "a1a5bdec3a7c8bda7",
+   "role": "discovery",
+   "candidateFingerprint": "01eb3af77e90c8c42683db5e27fa75285fd1cac98183de6a3b871088b46bf5c7",
+   "reviewerModel": "opus",
+   "agentId": "a1a5bdec3a7c8bda7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "d2eed4bad9f60e5c4378b44a235dc6606ab4e40ff2ca8fa56c0ccda3fc7950f1",
+    "handback": "19bab65ba535d896637991f48dcfc649e75576799d7338f53daa1e7f1d025390",
+    "key": "b1e6ed566ab4b6008ea710b87bcbfe35621a4b4fe1bf277e8140c7ad28e50c08"
+   }
+  },
+  {
+   "reviewId": "mc1-29a-c4",
+   "contextId": "acb2366df137cec55",
+   "role": "discovery",
+   "candidateFingerprint": "01eb3af77e90c8c42683db5e27fa75285fd1cac98183de6a3b871088b46bf5c7",
+   "reviewerModel": "sonnet",
+   "agentId": "acb2366df137cec55",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "003bae0daf17bd89bcd4bcab0eab54147ec30b8b53935a680702c89cef1a64f6",
+    "handback": "73ac3dba644713b86ccf5601f45aa6dd3c54b98d968cfa19778efd8670d51a3b",
+    "key": "dde1c27a6380731d3f2fd4ae3e62f48b0e0a7f9f09847e082ab9d884768d8a46"
+   }
+  },
+  {
+   "reviewId": "mc1-29a-l2",
+   "contextId": "a3d53241a1e32c32b",
+   "role": "ledger",
+   "candidateFingerprint": "01eb3af77e90c8c42683db5e27fa75285fd1cac98183de6a3b871088b46bf5c7",
+   "reviewerModel": "opus",
+   "agentId": "a3d53241a1e32c32b",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "c2865e27349a9cf6edba3f5ce65ee386cf405c288bc15cd554f2274c8f27862a",
+    "handback": "dc5f978ca2c2d87fe7d5afda29dae6844454e737c7b899142956e850ac92fdc2"
+   },
+   "ledgerEntries": 127,
+   "ledgerClaims": 456
+  },
+  {
+   "reviewId": "mc1-29a-c5",
+   "contextId": "a0caa70caeb0fdc98",
+   "role": "confirmation",
+   "candidateFingerprint": "14e14271b9ea84a5783ca9931dc558d9a7c5f98236458018d52980538e6c2726",
+   "reviewerModel": "opus",
+   "agentId": "a0caa70caeb0fdc98",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "e0f14e43e7d67e17c92993b63d17bd81cb389b7c03d9fa1350e76c8f001e9546",
+    "handback": "24a959b0a4fd905bcdd9c753fa0f7781b20af763bb1e19ff0c03f5baf75f635a",
+    "key": "6f575b8a5c7ee9a398c67638302385ad74b61d20b45a1c962db2b4bc2e212f24"
+   }
+  },
+  {
+   "reviewId": "mc1-29a-c6",
+   "contextId": "a9b7625f8f4fab06b",
+   "role": "confirmation",
+   "candidateFingerprint": "14e14271b9ea84a5783ca9931dc558d9a7c5f98236458018d52980538e6c2726",
+   "reviewerModel": "sonnet",
+   "agentId": "a9b7625f8f4fab06b",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "024607892e4e1d43ff524146b1d99d0dbf480eb54be8e765024a2b40283132b5",
+    "handback": "472b2586b8d53c387facb017370169540839ad779383419ec8fd51fef24060d4",
+    "key": "d77297334f0474dc34e681aa1756e29e594bb62f46e51c51d64e46617485def9"
+   }
+  },
+  {
+   "reviewId": "mc1-29a-l3",
+   "contextId": "af20f89011e5da3bf",
+   "role": "ledger",
+   "candidateFingerprint": "14e14271b9ea84a5783ca9931dc558d9a7c5f98236458018d52980538e6c2726",
+   "reviewerModel": "opus",
+   "agentId": "af20f89011e5da3bf",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "cdf95111797374918ce70b1e0c322ce2765d5376b35c96deeb9fd6df66e0422e",
+    "handback": "c7fcdf1b711775355c5a471880551ebc61a844195bb7fd7bc376334868951f46"
+   },
+   "ledgerEntries": 127,
+   "ledgerClaims": 397,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "a60b51b19a16b39101d1d6b09b9c3a3aa8d07d6339c4e9bb26b366814228723d",
- "independentRulingsSha256": "282f6b0747f2623eeefab09da0de1b5df7e2a21232e0c9891fe41f2155a91a9f",
+ "adjudicationSha256": "e90a8410027b1a2ae7c17310ccb69baf5507d9a5c5e5d2f8f3b7e8fb6b79494d",
+ "independentRulingsSha256": "681fc07a625d1368df039d1dbf3d4c0975ada1d9f01079cd3cca41f7d3129207",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 2
  },
  "ownerLayerFlags": [
   "segments[yoma-029a-l18].en: Rashi says the one who holds Esther was not to be written reads שחר in 'Ayelet ha-Shachar' as prayer, following R. Binyamin bar Yefet; Kollel likewise says the verse then compares the prayers of the righteous to the hind's antlers. The English says he explains 'the analogy between Esther and the hind' this way, while ... Ruled minor after five outside sources; left as is."
@@ -145,10 +279,7 @@
  ],
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 21a to 30b (223 lines, 9 placements; docs/reports/rashi-step6-batch-measured-21a-30b-report.md); every review of a repaired version read that English.",
-  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md)."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md).",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text."
+ ]
 }

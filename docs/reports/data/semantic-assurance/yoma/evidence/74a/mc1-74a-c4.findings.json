@@ -1,0 +1,321 @@
+{
+ "reviewId": "mc1-74a-c4",
+ "daf": "74a",
+ "pageReading": "Lines 1-3: end of Reish Lakish's statement from 73b (the oath unspecified, per Rabbi Akiva); suggestion that a Torah permission lets the oath offering apply. Lines 4-11: objection from the oath of testimony (only those fit to testify; Rav Pappa excludes a king, Rav Acha bar Yaakov a dice player, fit by Torah law); answered from 'if he does not tell'. Lines 11-18: does a text with karet not teach forbidden; baraita; first answer half-measure. Lines 19-22: second answer, the rest, from shabbaton. Lines 22-27: Rabbi Yochanan and Reish Lakish on a half-measure. Lines 27-31: objection from all fat, answered as rabbinic. Lines 31-34: support from koy rejected; sentence cut off; line 35 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P15",
+   "quote": "Rav Pappa (continued from 73b)",
+   "problem": "The statement the amud opens inside is Reish Lakish's (73b: וריש לקיש אמר אי אתה מוצא), and it is Reish Lakish who agrees to the rabbinic prohibition and about whom Rashi asks. It is not Rav Pappa.",
+   "fix": "Reish Lakish, in every place (speaker: Reish Lakish (continued from 73b)).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "סבירא ליה לריש לקיש דחצי שיעור"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].misconceptions[1]",
+    "sugyot[0].quizSeeds[2].answer",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Reish Lakish says a king",
+   "problem": "Rav Pappa, not Reish Lakish, says the rule excludes a king. The summary names Rav Pappa, so the screen also contradicts itself.",
+   "fix": "Rav Pappa says a king (and Rav Pappa in each listed field).",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "רב פפא אמר למעוטי מלך"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (forbid for permit)",
+   "quote": "If the Torah forbids something and only the Rabbis forbade it",
+   "problem": "The case is something the Torah permits and only the Rabbis forbade.",
+   "fix": "If the Torah permits something and only the Rabbis forbade it, ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כיון דאית ליה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states how: once the Rabbis do not accept his testimony",
+   "problem": "The explanation that his telling does not help the litigant because it is not accepted is Rashi's; the Gemara says only that he is not one who can tell.",
+   "fix": "Rashi states how: ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "הגדה דידיה הואיל ולא מקבלינן לה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P21 missing premise",
+   "quote": "explains the text that says 'liable' about one who eats a half-measure",
+   "problem": "Rashi's question cannot be followed without its premise: a rabbinically forbidden half-measure is already under oath through 'you shall not deviate', so no oath should take effect on it.",
+   "fix": "Add: since he is already bound by oath against it through 'you shall not deviate' (Deuteronomy 17).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "עליו מושבע משום לאו דלא תסור"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "P21 unidentified 'it'",
+   "quote": "since there is a permission from the Torah",
+   "problem": "It is never said what has the permission: a half-measure, forbidden only by the Rabbis. The summary does not mention a half-measure before this point.",
+   "fix": "since a half-measure has a permission from the Torah (only the Rabbis forbid it), an oath about it takes effect.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "לריש לקיש דחצי שיעור אסור מדרבנן"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim rests on lines outside the topic's range",
+   "quote": "Rabbi Yochanan forbids a half-measure by Torah law because it is fit to combine",
+   "problem": "The topic owns lines 11 to 22, but its overview goes on to the half-measure dispute and the 'all fat' reply on lines 23 to 31, which belong to the next topic.",
+   "fix": "End the overview after the shabbaton teaching.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אסור מן התורה כיון דחזי לאיצטרופי"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara gives three answers",
+   "problem": "The Gemara gives two answers: הכי קאמר (a half-measure) and, if you wish, say, about the rest. There is no third.",
+   "fix": "two answers / two possible references.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "ואב\"א כי קתני אסור אשארא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "problem": "The step is Reish Lakish's reason, but the speaker is given as Rabbi Yochanan.",
+   "fix": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ריש לקיש אמר מותר מן"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha follows Rabbi Yochanan.",
+   "problem": "The amud states no ruling and ends with the dispute open.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אסור מן התורה ריש לקיש אמר מותר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "'To exclude a king' - for we learned regarding him",
+   "problem": "This English belongs to another line. The Hebrew says that one who swears 'I will not eat' without specifying forbids himself any amount, for so we learned.",
+   "fix": "eat' without specifying binds himself to any amount at all, for so we learned: one who swears, 'I will not eat,' and then eats",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אוכל סתם אוסר עצמו בכל שהוא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 mistranslation",
+   "quote": "eat' without specifying binds himself to any amount at all",
+   "problem": "This English belongs to another line. The Hebrew is the lemma 'to exclude a king' and the start of the citation of Sanhedrin.",
+   "fix": "'To exclude a king' - for we learned regarding him (Sanhedrin",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "למעוטי מלך"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "does avail, since we do not accept it",
+   "problem": "Rashi says this person's telling does not help; read across the two lines the English says it does avail.",
+   "fix": "line 35: does not avail, since we do not accept it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "והאי לא מהניא"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "it teaches 'permitted.'",
+   "problem": "The Hebrew says the Mishnah teaches 'forbidden'.",
+   "fix": "it teaches 'forbidden.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "דליכא כרת תנא אסור"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-074a-l01].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss too broad",
+   "quote": "eating a half-measure does not constitute a prohibition",
+   "problem": "The added gloss says Reish Lakish holds there is no prohibition at all; he holds it is not forbidden by Torah law, though it is rabbinically.",
+   "fix": "does not constitute a Torah prohibition",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-074a-l01",
+    "quote": "אָדָם אוֹסֵר"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Wording of 74b beyond the context lines; printed Vilna letters against a scan."
+ ]
+}

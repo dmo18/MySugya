@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-55a-c8",
+ "daf": "55a",
+ "pageReading": "Lines 1-4: 'like a whipper' (gesture begun on 54b); a teaching that he sprinkles not on the kapporet but against its thickness, hand down for the upward sprinkling, up for the downward. 4-19: R. Acha bar Yaakov in R. Zeira's name: goat's 'below' is unneeded, so it juxtaposes 'on' to 'before'; the reverse is raised and rejected because the bull's 'above' serves the school of R. Eliezer ben Yaakov and the goat's 'below' would have no use. 19-37: baraita deriving one above and seven below for both from 'as he did'. 37-45: R. Meir counts 'one and two', R. Yehuda 'two and one', by local custom; the first is counted with each, R. Elazar to avoid error, R. Yochanan from 'he shall sprinkle'; difference: did not count and did not err. 45-48: golden stand; R. Yehuda, no boxes for obligatory bird-offerings; Rav Yosef: mixture with voluntary; Abaye: mark two boxes; cut off at 'R. Yehuda'. 49 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[0].label",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "R. Yehuda",
+   "problem": "The two counts are swapped: the baraita gives 'one and two ... one and seven' to R. Meir and 'two and one ... seven and one' to R. Yehuda. The page summary has it correctly, so the screen contradicts itself.",
+   "fix": "R. Meir: one and two up to one and seven. R. Yehuda: two and one up to seven and one.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "דברי רבי מאיר ר' יהודה אומר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; Rashi on line 41",
+   "quote": "in R. Yehuda's place they say the general number",
+   "problem": "Rashi says that in R. Meir's place the general number is said first and in R. Yehuda's the specific; the field has them reversed.",
+   "fix": "in R. Meir's place they say the general number first ('twenty-one'); in R. Yehuda's place the specific first ('two and twenty').",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "באתריה דרבי מאיר מונין מנין כלל תחילה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "R. Yochanan (the Mishnah)",
+   "problem": "R. Yochanan's reason is a verse, not the Mishnah.",
+   "fix": "R. Yochanan (the verse 'he shall sprinkle')",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "רבי יוחנן אמר אמר קרא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "It then accepts the objection",
+   "problem": "The Gemara rejects the objection ('What is this?'); it does not accept it.",
+   "fix": "It then rejects the objection",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "האי מאי אי אמרת בשלמא"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "Rav Yosef explains R. Yehuda's",
+   "problem": "The first topic (lines 1 to 19) ends with sentences about Rav Yosef, Abaye and the boxes, which stand on lines 47 to 48 in the fourth topic.",
+   "fix": "Delete the last sentence from this field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "אמר רב יוסף מפני תערובת"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].visualizableElements[0].item",
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "There are two phrases ('on' and 'before'), two juxtapositions (the derivation and its reverse) and two hand positions (down and up); each field says three.",
+   "fix": "two phrases; two hand positions; two juxtapositions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "על הכפורת ולפני הכפורת"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 meaning reversed",
+   "quote": "and it would be valid",
+   "problem": "Rashi says that the offering would be disqualified (ותיפסל), not valid.",
+   "fix": "and it would be disqualified",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "ותיפסל שהחובה אחת לחטאת"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "Rav Yosef's view is the halacha.",
+   "problem": "No line states a ruling; Abaye challenges Rav Yosef and the discussion is cut off.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אמר ליה אביי ונעביד תרי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "'He does sprinkle on the kapporet'",
+   "problem": "The Hebrew says he does not sprinkle on the kapporet.",
+   "fix": "'He does not sprinkle on the kapporet'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "אינו מזה על הכפורת"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "and to teach that 'on the kapporet' means like 'before",
+   "problem": "This line says 'the above-sprinkling of the goat, on the top of the kapporet'; the English shown is that of Rashi line 27.",
+   "fix": "above-sprinkling of the goat, on the top of the kapporet",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "של מעלה בשעיר על גג הכפורת"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "above for the goat, on the top of the kapporet",
+   "problem": "This line says 'of the goat, and to say that on the kapporet is like before'; the comparison is missing and the English is that of line 9.",
+   "fix": "of the goat, and to say that 'on the kapporet' is like 'before",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "ולומר על הכפורת כלפני"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 meaning reversed",
+   "quote": "and it become valid",
+   "problem": "ותיפסל means it would be disqualified.",
+   "fix": "and it would be disqualified",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "ותיפסל שהחובה אחת לחטאת"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055a-l12].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading; Rashi lines 26 and 35",
+   "quote": "to juxtapose it to upward",
+   "problem": "The English says the goat's 'downward' is juxtaposed to the bull's 'upward'. The Hebrew says the bull's 'above' is then free for the school's teaching; by Rashi (26) the goat's 'below' is juxtaposed to the goat's own 'above'.",
+   "fix": "Granted, if the goat's 'downward' is the phrase that juxtaposes, the bull's 'upward' is needed for the school's teaching.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-055a-l12",
+    "quote": "לְמַטָּה דְשָׂעִיר לְאַקּוֹשֵׁי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "P21 premise left implicit",
+   "quote": "Let it not say 'below' for the goat",
+   "problem": "No field of the topic says that 'below' is the phrase 'before the kapporet', which is needed to follow why stating it juxtaposes 'on' and 'before'.",
+   "fix": "Add: ('before the kapporet', which is the sprinkling below).",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "ולפני הכפורת דהיינו למטה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[1].argumentFlow[2].sourceRefs",
+    "sugyot[1].argumentFlow[5].sourceRefs",
+    "sugyot[1].argumentFlow[8].sourceRefs",
+    "sugyot[0].argumentFlow[6].sourceRefs"
+   ],
+   "severity": "S3",
+   "rule": "P2 source link stops one line short",
+   "quote": "yoma-055a-l23",
+   "problem": "These steps' last words stand on the next Vilna line (25, 31, 37 and 19), which the links omit.",
+   "fix": "Add the closing line to each link."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 244,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Shekalim reference in the Sefaria English for line 45 (not on the page)."
+ ]
+}

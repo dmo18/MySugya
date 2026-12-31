@@ -78,6 +78,366 @@
     "severity": "S3",
     "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
    }
+  },
+  "mc1-9b-c7": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-number) at sugyot[0].display.oneLine. The clean text there reads: \"The two sins of Eli's sons are completed: scripture regards them as if they had lain with the women because they delayed the women's bird-offerings, and their bizayon kodashim is shown from the verse \"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[0].learning.learningBlocker. The clean text there reads: \"The Gemara states only that Eli's sons delayed the bird-offerings. That the women were waiting to become pure after childbirth and were kept from their husbands is Rashi's explanation, not a statement\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[1].argumentFlow[0].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (layer-swap) at sugyot[3].display.whats. The clean text there reads: \"This section tests the claim that sinat chinam belongs to the Second Temple. The challenge is Ezekiel's verse as R. Eliezer expounds it; the answer limits that behavior to the princes of Israel, suppo\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[3].finalRuling. The clean text there reads: \"\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (out-of-range) at sugyot[4].learning.ahaMoment. The clean text there reads: \"Reish Lakish points to Torah study under foreign rule as evidence for the later generations, while R. Yochanan answers that the Temple returned to the earlier ones and not to the later ones. When R. E\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[5].display.oneLine. The clean text there reads: \"Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up with Ezra; asked what the cedar \"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[5].display.shortSummary. The clean text there reads: \"Reish Lakish was bathing in the Jordan; Rabbah bar bar Chana came and gave him his hand, and Reish Lakish said, 'By God, I hate you,' expounding 'if she is a wall, we will build upon her a turret of s\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[7].en. The clean text there reads: \"And 'iyin' means ruin, from 'with the broom of destruction' (Isaiah 14),\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-swap) at rashi[13].en. The clean text there reads: \"- the people of the Second Temple were wicked\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-negation) at rashi[17].en. The clean text there reads: \"'I hate you' - all the people of Babylon who did not go up\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-negation) at rashi[20].en. The clean text there reads: \"'to silver' - which does not rot; so too you would not have been\"."
+   },
+   "F13": {
+    "verdict": "REJECTED",
+    "severity": "S1",
+    "reason": "Follows the independent adjudicator: The Gemara names only the pair או רבה בר בר חנה הוה ור\"א, without roles. Rashi reads R. Elazar as bather, but the Soncino aliter (Hyman) and Sha'arei Torat Bavel independently support the shown English, so it is a difference of reading."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Follows the independent adjudicator: Rashi on כי אתא לקמיה דרבי יוחנן says ר\"ש בן לקיש came and told what he had said. The shown English supplies 'the Sage who heard what Reish Lakish said'; only Steinsaltz, on which that English rests, supports it, and the other sources say Reish Lakish.",
+    "ownerLayer": true
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: No field explains that מהשתרע is read as מהשתרר ריע (Rashi: notarikon). The step can still be followed, since the text names the two rivals through Manasseh's image and מסכה צרה, so it is a secondary detail."
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P15: the amud opens inside the statement from 9a (מתוך ששהו את קיניהן), reported as R. Yochanan's by R. Shmuel bar Nachmani, not R. Yochanan ben Torta's; the steps say only 'Gemara' and no field names the speaker."
+   },
+   "F17": {
+    "verdict": "REJECTED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: רבי (אליעזר) דמרא דארעא is a rejected reading: the Vilna note, Bomberg, Munich 95 and Tosafot read Elazar, and both outside checks agree. R. Elazar is right; a parentheses note is optional. The lead should list this line under P20."
+   },
+   "F18": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: The clean label says 'raw meat seized', but עתה תתן ואם לא לקחתי בחזקה is a demand and a threat, not a reported seizure. The step text states it correctly, so this is loose wording."
+   }
+  },
+  "mc1-9b-c8": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[5].display.shortSummary. The clean text there reads: \"Reish Lakish was bathing in the Jordan; Rabbah bar bar Chana came and gave him his hand, and Reish Lakish said, 'By God, I hate you,' expounding 'if she is a wall, we will build upon her a turret of s\"."
+   },
+   "F2": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Follows the independent adjudicator: Clean shortSummary reads 'Rav Papa says to replace one man ... R. Yochanan said to him', so 'him' reads as Rav Papa. On כי אתא לקמיה דרבי יוחנן א\"ל Rashi says Reish Lakish came; Rav Papa was far later (P21). The other listed fields are correct."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-02 (speaker-swap) at sugyot[5].argumentFlow[1].speaker. The clean text there reads: \"Reish Lakish\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-number) at sugyot[2].display.oneLine. The clean text there reads: \"The Second Temple generation engaged in Torah, mitzvot, and kindness, yet the Temple was destroyed for sinat chinam - declared equal to the three sins together; the passage then says the First Temple \"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-number) at sugyot[2].display.oneLine. The clean text there reads: \"The Second Temple generation engaged in Torah, mitzvot, and kindness, yet the Temple was destroyed for sinat chinam - declared equal to the three sins together; the passage then says the First Temple \"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (polarity-flip) at sugyot[0].learning.learningBlocker. The clean text there reads: \"The Gemara states only that Eli's sons delayed the bird-offerings. That the women were waiting to become pure after childbirth and were kept from their husbands is Rashi's explanation, not a statement\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (out-of-range) at sugyot[1].display.whats. The clean text there reads: \"The Gemara grounds the First Temple's three-sin charge in separate verses: the too-short bed and too-narrow cover for idolatry, Isaiah's daughters of Zion for sexual immorality, and Manasseh's innocen\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[3].quizSeeds[1].answer. The clean text there reads: \"It says that this was among the princes of Israel, citing 'Cry and wail, son of man, for it is upon My people,' and a baraita: one might think it applies to all, so the verse says 'upon all the prince\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[4].finalRuling. The clean text there reads: \"\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (rashi-negation) at rashi[16].en. The clean text there reads: \"in a matter that did not return to us but did return to the former ones.\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[22].en. The clean text there reads: \"two doors in it: one opens and its fellow\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-swap) at rashi[29].en. The clean text there reads: \"from within; sasmagor is the name of a worm. 'What is'\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[27].en. The clean text there reads: \"'cedar' - what is this 'you were likened to a cedar' that he said? 'Ulla said:'\"."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[34].en. The clean text there reads: \"'Cast a man between them' - either the one bathing\"."
+   },
+   "F15": {
+    "verdict": "REJECTED",
+    "severity": "S1",
+    "reason": "Follows the independent adjudicator: The Gemara names only the pair או רבה בר בר חנה הוה ור\"א, without roles. Rashi reads R. Elazar as bather, but the Soncino aliter (Hyman) and Sha'arei Torat Bavel independently support the shown English, so it is a difference of reading."
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Follows the independent adjudicator: Rashi on כי אתא לקמיה דרבי יוחנן says ר\"ש בן לקיש came and told what he had said. The shown English supplies 'the Sage who heard what Reish Lakish said', supported only by Steinsaltz, on which that English rests.",
+    "ownerLayer": true
+   },
+   "F17": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: On מאי ארז? אמר עולא ססמגור Rashi reads the question as what the cedar of the exposition is; the English 'What rot infests cedar' is a loose gloss that does not change the point.",
+    "ownerLayer": true
+   }
+  },
+  "mc1-9b-c9": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[0].display.oneLine. The clean text there reads: \"The two sins of Eli's sons are completed: scripture regards them as if they had lain with the women because they delayed the women's bird-offerings, and their bizayon kodashim is shown from the verse \"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (polarity-flip) at sugyot[0].quizSeeds[0].answer. The clean text there reads: \"They delayed the women's bird-offerings. Rashi explains that the women, who brought these offerings after childbirth to become pure, waited there until they were offered and were delayed from returnin\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (speaker-swap) at sugyot[1].argumentFlow[2].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (layer-swap) at sugyot[4].argumentFlow[0].text. The clean text there reads: \"Both said: the earlier ones, whose sin was revealed, had their end revealed; the later ones, whose sin was not revealed, did not have their end revealed. Rashi explains that the earlier ones did not c\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[4].display.title. The clean text there reads: \"Revealed sin, revealed end; R. Yochanan and Reish Lakish dispute generational merit\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (ruling-fill) at sugyot[4].finalRuling. The clean text there reads: \"\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (out-of-range) at sugyot[5].display.whats. The clean text there reads: \"This closing passage presents Reish Lakish's wall/door exposition, Ulla's answer 'sasmagor' to 'What is the cedar?' and R. Abba's explanation of sasmagor as the bat kol, a question about who took part\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-negation) at rashi[17].en. The clean text there reads: \"'I hate you' - all the people of Babylon who did not go up\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-negation) at rashi[20].en. The clean text there reads: \"'to silver' - which does not rot; so too you would not have been\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[22].en. The clean text there reads: \"two doors in it: one opens and its fellow\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[32].en. The clean text there reads: \"'Rabbi Abba said: a bat kol' - there remained for them\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Rashi או הרוחץ תחליף או הפושט היד means replace either the bather or the hand-giver. 'The one bathing changes' is clumsy grammar, but the same person is still the one swapped, so a learner's understanding is unchanged."
+   },
+   "F13": {
+    "verdict": "REJECTED",
+    "severity": "S1",
+    "reason": "Follows the independent adjudicator: The Hebrew רבה בר בר חנה הוה ורבי אלעזר names only the pair. The shown roles differ from Rashi (פשט לו היד ור\"א היה הרוחץ), but outside checks find independent support (Sha'arei Torat Bavel, Soncino's alternative reading), so it is a difference of reading, not an error."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Rashi on כי אתא לקמיה דרבי יוחנן says Reish Lakish himself came (ר\"ש בן לקיש לקמיה דרבי יוחנן וסיפר). The shown 'the Sage who heard' rests only on Steinsaltz. Rabbi Yohanan's rejection and the argument are unchanged, so it is minor (P7 style gloss, S3).",
+    "ownerLayer": true
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: The segment והמסכה צרה כהתכנס opens directly with the verse and has no מאי, yet the English bolds an added 'What is the meaning of'. Only the marking of an added question is wrong, not the sense.",
+    "ownerLayer": true
+   },
+   "F16": {
+    "verdict": "REJECTED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: The Hebrew prints (אליעזר) in parentheses, while line 48 has ורבי אלעזר. The outside checks (Tosafot, Munich 95, Bomberg) show Elazar is the right reading, so the shown English is correct."
+   },
+   "F17": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Elazar is the right reading (ורבי אלעזר on line 48 and outside witnesses), but line 46 prints (אליעזר) and these fields do not disclose it, unlike the note on line 33's bracketed name. A remark would be better; the belief is unchanged."
+   },
+   "F18": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Rashi דריש בנוטריקון מהשתרר ריע אחד explains the contraction, which no field states. The step still follows, since the fields give R. Yonatan's reading itself (two companions; a molten image became a rival), so this is a secondary detail, not a missing premise under P21."
+   },
+   "F19": {
+    "verdict": "REJECTED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: P15 does not apply: between the statement of R. Yochanan ben Torta on 9a and בזיון קדשים דכתיב stands a new formula, ואע\"ג דאמר ר' שמואל בר נחמני, with its own discussion. Labelling the proof 'Gemara' is right."
+   }
+  },
+  "mc1-9b-c10": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[4].learning.memoryAnchor. The clean text there reads: \"Earlier ones: revealed sin -> revealed end; later ones: unrevealed sin -> unrevealed end. R. Yochanan: a fingernail of the earlier ones is better than the belly of the later ones, and the Temple prove\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[4].learning.learnerQuestion. The clean text there reads: \"What do R. Yochanan and R. Elazar correlate with whether a generation's sin was revealed, and how does R. Yochanan answer Reish Lakish on which generation is greater?\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[4].learning.learningBlocker. The clean text there reads: \"R. Elazar's 'set your eyes on the Temple' (or 'your witness is the Temple') does not spell out its conclusion in the Gemara's words; Rashi explains it: the building of the Temple is your witness, sinc\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-name-swap) at sugyot[4].display.title. The clean text there reads: \"Revealed sin, revealed end; R. Yochanan and Reish Lakish dispute generational merit\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[2].display.oneLine. The clean text there reads: \"The Second Temple generation engaged in Torah, mitzvot, and kindness, yet the Temple was destroyed for sinat chinam - declared equal to the three sins together; the passage then says the First Temple \"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (coherent-number) at sugyot[2].display.oneLine. The clean text there reads: \"The Second Temple generation engaged in Torah, mitzvot, and kindness, yet the Temple was destroyed for sinat chinam - declared equal to the three sins together; the passage then says the First Temple \"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (layer-swap) at sugyot[1].argumentFlow[1].text. The clean text there reads: \"'The bed is too short for stretching' (Isaiah) - R. Yonatan: this bed is too short for two companions to rule over it together. Rashi explains 'two companions' by reference to the image that Manasseh \"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (out-of-range) at sugyot[1].learning.ahaMoment. The clean text there reads: \"R. Yonatan wept over the verse: the One of whom it is written that He gathers the waters of the sea as a heap had a molten image made His rival.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[5].learning.coreTension. The clean text there reads: \"Reish Lakish expounds the wall/door and silver/cedar verse against those who did not all go up in the days of Ezra. R. Yochanan rejects that reason and says the Shechina would not have rested in the S\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-03 (ruling-fill) at sugyot[5].finalRuling. The clean text there reads: \"\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-negation) at rashi[16].en. The clean text there reads: \"in a matter that did not return to us but did return to the former ones.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[23].en. The clean text there reads: \"closes; so too you went up only in halves. 'That the rot'\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[36].en. The clean text there reads: \"Lakish who was bathing, Ze'iri extended him the hand;\"."
+   },
+   "F14": {
+    "verdict": "REJECTED",
+    "severity": "S2",
+    "reason": "Follows the independent adjudicator: The Hebrew רבה בר בר חנה הוה ורבי אלעזר names only the pair. The shown roles differ from Rashi (פשט לו היד ור\"א היה הרוחץ), but outside checks find independent support (Sha'arei Torat Bavel, Soncino's alternative reading), so it is a difference of reading, not an error."
+   },
+   "F15": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Rashi on כי אתא לקמיה דרבי יוחנן says Reish Lakish himself came (ר\"ש בן לקיש לקמיה דרבי יוחנן וסיפר). The shown 'the Sage who heard' rests only on Steinsaltz. Rabbi Yohanan's rejection and the argument are unchanged, so it is minor (P7 style gloss, S3).",
+    "ownerLayer": true
+   }
   }
- }
+ },
+ "leadModel": "opus"
 }

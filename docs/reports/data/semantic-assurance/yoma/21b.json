@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "21b",
- "candidateFingerprint": "b547278fdb2fbcdd2f2cc2f36be8434e3bd4509d5b5074bf0ac69b81c80805e4",
+ "candidateFingerprint": "4e08f6574f783deb918b384a7f6f3064897a3d08f7d311a579eb92bfbf577431",
  "layerFingerprints": {
-  "writeup": "443d3d8ec4b5b5f260e3d29c3e8c8e0181134cf5416d78980738f664372ae12a",
+  "writeup": "1ccc5b542d42237e0fff071dfdeeca4766f6415179eb024e7f0dc9da403b26bd",
   "rashiEn": "633aa152b41e83109b482bc0097de02ed4def07e6c9458fc556a3087c0e629db",
   "rashiLink": "d9aa7658784f04dc5b7dc1258a0b9a8f5b864211c108108c06e799d812d12918",
-  "segmentEn": "6f06dd17cdb0fc7862f26905df9bfda40db2dcab55d4ad3d794b7efb19da114b",
+  "segmentEn": "f4dbbf5c7740b92b86fed5a0e6171c8c8b0df288e62dd2268c2e7973b3b30866",
   "layout": "b6642a3e438758db9adb847791a409079d202c976332151eb4d7bd7717a25c28",
   "rashiHe": "cb1fb1072e389d84bb0dd5600c1597f10eb2aabb02548be2505ce6b34be663ed"
  },
@@ -305,16 +305,83 @@
     "handback": "0f839552283c4ee9ab23c5ea37615494960e7bdd07c8ea89549f70fa76a65267"
    },
    "ledgerEntries": 176,
-   "ledgerClaims": 532,
+   "ledgerClaims": 532
+  },
+  {
+   "reviewId": "mc1-21b-c9",
+   "contextId": "a86ffb4320b8e4b12",
+   "role": "confirmation",
+   "candidateFingerprint": "4e08f6574f783deb918b384a7f6f3064897a3d08f7d311a579eb92bfbf577431",
+   "reviewerModel": "opus",
+   "agentId": "a86ffb4320b8e4b12",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "98c53b22b2370494b75f62eb29aeac96affb0ce65d7eccd95eb0cfb01af8e3cf",
+    "handback": "1a236d667ca130df84ccade88c3a67488a48748c7d53846e4e1b7eeaf072d38e",
+    "key": "19386ccbea762041f0761c52be5eb15147bf88a45ea9c609134cc622f962a4c8"
+   }
+  },
+  {
+   "reviewId": "mc1-21b-c10",
+   "contextId": "afe29e262d7be428c",
+   "role": "confirmation",
+   "candidateFingerprint": "4e08f6574f783deb918b384a7f6f3064897a3d08f7d311a579eb92bfbf577431",
+   "reviewerModel": "sonnet",
+   "agentId": "afe29e262d7be428c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "a5b06a4eae60a28787d727c17641a357345033879c6573749eeb6ed801af26a5",
+    "handback": "b28ff3f1ab92d21eb8cd17213c57a93aa18ff3cb38195e309465846a261c85df",
+    "key": "ad5dc3e5ac40f05dfd823e7492fb612ad3249dc2acea3bffd8e4d4c1322c5d1b"
+   }
+  },
+  {
+   "reviewId": "mc1-21b-l5",
+   "contextId": "a2fd1354d90d96590",
+   "role": "ledger",
+   "candidateFingerprint": "4e08f6574f783deb918b384a7f6f3064897a3d08f7d311a579eb92bfbf577431",
+   "reviewerModel": "opus",
+   "agentId": "a2fd1354d90d96590",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "8b2dcc771e11241068e0007026033568e11bd5ff1b0ab4b85dba93d2eaeeb742",
+    "handback": "a2b2150f35f45cf45a5734f91997c39b2a1daba5c39b69cd3282b25c9f63a1ff"
+   },
+   "ledgerEntries": 176,
+   "ledgerClaims": 550,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "a0ac7ddea97996eb5b84439f580a318a94534e472c159300dc8a817d1be37038",
- "independentRulingsSha256": "721589fe4d8b9c8f058be1db911ef379df2b08e1615a2dbfac6fbf0edda7f395",
+ "adjudicationSha256": "0922e7d812cf64ee5adb7e17ae41bd1fb047fa54a32795accf18e79bf9a528c0",
+ "independentRulingsSha256": "ca7c5125cd86447dc34173737cf626de260d8292683acf94d47843d942622e0e",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 6
+  "S3": 3
  },
  "ownerFlaggedFindings": [
   "mc1-21b-c6 F20"
@@ -339,8 +406,14 @@
   "The v2 ledger audit (mc1-21b-l1) is not in this record: its auditor returned no verbatim hand-back, so it cannot be bound to a review. Versions 3 to 5 each have a full ledger audit.",
   "Line 1 opens directly after Resh Lakish's statement at the foot of 21a with no new speaker formula, so under P15 the first step is labelled 'Resh Lakish (continued from 21a)'. Sefaria's English credits the question to the Gemara; under P10 the disagreement sits in the English layer. The proposed English correction was confirmed by one blind outside checker and rejected by the other, so it was not made; the other write-up fields describe the opening without naming a speaker.",
   "Version 3 was reopened after the independent adjudicator mc1-21b-i2 confirmed an S2 on the opening speaker (above). Version 4 folded in the logged S3s. The ledger audit of version 4 (mc1-21b-l3) found S2s confirmed by mc1-21b-i4: the write-up named 'the pure table', which only 21a says, outside the background item, and quiz 0 treated as settled that the table cannot become impure, against the topic's own misconception. Version 5 rewords these, fixes the logged S3s and carries the corrected English at l27.",
-  "Version 5 is past the four-version limit. Chosen without the owner: the standard's blind escalation adjudicator (mc1-21b-x1 on fable, a model that reviewed none of the page) ruled on the open finding of version 4 (mc1-21b-c6 F20, the Sefaria English at l27), in place of a round-limit waiver, because that route needs no owner decision."
+  "Version 5 is past the four-version limit. Chosen without the owner: the standard's blind escalation adjudicator (mc1-21b-x1 on fable, a model that reviewed none of the page) ruled on the open finding of version 4 (mc1-21b-c6 F20, the Sefaria English at l27), in place of a round-limit waiver, because that route needs no owner decision.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text."
  ],
+ "roundLimitWaiver": {
+  "ownerDecision": "cmsg_01S9Qp6SdGLURg9CpaL7vX2K9oMbAwDNjztiMdc5m7jQ1X",
+  "date": "2026-12-30",
+  "reason": "The owner allowed one more full review round for this page on a decision card after its shown English was found wrong. The page had reached the version limit in earlier work."
+ },
  "escalation": {
   "adjudicatorId": "mc1-21b-x1",
   "adjudicatorModel": "fable",
@@ -349,9 +422,5 @@
   "date": "2026-12-21",
   "reason": "Version 5 is past the four-version limit: version 4 drew an S2 on the shown Sefaria English at l27 (mc1-21b-c6 F20) and S2 ledger defects. A blind adjudicator on a model that reviewed none of the page ruled on the open finding.",
   "sha256": "71474925bb01499dbbcdbc2f7e71ab2ad0a9d1c2456e1f1e9438c8491901d751"
- },
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
  }
 }

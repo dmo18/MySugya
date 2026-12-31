@@ -1,0 +1,331 @@
+{
+ "reviewId": "mc1-28b-c9",
+ "daf": "28b",
+ "pageReading": "Lines 1-7: baraita, five versions of the dawn saying (R. Yishmael, R. Akiva, Nachuma ben Apakshiyon, Matya ben Shmuel, R. Yehuda ben Beteira). 7-8: the Gemara asks of the last that it is already very light; answer, going out to hire workers. 8-10: Rav Safra, Abraham's prayer is from when the walls blacken. 10-11: Rav Yosef, shall we learn from Abraham? 11-16: Rava, a tanna did (zealous at circumcision). 16-19: Rava restates the difficulty from the tamid at six and a half. 19-24: three answers: Temple walls not aligned, Abraham's astronomy, elder in yeshiva. 24-34: R. Chama b. R. Chanina and verses, with R. Elazar's two readings on Eliezer. 34-36: Rav, Abraham kept the whole Torah; Rav Shimi bar Chiya objects; Rav answers. 36-37: Rav or Rav Ashi, even eruv tavshilin. 37-42: who says yes, two arrangements, undecided. 42-44: are moon and sun confused, Rebbi's baraita; school of R. Yishmael, a cloudy day. 44-45: Rav Pappa's inference, hides and Rava on kneading. 45-46: Rav Nachman's two sayings. 47: catchword of the next amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Shimi bar Chiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר רב ספרא צלותיה דאברהם"
+   },
+   "problem": "The saying about Abraham's prayer is Rav Safra's. Rav Shimi bar Chiya speaks only on line 35. The page summary correctly says Rav Safra.",
+   "fix": "Rav Safra"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[9].label",
+    "sugyot[1].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Safra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "א\"ל רב שימי בר חייא לרב"
+   },
+   "problem": "The one who proposes only seven mitzvot to Rav is Rav Shimi bar Chiya, not Rav Safra.",
+   "fix": "Rav Shimi bar Chiya"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the other three with 'or else'",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-028b-l19",
+    "quote": "אִי נָמֵי, מִשּׁוּם דְּזָקֵן"
+   },
+   "problem": "There are three answers in all: one with 'perhaps' and two with 'or else'. 'The other three' makes four and contradicts 'three ways' in the same sentence.",
+   "fix": "the other two with 'or else'"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "R. Elazar's three readings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "א\"ר אלעזר שדולה ומשקה"
+   },
+   "problem": "R. Elazar gives two readings (rules over his master's Torah; draws and gives drink). The step text and the summary have two.",
+   "fix": "R. Elazar's two readings"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer",
+   "quote": "Rebbi's Mishnah says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "והתניא רבי אומר"
+   },
+   "problem": "The source is introduced with והתניא, a baraita, not a Mishnah. The step label and the summary call it a baraita.",
+   "fix": "Rebbi's baraita says"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "Rebbi tells the moon's column from the sun's by shape",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אינו דומה תימור של לבנה"
+   },
+   "problem": "The takeaway of the 'who says yes' topic (lines 37 to 42) goes on to the moon and sun columns, Rav Pappa, hides and kneading, all of which belong to the next topic.",
+   "fix": "End the takeaway after 'to confirm what he was asking.'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "R. Yehuda ben Beteira's 'all the people went out, each to his work' is read as going out to hire workers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "לשכור פועלים קאמרינן"
+   },
+   "problem": "This belongs to the first topic (lines 5 to 8), not to the topic on moonlight and the cloudy day (lines 42 to 46).",
+   "fix": "Delete the last sentence; end after 'Rava's rule on kneading.'"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "לכדדרש רבא אשה לא תלוש"
+   },
+   "problem": "No line states a halachic decision for Rava. His teaching is only cited as a practical result of Rav Pappa's inference, and no dispute is decided.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "to invoke the merit of the patriarchs, Hebron is mentioned.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "חומות הפונות למזרח שהלבינו"
+   },
+   "problem": "The English belongs to Rashi line 47. This line explains 'from when the walls blacken': walls facing east that had whitened from the rising sun.",
+   "fix": "From when the walls darken - walls that face east, which had whitened from the rising sun"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "From when the walls darken - walls that face east",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "להזכיר זכות אבות מזכירין חברון"
+   },
+   "problem": "The English belongs to Rashi line 4. This line says that Hebron is mentioned to recall the merit of the Patriarchs.",
+   "fix": "to invoke the merit of the patriarchs, Hebron is mentioned."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation lost",
+   "quote": "above did cast shade on its own upright face",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ולפיכך אין חודו של שפת עוביו למעלה מיצל על זקיפתו"
+   },
+   "problem": "The Hebrew has אין: because the wall narrowed upward, its top edge did NOT shade its face until the sun moved west. The English says the opposite.",
+   "fix": "above did not cast shade on its own upright face to blacken it, until"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation lost",
+   "quote": "and does come out through one window opposite",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "ואינה יוצאת דרך חלון"
+   },
+   "problem": "The Hebrew says the sun does not come out through one window opposite others; it breaks through everywhere. The negative was dropped.",
+   "fix": "and does not come out through one window opposite"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wording",
+   "quote": "we establish its time",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מוקמינן ליה אדיניה"
+   },
+   "problem": "אדיניה means 'on its law' (its basic rule), not 'its time'. The sense that follows, from when the evening shadows lengthen, is kept.",
+   "fix": "we set it on its basic law",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P21",
+   "quote": "let it be slaughtered from when the walls blacken",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22,
+     23
+    ],
+    "quote": "משחרי כותלי מיקרי בין הערבים"
+   },
+   "problem": "The step does not say why Abraham's prayer time bears on the tamid. Rashi supplies the link: if the time the walls blacken is called bein ha'arbayim, the tamid could be slaughtered then. It is only hinted at in the background items.",
+   "fix": "Add: Rashi: if the time the walls blacken is already called bein ha'arbayim, the tamid should be slaughtered then.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-028b-l41].en"
+   ],
+   "severity": "S3",
+   "rule": "Gloss against Rashi",
+   "quote": "Do you mean that it is illuminated even",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-028b-l41",
+    "quote": "עַד שֶׁבְּחֶבְרוֹן"
+   },
+   "problem": "Rashi 43 to 44 (וזה אומר לו עד שבחברון האיר) reads the words of the one on the roof as a statement that it has lit up as far as Hebron; the added gloss makes them a question. The write-up follows Rashi.",
+   "fix": "It is illuminated even to Hebron.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-028b-l16].en"
+   ],
+   "severity": "S3",
+   "rule": "Gloss against the Hebrew",
+   "quote": "is not derived from the conduct of Abraham",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-028b-l16",
+    "quote": "רַב יוֹסֵף הָא קָא קַשְׁיָא"
+   },
+   "problem": "The closing gloss returns to the claim that law is not learned from Abraham, though the same English says that is not the difficulty. Here the difficulty is the time of the tamid.",
+   "fix": "Drop the closing gloss sentence.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 209,
+  "rashiLinesChecked": 79,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether Matya ben Shmuel was himself the appointee over the lotteries (write-up, following the print's brackets) or quotes the appointee (shown English): the page alone does not settle it.",
+  "Rashi's citations of the Jerusalem Talmud and Bava Batra against those texts."
+ ]
+}

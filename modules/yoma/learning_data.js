@@ -3061,7 +3061,7 @@ const DAF_CONTENT = {
   "2b": {
     canonicalRef: "Yoma 2b",
     daf: "2b",
-    summary: "2b continues the discussion, begun on 2a, of the source for the seven-day separation (Rashi identifies the case it is derived from as the milu'im). The Gemara considers two other candidates for 'tzivah': the 'tzivah' of the Yom Kippur passage, set aside because it is recorded after the act, while a 'tzivah' stated before the act is derived from a 'tzivah' stated before the act; and the 'tzavoto' of the offerings verse, set aside because we pair 'tzivah' with 'tzivah'. A challenge from the school of Rabbi Yishmael, which paired two different verbs ('returning' and 'coming'), is answered: that applies only where nothing more similar exists. The Gemara then asks whether 'le-chaper' (to atone) might mean the atonement of offerings; after asking how one would know which kohen will serve, and answering that the whole beit av could separate, it excludes offerings because they occur every day and lack a fixed time. The Festivals are excluded because they do not occur once a year; a single Festival (Passover, with which Scripture opens, or Sukkot, whose commandments are many) is excluded because its separation would be seven days for seven, not seven for one; and Shemini Atzeret is excluded because sanctity precedes it. A kal va-chomer is answered by Rav Mesharshiyya ('this' read as 'like this') and by Rav Ashi (the primary Festival needs no separation, so what is secondary to it cannot). The daf ends mid-sentence as Rav Ashi begins to qualify the view that Shemini Atzeret is a Festival in its own right; the qualification continues on 3a.",
+    summary: "2b continues the discussion of the source for the seven-day separation (Rashi identifies the case it is derived from as the milu'im). The Gemara considers two other candidates for 'tzivah': the 'tzivah' of the Yom Kippur passage, set aside because it is recorded after the act, while a 'tzivah' stated before the act is derived from a 'tzivah' stated before the act; and the 'tzavoto' of the offerings verse, set aside because we pair 'tzivah' with 'tzivah'. A challenge from the school of Rabbi Yishmael, which paired two different verbs ('returning' and 'coming'), is answered: that applies only where nothing more similar exists. The Gemara then asks whether 'le-chaper' (to atone) might mean the atonement of offerings; after asking how one would know which kohen will serve, and answering that the whole beit av could separate, it excludes offerings because they occur every day and lack a fixed time. The Festivals are excluded because they do not occur once a year; a single Festival (Passover, with which Scripture opens, or Sukkot, whose commandments are many) is excluded because its separation would be seven days for seven, not seven for one; and Shemini Atzeret is excluded because sanctity precedes it. A kal va-chomer is answered by Rav Mesharshiyya ('this' read as 'like this') and by Rav Ashi (the primary Festival needs no separation, so what is secondary to it cannot). The daf ends mid-sentence as Rav Ashi begins to qualify the view that Shemini Atzeret is a Festival in its own right; the qualification continues on 3a.",
     sugyot: [
       {
         id: "yoma-002b-s01",
@@ -3717,7 +3717,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Seven-for-one principle",
             speaker: "Gemara",
-            text: "We derive separation of seven days for one day from separation of seven days for one day; we do not derive separation of seven for seven from separation of seven for one. (Explanation: Passover and Sukkot each last seven days, so they are not derived from this model.)",
+            text: "We derive separation of seven days for one day from separation of seven days for one day; we do not derive separation of seven for seven from separation of seven for one. (Explanation: Passover and Sukkot each last seven days, so they are not derived from this model, the inauguration. Rashi explains that there the seven days of separation were for the eighth day alone.)",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -3881,7 +3881,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "Sanctity of preceding days",
             speaker: "Gemara",
-            text: "We derive a matter with no sanctity before it from a matter with no sanctity before it, and not a matter with sanctity before it from one without; Shemini Atzeret has sanctity before it.",
+            text: "We derive a matter with no sanctity before it from a matter with no sanctity before it, and not a matter with sanctity before it from one without. Yom Kippur and the inauguration days have no sanctity before them, but Shemini Atzeret has sanctity before it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -4507,7 +4507,7 @@ const DAF_CONTENT = {
             id: "step-01",
             type: "qualification",
             label: "Only for paze\"r kashe\"v",
-            speaker: "Rav Ashi",
+            speaker: "Rav Ashi (continued from 2b)",
             text: "The statement continued from the previous amud ends: paze\"r kashe\"v. Rashi expands the acronym: payis, a fresh lottery for the eighth-day bull rather than the rotation of the watches; zeman, shehecheyanu; regel, the name Sukkot does not apply to it; korban, one bull, one ram and seven lambs, unlike the other days; shir, its own song, not specified; berakha, the blessing for the king (I Kings 8).",
             sourceRefs: [
               {
@@ -4522,7 +4522,7 @@ const DAF_CONTENT = {
             id: "step-02",
             type: "proof",
             label: "But for tashlumin",
-            speaker: "Rav Ashi",
+            speaker: "Rav Ashi (continued from 2b)",
             text: "But with regard to tashlumin it is tashlumin of the first, as the Mishnah teaches: one who did not celebrate on the first Yom Tov of the Chag celebrates throughout the whole festival and on the last Yom Tov of the Chag.",
             sourceRefs: [
               {
@@ -4689,7 +4689,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Different functions",
             speaker: "Gemara",
-            text: "Even per R. Eliezer b. R. Shimon: there, one ram is for the day's obligation and one for the mussafin. This excludes Atzeret, where both rams are the day's obligation.",
+            text: "Even per R. Eliezer b. R. Shimon: there, one ram is for the day's obligation and one for the mussafin. This excludes Atzeret, where both rams are the day's obligation. Rashi explains that at the inauguration, from which we derive, the day's own obligation was one ram, so Yom Kippur matches it and Atzeret does not.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -20593,7 +20593,7 @@ const DAF_CONTENT = {
           {
             id: "step-02",
             type: "proof",
-            label: "Bizayon kodashim: raw meat seized before fat was burned",
+            label: "Bizayon kodashim: raw meat demanded before the fat was burned",
             speaker: "Gemara",
             text: "The source for bizayon kodashim: before the fat was burned, the priest's servant would demand meat to roast, raw and not cooked. The man sacrificing would answer, 'Let them first burn the fat, then take as you desire.' The servant would say, 'Give it now, and if not, I will take it by force.' The verse adds that the sin of the young men was very great before the Lord.",
             sourceRefs: [
@@ -21355,7 +21355,7 @@ const DAF_CONTENT = {
         display: {
           title: "Reish Lakish in the Jordan: wall and door, cedar, sasmagor, and bat kol",
           oneLine: "Reish Lakish, bathing in the Jordan, tells Rabbah bar bar Chana that he hates them, expounding the wall/door and silver/cedar verse against those who did not all go up with Ezra; asked what the cedar is, Ulla answers sasmagor, and R. Abba explains sasmagor as the bat kol; the Gemara questions the participants, and R. Yochanan rejects the reason given in the incident, with his exposition cut off at the end of 9b.",
-          shortSummary: "Reish Lakish was bathing in the Jordan; Rabbah bar bar Chana came and gave him his hand, and Reish Lakish said, 'By God, I hate you,' expounding 'if she is a wall, we will build upon her a turret of silver; if she is a door, we will enclose her with boards of cedar': had you made yourselves like a wall and all gone up in the days of Ezra, you would have been likened to silver, which rot does not affect; now that you went up like doors, you are likened to cedar, which rot affects. Asked 'What is the cedar?', Ulla answers 'sasmagor', and R. Abba identifies sasmagor as the bat kol, as a baraita teaches that after the last prophets died the holy spirit departed from Israel, though they still used a bat kol. The Gemara questions whether Reish Lakish, who would not even converse with R. Elazar, would have spoken with Rabbah bar bar Chana; Rav Papa says to replace one man: either it was Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar. R. Yochanan said to him that this is not the reason: even had they all gone up in the days of Ezra, the Shechina would not have rested in the Second Temple, as it is written, 'May God enlarge Yefet, and he shall dwell in the tents of Shem.' The exposition that follows is cut off at the end of 9b.",
+          shortSummary: "Reish Lakish was bathing in the Jordan; Rabbah bar bar Chana came and gave him his hand, and Reish Lakish said, 'By God, I hate you,' expounding 'if she is a wall, we will build upon her a turret of silver; if she is a door, we will enclose her with boards of cedar': had you made yourselves like a wall and all gone up in the days of Ezra, you would have been likened to silver, which rot does not affect; now that you went up like doors, you are likened to cedar, which rot affects. Asked 'What is the cedar?', Ulla answers 'sasmagor', and R. Abba identifies sasmagor as the bat kol, as a baraita teaches that after the last prophets died the holy spirit departed from Israel, though they still used a bat kol. The Gemara questions whether Reish Lakish, who would not even converse with R. Elazar, would have spoken with Rabbah bar bar Chana; Rav Papa says to replace one man: either it was Reish Lakish and Ze'iri, or Rabbah bar bar Chana and R. Elazar. When Reish Lakish came before R. Yochanan and told him what he had said (Rashi), R. Yochanan said to him that this is not the reason: even had they all gone up in the days of Ezra, the Shechina would not have rested in the Second Temple, as it is written, 'May God enlarge Yefet, and he shall dwell in the tents of Shem.' The exposition that follows is cut off at the end of 9b.",
           whats: "This closing passage presents Reish Lakish's wall/door exposition, Ulla's answer 'sasmagor' to 'What is the cedar?' and R. Abba's explanation of sasmagor as the bat kol, a question about who took part in the incident, and R. Yochanan's rejection of the reason given in the incident. R. Yochanan's verse is cited, but its exposition is cut off at the end of the amud.",
           hint: "By the time 9b ends, has the Gemara finished explaining its final point about Ezra's generation and the Shechina - or has it only just introduced it?"
         },
@@ -51529,7 +51529,7 @@ const DAF_CONTENT = {
             id: "yoma-021b-l03",
             type: "answer",
             label: "Rather: it was lifted for the pilgrims",
-            text: "Rather, it teaches that they lift it for the festival pilgrims and say to them: see how beloved you are before the Omnipresent, its removal is like its arrangement, as it says 'to put hot bread on the day it is taken away'. Rashi: they would show it outside.",
+            text: "Rather, it teaches that they lift it for the festival pilgrims and say to them: see how beloved you are before the Omnipresent, its removal is like its arrangement, as it says 'to put hot bread on the day it is taken away'. Rashi: they would show it outside. Rashi explains that a vessel made to rest is one that is not moved about; since the table is lifted, it is not such a vessel, and so it can become impure.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -72610,7 +72610,7 @@ const DAF_CONTENT = {
             id: "yoma-028b-l21",
             type: "answer",
             label: "Second answer: Abraham's great astronomy",
-            text: "Or else: Abraham is different, since great astronomy was in his heart. Rashi: expertise in the paths of the constellations and the beginnings of the hours, citing Bava Batra 16b.",
+            text: "Or else: Abraham is different, since great astronomy was in his heart. Rashi: expertise in the paths of the constellations and the beginnings of the hours, citing Bava Batra 16b. So Abraham could tell when the seventh hour began, and his prayer at that moment does not show that the tamid should be slaughtered then.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -74749,7 +74749,7 @@ const DAF_CONTENT = {
           },
           ahaMoment: "Both sides of the question fail only if the mishnah is one account; read as two statements (Rashi), the High Priest's immersion belongs to Yom Kippur, and the mistaken slaughter no longer has to fall on a day when the High Priest serves.",
           learningBlocker: "Learners take the baraita's 'not only this' to mean the High Priest's immersion. Rashi: 'this' is an offering slaughtered at night, which they said is burned; the baraita adds a bird pinched and a handful taken at night.",
-          memoryAnchor: "Other days: why the High Priest? Yom Kippur: what moonlight? Two statements: barak barkai, then the High Priest immerses. At night: pinching and handful burned; the bird, what was was; the handful, 'but...'"
+          memoryAnchor: "Other days: why the High Priest? Yom Kippur: what moonlight? Two statements: the mistaken slaughter, burned; and on Yom Kippur, at 'barak barkai', the High Priest immerses. At night: pinching and handful burned; the bird, what was was; the handful, 'but...'"
         },
         lines: [
           { id: "yoma-029a-l24", kind: "gemara", he: "שָׁחֲטוּ אֶת הַתָּמִיד. אֵימַת? אִילֵּימָא\nבִּשְׁאָר יְמוֹת הַשָּׁנָה, לָא סַגִּיא דְּלָאו כֹּהֵן גָּדוֹל?\nאֶלָּא בְּיוֹם הַכִּפּוּרִים, מְאוֹר הַלְּבָנָה מִי אִיכָּא?",
@@ -140421,7 +140421,7 @@ const DAF_CONTENT = {
             id: "yoma-051a-l14",
             type: "challenge",
             label: "If so, it should override Shabbat and impurity",
-            text: "He said to him: if so, it should override Shabbat and impurity!",
+            text: "Rav Huna son of Rav Yehoshua said to Rava: if so, it should override Shabbat and impurity!",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -140439,7 +140439,7 @@ const DAF_CONTENT = {
             id: "yoma-051a-l15",
             type: "answer",
             label: "Yes, like the one who says it overrides",
-            text: "He said to him: yes, like the one who says it overrides.",
+            text: "Rava said to him: yes, like the one who says it overrides.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -152756,7 +152756,7 @@ const DAF_CONTENT = {
             id: "yoma-055a-l04",
             type: "derivation",
             label: "From where? R. Zeira: the goat's 'below' did not need to be stated",
-            text: "From where are these matters? Rav Acha bar Yaakov said in the name of R. Zeira: the verse says 'and he shall sprinkle it on the kapporet and before the kapporet'. Let it not say 'below' for the goat, since it is not needed: it is learned from the bull's 'below'. Rashi: the number of the goat's sprinklings below is not specified and is learned from the bull's, so the verse could have been silent and left the whole matter to be learned from there.",
+            text: "From where are these matters? Rav Acha bar Yaakov said in the name of R. Zeira: the verse says 'and he shall sprinkle it on the kapporet and before the kapporet'. Let it not say 'below' for the goat ('before the kapporet' is the sprinkling below, as Rashi explains), since it is not needed: it is learned from the bull's 'below'. Rashi: the number of the goat's sprinklings below is not specified and is learned from the bull's, so the verse could have been silent and left the whole matter to be learned from there.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -153469,7 +153469,7 @@ const DAF_CONTENT = {
             id: "yoma-055a-l45a",
             type: "distinction",
             label: "The difference: he did not count and did not err",
-            text: "What is the difference between them? The difference is where he did not count and did not err.",
+            text: "What is the difference between them? The difference is where he did not count and did not err. By R. Elazar's reason nothing went wrong, since he did not err; by R. Yochanan's the verse itself requires the count, and Rashi explains that it is indispensable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -164198,7 +164198,7 @@ const DAF_CONTENT = {
             id: "yoma-059a-l06",
             type: "challenge",
             label: "Does R. Yosei HaGelili hold by hand? R. Eliezer's clause implies not",
-            text: "And does R. Yosei HaGelili hold the circling is by hand? But since the later clause teaches 'R. Eliezer says: he stood in his place and purged', it follows that the first Tanna does not hold this. Rashi: the first Tanna is R. Yosei HaGelili, and he does not distinguish between the circling of the inner and the outer altar; both are by foot.",
+            text: "And does R. Yosei HaGelili hold the circling is by hand? But since the later clause teaches 'R. Eliezer says: he stood in his place and purged', it follows that the first Tanna does not hold this. Circling by hand means that he stands in one place and reaches all the corners from there, so R. Eliezer's words are the by hand view. Rashi: the first Tanna is R. Yosei HaGelili, and he does not distinguish between the circling of the inner and the outer altar; both are by foot.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -164672,7 +164672,7 @@ const DAF_CONTENT = {
             id: "yoma-059a-l34",
             type: "challenge",
             label: "Objection: he rakes the coals aside and sprinkles",
-            text: "They object: when he sprinkles, he does not sprinkle on the ash or on the coals; rather he rakes coals to this side and that and sprinkles.",
+            text: "They object: when he sprinkles, he does not sprinkle on the ash or on the coals; rather he rakes coals to this side and that and sprinkles. The coals lie on top of the altar, so he sprinkles on the top, and not at the middle of the height of its wall, as Rashi explains the first answer.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -164811,7 +164811,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "On which side of the altar are the sprinklings given, and what decides it?",
           coreTension: "Chananya and R. Yosei name opposite sides, yet the Gemara says that all agree on one rule: he sprinkles where he finishes the corners.",
-          coreMove: "The Gemara traces the dispute to where the entrance stands. Rashi follows each route. For Chananya the entrance of the curtain is in the south, so he gives first at the southeast corner, then southwest, northwest and northeast, and there he sprinkles seven times. For R. Yosei the entrance is in the north, so he begins at the northeast, finishes at the southeast, and sprinkles there.",
+          coreMove: "The Gemara traces the dispute to where the entrance stands. Rashi follows each route. For Chananya the entrance of the curtain is in the south, so going out he meets the southwest corner first, but he does not give there until he has gone out to the southeast and given there. He then returns to the southwest, which was due first, and goes on to the northwest and northeast, and there he sprinkles seven times. For R. Yosei the entrance is in the north, so he begins at the northeast, finishes at the southeast, and sprinkles there.",
           resolution: "The dispute between Chananya and R. Yosei is explained but not decided. What is agreed is that he puts the blood on the top of the altar at the place where he finished the corners.",
           takeaway: {
             type: "derivation_principle",
@@ -164852,7 +164852,7 @@ const DAF_CONTENT = {
             id: "yoma-059a-l37b",
             type: "explanation",
             label: "The dispute is where the entrance stands",
-            text: "What do they disagree about? One master holds the entrance stands in the south, and one master holds the entrance stands in the north. Rashi: Chananya holds the entrance of the curtain is in the south, and he finishes the corners at the northeast; R. Yosei holds it is in the north, and he finishes at the southeast.",
+            text: "What do they disagree about? One master holds the entrance stands in the south, and one master holds the entrance stands in the north. Rashi: Chananya holds the entrance of the curtain is in the south; going out he meets the southwest corner first, but he does not give there until he has gone out to the southeast and given there; he then returns to the southwest, which was due first, goes on to the northwest, and finishes the corners at the northeast; R. Yosei holds it is in the north, and he finishes at the southeast.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -212106,7 +212106,7 @@ const DAF_CONTENT = {
   "74a": {
     canonicalRef: "Yoma 74a",
     daf: "74a",
-    summary: "The amud opens with the last words of a statement of Reish Lakish (continued from 73b): 'and according to Rabbi Akiva, who said that a person prohibits himself with any amount.' The Gemara considers saying that, since there is a permission from the Torah, the oath offering takes effect. It objects from the oath of testimony, which applies only to those fit to testify. Rav Pappa says this excludes a king; Rav Acha bar Yaakov says it excludes one who plays with dice. The dice player is fit by Torah law and only the Rabbis disqualified him, and still no oath takes effect on him. The Gemara answers that testimony is different, because the verse says 'if he does not tell', and this person is not one who can tell at all. Next the Gemara asks whether a text that teaches 'punishable by karet' never teaches 'forbidden', and cites a teaching that uses both. It gives two answers: 'forbidden' was said of a half-measure, or it was taught about the rest, which Rabba and Rav Yosef derive from the word shabbaton: bathing, anointing, wearing shoes and marital relations. The Gemara then takes up the half-measure dispute itself. Rabbi Yochanan says a half-measure is forbidden by Torah law, since it is fit to combine; Reish Lakish says it is permitted by Torah law, since the Torah said 'eating' and there is none. Rabbi Yochanan objects from a teaching that derives a koy and a half-measure from 'all fat'; the reply is that this is rabbinic and the verse is a mere support. An argument for that reply from the doubtful status of the koy is rejected, and the amud ends in the middle of the sentence that rejects it.",
+    summary: "The amud opens with the last words of a statement of Reish Lakish (continued from 73b): 'and according to Rabbi Akiva, who said that a person prohibits himself with any amount.' The Gemara considers saying that, since for Reish Lakish a half-measure has a permission from the Torah and only the Rabbis forbid it, the oath offering takes effect for an oath about it. It objects from the oath of testimony, which applies only to those fit to testify. Rav Pappa says this excludes a king; Rav Acha bar Yaakov says it excludes one who plays with dice. The dice player is fit by Torah law and only the Rabbis disqualified him, and still no oath takes effect on him. The Gemara answers that testimony is different, because the verse says 'if he does not tell', and this person is not one who can tell at all. Next the Gemara asks whether a text that teaches 'punishable by karet' never teaches 'forbidden', and cites a teaching that uses both. It gives two answers: 'forbidden' was said of a half-measure, or it was taught about the rest, which Rabba and Rav Yosef derive from the word shabbaton: bathing, anointing, wearing shoes and marital relations. The Gemara then takes up the half-measure dispute itself. Rabbi Yochanan says a half-measure is forbidden by Torah law, since it is fit to combine; Reish Lakish says it is permitted by Torah law, since the Torah said 'eating' and there is none. Rabbi Yochanan objects from a teaching that derives a koy and a half-measure from 'all fat'; the reply is that this is rabbinic and the verse is a mere support. An argument for that reply from the doubtful status of the koy is rejected, and the amud ends in the middle of the sentence that rejects it.",
     sugyot: [
       {
         id: "yoma-074a-s01",
@@ -212121,7 +212121,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Does an oath take effect on what only the Rabbis forbade? The dice player and the oath of testimony",
-          whats: "The amud opens with the last words of a statement of Reish Lakish (continued from 73b): 'and according to Rabbi Akiva, who said that a person prohibits himself with any amount.' Rashi: one who swears 'I will not eat' without specifying forbids himself any amount. Rashi asks how Reish Lakish, if he holds that a half-measure is forbidden by the Rabbis, explains the text that says 'liable' about one who eats a half-measure. The Gemara then considers: since there is a permission from the Torah, the oath offering takes effect. Rashi: he is not bound about it from Sinai, so his oath takes effect. The Gemara objects from the oath of testimony, which applies only to those fit to testify. What does that exclude? Rav Pappa: a king. Rav Acha bar Yaakov: one who plays with dice. But the dice player is fit by Torah law and only the Rabbis disqualified him, and still no oath takes effect on him. The answer: testimony is different, because the verse says 'if he does not tell', and this person is not one who can tell at all.",
+          whats: "The amud opens with the last words of a statement of Reish Lakish (continued from 73b): 'and according to Rabbi Akiva, who said that a person prohibits himself with any amount.' Rashi: one who swears 'I will not eat' without specifying forbids himself any amount. Rashi asks how Reish Lakish, if he holds that a half-measure is forbidden by the Rabbis, explains the text that says 'liable' about one who eats a half-measure, since he is already bound by oath against it through 'you shall not deviate' (Deuteronomy 17). The Gemara then considers: since there is a permission from the Torah, the oath offering takes effect. Rashi: he is not bound about it from Sinai, so his oath takes effect. The Gemara objects from the oath of testimony, which applies only to those fit to testify. What does that exclude? Rav Pappa: a king. Rav Acha bar Yaakov: one who plays with dice. But the dice player is fit by Torah law and only the Rabbis disqualified him, and still no oath takes effect on him. The answer: testimony is different, because the verse says 'if he does not tell', and this person is not one who can tell at all.",
           hint: "If the Torah permits something and only the Rabbis forbade it, can an oath about it take effect, when no oath of testimony takes effect on a dice player whom only the Rabbis disqualified?"
         },
         learning: {
@@ -212157,7 +212157,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "According to Rabbi Akiva: any amount",
             speaker: "Reish Lakish (continued from 73b)",
-            text: "The statement ends: 'and according to Rabbi Akiva, who said that a person prohibits himself with any amount.' Rashi: this is one who swears 'I will not eat' without specifying. If he then eats any amount, Rabbi Akiva holds him liable and the Sages exempt him. Rashi asks how Reish Lakish, if he holds that a half-measure is forbidden by the Rabbis, explains the text that says 'liable' about one who eats a half-measure.",
+            text: "The statement ends: 'and according to Rabbi Akiva, who said that a person prohibits himself with any amount.' Rashi: this is one who swears 'I will not eat' without specifying. If he then eats any amount, Rabbi Akiva holds him liable and the Sages exempt him. Rashi asks how Reish Lakish, if he holds that a half-measure is forbidden by the Rabbis, explains the text that says 'liable' about one who eats a half-measure, since he is already bound by oath against it through 'you shall not deviate' (Deuteronomy 17).",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -212176,7 +212176,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Suggestion: the Torah's permission lets the oath take effect",
             speaker: "Gemara",
-            text: "And if you say: since there is a permission from the Torah, the oath offering takes effect. Rashi: he is not bound about it by oath from Sinai, so when he swears about it the oath takes effect and he is liable for it.",
+            text: "And if you say: since for Reish Lakish a half-measure has a permission from the Torah (only the Rabbis forbid it), the oath offering takes effect for an oath about it. Rashi: he is not bound about it by oath from Sinai, so when he swears about it the oath takes effect and he is liable for it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -212453,7 +212453,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "A teaching uses both terms",
             speaker: "Gemara, citing a teaching",
-            text: "But it was taught: although they said 'forbidden' of all of them, they said 'punishable by karet' only of one who eats, drinks or does labor.",
+            text: "But it was taught: although they said 'forbidden' of all of them (the acts forbidden on Yom Kippur, such as eating, drinking, bathing and anointing), they said 'punishable by karet' only of one who eats, drinks or does labor.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -250268,7 +250268,7 @@ const DAF_CONTENT = {
             id: "yoma-085a-l21",
             type: "answer",
             label: "Needed according to R. Yehuda ben Lakish",
-            text: "No, it is needed according to R. Yehuda ben Lakish, as it was taught: one does not save the dead from a fire; R. Yehuda ben Lakish said: I heard that one saves the dead from a fire. Rashi: to a courtyard joined by an eruv, where there is no prohibition except moving.",
+            text: "No, it is needed according to R. Yehuda ben Lakish, as it was taught about Shabbat: one does not save the dead from a fire; R. Yehuda ben Lakish said: I heard that one saves the dead from a fire. Rashi: to a courtyard joined by an eruv, where there is no prohibition except moving.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -250296,7 +250296,7 @@ const DAF_CONTENT = {
             id: "yoma-085a-l24",
             type: "answer",
             label: "Fire: he may extinguish; here, what can he do?",
-            text: "Even R. Yehuda ben Lakish said it only because a person is agitated over his dead, and if you do not permit him he will come to extinguish. But here, if you do not permit him, what can he do? Rashi: if you do not permit him to clear the rubble, what can he do that would be a Torah-level prohibition, so that we should permit this one on account of that one?",
+            text: "Even R. Yehuda ben Lakish said it only because a person is agitated over his dead, and if you do not permit him he will come to extinguish. But here, if you do not permit him, what can he do? Rashi: here, if he is not permitted to clear the rubble, there is no Torah-level prohibition he could come to do, so there is no reason to permit the clearing in order to keep him from one.",
             sourceRefs: [
               {
                 sourceType: "gemara",

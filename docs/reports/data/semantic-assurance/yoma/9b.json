@@ -1,14 +1,14 @@
 {
  "schemaVersion": "1.1",
- "standardVersion": "1.1",
+ "standardVersion": "1.2",
  "module": "yoma",
  "daf": "9b",
- "candidateFingerprint": "022d09b9f14f2a23fcd04dfbab3900dffeb0ffc7d9ee7cd751f9b1f09435fe8f",
+ "candidateFingerprint": "b26edbb18513da083c5aad5f0fb6e54a48d795d8e6335f03e43ed342cc622101",
  "layerFingerprints": {
-  "writeup": "a907d7c940d7d31ecad1606605d0acf0320018e564805693bddb8be30e4af820",
+  "writeup": "726373823fec49d94b6c2b575624ae718ac98a63e88711792f735eadb388420a",
   "rashiEn": "0bf346245f98f01dbbd7b2c22895d67bab8c3956fe51685f202b33a738968d65",
   "rashiLink": "245b87bd6a3a6fd3b05eb69a7c882c4786837369b51cd4cc8806b1afa20ea6cc",
-  "segmentEn": "9890d40c59fdfec6b369c908d08c4621e8dc65635096610a1facfd589a660270",
+  "segmentEn": "59c4028774fd9e989854d1298f067353f946ab6606db40729d8dd7423ca698e3",
   "layout": "abf166c4020d1e400eaff85d5da6484537954750f06a89d71c6add00d2734fa1",
   "rashiHe": "134188e0ad089702388464c58597e6e82204e28b40dd775ade78dc2c345c8b3d"
  },
@@ -128,10 +128,66 @@
    }
   },
   {
-   "reviewId": "mc1-9b-L2",
-   "contextId": "isolated-agent-folder-mc1-9b-L2",
+   "reviewId": "mc1-9b-c7",
+   "contextId": "a03c2127a8011273e",
+   "role": "discovery",
+   "candidateFingerprint": "8ab57e1199c6bd9189ae21a2210f76cc46065603b4bc5c6c7a3b7198740fda36",
+   "reviewerModel": "opus",
+   "agentId": "a03c2127a8011273e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3,
+    "rejectedBlocking": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "9fc9bf4d7ae8e5a423244c8cc62ab2826f826c527d8d3dd8385b384f035397c1",
+    "handback": "3029b70cc700bb3e932b8bb283d4a14d67029b65d2ef8398ba3ecb9aa04935cb",
+    "key": "26420b618e2dd01c6a68224470e14efaf3760123ae9ac415d8538bee9e0eb418"
+   }
+  },
+  {
+   "reviewId": "mc1-9b-c8",
+   "contextId": "a78b2dda31d3ea20d",
+   "role": "discovery",
+   "candidateFingerprint": "8ab57e1199c6bd9189ae21a2210f76cc46065603b4bc5c6c7a3b7198740fda36",
+   "reviewerModel": "sonnet",
+   "agentId": "a78b2dda31d3ea20d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 1,
+    "rejectedBlocking": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F16"
+    ]
+   },
+   "evidence": {
+    "findings": "b8e6d5c90abff98857490d8fb4fa97bccd786bac653292de2d58b93f388328ac",
+    "handback": "65b062f6e38ee4af31d0cc2294d127eac01dd27669009324a283ef4202fbc33a",
+    "key": "637e06a918b1f9b38d9b8da832d1e961c14bdeb14ddf45e591c1c98b001199da"
+   }
+  },
+  {
+   "reviewId": "mc1-9b-l1",
+   "contextId": "a68f1aa747a94172c",
    "role": "ledger",
-   "candidateFingerprint": "022d09b9f14f2a23fcd04dfbab3900dffeb0ffc7d9ee7cd751f9b1f09435fe8f",
+   "candidateFingerprint": "8ab57e1199c6bd9189ae21a2210f76cc46065603b4bc5c6c7a3b7198740fda36",
+   "reviewerModel": "opus",
+   "agentId": "a68f1aa747a94172c",
    "seeds": {
     "planted": 0,
     "caught": 0
@@ -139,24 +195,101 @@
    "confirmed": {
     "S1": 0,
     "S2": 0,
-    "S3": 1
+    "S3": 0
    },
    "evidence": {
-    "ledger": "fc9c1a7a517229d3f60b90dfcc57931a43ac512e192d13cd674ef4d6944824a0"
+    "ledger": "c47391c651ad248f72107deb25af334df2cc485af78b886caae62b65f09e1162",
+    "handback": "8fc9df79754563a3ab7efadeecf8e1b28828fa41b4e6a42d48ea898edb77a8ad"
    },
    "ledgerEntries": 307,
-   "ledgerClaims": 725,
+   "ledgerClaims": 910
+  },
+  {
+   "reviewId": "mc1-9b-c9",
+   "contextId": "a5e07df20272f3cb8",
+   "role": "confirmation",
+   "candidateFingerprint": "b26edbb18513da083c5aad5f0fb6e54a48d795d8e6335f03e43ed342cc622101",
+   "reviewerModel": "opus",
+   "agentId": "a5e07df20272f3cb8",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 5,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "b77a6f8ccdfec24d323897682e1bc2bca2cc2aedd5983f3d2a95db0f304f2065",
+    "handback": "2e22f9b2496832318b877cdbbc48791200d8f0221bd28f95e44c7ebebb8435e9",
+    "key": "0b23b35984780eaea75f0289c4b6f5734ec354418895060a4887844f61908333"
+   }
+  },
+  {
+   "reviewId": "mc1-9b-c10",
+   "contextId": "a14bbbd8c70c89640",
+   "role": "confirmation",
+   "candidateFingerprint": "b26edbb18513da083c5aad5f0fb6e54a48d795d8e6335f03e43ed342cc622101",
+   "reviewerModel": "sonnet",
+   "agentId": "a14bbbd8c70c89640",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "5a0194a0118f860240378fcad3210c176028b1ab1cf5562a50a303f42004f70d",
+    "handback": "af8e05b329b75d3fb11882c0b3e1c539497f3104060d7183bec439d3ba32ba5d",
+    "key": "5ce9f2aeecde56a465fe34293346c8aaaa9cffef13726ed46f51c3d1426fa0e6"
+   }
+  },
+  {
+   "reviewId": "mc1-9b-l2",
+   "contextId": "a8c146470bcf1eff4",
+   "role": "ledger",
+   "candidateFingerprint": "b26edbb18513da083c5aad5f0fb6e54a48d795d8e6335f03e43ed342cc622101",
+   "reviewerModel": "opus",
+   "agentId": "a8c146470bcf1eff4",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "ledger": "b20126db3f6c9a81d1be88e8283f50a939393c7bd33b1003f3f085e0c7b630cd",
+    "handback": "4999399113cd7ab430d860c22107be59c0db8270d20b36a0f69a65cc0f6cfde4"
+   },
+   "ledgerEntries": 307,
+   "ledgerClaims": 860,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "bdb019f4b560750b6771ed3f68b31c496e931e3578fc4dd5844bee3591aa2ff6",
+ "adjudicationSha256": "945f35b86617ade41d1c088a0f9ade8c663092e475a72c217edddd9f53f84e3c",
+ "independentRulingsSha256": "a4b3f3c2d6be47cbac322bf3ffbbe21da8c1fcbcf8505c485b6c176d4f3041b5",
  "openFindings": {
   "S1": 0,
   "S2": 0,
   "S3": 9
  },
+ "ownerFlaggedFindings": [
+  "mc1-9b-c7 F14",
+  "mc1-9b-c8 F16"
+ ],
  "ownerLayerFlags": [
-  "Shown English of segment l47 has Rabba bar bar Chana bathing and R. Elazar giving the hand; Rashi (lines 37-38) and the write-up read it the other way (Sefaria layer, not changed; reviewer mc1-9b-c5 F13)."
+  "Shown English of segment l47 has Rabba bar bar Chana bathing and R. Elazar giving the hand; Rashi (lines 37-38) and the write-up read it the other way (Sefaria layer, not changed; reviewer mc1-9b-c5 F13).",
+  "mc1-9b-c7 F14 segments[yoma-009b-l47].en: The gloss has the listener come before Rabbi Yochanan. Rashi 38 to 40 says it was Reish Lakish himself, who reported what he had said to so-and-so. Independent ruling S2: Rashi on כי אתא לקמיה דרבי יוחנן says ר\"ש בן לקיש came and told what he had said. The shown English supplies 'the Sage who heard what Reish Lakish said'; only Steinsaltz, on which that English rests, supports it, and the other sources say Reish Lakish.",
+  "mc1-9b-c8 F16 segments[yoma-009b-l47].en: Rashi (entries 38 to 39) says it was Reish Lakish himself who came before R. Yochanan and recounted what he had said, not a Sage who heard him. Independent ruling S2: Rashi on כי אתא לקמיה דרבי יוחנן says ר\"ש בן לקיש came and told what he had said. The shown English supplies 'the Sage who heard what Reish Lakish said', supported only by Steinsaltz, on which that English rests."
  ],
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
@@ -169,10 +302,17 @@
   "Topic 6 still writes R. Elazar for the parenthesised name on line 46. The same story names R. Elazar without parentheses on line 47 and the English shown reads Elazar, so this was logged as S3 and not changed.",
   "Ledger: auditor mc1-9b-L wrote the ledger of the first version; auditor mc1-9b-L2 wrote the sixteen entries of the changed fields and refilled the stale-content sweep of topics 1 and 4. The ledger entries whose field text did not change were carried over by program from the earlier ledger; the entries of changed fields were written afresh by the named auditor against the final page, and the program check was run on the final page.",
   "This record replaces the one withdrawn on 2026-12-16 ahead of a correction to the Rashi Hebrew: Rashi line 7 (the last letter of churvah), corrected to the wording of the Vilna print, which was read on a photograph of the page and on a typeset page and confirmed by an independent reader. The owner approved the correction on a decision card on 2026-12-16. Sefaria keeps the old reading, so the difference is recorded in verification/yoma/rashi_differences.json. No write-up field, link or line range changed. Two new blind reviewers (mc1-9b-c5, mc1-9b-c6) read freshly seeded packets of the corrected page; the packet they read equals the packet the page builds now. All earlier reviews are listed as discovery, since they read an earlier version. Counting the reviews listed here, three versions of this page have gone to reviewers. The earlier record is kept beside the evidence as a withdrawn copy.",
-  "Ledger: no write-up field changed, so every entry of the existing ledger was carried over by program onto the final page and the program check was run on it. The lead updated the Rashi quote in the entries that cite the corrected line to the corrected Hebrew; the claims are unchanged."
+  "Ledger: no write-up field changed, so every entry of the existing ledger was carried over by program onto the final page and the program check was run on it. The lead updated the Rashi quote in the entries that cite the corrected line to the corrected Hebrew; the claims are unchanged.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text.",
+  "The auditor of ledger mc1-9b-l2 reported that it also searched scripts/measured_cert.py, which was outside the files it was given."
  ],
- "withdrawn": {
+ "escalation": {
+  "adjudicatorId": "mc1-9b-x1",
+  "adjudicatorModel": "haiku",
+  "agentId": "a3d956941fb1545fc",
+  "file": "mc1-9b-x1.json",
   "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
+  "reason": "The corrected English and the repair after it took the page past four reviewed versions, so an independent adjudicator on a third model ruled on the open findings.",
+  "sha256": "4fac0abf2840b2d0e011c2094e440695d1d763baa6816dcf19576c4ab9e8a2c3"
  }
 }

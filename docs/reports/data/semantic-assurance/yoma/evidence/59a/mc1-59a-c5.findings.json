@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-59a-c5",
+ "daf": "59a",
+ "pageReading": "Lines 1 to 6: two alternative accounts of the dispute continued from the previous amud: hand or foot; or all by hand, and whether hand is derived from foot. Lines 6 to 11: can R. Yosei HaGelili hold by hand? The later clause of R. Eliezer implies that the first Tanna does not; back to the first answer. Lines 11 to 15: or the dispute is whether the inner altar's surround is like the outer's, or all of it is like one corner. Lines 15 to 21: baraita of R. Yishmael, two High Priests with the same two reasons. Lines 22 to 30: the Mishnah's R. Eliezer is R. Yehuda's version (upward except the one before him), against R. Meir's (downward except the diagonal). Lines 31 to 37: tohoro, first half, then after an objection the exposed part, both by Rabba bar Rav Sheila. Lines 37 to 41: Chananya north, R. Yosei south, by where the entrance stands; all agree he sprinkles on top where the corners ended. Lines 41 to 42: remainder on the western base. Lines 42 to 51: outer altar's blood on the southern base, learned from the exit; R. Yishmael both west, R. Shimon ben Yochai both south, and the school version both south. Lines 51 to 53: R. Meir and R. Shimon against the Sages on misuse of blood, left open, then the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].argumentFlow[0].label",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "does R. Eliezer HaGelili hold the circling is by hand?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "וסבר ר' יוסי הגלילי הקפה ביד והא מדקתני סיפא ר' אליעזר אומר במקומו היה עומד"
+   },
+   "problem": "The two names are swapped throughout the topic. The Gemara asks about R. Yosei HaGelili, and the later clause 'he stood in his place and purged' is R. Eliezer's, not R. Yosei's. Rashi 7 to 8 identifies the first Tanna as R. Yosei HaGelili. It also contradicts the summary.",
+   "fix": "Read 'R. Yosei HaGelili' wherever 'R. Eliezer HaGelili' stands, and 'R. Eliezer' wherever the later clause is credited to 'R. Yosei'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "R. Yishmael's Mishnah: two High Priests, hand and foot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "תניא אמר ר' ישמעאל"
+   },
+   "problem": "The report of the two High Priests is introduced by תניא: it is a baraita, not a Mishnah. The same topic elsewhere calls it a baraita.",
+   "fix": "R. Yishmael's baraita: two High Priests, hand and foot"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "From 'and he shall cleanse it and sanctify it': the place where he sanctified the altar is the place where he cleanses it. Rashi: sanctified at its corners, cleansed by the sprinklings.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "וטהרו וקדשו מקום שקדשו שם טיהרו"
+   },
+   "problem": "This derivation belongs to the previous topic, about the sprinklings on the top of the inner altar (lines 39 to 41). It has nothing to do with pouring the remainder on the western base and makes a learner think the verse supports it.",
+   "fix": "Delete these two sentences; keep only the sentence about the western base."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[6].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The Gemara offers two ways to state the dispute: hand against foot, or, with hand agreed, whether hand is derived from foot.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     6
+    ],
+    "quote": "ואי בעית אימא דכ\"ע הקפה ביד והכא בהא קא מיפלגי מר סבר ילפינן יד מרגל"
+   },
+   "problem": "This sentence is about circling the inner altar (lines 1 to 6). Here it presents the dispute over the western and southern base as a dispute about hand and foot.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[6].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling, P3",
+   "quote": "The halacha follows R. Yishmael.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "ר' ישמעאל אומר זה וזה יסוד מערבי ר' שמעון בן יוחאי אומר זה וזה יסוד דרומי"
+   },
+   "problem": "The page gives no ruling between the views, and the topic's own resolution says so. The quoted Mishnah has the southern base for the outer altar's blood, against R. Yishmael, and the last teaching has his school saying south (Rashi: he retracted).",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[6].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The first baraita compares three walks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "ילמד ירידתו מן הכבש ליציאתו מן ההיכל"
+   },
+   "problem": "The baraita compares two walks, the exit from the Sanctuary and the descent from the ramp. The sentence itself lists only two.",
+   "fix": "The first baraita compares two walks"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[6].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "If the Mishnah says only 'the base of the altar'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "ושל מזבח החיצון היה שופך על יסוד דרומית ת\"ר יסוד המזבח זה יסוד דרומית"
+   },
+   "problem": "The Mishnah names the southern base outright. The unspecified words 'the base of the altar' are the verse's, which the baraita expounds (Rashi 55 to 56: stated regarding the outer sin offering).",
+   "fix": "If the verse says only 'the base of the altar', how do we know which side of the altar is meant?"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "until he went out to the southeast corner and gave,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "למעלה שכך נוח לו לכל הרחוקות"
+   },
+   "problem": "The Hebrew says 'upward: since this is easier for him for all the distant ones'. The English shown is that of Rashi line 40, about Chananya's route.",
+   "fix": "upward' - since this is easier for him for all the distant ones."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 English of another line",
+   "quote": "upward' - since this is easier for him for all the distant ones.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "עד דנפיק למזרחית דרומית ויהיב"
+   },
+   "problem": "The Hebrew says 'until he goes out to the southeast corner and gives'. The English shown is that of Rashi line 30, about R. Yehuda's version.",
+   "fix": "until he went out to the southeast corner and gave,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed word",
+   "quote": "since that is where he was exempt to give it first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "משום דבהא איחייב ברישא כדאמרן"
+   },
+   "problem": "איחייב means he was obligated. Rashi says he returns to the southwest corner because that was the corner he was obligated to do first. 'Exempt' reverses it.",
+   "fix": "since that is where he was obligated to give it first, as we said"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[7].argumentFlow[0].text",
+    "sugyot[7].display.whats",
+    "sugyot[7].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "P21, unidentified these and those",
+   "quote": "These and those mix in the channel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     43
+    ],
+    "quote": "שירי הדם היה שופך על יסוד מערבי של מזבח החיצון"
+   },
+   "problem": "No field of the topic says what 'these and those' are: the remainders of blood poured on the western and the southern base. It is things and not people, and the English shown beside it does say so, so I rate it S3.",
+   "fix": "Add once: these and those, the remainders of the blood poured on the western base and on the southern base.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise only hinted at in another field",
+   "quote": "one master holds we derive hand from foot",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "דהקפה במזבח הפנימי ברגל היא כהקפה דחיצון"
+   },
+   "problem": "The second account does not say that 'foot' is the outer altar, circled by foot, and 'hand' the inner one. Only the hint alludes to the way the outer altar is circled.",
+   "fix": "Add: hand is the inner altar, foot is the outer altar, which is circled by foot (Rashi).",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].learning.coreMove"
+   ],
+   "severity": "S3",
+   "rule": "P21, small detail left out",
+   "quote": "when he goes out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "יציאתו מן ההיכל בסמוך לו"
+   },
+   "problem": "The topic never says from where he goes out. The next lines name it: from the Sanctuary.",
+   "fix": "when he goes out of the Sanctuary",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 670,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Verse citations were checked from memory only, since no Bible text is in the packet"
+ ]
+}

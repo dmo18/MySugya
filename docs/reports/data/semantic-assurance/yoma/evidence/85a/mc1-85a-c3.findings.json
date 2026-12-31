@@ -1,0 +1,345 @@
+{
+ "reviewId": "mc1-85a-c3",
+ "daf": "85a",
+ "pageReading": "Lines 1-3: Shmuel's 'to clear the pile off him' is placed on the first clause: most gentiles, a gentile, but not so for saving a life. Lines 3-12: purpose of each clause: Rav Pappa, to feed him nevelot; Israelite majority, returning a lost object; half and half, Reish Lakish, damages, where his ox gored ours and he gives half and demands proof for the rest. Lines 12-18: the Mishnah's doubts read as 'needless to say ... but even'. Lines 18-19: Mishnah, found alive: even for a short while of life. Lines 19-27: Mishnah, found dead they leave him, needed for R. Yehuda ben Lakish, who permits saving a corpse from fire only lest one come to extinguish. Lines 27-31: baraita, check to the nose, some say the heart; upper ones dead does not prove lower ones dead. Lines 31-39: suggested parallel to the dispute on fetal formation (head, or navel for Abba Shaul), rejected: even Abba Shaul agrees life is mainly in the nose. Lines 40-43: Rav Pappa: dispute only from below upward. Lines 43-50: on the road, R. Yishmael derives saving a life from the thief breaking in, R. Akiva from 'from My altar'; Rabba bar bar Chana in the name of R. Yochanan begins 'they taught only for putting to death' and is cut off at the foot (line 51 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "The Gemara explains that 'if they found him alive, they clear' is taught to say that they clear even for life of a short while.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "מצאוהו חי פשיטא לא צריכא דאפי' לחיי שעה"
+   },
+   "problem": "This sentence belongs to lines 18 to 19 (topic 4). Nothing in lines 1 to 3 speaks of someone found alive or of a short while of life.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Shmuel separates three matters",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-085a-l01",
+    "quote": "וּלְעִנְיַן פִּקּוּחַ נֶפֶשׁ אֵינוֹ כֵּן"
+   },
+   "problem": "Only two matters are separated: his status as a gentile, and saving a life.",
+   "fix": "Shmuel separates two matters"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, P7",
+   "quote": "is liable,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שור של ישראל שנגח של כותי פטור"
+   },
+   "problem": "Rashi says the Israelite's ox that gored a gentile's is exempt (פטור). The English says the opposite.",
+   "fix": "an Israelite's ox that gores a gentile's [kuti's] is exempt,"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "an Israelite's ox that gored a gentile's is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "שור של ישראל שנגח של כותי פטור"
+   },
+   "problem": "Rashi says exempt, not liable; as written the reason the child must first prove he is an Israelite disappears.",
+   "fix": "an Israelite's ox that gored a gentile's is exempt"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three classes of goring ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "בין תם בין מועד משלם נזק שלם"
+   },
+   "problem": "Rashi names two classes, tam and mu'ad, and the sentence itself lists only two.",
+   "fix": "are two classes of goring ox"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The baraita: found alive, they clear",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "מצאוהו חי מפקחין"
+   },
+   "problem": "This is a quotation of the Mishnah being explained, like 'one on whom a collapse fell' and 'if he is dead, they leave him'. No baraita formula stands here, and the topic's own whats and finalRuling call it the Mishnah.",
+   "fix": "The Mishnah: found alive, they clear"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "'in which I dwell'; implying that if you defile it,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "להבחין אם יש בו חיות שנשמתו"
+   },
+   "problem": "The English belongs to Rashi line 54. This line says there is a way to discern at the heart whether there is life in him, since his breath (beats there).",
+   "fix": "a way to discern whether there is life in him, since his breath"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "a way to discern whether there is life in him, since his breath",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "אשר אני שוכן בתוכה הא אם תטמאו"
+   },
+   "problem": "The English belongs to Rashi line 41. This line quotes 'in which I dwell' and infers: but if you defile it (I do not dwell).",
+   "fix": "'in which I dwell'; implying that if you defile it,"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English says the opposite, P7",
+   "quote": "he does interrupt [it] to come",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "התחיל בעבודה אין מפסיק לבא"
+   },
+   "problem": "אין מפסיק means he does not interrupt; the negative was dropped, and the next line says he completes the service.",
+   "fix": "he already began the service, he does not interrupt [it] to come"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.title",
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.learnerQuestion",
+    "sugyot[5].learning.coreTension",
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.ahaMoment",
+    "sugyot[5].learning.memoryAnchor",
+    "sugyot[5].argumentFlow[0].text",
+    "sugyot[5].argumentFlow[1].label",
+    "sugyot[5].argumentFlow[1].text",
+    "sugyot[5].misconceptions[0].misconception",
+    "sugyot[5].misconceptions[1].correction",
+    "sugyot[5].visualizableElements[0].item",
+    "sugyot[5].visualizableElements[1].item",
+    "sugyot[5].quizSeeds[1].question",
+    "sugyot[5].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "נענה ר' ישמעאל ואמר אם במחתרת"
+   },
+   "problem": "The sage on the road who argues from the thief is R. Yishmael, and the one walking behind is R. Yishmael son of R. Elazar ben Azarya (lines 43 to 45). R. Yochanan is only the amora quoted by Rabba bar bar Chana. The page summary has it right.",
+   "fix": "R. Yishmael in every one of these places"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats",
+    "sugyot[5].learning.resolution",
+    "sugyot[5].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of R. Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "ואמר רבה בר בר חנה אמר רבי יוחנן"
+   },
+   "problem": "Rabba bar bar Chana speaks in the name of R. Yochanan, not R. Yishmael.",
+   "fix": "in the name of R. Yochanan"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "R. Akiva's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "נענה ר\"ע ואמר וכי יזיד איש על רעהו"
+   },
+   "problem": "No line on this amud decides between the derivations, and the topic says the discussion breaks off and continues. The field must be empty.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "P21 unnamed this one and that one",
+   "quote": "so that we should permit this one on account of that one?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26,
+     30
+    ],
+    "quote": "איסור אלא טלטול: אבל הכא. כי לא שרית ליה לפקוחי"
+   },
+   "problem": "'This one' and 'that one' are never identified. From Rashi, the lesser act is what would be permitted (moving the corpse at the fire, clearing the rubble here) to keep him from a Torah-level prohibition (extinguishing at the fire); here there is no such prohibition to fear.",
+   "fix": "Rashi: here, if he is not permitted to clear the rubble, there is no Torah-level prohibition he could come to do, so there is no reason to permit the clearing in order to prevent one.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[6].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise partly given in another field",
+   "quote": "Let us say these tannaim are like those tannaim",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "אפילו תימא אבא שאול. נמי סבירא ליה עד חוטמו"
+   },
+   "problem": "The step does not say which view goes with which: nose with the head, heart with the navel. The answer in the next step (Abba Shaul too can hold 'up to the nose') depends on that. The second misconception only hints at it.",
+   "fix": "Add: that is, the nose view would follow the head, and the heart view would follow Abba Shaul's navel.",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "needed even according to R. Yehuda ben Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "לא צריכא לר' יהודה בן לקיש"
+   },
+   "problem": "The Gemara says the line is needed for (according to) R. Yehuda ben Lakish, because for others it is obvious. 'Needed even according to' suggests it is needed for the others too. Other fields word it correctly.",
+   "fix": "needed according to R. Yehuda ben Lakish",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-085a-l31].en"
+   ],
+   "severity": "S3",
+   "rule": "P6 transliteration",
+   "quote": "“Cut off [<i>gozi</i>] your hair, and cast it away”",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-085a-l31",
+    "quote": "גׇּזִּי נִזְרֵךְ וְהַשְׁלִיכִי"
+   },
+   "problem": "The pointed word in Jeremiah 7:29 is gozzi, an imperative; it is transliterated the same as gozi in Psalms 71:6.",
+   "fix": "Cut off [gozzi] your hair"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 319,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Statements about 84b beyond the context lines given",
+  "Verses were checked from memory, since outside sources are not allowed"
+ ]
+}
