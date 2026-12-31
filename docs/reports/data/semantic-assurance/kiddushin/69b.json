@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "69b",
- "candidateFingerprint": "ab8662e525c6ea73ebe7094aa76be0fd0d7a487d432c2b4edee84b44ba7f9f27",
+ "candidateFingerprint": "c2c78a3697eaf2249e58ecb2c06fcf213d8754ae23e3cf37486b2e74ac96e86e",
  "layerFingerprints": {
-  "writeup": "6fef30acced3efc650efc0e8052935ae850420e5a63083a15914e4abe73e8376",
+  "writeup": "149253c9ff38ba4b39a049d4da399a7eeff116a900f1c09042203dfc7acaab3c",
   "rashiEn": "ec7678df23d062ab950fb3cb271e3d2c90310fa56cf6e94110839a4a2e0ab128",
   "rashiLink": "129dd8fbeb8b217da39f61dfc29a15e639ddfb2115f120789abbf0cd90d27e40",
   "segmentEn": "bd0a4209b708c68e611438f2a2fad886067efb0208428511851b708971742fa4",
@@ -100,16 +100,83 @@
     "handback": "fbb2f1205cf4a7a8f0701148098a3e49b50331208af366c46110123a9e09f92c"
    },
    "ledgerEntries": 319,
-   "ledgerClaims": 534,
+   "ledgerClaims": 534
+  },
+  {
+   "reviewId": "mc1-69b-c3",
+   "contextId": "a1beb02f610c21210",
+   "role": "confirmation",
+   "candidateFingerprint": "c2c78a3697eaf2249e58ecb2c06fcf213d8754ae23e3cf37486b2e74ac96e86e",
+   "reviewerModel": "opus",
+   "agentId": "a1beb02f610c21210",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "ecbfd09211ca85bc888d36ded96d1ee8e6f4c0c4e731fd7f46a22a9c365d217f",
+    "handback": "aba918ed2f0eebd9b260ec74cdfb1d26b77d686af317d44163ffc0d1673dc472",
+    "key": "b26baea7844fa8d64b3de84b4e0cfa2d318fc1b55d36eaaa32c106e969a95c0a"
+   }
+  },
+  {
+   "reviewId": "mc1-69b-c4",
+   "contextId": "aa81c5deab34412d7",
+   "role": "confirmation",
+   "candidateFingerprint": "c2c78a3697eaf2249e58ecb2c06fcf213d8754ae23e3cf37486b2e74ac96e86e",
+   "reviewerModel": "sonnet",
+   "agentId": "aa81c5deab34412d7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "6006023158ff2162bf671c78f5e38c83c3459b731ad1fb297f0394f1f9945d03",
+    "handback": "216d8b8b99be22eb20010eaceefa7e884dad3f3daa0c33cf57d776ad9ca03da1",
+    "key": "aeb3b2aa39b47a1718f759f7d86a478398e8cd65756caa9de2a6b8c8578b606d"
+   }
+  },
+  {
+   "reviewId": "mc1-69b-l2",
+   "contextId": "afe1801d9a6761b83",
+   "role": "ledger",
+   "candidateFingerprint": "c2c78a3697eaf2249e58ecb2c06fcf213d8754ae23e3cf37486b2e74ac96e86e",
+   "reviewerModel": "sonnet",
+   "agentId": "afe1801d9a6761b83",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f1ccc11a9195184bfcdce270f92333dd1177f03580cc1277319c1904eaf40418",
+    "handback": "ccb0d8aee1d89b76d8621a85dc4565bb3cd34434896b1d26ec611345d782f232"
+   },
+   "ledgerEntries": 319,
+   "ledgerClaims": 509,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "77052b0658810022e62d0e1e643b7babd99b973d42abbe5d4199758d16baa2d7",
- "independentRulingsSha256": "de931635411cb162a84bd0152f5ae7cc4b43d053922c5dd653c10194a066fcd1",
+ "adjudicationSha256": "f9cb3c573e1251f513e6ac59008c3c4b37d5fa26338cf5135a99b5620882629b",
+ "independentRulingsSha256": "ac35e6348a81d855d7d148533b875abc98b218aaa08b599d4cb98c7cc5fb0cf2",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -121,6 +188,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
   "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: Abaye and Rava by name in the second explanation, why Rabbi Elazar's statement fits, what Nechemiah's words mean, why these families are the chalalim, and how each answer about the terumah leaves room for \"great is chazakah\"."
  ]
 }

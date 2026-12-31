@@ -1,0 +1,240 @@
+{
+ "reviewId": "mc1-69b-c4",
+ "daf": "69b",
+ "pageReading": "L1-10: end of the Temple verse; Jeremiah shows Eretz Yisrael is higher than all lands; 'from Babylonia' supports R. Elazar (Ezra made it like fine flour). L11-21: Abaye (went up) v Rava (brought up); two explanations; difficulties from Rav Yehuda in Shmuel's name (dough) and Ezra 8:15, both answered. L21-29: source for priests, Levites, Israelites (Ezra 2:70); chalalim from R. Yosei's baraita, great is chazakah. L29-41: will they be raised from terumah to lineage; status weakened; what is great (two answers); objection from most holy things; neither holy nor holy things; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "איתמר אביי אמר עלו מאיליהם"
+   },
+   "problem": "The one who reads 'they went up' and disputes Rava is Abaye, not Shmuel; the topic names Shmuel throughout.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "רב יהודה אמר שמואל כל ארצות עיסה"
+   },
+   "problem": "The statement that all lands are dough is Rav Yehuda in Shmuel's name, not Abaye's.",
+   "fix": "Shmuel"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Abaye's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ורבא אמר העלום תנן"
+   },
+   "problem": "The page gives no ruling between the two readings.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "the words \"who brought up\" in Jeremiah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אשר העלה ואשר הביא"
+   },
+   "problem": "Topic 3 (lines 21 to 29) takeaway carries topic 1's Jeremiah and Rabbi Elazar points from lines 2 to 10.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S1/S2 wrong number",
+   "quote": "serve three purposes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "גדולה חזקה"
+   },
+   "problem": "It says three purposes but the families serve, and the sentence names, two.",
+   "fix": "two purposes",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "חללי מנלן דתניא"
+   },
+   "problem": "The question how we know about chalalim is the Gemara's; the baraita is only its answer.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses forbidden and permitted",
+   "quote": "the verse permits only",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אשר לא יאכלו מקדש הקדשים"
+   },
+   "problem": "The verse forbids only the most holy things, so everything else would be permitted.",
+   "fix": "the verse forbids only"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the first is terumah from outside the Land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "תרומת חוץ לארץ"
+   },
+   "problem": "The explanation of outside the Land and in the Land is Rashi's, not stated by the Gemara.",
+   "fix": "Rashi explains that the first is terumah from outside the Land"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "for the Urim and Tummim were in the Second Temple",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "לא היו בבית שני"
+   },
+   "problem": "Rashi says the Urim and Tummim were not in the Second Temple.",
+   "fix": "were not in the Second Temple"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[66].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "when the sun sets he shall be impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     66
+    ],
+    "quote": "ובא השמש וטהר"
+   },
+   "problem": "The verse says he shall be pure.",
+   "fix": "he shall be pure"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en",
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "because they were living in Babylonia at ease, while those going up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "יושבים בבבל בשלוה"
+   },
+   "problem": "The English of Rashi lines 48 and 52 is interchanged.",
+   "fix": "Swap the two translations."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verses checked from memory only"
+ ]
+}
