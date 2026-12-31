@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "78a",
- "candidateFingerprint": "e04a1c747de2b321cb80dcd9b1c820456ef08e21adba2b4681597030c888111d",
+ "candidateFingerprint": "e7f767f314ea756ae3d16dc1ef599822a47acc702886290f9d7ca70e34ef153e",
  "layerFingerprints": {
-  "writeup": "31269abe789fbd3ba873dff42c8de19b320b1d0d77b75baab6f2af0ea17a0010",
+  "writeup": "b9494f5f99ce9ad810a3f60601565eca7de51f304f403dc05836797a9b51a7ab",
   "rashiEn": "40cd4139a3148d5fa163fb6394148cc32a7143c06102b849b72dcad414d28e30",
   "rashiLink": "0ba2fc95356ba82d3ce227892c3e45959649daa4a69706d1ad1bd3f8433e7f61",
-  "segmentEn": "c34404cc8004ac34f6ed5dbecbcd6b990be01e9eacf6abefb2967b7c1dfd9106",
+  "segmentEn": "723bbcc098b4748c8826e33aaf184c7af4dc9ffaeb916e483a007cc3757152c4",
   "layout": "969d1a792e32a1692c3f9b4526835e2b3c8c652e056b7826a4683169b6a557c5",
   "rashiHe": "84bdf6aade52428c60843e24722400e53b0007fb8777e9929c902dee18697c20"
  },
@@ -122,18 +122,155 @@
     "handback": "f14df95d7bd6725a0b5353b0bd7fb0000823b6e83421fb5599e7eddad9a0eafa"
    },
    "ledgerEntries": 405,
-   "ledgerClaims": 598,
+   "ledgerClaims": 598
+  },
+  {
+   "reviewId": "mc1-78a-c3",
+   "contextId": "aa376ba24fb9aeee7",
+   "role": "discovery",
+   "candidateFingerprint": "2223e09740b4abaadd42898588714850fa16a0bef600fd84a10a86c3bdaf18b4",
+   "reviewerModel": "opus",
+   "agentId": "aa376ba24fb9aeee7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "d0ebf9aca9d0e7eecbae9739ca6cc6275cca19627dd062bec3571a9b1b13e6b0",
+    "handback": "375610e34b98faecb49feb90bbb1dd2b863b0dd352101317535f12f1f8451231",
+    "key": "afeb24a1d53a1d394d87060a1914ca4d155c079217d1ed70d4365b571077eaae"
+   }
+  },
+  {
+   "reviewId": "mc1-78a-c4",
+   "contextId": "a2c43e4f9d8aad9c2",
+   "role": "discovery",
+   "candidateFingerprint": "2223e09740b4abaadd42898588714850fa16a0bef600fd84a10a86c3bdaf18b4",
+   "reviewerModel": "sonnet",
+   "agentId": "a2c43e4f9d8aad9c2",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "9c75868cc99af5de42b3d0069623462b4afa1fbc40852904f07422d6e0973a9f",
+    "handback": "35e5a4c1511f4612680d79e4887d4417a2cc4a3f70c27aafb4fb0e22812ad7d3",
+    "key": "fcb87866a36e2dc9d6bbd9ad276a73347ee6864edef20766db190612cadc26ab"
+   }
+  },
+  {
+   "reviewId": "mc1-78a-l2",
+   "contextId": "a92b05368c843cb4d",
+   "role": "ledger",
+   "candidateFingerprint": "2223e09740b4abaadd42898588714850fa16a0bef600fd84a10a86c3bdaf18b4",
+   "reviewerModel": "opus",
+   "agentId": "a92b05368c843cb4d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "82d2483b49cd694d0d757355a96cdf3b8846614b88f33b13e18be71972ce2b39",
+    "handback": "589126322f65899e27e61fb651b9c144a5c9c24622197bb4a619c5fb44db2cf7"
+   },
+   "ledgerEntries": 405,
+   "ledgerClaims": 593
+  },
+  {
+   "reviewId": "mc1-78a-c5",
+   "contextId": "a6aa4da918f2849e3",
+   "role": "confirmation",
+   "candidateFingerprint": "e7f767f314ea756ae3d16dc1ef599822a47acc702886290f9d7ca70e34ef153e",
+   "reviewerModel": "opus",
+   "agentId": "a6aa4da918f2849e3",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1
+   },
+   "evidence": {
+    "findings": "c3ef4764e543437d1e58b1662a1ff0112ef6f8a23a0fad384d6c5a57bb6e468a",
+    "handback": "84843e22676ade02548b63f8f02a023461c8d9fb1f836e71fcf147b17b40544f",
+    "key": "4bebbeb89e56a39849db36bd1290fafb6b73007a35f11e531d3941eefaf9fbae"
+   }
+  },
+  {
+   "reviewId": "mc1-78a-c6",
+   "contextId": "ab53eac7d8f19c87c",
+   "role": "confirmation",
+   "candidateFingerprint": "e7f767f314ea756ae3d16dc1ef599822a47acc702886290f9d7ca70e34ef153e",
+   "reviewerModel": "sonnet",
+   "agentId": "ab53eac7d8f19c87c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "cc84dbd9a75b46c1e5b9b993c28bab95e98d928b33d2723cb210b27ded9dfb23",
+    "handback": "65053745dd62058b4c6a383eee9f8db66e244dd1b4b17168832500e8de130b9c",
+    "key": "9d2beb433fdcaf73b1f0563ba70c6f594c7b38c0d78d81d92783c843462e29d7"
+   }
+  },
+  {
+   "reviewId": "mc1-78a-l3",
+   "contextId": "ab44a41687449b435",
+   "role": "ledger",
+   "candidateFingerprint": "e7f767f314ea756ae3d16dc1ef599822a47acc702886290f9d7ca70e34ef153e",
+   "reviewerModel": "opus",
+   "agentId": "ab44a41687449b435",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f3b883b848cb392ca2cd97a09fdb6138152ae4165167c3a9d4f5305bc2bbbe9d",
+    "handback": "73efef1ba23559a039567dc3d307177a4c759ed752bcfa5d9451db0af4415bd6"
+   },
+   "ledgerEntries": 405,
+   "ledgerClaims": 694,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "7bf43b3792994b79144531fe3a832bb6c0c8f70d5964c57219f3a90b434c481e",
- "independentRulingsSha256": "5ff450847ae55163443da596b02c00ce8372382d0949e4fda0c052825562c878",
+ "adjudicationSha256": "c757255873ced2eaadc787fdaf103b13617e6122a0b0308057528a8c6f2b3ad3",
+ "independentRulingsSha256": "c52979b674d708e864ef593887eb25bb34f01c13a76b87e27b0ced95f005c221",
  "openFindings": {
   "S1": 0,
   "S2": 0,
   "S3": 0
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-78a-c4 F11 segments[kiddushin-078a-l36].en: Rashi (entry 62) says they disqualify a woman from the priesthood by relations, any such woman, not only a priest's daughter. Independent ruling S2: Sefaria's gloss limits 'פוסלים בביאתם' to 'the daughter of a priest', but Rashi on the page says 'את אשה מן הכהונה', any woman. A learner would take the rule as limited to priests' daughters, and the Rashi English on the same screen says 'a woman' (P10)."
+ ],
  "limitations": [
   "The Hebrew letters were compared with one scan of the Vilna page by program and by eye at the flagged spots, not letter by letter by a person.",
   "The shown Sefaria English and the Hebrew layout were read by the reviewers and flagged spots checked against outside sources; they are not certified.",
@@ -142,10 +279,8 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text.",
+  "2026-12-31: a late ruling had raised one finding of the previous version to S2 (the English of line 36 said 'the daughter of a priest' where Rashi says a woman). The owner approved finishing the page on a decision card (2026-12-31, 15:43 UTC). Two blind outside checkers (opus, sonnet) both answered IMPROVE: Steinsaltz holds the narrower reading, and the new wording follows the Rashi printed on the page. The page was measured again."
+ ]
 }

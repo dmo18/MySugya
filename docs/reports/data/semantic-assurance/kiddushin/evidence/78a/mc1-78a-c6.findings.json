@@ -1,0 +1,279 @@
+{
+ "reviewId": "mc1-78a-c6",
+ "daf": "78a",
+ "pageReading": "Lines 1-2: end of Rav Ashi's statement (from 77b): a kohen with his sister makes her zonah, not chalalah; a second act makes her chalalah. Lines 2-6: Rav Yehuda: High Priest with widow lashed twice (lo yikach, lo yechalel); why not also for his offspring: act not completed. 6-14: Rava objects from a mishnah (two names); answered; chalutzah is rabbinic, the verse a support. 14-19: Abaye: lashed for betrothal and for relations; Rava: only with relations. 19-25: what Abaye concedes, Rava concedes, both concede. 25-37: baraita of Rabbi Yehuda, convert's daughter from chalal, widow case, shared side, Egyptian, shared side, disqualifies by relations. 37-44: Rabbi Eliezer ben Yaakov; Rabbi Shimon ben Yochai; Rabbis; four readings of one verse. 44-45: Rav Nachman to Rava, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava says that a High Priest with a widow is lashed twice",
+   "problem": "The teaching that a High Priest with a widow is lashed twice is Rav Yehuda's, not Rava's. The speaker, the question, tension, resolution, takeaway, quiz and misconception all credit it to Rava, and the summary and s03 related note say Rav Yehuda.",
+   "fix": "Name Rav Yehuda as the author of the two sets of lashes in every listed field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב יהודה כהן גדול באלמנה לוקה שתים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda objects from a source",
+   "problem": "The objection from the source is raised by Rava against Rav Yehuda, not by Rav Yehuda.",
+   "fix": "Rava objects from a source.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מתיב רבא אלמנה וגרושה לוקה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "separates the three acts",
+   "problem": "There are only two acts: the first and the repeated one.",
+   "fix": "The statement separates the two acts.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "חזר ובא עליה עשאה חללה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Zonah and chalalah are three separate statuses here",
+   "problem": "Zonah and chalalah are two statuses, not three.",
+   "fix": "Zonah and chalalah are two separate statuses here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "זונה משוי לה חללה לא משוי לה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "problem": "The first position (lashed for betrothal and again for relations) is Abaye's, not Rava's.",
+   "fix": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר אביי קידש לוקה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha is in accordance with Rava.",
+   "problem": "No line of the amud rules like Rava, and the topic's own resolution says the dispute is left undecided.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "רבא אמר בעל לוקה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "Here two cases, the chalal and the first-generation Egyptian, are combined",
+   "problem": "This sentence belongs to the next topic (lines 30 to 36) and has nothing to do with the Abaye and Rava dispute.",
+   "fix": "End the takeaway after \"is not lashed.\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אימא מצרי ראשון יוכיח"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (forbidden / permitted)",
+   "quote": "a man born of a union permitted to a priest",
+   "problem": "A chalal is born of a union forbidden to a priest, not a permitted one; the glossary and summary say forbidden.",
+   "fix": "a man born of a union forbidden to a priest",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "מה לחלל שכן יצירתו בעבירה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S2",
+   "rule": "P5 / S2 wrong layer credited",
+   "quote": "The Gemara states that the Egyptian's case involves no sin.",
+   "problem": "The Gemara only says to use a first-generation Egyptian; it is Rashi who states that neither his formation nor his relations are a sin.",
+   "fix": "Rashi explains that the Egyptian's case involves no sin.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60
+    ],
+    "quote": "שאין יצירתו בעבירה ולא ביאתו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "until he has relations, because the Torah openly made",
+   "problem": "The English is not this line: it renders Rashi entry 38. The line says the one who completes it has acquired, and no distinction was made between one act and another.",
+   "fix": "completes it has acquired [her], and it made no distinction between one act of relations and another:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "הגומר קנה ולא חילק בין ביאה לביאה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "completes it has acquired [her], and it made no distinction between one act of relations and another",
+   "problem": "The English is not this line: it renders Rashi entry 15. The line says \"until he has relations, for the Torah openly made depend\".",
+   "fix": "until he has relations, because the Torah openly made",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "עד שיבעל דבהדיא תלה רחמנא"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "on the count of divorcee he is exempt",
+   "problem": "The Hebrew says he is liable (chayav), the opposite of exempt.",
+   "fix": "on the count of divorcee he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "על שם גרושה הוא חייב"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "That they are in the majority of the congregation",
+   "problem": "The negation is dropped: the lemma says they are not in the majority of the congregation.",
+   "fix": "That they are not in the majority of the congregation",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "שאינן ברוב קהל"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 432,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Cited verses and the Makkot and Yevamot sources were not looked up outside the packet; verse references were checked from memory only."
+ ]
+}
