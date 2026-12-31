@@ -328384,7 +328384,7 @@ const DAF_CONTENT = {
         learning: {
           learnerQuestion: "Where does the Torah show what people mean by \"After owners of property, drag wood\"?",
           coreTension: "People say it as an everyday saying. Rava wants to know from where it comes.",
-          coreMove: "Rabbah bar Mari answers with a description of one person: Lot, \"who went with Abram\", also had flocks, cattle and tents.",
+          coreMove: "Rabbah bar Mari answers with a description of one person: Lot, \"who went with Abram\", also had flocks, cattle and tents. So the saying is about one who keeps close to an owner of property and has property too.",
           resolution: "Rabbah bar Mari gives the verse about Lot as the source, and Rava's question about this saying ends there.",
           takeaway: {
             type: "derivation_principle",
@@ -328553,7 +328553,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Handing over judgment, an ordinary person's curse, and the pursued",
-          whats: "Rav Chanan says that one who hands over the judgment of another person is punished first, and brings two verses: Sarai says to Abram \"My wrong is upon you\", and later Abraham comes to eulogize Sarah and to weep for her. This applies when he has judgment on earth. Rabbi Yitzchak says: woe to the one who cries out more than to the one he cries out against, and a baraita teaches the same. Rabbi Yitzchak also says that the curse of an ordinary person should not be light in your eyes, since Abimelech cursed Sarah and it was fulfilled in her offspring, as Isaac's eyes grew dim. Rabbi Abbahu says that a person should always be among the pursued and not among the pursuers, as with doves and pigeons, which the verse made fit for the altar.",
+          whats: "Rav Chanan says that one who hands over the judgment of another person to Heaven is punished first, and brings two verses: Sarai says to Abram \"My wrong is upon you\", and later Abraham comes to eulogize Sarah and to weep for her. This applies when he has judgment on earth, a court here that could judge the case. Rabbi Yitzchak says: woe to the one who cries out more than to the one he cries out against, and a baraita teaches the same. Rabbi Yitzchak also says that the curse of an ordinary person should not be light in your eyes, since Abimelech cursed Sarah and it was fulfilled in her offspring, as Isaac's eyes grew dim. Rabbi Abbahu says that a person should always be among the pursued and not among the pursuers, as with doves and pigeons, which the verse made fit for the altar.",
           hint: "When one person cries out against another, with which of the two do they hurry more?"
         },
         learning: {
@@ -328563,7 +328563,7 @@ const DAF_CONTENT = {
           resolution: "The baraita says that both the one who cries out and the one cried out against are included, but they hurry more with the one who cries out. Rav Chanan's warning applies when he has judgment on earth.",
           takeaway: {
             type: "conceptual",
-            text: "One who hands over the judgment of another is punished first, and this is when he has judgment on earth."
+            text: "One who hands over the judgment of another to Heaven is punished first, and this is when he has judgment on earth."
           },
           ahaMoment: "Both of the warnings about judgment and about curses rest on Sarah: once on what she said to Abram, and once on what Abimelech said to her.",
           learningBlocker: "The baraita does not say that only the one who cries out is punished. Both are included. The difference is that they hurry more with the one who cries out.",
@@ -328589,7 +328589,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "Punished first",
             speaker: "Rav Chanan",
-            text: "One who hands over the judgment of another person is punished first.",
+            text: "One who hands over the judgment of another person, asking for judgment from Heaven, is punished first.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -328604,7 +328604,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Two verses about Sarah",
             speaker: "Rav Chanan",
-            text: "As it is said: \"And Sarai said to Abram: My wrong is upon you\", and it is written: \"And Abraham came to eulogize Sarah and to weep for her.\"",
+            text: "As it is said: \"And Sarai said to Abram: My wrong is upon you\", and it is written: \"And Abraham came to eulogize Sarah and to weep for her.\" Sarah, who called for judgment on Abraham, died before him.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -328625,7 +328625,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "When there is judgment on earth",
             speaker: "Gemara",
-            text: "This applies when he has judgment on earth.",
+            text: "This applies when he has judgment on earth. That is, there is a court on earth that could judge the case, and still he hands the judgment over to Heaven.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -328697,7 +328697,7 @@ const DAF_CONTENT = {
             type: "explanation",
             label: "The curse in Abimelech's words",
             speaker: "Rabbi Yitzchak",
-            text: "\"Behold, it is for you a covering of the eyes.\" He said to her: since you covered it up from me and did not reveal that he is your husband, and you caused me this pain, may it be the will that you have children with covered eyes.",
+            text: "\"Behold, it is for you a covering of the eyes.\" Abimelech said to her: since you covered it up from me and did not reveal that he is your husband, and you caused me this pain, may it be the will that you have children with covered eyes.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -328789,7 +328789,7 @@ const DAF_CONTENT = {
         quizSeeds: [
           {
             question: "When does Rav Chanan's warning about handing over judgment apply?",
-            answer: "When he has judgment on earth.",
+            answer: "When he has judgment on earth. That is, a court on earth could judge the case, and he hands it over to Heaven.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -328891,7 +328891,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "First clause and latter clause",
             speaker: "Rav Asi bar Chama, to Rava",
-            text: "On the case of one who says \"Blind my eye\": what is different in the first clause and what is different in the latter clause?",
+            text: "On the case of one who says \"Blind my eye\": what is different in the first clause and what is different in the latter clause? Why is the one who did it liable for harm to the body even when \"on condition to be exempt\" was said, but exempt for damage to property?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -328933,7 +328933,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "Does a person forgive his pain?",
             speaker: "Rav Asi bar Chama",
-            text: "And does a person forgive his pain? Yet it is taught: \"Strike me, wound me, on condition to be exempt\", he is exempt. Rava was silent.",
+            text: "This attacks Rava's answer. Does a person forgive his pain? Yet it is taught that if someone said \"Strike me, wound me, on condition to be exempt\", the one who did it is exempt. So a person does forgive harm to his body. Rava was silent.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -328969,7 +328969,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "A blemish to the family",
             speaker: "Rav Asi bar Chama, citing Rav Sheshet",
-            text: "This is what Rav Sheshet said: because of a blemish to the family.",
+            text: "This is what Rav Sheshet said about the first clause: he is liable because of a blemish to the family.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -329032,7 +329032,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "\"Strike me, wound me\"",
             speaker: "Baraita",
-            text: "\"Strike me, wound me.\" \"On condition to be exempt?\" And he said to him \"Yes\": this is a \"yes\" that is like a \"no\". Rashi explains that if he said it in astonishment, the other is liable, and if he answered calmly, the other is exempt.",
+            text: "\"Strike me, wound me.\" The other asked: \"On condition to be exempt?\" And the injured person said to him \"Yes\": this is a \"yes\" that is like a \"no\". Rashi explains that if he said it in astonishment, the other is liable, and if he answered calmly, the other is exempt.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -329053,7 +329053,7 @@ const DAF_CONTENT = {
             type: "support",
             label: "\"Tear my garment\"",
             speaker: "Baraita",
-            text: "\"Tear my garment.\" \"On condition to be exempt?\" And he said to him \"No\": this is a \"no\" that is like a \"yes\". Rashi explains that if he said it in astonishment, the other is exempt, and that a person forgives about his property more than about his body.",
+            text: "\"Tear my garment.\" The other asked: \"On condition to be exempt?\" And the owner said to him \"No\": this is a \"no\" that is like a \"yes\". Rashi explains that if he said it in astonishment, the other is exempt, and that a person forgives about his property more than about his body.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -329073,7 +329073,7 @@ const DAF_CONTENT = {
         conceptRefs: [],
         requiresUnderstanding: [],
         prerequisiteKnowledge: [
-          "The mishna quoted at the start of this topic has a first clause about harm to a person's body, such as \"Blind my eye\", and a latter clause about damage to his property."
+          "The mishna quoted at the start of this topic has two clauses with opposite rulings. In the first clause, about harm to a person's body, such as \"Blind my eye\", the one who did it is liable even if \"on condition to be exempt\" was said. In the latter clause, about damage to property, he is exempt if \"on condition to be exempt\" was said."
         ],
         misconceptions: [
           {
@@ -329198,7 +329198,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "\"Break my jug, tear my garment\"",
             speaker: "Mishna",
-            text: "\"Break my jug\", \"Tear my garment\": he is liable.",
+            text: "\"Break my jug\", \"Tear my garment\": the one who did it is liable.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -329213,7 +329213,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "\"To guard, and not to tear\"",
             speaker: "Gemara, citing a baraita",
-            text: "This is contradicted: \"to guard\", and not to destroy; \"to guard\", and not to tear; \"to guard\", and not to distribute to the poor. Rashi explains that he is liable for negligence when it was deposited with him to guard, and not when it was deposited to destroy or to distribute to the poor.",
+            text: "This is contradicted: \"to guard\", and not to destroy; \"to guard\", and not to tear; \"to guard\", and not to distribute to the poor. Rashi explains that he is liable for negligence when it was deposited with him to guard, and not when it was deposited to destroy or to distribute to the poor. So one who was given a garment to tear should not be liable, and the mishna says that he is.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -329234,7 +329234,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Did it come into his hand?",
             speaker: "Rav Huna",
-            text: "It is not difficult. In this one it came into his hand, and in that one it did not come into his hand. Rashi explains that when it came into his hand and he tore it, he is liable if the owner did not say \"on condition to be exempt\", even if it came to him from the start to be destroyed.",
+            text: "It is not difficult. In this one, the mishna, it came into his hand, and in that one, the baraita, it did not come into his hand. Rashi explains that when it came into his hand and he tore it, he is liable if the owner did not say \"on condition to be exempt\", even if it came to him from the start to be destroyed.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -329249,7 +329249,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"To guard\" means it came into his hand",
             speaker: "Rabbah, to Rav Huna",
-            text: "\"To guard\" means that it came into his hand. Rashi explains: as it is written \"when he gives\", and even so the verse excludes him.",
+            text: "This rejects Rav Huna's answer. The baraita explains the words \"to guard\", and \"to guard\" means that it came into his hand. Rashi explains: as it is written \"when he gives\", and even so the verse excludes one who was given it to tear.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -329264,7 +329264,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "For guarding or for tearing",
             speaker: "Rabbah",
-            text: "Rather, in both cases it came into his hand, and it is not difficult. In this one it came into his hand for guarding, and in that one it came into his hand for tearing. Rashi explains that in the first case it came for guarding, and then the owner said \"Tear it\": he is liable if the owner did not say \"on condition to be exempt\".",
+            text: "Rather, in both cases it came into his hand, and it is not difficult. In this one, the mishna, it came into his hand for guarding, and in that one, the baraita, it came into his hand for tearing. Rashi explains that in the first case it came for guarding, and then the owner said \"Tear it\": he is liable if the owner did not say \"on condition to be exempt\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -329343,7 +329343,7 @@ const DAF_CONTENT = {
             ]
           }
         ],
-        finalRuling: "The mishna quoted here: one who was told \"Break my jug\" or \"Tear my garment\" is liable. Rabbah explains the contradiction by separating a thing that came into his hand for guarding from one that came for tearing.",
+        finalRuling: "The mishna quoted here: one who was told \"Break my jug\" or \"Tear my garment\" is liable. Rabbah explains the contradiction by separating a thing that came into his hand for guarding from one that came for tearing. Rashi adds that he is liable if the owner did not say to him \"on condition to be exempt\".",
         difficulty: "intermediate",
         alternateAngles: [],
         topicTags: [
@@ -329439,7 +329439,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "\"Not to distribute to the poor\"",
             speaker: "Abaye, citing a baraita",
-            text: "But it is taught: \"to guard\", and not to distribute to the poor.",
+            text: "But it is taught: \"to guard\", and not to distribute to the poor. So a man who was careless with charity money should not have to pay. The answer below, with Rashi, shows the reason: money meant for the poor in general has no one who can claim it.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -329564,7 +329564,7 @@ const DAF_CONTENT = {
       {
         he: "המוסר דין על חבירו",
         translit: "hamoser din al chaveiro",
-        en: "One who hands over the judgment of another person. The page speaks of this where he has judgment on earth."
+        en: "One who hands over the judgment of another person to Heaven. The page speaks of this where he has judgment on earth."
       },
       {
         he: "קללת הדיוט",
