@@ -1,0 +1,16 @@
+Review mc1-3b-c6 (Yoma 3b) is complete. Findings are in /tmp/rv/3b-c6/findings.json, and reviewer_selfcheck.py reports OK.
+
+Covered: all 16 segments and all 49 Rashi helper English lines, checked against the Hebrew, plus the summary, glossary and the authored fields of all 4 topics.
+
+Counts: 34 S1, 3 S2, 2 S3. The S1 count is high because repeated mistakes are filed one field at a time, to avoid catch-all findings.
+
+Main findings:
+1. Topic 1: R. Elazar stands where the baraita has R. Yoshiya (title, one-line, summaries, step 2, misconception). "Abba Chanan in the name of R. Yoshiya" should be R. Elazar (whats, step 3 speaker).
+2. Topic 2: step 1 speaker is given as Rav Ashi, but lines 20 to 25 are the anonymous Gemara.
+3. Topic 3: many fields say R. Yehoshua ben Levi taught "three", or call R. Yochanan's statement "three cases". The Hebrew is תרתי (two). Also, "faces three challenges" should be two.
+4. Topic 3, first quiz answer: it says "stringent to deliberately render impure", but Rashi calls that a leniency.
+5. Rashi English: line 2 says "communal" for של יחיד (individual). The English of lines 26 and 33 is swapped. Line 34 drops the "not" from לא דריש.
+6. S2: finalRuling "R. Elazar's view is the halacha" has no support on the page. The topic 4 takeaway carries topic 1's conclusion. Topic 1 coreTension calls the baraita a "Mishnah".
+7. S3 (both marked doubtful): topic 1 step 1 leans on the bull-and-ram comparison from 3a. The Sefaria English on line 53 names Reish Lakish as answering, though the Hebrew names no one.
+
+Not checked: the links to topics on other amudim (2a, 4a) are not in the packet, and verse references were checked from memory, not against a Tanakh text.

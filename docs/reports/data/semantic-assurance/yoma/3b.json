@@ -1,11 +1,11 @@
 {
  "schemaVersion": "1.1",
- "standardVersion": "1.1",
+ "standardVersion": "1.2",
  "module": "yoma",
  "daf": "3b",
- "candidateFingerprint": "9767b91685c9fa3b0873dc043a753becf8774efdaa5bf7077a514b2cb97fba40",
+ "candidateFingerprint": "1240061ac2637e06bcd099cefa351c54f72a82933f6a9ef78f3bf7ec86cd651b",
  "layerFingerprints": {
-  "writeup": "1134c4233847561cc6371aa418e332ec729af5678c3c0e93f1e4e4d7f155dd99",
+  "writeup": "becf5a50fcfacc36da6246083bfc98a3398102be0e3339b12f5c52a62e43b6e5",
   "rashiEn": "19f26575bfb0744fc7d7eca5371ccc1022059e1af06dc2915c59f4916e78194d",
   "rashiLink": "8904f6aa6db8ea4cd7903672dc282ed036189f2073a001695fd81a6e5f1c3e94",
   "segmentEn": "6fd2efce3ebde892d5523ffe0096bde8f6dafcba24bd3c02f6202d0b564f6b8b",
@@ -90,10 +90,100 @@
    }
   },
   {
-   "reviewId": "mc1-3b-L",
-   "contextId": "isolated-agent-folder-mc1-3b-L",
+   "reviewId": "mc1-3b-c5",
+   "contextId": "a68eae4fc0d85ca00",
+   "role": "discovery",
+   "candidateFingerprint": "85294a86445b4bd13ca1b8511faae90a014444f53b01a7690d7b778b0796e3b5",
+   "reviewerModel": "opus",
+   "agentId": "a68eae4fc0d85ca00",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 4
+   },
+   "evidence": {
+    "findings": "0aef84e7116d5eae031c6274fe078226a592a7b6afb8e7dbcf0017c90c54d360",
+    "handback": "9127311b8c5623be4c48547cf89d3b29c1e36071272e0ac2ce7553b1e40b1574",
+    "key": "89770dd794e126d66d2a7ea94d1d0154b87abc75ffa2900efdcb1b7438c4e043"
+   }
+  },
+  {
+   "reviewId": "mc1-3b-c6",
+   "contextId": "a7703f57859a3069e",
+   "role": "discovery",
+   "candidateFingerprint": "85294a86445b4bd13ca1b8511faae90a014444f53b01a7690d7b778b0796e3b5",
+   "reviewerModel": "sonnet",
+   "agentId": "a7703f57859a3069e",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 1,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "3fab0f63318172297afb99c025a957a3917e3cd4fd2ba51981562021225c95a3",
+    "handback": "209ecde9dfada1f48a8ad7dbbd0b7a130e6996b84faa4a49f09d2817a4f02f8a",
+    "key": "050f98d2d7975233a0343108e0d68d812c96edf1c5864004730e72b242e9165c"
+   }
+  },
+  {
+   "reviewId": "mc1-3b-c7",
+   "contextId": "acda684a870424afd",
+   "role": "confirmation",
+   "candidateFingerprint": "1240061ac2637e06bcd099cefa351c54f72a82933f6a9ef78f3bf7ec86cd651b",
+   "reviewerModel": "opus",
+   "agentId": "acda684a870424afd",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+   },
+   "evidence": {
+    "findings": "9475a65cc111e84348b833a378f72eaeca8f4d4f8657f6f957ffb775e9c581b4",
+    "handback": "9f02033ba655eb18414e78d54518e88c28cceb23c83470e8d57ba6cac8406a98",
+    "key": "7f351be035de9e3e990ffaa4cd6f59619cbc0a385a065049f9cefd4d8553b5d1"
+   }
+  },
+  {
+   "reviewId": "mc1-3b-c8",
+   "contextId": "a16e74364158b4d14",
+   "role": "confirmation",
+   "candidateFingerprint": "1240061ac2637e06bcd099cefa351c54f72a82933f6a9ef78f3bf7ec86cd651b",
+   "reviewerModel": "sonnet",
+   "agentId": "a16e74364158b4d14",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+   },
+   "evidence": {
+    "findings": "b7fd1f9c3a0f37b49d107d20e4fbf20a5e20b816f348c30458c6456121720ee3",
+    "handback": "a6da19976aaf33b1a7d39d5019a34996e2508a5bc8bfc3dd206c3ab99e4376ba",
+    "key": "27b045e15664cbe1f4dbe0aeb54f18a4ae728ead1d0c17d23a316cc4bc609046"
+   }
+  },
+  {
+   "reviewId": "mc1-3b-l1",
+   "contextId": "af9b1d504c8cf0437",
    "role": "ledger",
-   "candidateFingerprint": "9767b91685c9fa3b0873dc043a753becf8774efdaa5bf7077a514b2cb97fba40",
+   "candidateFingerprint": "1240061ac2637e06bcd099cefa351c54f72a82933f6a9ef78f3bf7ec86cd651b",
+   "reviewerModel": "sonnet",
+   "agentId": "af9b1d504c8cf0437",
    "seeds": {
     "planted": 0,
     "caught": 0
@@ -101,22 +191,29 @@
    "confirmed": {
     "S1": 0,
     "S2": 0,
-    "S3": 7
+    "S3": 3
    },
    "evidence": {
-    "ledger": "99faccf0ed7476ac349e562533b06d4609501736ead8e2baefed147d8a833be3"
+    "ledger": "d0bb3a3d437df6bc2982c8eabf09d5866a13d2e19edad4b15d6e7dda8bddb103",
+    "handback": "802762ed380a544fa0fc7c032d33861a9cc82ba67d761bf5ac210b7c1ca09afd"
    },
    "ledgerEntries": 247,
-   "ledgerClaims": 598,
+   "ledgerClaims": 518,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "9edc7e2da4656403fb0ee3d296a03d0ae66295b588f81ca3cff5a58a97cc5fcc",
+ "adjudicationSha256": "7771a610b906ad5c7a060095037ea5e52cd59a56389726bcdada856528d122ae",
+ "independentRulingsSha256": "7e10d100771e50981477f88890b03f1a41fb8c3aed1e20f1a146a3675d50f424",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 12
+  "S3": 10
  },
+ "ownerLayerFlags": [
+  "mc1-3b-c5 F17: segments[yoma-003b-l41].en: One man, רבי מניומי בר חלקיה, is spelled Minyomi and Manyumei in one segment of the Sefaria English. Owner layer; flagged.",
+  "mc1-3b-c6 F39: segments[yoma-003b-l53].en: Hebrew: מתניתין רבי יהודה בן בתירא היא, with no speaker. The unbolded gloss \"Reish Lakish answered\" in the Sefaria English is one reading; our own text gives the line to the Gemara. Owner layer; flagged.",
+  "mc1-3b-c8 F17: segments[yoma-003b-l53].en: Hebrew: מתניתין רבי יהודה בן בתירא היא, with no speaker. The unbolded gloss \"Reish Lakish answered\" in the Sefaria English is one reading; our own text gives the line to the Gemara. Owner layer; flagged."
+ ],
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
@@ -125,10 +222,8 @@
  ],
  "notes": [
   "Two versions of the page went to reviewers: the page as it stood after an earlier independent audit and repair (mc1-3b-c1, mc1-3b-c2), and the final page, which differs from it only in two Rashi helper English lines (entry 16, where a verse number the print does not give was cut back to the chapter, and entry 39, a wording fix). Only mc1-3b-c3 and mc1-3b-c4 count as clean reviews of the final page.",
-  "The ledger was written by auditor mc1-3b-L for the first version. For the final page it was rebuilt by program from a fresh template: every write-up field is identical, so every entry carried over unchanged, and the program check was run again on the final page."
- ],
- "withdrawn": {
-  "date": "2026-12-31",
-  "reason": "Withdrawn before the page is measured again: two critics (docs/reports/two-critics-2026-12-30.md) found explanations missing that the page itself supplies (precedent P21). The new record follows in the next pull request."
- }
+  "The ledger was written by auditor mc1-3b-L for the first version. For the final page it was rebuilt by program from a fresh template: every write-up field is identical, so every entry carried over unchanged, and the program check was run again on the final page.",
+  "Opened again on 2026-12-30: two critics (docs/reports/two-critics-2026-12-30.md) found explanations missing that this amud's own Hebrew supplies (precedent P21). Added: what the page is deriving, and how Rashi reads the two verses.",
+  "The first version of 2026-12-30 put a fact from the previous amud into a step (P16, S2). The independent adjudicator confirmed it and it was taken out in the next version, which is the final one."
+ ]
 }

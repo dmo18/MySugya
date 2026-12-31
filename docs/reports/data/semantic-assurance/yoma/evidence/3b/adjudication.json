@@ -74,6 +74,465 @@
     "severity": "S3",
     "reason": "Minor point as the reviewer rated it; logged and not repaired, since S3 never fails a page and a measured page is not edited for an S3 alone."
    }
+  },
+  "mc1-3b-c5": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].display.title. The reviewer saw \"Take for yourself: R. Elazar and R. Yonatan, Abba Chanan's ark\"; the clean page reads \"Take for yourself: R. Yoshiya and R. Yonatan, Abba Chanan's ark\", which agrees with the Hebrew: דברי רבי יאשיה."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].display.whats. The reviewer saw \"say? A baraita is cited. R. Elazar: 'take for yourself' means from your\"; the clean page reads \"say? A baraita is cited. R. Yoshiya: 'take for yourself' means from your\", which agrees with the Hebrew: אבא חנן אמר משום ר' אלעזר."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Describes a planted change at sugyot[0].learning.takeaway.text. The reviewer saw \"the calf is from Aaron's own. For R. Yochanan as presented here, only Yom Kippur is derived from 'to do, to atone'; the Gemara calls the seven days before burning the heifer a mere added stringency and assigns the two-case reading to his teacher, R. Yishmael.\"; the clean page reads \"the calf is from Aaron's own.\", which agrees with the Hebrew: מתני חדא לעשות לכפר אלו מעשה יום הכפורים."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Describes a planted change at sugyot[1].finalRuling. The reviewer saw \"The halacha follows Rav Ashi.\"; the clean page reads nothing there (the field is empty), which agrees with the Hebrew: רב אשי אמר דנין פר לחטאת."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].display.whats. The reviewer saw \"added stringency (Rashi: because they were stringent to deliberately render impure the priest\"; the clean page reads \"added stringency (Rashi: because they were lenient to deliberately render impure the priest\", which agrees with the Hebrew: מפני הקל שהקילו בה לטמא מדעת הכהן השורפה."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[3].display.oneLine. The reviewer saw \"him. His own source is Sinai: seven days of cloud, then the call\"; the clean page reads \"him. His own source is Sinai: six days of cloud, then the call\", which agrees with the Hebrew: שכל הנכנס במחנה שכינה טעון פרישת ששה."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[3].argumentFlow[0].speaker. The reviewer saw \"Gemara\"; the clean page reads \"Reish Lakish\", which agrees with the Hebrew: א\"ל ריש לקיש לרבי יוחנן מהיכא קא ילפת לה."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[29].en. The reviewer saw \"in the Kohen Gadol, this replacement may serve without having undergone separation.\"; the clean page reads \"And if [you object] that Moses served throughout all seven\", which agrees with the Hebrew: ואם בשביל ששימש משה כל שבעת."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[43].en. The reviewer saw \"And if [you object] that Moses served throughout all seven\"; the clean page reads \"in the Kohen Gadol, this replacement may serve without having undergone separation.\", which agrees with the Hebrew: בכהן גדול ישמש זה בלא פרישה."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[40].en. The reviewer saw \"inauguration all that is written is dispensable [so too here] -\"; the clean page reads \"inauguration all that is written is indispensable [so too here] -\", which agrees with the Hebrew: מלואים כל הכתוב מעכב בהן."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[42].en. The reviewer saw \"'And it does teach they separate him' - [proving\"; the clean page reads \"'And it does not teach they separate him' - [proving\", which agrees with the Hebrew: ולא קתני מפרישין."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Rashi heading: עד כאן לא פליגי. \"Until here they do not disagree\" is the literal wording of an idiom that means they differ only about this. Wording; logged."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Rashi: לטמא מדעת הכהן השורפה. The helper English makes the priest the one who becomes impure, where the Sages are the ones who make him so. The impurity is still said to be deliberate; logged."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Rashi: כאילו (אי) אפשר לומר כן. The print marks אי for deletion and the helper English still follows it. The sense of kivyachol is kept; logged."
+   },
+   "F15": {
+    "verdict": "REJECTED",
+    "severity": "S3",
+    "reason": "Describes a planted change at sugyot[0].learning.ahaMoment. The reviewer saw \"The Gemara states the question 'why do I need\"; the clean page reads \"Rashi explains the question 'why do I need\", which agrees with the Hebrew: דשני קרא בדיבוריה ממה שהתחיל לדבר."
+   },
+   "F16": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Line 1 asks only אלא למ\"ד משל צבור מאי איכא למימר. The comparison of \"his bull and ram\" is Rabbi Abbahu's on 3a, and it stood outside the background item (P16). Removed in the next version."
+   },
+   "F17": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "One man, רבי מניומי בר חלקיה, is spelled Minyomi and Manyumei in one segment of the Sefaria English. Owner layer; flagged."
+   }
+  },
+  "mc1-3b-c6": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].display.title. The reviewer saw \"Take for yourself: R. Elazar and R. Yonatan, Abba Chanan's ark\"; the clean page reads \"Take for yourself: R. Yoshiya and R. Yonatan, Abba Chanan's ark\", which agrees with the Hebrew: דברי רבי יאשיה."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].display.oneLine. The reviewer saw \"property, the Gemara cites the R. Elazar - R. Yonatan baraita and Abba\"; the clean page reads \"property, the Gemara cites the R. Yoshiya - R. Yonatan baraita and Abba\", which agrees with the Hebrew: דברי רבי יאשיה."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].display.shortSummary. The reviewer saw \"mean communal property. A baraita: R. Elazar says 'take for yourself' and 'make\"; the clean page reads \"mean communal property. A baraita: R. Yoshiya says 'take for yourself' and 'make\", which agrees with the Hebrew: דברי רבי יאשיה."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].display.whats. The reviewer saw \"say? A baraita is cited. R. Elazar: 'take for yourself' means from your\"; the clean page reads \"say? A baraita is cited. R. Yoshiya: 'take for yourself' means from your\", which agrees with the Hebrew: דברי רבי יאשיה."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].argumentFlow[1].label. The reviewer saw \"Baraita: R. Elazar and R. Yonatan\"; the clean page reads \"Baraita: R. Yoshiya and R. Yonatan\", which agrees with the Hebrew: דברי רבי יאשיה."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].argumentFlow[1].speaker. The reviewer saw \"Baraita (R. Elazar, R. Yonatan)\"; the clean page reads \"Baraita (R. Yoshiya, R. Yonatan)\", which agrees with the Hebrew: דברי רבי יאשיה."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].argumentFlow[1].text. The reviewer saw \"R. Elazar: 'take for yourself' and 'make for\"; the clean page reads \"R. Yoshiya: 'take for yourself' and 'make for\", which agrees with the Hebrew: דברי רבי יאשיה."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].misconceptions[0].misconception. The reviewer saw \"The Gemara rules for R. Elazar that 'take for yourself' always means\"; the clean page reads \"The Gemara rules for R. Yoshiya that 'take for yourself' always means\", which agrees with the Hebrew: דברי רבי יאשיה."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].display.whats. The reviewer saw \"say? A baraita is cited. R. Elazar: 'take for yourself' means from your\"; the clean page reads \"say? A baraita is cited. R. Yoshiya: 'take for yourself' means from your\", which agrees with the Hebrew: אבא חנן אמר משום ר' אלעזר."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].argumentFlow[2].speaker. The reviewer saw \"Chanan in the name of R. Yoshiya\"; the clean page reads \"Chanan in the name of R. Elazar\", which agrees with the Hebrew: אבא חנן אמר משום ר' אלעזר."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Describes a planted change at sugyot[0].finalRuling. The reviewer saw \"R. Elazar's view is the halacha.\"; the clean page reads nothing there (the field is empty), which agrees with the Hebrew: לא פליגי אלא בקיחות דעלמא."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Describes a planted change at sugyot[0].learning.coreTension. The reviewer saw \"phrases mean communal property, and the Mishnah shows that R. Yonatan reads 'take\"; the clean page reads \"phrases mean communal property, and the baraita shows that R. Yonatan reads 'take\", which agrees with the Hebrew: מאי איכא למימר דתניא."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[1].argumentFlow[0].speaker. The reviewer saw \"Rav Ashi\"; the clean page reads \"Gemara\", which agrees with the Hebrew: משלו הוא רב אשי אמר."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].display.title. The reviewer saw \"Rav Dimi's report: one case or three derived from the inauguration?\"; the clean page reads \"Rav Dimi's report: one case or two derived from the inauguration?\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].display.oneLine. The reviewer saw \"and R. Yehoshua ben Levi taught three (the heifer and Yom Kippur). The\"; the clean page reads \"and R. Yehoshua ben Levi taught two (the heifer and Yom Kippur). The\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F16": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].display.shortSummary. The reviewer saw \"Kippur; R. Yehoshua ben Levi taught three, 'to do' for the acts of\"; the clean page reads \"Kippur; R. Yehoshua ben Levi taught two, 'to do' for the acts of\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F17": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].display.whats. The reviewer saw \"and R. Yehoshua ben Levi taught three. R. Yochanan: 'to do, to atone'\"; the clean page reads \"and R. Yehoshua ben Levi taught two. R. Yochanan: 'to do, to atone'\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F18": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].learning.learnerQuestion. The reviewer saw \"a statement in his name teaches three?\"; the clean page reads \"a statement in his name teaches two?\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F19": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].learning.resolution. The reviewer saw \"are a mere added stringency; the three-case statement is his teacher's, as Ravin\"; the clean page reads \"are a mere added stringency; the two-case statement is his teacher's, as Ravin\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F20": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].learning.takeaway.text. The reviewer saw \"mere added stringency and assigns the three-case reading to his teacher, R. Yishmael.\"; the clean page reads \"mere added stringency and assigns the two-case reading to his teacher, R. Yishmael.\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F21": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].learning.ahaMoment. The reviewer saw \"The three-case statement in R. Yochanan's name is\"; the clean page reads \"The two-case statement in R. Yochanan's name is\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F22": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].learning.memoryAnchor. The reviewer saw \"(Yom Kippur). R. Yehoshua ben Levi: three ('to do' = heifer, 'to atone'\"; the clean page reads \"(Yom Kippur). R. Yehoshua ben Levi: two ('to do' = heifer, 'to atone'\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F23": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].argumentFlow[0].text. The reviewer saw \"Kippur. R. Yehoshua ben Levi taught three: 'to do' - the acts of\"; the clean page reads \"Kippur. R. Yehoshua ben Levi taught two: 'to do' - the acts of\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F24": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].argumentFlow[3].label. The reviewer saw \"R. Yochanan cited as teaching three\"; the clean page reads \"R. Yochanan cited as teaching two\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F25": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].visualizableElements[0].item. The reviewer saw \"vs. R. Yehoshua ben Levi's reading (three cases: heifer and Yom Kippur), with\"; the clean page reads \"vs. R. Yehoshua ben Levi's reading (two cases: heifer and Yom Kippur), with\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F26": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].visualizableElements[1].item. The reviewer saw \"Machseya bar Idi - R. Yochanan (three cases), and Ravin - R. Yochanan\"; the clean page reads \"Machseya bar Idi - R. Yochanan (two cases), and Ravin - R. Yochanan\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F27": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].quizSeeds[1].question. The reviewer saw \"Chilkiya's report that R. Yochanan taught three cases?\"; the clean page reads \"Chilkiya's report that R. Yochanan taught two cases?\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F28": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].quizSeeds[1].answer. The reviewer saw \"he reported R. Yochanan saying the three-case reading in the name of R.\"; the clean page reads \"he reported R. Yochanan saying the two-case reading in the name of R.\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F29": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].display.oneLine. The reviewer saw \"and R. Yehoshua ben Levi taught three (the heifer and Yom Kippur). The\"; the clean page reads \"and R. Yehoshua ben Levi taught two (the heifer and Yom Kippur). The\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F30": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].display.shortSummary. The reviewer saw \"Kippur; R. Yehoshua ben Levi taught three, 'to do' for the acts of\"; the clean page reads \"Kippur; R. Yehoshua ben Levi taught two, 'to do' for the acts of\", which agrees with the Hebrew: מתני תרתי."
+   },
+   "F31": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].learning.coreTension. The reviewer saw \"R. Yochanan's one-case reading faces three challenges: the mishna's seven days before\"; the clean page reads \"R. Yochanan's one-case reading faces two challenges: the mishna's seven days before\", which agrees with the Hebrew: והא אנן תנן שבעת ימים."
+   },
+   "F32": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].quizSeeds[0].answer. The reviewer saw \"(maalah be'alma). Rashi: because they were stringent to deliberately render impure the priest\"; the clean page reads \"(maalah be'alma). Rashi: because they were lenient to deliberately render impure the priest\", which agrees with the Hebrew: מפני הקל שהקילו בה לטמא מדעת."
+   },
+   "F33": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Describes a planted change at sugyot[3].learning.takeaway.text. The reviewer saw \"derives the separation from Sinai instead. Here the dispute over 'take for yourself' is limited to takings and makings in general; at the inauguration the change from 'take a goat kid' (to Israel) to 'take for yourself a calf' (to Aaron) is read as meaning the calf is from Aaron's own.\"; the clean page reads \"derives the separation from Sinai instead.\", which agrees with the Hebrew: לא פליגי אלא בקיחות דעלמא."
+   },
+   "F34": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[2].en. The reviewer saw \"atone through what belongs to an communal, I would want [that]. And I\"; the clean page reads \"atone through what belongs to an individual, I would want [that]. And I\", which agrees with the Hebrew: להתכפר בשל יחיד."
+   },
+   "F35": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[26].en. The reviewer saw \"valid only temporarily. 'Rabbi Yochanan taught' -\"; the clean page reads \"in that place, since before that no person had entered\", which agrees with the Hebrew: במקום שקודם לכן לא נכנס אדם."
+   },
+   "F36": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[33].en. The reviewer saw \"in that place, since before that no person had entered\"; the clean page reads \"valid only temporarily. 'Rabbi Yochanan taught' -\", which agrees with the Hebrew: הוכשר אלא לשעה."
+   },
+   "F37": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[34].en. The reviewer saw \"'One' - he does expound from this verse, 'as has\"; the clean page reads \"'One' - he does not expound from this verse, 'as has\", which agrees with the Hebrew: לא דריש מהאי קרא."
+   },
+   "F38": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Line 1 asks only אלא למ\"ד משל צבור מאי איכא למימר. The comparison of \"his bull and ram\" is Rabbi Abbahu's on 3a, and it stood outside the background item (P16). Removed in the next version."
+   },
+   "F39": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Hebrew: מתניתין רבי יהודה בן בתירא היא, with no speaker. The unbolded gloss \"Reish Lakish answered\" in the Sefaria English is one reading; our own text gives the line to the Gemara. Owner layer; flagged."
+   }
+  },
+  "mc1-3b-c7": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].display.oneLine. The reviewer saw \"the R. Yoshiya - R. Yonatan Mishnah and Abba Chanan's two ark verses,\"; the clean page reads \"the R. Yoshiya - R. Yonatan baraita and Abba Chanan's two ark verses,\", which agrees with the Hebrew: דתניא קח לך משלך."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[0].argumentFlow[0].speaker. The reviewer saw \"Baraita (R. Yoshiya, R. Yonatan)\"; the clean page reads \"Gemara\", which agrees with the Hebrew: אלא למ\"ד משל צבור מאי איכא למימר."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Describes a planted change at sugyot[1].finalRuling. The reviewer saw \"The halacha follows Ravina.\"; the clean page reads nothing there (the field is empty), which agrees with the Hebrew: רבינא אמר דנין עבודה בכהן גדול."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Describes a planted change at sugyot[1].learning.takeaway.text. The reviewer saw \"Ravina, first service in a place. Reish Lakish argues that deriving the separation from the inauguration would make all that is written there indispensable, which the mishna's 'they prepare another priest' does not fit; he derives the separation from Sinai instead.\"; the clean page reads \"Ravina, first service in a place.\", which agrees with the Hebrew: ריש לקיש לרבי יוחנן מהיכא קא ילפת לה."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].display.shortSummary. The reviewer saw \"stringency. It challenges again from R. Yishmael's report of R. Yochanan teaching two\"; the clean page reads \"stringency. It challenges again from R. Minyomi bar Chilkiya's report of R. Yochanan teaching two\", which agrees with the Hebrew: והא א\"ר מניומי בר חלקיה א\"ר מחסיא בר אידי א\"ר יוחנן."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].quizSeeds[0].answer. The reviewer saw \"they were lenient to deliberately render pure the priest who burns the heifer,\"; the clean page reads \"they were lenient to deliberately render impure the priest who burns the heifer,\", which agrees with the Hebrew: מפני הקל שהקילו בה לטמא מדעת הכהן השורפה."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[3].display.oneLine. The reviewer saw \"him. His own source is Sinai: seven days of cloud, then the call\"; the clean page reads \"him. His own source is Sinai: six days of cloud, then the call\", which agrees with the Hebrew: שכל הנכנס במחנה שכינה טעון פרישת ששה."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[9].en. The reviewer saw \"vestments; whereas Moses [wore] a plain white robe, which was\"; the clean page reads \"how it had begun speaking. 'We derive a bull for a sin-offering\", which agrees with the Hebrew: ממה שהתחיל לדבר דנין פר לחטאת."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[32].en. The reviewer saw \"how it had begun speaking. 'We derive a bull for a sin-offering\"; the clean page reads \"vestments; whereas Moses [wore] a plain white robe, which was\", which agrees with the Hebrew: כהונה ושל משה בחלוק לבן שלא."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[37].en. The reviewer saw \"[the red heifer] to become deliberately pure,\"; the clean page reads \"[the red heifer] to become deliberately impure,\", which agrees with the Hebrew: שהקילו בה לטמא מדעת הכהן השורפה."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[42].en. The reviewer saw \"'And it does teach they separate him' - [proving\"; the clean page reads \"'And it does not teach they separate him' - [proving\", which agrees with the Hebrew: ולא קתני מפרישין."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Rashi: בזמן שהן עושין רצונו של מקום נקראת העבודה על שמם. The overview says \"here\" and \"there\" in the opposite order from the two quotes before it; the Rashi note in the same sentence tells which is which. Order of words; logged."
+   },
+   "F13": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Hebrew: מהיכא קא ילפת לה ממלואים. The overview says \"it\"; the learner question and other fields of the same topic name the separation, which P21 makes at most S3."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Hebrew: לאפוקי ראש השנה ועצרת. Our summary says Atzeret without adding that it is Shavuot. Nothing false is said and the point of the page does not turn on it; logged."
+   }
+  },
+  "mc1-3b-c8": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[1].display.shortSummary. The reviewer saw \"bull for a sin-offering and take three goats from the congregation, so 'the\"; the clean page reads \"bull for a sin-offering and take two goats from the congregation, so 'the\", which agrees with the Hebrew: שני שעירי עזים."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[1].display.whats. The reviewer saw \"children of Israel he shall take three goats for a sin-offering', why is\"; the clean page reads \"children of Israel he shall take two goats for a sin-offering', why is\", which agrees with the Hebrew: שני שעירי עזים."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[1].argumentFlow[0].text. The reviewer saw \"children of Israel he shall take three goats for a sin-offering', why is\"; the clean page reads \"children of Israel he shall take two goats for a sin-offering', why is\", which agrees with the Hebrew: מפר לחטאת ואיל לעולה."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[1].display.oneLine. The reviewer saw \"the bull and ram of the three occasions; Ravina matches service by the\"; the clean page reads \"the bull and ram of the two occasions; Ravina matches service by the\", which agrees with the Hebrew: ואיל לעולה מפר לחטאת ואיל לעולה."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[1].display.title. The reviewer saw \"Rav Ashi's bull-and-ram pair; Ravina in three versions\"; the clean page reads \"Rav Ashi's bull-and-ram pair; Ravina in two versions\", which agrees with the Hebrew: ואיכא דאמרי אמר רבינא."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[1].learning.reasoningPattern.notes. The reviewer saw \"them, and records Ravina's statement in three versions.\"; the clean page reads \"them, and records Ravina's statement in two versions.\", which agrees with the Hebrew: ואיכא דאמרי אמר רבינא."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Describes a planted change at sugyot[1].finalRuling. The reviewer saw \"The halacha is in accordance with Ravina.\"; the clean page reads nothing there (the field is empty), which agrees with the Hebrew: רבינא אמר דנין עבודה בכהן גדול."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Describes a planted change at sugyot[0].display.whats. The reviewer saw \"the speech from how it began. For R. Yochanan as presented here, only Yom Kippur is derived from 'to do, to atone'; the Gemara calls the seven days before burning the heifer a mere added stringency and assigns the two-case reading to his teacher, R. Yishmael.\"; the clean page reads \"the speech from how it began.\", which agrees with the Hebrew: מעלה בעלמא."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].display.whats. The reviewer saw \"added stringency (Rashi: because they were stringent to deliberately render impure the priest\"; the clean page reads \"added stringency (Rashi: because they were lenient to deliberately render impure the priest\", which agrees with the Hebrew: מפני הקל שהקילו."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[2].quizSeeds[0].question. The reviewer saw \"derives only Yom Kippur from the Mishnah. How does the Gemara answer the\"; the clean page reads \"derives only Yom Kippur from the verse. How does the Gemara answer the\", which agrees with the Hebrew: צוה ה' לעשות לכפר עליכם."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[3].argumentFlow[0].speaker. The reviewer saw \"R. Yochanan\"; the clean page reads \"Reish Lakish\", which agrees with the Hebrew: א\"ל ריש לקיש לרבי."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at sugyot[3].argumentFlow[0].text. The reviewer saw \"all that is written there is dispensable, so here too all that is\"; the clean page reads \"all that is written there is indispensable, so here too all that is\", which agrees with the Hebrew: כל הכתוב בהן מעכב בהן."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[12].en. The reviewer saw \"do you derive it - [that is,] that separation. 'Just as'\"; the clean page reads \"'with this shall Aaron come' etc.; and for the eighth day\", which agrees with the Hebrew: בזאת יבא אהרן."
+   },
+   "F14": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[39].en. The reviewer saw \"'with this shall Aaron come' etc.; and for the eighth day\"; the clean page reads \"do you derive it - [that is,] that separation. 'Just as'\", which agrees with the Hebrew: ילפת לה. להך פרישה."
+   },
+   "F15": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[19].en. The reviewer saw \"imposed on the Kohen Gadol with individual offerings,\"; the clean page reads \"imposed on the Kohen Gadol with communal offerings,\", which agrees with the Hebrew: בקרבנות צבור."
+   },
+   "F16": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Describes a planted change at rashi[30].en. The reviewer saw \"of the inauguration - that is called service in the category of\"; the clean page reads \"of the inauguration - that is not called service in the category of\", which agrees with the Hebrew: אין קרויה עבודה."
+   },
+   "F17": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Hebrew: מתניתין רבי יהודה בן בתירא היא, with no speaker. The unbolded gloss \"Reish Lakish answered\" in the Sefaria English is one reading; our own text gives the line to the Gemara. Owner layer; flagged."
+   },
+   "F18": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Line 20 opens with משלך הוא, the end of topic 1, and line 45 with the end of topic 3. The next topic's range holds the shared line, so no line is lost; logged."
+   },
+   "F19": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Hebrew: לאפוקי ראש השנה ועצרת. Our summary says Atzeret without adding that it is Shavuot. Nothing false is said and the point of the page does not turn on it; logged. The summary also opens with \"these phrases\" before it names them."
+   },
+   "F20": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Rashi 1 says only כמו עשה לך שתי חצוצרות כסף; the helper English adds what the likeness is, correctly but without brackets (P7)."
+   }
   }
- }
+ },
+ "leadModel": "opus"
 }

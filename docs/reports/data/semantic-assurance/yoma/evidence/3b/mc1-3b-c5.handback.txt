@@ -1,0 +1,30 @@
+Review mc1-3b-c5, Yoma 3b. I read the whole packet, source first: all 54 printed lines, 16 of 16 segments with their English, 49 of 49 Rashi lines with their helper English and links, and the summary, glossary and every authored field of all four topics, including line ranges and source links. `findings.json` is written and `reviewer_selfcheck.py` reports "OK: form checks pass".
+
+**Counts:** S1: 9, S2: 2, S3: 6 (17 findings). The page as given is not clean.
+
+**S1**
+- **F1:** Topic 1 gives the first view in the baraita to R. Elazar throughout. The Hebrew has R. Yoshiya.
+- **F2:** Abba Chanan is said to speak in the name of R. Yoshiya. The Hebrew has R. Elazar.
+- **F5:** Topic 3 "whats" says "because they were stringent to deliberately render impure". Rashi says they were lenient.
+- **F6:** Topic 4 says seven days of cloud and seven days of separation at Sinai, in 11 fields. The Hebrew says six, and the "but we learned seven" objection makes no sense without it.
+- **F7:** Topic 4 step 1 names the speaker as "Gemara". It is Reish Lakish.
+- **F8:** Rashi 29 carries the English that belongs to line 43.
+- **F9:** Rashi 43 carries the English that belongs to line 29.
+- **F10:** Rashi 40 says "dispensable" where the Hebrew means indispensable.
+- **F11:** Rashi 42 drops the negative: "it does teach" for ולא קתני.
+
+**S2**
+- **F3:** The topic 1 takeaway adds a sentence on R. Yochanan and the heifer that rests on lines 35 to 45, outside the topic's range.
+- **F4:** Topic 2 `finalRuling` says "The halacha follows Rav Ashi". The page rules nothing.
+
+**S3** (F12 to F16 are marked doubtful)
+- **F12:** Rashi 7 renders the idiom literally as "Until here they do not disagree".
+- **F13:** Rashi 37 blurs who makes the priest impure.
+- **F14:** Rashi 4 follows the bracketed אי, which the print marks for deletion.
+- **F15:** The topic 1 `ahaMoment` gives Rashi's explanation without naming him.
+- **F16:** Topic 1 states the previous amud's bull and ram comparison outside the background item.
+- **F17:** The shown English of segment l41 spells one name two ways, Manyumei and Minyomi.
+
+**Not checked:** whether the related topic ids on other amudim exist and fit, and readings in other editions. Neither is in the packet.
+
+mc1-3b-c5: S1 9, S2 2, S3 6.

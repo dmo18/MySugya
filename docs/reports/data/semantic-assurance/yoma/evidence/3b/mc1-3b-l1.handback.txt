@@ -1,0 +1,8 @@
+mc1-3b-l1, ledger audit of Yoma 3b. Ledger: /tmp/rv/3b-l1/ledger.json
+Entries filled: 247 (213 semantic, 34 metadata). Claims quoted: 518. No entry imports next-amud content; dafEndState is MID_SENTENCE for all four topics; no sweep category marked found.
+Defects recorded: S1 0, S2 0, S3 3:
+(1) S3, dafLevel.glossary[1].translit: "Maaleh" is not the form of the pointed noun (maalah), which the topic text itself writes as maalah be'alma.
+(2) S3, yoma-003b-s01 display.oneLine: the High Priest's seven days of separation is true (lines 40-46 and 3a) but no line in this topic's range says it; shortSummary, whats and argumentFlow[step-01].text repeat it.
+(3) S3, yoma-003b-s02 display.oneLine: the same framing is outside this topic's range; it recurs in other fields of the topic. I rated (2) and (3) S3 because this amud's own Hebrew supplies the fact and P21 asks for the premise; a strict reading of the "rests on lines outside the range" wording is for the lead to judge.
+I added a continuity declaration on yoma-003b-s01 (3a lines 16-19) so that the background prerequisite can quote the previous amud.
+Checker result: FAIL, and the only problems reported are these three recorded defects, which await a repair or a lead ruling; no quote or range problems remain.
