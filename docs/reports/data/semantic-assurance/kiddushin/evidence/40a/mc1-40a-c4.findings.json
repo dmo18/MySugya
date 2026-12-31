@@ -1,0 +1,199 @@
+{
+ "reviewId": "mc1-40a-c4",
+ "daf": "40a",
+ "pageReading": "1-5: end of Rabbi Chanina bar Pappi's story (guarded all night; saved from forbidden relations, miracle; Rabbi Tzadok and colleagues). 6-13: Rabbi Tzadok and the matronita, the oven. 13-16: Rav Kahana, roof, Elijah, dinars. 16-25: Rava to Rav Nachman, Mishnah of fruits; verses; why not the mother bird; taught and left out rejected. 25-30: Rav Idi on good tzaddik and evil wicked. 30-33: merit has fruits, sin not; sin that makes fruits. 34-41: good and evil thought. 41-45: Rav Acha bar Yaakov (idolatry), Ulla via Rav Huna. 45-51: sin in secret (Rabbi Abbahu in name of Rabbi Chanina), Rabbi Ilai, objection from baraita, can or cannot bend. 51-52: ein makifin, Mar Zutra, Mar son of Ravna. 52-53: a baraita begins 'Always' and is cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en",
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English contradicts its Hebrew",
+   "quote": "act for him like a storekeeper\" - who gives a person credit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "ימצא חיים. לעולם הבא"
+   },
+   "problem": "The helper English of Rashi 9 and Rashi 44 is swapped: line 9 explains 'will find life ... tzedakah and honor' and reads about the storekeeper; line 44 explains the storekeeper and reads 'Will find life'.",
+   "fix": "Exchange the two English lines."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word",
+   "quote": "it becomes to him as if forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37,
+     37
+    ],
+    "quote": "נעשית לו כהיתר"
+   },
+   "problem": "Rashi quotes 'it becomes to him as if permitted'; the English says forbidden.",
+   "fix": "it becomes to him as if permitted"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "so that he will see himself in his honor",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "שלא יראה עצמו בכבודו"
+   },
+   "problem": "Black clothing is so that he will NOT see himself in his honor.",
+   "fix": "so that he will not see himself in his honor"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversing word",
+   "quote": "perhaps a matter of permitted relations came to your hand",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "שמא דבר ערוה בא לידך"
+   },
+   "problem": "The matter is forbidden relations (dvar ervah), not permitted ones.",
+   "fix": "a matter of forbidden relations"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; contradicts the previous amud's context lines",
+   "quote": "where even three people entering by day would be harmed",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "הוו עיילין בתרין אפילו ביממא הוו מיתזקי"
+   },
+   "problem": "The previous amud says that even two who entered by day were harmed, not three.",
+   "fix": "where even two people entering by day would be harmed"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page; narrative topic",
+   "quote": "The halacha is in accordance with Rabbi Tzadok.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "כגון רבי צדוק וחביריו"
+   },
+   "problem": "The topic is narrative; no line states a halacha 'in accordance with Rabbi Tzadok'.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's lines",
+   "quote": "The Gemara separates one who sins in secret though he can bend his inclination from one who cannot bend it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "הא דמצי כייף ליצריה"
+   },
+   "problem": "This topic (lines 16 to 30) is about the mitzvot whose fruits are eaten; the sentence belongs to the last topic (lines 50 to 51).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states how this answers the question",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13,
+     15
+    ],
+    "quote": "אינו דומה לאלו דהנך כולהו הבריות נהנין"
+   },
+   "problem": "The Gemara does not mention the mother bird after Rav Idi's reading; that people benefit from the listed mitzvot and not from sending away the bird is Rashi's explanation (the topic's own learningBlocker says so).",
+   "fix": "Rashi explains how this answers the question"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Chanina says in the name of Rabbi Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "אמר רבי אבהו משום רבי חנינא"
+   },
+   "problem": "The page says Rabbi Abbahu says it in the name of Rabbi Chanina; the write-up reverses the two.",
+   "fix": "Rabbi Abbahu says in the name of Rabbi Chanina / Rabbi Abbahu, in the name of Rabbi Chanina"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Verse citations were checked from memory of the text, not against a source.",
+  "Hebrew letters were not compared with a printed Vilna."
+ ]
+}

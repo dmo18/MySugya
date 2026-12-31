@@ -1,0 +1,218 @@
+{
+ "reviewId": "mc1-40a-c3",
+ "daf": "40a",
+ "pageReading": "Lines 1-5: end of the story of 39b, 'bearers of Caesar' guarded him; one saved from forbidden relations has a miracle done; 'mighty in strength' is said of such as Rabbi Tzadok. 6-13 Rabbi Tzadok, the noblewoman, the oven. 13-16 Rav Kahana, the roof, Elijah, poverty, a vessel of dinars. 16-19 Rava asks Rav Nachman from the Mishnah's list; 19-23 a verse for each, Rabbi Abbahu's link of 'pursue'; 23-25 why not the mother bird; 'taught and left out' is challenged; 25-30 Rav Idi through Rava: good to Heaven and to people, evil to Heaven and to people. 30-33 merit has fruits, sin has not unless it makes fruits. 34-37 a good thought is joined, Rav Asi: prevented is credited. 37-41 an evil thought is not joined unless it makes fruit. 41-43 'in their heart': Rav Acha bar Yaakov, idol worship. 43-45 Ulla by Rav Huna: repeated sin, as if permitted. 45-49 Rabbi Abbahu for Rabbi Chanina, and Rabbi Ilai: secret rather than public. 49-51 baraita on his Maker's honor, Rabbah rainbow, Rav Yosef secret sin; able or not able to bend the inclination. 51-52 no credit for chillul Hashem: Mar Zutra, Mar son of Ravna. 52-53 a new teaching, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "One who is good to Heaven and to people is a good tzaddik; one who is good to Heaven and evil to people is a tzaddik who is not good.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "טוב לשמים ולבריות זהו צדיק טוב"
+   },
+   "problem": "This is Rav Idi's teaching from the next topic (lines 25 to 27); nothing in the stories of lines 1 to 16 says it.",
+   "fix": "Delete the second sentence"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that long days are in the World to Come and the good is in one's lifetime",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ימיך. לעולם הבא: ייטב לך. בחייך"
+   },
+   "problem": "The Gemara only quotes the verse; the split between the World to Come and one's lifetime is Rashi's.",
+   "fix": "Rashi explains that long days are in the World to Come and the good is in one's lifetime"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Abbahu.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "וא\"ר אבהו אתיא רדיפה רדיפה"
+   },
+   "problem": "Rabbi Abbahu links two verses; there is no dispute and no ruling of halacha on these lines.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[10].speaker",
+    "sugyot[2].argumentFlow[10].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna adds that one who planned a mitzvah and was prevented is credited as if he did it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר רב אסי אפילו חשב אדם לעשות מצוה ונאנס"
+   },
+   "problem": "Rav Asi and Rav Huna are exchanged through the topic. Rav Asi said the statement about a planned mitzvah (line 36); Rav Huna said that a repeated sin becomes as if permitted (lines 43 to 44: כדרב הונא דאמר רב הונא). The source note and Rashi 36 also name Rav Huna for the latter.",
+   "fix": "Exchange the two names back in every listed field"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Acha bar Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "מחשבה רעה אין הקדוש ברוך הוא מצרפה למעשה"
+   },
+   "problem": "This teaching is unattributed on the page; Rav Acha bar Yaakov speaks only on lines 41 to 43, about idol worship.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "The Gemara accepts this reading.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "הותרה לו סלקא דעתך אלא נעשית לו כהיתר"
+   },
+   "problem": "The Gemara rejects the reading that the sin is really permitted.",
+   "fix": "The Gemara rejects this reading. It becomes to him as if permitted."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The word \"fruits\" is used in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     33
+    ],
+    "quote": "עבירה שעושה פירות יש לה פירות"
+   },
+   "problem": "The sentence says three ways and gives two: a merit that has fruits, and a sin that makes fruits.",
+   "fix": "The word \"fruits\" is used in two ways",
+   "doubt": true
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en",
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "even if he does not do it: his turning back is not for the sake",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "שם כלי: דינרי. זהובים: יאריכון"
+   },
+   "problem": "The English of Rashi 7 and Rashi 35 is exchanged: 7 explains the vessel, the dinars and \"may be long\"; 35 says that even if he does not do it his turning back is not for the sake of Heaven.",
+   "fix": "Exchange the two English lines"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "one who commits permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מגלה עריות מבזה מועדים"
+   },
+   "problem": "מגלה עריות is one who commits forbidden relations.",
+   "fix": "one who commits forbidden relations"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "they do punish him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "אין נפרעין ממנו יותר מכדי רשעו"
+   },
+   "problem": "The negative is dropped: they do NOT punish him more than the measure of his wickedness.",
+   "fix": "they do not punish him"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 733,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Who answers \"he taught some and left some out\" (line 24): the Hebrew names no one; the shown English says Rav Nachman."
+ ]
+}
