@@ -1,0 +1,217 @@
+{
+ "reviewId": "mc1-71b-c6",
+ "daf": "71b",
+ "pageReading": "L1-3: answer to 71a's contradiction (marry vs remove); Rav Yosef: Babylonian speech suffices for marriage; today deceivers. L3-13: Ze'eiri avoids R. Yochanan's daughter; R. Yochanan argues from the ten lineages that unfit also stayed; R. Elazar: Ezra made Babylonia like fine flour. L13-31: Ulla and Rav Yehuda on the unmarried son; do we know our origins (Zion, ivory beds; R. Yosei b. R. Chanina, R. Abbahu); follow silence. L31-37: Rav, silence of Babylonia; Bar Shapi Chala; Rav Yehuda in Rav's name on two people, R. Yehoshua b. Levi on two families. L37-51: healthy/dead/sick/dying; borders of Babylonia (width, Tigris up and down, Euphrates: Rav, Shmuel, R. Yochanan); Abaye or Rav Yosef curses Rav's; two answers about Shmuel; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "twelve lineages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "עשרה יוחסין"
+   },
+   "problem": "The Mishnah cited names ten lineages, not twelve.",
+   "fix": "ten lineages"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses the ruling",
+   "quote": "Rav Yosef rejects Babylonian speech as enough for marriage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "כל שסיחתו בבבל משיאין"
+   },
+   "problem": "Rav Yosef says that one whose speech is Babylonian is given a wife; he accepts it.",
+   "fix": "Rav Yosef accepts Babylonian speech as enough for marriage"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "Rav treats silence as the sign of lineage in Babylonia",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "אמר רב שתיקותיה"
+   },
+   "problem": "Topic 2 ends at line 13; Rav on silence and on people who provoke each other belongs to lines 31 to 35.",
+   "fix": "End the takeaway after Rabbi Elazar's statement about Ezra."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it is Heaven",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "מן השמים לידבק"
+   },
+   "problem": "It is Rashi, not the Gemara, who says that Heaven keeps them apart and put the quarrel between them.",
+   "fix": "Rashi explains that it is Heaven"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "Rabbi Yehoshua's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ראית שתי משפחות המתגרות"
+   },
+   "problem": "Nothing on the page rules in favor of Rabbi Yehoshua ben Levi.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[8].speaker",
+    "sugyot[4].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav, Shmuel and Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "עד מעברת דגיזמא"
+   },
+   "problem": "The third border on the Euphrates (the crossing of Gizma) is Rabbi Yochanan's, not Rav Yosef's.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[9].speaker",
+    "sugyot[4].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye, or some say Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48
+    ],
+    "quote": "לייט אביי ואיתימא רב יוסף"
+   },
+   "problem": "The one who cursed is Abaye, or some say Rav Yosef, not Rabbi Yochanan.",
+   "fix": "Abaye, or some say Rav Yosef"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "you do want",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "אינך חפץ"
+   },
+   "problem": "Rashi says 'you do not want'.",
+   "fix": "you do not want"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 says the opposite",
+   "quote": "And they do allow",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ואין מניחין"
+   },
+   "problem": "The Hebrew is 'and they do not allow'.",
+   "fix": "And they do not allow"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en",
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "and the good lineage of Babylonia is up to the lower one, and it is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "פומבדיתא קרוי גולה"
+   },
+   "problem": "The English of lines 56 and 62 is interchanged: line 56 is about Pumbedita being called the exile, line 62 about the lineage reaching the lower town.",
+   "fix": "Swap the two translations."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 250,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Geography beyond what Rashi states",
+  "Verse wording checked from memory only"
+ ]
+}
