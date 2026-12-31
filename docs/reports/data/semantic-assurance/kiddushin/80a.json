@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "80a",
- "candidateFingerprint": "bca9061b58f23204ff0c8f63d91ebcc83e5907fc0f443967c97f5fa9c2cb4b63",
+ "candidateFingerprint": "a2bbcda45fa639c4bce4ab66c6797d23dc7caed53c3d5a794628cbd0751bf7c3",
  "layerFingerprints": {
   "writeup": "17228b5351f10bc4dea130bebfa0ebd88f994a479345a0a355933a67311e43f6",
   "rashiEn": "1391440aa7a98c7122667862759529bd8a73acb0a1bbc38b1104d6081d01c8f0",
   "rashiLink": "284c5c9b100d72774a82649e14eafe4bbee70a80e9f97499f9c778a69931b521",
-  "segmentEn": "bcbcf01dcf4ee960f95baaf55550c2034ca3c635081a6f792f3f8fbb59a3d819",
+  "segmentEn": "249ac63ba9f7a0a28f5e6d58462fc2c68cdfb70bed17afc1c2be1db91e30adc6",
   "layout": "79583fda548e04d6d61b5d9f9951516303e8b661ff893ee785b05321e87fca47",
   "rashiHe": "e4fce87f1d27c568e19e261cd3b34e3bbec47ba4818d11fca7320e589077d76b"
  },
@@ -193,16 +193,83 @@
     "handback": "850f52a888c246aa8328c2bdff17c8d9ebb6a9e0dbf886487fc9b6765113850f"
    },
    "ledgerEntries": 256,
-   "ledgerClaims": 401,
+   "ledgerClaims": 401
+  },
+  {
+   "reviewId": "mc1-80a-c5",
+   "contextId": "a4af91704b4a88299",
+   "role": "confirmation",
+   "candidateFingerprint": "a2bbcda45fa639c4bce4ab66c6797d23dc7caed53c3d5a794628cbd0751bf7c3",
+   "reviewerModel": "opus",
+   "agentId": "a4af91704b4a88299",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "ddaf5fc100da4c9492661138286dd9b63da83b7bf882df5f997c6df39a7d2e97",
+    "handback": "bd6822735c3cd8c3d4ae7e641c3e3e7ab2fcd0683a67dccfc8ccf73571eeb9b3",
+    "key": "221616803913f93aef62e5600755ad20000ee7e4545625e356f3de38b477215a"
+   }
+  },
+  {
+   "reviewId": "mc1-80a-c6",
+   "contextId": "a23bc1687f5a0b8d1",
+   "role": "confirmation",
+   "candidateFingerprint": "a2bbcda45fa639c4bce4ab66c6797d23dc7caed53c3d5a794628cbd0751bf7c3",
+   "reviewerModel": "sonnet",
+   "agentId": "a23bc1687f5a0b8d1",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "bc79214fc050431c986d541bfb938afac852b0b4b460c6ea4f40654973e85328",
+    "handback": "7987d367de0e9c0ab2bacad64ad6b32c2da7ef15fd364a69de7cbcbda287c9d9",
+    "key": "597a78530446fd324e31ca7c6c19a2f1666139de2ca85b4216b3ebe22acac69c"
+   }
+  },
+  {
+   "reviewId": "mc1-80a-l3",
+   "contextId": "a552201f349e982ac",
+   "role": "ledger",
+   "candidateFingerprint": "a2bbcda45fa639c4bce4ab66c6797d23dc7caed53c3d5a794628cbd0751bf7c3",
+   "reviewerModel": "opus",
+   "agentId": "a552201f349e982ac",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "0a8f5a57b3eac7e92aa6fbe05d9d94dc3942bd27904a45f8748fce13cc4143dd",
+    "handback": "666a961cd8c7733e3a4a599c4fcdef0adc7afcdb880d7e015dc4ca53f18c1af5"
+   },
+   "ledgerEntries": 256,
+   "ledgerClaims": 369,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "2b849d1652fe7f66ae8008f231548e6ceabe569e1f8e7e6112d2fed76b1c7cbb",
- "independentRulingsSha256": "d93e743b085498ac8379ec8602fa802fa0da37cccb3b5a0412abc0ee11b83b8e",
+ "adjudicationSha256": "8c05e70dcfd4be7173fd9917398b59e213f33794a521528f6dbe29a806449ddb",
+ "independentRulingsSha256": "dbbcb8901f05049bf749862ee2dac58efb61d6d9272966e05ecf2efdf8c6bca2",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 4
  },
  "ownerFlaggedFindings": [
   "mc1-80a-d2 F11"
@@ -219,10 +286,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet. Both discovery reviews ran on opus, because sonnet was not available that day.",
-  "l29 keeps the word baraita although the print has a Mishnah formula: four blind outside checkers found the passage in no Mishnah (precedent P19)."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "l29 keeps the word baraita although the print has a Mishnah formula: four blind outside checkers found the passage in no Mishnah (precedent P19).",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

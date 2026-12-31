@@ -1,0 +1,274 @@
+{
+ "reviewId": "mc1-46b-c4",
+ "daf": "46b",
+ "pageReading": "L1-3: continuing the objection from 46a, if the seller has nothing to repay with, let the buyer take the ox; answered that the case is where he can repay. L4-5: Rav: mistaken sale, follow the majority who buy to plow. L5-7: Shmuel: the seller can say it was sold for slaughter; no following the majority. L7-9: the Gemara: majority is followed in prohibitions, not money; burden on the claimant. L10-14: baraita, ox gored a cow with a fetus at her side: Sumakhos half for the cow and quarter for the calf; Sages: burden on claimant. L14-17: R. Shmuel bar Nachmani derives it from 'mi baal devarim'. L17-19: Rav Ashi: it is reason. L19-23: the verse serves Rav Nachman in Rabba bar Avuh's name: the claimant is heard first. L23-25: Nehardeans: sometimes the defendant first, when his property loses value. L25-27: on the Mishnah's cow that gored an ox, why half and a quarter. L27-28: Abaye: a quarter and an eighth. L28-34: placed with two owners, claim order, and a 'some say'. L34-36: Rava objects; one owner; if the cow is here half is paid from her. L37: catchword, the explanation continues on 47a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 false / added rule",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "בממונא לא אזלינן בתר רובא אלא המוציא מחבירו עליו הראיה"
+   },
+   "problem": "Nothing on the page states a rule that a doubt is always treated stringently; in money matters the burden is on the claimant, so the doubt leaves the money where it is.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number (rated low)",
+   "quote": "It then gives the three sides",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רב אמר הרי זה מקח טעות"
+   },
+   "problem": "There are two sides here, Rav and Shmuel, and the field itself names only two.",
+   "fix": "It then gives the two sides",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "כי אזלינן בתר רובא באיסורא"
+   },
+   "problem": "The distinction between prohibition and money is the Gemara explaining Shmuel, not Rav, who follows the majority in this money case. The topic's own takeaway puts it on Shmuel's side.",
+   "fix": "Gemara (explaining Shmuel)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "Rav Nachman bar Nachmani",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "שמואל בר נחמני מניין להמוציא מחבירו"
+   },
+   "problem": "The sage who derives the burden of proof from the verse is Rabbi Shmuel bar Nachmani.",
+   "fix": "Rabbi Shmuel bar Nachmani"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "דאמר רב נחמן אמר רבה בר אבוה"
+   },
+   "problem": "The teaching that the court attends to the claimant first is Rav Nachman's in the name of Rabbah bar Avuh, not Rabbi Shmuel's.",
+   "fix": "Rav Nachman, in the name of Rabbah bar Avuh"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of argument",
+   "quote": "Rava accepts Abaye's reading and offers his own.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אמר רבא אטו אחד מארבעה בנזק"
+   },
+   "problem": "Rava rejects Abaye's reading; he does not accept it.",
+   "fix": "Rava rejects Abaye's reading and offers his own."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rava: the baraita says half and a quarter.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "וכן פרה שנגחה את השור"
+   },
+   "problem": "The words 'half and a quarter' that Rava defends are the Mishnah's (the cow that gored an ox), not the baraita's.",
+   "fix": "Rava: the Mishnah says half and a quarter."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "איתה לפרה משתלם חצי נזק מפרה"
+   },
+   "problem": "The page states no halachic ruling; Rava rejects Abaye and his own explanation is cut off at the foot of the amud. The field also presents both as one 'conclusion'.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "in eight of the damage, as the reason is explained.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "לטענת שמעון לדון"
+   },
+   "problem": "The English is that of another line (rashi 25); the Hebrew says 'to Shimon's claim, to judge the matter of the seizure'.",
+   "fix": "to Shimon's claim, to judge the matter of the seizure"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "to Shimon's claim, to judge the matter of the seizure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "משמנה בנזק כדמפרש טעמא"
+   },
+   "problem": "The English is that of rashi 6; the Hebrew says 'in eight of the damage, as the reason is explained. And if'.",
+   "fix": "in eight of the damage, as the reason is explained. \"And if"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "for example, he sold him a cow except for its fetus.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לשלומי מאי עבידתיה"
+   },
+   "problem": "The English is that of rashi 27; the Hebrew says 'to pay, what is it doing here? Abaye said: Half'.",
+   "fix": "to pay, what is it doing here? \"Abaye said: Half"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "to pay, what is it doing here?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "כגון שמכר לו פרה"
+   },
+   "problem": "The English is that of rashi 17; the Hebrew says 'for example, he sold him a cow except for its fetus'.",
+   "fix": "for example, he sold him a cow except for its fetus."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed term",
+   "quote": "exempt for if it alone had gored",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "חייב אם הוא לבדו נגח"
+   },
+   "problem": "חייב means liable, the opposite of exempt.",
+   "fix": "liable for if it alone had gored, which is one"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 431,
+  "rashiLinesChecked": 34,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page"
+ ]
+}

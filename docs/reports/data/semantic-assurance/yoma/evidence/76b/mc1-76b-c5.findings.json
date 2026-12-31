@@ -1,0 +1,321 @@
+{
+ "reviewId": "mc1-76b-c5",
+ "daf": "76b",
+ "pageReading": "Line 1: the word 'liable' ends the baraita begun on the previous amud. Lines 1-2: rather, shekhar is learned from shekhar of the nazir: wine. Lines 2-4: is tirosh wine? A baraita: one who vows off tirosh is forbidden sweet things and permitted wine. Lines 4-7: two verses (maidens, vats) suggest it is wine; each is answered 'what comes from tirosh'. Lines 7-10: a third verse (Hosea) leads to 'rather, all agree tirosh is wine, and vows follow the way people speak'. Lines 10-13: why the two names yayin and tirosh. Lines 13-14: Rav Kahana, tirash/tirosh, head or poor. Lines 15-17: Rava, desolate/gladdens, and his saying on wine and scents. Lines 17-20: source that bathing and anointing are affliction: Daniel 10:3. Lines 20-22: Rav Yehuda son of Rav Shmuel bar Shilat on pleasant bread. Lines 22-27: Daniel 10:12 shows it is affliction. Lines 27-31: bathing, Rav Zutra son of Rabbi Toviya from Psalms 109:18; perhaps drinking? no, like oil, from outside. Lines 31-34: Gemara objects, the tanna of a mishnah uses it the opposite way. Lines 34-36: Rav Ashi learns bathing from the Daniel verse itself. Lines 36-40: what is 'and I have come because of your words'? Verses from Ezekiel, cut off at the foot of the amud; line 41 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and there grapes are placed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ושם אין הענבים נתונים"
+   },
+   "problem": "Rashi says grapes are NOT placed in that pit, only the wine. The English drops the negative, so the comment also breaks against the next line ('only the wine').",
+   "fix": "before the winepress, and grapes are not placed there,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "'And I have come because of your words' - the end of that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16
+    ],
+    "quote": "לשון בני אדם ואין דרכן לקרות"
+   },
+   "problem": "This English belongs to Rashi 39. The Hebrew here is about following the language of people, and that it is not their way to call wine tirosh.",
+   "fix": "the language of people' - and it is not their way to call"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the language of people' - and it is not their way to call",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ואני באתי בדבריך סיפיה דההוא"
+   },
+   "problem": "This English belongs to Rashi 16. The Hebrew here cites 'and I have come because of your words' and says it is the end of the verse quoted above.",
+   "fix": "'And I have come because of your words' - the end of that"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "therefore it is forbidden with wine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לכך מותר ביין"
+   },
+   "problem": "Rashi says that wine is permitted to the one who vowed; the English says forbidden.",
+   "fix": "wine 'tirosh,' therefore he is permitted wine."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah permits wine to one who vows off tirosh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "והתניא הנודר מן התירוש"
+   },
+   "problem": "The source is introduced with והתניא, a baraita, not a Mishnah. Other fields of the same topic correctly say baraita.",
+   "fix": "The baraita permits wine to one who vows off tirosh"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Why the three names?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "ואמאי קרי ליה תירוש"
+   },
+   "problem": "The Gemara asks about two names, yayin and tirosh, not three.",
+   "fix": "Why the two names?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor",
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "he first three are answered",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אלא דכולי עלמא תירוש חמרא הוא"
+   },
+   "problem": "Only the first two verses are answered with 'what comes from tirosh'. The third verse brings the conclusion that tirosh is wine. The sentence also contradicts itself, since it goes on to name the third separately.",
+   "fix": "the first two are answered"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One word in three forms",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כתיב תירש וקרינן תירוש"
+   },
+   "problem": "There are two forms: the written tirash and the read tirosh.",
+   "fix": "One word in two forms"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "What three outcomes does Rav Kahana find",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "זכה נעשה ראש לא זכה נעשה רש"
+   },
+   "problem": "Rav Kahana names two outcomes, head or poor; the answer itself gives two.",
+   "fix": "What two outcomes does Rav Kahana find"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "A baraita forbids wine to one who vows off tirosh",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אסור בכל מיני מתיקה ומותר ביין"
+   },
+   "problem": "The baraita permits wine and forbids sweet things. The question reverses it and contradicts its own answer.",
+   "fix": "A baraita permits wine to one who vows off tirosh"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi son of Rav Shmuel bar Shilat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "אמר רב יהודה בריה דרב שמואל בר שילת"
+   },
+   "problem": "The explanation of 'pleasant bread' is by Rav Yehuda son of Rav Shmuel bar Shilat, not Rav Ashi.",
+   "fix": "Rav Yehuda son of Rav Shmuel bar Shilat"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].argumentFlow[6].speaker",
+    "sugyot[1].argumentFlow[6].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אלא אמר רב אשי רחיצה מגופיה דקרא"
+   },
+   "problem": "The derivation of bathing from the Daniel verse itself is Rav Ashi's, not Rav Yehuda's. The page summary, the glossary and the topic's bottom line name Rav Ashi, so the screen also contradicts itself.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda son of Rav Shmuel bar Shilat",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "והא תנא איפכא קא נסיב לה דתנן"
+   },
+   "problem": "The objection from the tanna is the unnamed Gemara's, quoting a Mishnah. Rav Yehuda son of Rav Shmuel bar Shilat only explained 'pleasant bread' (line 21).",
+   "fix": "Gemara, citing a mishnah"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This became the accepted practice in later generations.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "והא תנא איפכא קא נסיב לה"
+   },
+   "problem": "Nothing on the page speaks of later practice; the lines only contrast two uses of a verse.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "רחיצה מגופיה דקרא שמיע ליה"
+   },
+   "problem": "The page states no halachic ruling here. The topic is a search for a verse source and ends in a cut-off quotation, so the bottom line must be empty; the text is the takeaway copied under an invented halachic heading.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 193,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse citations and wording were checked from knowledge of the verses, not looked up",
+  "Statements in the shown English about other works (Rashi on Lamentations 2:5)"
+ ]
+}

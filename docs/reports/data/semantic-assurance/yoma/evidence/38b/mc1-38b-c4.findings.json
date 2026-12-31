@@ -1,0 +1,289 @@
+{
+ "reviewId": "mc1-38b-c4",
+ "daf": "38b",
+ "pageReading": "Lines 1-3: end of Ben Azzai's statement; no one touches another's portion, no kingdom another. 3-6: baraita on Hugras ben Levi's singing. 6-14: baraita on Ben Kamtzar's four quills; he had no answer; the verse split between the first ones and him. 14-21: R. Elazar on rot of names, Ravina's objection from Doeg ben Yosef, lament, see what befell him. 21-23: R. Elazar on righteous and wicked. 23-29: Ravina asks sources from Torah (Abraham, Sodom). 29-32: R. Elazar on Obadiah and Esau. 32-41: R. Elazar on blessing and curse, one righteous person, forgetting learning; R. Abbahu. 41-49: R. Chiyya bar Abba citing R. Yochanan; his own proof; Rav Nachman bar Yitzchak; school of R. Sheila. 49-50: Reish Lakish on impure and pure; school of R. Yishmael begins a parable; 51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].label",
+    "sugyot[3].argumentFlow[2].label",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "Reish Lakish said: from the blessing of the righteous you learn a curse for the wicked",
+   "problem": "Lines 32 to 40 (blessing and curse, world created for one righteous person, forgetting learning) are said by R. Elazar, not Reish Lakish. The page summary itself says R. Elazar.",
+   "fix": "Name R. Elazar in all these places.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ר' אלעזר מברכתן של צדיקים"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[11].label",
+    "sugyot[3].argumentFlow[11].text",
+    "sugyot[3].misconceptions[2].misconception",
+    "sugyot[3].quizSeeds[4].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker; P8",
+   "quote": "R. Elazar said: what is meant by",
+   "problem": "The saying on Proverbs 3:34 (opening for the impure, help for the pure) is Reish Lakish's, not R. Elazar's.",
+   "fix": "Name Reish Lakish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "אמר ריש לקיש מאי דכתיב"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "R. Yochanan teaches that the world endures even for one righteous person",
+   "problem": "Topic 1 covers lines 1 to 3, but its overview adds teachings from lines 41 to 50 as if they were part of it.",
+   "fix": "Delete the sentence about R. Yochanan and Reish Lakish from this topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "צדיק אחד העולם מתקיים"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "split between three groups",
+   "problem": "The verse is divided between two groups only: the first ones, and Ben Kamtzar with his fellows.",
+   "fix": "split between two groups",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "על הראשונים נאמר זכר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page: wrong count of sources",
+   "quote": "run the three baraitot together",
+   "problem": "This topic has two baraitot: one on Hugras ben Levi (lines 3 to 6) and one on Ben Kamtzar (lines 6 to 14).",
+   "fix": "run the two baraitot together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ת\"ר בן קמצר לא רצה ללמד"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states R. Elazar's second saying by the number of the noun",
+   "problem": "The point about the plural noun is Rashi's. The Gemara only quotes the verse.",
+   "fix": "Rashi explains R. Elazar's second saying by the number of the noun",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "ולא כתיב שם רשע"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with R. Elazar.",
+   "problem": "The passage is aggadic and states no halachic ruling.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ר' אלעזר צדיק מעצמו"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's range",
+   "quote": "The baraita sets Ben Kamtzar apart from all the others",
+   "problem": "Ben Kamtzar belongs to lines 6 to 14, not to this topic (lines 32 to 50).",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "בן קמצר לא מצא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].glossary[1].en"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states 'feet' as 'for the sake of'",
+   "problem": "The three senses of 'feet' are Rashi's explanations, not stated by the Gemara.",
+   "fix": "Rashi explains 'feet' as",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "משהנהיג בחסד שני רגלים"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "like 'and the Lord has blessed you on my account'",
+   "problem": "This line reads 'From the blessing of the righteous, etc. - in the place'. Its English was swapped with that of line 35.",
+   "fix": "'From the blessing of the righteous,' etc. - in the place",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "מברכתן של צדיקים כו'"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its line",
+   "quote": "'From the blessing of the righteous,' etc. - in the place",
+   "problem": "This line reads 'like and the Lord has blessed you on my account (Genesis'. Its English was swapped with that of line 27.",
+   "fix": "like 'and the Lord has blessed you on my account' (Genesis",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "כמו ויברך ה' אותך לרגלי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Once a person comes to become pure",
+   "problem": "The Hebrew says to become impure.",
+   "fix": "Once a person comes to become impure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "כיון שבא אדם לטמא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "and do help him",
+   "problem": "The Hebrew says they do not help him.",
+   "fix": "and do not help him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "ולא יעזרוהו"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 310,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Verse references were checked from memory, not against a Bible text."
+ ]
+}

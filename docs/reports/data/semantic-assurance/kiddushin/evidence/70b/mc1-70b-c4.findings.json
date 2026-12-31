@@ -1,0 +1,326 @@
+{
+ "reviewId": "mc1-70b-c4",
+ "daf": "70b",
+ "pageReading": "L1-3: Rav Yehuda quoting Shmuel (continued) forbids greeting a woman, even through her husband; Yalta asks Nachman to release him (3-4). L4-11: the summons, shown, and Nachman asks him to state his case. L11-18: ban for vexing an agent; proclaimed slave because he calls others slaves; Nachman says suspicion only. L18-33: litigant claims Hasmonean descent; Yehuda quotes Shmuel; Rav Huna-Rav rule objection; Rav Mattana corroborates; girl on roof; proclamation; stoning averted; dam in Malka. L33-41: proclamations, Pashchur's slaves, Abaye, R. Elazar disagrees. L41-47: two statements on the Divine Presence. L47-54: Israel and converts, R. Chelbo, R. Chama bar Chanina begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "(Genesis 26) [26:15]. \"Rav Yehuda proclaims",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "אהיה אני שליח לדבר"
+   },
+   "problem": "The English belongs to Rashi entry 49, not to this line.",
+   "fix": "I will be the messenger for the matter. \"One does not send greetings to a woman at all.\" - For he accustoms"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "I will be the messenger for the matter.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "מכריז רב יהודה"
+   },
+   "problem": "The English belongs to Rashi entry 3; this line reads (Genesis 26): Rav Yehuda proclaims.",
+   "fix": "(Genesis 26) [26:15]. \"Rav Yehuda proclaims"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "he is exempt to lashes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "וחייב מלקות"
+   },
+   "problem": "The Hebrew says he is liable to lashes, not exempt.",
+   "fix": "and he is liable to lashes."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[63].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "And we do read \"great\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     63
+    ],
+    "quote": "בכהונה ול\"ג גדולה"
+   },
+   "problem": "ול\"ג means we do not read the word.",
+   "fix": "And we do not read \"great\"."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[1].text",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Yehuda, quoting Rav Mattana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "הכי אמר שמואל"
+   },
+   "problem": "Rav Yehuda answers the litigant by quoting Shmuel, not Rav Mattana.",
+   "fix": "Rav Yehuda, quoting Shmuel"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].argumentFlow[3].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].argumentFlow[5].speaker",
+    "sugyot[1].argumentFlow[5].text",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "there is Shmuel, who stands with him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "הא איכא רב מתנה דקאי"
+   },
+   "problem": "The corroborator, away thirteen years, is Rav Mattana, and he reports Shmuel's statement. The write-up swaps the two names.",
+   "fix": "Rav Mattana stands with him, arrives after thirteen years, and reports what Shmuel said."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker",
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "I will reveal about you what Rav Mattana said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "הא דאמר שמואל תרתי"
+   },
+   "problem": "The statement about the two family lines is Shmuel's.",
+   "fix": "Rav Yehuda, quoting Shmuel; what Shmuel said"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Yehuda relies on Rav Mattana's statement",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "הכי אמר שמואל"
+   },
+   "problem": "These fields present Shmuel's statement as Rav Mattana's and Rav Mattana's corroboration as Shmuel's, contradicting the page summary.",
+   "fix": "Exchange the names: the statement is Shmuel's, reported by Rav Yehuda and then by Rav Mattana."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "born of certain permitted unions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "בר פפא ממזירא"
+   },
+   "problem": "A mamzer is born of forbidden unions, as the glossary also says.",
+   "fix": "born of certain forbidden unions"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three views disagree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ופליגא דרבי אלעזר"
+   },
+   "problem": "Only two views disagree: Shmuel's and Rabbi Elazar's. Abaye's remark is not a third view on brazenness.",
+   "fix": "The Gemara says that Shmuel's statement disagrees with Rabbi Elazar"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "read in three opposite ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "ופליגא דרבי אלעזר"
+   },
+   "problem": "Brazenness is read in two ways here, not three; each field itself names only two.",
+   "fix": "two opposite ways / seen two ways"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Bei Kubei is a village near Pumbedita.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "כפר הסמוך אל"
+   },
+   "problem": "This identification is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that Bei Kubei is a village near Pumbedita."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's lines",
+   "quote": "Rav Nachman distinguishes between suspecting that a man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "כשהקב\"ה משרה שכינתו"
+   },
+   "problem": "A sentence about Rav Nachman and slaves from the first topic appears in a topic about the Divine Presence.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Avin bar Rav Adda, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אמר ר' חמא ברבי חנינא"
+   },
+   "problem": "The families derivation from Jeremiah is Rabbi Chama son of Rabbi Chanina's.",
+   "fix": "Rabbi Chama son of Rabbi Chanina"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 unsupported ruling",
+   "quote": "Rabbi Chama's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "אמר רבי חמא בר"
+   },
+   "problem": "The page states no ruling; Rabbi Chama bar Chanina's statement is only begun.",
+   "fix": "Empty finalRuling."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 799,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Verse numbering against a printed Tanakh edition was checked from memory only",
+  "Rashi's cross references to Eruvin and Pesachim were not looked up"
+ ]
+}

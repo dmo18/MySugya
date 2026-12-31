@@ -1,0 +1,308 @@
+{
+ "reviewId": "mc1-38b-c3",
+ "daf": "38b",
+ "pageReading": "Lines 1-3: end of the statement of Ben Azzai begun on 38a: from your own they give you; none touches what is prepared for another, no kingdom touches another by a hair. 3-6: baraita (tanya) on the singing of Hugras ben Levi. 6-14: second baraita (tanu rabbanan) on Ben Kamtzar: four quills, no answer; the verse is divided between the first ones and him and his fellows. 14-21: what is 'the name of the wicked shall rot'; R. Elazar: we do not name after them; Ravina objects from Doeg ben Yosef; lament and reply of the Holy Spirit; answer: see what became of him. 21-23: R. Elazar: righteous through himself, wicked through his fellow. 23-29: Ravina asks a rabbi for sources, Proverbs and then Abraham and Sodom. 29-32: R. Elazar on Obadiah and Esau. 32-41: R. Elazar on blessing and curse, a world created for one righteous person, forgetting learning; R. Abbahu: brought down from greatness. 41-47: R. Chiyya bar Abba in the name of R. Yochanan: successor righteous, planted in every generation, world endures for one (R. Chiyya's own proof, question, Rav Nachman bar Yitzchak: written in the singular), most years without sin. 48-49: school of R. Sheila, first and second time. 49-50: Reish Lakish on Proverbs 3:34. 50: school of R. Yishmael opens a parable of naphtha and balsam, left open at the foot; 51 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.memoryAnchor",
+    "sugyot[3].argumentFlow[5].label",
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[7].label",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].argumentFlow[9].label",
+    "sugyot[3].argumentFlow[9].text",
+    "sugyot[3].quizSeeds[2].question",
+    "sugyot[3].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "אמר ר' חייא בר אבא אמר ר' יוחנן"
+   },
+   "problem": "Every saying that R. Chiyya bar Abba transmits here (lines 41 to 47: no righteous person leaves until one like him is created, planted in every generation, the world endures for one, most of one's years) is in the name of R. Yochanan. The topic credits all of them to Reish Lakish, against the Hebrew, the shown English and the page summary.",
+   "fix": "Replace 'Reish Lakish' with 'R. Yochanan' in all these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[11].label",
+    "sugyot[3].argumentFlow[11].text",
+    "sugyot[3].misconceptions[2].misconception",
+    "sugyot[3].quizSeeds[4].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "אמר ריש לקיש מאי דכתיב אם ללצים הוא יליץ"
+   },
+   "problem": "The saying on Proverbs 3:34 (impure: an opening; pure: help) is by Reish Lakish. The topic credits it to R. Yochanan.",
+   "fix": "Replace 'R. Yochanan' with 'Reish Lakish' in all these fields."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3; S1 invented ruling",
+   "quote": "Rav Nachman bar Yitzchak's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46
+    ],
+    "quote": "אמר רב נחמן בר יצחק חסידו כתיב"
+   },
+   "problem": "The page rules no halacha. Rav Nachman bar Yitzchak only says how a word in an aggadic proof verse is written. The topic is aggada, so the field must be empty.",
+   "fix": "Empty string."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic range",
+   "quote": "R. Yochanan teaches that the world endures even for one righteous person and that God planted the righteous in every generation; Reish Lakish teaches that one who comes to become pure is helped.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ראה הקדוש ברוך הוא שצדיקים מועטין"
+   },
+   "problem": "Topic 1 is lines 1 to 3. This sentence reports sayings from lines 43 to 50, which belong to topic 4 and have nothing to do with the allotted portion.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic range",
+   "quote": "R. Yochanan teaches that the world endures even for one righteous person and that God planted the righteous in every generation; Reish Lakish teaches that one who comes to become pure is helped.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ראה הקדוש ברוך הוא שצדיקים מועטין"
+   },
+   "problem": "Topic 3 is lines 14 to 32. This sentence reports sayings from lines 43 to 50, which belong to topic 4.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One verse is split between three groups",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "על הראשונים נאמר זכר צדיק לברכה ועל בן קמצר וחביריו נאמר"
+   },
+   "problem": "The verse is divided between two groups: the first ones, and Ben Kamtzar and his fellows. The sentence itself then lists only two.",
+   "fix": "One verse is split between two groups"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Learners may run the three baraitot together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     6
+    ],
+    "quote": "תניא כשהוא נותן"
+   },
+   "problem": "The topic has two baraitot: תניא on Hugras ben Levi (line 3) and ת\"ר on Ben Kamtzar (line 6). There is no third.",
+   "fix": "Learners may run the two baraitot together"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[2].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "According to the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ת\"ר בן קמצר לא רצה ללמד על מעשה הכתב"
+   },
+   "problem": "That the others found an answer and Ben Kamtzar did not is stated in the baraita (ת\"ר), not the Mishnah.",
+   "fix": "According to the baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "since the Mishnah does not say 'the name of a wicked man'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "ולא כתיב שם רשע"
+   },
+   "problem": "Rashi speaks of how the verse (Proverbs 10:7) is written, ולא כתיב, not of the Mishnah. The derivation is from Scripture, דכתיב.",
+   "fix": "since the verse does not say 'the name of a wicked man'"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "three regalim' (Numbers 22), [meaning] times - He will guard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "בשמייהו דהא דואג האדומי רשע"
+   },
+   "problem": "The English belongs to Rashi line 40, not here. This line says that we do name after them, for Doeg the Edomite was wicked.",
+   "fix": "after them [the wicked], for Doeg the Edomite was wicked"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "after them [the wicked], for Doeg the Edomite was wicked",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "שלש רגלים (במדבר כב) פעמים ישמור"
+   },
+   "problem": "The English belongs to Rashi line 17, not here. This line explains regalim as 'times' and says He will guard.",
+   "fix": "three regalim' (Numbers 22), [meaning] times - He will guard"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 reversed word",
+   "quote": "Once a person comes to become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "כיון שבא אדם לטמא"
+   },
+   "problem": "לטמא is to become impure; the comment goes on 'to become wicked'. The English says the opposite.",
+   "fix": "him from sin. Once a person comes to become impure -"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 dropped negative",
+   "quote": "they do hold him back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "הוא יליץ לא ימנעוהו"
+   },
+   "problem": "Rashi says they do not hold him back (and do not help him). The negative is missing, which reverses the comment.",
+   "fix": "comes to associate, he shall scoff; they do not hold him back"
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-038b-l49].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording against Rashi; possible S2",
+   "quote": "If it concerns the scorners, He scorns them",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-038b-l49",
+    "quote": "אִם לַלֵּצִים הוּא יָלִיץ"
+   },
+   "problem": "The English makes God the one who scorns. Rashi (lines 45 to 47) reads the person as the subject: if he comes to join the scoffers, he will scoff, and he is neither held back nor helped. That reading is what fits 'they open for him'.",
+   "fix": "If he is drawn to the scorners, he will scorn",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 647,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the related topics on 38a and 39a fit, since their write-ups are not in the packet.",
+  "The shown English places the Doeg ben Yosef incident in the Second Temple era; the page does not state the era."
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "reviewId": "mc1-75b-c3",
+ "daf": "75b",
+ "pageReading": "Lines 1-9: Rav Ashi's inference from the Mishnah continues: only where theft was shown by two witnesses, so his word does not obligate him for the principal, is his own word like one witness, and later witnesses make him liable; where the theft too rests on his word it is not. 9-16: second inference, from the baraita 'I stole but did not slaughter': he is exempt because he said 'I stole'; admission of slaughter alone is not an admission. 16-19: Gemara rejects: the baraita teaches its own case, exempt, since the Torah said five, not four or three. 19-23: perhaps a dispute of Tannaim: baraita of two theft and two slaughter witnesses, Sumakhos differs. 23-26: he fits neither clause. 26-33: another case, thief admits both but 'not before you'; first witnesses made conspiring; owner brings others. Rabbis: slaughter admission counts, exempt. Sumakhos: not, he pays three or two. 33-40: Rav Acha son of Rav Ika: all agree it is no admission; they dispute testimony that cannot be made conspiring, where the thief named two people. 40-42: objection and answer: the rule is where day and hour are unknown; here they support him. 42-44: why double, he owes the principal; Rabbi Elazar in the name of Rav: teach, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "one who said \"I stole\" is liable even though",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ובאו עדים שטבח ומכר פטור"
+   },
+   "problem": "The Gemara says he is exempt (patur), not liable.",
+   "fix": "one who said \"I stole\" is exempt even though"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he is still obligated when witnesses say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ובאו עדים שטבח ומכר פטור"
+   },
+   "problem": "The Gemara says he is exempt when the witnesses come, since he had said \"I stole\".",
+   "fix": "he is still exempt when witnesses say"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3; ruling not on the page",
+   "quote": "The halacha follows Rav Ashi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "לא היא גופה קמ\"ל"
+   },
+   "problem": "No line states a halachic ruling, and the Gemara here rejects the proof from the baraita. The field must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "The Gemara separates two kinds of testimony that you cannot show to be conspiring: witnesses who do not know the day or hour, and witnesses here, where there is support.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "הני מילי היכא דלא ידעי באיזה יום באיזה שעה"
+   },
+   "problem": "This distinction stands on lines 41 to 42, in the next topic, and concerns Rav Acha's explanation. \"Here\" in this topic would point to the wrong case.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer named",
+   "quote": "either clause of the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "לימא כתנאי היו שנים מעידין שגנב"
+   },
+   "problem": "The two clauses belong to the baraita quoted as a dispute of Tannaim, as the topic itself says, not to a Mishnah.",
+   "fix": "either clause of the baraita"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Baraita, in the name of Sumakhos",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "אהייא קאי סומכוס אילימא ארישא"
+   },
+   "problem": "The Gemara asks to which clause Sumakhos refers. This is not the baraita or Sumakhos speaking.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "בפני פלוני ופלוני"
+   },
+   "problem": "The thief names two people, so-and-so and so-and-so, not three. Nor does the page say that the first witnesses were three.",
+   "fix": "two, in every place"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The Gemara separates three kinds of testimony",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41,
+     42
+    ],
+    "quote": "אבל הכא סיועי הוא דקא מסייעי ליה"
+   },
+   "problem": "The Gemara separates two kinds, and the sentence itself lists only two.",
+   "fix": "The Gemara separates two kinds of testimony"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "to obligated him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "בקרן לפוטרו"
+   },
+   "problem": "Rashi says \"to exempt him\".",
+   "fix": "to exempt him"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "to make him lose it by their false testimony",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "בקרן וקאמר להו סומכוס הן משלמין"
+   },
+   "problem": "This is the English of Rashi line 67. Line 34 says: for the principal, and Sumakhos says to them: they pay.",
+   "fix": "for the principal. And Sumakhos says to them: they pay"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[67].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "for the principal. And Sumakhos says to them: they pay",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     67
+    ],
+    "quote": "לאפסודי בעדות שקר דידהו"
+   },
+   "problem": "This is the English of Rashi line 34. Line 67 explains that the witnesses wanted to make him lose the fine, but not the principal he already owes.",
+   "fix": "to make him lose it by their false testimony, for he had not yet stood trial, and one can say that he would admit and be exempt. But the principal he already owes, and they do not make him lose anything."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "[and does serve] to exempt him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "לאו כלום היא לפוטרו"
+   },
+   "problem": "Rashi says that such an admission is nothing as regards exempting him. The bracket says that it does exempt him.",
+   "fix": "is nothing, [and does not serve] to exempt him"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-075b-l40].en"
+   ],
+   "severity": "S2",
+   "rule": "P10, who supports whom",
+   "quote": "the thief is <b>supporting</b> their testimony",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-075b-l40",
+    "quote": "דְּקָא מְסַיְּיעִי לֵיהּ"
+   },
+   "problem": "The verb is plural and its object singular: they support him. The shown English makes the thief support the witnesses, against the Hebrew and against our own step \"they are supporting him\".",
+   "fix": "But here they are supporting him, that is, their testimony bears out what the thief said.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise only partly given in step 1",
+   "quote": "since it is because of witnesses that he admits the theft, his admission of the slaughter is not an admission",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "שהרי פטר עצמו מכלום"
+   },
+   "problem": "The step gives no link between the two halves. Rashi supplies it: the admission of slaughter exempted him from everything, so it is not an admission. Step 1 of the topic gives this only in part.",
+   "fix": "Add: Rashi explains that with it he exempted himself from everything.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 433,
+  "rashiLinesChecked": 68,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Why the exemption leaves less than five payments (lines 18 to 19) is explained only in the shown English, not in this page's Gemara or Rashi, so its absence from the write-up is not filed.",
+  "Other editions and outside sources were not consulted."
+ ]
+}

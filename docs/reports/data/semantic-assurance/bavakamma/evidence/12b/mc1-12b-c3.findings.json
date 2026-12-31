@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-12b-c3",
+ "daf": "12b",
+ "pageReading": "Lines 1-5: the Gemara, continuing from 12a, objects that movables acquired with land need not be piled on it, so one must distinguish movables that move from those that do not; likewise a slave is land that moves, unlike Shmuel's fields, where the block of the earth is one. Lines 6-9: from the Mishnah's 'no misuse' the Gemara infers that the property is consecrated; who is the tanna? Rabbi Yochanan: offerings of lesser sanctity, following Rabbi Yosei HaGelili, who calls them the owners' property. Lines 9-11: his baraita on 'and commits a trespass against the Lord'. Lines 11-17: a mishna says betrothal with a portion of an offering fails; he spoke only of living animals and concedes after slaughter, since portions come from the table of the Most High. Lines 17-23: did he say so of living animals? A mishna on selling and betrothing with a firstborn, limited by Rav Nachman in the name of Rabbah bar Avuh to the present time. Lines 23-25: Rava objects from the baraita. Lines 25-27: Ravina answers: a firstborn outside the Land, following Rabbi Shimon, 'if they came unblemished they are sacrificed', if they came yes, to begin with no. Lines 28-29: 'and if it is so' that he spoke of living animals, cut off, with the catchword at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Shimon HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "דברי ר' יוסי הגלילי"
+   },
+   "problem": "The author of the baraita is Rabbi Yosei HaGelili. The topic calls him Rabbi Shimon HaGelili throughout, a name that is not on the page and that contradicts the summary and topic 2.",
+   "fix": "Rabbi Yosei HaGelili"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].display.whats",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yosei says: if they came unblemished",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ואליבא דר\"ש דאמר אם באו תמימים יקרבו"
+   },
+   "problem": "The ruling 'if they came unblemished, they are sacrificed' is Rabbi Shimon's, not Rabbi Yosei's. The same wrong name stands in 'according to Rabbi Yosei', in the speaker label 'Ravina, citing Rabbi Yosei' and in the second quiz question.",
+   "fix": "Rabbi Shimon says: if they came unblemished (and Rabbi Shimon at every listed path)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Shmuel's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "עבדא מקרקעי דניידי הוא התם סדנא דארעא חד הוא"
+   },
+   "problem": "These lines only distinguish a slave from ordinary land. They state no ruling that the halacha follows Shmuel, and do not even name him.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "Did Rabbi Yosei HaGelili say \"his property\" about offerings of lesser sanctity that are alive? The question is still open when the amud ends.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "דכי א\"ר יוסי הגלילי ממונו הוא מחיים"
+   },
+   "problem": "This is the open question of the third topic (lines 17 to 29). It has nothing to do with slaves and land in lines 1 to 5.",
+   "fix": "Delete these two sentences and keep only the first sentence of the takeaway."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "מעילה הוא דלית בהו הא מקדש קדשי מאן תנא א\"ר יוחנן"
+   },
+   "problem": "The inference is the Gemara's own. Rabbi Yochanan speaks only afterwards, answering 'who is the tanna'.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Rashi explains that one is exempt for damage to it even though it is consecrated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "הא אי לית בהו מעילה אע\"ג דמקדש קדשי [אני] חייב בנזקין"
+   },
+   "problem": "Rashi says one is liable for damage to such property, not exempt. It also contradicts the core tension of the same topic.",
+   "fix": "Rashi explains that one is liable for damage to it even though it is consecrated"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is so both for the priests, in the breast and the thigh, and for the owners, in the rest of the meat.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "בין כהנים בחזה ושוק בין בעלים בשאר הבשר"
+   },
+   "problem": "The division between priests and owners is Rashi's explanation. The Gemara says only that they acquire from the table of the Most High.",
+   "fix": "Rashi explains that this is so both for the priests, in the breast and the thigh, and for the owners, in the rest of the meat."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"One who betroths\" - a woman, with his portion.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ומעלה מעל בה'. וכחש בעמיתו"
+   },
+   "problem": "The English belongs to Rashi line 25. This line quotes the verse 'and commits a trespass against the Lord' and 'and deals falsely with his fellow', and says nothing of betrothal.",
+   "fix": "\"And commits a trespass against the Lord\" - \"and deals falsely with his fellow\","
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"And commits a trespass against the Lord\" - \"and deals falsely with his fellow\",",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "בעמיתו וכחש: המקדש. אשה בחלקו"
+   },
+   "problem": "The English belongs to Rashi line 15. This line ends the previous comment and opens the comment on one who betroths a woman with his portion, which the learner never sees here.",
+   "fix": "with his fellow\", \"and deals falsely\". \"One who betroths\" - a woman, with his portion."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "since it does stand to be sacrificed, it is the priest's property",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "כיון דלאו להקרבה קאי הוי ממון כהן"
+   },
+   "problem": "The Hebrew has a negative: because it does NOT stand to be sacrificed it is the priest's property. The English drops the 'not' and reverses the reason.",
+   "fix": "since it does not stand to be sacrificed, it is the priest's property"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite, P7",
+   "quote": "in the property for which I am exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בנכסים שאני חייב בנזקין"
+   },
+   "problem": "The Hebrew says 'for which I am liable for damages'. 'Exempt' reverses it.",
+   "fix": "in the property for which I am liable"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one who is sold twelve fields in twelve countries",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "מכר לו עשר שדות בעשר מדינות"
+   },
+   "problem": "Shmuel on 12a speaks of ten fields in ten countries, not twelve.",
+   "fix": "one who is sold ten fields in ten countries"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-012b-l03].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 overstated gloss",
+   "quote": "This rationale does not permit acquiring land and slaves together",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-012b-l03",
+    "quote": "מקרקעי\nדניידי הוא"
+   },
+   "problem": "The unbolded gloss reads as if slaves cannot be acquired together with land at all. The distinction only means that they are not acquired through land unless they stand on it, as the gloss on the segment before says.",
+   "fix": "This rationale does not permit acquiring slaves together with land when they are not standing on it",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-012b-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 narrow gloss",
+   "quote": "one who steals another’s property and takes a false oath",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-012b-l09",
+    "quote": "ומעלה\nמעל בה׳"
+   },
+   "problem": "The gloss describes the case as theft. Rashi 16 to 20 explains the verse here as the oath over a deposit: a man left a peace offering with his fellow, who denied it and swore.",
+   "fix": "one who denies holding another's deposit and takes a false oath",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 397,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Quoted parallels in other tractates (Kiddushin 26a, Me'ilah 7b, Temurah 21a, Bava Metzia 56a) were not opened",
+  "writeupFieldsChecked counts every stored value of the write-up, ids and link coordinates included"
+ ]
+}

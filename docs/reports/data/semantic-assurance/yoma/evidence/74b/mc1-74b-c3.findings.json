@@ -1,0 +1,315 @@
+{
+ "reviewId": "mc1-74b-c3",
+ "daf": "74b",
+ "pageReading": "Lines 1-5: the koy is its own species; otherwise Rav Idi bar Avin's 'all' would include a mere doubt; here too. 5-9: first baraita, affliction like labor is sit and do not act, not sun or cold. 9-13: Gemara suggests one already hot or cold is not told to move; rejected, no distinctions as with labor. 14-18: second baraita, liable elsewhere: piggul and notar. 18-31: tevel, carcass, non-sacred food, teruma, sacred food each included by the two phrases. 31-34: 'I will destroy that soul' shows eating and drinking. 34-36: Gemara: this answers one who says the verse speaks of forbidden relations. 36-37: school of Rabbi Yishmael: hunger. 37-40: not from 'my daughters' (individual), not from Egypt (by man). 41-43: Rabbi Ami and Rabbi Asi on the manna, unassigned. 43-47: Rav Yosef on the blind, Abaye on eating by day, Rabbi Zeira's verse, Reish Lakish on a woman. 47: Rabbi Ami and Rabbi Asi on the cup; first opinion cut off; 48 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rav Idi bar Avin.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     3
+    ],
+    "quote": "הכי הא דאמר רב אידי בר אבין"
+   },
+   "problem": "No line rules halacha here. Rav Idi bar Avin is only quoted as support for the koy being its own species; the topic is analytical and has no ruling.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yishmael's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "דבי רבי ישמעאל תנא"
+   },
+   "problem": "The page states no ruling in favor of anyone. The teaching is of the school of Rabbi Yishmael, given beside the second baraita with no decision between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot and the school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "תניא אידך תענו את נפשותיכם"
+   },
+   "problem": "Besides the school of Rabbi Yishmael there are two baraitot: the one at line 5 and the 'another' at line 14. The coreMove itself says 'Both baraitot'.",
+   "fix": "two baraitot and the school of Rabbi Yishmael"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of the three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "תניא אידך תענו את נפשותיכם"
+   },
+   "problem": "Only two baraitot learn from 'and you shall not do any labor' (lines 5 to 9 and 14 to 18), and the answer lists only two.",
+   "fix": "each of the two baraitot"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three phrases 'you shall afflict' and 'and you shall afflict your souls'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "תענו ועניתם את נפשותיכם ריבה"
+   },
+   "problem": "The baraita uses two phrases, and the sentence itself names two; ahaMoment calls them a pair.",
+   "fix": "the two phrases 'you shall afflict' and 'and you shall afflict your souls'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three other afflictions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "ונילף מענוי דמצרים"
+   },
+   "problem": "The Gemara tests the comparison against two other afflictions: 'my daughters' and Egypt. The sentence lists two.",
+   "fix": "two other afflictions"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "someone might say the Mishnah speaks of forbidden relations",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "וכי תימא בעריות קא מישתעי קרא"
+   },
+   "problem": "The Hebrew says the verse (קרא) speaks of forbidden relations, not the Mishnah.",
+   "fix": "someone might say the verse speaks of forbidden relations"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed outcome",
+   "quote": "the case the Gemara raises and accepts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אף ענוי לא תחלוק בו"
+   },
+   "problem": "The Gemara raises the case and rejects it: affliction, like labor, admits no distinctions.",
+   "fix": "the case the Gemara raises and rejects"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[1].label",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].quizSeeds[1].question",
+    "sugyot[2].quizSeeds[1].answer",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43
+    ],
+    "quote": "אמר רב יוסף מכאן רמז לסומין"
+   },
+   "problem": "The hint that the blind eat and are not satisfied is Rav Yosef's, not Reish Lakish's. The page summary has it right.",
+   "fix": "Rav Yosef"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].argumentFlow[4].label",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].quizSeeds[2].question",
+    "sugyot[2].quizSeeds[2].answer",
+    "sugyot[2].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-074b-l43",
+    "quote": "אָמַר רֵישׁ לָקִישׁ"
+   },
+   "problem": "The statement that seeing a woman is better than the act is Reish Lakish's, not Rav Yosef's (printed אמר ר\"ל at the end of line 45). The page summary has it right.",
+   "fix": "Reish Lakish"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "The last line of this amud opens an explanation by Rabbi Ami and Rabbi Asi of the verse about the cup; neither opinion is complete here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "כי יתן בכוס עינו יתהלך במישרים"
+   },
+   "problem": "This sentence describes the next topic. In the manna topic it is out of place and can suggest that the manna opinions are incomplete, though both are given in full on lines 41 to 43.",
+   "fix": "Delete the sentence; end after 'yet sees only manna.'"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "elsewhere, such as piggul and notar. 'And if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "בהמה הוי אי חיה הוי"
+   },
+   "problem": "The English belongs to Rashi entry 18, not to this line, which completes the doubt about the koy and names Keritot.",
+   "fix": "it is a domestic animal or a wild animal? 'That which Rav Idi bar Avin said' - in tractate Keritot,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it is a domestic animal or a wild animal? 'That which Rav Idi bar Avin said' - in tractate Keritot,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "במקום אחר כגון פיגול ונותר"
+   },
+   "problem": "The English belongs to Rashi entry 2. This line says one is liable elsewhere, as with piggul and notar, and opens the next comment.",
+   "fix": "elsewhere, such as piggul and notar. 'And if"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "but if he does sit, he is not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "ואם לא ישב אינו"
+   },
+   "problem": "Rashi says that if he does not sit he is not commanded to sit. The English drops the first 'not' and reverses the case.",
+   "fix": "but if he does not sit, he is not"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "such as for permitted relations",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "אחר כגון עריות"
+   },
+   "problem": "עריות are forbidden relations; karet is not incurred for permitted ones.",
+   "fix": "such as for forbidden relations"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 571,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Rashi's and the Gemara's cited passages on other pages (Keritot 21a, Yoma 77a) were not opened",
+  "Verse references were checked from memory only"
+ ]
+}

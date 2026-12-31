@@ -1,0 +1,267 @@
+{
+ "reviewId": "mc1-61a-c4",
+ "daf": "61a",
+ "pageReading": "Line 1 ends an answer from 60b: it is not dealing with the incense. Lines 1-6: Ulla says a goat slaughtered before the bull's blood was applied is nothing; objection from the mishna (goat's blood put first); answered as the applications in the Sanctuary, and R. Afes agrees. Lines 7-19: baraita on Lev 16:33, R. Yehuda (all equated through the sent goat) against R. Shimon (bull for priests, both blood and confession). Lines 19-22: baraita that each place is its own atonement. Lines 22-32: spill cases, first view restarts the unfinished set, R. Elazar and R. Shimon resume; after the altar all agree remainders are not indispensable. Lines 32-35: R. Yochanan derives both from one verse. Lines 35-42: Rabbi says R. Yaakov distinguished for logs; a baraita shows the dispute for the log. Lines 42-43: correct to taught. Lines 43-45: why head applications are not indispensable. Line 45: R. Yochanan begins a statement; line 46 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed (P7)",
+   "quote": "'It does deal with the incense'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קמיירי"
+   },
+   "problem": "The Hebrew says it does not deal with the incense; the English says the opposite.",
+   "fix": "'It does not deal with the incense'"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (P7)",
+   "quote": "for one who became pure in the Courtyard",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "למי שנטמא בעזרה"
+   },
+   "problem": "נטמא means became impure, not pure.",
+   "fix": "for one who became impure in the Courtyard"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not of this line (P7)",
+   "quote": "and not to make one atonement out of two animals.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     42
+    ],
+    "quote": "הדם דאמר מכאן דאין צריך לחזור"
+   },
+   "problem": "The English belongs to line 46; this line says the blood spilled, and that from here he need not go back.",
+   "fix": "spilled', for it says that from here we learn he need not go back"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English is not of this line (P7)",
+   "quote": "for it says that from here we learn he need not go back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "ולא לעשות כפרה אחת משתי בהמות"
+   },
+   "problem": "The English belongs to line 42; this line says not to make one atonement out of two animals.",
+   "fix": "and not to make one atonement out of two animals."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "In the corrected version R. Yaakov taught Rabbi the dispute for the log as well.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "בקטורת לא קא מיירי"
+   },
+   "problem": "The takeaway of the line 1 topic states the log-of-oil and head-application material of lines 35 to 45.",
+   "fix": "Keep only the first sentence, about the incense."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "it is not dispensable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     32
+    ],
+    "quote": "דברי הכל לא מעכבי"
+   },
+   "problem": "לא מעכבי means it is not indispensable; 'not dispensable' says the opposite.",
+   "fix": "it is not indispensable"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "which The Gemara states as not making one atonement out of two animals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "ולא לעשות כפרה אחת משתי בהמות"
+   },
+   "problem": "This explanation is Rashi's; the Gemara says only one sin offering and not two.",
+   "fix": "which Rashi explains as not making one atonement out of two animals"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "R. Yehuda's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "דברי ר' יהודה ר\"ש אומר"
+   },
+   "problem": "The page records a dispute and states no halachic ruling for R. Yehuda.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].visualizableElements[1].item",
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yochanan distinguished",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "לי חלק ר' יעקב בלוגין"
+   },
+   "problem": "Rabbi says R. Yaakov distinguished (and, corrected, taught) regarding logs, not R. Yochanan.",
+   "fix": "Replace R. Yochanan with R. Yaakov in these fields."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yaakov begins",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "אמר רבי יוחנן"
+   },
+   "problem": "The amud ends with R. Yochanan beginning a statement, not R. Yaakov; the summary says R. Yochanan.",
+   "fix": "R. Yochanan begins to speak; 'R. Yochanan said'."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "The Gemara accepts that reason from the meal offering",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "והנותרת מן המנחה הכי נמי דלא מעכבי"
+   },
+   "problem": "The Gemara rejects the reason from 'what remains' alone because of the meal offering; it does not accept it.",
+   "fix": "The Gemara rejects that reason because of the meal offering"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "R. Yaakov's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אימא לי שנה ר' יעקב בלוגין"
+   },
+   "problem": "The page states no halachic ruling for R. Yaakov; he is cited as teaching a dispute.",
+   "fix": "Leave finalRuling empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Lines of 61b beyond the packet context",
+  "Rashi's own textual readings against other editions"
+ ]
+}

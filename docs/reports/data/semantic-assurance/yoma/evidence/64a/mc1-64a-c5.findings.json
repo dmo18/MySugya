@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-64a-c5",
+ "daf": "64a",
+ "pageReading": "Lines 1-2: Rava's case (continuing 63b): the seller of the goats had a sick person at home and slaughtered the goat's mother on Yom Kippur. Lines 2-5: the Gemara objects that this is not slaughter and answers from the West that the push to the cliff is its slaughter. Lines 5-6: lemma from the Mishnah. Lines 6-9: Rav: the second of the first pair is offered, the second of the second pair grazes; Rabbi Yochanan the reverse. Lines 9-11: the issue is whether living animals are rejected. Lines 12-15: Rav from mechusar zman, refuted, since it was never fit. Lines 15-21: Rather from a passing blemish, by the verse bahem mum bam. Lines 21-23: Rabbi Yochanan: bahem limits it to them. Lines 23-29: Rav: bahem means by themselves, but in a mixture accepted, as Rabbi Eliezer in the Mishnah of mixed limbs, against the Sages. Lines 29-30: Rabbi Yochanan has bam/bahem for that; Rav does not expound it. Lines 30-31: for Rav let him offer either. Lines 31-32: Rava: Rav holds like Rabbi Yosei, mitzvah with the first. Lines 32-37: the baskets, set aside because there the last was not fit when the first was. Lines 37-39: Rabbi Yosei of the korban pesach against the Sages. Line 40: catchword. The dispute of Rav and Rabbi Yochanan is not decided here.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Rav and Rabbi Yochanan dispute whether living animals are rejected. Rav, who says they are not, offers the second goat of the first pair, and Rava adds that he follows Rabbi Yosei: the mitzvah is with the first.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "רב סבר בעלי חיים אינן נידחין"
+   },
+   "problem": "This topic is lines 1 to 5, Rava's case and the push as slaughter. The dispute of Rav and Rabbi Yochanan about rejected animals stands on lines 6 to 39 and belongs to the next topic.",
+   "fix": "Delete the sentences about Rav and Rabbi Yochanan from both fields; keep only the point that the push is the goat's slaughter."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "הא אמרי במערבא דחייתו לצוק זו היא שחיטתו"
+   },
+   "problem": "The answer is the Gemara's own, citing what they say in the West. Rava spoke only the case on lines 1 and 2 and is not named here.",
+   "fix": "Gemara, citing the West"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "Rashi explains that it is forbidden to desecrate Yom Kippur for that person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "שמותר לחלל עליו יום"
+   },
+   "problem": "Rashi says it is permitted to desecrate Yom Kippur for the sick person. The text says the opposite and also undoes its own correction.",
+   "fix": "Rashi explains that it is permitted to desecrate Yom Kippur for that person"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Yosef's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "רבא אמר כגון שהיה לו חולה"
+   },
+   "problem": "No line of this amud rules for Rav Yosef; he is not named on it. The lines give Rava's case, an objection and its answer, and no halachic decision.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].display.hint",
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three pairs",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "שני שבזוג ראשון יקרב שני שבזוג שני ירעה"
+   },
+   "problem": "The Gemara speaks of two pairs, the first and the second. Rashi 28 likewise says they brought two goats (והביאו שנים), not three. The topic's own title says two pairs.",
+   "fix": "two pairs; in learningBlocker also: they brought two and cast lots on them"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "its three words for 'in them' are 'bahem' and 'bam'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "משחתם בהם מום בם"
+   },
+   "problem": "The verse has two such words, bahem and bam, and the sentence itself lists only two.",
+   "fix": "its two words for 'in them' are 'bahem' and 'bam'"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "since the Mishnah 'a blemish is in them' implies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דכתיב כי משחתם בהם מום בם"
+   },
+   "problem": "The source is a verse, introduced by דכתיב (Leviticus 22:25), not a Mishnah.",
+   "fix": "since the verse 'a blemish is in them' implies"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "'Is it permitted' - to lead it to the cliff",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "מי אסיר להוליכו לצוק"
+   },
+   "problem": "מי אסיר asks whether it is forbidden, not whether it is permitted.",
+   "fix": "'Is it forbidden' - to lead it to the cliff on account of 'it"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negation dropped",
+   "quote": "but here, the first one did become fit",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "אבל האי לא איתחזי קמא עד דאיתחזי בתרא"
+   },
+   "problem": "Rashi says that here the first goat did NOT become fit until the last one did. The English drops the negative and loses the contrast with the baskets.",
+   "fix": "become fit' - but here, the first one did not become fit"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en",
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "the time for slaughtering the korban pesach is only after",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30
+    ],
+    "quote": "כבר זה האחרון עומד אלא רבי"
+   },
+   "problem": "The English of Rashi lines 30 and 33 is exchanged. Line 30 says this last one was already standing and opens the next comment; line 33 (אין זמן שחיטת פסח אלא לאחר) says the korban pesach is slaughtered only after midday. Both comments become nonsense as shown.",
+   "fix": "Line 30: arrived, this last one was already standing. 'Rather, Rabbi. Line 33: the time for slaughtering the korban pesach is only after"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-064a-l37].en"
+   ],
+   "severity": "S2",
+   "rule": "P19",
+   "quote": "As we learned</b> in a <i>baraita</i>: With regard to",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-064a-l37",
+    "quote": "דתנן המפריש פסחו ואבד"
+   },
+   "problem": "The Hebrew introduces the quotation with the Mishnah formula דתנן (in parentheses), and the gloss calls it a baraita. The gloss may well be right, but this line is not on P19's settled list, so it is filed for the outside check.",
+   "fix": "Decide by outside check; if it is in no Mishnah, add the line to P19 and leave the gloss.",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[15].text",
+    "sugyot[1].argumentFlow[15].label",
+    "sugyot[1].misconceptions[2].correction",
+    "sugyot[1].visualizableElements[4].item",
+    "sugyot[1].quizSeeds[3].answer",
+    "sugyot[1].glossary[4].en"
+   ],
+   "severity": "S3",
+   "rule": "P18",
+   "quote": "Pesach",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "המפריש פסחו ואבד"
+   },
+   "problem": "The animal offering is meant, not the festival. The common term is korban pesach, which our Rashi English on this page already uses.",
+   "fix": "korban pesach"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "summary",
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S3",
+   "rule": "S3 unclear wording",
+   "quote": "this one that came up",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "זה שעלה עליו"
+   },
+   "problem": "The word עליו is dropped: it is the goat upon which the lot came up, not a goat that came up. As worded the learner cannot tell which goat is meant.",
+   "fix": "this one upon which [the lot] came up",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis",
+   "quote": "as in the teaching of Rabbi Eliezer and the Sages on mixed limbs",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "הא על ידי תערובת ירצו כרבי אליעזר"
+   },
+   "problem": "Acceptance through a mixture follows Rabbi Eliezer only; the Sages send the last limb to burning. This sentence reads as if both support Rav, though the argument step on bahem states it correctly.",
+   "fix": "as Rabbi Eliezer holds in the teaching on mixed limbs, where the Sages disagree",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 348,
+  "rashiLinesChecked": 38,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Whether the korban pesach passage on lines 37 to 39 is a Mishnah or a baraita: needs a source outside the packet.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

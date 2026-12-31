@@ -1,0 +1,220 @@
+{
+ "reviewId": "mc1-52a-c6",
+ "daf": "52a",
+ "pageReading": "Lines 1-3: continuing from 51b, R. Yosei can answer that Israel are beloved, since Scripture did not require an agent; for R. Yehuda, why not go between menorah and wall: his clothes would blacken. Lines 4-5: R. Natan: the Sages did not decide whether the amah traksin is like inside or outside. Lines 5-13: Ravina asks why; if from the verses (60, 40, 20), we do not know if the cubit is in the 20 or 40. Lines 13-20: perhaps neither, space is counted and not walls; a mishnah that counts walls counts it. Lines 20-21: rather the doubt is its sanctity. Lines 21-26: R. Yochanan: Yosef of Hutzal asked how to read the verse on the devir, two readings. Lines 26-28: objection: was he in doubt? Isi ben Yehuda: five verses in the Torah have no resolution. Line 29: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the verse did require them to have a messenger",
+   "problem": "The Hebrew says the verse did NOT require them to have a messenger; the English says the opposite.",
+   "fix": "the verse did not require them to have a messenger",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שלא הצריכן הכתוב לשליח"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "is a term of 'inside' and 'outside' - so I have seen",
+   "problem": "This line says their agent is beloved, to enter publicly; the English shown is that of Rashi line 9 (swapped).",
+   "fix": "their agent is beloved, to enter publicly.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "חביב הוא שלוחן ליכנס לפומבי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "their agent is beloved, to enter publicly.",
+   "problem": "This line says it is a term of inside and outside, so I have seen; the English shown is that of Rashi line 6 (swapped).",
+   "fix": "is a term of 'inside' and 'outside' - so I have seen",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "לשון פנים וחוץ הוא"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "the house? 'on the inside, he prepared' - and on the inside of that",
+   "problem": "This line says which is eleven cubits, aside from the width of the archway; the English is that of Rashi line 28 (swapped).",
+   "fix": "which is eleven cubits, aside from the width of the archway of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "שהיא י\"א אמה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "which is eleven cubits, aside from the width of the archway of",
+   "problem": "This line reads 'the house. On the inside he prepared, and on the inside of that'; the English is that of Rashi line 23 (swapped).",
+   "fix": "the house. 'on the inside, he prepared' - and on the inside of that",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "מפנימה הכין. ולפנים מאותה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "for the Mishnah did not require them to use an agent",
+   "problem": "The Gemara credits Scripture (the verse), not the Mishnah.",
+   "fix": "for the verse did not require them to use an agent",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "שלא הצריכן הכתוב לשליח"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[1]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number; prerequisiteKnowledge must not contradict context",
+   "quote": "the Mishnah there speaks of three curtains with a cubit between them",
+   "problem": "The 51b context lines show two curtains (שתי הפרוכת ... וביניהן אמה; ועבוד שתי פרוכת), not three. Both mentions of 'three curtains' in this item are wrong.",
+   "fix": "the Mishnah there speaks of two curtains with a cubit between them ... and so made two curtains",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אי כלפנים אי כלחוץ"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated by the topic's lines",
+   "quote": "The halacha is in accordance with Ravina.",
+   "problem": "No line states a halachic ruling; the topic is analytical and R. Natan's doubt is left undecided.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "מתקיף לה רבינא"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated by the topic's lines",
+   "quote": "The halacha follows R. Yochanan.",
+   "problem": "R. Yochanan only reports Yosef of Hutzal's question; no ruling is stated and the topic is unresolved on this amud.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "והיינו דאמר רבי יוחנן"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the two ways of reading the Mishnah about the devir",
+   "problem": "The question is how a verse (I Kings 6:19) is read, not a Mishnah.",
+   "fix": "What are the two ways of reading the verse about the devir?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "היכי קאמר קרא ודביר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "claim resting on lines outside the topic's range",
+   "quote": "R. Yochanan's report ties the doubt about the partition's sanctity to a question about how one verse is read",
+   "problem": "R. Yochanan's report and the verse question belong to the next topic (lines 22-28); this topic ends at line 21.",
+   "fix": "Drop the sentence or word it as a pointer to the next topic.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 90,
+  "rashiLinesChecked": 37,
+  "segmentsChecked": 10
+ },
+ "notChecked": [
+  "Scripture verses checked from memory of I Kings 6 and 8 as quoted on the page only; no outside text opened.",
+  "Mishnah Middot wording and Berakhot 35b were not looked up."
+ ]
+}

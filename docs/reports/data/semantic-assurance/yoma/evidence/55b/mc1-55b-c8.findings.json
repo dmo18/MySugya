@@ -1,0 +1,851 @@
+{
+ "reviewId": "mc1-55b-c8",
+ "daf": "55b",
+ "pageReading": "Lines 1-5: R. Yehuda does not accept writing: in a mishnah he says there was only one stand; two were not made because they would be exchanged, and they could have been labelled for bull and goat. Lines 5-13: objection from thirteen inscribed collection horns, with the explanation of the inscriptions given as R. Yehuda's words. Lines 13-19: Rav Dimi reports from the West a decree because of a sin-offering whose owners died; objection from the sin-offering sent from overseas; rather, owners who certainly died; why not throw four zuz into the water and permit the rest; R. Yehuda does not accept bereira. Lines 19-22: from where do we know, a mishnah about wine bought from Samaritans, cut off. Line 23 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi on written labels, a sin-offering whose owners died, and bereira",
+   "problem": "The positions on written labels and bereira are R. Yehuda's; the title gives them to Rav Dimi.",
+   "fix": "R. Yehuda on written labels, a sin-offering whose owners died, and bereira",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "רבי יהודה לית ליה ברירה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The Gemara says Rav Dimi does not accept writing",
+   "problem": "whats gives R. Yehuda's mishnah, inscriptions and bereira to Rav Dimi, and gives Rav Dimi's report ('R. Yehuda reports a reason said in the West') to R. Yehuda.",
+   "fix": "Swap the names back throughout this field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לרבי יהודה לית ליה כתיבה"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi does not accept writing",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לרבי יהודה לית ליה כתיבה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi's concern about mixtures",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לרבי יהודה לית ליה כתיבה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi does not accept writing",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לרבי יהודה לית ליה כתיבה"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yehuda's report of a different concern",
+   "problem": "Rav Dimi, not R. Yehuda, brings the report from the West.",
+   "fix": "Rav Dimi's report of a different concern",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כי אתא רב דימי אמר אמרי במערבא"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "because Rav Dimi does not accept bereira",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "רבי יהודה לית ליה ברירה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi does not accept bereira",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "רבי יהודה לית ליה ברירה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The Gemara first says that Rav Dimi does not accept writing",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לרבי יהודה לית ליה כתיבה"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yehuda's report names a concern",
+   "problem": "The report is Rav Dimi's, from the West.",
+   "fix": "Rav Dimi's report names a concern",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כי אתא רב דימי אמר אמרי במערבא"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "One stand: Rav Dimi does not accept writing",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לרבי יהודה לית ליה כתיבה"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction of argument reversed",
+   "quote": "The Gemara accepts that from the mishnah of the sin-offering sent from overseas",
+   "problem": "The Gemara uses that mishnah to reject a worry about a possible death; it does not accept it.",
+   "fix": "The Gemara rejects that from the mishnah of the sin-offering sent from overseas",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     17
+    ],
+    "quote": "ומי חיישינן והתנן השולח חטאתו ממדינת הים"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi does not accept writing: there was only one stand",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רבי יהודה אומר לא היה שם אלא כן אחד"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "which line 5 repeats about Rav Dimi by name",
+   "problem": "Line 5 names Rabbi Yehuda, and the mishnah of one stand is his statement, not Rav Dimi's.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לרבי יהודה לית ליה כתיבה"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rather, Rav Dimi does not accept writing",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לרבי יהודה לית ליה כתיבה"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The inscriptions explained, in the words of Rav Dimi",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "דברי ר' יהודה"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "all of them are burnt-offerings, the words of Rav Dimi",
+   "problem": "The page says these are the words of R. Yehuda, and it is R. Yehuda who Rashi says accepts writing here.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "דברי ר' יהודה"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Yehuda: a decree because of a sin-offering whose owners died",
+   "problem": "Rav Dimi says this, not R. Yehuda.",
+   "fix": "Rav Dimi: a decree because of a sin-offering whose owners died",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כי אתא רב דימי אמר אמרי במערבא"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "When R. Yehuda came he said",
+   "problem": "The Hebrew says Rav Dimi came.",
+   "fix": "When Rav Dimi came he said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כי אתא רב דימי אמר אמרי במערבא"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses permitted/forbidden",
+   "quote": "throw them into the water, and the rest will be forbidden",
+   "problem": "The proposal is that the rest become permitted.",
+   "fix": "throw them into the water, and the rest will be permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "ונשדי במיא והנך נישתרו"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi does not accept bereira",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "רבי יהודה לית ליה ברירה"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi does not accept bereira",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "רבי יהודה לית ליה ברירה"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "In Rav Dimi's explanation",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "דברי ר' יהודה"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The suggestion Rav Dimi does not accept",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "רבי יהודה לית ליה ברירה"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "What does the Gemara infer about Rav Dimi from the single stand",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רבי יהודה אומר לא היה שם אלא כן אחד"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "since Rav Dimi says there was only one",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "רבי יהודה אומר לא היה שם אלא כן אחד"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "given as the words of Rav Dimi",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "דברי ר' יהודה"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[3].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "not solve the problem for Rav Dimi",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "רבי יהודה לית ליה ברירה"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[3].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses permitted/forbidden",
+   "quote": "to permit something permitted",
+   "problem": "Rashi says bereira is not relied on to permit something forbidden.",
+   "fix": "to permit something forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "לא סמכינן אברירה למשרי איסורא"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3: ruling not stated on the page",
+   "quote": "Rav Dimi's view is the halacha.",
+   "problem": "No line states any halachic ruling, the amud ends in an open question, and the views here are R. Yehuda's, not Rav Dimi's.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רבי יהודה לית ליה ברירה מנא לן"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The Gemara says Rav Dimi does not accept it",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     5
+    ],
+    "quote": "לרבי יהודה לית ליה כתיבה"
+   }
+  },
+  {
+   "id": "F32",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "In Rav Dimi's explanation of the inscription",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     13
+    ],
+    "quote": "דברי ר' יהודה"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 valid/invalid reversed",
+   "quote": "mixed with invalid money and invalidate it",
+   "problem": "Rashi says it is mixed with the valid coins.",
+   "fix": "mixed with valid money and invalidate it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "ונמצאו מעורבות עם הכשרות ופוסלות אותן"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].glossary[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi does not accept it",
+   "problem": "The person on the page is Rabbi Yehuda (the tanna), not Rav Dimi. Rav Dimi only reports the reason said in the West.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "רבי יהודה לית ליה ברירה"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Dimi says there were no collection horns for obligatory bird-offerings",
+   "problem": "55a attributes this, and the refusal of writing, to R. Yehuda, not Rav Dimi.",
+   "fix": "Replace Rav Dimi with R. Yehuda.",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     46,
+     46
+    ],
+    "quote": "רבי יהודה אומר לא היו שופרות לקיני חובה"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "he does set this one down until he picks up",
+   "problem": "Rashi says he does not set this one down until he picks up the other.",
+   "fix": "he does not set this one down until he picks up",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "לא מנח האי עד דשקיל"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line",
+   "quote": "and each one recognizes his own day's; and if the altar was idle on his day",
+   "problem": "This English translates Rashi line 40. Line 12 says gold for the kapporet on the seventh, and on six was written.",
+   "fix": "for the kapporet on the seventh; and six had written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "לכפורת על השביעי וששה היה כתוב"
+   }
+  },
+  {
+   "id": "F38",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another line",
+   "quote": "for the kapporet on the seventh; and six had",
+   "problem": "This English translates Rashi line 12. Line 40 says each one recognizes that of his day, and if the altar was idle on his day.",
+   "fix": "and each one recognizes his own day's; and if the altar was idle on his day",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     40
+    ],
+    "quote": "וכל אחד ואחד מכיר את של יומו"
+   }
+  },
+  {
+   "id": "F39",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "He does hold by the principle of retroactive designation",
+   "problem": "The Hebrew says he does not hold by bereira.",
+   "fix": "He does not hold by the principle of retroactive designation",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51,
+     51
+    ],
+    "quote": "לית ליה ברירה"
+   }
+  },
+  {
+   "id": "F40",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reverses permitted/forbidden",
+   "quote": "to permit something permitted",
+   "problem": "The Hebrew says to permit something forbidden.",
+   "fix": "to permit something forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     52
+    ],
+    "quote": "אברירה למשרי איסורא"
+   }
+  },
+  {
+   "id": "F41",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-055b-l19].en"
+   ],
+   "severity": "S3",
+   "rule": "gloss differs from Rashi on the page",
+   "quote": "and has no time to separate the tithe before Shabbat",
+   "problem": "Rashi on the page explains that he has no vessels into which to separate; the gloss gives lack of time as the circumstance.",
+   "fix": "and has no vessels into which to separate",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-055b-l19",
+    "quote": "עֶרֶב שַׁבָּת עִם חֲשֵׁכָה"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F42",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[30].links",
+    "rashi[31].links",
+    "rashi[32].links",
+    "rashi[33].links",
+    "rashi[34].links",
+    "rashi[35].links"
+   ],
+   "severity": "S3",
+   "rule": "Rashi shown under an extra segment it does not explain",
+   "quote": "yoma-055b-l09",
+   "problem": "Rashi lines 30 to 35 explain wood, frankincense and gold, which stand only in segment l05, yet they also show under l09.",
+   "fix": "Link lines 30 to 35 to l05 only.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 75,
+  "rashiLinesChecked": 54,
+  "segmentsChecked": 6
+ },
+ "notChecked": [
+  "Verses cited by Rashi (Ezra, Chronicles) and Shekalim, Menachot, Keritot references not looked up outside the packet"
+ ]
+}

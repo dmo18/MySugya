@@ -1,0 +1,363 @@
+{
+ "reviewId": "mc1-47a-c3",
+ "daf": "47a",
+ "pageReading": "Lines 1-4 Mishnah: spoon and pan brought out; he scoops two full hands into the spoon, each according to his size; pan in right hand, spoon in left. Lines 5-10: the pan was already taught; that one is for coals, this one for incense, as a baraita shows (empty spoon, heaped pan). Lines 10-22: why a spoon; two bringings are excluded, one trip with the pan on the incense would need his teeth, so we do as with the princes. Lines 22-26: objection from the native and stranger saying; the pan is larger, and even when the two are equal it is hot. Lines 27-42: R. Yishmael ben Kimchit scooped four kav and praised his mother's zered, explained as arsan (Rabba bar Yonatan, R. Yechiel) or semen (R. Abbahu on two verses); brothers Yeshevav and Yosef replaced him; baraita of Kimchit's seven sons and the Sages' reply. Lines 43-48: baraita, no measure for the kometz; question whether one may be made for the incense scoop; proofs from 'such was its measure' deflected, left open. Lines 48-50: baraita, neither overflowing nor fingertips, three fingers over the palm. Line 51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7: English belongs to another line",
+   "quote": "of the coal pan of coals of fire from the altar, and a fill",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "מלשכת הכלים: וכך היתה מדתה"
+   },
+   "problem": "The Hebrew says they brought it out from the vessel chamber and that \"such was its measure\" is explained in the Gemara. The English shown is that of Rashi 5.",
+   "fix": "'They brought out to him' - from the vessel chamber. 'And such was its measure' - explained in the Gemara."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7: English belongs to another line",
+   "quote": "'They brought out to him' - from the vessel chamber.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "גחלי אש מעל המזבח ומלא"
+   },
+   "problem": "The Hebrew is the middle of the verse in Leviticus 16:12, the pan of coals of fire from the altar. The English shown is that of Rashi 1.",
+   "fix": "of the coal pan of coals of fire from the altar, and a fill"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7: English belongs to another line",
+   "quote": "it refers to semen' - meaning that the formation of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "מחתה דקטורת. לחפון מתוכה"
+   },
+   "problem": "The Hebrew speaks of the pan of incense, from which he scoops, and of bringing in the pan. The English about semen is that of Rashi 26.",
+   "fix": "Gemara: 'a coal pan' of incense - to scoop from within it. 'Let him bring in' the coal pan,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 false, P7: English belongs to another line",
+   "quote": "Gemara: 'a coal pan' of incense - to scoop from within it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "בשכבת זרע. קאמר שאין יצירת"
+   },
+   "problem": "The Hebrew says he meant semen, since the child is not formed from the whole drop. The English shown is that of Rashi 2.",
+   "fix": "it refers to semen' - meaning that the formation of"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "'But here it is written with his handfuls'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "אבל הכא לא כתיב בחפניו"
+   },
+   "problem": "The Hebrew says it is NOT written \"with his handfuls\"; the English drops the negative and reverses the argument.",
+   "fix": "'But here it is not written with his handfuls' - and if"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "In this baraita each phrase blocks a mistake the other allows: 'with his kometz' rules out overflowing, and 'his full kometz' rules out the fingertips.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "יכול מבורץ"
+   },
+   "problem": "This topic (lines 10 to 22) has no baraita about the kometz. The sentence belongs to the last topic, lines 48 to 50.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "The word machta covers two pans on this page: the one with which he rakes coals on the altar and the one brought out to him heaped with incense.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "מחתה דגחלים והכא מחתה דקטורת"
+   },
+   "problem": "The two-pans distinction is made on lines 5 to 10, in the first topic. It is not a takeaway of this topic about the spoon.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "אמר רחמנא ולא שתי הבאות"
+   },
+   "problem": "The Gemara rejects bringing in the coals and then the incense, because the Torah said one bringing and not two. The sentence contradicts its own reason.",
+   "fix": "The Gemara rejects this"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three are equal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "ואפילו בזמן ששניהן שוין"
+   },
+   "problem": "The Hebrew says the two of them, the pan and the spoon, are equal. There is no third load.",
+   "fix": "the two are equal; the two loads were equal"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person, P8",
+   "quote": "R. Abbahu",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "אמרו עליו על רבי ישמעאל בן קמחית"
+   },
+   "problem": "The one who scooped four kav, spoke of his mother, was replaced by his brothers and was the son of Kimchit is R. Yishmael ben Kimchit. R. Abbahu only expounds the two verses on lines 32 to 35.",
+   "fix": "R. Yishmael ben Kimchit"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[2].text",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in line with R. Yishmael ben Kimchit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "אבהו דרבי אבהו רמי"
+   },
+   "problem": "R. Abbahu, not R. Yishmael ben Kimchit, set the two verses against each other.",
+   "fix": "R. Abbahu"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 invented ruling in a narrative topic",
+   "quote": "The halacha is in accordance with R. Abbahu.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "הרבה עשו כן ולא הועילו"
+   },
+   "problem": "The topic is narrative, ending with the Sages' reply to Kimchit. No line states any halacha, and none follows R. Abbahu.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "For the kometz the Mishnah says 'with his kometz'",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "התם הוא דכתיב בקומצו"
+   },
+   "problem": "\"With his kometz\" is a written verse (דכתיב; Rashi 40 quotes it), which the baraita expounds. It is not a Mishnah.",
+   "fix": "For the kometz the verse says 'with his kometz'"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S3",
+   "rule": "P5 entailed inference",
+   "quote": "four kav of incense",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "חופן ארבעת קבין במלוא חפניו"
+   },
+   "problem": "The report does not say what he scooped. That it was incense is only an inference from lines 25 to 26.",
+   "fix": "with four kav in his two hands",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S3",
+   "rule": "P21 considered, minor",
+   "quote": "zeritani and zeraztani",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "הזרתני מן הבירור שבה"
+   },
+   "problem": "The two Hebrew words are left untranslated and zeraztani is never explained in the topic, although Rashi glosses it here. The selection idea itself is given, so this is minor.",
+   "fix": "Add: zeritani, You winnowed (selected) me; zeraztani, Rashi: from the selected part of the drop.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-047a-l27].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "Flour is beneficial",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-047a-l27",
+    "quote": "עַרְסָן יָפֶה"
+   },
+   "problem": "Rashi 21 to 22 describes arsan as wheat grain broken into five, a kind of wheat food, not flour.",
+   "fix": "Arsan (a wheat groat food) is beneficial",
+   "doubt": true
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-047a-l47a].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording of a gloss",
+   "quote": "subject to a dispute in the Gemara below",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-047a-l47a",
+    "quote": "חוֹפֵן וְחוֹזֵר וְחוֹפֵן"
+   },
+   "problem": "Rashi 55 says that further on the Gemara asks about it (בעינן לה), a question and not a dispute.",
+   "fix": "This is raised as a question in the Gemara below",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 692,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna or other editions",
+  "Verses and the Berachot and Jerusalem Talmud citations were checked only from memory; nothing outside the folder was opened"
+ ]
+}

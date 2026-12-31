@@ -127,6 +127,126 @@
     "severity": "S1",
     "reason": "Reports the planted change at this path; the clean text there does not carry it."
    }
+  },
+  "mc1-89a-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[0].argumentFlow[0].speaker. The clean text there reads: \"Rav Idi bar Avin (continued from 88b), quoting a teaching\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[0].learning.coreMove. The clean text there reads: \"Abaye separates two kinds of property. What was said about usufruct property would not be said about guaranteed property, which Rashi explains is the dowry written in the marriage contract.\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (out-of-range) at sugyot[1].learning.takeaway.text. The clean text there reads: \"Rava rules that the financial advantage is the wife's. The Sages instituted the profit for the husband, but not the profit of the profit.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (coherent-name-swap) at sugyot[2].display.whats. The clean text there reads: \"Rav Pappa and Rav Huna son of Rav Yehoshua find the ordinance of Usha in a mishna: a slave and a wife who injured others are exempt. Without the ordinance, she could sell her usufruct property and pay\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (polarity-flip) at sugyot[2].argumentFlow[5].text. The clean text there reads: \"Whose view is this? It is Rabbi Meir's, who said that a man is forbidden to keep his wife even one hour without a marriage contract.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (layer-swap) at sugyot[2].argumentFlow[7].text. The clean text there reads: \"Rather, the financial advantage is words, and words are not pledged for payment. Rashi explains: to the injured person.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[4].en. The clean text there reads: \"her marriage contract payment ever: perhaps she will die and her husband will inherit her, and it turns out that they were not making\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[15].en. The clean text there reads: \"they said about usufruct property\" - that she can sell it\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-negation) at rashi[16].en. The clean text there reads: \"and the husband does not take it back from the buyers, since\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (rashi-polarity) at rashi[21].en. The clean text there reads: \"in her marriage contract, and the groom accepts responsibility for it,\"."
+   },
+   "F12": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Sefaria's sentence 'This offsets the wife's potential loss' blurs משום דאיכא רווח ביתא: the household gain is what she would lose, not an offset. The same passage first states that she still incurs a loss, so the learner is not left believing the opposite: minor.",
+    "ownerLayer": true
+   }
+  },
+  "mc1-89a-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (coherent-name-swap) at sugyot[1].display.whats. The clean text there reads: \"Abaye says that since the financial advantage has come up, something should be said about it: it belongs to the wife. He argues that if it belonged to the husband, the conspiring witnesses could say t\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (speaker-swap) at sugyot[0].argumentFlow[0].speaker. The clean text there reads: \"Rav Idi bar Avin (continued from 88b), quoting a teaching\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[0].learning.coreMove. The clean text there reads: \"Abaye separates two kinds of property. What was said about usufruct property would not be said about guaranteed property, which Rashi explains is the dowry written in the marriage contract.\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (layer-swap) at sugyot[1].quizSeeds[0].answer. The clean text there reads: \"He says that there is a gain for the household. Rashi explains that even if the husband takes the money, it is good for the wife to sell, so that her support is available in her home with plenty.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (polarity-flip) at sugyot[2].misconceptions[0].correction. The clean text there reads: \"The Gemara rejects this. Even with the ordinance she could sell usufruct property for its financial advantage, so the mishna must speak of a wife who has none.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-negation) at rashi[3].en. The clean text there reads: \"all of it, since they say, \"he gave it to her\". But now, perhaps she is not going to collect\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-polarity) at rashi[21].en. The clean text there reads: \"in her marriage contract, and the groom accepts responsibility for it,\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[38].en. The clean text there reads: \"we say to her that she should sell, we cause the buyer a loss,\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S3",
+    "reason": "Reports the planted change SEED-05 (out-of-range) at sugyot[1].learning.takeaway.text. The clean text there reads: \"Rava rules that the financial advantage is the wife's. The Sages instituted the profit for the husband, but not the profit of the profit.\"."
+   },
+   "F11": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Rashi's הואיל ועל כרחה היא מוכרתה is in no field. The step still follows from the Gemara's own premise כל לגבי בעל ודאי מחלה ליה, which the write-up gives ('Where her husband is concerned'), and the takeaway shows she would be told to sell, so this is a secondary detail, not a missing premise."
+   }
   }
  }
 }

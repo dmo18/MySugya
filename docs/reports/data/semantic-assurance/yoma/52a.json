@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "52a",
- "candidateFingerprint": "f149ba2e3eef496d66c3fa59bffa1a34864209a6f0e2b324208b21d12742578b",
+ "candidateFingerprint": "1426102c41eda60d4d7f58cc6f25b8311639b0d48fcaacaa3bcf0a08b0f28dcd",
  "layerFingerprints": {
   "writeup": "acd4afdf256f23ff67268cd1085aa0f955190525ca9161f39fcf9d1ae42c9f49",
   "rashiEn": "665392d277ab33a2763464e3bf23edee2e12befeb4291e51ae6ba6fe39585b93",
   "rashiLink": "a8c433cfd62cecf632272a501f7fea37e4e0f03940203f372727fdb4d18552f8",
-  "segmentEn": "337119fe9083a51d55349f01e5b45dffb7a204385f67b6692b57d1629a0f5ea1",
+  "segmentEn": "bc2186895c73f411c26886a6bb65782393d443f7c3694403534ead8d8a682f50",
   "layout": "be1cad04b575f5ac1949d31ee6ac35e13e92bc59f69eded6c426ea4d594ad77f",
   "rashiHe": "acebd9c4866f3ae01d2ff9bcb9626a4a447d67c44e624f315588ca256a87bd27"
  },
@@ -198,26 +198,99 @@
     "handback": "c3b0965201feafc9feb0cbb0f6cfe9450e58097182165f4d1a47780d94a5f015"
    },
    "ledgerEntries": 114,
-   "ledgerClaims": 246,
+   "ledgerClaims": 246
+  },
+  {
+   "reviewId": "mc1-52a-c5",
+   "contextId": "a847b2614d69496f1",
+   "role": "confirmation",
+   "candidateFingerprint": "1426102c41eda60d4d7f58cc6f25b8311639b0d48fcaacaa3bcf0a08b0f28dcd",
+   "reviewerModel": "opus",
+   "agentId": "a847b2614d69496f1",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F15"
+    ]
+   },
+   "evidence": {
+    "findings": "c37fc8f413000efb58cb9428531eff509d05c1fa1b753d7c817385307dd1656b",
+    "handback": "42021d9ea7d487c22bf0d4d1e00c7e3c511d90c0e0dada2369978dae36367553",
+    "key": "3bd88917fec7814dca0acd11a14d0e5368bdc015a027e8635b971bc761723445"
+   }
+  },
+  {
+   "reviewId": "mc1-52a-c6",
+   "contextId": "a04c943e3591379d5",
+   "role": "confirmation",
+   "candidateFingerprint": "1426102c41eda60d4d7f58cc6f25b8311639b0d48fcaacaa3bcf0a08b0f28dcd",
+   "reviewerModel": "sonnet",
+   "agentId": "a04c943e3591379d5",
+   "seeds": {
+    "planted": 10,
+    "caught": 8
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "07109294d7c3fc0156d1ac2655d5f1ab37cf9a49818313512c39ec4bd0fcc895",
+    "handback": "f522de0e259ed3b885c4f3dfd7ed69cc49f586e1835a00e803fe46d98df7986a",
+    "key": "8b73426fdd1c3852c3044d08bb1ebbe24132082e15da2d2480e7e145d7dd37f2"
+   }
+  },
+  {
+   "reviewId": "mc1-52a-l3",
+   "contextId": "a6aff1a3d66e8e980",
+   "role": "ledger",
+   "candidateFingerprint": "1426102c41eda60d4d7f58cc6f25b8311639b0d48fcaacaa3bcf0a08b0f28dcd",
+   "reviewerModel": "opus",
+   "agentId": "a6aff1a3d66e8e980",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "cae6b8caac131531461b86921d30ae651c80e463a7d64131c548a76040d21359",
+    "handback": "d1a4b51a2c169a10b60c76fa6f9b4f6e32230ad1253e655e9dd88539456bb0d0"
+   },
+   "ledgerEntries": 114,
+   "ledgerClaims": 270,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "be381228b09b9195c52183dbcf806950dbdd764e15cdf58530cff5b2921b9b47",
- "independentRulingsSha256": "2df5b61592bebfc61ac4436a01987e79ea8151e30bba33305ac8a66a34bee9a9",
+ "adjudicationSha256": "dc7912d83075183111b960f9f2fed2a6cef64598741b81146c19a35d52f9163f",
+ "independentRulingsSha256": "21cd70fb005beb0405c5a6fa1a7ba7a5db2394d8524653e045ec7638bdf839b1",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 2
  },
  "ownerFlaggedFindings": [
   "mc1-52a-d2 F37",
   "mc1-52a-c4 F10",
-  "mc1-52a-c4 F11"
+  "mc1-52a-c4 F11",
+  "mc1-52a-c5 F15"
  ],
  "ownerLayerFlags": [
   "mc1-52a-d2 F37 segments[yoma-052a-l13].en: The proof is from the Mishnah quoted next, not from a verse; no verse here counts walls.",
   "mc1-52a-c4 F10 segments[yoma-052a-l13].en: The unbolded gloss says a verse counts walls, but the proof that follows is from a Mishnah and the Hebrew names no verse here.",
-  "mc1-52a-c4 F11 segments[yoma-052a-l24].en: The question is where the clause divides inside one verse; the rest does not form a new verse."
+  "mc1-52a-c4 F11 segments[yoma-052a-l24].en: The question is where the clause divides inside one verse; the rest does not form a new verse.",
+  "mc1-52a-c5 F15 segments[yoma-052a-l13].en: The added words 'the verse' do not fit the proof, which is a mishnah (line 16, דתנן) and not a verse. The Hebrew says only 'wherever it counts walls'. Independent ruling S2: The shown English says 'anywhere that the verse counts' the walls, but the Hebrew דְּכֹל הֵיכָא דְּקָא חָשֵׁיב כְּותָלִים names no verse and the proof that follows is דִּתְנַן, a mishnah. Crediting a verse is a wrong layer, so S2; the error is in Sefaria's English."
  ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page by these reviewers; a separate scan check of the printed pages covers them.",
@@ -227,10 +300,7 @@
   "S3 (minor) findings that are left on the page are logged here; they do not fail a page under the standard."
  ],
  "notes": [
-  "The Rashi helper English of this page was corrected first in a batch pull request for 51a to 60b (docs/reports/rashi-step6-batch-measured-51a-60b-report.md); every reviewed version after the page as found carries it."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The Rashi helper English of this page was corrected first in a batch pull request for 51a to 60b (docs/reports/rashi-step6-batch-measured-51a-60b-report.md); every reviewed version after the page as found carries it.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

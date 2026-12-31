@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "67b",
- "candidateFingerprint": "44aa4d5474a9c1c56ad384536e5f2c227fad2bafb038e1dc1e9b8448010a937f",
+ "candidateFingerprint": "d1c681b5c4440a212cfb1c801730597db0f5734ff56f401070084636763ee97c",
  "layerFingerprints": {
   "writeup": "52f0fc8b4d1898ca154c23b59f3ca51cce9a57d631ad1176f98d1525c4e74f2e",
   "rashiEn": "6e949a795d0d15ad05545b1e193d5eadd28005cd34560c66a2eb2650fff6583b",
   "rashiLink": "9da2c6bcf25c7ec071f74b614649872bd347aa663a417097065c5987f16e1ecd",
-  "segmentEn": "ec50f78f71e1b38ebac3e481e7a578a51fa99cf1bc171e871d675ff609e7193c",
+  "segmentEn": "39f085e3b2ff7fdbae7891799b7bd787b2e196761f35d9ad8ac831d9bbf26895",
   "layout": "29c9b24599cf470fe766d163f8289287dbbd296fada7d097a143de6cd0c2eba6",
   "rashiHe": "c740781d73500e317b11809a03f5fdcce332b86e9efc10ae8f1f8b4f5c55f3ff"
  },
@@ -100,16 +100,83 @@
     "handback": "4a222ef73b9674f816c9cec96657a82a74957cf066844c45887d04758870014e"
    },
    "ledgerEntries": 280,
-   "ledgerClaims": 440,
+   "ledgerClaims": 440
+  },
+  {
+   "reviewId": "mc1-67b-c3",
+   "contextId": "a42007fe202d0ae1c",
+   "role": "confirmation",
+   "candidateFingerprint": "d1c681b5c4440a212cfb1c801730597db0f5734ff56f401070084636763ee97c",
+   "reviewerModel": "opus",
+   "agentId": "a42007fe202d0ae1c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "8b4643ed46be113912777e7c233aea37bdb24c6623d154c81e56012bd1a1f683",
+    "handback": "4585fc9f45298f9f3e8eec195e92f7e170ec45e0582594987a4b21213cad641e",
+    "key": "ae84759c791a33365ad6b464c5e825a4cf5fce7db8e803da490ced211cc36c79"
+   }
+  },
+  {
+   "reviewId": "mc1-67b-c4",
+   "contextId": "a645502de480a4da3",
+   "role": "confirmation",
+   "candidateFingerprint": "d1c681b5c4440a212cfb1c801730597db0f5734ff56f401070084636763ee97c",
+   "reviewerModel": "sonnet",
+   "agentId": "a645502de480a4da3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "211c75e24c937fe8f8241e7c8b1c025210c71a3ff551061f12d3dbc363d0b71a",
+    "handback": "8fbd81dfb80a1d32f27f26cad07d5a8a9ca9bca5032ea7e3756812b0f6a74adb",
+    "key": "1813c9ceb40a659a3414477bfa9b250ad268773d72714ae01e37a07d5883c856"
+   }
+  },
+  {
+   "reviewId": "mc1-67b-l2",
+   "contextId": "a48368efb18849c95",
+   "role": "ledger",
+   "candidateFingerprint": "d1c681b5c4440a212cfb1c801730597db0f5734ff56f401070084636763ee97c",
+   "reviewerModel": "opus",
+   "agentId": "a48368efb18849c95",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "9cfe3f3ce9cae3f331ba9e3fcd61f962abd7418f7b45e40bbd323fbf419b0c8f",
+    "handback": "41187be32eb58edb34c41036a3aa530881370396b89dd1e99dc22c0d292222b3"
+   },
+   "ledgerEntries": 280,
+   "ledgerClaims": 411,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "2402e80bdd21a4837101a26373d5e2646ef57977a56ff556d9ee1f2e9af50f56",
- "independentRulingsSha256": "9494dcf01970e917b15de50b28df7d19fdbdbfc28af6b4c86e841f13d27146b5",
+ "adjudicationSha256": "6d5ccdc20fa5e5e24a95a66fa4e25903ecd9ee02682da2005f952be67725dcc9",
+ "independentRulingsSha256": "277a2d262f2677f7b7b1b4d0d633b92edb47a02872a2290e8c64d113d9e8a076",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 3
  },
  "ownerLayerFlags": [
   "mc1-67b-c1 F14 (S3), segments[kiddushin-067b-l24].en: The added gloss widens the objection to every capital prohibition. The Hebrew says only \"not to the son\", and Rashi (entry 59) explains: her husband's son, but other relatives not."
@@ -123,10 +190,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before the first measured version.",
   "The first versions were each reviewed once; the two final reviews, on opus and sonnet, read exactly the final page. The lead ran on opus and the independent adjudicators on sonnet.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

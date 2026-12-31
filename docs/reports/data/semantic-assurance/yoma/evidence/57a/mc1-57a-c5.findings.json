@@ -1,0 +1,268 @@
+{
+ "reviewId": "mc1-57a-c5",
+ "daf": "57a",
+ "pageReading": "Lines 1-4: the Sadducee's words from 56b continue (you are certainly impure, 'her impurity was in her skirts'); Rabbi Hanina answers from 'who dwells with them in the midst of their impurity'. Lines 4-10: can what is learned by hekkesh teach by hekkesh? Answers: from it and something else, so not a hekkesh; for the one who holds it is one, only places are learned from each other, or outside was learned from inside at once. Lines 10-18: he sprinkles opposite the curtain, not on it; Rabbi Elazar son of Rabbi Yosei saw Yom Kippur drops in Rome, known because made in order; the like was learned of the communal error bull. Lines 18-22: the same report for the communal error bull and idolatry goats, known because not in order. Lines 22-32: bloods mixed (Rashi: before any was given): Rava, one set for both; Rabbi Yirmeya objects from 'and he shall finish atoning' that the goat's above precedes the bull's below, and gives two full sets. Lines 33-40: mixed in the last sprinklings (Rashi: after the bull's one above): Rav Pappa, seven below for both then one above for the goat; Rava objects that above must precede below. Line 41 is the catchword; no final order is given here.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew",
+   "quote": "you are certainly pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ודאי טמאים אתון"
+   },
+   "problem": "Rashi says you are certainly impure; the English says pure.",
+   "fix": "you are certainly impure"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "that in sacred matters one does learn an analogy from an analogy.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "דאין למדים בקדשים היקש מן ההיקש"
+   },
+   "problem": "Rashi says one does NOT learn an analogy from an analogy in sacred matters. The English says one does, which removes the difficulty.",
+   "fix": "that in sacred matters one does not learn an analogy from an analogy."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another printed line",
+   "quote": "regarding the sprinklings of the Holy [the innermost place]. 'And if you wish, say: outside",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "היקש הלמד מן ההיקש שהרי בהיקש"
+   },
+   "problem": "This is the English of Rashi line 31, not of line 21. Line 21 says this is not a case of an analogy that learns from an analogy, since in the (first) analogy.",
+   "fix": "a case of an analogy learning from an analogy, since in the"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English belongs to another printed line",
+   "quote": "a case of an analogy learning from an analogy, since in the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "במתנות הקודש: ואי בעית אימא חוץ"
+   },
+   "problem": "This is the English of Rashi line 21. Line 31 ends the comment about the sprinklings of the Holy and opens the comment on 'if you wish, say: outside'.",
+   "fix": "regarding the sprinklings of the Holy [the innermost place]. 'And if you wish, say: outside"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Both objections about mixed blood turn on order: Rabbi Yirmeya says the bull's blood is finished before the goat's, and Rava says that above is given before below.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "הקדש כלה דם הפר ואחר כך כלה דם השעיר"
+   },
+   "problem": "The mixed blood discussion stands on lines 22 to 40, in the second topic. This topic is lines 1 to 10 and has no mixed blood, Rabbi Yirmeya or Rava.",
+   "fix": "Delete the sentence from both fields."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha is in accordance with Rabbi Hanina.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אפילו בזמן שהן טמאין שכינה שרויה ביניהן"
+   },
+   "problem": "Rabbi Hanina answers a Sadducee about the Divine Presence. No line states a halacha or rules like him, and the rest of the topic is analytical.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source",
+   "quote": "Rabbi Yirmeya objects from the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "והתורה אמרה וכלה מכפר את הקדש"
+   },
+   "problem": "Rabbi Yirmeya objects from a verse: 'and the Torah said'. He cites no Mishnah.",
+   "fix": "Rabbi Yirmeya objects from the Torah's words 'and he shall finish atoning for the holy place'"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed position",
+   "quote": "Rabbi Yirmeya accepts Rava's single set",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "הא קא יהיב למעלה דשעיר מקמי מטה דפר"
+   },
+   "problem": "Rabbi Yirmeya rejects Rava's single set, because it gives the goat's above before the bull's below, and requires two sets.",
+   "fix": "Rabbi Yirmeya rejects Rava's single set"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three cases of mixed blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "נתערבו לו דמים בדמים במתנות האחרונות"
+   },
+   "problem": "This amud has two cases of mixed blood (line 22 and line 33), and the same field goes on to list only a first and a second.",
+   "fix": "the two cases of mixed blood"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 communal turned into individual",
+   "quote": "drops of the individual bull and the idolatry goats",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "דמים של פר העלם דבר של צבור"
+   },
+   "problem": "The bull is the one for a communal error (of the tzibbur), as the step's own text says. The label calls it an individual's bull.",
+   "fix": "drops of the communal-error bull and the idolatry goats"
+  },
+  {
+   "id": "F11",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss at odds with the page",
+   "quote": "both of whose blood is also sprinkled on the curtain",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-057a-l14",
+    "quote": "וְדִילְמָא דְּפַר הֶעְלֵם דָּבָר שֶׁל צִבּוּר"
+   },
+   "problem": "The unbolded gloss says this blood is sprinkled on the curtain. Lines 10 to 11 say opposite the curtain and not on it, and lines 17 to 18 say of this very bull that the drops would not touch it.",
+   "fix": "both of whose blood is also sprinkled toward the curtain",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-057a-l22].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss looser than Rashi",
+   "quote": "before he finished all the sprinklings",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-057a-l22",
+    "quote": "נִתְעָרְבוּ לוֹ דָּמִים בְּדָמִים,"
+   },
+   "problem": "The gloss places the mixing at any point before the end. Rashi (line 53) places it before he had given any of it inside, which is what separates this case from the one on line 33.",
+   "fix": "before he had begun the sprinklings",
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S3",
+   "rule": "P18 Hebrew term without a gloss",
+   "quote": "the inner place teaches the Heichal all at once",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "לחזור וללמוד על ההיכל בבת אחת"
+   },
+   "problem": "Heichal is never explained in the topic or the glossary; a reader who is not learned may not know it is the outer 'outside' of the answer.",
+   "fix": "the inner place teaches the Heichal (the Sanctuary, outside the curtain) all at once",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 181,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Whether the passage opened with ותנן on line 15 is a Mishnah or a baraita: the page alone cannot decide (P19).",
+  "The Talmud page numbers Rashi cites were compared with the Hebrew line only, not with those tractates.",
+  "The Hebrew letters against a printed Vilna page."
+ ]
+}

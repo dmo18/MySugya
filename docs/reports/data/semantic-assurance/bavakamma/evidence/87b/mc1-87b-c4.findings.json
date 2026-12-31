@@ -1,0 +1,253 @@
+{
+ "reviewId": "mc1-87b-c4",
+ "daf": "87b",
+ "pageReading": "L1-2 Rav: the Torah gave the father only the gain of youth. L2-4 Rabbi Elazar objects from a Hebrew slave; L4-5 Abaye: Rav concedes loss of work. L5-9 objection from a baraita on others injuring a minor daughter; loss of work. L9-12 contradiction from a second baraita; L13-14 dependent or not on his table. L14-24 challenge from the daughter needing food; surplus. L24-25 challenge on the second baraita; L25-29 insists only on loss, found object, bodily pain. L29-33 the daughter; insistent father. L33-34 segulla: Rav Chisda scroll, Rabbah bar Rav Huna palm. L34-37 Reish Lakish and Rabbi Yochanan, even a wound; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 meaning reversed, P7",
+   "quote": "he is obligated, since the work of his hands is his",
+   "hebrew": {
+    "src": "r",
+    "lines": 4,
+    "quote": "פטור הואיל ומעשה ידיו שלו"
+   },
+   "problem": "Rashi says he is exempt, the English says obligated.",
+   "fix": "he is exempt, since the work of his hands is his"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "(Bava Metzia page 12b): \"The found object of his minor son and daughter,",
+   "hebrew": {
+    "src": "r",
+    "lines": 8,
+    "quote": "זיכתה לו: מודה רב בשבת"
+   },
+   "problem": "The English is not of this line; it translates the citation of the found-object Mishnah in the line at n=24.",
+   "fix": "it gave him. \"Rav concedes about loss of work\" - that we give"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "it gave him. \"Rav concedes about loss of work\" - that we give",
+   "hebrew": {
+    "src": "r",
+    "lines": 24,
+    "quote": "מציאת בנו ובתו"
+   },
+   "problem": "The English is not of this line; it belongs to the line at n=8.",
+   "fix": "(Bava Metzia page 12b): \"The found object of his minor son and daughter,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 meaning reversed, P7",
+   "quote": "the Merciful One did grant him",
+   "hebrew": {
+    "src": "r",
+    "lines": 9,
+    "quote": "לא זכי ליה רחמנא"
+   },
+   "problem": "Rashi says the Merciful One did not grant him; the 'not' is missing.",
+   "fix": "the Merciful One did not grant him"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "One who injures his minor daughter is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     7
+    ],
+    "quote": "החובל בבתו קטנה פטור"
+   },
+   "problem": "The baraita says one who injures his own minor daughter is exempt.",
+   "fix": "One who injures his minor daughter is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].quizSeeds[0].question",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbah bar Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "חסדא אמר ספר תורה רבה בר רב הונא אמר"
+   },
+   "problem": "The Torah scroll is Rav Chisda's view and the date palm Rabbah bar Rav Huna's. The topic calls them Rav Huna and Rabbah bar Rav Chisda.",
+   "fix": "Rav Chisda (Torah scroll); Rabbah bar Rav Huna (date palm)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ורבי יוחנן אמר אפילו פציעה"
+   },
+   "problem": "'Even a wound' is said by Rabbi Yochanan, not the Gemara.",
+   "fix": "Rabbi Yochanan"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha is in accordance with Rabbi Elazar.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אפילו רבי אלעזר לא קמיבעיא ליה אלא חבלה"
+   },
+   "problem": "The page states no ruling; the topic is cut off, and Rabbi Elazar only asked a question.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim rests on lines outside the topic's range",
+   "quote": "A segulla for an injured minor is a Torah scroll according to Rav Chisda, and a date palm that gives dates according to Rabbah bar Rav Huna.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "מאי סגולה רב"
+   },
+   "problem": "This topic ends at line 24; the explanation of segulla stands on lines 33 to 34 and belongs to the fourth topic.",
+   "fix": "Delete the second sentence of the takeaway"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "Rashi cites the baraita",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "והרי מציאה. דתנן בשנים אוחזין"
+   },
+   "problem": "Rashi cites a Mishnah (תנן, Bava Metzia, chapter Two are holding), not a baraita.",
+   "fix": "Rashi cites the Mishnah"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number, lowered for doubt",
+   "quote": "three words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "פציעה ס\"ד אפילו רבי אלעזר לא קמיבעיא ליה אלא חבלה"
+   },
+   "problem": "The Gemara's distinction uses two words, petziah and chavalah, and only two are named.",
+   "fix": "two words",
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].type"
+   ],
+   "severity": "S3",
+   "rule": "P4 loose step type",
+   "quote": "support",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     22
+    ],
+    "quote": "לא כל שכן בתו"
+   },
+   "problem": "This step strengthens the objection; 'support' fits loosely.",
+   "fix": "objection",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Outside sources and other editions",
+  "Verse text of Deuteronomy checked from memory only"
+ ]
+}

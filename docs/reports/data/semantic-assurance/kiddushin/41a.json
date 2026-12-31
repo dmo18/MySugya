@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "kiddushin",
  "daf": "41a",
- "candidateFingerprint": "3abf2a5592ceab7f76ed759d78b3fdcbfd3e0e2d7e766947ddfd4dcf365368b9",
+ "candidateFingerprint": "afdcc8b68baf80ee3ebc406abc63871c3deb5a3c882cd42ddb09699b9b360503",
  "layerFingerprints": {
   "writeup": "0c1112051aa7fa3b80ce1a5386a410a93eefa1f7598b80fca86f0c1a780a5059",
   "rashiEn": "0081709bf163634c9b4c71d945f7028d7119ef9f16a22aecd1ed7688ed6fa125",
   "rashiLink": "c024956ef7199ac64d86efc74a70787b00a7d5fd83f93e6ba6d8fe76db872661",
-  "segmentEn": "b800a76b90c0de61e826f5ccf26af4203b9d6b6792f2c79226104d644726ec68",
+  "segmentEn": "fb0a9b54703c44632bd72ca58946ef9e0f59a28f50bbb1a28153c5cd57a92513",
   "layout": "ebb172a380d113ed1b3cae081de9f7057025c78c3b09aef3703b3fc999260923",
   "rashiHe": "9d20ad124a4a7ad488f843af8f411011d2fc9cab8d0dd4fdb0731e7cbab1e325"
  },
@@ -123,16 +123,83 @@
     "handback": "0f752b6b03aa77134759ca612effe98007ead753c16cccfa8cd99baa8b53a947"
    },
    "ledgerEntries": 321,
-   "ledgerClaims": 430,
+   "ledgerClaims": 430
+  },
+  {
+   "reviewId": "mc1-41a-c3",
+   "contextId": "a30c1143434c24ab1",
+   "role": "confirmation",
+   "candidateFingerprint": "afdcc8b68baf80ee3ebc406abc63871c3deb5a3c882cd42ddb09699b9b360503",
+   "reviewerModel": "opus",
+   "agentId": "a30c1143434c24ab1",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "8191545f0d3bcd75865f7f2ae9c98652c9e97482c8cbf50bbe77d5a9e4cc519e",
+    "handback": "e7e056aaa44a2ff0d63b36d5c8b4168dd4aa5a1a325b780d708e68cf8f7b6c4e",
+    "key": "2f26db587bfbe6c2ed051d576a8cbcb23431bcf4be5f46e7446bb0073e5cfc24"
+   }
+  },
+  {
+   "reviewId": "mc1-41a-c4",
+   "contextId": "ab91d18471425ecd9",
+   "role": "confirmation",
+   "candidateFingerprint": "afdcc8b68baf80ee3ebc406abc63871c3deb5a3c882cd42ddb09699b9b360503",
+   "reviewerModel": "sonnet",
+   "agentId": "ab91d18471425ecd9",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "fd11528025898627bb8c044590d9c29a48da16d53f8e135b47f0a349589fcacc",
+    "handback": "9542c4d5528f56aaa262deefca483b7e22d961efa5bed8748277291c546df377",
+    "key": "5ce4439c0555ce5d50b5024858db33f25e6387c178a77006dc06d49bc281fe10"
+   }
+  },
+  {
+   "reviewId": "mc1-41a-l3",
+   "contextId": "af241a8253573a6b4",
+   "role": "ledger",
+   "candidateFingerprint": "afdcc8b68baf80ee3ebc406abc63871c3deb5a3c882cd42ddb09699b9b360503",
+   "reviewerModel": "opus",
+   "agentId": "af241a8253573a6b4",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "b268dd466c8efa5bb5890d7ddd6e1e257baaa3639cbe49b334b9391788205b23",
+    "handback": "48025538248a2b0d1e20cb55fee664a96cb8f7a91c7b4f7637e57c9ae10b5994"
+   },
+   "ledgerEntries": 321,
+   "ledgerClaims": 440,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "004e1045723692a5c237578e30dafd0842a53efd14a4770586a0764ba3e3080d",
- "independentRulingsSha256": "d505374a6416df014d965f7976593e78d51d67e3309936eb8c3685cf20e5014c",
+ "adjudicationSha256": "0722d1cfef448649f88ea23174ec98d32c7e067c2cf86c4d6e35e66d1eab86ca",
+ "independentRulingsSha256": "f0d1649b3c127f615245c8a4a5ff3ca6ab623ce2e11949311827b91825d9fa6a",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -148,10 +215,7 @@
   "The shown Sefaria English was checked against outside sources by two blind checkers on two models where the first reviews or the lead flagged it.",
   "The second review of the first round (d3) ran on haiku, because the sonnet reader stopped on a usage limit before writing any finding. The final reviews are on opus and sonnet.",
   "Nothing on this page had to change after the first round, so all four reviews read the same version.",
-  "The claim ledger of the final version was made twice. The first auditor's closing report was too short for the rules or did not carry its id, so a new auditor did the whole ledger again; only the second is filed. Both recorded the same minor defects and nothing serious."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The claim ledger of the final version was made twice. The first auditor's closing report was too short for the rules or did not carry its id, so a new auditor did the whole ledger again; only the second is filed. Both recorded the same minor defects and nothing serious.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "74b",
- "candidateFingerprint": "55bdd45700a9928bac76aa25f6b3c21aabbcbdefde1d75aa343810b21e878023",
+ "candidateFingerprint": "c0ac26a64df7c926c55c2914e368e5e3c718134ee9d5017e68519e1c469314a2",
  "layerFingerprints": {
   "writeup": "89cc9798267b7395fc334799dce3cbbb3661d4814dadd53037a9ca2854d9d997",
   "rashiEn": "2b96b9bdf372235e4bfdef22ef8d04abc376073bfc4926cea15d3325d9c2ffcb",
   "rashiLink": "e6fb6085208c6ed4884931a13844f93b297cf1d0740dec45fd59683469240e1a",
-  "segmentEn": "c53c79755786e0c914af2caed8f17423c12888240a9dfa04ed85a1a86bfcc724",
+  "segmentEn": "6336dd03e42016c3bffc9004d89aaf438be1ac9a5a7aa05791cb5961a2c96547",
   "layout": "1f77503007cf9534c705a32c0c0ffcffeeaf1e2a6916e12ec02c0f21c01061cd",
   "rashiHe": "f1d7114234b1a5c6325925b383f99c7ac1b4b0fee50bd72610329370148aead8"
  },
@@ -124,16 +124,83 @@
     "handback": "36be134af88869566b60d9f7e36a9909a000e823946f3b09527d8c957788ff00"
    },
    "ledgerEntries": 231,
-   "ledgerClaims": 399,
+   "ledgerClaims": 399
+  },
+  {
+   "reviewId": "mc1-74b-c3",
+   "contextId": "aa87bbd3a244def4d",
+   "role": "confirmation",
+   "candidateFingerprint": "c0ac26a64df7c926c55c2914e368e5e3c718134ee9d5017e68519e1c469314a2",
+   "reviewerModel": "opus",
+   "agentId": "aa87bbd3a244def4d",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "6400714b9330b6593fdf1307855eb50a976dd9571682c9ee93c6edcea7d41f66",
+    "handback": "55f79f9079f039728f5a2d7a0af368761c62d6258a26a3d6daf9e552241f7ac1",
+    "key": "cc7be8d5a3050104e9cb4cc6c8a9c69b963b5668f3a62e0093f9ae1c2f89a3e2"
+   }
+  },
+  {
+   "reviewId": "mc1-74b-c4",
+   "contextId": "af2141c845fba6094",
+   "role": "confirmation",
+   "candidateFingerprint": "c0ac26a64df7c926c55c2914e368e5e3c718134ee9d5017e68519e1c469314a2",
+   "reviewerModel": "sonnet",
+   "agentId": "af2141c845fba6094",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "704cb76f2a862eb77a593f9e3f92f629ece7fc37bbd31edd267ba6b384fe59e5",
+    "handback": "f4cc56dcee1af1d75904581515ca018b84fac9cad521615530058c147d36f9c4",
+    "key": "931287abaf564ec2329c4f145fdbfd0487f08544f5f8cebc4c5361f1a7d05ba1"
+   }
+  },
+  {
+   "reviewId": "mc1-74b-l2",
+   "contextId": "ac6738edcd35601f0",
+   "role": "ledger",
+   "candidateFingerprint": "c0ac26a64df7c926c55c2914e368e5e3c718134ee9d5017e68519e1c469314a2",
+   "reviewerModel": "opus",
+   "agentId": "ac6738edcd35601f0",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f95a2261df35332b6c02dacf7031bf09618ff935cf0dc5915ef68b398826e059",
+    "handback": "fb1b8322320c8c871cf2a5cdf4bdcdbbe47d9a71e0a2887e95f7ba1b3dde50f0"
+   },
+   "ledgerEntries": 231,
+   "ledgerClaims": 414,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "21c7ec4dbc6aaca13b50baee6a3c17167f7acc061980f3ba9721b1ebb2ca9c22",
- "independentRulingsSha256": "10b2f0f020d55b41c97998440211e365102a5c10769aa49fe647259852ebaa83",
+ "adjudicationSha256": "8cefcb2bc155fe99cdfab528a6fa922cd145e0e1be3e1eeaf30c9d576420aa3f",
+ "independentRulingsSha256": "88e01c2792f2c2ed55722efa3b4eb46d79cd0a0ed41dcd86483373738f10f544",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 0
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -148,10 +215,7 @@
   "The hand-back texts of the two discovery reviews were lost before they were filed; their findings, seed keys and agent ids are kept (provenance not-recorded).",
   "The Rashi helper English and placement of 71a to 80b were corrected in a batch pull request (docs/reports/rashi-step6-batch-measured-71a-80b-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md).",
-  "Discovery review mc1-74b-d1 caught 7 of 10 planted errors and is not valid as a review; its findings were still ruled on. mc1-74b-d2 (9 of 10) is the first pass."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Discovery review mc1-74b-d1 caught 7 of 10 planted errors and is not valid as a review; its findings were still ruled on. mc1-74b-d2 (9 of 10) is the first pass.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

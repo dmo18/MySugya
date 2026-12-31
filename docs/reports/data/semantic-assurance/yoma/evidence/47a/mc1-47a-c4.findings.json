@@ -1,0 +1,222 @@
+{
+ "reviewId": "mc1-47a-c4",
+ "daf": "47a",
+ "pageReading": "Lines 1-4 Mishnah: spoon and pan brought; he scoops his two handfuls into the spoon, each by the size of his hands; pan in right, spoon in left. 5-12 Gemara: the pan was already taught; there coals, here incense (baraita), then the scooping and why a spoon. 13-22 impossible otherwise: one bringing not two; pan on the handfuls would need his teeth; as with the princes. 22-26 native and stranger; larger load, and hot versus cold. 27-42 R. Yishmael ben Kimchit: four kav, zered (arsan per Rabba bar Yonatan citing R. Yechiel, or semen per R. Abbahu), Yeshevav and Yosef serve, Kimchit's seven sons. 43-48 baraita no measure for kometz; question about chafina left open. 48-50 baraita on how the kometz is taken; 51 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three full hands",
+   "problem": "The Hebrew is מלא חפניו, his two hands full; nothing says three.",
+   "fix": "two full hands",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "חפן מלא חפניו"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].answer",
+    "sugyot[1].visualizableElements[1].item",
+    "sugyot[1].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "problem": "The Gemara says one bringing and not two (ולא שתי הבאות). The write-up says three bringings or three trips, against the Hebrew and Rashi 4.",
+   "fix": "one bringing, not two; two trips would be two bringings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "הבאה אחת אמר רחמנא ולא שתי הבאות"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker / P8",
+   "quote": "R. Yechiel bar Yonatan",
+   "problem": "The Hebrew is Rabba bar Yonatan in the name of R. Yechiel; the names are swapped.",
+   "fix": "Rabba bar Yonatan, who said in the name of R. Yechiel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "רבה בר יונתן אמר רבי יחיאל"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "R. Abbahu's view is the halacha.",
+   "problem": "The page states no ruling; R. Abbahu's verse exposition only supports one of two explanations of a saying.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ואיכא דאמרי בשכבת זרע וכדרבי אבהו"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "The spoon is used because the other ways fail",
+   "problem": "A takeaway about the spoon and one bringing (lines 13 to 22) stands in the topic on lines 27 to 42.",
+   "fix": "Delete the sentence from this topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "משום דלא אפשר"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "The word machta covers two pans on this page",
+   "problem": "A sentence about the two pans (lines 5 to 10) stands in the topic about R. Yishmael ben Kimchit.",
+   "fix": "Delete the sentence from this topic.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "מחתה דגחלים והכא מחתה דקטורת"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "from it with his fist,' not that he should make a vessel to measure",
+   "problem": "This line is about pregnant women for whom zerid and arsan were prepared; the English belongs to Rashi line 41.",
+   "fix": "who are pregnant, they prepared for them zerid and arsan",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "מעוברות תקנו להם זריד וערסן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "who are pregnant, they prepared for them zerid and arsan",
+   "problem": "This line says 'from it with his fist, and not that he should make a vessel to measure'; the English belongs to line 23.",
+   "fix": "from it with his fist,' and not that he should make a vessel to measure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "ממנו בקומצו ולא שיעשה כלי למידת"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "that he should make a measure for the fistful",
+   "problem": "The Hebrew is שלא יעשה, he should not make a measure.",
+   "fix": "that he should not make a measure for the fistful",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "שלא יעשה מדה לקומץ"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-047a-l47a].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss beyond the page",
+   "quote": "This issue is subject to a dispute in the Gemara below.",
+   "problem": "The page has no dispute; Rashi says only that the question is asked further on (49a).",
+   "fix": "The Gemara asks about this below.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-047a-l47a",
+    "quote": "חוֹפֵן וְחוֹזֵר וְחוֹפֵן"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 340,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse references checked from memory, not against a Bible text",
+  "The 49a material Rashi refers to"
+ ]
+}

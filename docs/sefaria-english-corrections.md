@@ -35,6 +35,10 @@ written down so every later page and tractate gets the same treatment.
    an outside checker confirmed. Tell the reader that some lines are known to
    be wrong, and use `--restore` on pages that have corrections so the catch
    rate can be counted. Most other flags are readings that Steinsaltz holds.
+   On 18 random pages (2026-12-30) the same pass flagged 12 of 15 known
+   lines, and one sonnet reader did as well as opus and sonnet together. It
+   cannot see words the English leaves out. Reader brief and results:
+   `docs/reports/note-check-pilot-2026-12-30.md`.
 
 ## How a candidate is ruled
 

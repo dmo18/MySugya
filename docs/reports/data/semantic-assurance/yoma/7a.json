@@ -1,14 +1,14 @@
 {
  "schemaVersion": "1.1",
- "standardVersion": "1.1",
+ "standardVersion": "1.2",
  "module": "yoma",
  "daf": "7a",
- "candidateFingerprint": "fa1b6ba6ff70e481565fa98114363060c715915df5fb7d1fd8fc9da067f38607",
+ "candidateFingerprint": "8f8f64558a36c0ef7e4589cc6eb67b6568e0ee9708b0e1ec85a71ad02d678d8a",
  "layerFingerprints": {
   "writeup": "1b80baaab6e4890e1f6b0612c6c1b7becdd268e08ed3c8688d7d8073c88ba3b9",
   "rashiEn": "3eea5572947f70773c5642201dc9877bb59581d51affd5108d2a8a76c923545d",
   "rashiLink": "8554fb97c5c3d5a46242286531d1519d4bf2c670ac8cd4e6af3befef98cb4f5c",
-  "segmentEn": "b0f92578747067b279d261448177dcfc3fb9ec846043f06a76857dd64ef30b74",
+  "segmentEn": "1b935ed199237d2541d8fc1506888ce2ac21e90e031672925a58a6ca1b4b6d87",
   "layout": "66dda6050795c3091f01cb565de3f7ecd77e7655270f5bb83122cd0889aea502",
   "rashiHe": "9c4098293d8ef32df16c45fc185339d74f8304f90c07909155c14b37ebdd0b25"
  },
@@ -52,10 +52,66 @@
    }
   },
   {
-   "reviewId": "mc1-7a-L",
-   "contextId": "isolated-agent-folder-mc1-7a-L",
+   "reviewId": "mc1-7a-c4",
+   "contextId": "acd46198374e2b086",
+   "role": "confirmation",
+   "candidateFingerprint": "8f8f64558a36c0ef7e4589cc6eb67b6568e0ee9708b0e1ec85a71ad02d678d8a",
+   "reviewerModel": "opus",
+   "agentId": "acd46198374e2b086",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "rejectedBlocking": 1,
+    "ownerFlagged": 2,
+    "ownerFlaggedIds": [
+     "F13",
+     "F14"
+    ]
+   },
+   "evidence": {
+    "findings": "ab565692d17673719d2323bea8d1670914660781c0dbcfb2fae7d6d675588919",
+    "handback": "abaf9a2100848be0994abca7e0de9f55eddaa65827118e7232e9bbe02c51b98c",
+    "key": "f13911ba1e4aea88cc54266bd89c53c7c858484d66655bf1300a643fb189fb3f"
+   }
+  },
+  {
+   "reviewId": "mc1-7a-c5",
+   "contextId": "ae7ea0b932c805ac6",
+   "role": "confirmation",
+   "candidateFingerprint": "8f8f64558a36c0ef7e4589cc6eb67b6568e0ee9708b0e1ec85a71ad02d678d8a",
+   "reviewerModel": "sonnet",
+   "agentId": "ae7ea0b932c805ac6",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F13"
+    ]
+   },
+   "evidence": {
+    "findings": "d92c45a6c605dacc19f4fc2a1a4b8a59d7c8e0c5e5a755d72437f8a38b97dca7",
+    "handback": "dcc8f133018d6138d2f9e38bc11d0adc6ced81d0f635591cedcb94bfce7018f7",
+    "key": "448857e31c8ec7bd070a44602c1a05637a43b6dc3b8a56d442d8aa91e02ea8e3"
+   }
+  },
+  {
+   "reviewId": "mc1-7a-l1",
+   "contextId": "a8b76d5d27fdbba98",
    "role": "ledger",
-   "candidateFingerprint": "fa1b6ba6ff70e481565fa98114363060c715915df5fb7d1fd8fc9da067f38607",
+   "candidateFingerprint": "8f8f64558a36c0ef7e4589cc6eb67b6568e0ee9708b0e1ec85a71ad02d678d8a",
+   "reviewerModel": "opus",
+   "agentId": "a8b76d5d27fdbba98",
    "seeds": {
     "planted": 0,
     "caught": 0
@@ -63,22 +119,34 @@
    "confirmed": {
     "S1": 0,
     "S2": 0,
-    "S3": 0
+    "S3": 1
    },
    "evidence": {
-    "ledger": "e7a5bac39912e43cbf1c68f9e50b708d766e41f1e52ad0b457e0155556deac58"
+    "ledger": "a4718250d2b182359b203db97ff6137e42aeac312bdb70891965753647a63957",
+    "handback": "f5245c96eba51fa8bd400b6fcf78f7cd72b6f62726f2e8ec4da164e4a81461f7"
    },
    "ledgerEntries": 113,
-   "ledgerClaims": 344,
+   "ledgerClaims": 303,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "cdbc2b0e36abb0e11c9a2013667fed6fdb743b6c709ab7e3fe0c9953ef10f5c1",
+ "adjudicationSha256": "1c7d3e1730524d86be686d83fafb4ab139f3ee08a13e1704748db9736086c707",
+ "independentRulingsSha256": "1e9921c5036d2ffd1b554b1a33e893bf24c2d594749e6b7ccf1b56a4bef1935c",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 2
  },
+ "ownerFlaggedFindings": [
+  "mc1-7a-c4 F13",
+  "mc1-7a-c4 F14",
+  "mc1-7a-c5 F13"
+ ],
+ "ownerLayerFlags": [
+  "mc1-7a-c4 F13 segments[yoma-007a-l26].en: Rashi 48 to 50 explains piggul in this passage as intent of outside its place (עון מחשבת חוץ למקומו הקרויה פיגול), and the write-up follows him. The gloss gives the outside its time intent, which Rashi assigns to the notar clause. Independent ruling S2: Sefaria's added gloss gives piggul as intent of after its time, but Rashi on this line says 'עון מחשבת חוץ למקומו הקרויה פיגול'; the gloss contradicts Rashi and the write-up (P10).",
+  "mc1-7a-c4 F14 segments[yoma-007a-l26].en: Rashi 51 to 52 explains notar here as intent at slaughter to eat the offering outside its time (עון מחשבת נותר שחישב בשחיטה), not meat actually left over. The write-up follows Rashi, so the screen disagrees. Independent ruling S2: Sefaria's added gloss makes notar leftover meat, but Rashi says 'עון מחשבת נותר שחישב בשחיטה על מנת לאוכלו חוץ לזמנו', an intention at slaughter; the gloss contradicts Rashi (P10).",
+  "mc1-7a-c5 F13 segments[yoma-007a-l26].en: Rashi 48 says piggul here is the intention of 'outside its place'; intention about time is what Rashi 51 to 52 calls notar. The gloss also gives notar as leftover meat, against Rashi. Independent ruling S2: Both added glosses in Sefaria's English contradict Rashi: 'עון מחשבת חוץ למקומו הקרויה פיגול' for piggul, and 'מחשבת נותר שחישב בשחיטה' for notar (P10)."
+ ],
  "limitations": [
   "All reviewers are instances of one model family; an error that family reads the same way every time would pass every review.",
   "Planted errors are mechanical (names, numbers, direction, layer, bottom line, added sentence, exchanged or reversed Rashi lines). Real errors can be subtler, so recall on real errors is lower than recall on planted ones.",
@@ -87,10 +155,7 @@
  ],
  "notes": [
   "No discovery round was run under the measured process: the page had been repaired earlier after an independent audit, and the two seeded reviews here were run on the page exactly as it stands. Neither confirmed an S1 or S2, so the page was not changed.",
-  "A third blind reviewer (mc1-7a-c2) also reviewed this page and reported no real S1 or S2 (one minor point on Rashi entry 39), but its findings file broke a format rule of the program check, so it is not counted and its file is not kept. Reviewer mc1-7a-c3 replaced it."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "A third blind reviewer (mc1-7a-c2) also reviewed this page and reported no real S1 or S2 (one minor point on Rashi entry 39), but its findings file broke a format rule of the program check, so it is not counted and its file is not kept. Reviewer mc1-7a-c3 replaced it.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-70b-c3",
+ "daf": "70b",
+ "pageReading": "Lines 1-4: Rav Yehuda (continuing from 70a) cites Shmuel against greeting a woman; Rav Nachman: through her husband; Shmuel: not at all; his wife urges letting him go. 4-11: why are you here, the summons shown, state your case. 11-15: why the ban: he vexed an agent of the Sages; then flog him as Rav would; I did something more severe. 15-18: why proclaim him a slave: he calls others slaves, one who disqualifies does so with his own flaw; Rav Nachman: Shmuel spoke of suspicion, not proclamation. 18-29: the litigant claims Hasmonean descent; Shmuel: such a claimant is a slave; objection from Rav's rule on a report made after the case; Rav Mattana supports Rav Yehuda, with the girl on the roof; proclamation. 29-33: contracts torn, pursuit, warning about two families, stones block Nehar Malka. 33-37: proclamations by Rav Yehuda and Rava, Govaei, Durnunita, Bei Kubei (Rav Yosef). 37-41: Shmuel on Pashchur's slaves and brazen priests, Abaye, Rabbi Elazar disagrees with Hosea 4:4; undecided. 41-44: Rabbi Avin bar Rav Adda in Rav's name on testimony. 44-47: Rabbi Chama son of Rabbi Chanina on families of lineage. 47-50: Rabba bar Rav Huna on Israel and converts. 50-53: Rabbi Chelbo, converts like sapachat. 53-54: Rabbi Chama bar Chanina begins, cut off; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which of Rav Yehuda's three acts against the man",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "מאי טעמא"
+   },
+   "problem": "The page names two acts against the man, the ban (line 12) and the proclamation (line 15), each asked about with \"what is the reason\". There is no third act, and the topic's own coreMove lists two.",
+   "fix": "Which of Rav Yehuda's two acts against the man"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Rav Mattana disagrees",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "הא איכא רב מתנה דקאי"
+   },
+   "problem": "Rav Yehuda says that Rav Mattana stands with him. He supports the report; he does not disagree. The step text itself says so.",
+   "fix": "Rav Mattana stands with him"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Yosef.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אמר רב יוסף האי בי כובי"
+   },
+   "problem": "The page rules nothing here. Rav Yosef only says that those of Bei Kubei are from slaves, nobody disputes him, and the topic ends with an undecided disagreement.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic range",
+   "quote": "Rav Nachman distinguishes between suspecting that a man who calls others slaves is himself flawed, and proclaiming this about him.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "לאכרוזי עליה מי אמר"
+   },
+   "problem": "This sentence belongs to the first topic (line 18). Nothing in lines 33 to 41 has Rav Nachman speaking or making this distinction.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Avin bar Rav Adda, in the name of Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "אמר ר' חמא ברבי חנינא"
+   },
+   "problem": "The statement that the Presence rests only on families of proper lineage is by Rabbi Chama son of Rabbi Chanina, not Rabbi Avin in the name of Rav.",
+   "fix": "Rabbi Chama son of Rabbi Chanina"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].learning.learningBlocker",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].argumentFlow[3].text",
+    "sugyot[4].argumentFlow[4].speaker",
+    "sugyot[4].misconceptions[1].misconception",
+    "sugyot[4].misconceptions[1].correction",
+    "sugyot[4].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chama",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "אמר רבי חלבו קשים גרים"
+   },
+   "problem": "The statement that converts are hard for Israel like a sapachat, with its two verses, is by Rabbi Chelbo. The topic gives it to Rabbi Chama, against the page summary and the shown English.",
+   "fix": "Rabbi Chelbo"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].learning.resolution",
+    "sugyot[4].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Chelbo bar Chanina",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "אמר רבי חמא בר חנינא"
+   },
+   "problem": "The statement cut off at the foot of the page is by Rabbi Chama bar Chanina. No Rabbi Chelbo bar Chanina is on the page.",
+   "fix": "Rabbi Chama bar Chanina"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the Mishnah about converts opens with one who pledges his heart",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "ואילו בגרים כתיב מי הוא זה ערב את לבו"
+   },
+   "problem": "The words are a verse, introduced by \"it is written\" (Jeremiah 30:21). There is no Mishnah here.",
+   "fix": "the verse about converts opens with one who pledges his heart"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "He was in the days of Jeremiah. \"And all of them were absorbed",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מה דרכו של אדוני לשוט"
+   },
+   "problem": "The English is that of Rashi entry 62 on Pashchur. This line asks what my master's way is, to go about here.",
+   "fix": "here?\" - What is my master's way, to go about"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "What is my master's way, to go about",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "בימי ירמיה היה"
+   },
+   "problem": "The English is that of Rashi entry 9. This line says that Pashchur ben Immer was in the days of Jeremiah, and opens the comment on \"all of them were absorbed\".",
+   "fix": "Immer.\" - He was in the days of Jeremiah. \"And all of them were absorbed"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed ruling",
+   "quote": "he is exempt to lashes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "וחייב מלקות"
+   },
+   "problem": "Rashi says that he is liable to lashes, not exempt.",
+   "fix": "and he is liable to lashes"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[69].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negative",
+   "quote": "even though they are a people to Me",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     69
+    ],
+    "quote": "אע\"פ שאינם לי לעם"
+   },
+   "problem": "Rashi says even though they are NOT a people to Me. The dropped \"not\" reverses the point.",
+   "fix": "even though they are not a people to Me"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 799,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 17
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Verse citations and Rashi cross references were checked from memory only, since no outside source may be opened"
+ ]
+}

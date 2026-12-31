@@ -1,0 +1,740 @@
+{
+ "reviewId": "mc1-70a-c4",
+ "daf": "70a",
+ "pageReading": "Line 1: no skipping from the end of the book to its beginning (end of a teaching from 69b). Lines 2-3: why roll up and declare, so as not to cast aspersions on the scroll. Lines 3-16: why the Numbers passage is by heart: no rolling in public (Rav Sheshet); no second scroll because of the first's flaw (Rav Huna bar Yehuda) or an unnecessary blessing (Reish Lakish); objection from three scrolls, answered by three readers. Lines 16-24: eight blessings, the rest of the prayer, each brings his scroll. Lines 24-26: not forbidden to see, despite Reish Lakish. Lines 27-37: Mishnah on immersions, offerings (Rabbi Eliezer, Rabbi Akiva), way home. Lines 37-47: how to read Rabbi Akiva, when Rabbi Eliezer's bull and the sin-offering portions; Rava: school of Shmuel's Rabbi Eliezer or the Tosefta's Rabbi Akiva, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Shmuel says: they were offered with the morning tamid",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Eliezer as the school of Rabbi Akiva taught",
+   "problem": "The teaching of Rabbi Eliezer is from the school of Shmuel, not of Rabbi Akiva.",
+   "fix": "Replace 'school of Rabbi Akiva' with 'school of Shmuel'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דתנא בדבי שמואל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].display.hint",
+    "sugyot[5].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "do Rabbi Eliezer and Shmuel differ",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The Tosefta has Shmuel place the bull and the seven lambs with the morning tamid",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.coreMove",
+    "sugyot[5].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The school of Rabbi Akiva taught that Rabbi Eliezer has the two rams",
+   "problem": "The teaching of Rabbi Eliezer is from the school of Shmuel, not of Rabbi Akiva.",
+   "fix": "Replace 'school of Rabbi Akiva' with 'school of Shmuel'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דתנא בדבי שמואל"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "or Shmuel's in the Tosefta",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.takeaway.text",
+    "sugyot[5].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "as the school of Rabbi Akiva taught, with the bull, seven lambs",
+   "problem": "The teaching of Rabbi Eliezer is from the school of Shmuel, not of Rabbi Akiva.",
+   "fix": "Replace 'school of Rabbi Akiva' with 'school of Shmuel'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דתנא בדבי שמואל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.learningBlocker",
+    "sugyot[5].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Learners may think Shmuel's place for the bull",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[1].label",
+    "sugyot[5].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Eliezer and Shmuel on the offerings",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[6].label",
+    "sugyot[5].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Shmuel's bull: afternoon, with the goat?",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[9].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "for both Rabbi Eliezer and Shmuel, when does he offer",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "the quotation of Shmuel's teaching is cut off",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[12].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The Tosefta: Shmuel",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": 46,
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[10].text",
+    "sugyot[5].argumentFlow[11].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "by Rabbi Eliezer as the school of Rabbi Akiva taught, or by Shmuel as in the Tosefta",
+   "problem": "The teaching of Rabbi Eliezer is from the school of Shmuel, not of Rabbi Akiva.",
+   "fix": "Replace 'school of Rabbi Akiva' with 'school of Shmuel'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דתנא בדבי שמואל"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[11].label",
+    "sugyot[5].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The school of Rabbi Akiva: Rabbi Eliezer",
+   "problem": "The teaching of Rabbi Eliezer is from the school of Shmuel, not of Rabbi Akiva.",
+   "fix": "Replace 'school of Rabbi Akiva' with 'school of Shmuel'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דתנא בדבי שמואל"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "placed in the school of Rabbi Akiva's teaching",
+   "problem": "The teaching of Rabbi Eliezer is from the school of Shmuel, not of Rabbi Akiva.",
+   "fix": "Replace 'school of Rabbi Akiva' with 'school of Shmuel'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דתנא בדבי שמואל"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The Gemara asks this for both Rabbi Eliezer and Shmuel",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].misconceptions[1].correction",
+    "sugyot[5].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava decides in favor of Shmuel",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].misconceptions[2].misconception",
+    "sugyot[5].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "The Tosefta quotes Shmuel as placing",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].misconceptions[2].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "is Rabbi Eliezer's view as the school of Rabbi Akiva taught",
+   "problem": "The teaching of Rabbi Eliezer is from the school of Shmuel, not of Rabbi Akiva.",
+   "fix": "Replace 'school of Rabbi Akiva' with 'school of Shmuel'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דתנא בדבי שמואל"
+   }
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].visualizableElements[1].item",
+    "sugyot[5].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "morning tamid (Shmuel, Tosefta)",
+   "problem": "The Mishnah, the Gemara's question and the Tosefta here are Rabbi Akiva's, not Shmuel's.",
+   "fix": "Replace 'Shmuel' with 'Rabbi Akiva'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "afternoon tamid (Rabbi Eliezer, school of Rabbi Akiva)",
+   "problem": "The teaching of Rabbi Eliezer is from the school of Shmuel, not of Rabbi Akiva.",
+   "fix": "Replace 'school of Rabbi Akiva' with 'school of Shmuel'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דתנא בדבי שמואל"
+   }
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "According to the school of Rabbi Akiva",
+   "problem": "The teaching of Rabbi Eliezer is from the school of Shmuel, not of Rabbi Akiva.",
+   "fix": "Replace 'school of Rabbi Akiva' with 'school of Shmuel'.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דתנא בדבי שמואל"
+   }
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].glossary[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Shmuel in the Mishnah, and Rabbi Eliezer as the school of Rabbi Akiva taught",
+   "problem": "Both names are wrong: the Mishnah's view is Rabbi Akiva's, and Rabbi Eliezer's teaching is from the school of Shmuel.",
+   "fix": "Rabbi Akiva in the Mishnah, and Rabbi Eliezer as the school of Shmuel taught, place it with the afternoon tamid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "רבי עקיבא אומר"
+   }
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range (43 to 47)",
+   "quote": "Rava says you find it set right only in one of two teachings",
+   "problem": "Rava's statement and the two teachings about the offerings stand on lines 43 to 47, outside this topic (lines 3 to 16) and unrelated to it.",
+   "fix": "Delete the last sentence of this field.",
+   "hebrew": {
+    "src": "g",
+    "lines": 43,
+    "quote": "אמר רבא לא משכחת לה"
+   }
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "and so they count as four of the eight",
+   "problem": "Only three blessings are said by themselves: the Temple, the priests and Israel.",
+   "fix": "so they count as three of the eight",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בפני עצמו ועל הכהנים בפני עצמן"
+   }
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Which four subjects does the first baraita list",
+   "problem": "Only three subjects are listed 'by itself' or 'by themselves', as the answer itself shows.",
+   "fix": "Which three subjects ...",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "בפני עצמו ועל הכהנים בפני עצמן"
+   }
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line the lines do not state",
+   "quote": "The halacha follows Reish Lakish.",
+   "problem": "No line rules that the halacha follows Reish Lakish; his rule is only raised as what one might have said.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": 26,
+    "quote": "אין מעבירין על המצות"
+   }
+  },
+  {
+   "id": "F29",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "look permitted",
+   "problem": "Reish Lakish's rule would make leaving one sight for the other look forbidden, not permitted.",
+   "fix": "could make leaving one sight for another look forbidden",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מהו דתימא כדריש לקיש"
+   }
+  },
+  {
+   "id": "F30",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that it is not passing over, since he is not engaged in it",
+   "problem": "This reason is Rashi's; the Gemara says only that the Mishnah teaches us.",
+   "fix": "Rashi: it is not passing over, since he is not engaged in it.",
+   "hebrew": {
+    "src": "r",
+    "lines": 25,
+    "quote": "דלאו מעבר הוא מאחר"
+   }
+  },
+  {
+   "id": "F31",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "S3 strawman misconception, possible reversed word",
+   "quote": "Learners may think the Gemara permits it on the strength of Reish Lakish's rule",
+   "problem": "The rule would be a reason to forbid, so the misconception as worded is backward.",
+   "fix": "Learners may think the Gemara forbids it on the strength of Reish Lakish's rule.",
+   "doubt": true
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation reversing meaning",
+   "quote": "One does pass over",
+   "problem": "The Hebrew says one does NOT pass over.",
+   "fix": "Yom Kippur they brought them there. One does not pass over",
+   "hebrew": {
+    "src": "r",
+    "lines": 20,
+    "quote": "אין מעבירין"
+   }
+  },
+  {
+   "id": "F33",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its printed line",
+   "quote": "and after that, the goat performed outside.",
+   "problem": "The helper English belongs to another Rashi line and says something different from this Hebrew.",
+   "fix": "lambs - they are of the mussaf, in the Book",
+   "hebrew": {
+    "src": "r",
+    "lines": 27,
+    "quote": "כבשים של מוסף הן"
+   }
+  },
+  {
+   "id": "F34",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its printed line",
+   "quote": "the morning, performed adjacent to them. And let Yom Kippur be learned",
+   "problem": "The helper English belongs to another Rashi line and says something different from this Hebrew.",
+   "fix": "it too is of the mussaf, with the afternoon tamid,",
+   "hebrew": {
+    "src": "r",
+    "lines": 29,
+    "quote": "נמי דמוסף עם תמיד"
+   }
+  },
+  {
+   "id": "F35",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its printed line",
+   "quote": "it too is of the mussaf, with the afternoon tamid,",
+   "problem": "The helper English belongs to another Rashi line and says something different from this Hebrew.",
+   "fix": "the morning, performed adjacent to them. And let Yom Kippur be learned",
+   "hebrew": {
+    "src": "r",
+    "lines": 47,
+    "quote": "נעשית בסמוך להן"
+   }
+  },
+  {
+   "id": "F36",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its printed line",
+   "quote": "lambs - they are of the mussaf, in the Book",
+   "problem": "The helper English belongs to another Rashi line and says something different from this Hebrew.",
+   "fix": "and after that, the goat performed outside.",
+   "hebrew": {
+    "src": "r",
+    "lines": 49,
+    "quote": "ואחר כך שעיר הנעשה בחוץ"
+   }
+  },
+  {
+   "id": "F37",
+   "layer": "writeup",
+   "paths": [
+    "summary"
+   ],
+   "severity": "S3",
+   "rule": "S3 wrong layer emphasis",
+   "quote": "Rashi has him say that more is written in the scroll than he has read",
+   "problem": "The words he says are the Mishnah's, which Rashi only quotes.",
+   "fix": "He says, in the Mishnah's words quoted by Rashi, that more is written than he has read.",
+   "doubt": true
+  },
+  {
+   "id": "F38",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[1].text"
+   ],
+   "severity": "S3",
+   "rule": "P21 unnamed referent",
+   "quote": "they were offered with the morning tamid",
+   "problem": "'They' can be read to include the two rams, but Rabbi Akiva's words concern the seven lambs.",
+   "fix": "the seven lambs were offered with the morning tamid",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 87,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 23
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Other editions or commentaries"
+ ]
+}

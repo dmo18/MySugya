@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "76b",
- "candidateFingerprint": "486e894c20570aeb2a13d1cc259d48e06dd5dddc1d7170e000f9c28fefdd2dca",
+ "candidateFingerprint": "b0dfb7e6bf847008de48d3beb8a8d3b0a9b5378d96fab048cad116889b21e2a3",
  "layerFingerprints": {
   "writeup": "3f8a1ee1f4d27e102ed7e7477c279714e00b555b614ab4ea90c6db3cbb53be11",
   "rashiEn": "6c2f2cbced46183ac9670c5ae83e5ec6bec9e99a0f8bcbb7758f7e28a428bb0a",
   "rashiLink": "a700b7693c7ebe0d2b294608aa92db05aec327ce2c4f65458539d26b67110277",
-  "segmentEn": "b1fc08f693c28b9e49ff08c50907da52da2d7a1f5f53b2018c348ef576384c6b",
+  "segmentEn": "5f14227cba3e2f3192a70555c3fe9ecd06b8aa7863f812945951bbe79068a1b7",
   "layout": "79b9421fc9d3686bf8f085dfdd3e25b7b337b644ac369620b084e82e5785e13b",
   "rashiHe": "6708541001b2e8fc97ac6471b9123598d62f8989b59f6078be2d51f3abf1e6a8"
  },
@@ -203,12 +203,79 @@
     "handback": "31ea3d862d9ee308ab7d1c9c3187bd6368cd3b2aacd1c88d1b6a7f4d128e3cf5"
    },
    "ledgerEntries": 174,
-   "ledgerClaims": 354,
+   "ledgerClaims": 354
+  },
+  {
+   "reviewId": "mc1-76b-c5",
+   "contextId": "a98829f4bb93c03cd",
+   "role": "confirmation",
+   "candidateFingerprint": "b0dfb7e6bf847008de48d3beb8a8d3b0a9b5378d96fab048cad116889b21e2a3",
+   "reviewerModel": "opus",
+   "agentId": "a98829f4bb93c03cd",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "5ac932f2bb5601455a170f0c0c23e751d6ff9789df0870bd2211b4796dfcc119",
+    "handback": "8a8574f2a855f086298682d869a4a456e58ee071b24ede5dc6a5240032eb8f8b",
+    "key": "8f58519a875547e4bfe980393b2c7352b2032c4acbee0dff08769bb88663859b"
+   }
+  },
+  {
+   "reviewId": "mc1-76b-c6",
+   "contextId": "ab2f6461cbd3329b6",
+   "role": "confirmation",
+   "candidateFingerprint": "b0dfb7e6bf847008de48d3beb8a8d3b0a9b5378d96fab048cad116889b21e2a3",
+   "reviewerModel": "sonnet",
+   "agentId": "ab2f6461cbd3329b6",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "a9a8b43e96499e8e4c18bafbc5094dc5e935c899790b55cca0b869e4b13624b2",
+    "handback": "812fed9516acca0acd514d0387ea967c64e7e37a0ad1074e480e20d0ebb55f0a",
+    "key": "fa94f04db5f8377af9de5343d6274d3a485cb415e90039c30a6c78a8e657e878"
+   }
+  },
+  {
+   "reviewId": "mc1-76b-l3",
+   "contextId": "a6814e61f3f253989",
+   "role": "ledger",
+   "candidateFingerprint": "b0dfb7e6bf847008de48d3beb8a8d3b0a9b5378d96fab048cad116889b21e2a3",
+   "reviewerModel": "opus",
+   "agentId": "a6814e61f3f253989",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "f016ff3214b0608560032e87797fb64eef40b6363ad234c2868b26faed57c3eb",
+    "handback": "8c132d38f2e41acfde6590c6528f90334f6e294e1ed81eef0591fca68915184a"
+   },
+   "ledgerEntries": 174,
+   "ledgerClaims": 369,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "a7c6ea3b1de3767a19ccb4809c346e81dd919f70b8d5c6d19a7d6cbbf3013dc2",
- "independentRulingsSha256": "684a2c7939bcc41914e7fa5638c3f5b103f9e1128834a826b99785f31215ff6f",
+ "adjudicationSha256": "6ec86bc6efdf4d347322d66df3facb036df706c8c7fe9bc0ae549fd64a5c1ee9",
+ "independentRulingsSha256": "0bb56c29b591dcc654adede5a9a6a26300e2b202ca99908fd01a5ad0f8ee5206",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -237,10 +304,7 @@
   "The hand-back texts of the two discovery reviews were lost before they were filed; their findings, seed keys and agent ids are kept (provenance not-recorded).",
   "The Rashi helper English and placement of 71a to 80b were corrected in a batch pull request (docs/reports/rashi-step6-batch-measured-71a-80b-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 71a to 80b was checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-71a-80b-2026-12-22.md).",
-  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page 'nazirite' became 'nazir' in the write-up. No Rashi helper English changed, so this page has no line in the Rashi pull request of its group. The claim audit of this version found no defect. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page 'nazirite' became 'nazir' in the write-up. No Rashi helper English changed, so this page has no line in the Rashi pull request of its group. The claim audit of this version found no defect. Lead rulings of this version were written on fable; leadModel is kept as first recorded.",
+  "2026-12-30, explanation by explanation check of 18 random pages: Gemara English on this page was corrected after two blind outside checks (docs/reports/note-check-pilot-2026-12-30.md). The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected English."
+ ]
 }

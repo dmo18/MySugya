@@ -1,0 +1,338 @@
+{
+ "reviewId": "mc1-58b-c5",
+ "daf": "58b",
+ "pageReading": "Lines 1-8 Mishnah: the altar before the Lord is the golden altar; order NE, NW, SW, SE; he ends where he begins on the outer altar; R. Eliezer: he stands in place; upward strokes except the corner before him; seven sprinklings on tohoro; inner remainder to the western base, outer to the southern; both go to Kidron, are sold, and misuse applies. Lines 9-11: R. Nechemya, 'and he shall go out' shows that on Yom Kippur he stood inside the altar, unlike the bull for all the mitzvot. Lines 12-15: second baraita, 'before the Lord' shows that for the other bull (Rashi: anointed priest) he stands outside. Lines 15-20: R. Akiva SE, SW, NW, NE; R. Yosei HaGelili NE, NW, SW, SE. Lines 20-22: all agree not at the first corner met; Shmuel's verse. Lines 22-27: why not by the right for R. Akiva; suggestion that they dispute Rami bar Yechezkel. Lines 27-29: rejected; they dispute learning inside from outside. Lines 29-33: R. Akiva, why not either way; by rights the first corner met is first (Reish Lakish), the verse prevents it, so after the first application he returns to it. Line 34: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title",
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learnerQuestion",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].argumentFlow[0].text",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Reish Lakish could say to you: by rights, the corner he meets first is the one he should do first, as R. Akiva said",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר לך רבי עקיבא"
+   },
+   "problem": "The two names are swapped throughout the topic. R. Akiva is the one who does not learn the inside from the outside and whose view is questioned and answered; Reish Lakish is only the source of \"one does not pass over mitzvot\" (line 31: דאמר ריש לקיש).",
+   "fix": "Swap the names back in every field: the question and answer are about R. Akiva, and \"one does not pass over mitzvot\" is said by Reish Lakish."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "its impure part",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "על טהרו של מזבח"
+   },
+   "problem": "Tohoro is the pure or clear part of the altar, not the impure part. It also contradicts the summary and the topic overview.",
+   "fix": "(its pure part)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1/S2 wrong layer credited",
+   "quote": "So the Mishnah says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "תלמוד לומר מזבח קטרת הסמים"
+   },
+   "problem": "The words are a verse of the Torah (talmud lomar), quoted in the baraita. They are not from the Mishnah.",
+   "fix": "So the verse says"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "תניא אידך לפני ה'"
+   },
+   "problem": "There are two baraitot of R. Nechemya here: one on line 9 and \"another\" on line 12. The summary says two, and ahaMoment itself lists only two.",
+   "fix": "two baraitot"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three remainders of blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "ושל מזבח החיצון היה שופך"
+   },
+   "problem": "The Mishnah names two remainders, that of the inner altar and that of the outer altar, and the answer gives only two.",
+   "fix": "Where are the two remainders of blood poured?"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three orders",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "מקום שרבי עקיבא מתחיל שם רבי יוסי הגלילי פוסק"
+   },
+   "problem": "Only two orders are given, that of R. Akiva and that of R. Yosei HaGelili.",
+   "fix": "The two orders"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[1].misconception",
+    "sugyot[1].glossary[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three sages",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מר סבר ילפינן פנים מחוץ ומר סבר לא ילפינן פנים מחוץ"
+   },
+   "problem": "The dispute is between two sages, R. Akiva and R. Yosei HaGelili.",
+   "fix": "two sages"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "R. Akiva holds there were three curtains",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "קסבר שתי פרוכת היו"
+   },
+   "problem": "Rashi says that R. Akiva holds there were two curtains.",
+   "fix": "R. Akiva holds there were two curtains"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "R. Nechemya learns from 'and he shall go out to the altar' that on Yom Kippur the priest had been on the inner side of the altar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "אמר שמואל דאמר קרא ויצא אל המזבח"
+   },
+   "problem": "This sentence belongs to the first topic (lines 9 to 15). Nothing in lines 15 to 29 cites R. Nechemya; here the verse is used by Shmuel for another point.",
+   "fix": "Delete the R. Nechemya sentence."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Shmuel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "מאי טעמא אמר שמואל"
+   },
+   "problem": "The page states no halacha. Shmuel only gives the reason for a point all agree on, and the dispute is left undecided.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "of the outer kind he would pour onto the southern base,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "באיזהו מקומן"
+   },
+   "problem": "The English belongs to Rashi line 26. This line cites Eizehu Mekoman (Zevachim 53a) and says \"there he finishes\".",
+   "fix": "in Eizehu Mekoman (Zevachim 53a); there he finishes"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[26].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong translation, P7",
+   "quote": "in Eizehu Mekoman (Zevachim 53a); there he finishes",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "היה שופך על יסוד דרומי"
+   },
+   "problem": "The English belongs to Rashi line 9. This line says he would pour the outer ones on the southern base.",
+   "fix": "of the outer kind he would pour onto the southern base,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "one may be exempt for misuse regarding them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ומועלין בהן"
+   },
+   "problem": "The Hebrew says misuse does apply to them, and Rashi goes on: there is a prohibition on benefiting without payment. \"Exempt\" says the opposite.",
+   "fix": "And one is liable for misuse regarding them"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "but it is written 'that is before the Lord', only 'before the Lord'!",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "והלא לא כתיב אשר לפני ה' אלא לפני ה'"
+   },
+   "problem": "The Hebrew says that \"that is before the Lord\" is NOT written, only \"before the Lord\". The negative was lost, which reverses the objection.",
+   "fix": "but it is not written 'that is before the Lord', only 'before the Lord'!"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S3",
+   "rule": "P21",
+   "quote": "he goes back to the corner where he was obligated to apply it first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54
+    ],
+    "quote": "לדרומית מערבית שהיא ראשונה לו"
+   },
+   "problem": "The topic never names the corner he meets first (southwest, by Rashi) or the one where he begins (southeast), so the learner is not told which way round the answer fixes for R. Akiva. The route itself is given in the previous topic.",
+   "fix": "Add: Rashi: the first corner he meets is the southwest, and he begins at the southeast.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-058b-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss narrower than Rashi",
+   "quote": "which is called the bull for an unwitting communal sin",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-058b-l09",
+    "quote": "בְּפַר הַבָּא עַל כׇּל הַמִּצְוֹת"
+   },
+   "problem": "The gloss limits this bull to the community's bull. Rashi line 46 explains it as the anointed priest's bull and the community's bull, as the write-up does.",
+   "fix": "Mention both the anointed priest's bull and the community's bull.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 203,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Why learning the inside from the outside yields going by the right (the direction used at the outer altar) is not stated in the write-up; this page's Hebrew does not state it either, so it is not filed.",
+  "Hebrew letters against a printed Vilna page."
+ ]
+}

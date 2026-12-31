@@ -1,0 +1,261 @@
+{
+ "reviewId": "mc1-10a-c5",
+ "daf": "10a",
+ "pageReading": "Lines 1-3: Rabbi Zeira says Rabbi concedes that all pay the fine; the death penalty differs because the verse says 'alone'. Lines 3-7: the Rabbis need 'alone' for a baraita: Rabbi Oshaya requires both to be equal, Rabbi Yonatan cites 'he alone'. Lines 7-9: Rabbi Yochanan learns two things from be'ulat ba'al, since it could have said be'ulat ish. Lines 9-14: an anonymous question, does the beginning or the end of intercourse acquire; two differences, another man's betrothal and a High Priest; Ameimar in the name of Rava: his mind is on the completion. Lines 14-20: does intercourse make marriage or betrothal; inheritance, impurity, vows. Lines 20-25: Abaye cites the father's rights teaching; lines 25-26: it lists intercourse and then 'married', rejected since 'married' refers to the others. Lines 26-28: Rava cites the teaching about a girl of three years and one day, cut off at the foot. Line 29 is the catchword. The question is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[7].speaker",
+    "sugyot[2].argumentFlow[8].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava brings a teaching about a father's rights",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "אמר אביי ת\"ש האב זכאי"
+   },
+   "problem": "Abaye and Rava are swapped throughout the topic. Abaye brings the teaching about a father's rights (line 20); Rava brings the one about the girl of three years and one day (line 26: אמר רבא תא שמע). The summary, the glossary and the note on step 8 have it right, so the screen also contradicts itself.",
+   "fix": "Name Abaye for the father's rights teaching and its proof (steps 4 to 6), and Rava for the three years and one day teaching (steps 8 and 9), in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, P3",
+   "quote": "The halacha follows Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "כי קתני נישאת אשארא"
+   },
+   "problem": "No ruling is stated. Abaye's proof is rejected here and the question is open at the foot of the amud, as the topic's own resolution says.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 false",
+   "quote": "He rejects her get (bill of divorce)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23
+    ],
+    "quote": "ומקבל את גיטה"
+   },
+   "problem": "The father accepts her get; the text says the reverse.",
+   "fix": "He accepts her get (bill of divorce)"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ameimar, in the name of Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9
+    ],
+    "quote": "איבעיא להו תחילת"
+   },
+   "problem": "The question is raised anonymously. Ameimar only answers it, on line 13.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It gives three cases in which this matters",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אי נמי לכהן גדול"
+   },
+   "problem": "The Gemara gives two cases: betrothal accepted from another man, and the High Priest.",
+   "fix": "It gives two cases in which this matters."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[0].item"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number or S2, same-screen contradiction",
+   "quote": "between the three points",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "תחילת ביאה קונה או סוף ביאה קונה"
+   },
+   "problem": "There are only two points, the beginning and the end, as the item itself says.",
+   "fix": "between the two points",
+   "doubt": true
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The word \"alone\" in the verse is what makes the death penalty different from the fine in Rabbi's view.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "שאני התם דאמר קרא ומת האיש"
+   },
+   "problem": "This sentence belongs to the previous topic (lines 2 to 3). It has nothing to do with the moment of betrothal on lines 9 to 14.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 or S2 wrong layer",
+   "quote": "because of the Mishnah \"he alone\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "דאמר קרא ומת האיש אשר שכב עמה לבדו"
+   },
+   "problem": "The words are a verse of the Torah (דאמר קרא), not a Mishnah.",
+   "fix": "because of the verse \"he alone\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 opposite of the Hebrew",
+   "quote": "he is an onen [an acute mourner]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "לא אונן ולא מיטמא לה"
+   },
+   "problem": "Rashi says that for a betrothed wife he is not an onen. The English drops the negative.",
+   "fix": "he is not an onen [an acute mourner] and does not become impure for her"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "under the law of a married woman\" - if her father accepted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "אכסף ושטר דאין עושין נשואין"
+   },
+   "problem": "This is the English of Rashi 31. The Hebrew here says: to money and a document, which do not make a marriage.",
+   "fix": "to money and a document, which do not make a marriage;"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "to money and a document, which do not make a marriage;",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "משום אשת איש אם קיבל בה"
+   },
+   "problem": "This is the English of Rashi 25. The Hebrew here is about liability for a married woman when her father accepted betrothal.",
+   "fix": "under the law of a married woman\" - if her father accepted"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversal",
+   "quote": "she makes one who has intercourse with her pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "ומטמאה את בועלה"
+   },
+   "problem": "The Hebrew says that she makes him impure, not pure.",
+   "fix": "And she makes one who has intercourse with her impure"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 205,
+  "rashiLinesChecked": 35,
+  "segmentsChecked": 11
+ },
+ "notChecked": [
+  "What Rabbi Yonatan derives from 'he alone' is not explained in the write-up; neither the Gemara nor Rashi on this page spells it out, so it is not filed under P21.",
+  "Citations to other tractates and verses were checked from memory only, with no outside source opened."
+ ]
+}

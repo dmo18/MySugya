@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-38a-c4",
+ "daf": "38a",
+ "pageReading": "Lines 1-2: end of an inference (omer then eating); question on the view of after inheritance and settlement; answer they did not need to. Lines 3-11: the manna verse with two end points, Moses died 7 Adar, vessels until 16 Nisan. Lines 11-15: baraita, forty years less thirty days, cakes from Egypt. Lines 15-27: baraita, Moses died 7 Adar by counting back 33 days from 10 Nisan. Lines 27-33: born 7 Adar from 'today'. Lines 33-40: Rabbi Shimon ben Yochai, three mitzvot, a fortiori from chadash to kilayim and orlah (two points). Lines 40-41: Rabbi Elazar son of Rabbi Shimon begins; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction of the argument",
+   "quote": "If the new crop was not yet permitted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "לאחר ירושה וישיבה ניכול לאלתר"
+   },
+   "problem": "The question rests on the view that the new-crop prohibition applies only after inheritance and settlement, so the crop was not yet forbidden. The hint says it was not yet permitted, which reverses the premise and leaves no question.",
+   "fix": "If the new crop was not yet forbidden, why did the people not eat from the produce of the land at once?"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "The verses the Mishnah quotes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "תניא אידך בשבעה באדר מת משה"
+   },
+   "problem": "The verses about the death of Moses are quoted by a baraita, not by a Mishnah.",
+   "fix": "The verses the baraita quotes about the death of Moses do not name its date.",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Rabbi Shimon ben Yochai argues from chadash, which is lighter in three ways, to kilayim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ר\"ש בן יוחי אומר שלש מצות"
+   },
+   "problem": "The takeaway of the topic about the dates of Moses's death and birth ends with the argument of the next topic about chadash, kilayim and orlah.",
+   "fix": "Remove the second sentence."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three dates come from different kinds of evidence",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "מת משה ובשבעה באדר נולד"
+   },
+   "problem": "The topic derives two dates (death and birth), not three.",
+   "fix": "The two dates come from different kinds of evidence: one from a count of days across several verses, the other from a single word."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading number",
+   "quote": "Which three periods make up the thirty-three days",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "שלשים יום וכתיב"
+   },
+   "problem": "The thirty-three days are made of two periods, thirty days of weeping and three days before the crossing, and the answer itself lists only two.",
+   "fix": "Which two periods make up the thirty-three days that are counted back?",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar son of Rabbi Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ר\"ש בן יוחי אומר שלש"
+   },
+   "problem": "The statement about the three mitzvot is Rabbi Shimon ben Yochai's. His son speaks only at the foot of the amud.",
+   "fix": "Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi says the opposite",
+   "quote": "Rashi says that he agrees with his father",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "פליג אדאבוה וסבר דחדש אינו"
+   },
+   "problem": "Rashi says Rabbi Elazar disagrees with his father. It also contradicts this topic's resolution.",
+   "fix": "Rashi says that he disagrees with his father, and holds that chadash does not apply outside the Land."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated by the page",
+   "quote": "The halacha is in accordance with Rabbi Shimon.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "רבי אלעזר ברבי שמעון אומר"
+   },
+   "problem": "No line rules for Rabbi Shimon; the amud ends as a disputing view begins.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English is of a different line",
+   "quote": "if one sowed wheat and grape seed, the vines are forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     2
+    ],
+    "quote": "הירדן ואילך שהיא חשובה מארץ סיחון"
+   },
+   "problem": "Rashi line 2 speaks of the land from the Jordan onward; its English is that of line 36.",
+   "fix": "the Jordan onward, which is more important than the land of Sichon and Og, as we find with Moses, who was"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English is of a different line",
+   "quote": "the Jordan onward, which is more important than the land of Sichon and Og",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "זרע חטה וחרצן אסורים הגפנים"
+   },
+   "problem": "Rashi line 36 speaks of wheat and grape seed sown together; its English is that of line 2.",
+   "fix": "if one sowed wheat and grape seed, the vines are forbidden"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite meaning",
+   "quote": "there is a way for its prohibition to be forbidden",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     33
+    ],
+    "quote": "ויש היתר לאיסורו"
+   },
+   "problem": "The Hebrew says there is a way to permit its prohibition.",
+   "fix": "\"And there is a way for its prohibition to be permitted\""
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "is in it, for its prohibition is not a prohibition forever",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אע\"פ שהשלישי אין בה"
+   },
+   "problem": "Rashi says the third point is not in orlah; the English says it is.",
+   "fix": "is not in it, for its prohibition is not a prohibition forever."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 47,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Verse citations were checked from memory only, not against an outside text"
+ ]
+}

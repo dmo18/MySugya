@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "70a",
- "candidateFingerprint": "129e3c48835b4e717b5a480fe73c0260e387dc015dfb3495a7f19a5d9f5fd744",
+ "candidateFingerprint": "9ded594c64eb7cbfa6482b4fc0b1359b37d31f9593ee227e79e3d11d411ea60d",
  "layerFingerprints": {
   "writeup": "a09f02f4f9f536892e89e0d09f6075eb81b1f99a7287c03bd81f2204b095df69",
   "rashiEn": "207619ed1b8cfb9de8aa8387a5b664b73e631f74a31ccd958f3a9e7fd1ce9cff",
   "rashiLink": "7428c67ad7ad773838754a42ea991e56552e0fd06d94ea11cd187c542e0953d7",
-  "segmentEn": "61bb5ba68dd1a1e97b0cba46328fd90d3df475392a73d6d67af1558271e8c8a1",
+  "segmentEn": "17be47980fb79c91ec0ef0730cfd15eab28e3ef83869f79abef6f8764c33585d",
   "layout": "ac59c51ef74e2976cf517b6fd53fd524f621e3efc09662af6413e3e37bc30553",
   "rashiHe": "ff65d58b0e5d9b2f28bb4db7b43d553a21d85d841e2ac9f2aa1f4183af38f314"
  },
@@ -122,16 +122,83 @@
     "handback": "4c01c169eb3a922645d91e4c7ec5cad92e8320fc699ca47ce218467c6f7ed4db"
    },
    "ledgerEntries": 296,
-   "ledgerClaims": 502,
+   "ledgerClaims": 502
+  },
+  {
+   "reviewId": "mc1-70a-c3",
+   "contextId": "a82b1c94a99dd8258",
+   "role": "confirmation",
+   "candidateFingerprint": "9ded594c64eb7cbfa6482b4fc0b1359b37d31f9593ee227e79e3d11d411ea60d",
+   "reviewerModel": "opus",
+   "agentId": "a82b1c94a99dd8258",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "1f720796550c814d48b8fb2ccc434cebd99fe26bf235b2fcd42867a4dd09ae57",
+    "handback": "946edbe6f55f3ed60a05bc2aafad55cd41e5ec98c046b657119575245058489b",
+    "key": "9d32b7c347c1e7acd4a09b3c5918637b408d914a46fc5c0e57338f5d0744f7bd"
+   }
+  },
+  {
+   "reviewId": "mc1-70a-c4",
+   "contextId": "ad02b0e0a11cd345f",
+   "role": "confirmation",
+   "candidateFingerprint": "9ded594c64eb7cbfa6482b4fc0b1359b37d31f9593ee227e79e3d11d411ea60d",
+   "reviewerModel": "sonnet",
+   "agentId": "ad02b0e0a11cd345f",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "c326709a1c2bdc6dbafad9c7fb86b2c309036bc2cf324d7431f28704b32f8e24",
+    "handback": "2705741e15e4cf8106352f0b028bb027dbe28f1c5db8b380805ae880b25581eb",
+    "key": "f2b96db920dc537c4347afa7d0a3c01a7dc0cea2d302ad9c65f199ed3297ed1a"
+   }
+  },
+  {
+   "reviewId": "mc1-70a-l2",
+   "contextId": "a61f8a590421c3a35",
+   "role": "ledger",
+   "candidateFingerprint": "9ded594c64eb7cbfa6482b4fc0b1359b37d31f9593ee227e79e3d11d411ea60d",
+   "reviewerModel": "opus",
+   "agentId": "a61f8a590421c3a35",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "71b3a479c2c39222bdcf8f945fde414c76afa6c7cada82b090a6e16b7e538102",
+    "handback": "d9bc0d62a199d227487575949c0beb9bf8e080c851555b3d1c3f8a34c4b37bda"
+   },
+   "ledgerEntries": 296,
+   "ledgerClaims": 665,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "338b069caacac5ce67e6783acd055040a78e57fdd296d61d617a8f2687d13196",
- "independentRulingsSha256": "17a8219e2382d956a75f4114f4efd6a4e0c70f5e20eee33461c4dab5cf107dc5",
+ "adjudicationSha256": "3b49848a08859538ae717827bc0fe588e4226e5a251bd481d230c3d0286bdeb0",
+ "independentRulingsSha256": "ef744a85a801e6b4892bfb741e8a3a3e06044774850ca34951104dcc16da9dc6",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 4
  },
  "ownerLayerFlags": [
   "mc1-70a-c1 F14 (S3): segments[yoma-070a-l28].en: Minor; left as is after outside sources: The closest call in this set. In substance only the seven lambs (with the bull, on one reading) go with the morning offering, and the rams come after the day's service, so 'Those offerings', following a list with the two rams, is too broad. But the Mishnah itself names no subject, Soncino and Goldschmidt keep the same open 'these', Steinsaltz's Hebrew reads the rams in, and the same English says 'the seven lambs' a few lines on when it quotes this mishna. Loose rather than false. If the line is opened for another reason, 'The seven lambs were not sacrificed at this point' is better.",
@@ -150,10 +217,7 @@
   "The Rashi helper English of this page was corrected in a batch pull request for 61a to 70b (288 lines, 132 placements; docs/reports/rashi-step6-batch-measured-61a-70b-report.md); every review of a repaired version read that English.",
   "Flagged lines of the shown Sefaria English of 61a to 70b were checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md).",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
-  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up, Rashi English and placements did not change. The page was measured again in full on the corrected text."
+ ]
 }

@@ -1,0 +1,221 @@
+{
+ "reviewId": "mc1-12b-c4",
+ "daf": "12b",
+ "pageReading": "Lines 1-5: continuing 12a, on the view that slaves are like movables the Gemara asks why they must stand on the land; movables that move differ, likewise land that moves (a slave) differs; in Shmuel's case the earth is one block. Lines 6-17: the Mishnah's 'no misuse' implies consecrated; R. Yochanan: lesser offerings, per R. Yosei HaGelili (baraita on Lev 5:21); objection from betrothal mishna; answer: alive versus after slaughter. Lines 17-28: challenge from firstborn mishna, R. Nachman in Rabbah bar Avuh's name limits to present time, Rava objects, Ravina: firstborn outside the Land per R. Shimon; new challenge cut off; line 29 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one who is sold twelve fields in twelve countries",
+   "problem": "Shmuel speaks of ten fields in ten countries, not twelve.",
+   "fix": "one who is sold ten fields in ten countries",
+   "hebrew": {
+    "src": "p",
+    "lines": 40,
+    "quote": "עשר שדות בעשר מדינות"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "that does move",
+   "problem": "The Hebrew says land that does NOT move.",
+   "fix": "that does not move. \"It is misuse\" - for we require",
+   "hebrew": {
+    "src": "r",
+    "lines": 5,
+    "quote": "דלא ניידי"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 anything added wrong",
+   "quote": "etc.; it is written about the oath over a deposit.",
+   "problem": "The English belongs to Rashi 16; this line says such as offerings of lesser sanctity, which have no misuse.",
+   "fix": "such as offerings of lesser sanctity, which have no misuse",
+   "hebrew": {
+    "src": "r",
+    "lines": 9,
+    "quote": "כגון קדשים קלים שאין בהן מעילה"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[16].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 anything added wrong",
+   "quote": "such as offerings of lesser sanctity, which have no misuse",
+   "problem": "The English belongs to Rashi 9; this line says it is written about the oath over a deposit.",
+   "fix": "etc.; it is written about the oath over a deposit.",
+   "hebrew": {
+    "src": "r",
+    "lines": 16,
+    "quote": "גבי שבועת הפקדון כתיב"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (exempt for liable)",
+   "quote": "that one is exempt for damage to them",
+   "problem": "Rashi says one is liable for damage to them.",
+   "fix": "that one is liable for damage to them",
+   "hebrew": {
+    "src": "r",
+    "lines": 48,
+    "quote": "דחייבין על נזקן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed (exempt for liable)",
+   "quote": "the verse makes the person exempt to a guilt offering",
+   "problem": "Rashi says the verse makes him liable to a guilt offering.",
+   "fix": "the verse makes the person liable to a guilt offering",
+   "hebrew": {
+    "src": "r",
+    "lines": 42,
+    "quote": "דמחייב ליה אשם"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The Mishnah, quoted by the Gemara",
+   "problem": "The identification of the case and of Rabbi Yosei HaGelili is Rabbi Yochanan's statement, not the Mishnah's.",
+   "fix": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "א\"ר יוחנן בקדשים קלים"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "quotes the baraita's words about property that has no misuse",
+   "problem": "The words quoted are the Mishnah's (with וכו'), not a baraita's.",
+   "fix": "quotes the Mishnah's words about property that has no misuse",
+   "hebrew": {
+    "src": "g",
+    "lines": 6,
+    "quote": "נכסים שאין בהן מעילה"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yosei.",
+   "problem": "No line of the topic states any halachic ruling; the Gemara only explains the scope of Rabbi Yosei HaGelili's view.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "כי אמר ר' יוסי הגלילי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Did Rabbi Yosei HaGelili say \"his property\" about offerings of lesser sanctity that are alive? The question is still open when the amud ends.",
+   "problem": "The slave topic (lines 1 to 5) carries sentences about the firstborn discussion on lines 17 to 29.",
+   "fix": "Delete the last two sentences.",
+   "hebrew": {
+    "src": "g",
+    "lines": 28,
+    "quote": "ואם איתא דכי א\"ר יוסי הגלילי ממונו"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "Whether a slave is classed with movable property or with land, the Gemara sets the slave apart as something that moves.",
+   "problem": "The firstborn topic (lines 17 to 29) carries the takeaway of the slave topic on lines 1 to 5.",
+   "fix": "Delete the last sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": 4,
+    "quote": "עבדא מקרקעי"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S3",
+   "rule": "S3 emphasis; premise given elsewhere in the topic",
+   "quote": "If a slave is simply like movable property, or simply like land, nothing sets the slave apart.",
+   "problem": "The actual difficulty is why slaves must be standing on the land to be acquired with it; this field never says so (it appears only in prerequisiteKnowledge).",
+   "fix": "Say that slaves must stand on the land, and ask why if they are like movables or like land.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 110,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "External citations (Kiddushin 26a, 52b, Ma'aser Sheni 1:2, Bava Metzia 56a, Temurah 21a, Me'ilah 7b) not verified beyond the page."
+ ]
+}

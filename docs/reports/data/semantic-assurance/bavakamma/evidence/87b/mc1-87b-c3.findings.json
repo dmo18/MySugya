@@ -1,0 +1,419 @@
+{
+ "reviewId": "mc1-87b-c3",
+ "daf": "87b",
+ "pageReading": "l1-2: Rav's reply to Rabbi Elazar (87a l30): the Torah gave the father only the gain of youth. l2-3: Rabbi Elazar objects from the Mishnah on a Hebrew slave. l4-5: Abaye: Rav concedes about loss of work, her work is her father's until bagrut. l5-9: Rabbi Elazar objects from a baraita (grown son at once, minor son segulla, minor daughter exempt, others pay her father); answer: that too is loss of work. l9-12: contradiction from a second baraita: his own children, exempt. l13-14: exempt when they depend on his table, pays when they do not. l14-18: then others should pay the daughter, who needs food. l19-22: even the view that a master need not feed his slave concerns a Canaanite slave, not a Hebrew one, all the more so a daughter. l23-24: only the surplus, as Rava son of Rav Ulla said. l24-25: the second baraita, with dependent children, should give the money to the father. l25-26: he insists on his own loss, not on money from elsewhere. l26-29: a found object: a gain without pain he insists on, an injury not. l29-30: but the first baraita gives the father the daughter's payment. l31-33: there he is an insistent man, as they do not depend on his table; here not. l33-34: segulla: Rav Chisda, a Torah scroll; Rabbah bar Rav Huna, a date palm. l34-36: Reish Lakish agrees with Rav; Rabbi Yochanan: even a wound. l36-37: a wound? Even Rabbi Elazar asked only about an injury; cut off at the foot of the amud.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye objects from the rule about a Hebrew slave",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "בעא מיניה רבי אלעזר מרב"
+   },
+   "problem": "Rav is speaking to Rabbi Elazar, who asked him the question (87a l30), so the one who objects (איתיביה) is Rabbi Elazar. Abaye is named only as the one who answers on l4.",
+   "fix": "Rabbi Elazar objects from the rule about a Hebrew slave"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar answers that Rav concedes about loss of work",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "אמר אביי מודה רב בשבת"
+   },
+   "problem": "The Hebrew names Abaye as the one who says that Rav concedes.",
+   "fix": "Abaye answers that Rav concedes about loss of work"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye then objects from a baraita",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "בעא מיניה רבי אלעזר מרב"
+   },
+   "problem": "The second איתיביה (l5) is again Rabbi Elazar's objection to Rav; Abaye is the one defending Rav.",
+   "fix": "Rabbi Elazar then objects from a baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "בעא מיניה רבי אלעזר מרב"
+   },
+   "problem": "The objection from the Hebrew slave is Rabbi Elazar's to Rav, not Abaye's.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "אמר אביי מודה רב בשבת"
+   },
+   "problem": "The line says in so many words that Abaye gives this answer.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye, citing a baraita",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "בעא מיניה רבי אלעזר מרב"
+   },
+   "problem": "The second objection (איתיביה, l5) is Rabbi Elazar's to Rav.",
+   "fix": "Rabbi Elazar, citing a baraita"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Elazar says that Rav concedes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "אמר אביי מודה רב בשבת"
+   },
+   "problem": "Abaye, not Rabbi Elazar, says that Rav concedes.",
+   "fix": "Abaye says that Rav concedes"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye asked Rav who receives the payment",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "בעא מיניה רבי אלעזר מרב"
+   },
+   "problem": "87a says Rabbi Elazar asked Rav.",
+   "fix": "Rabbi Elazar asked Rav who receives the payment"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "a father is obligated when the children depend on his table",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "שלו פטור אמרי לא קשיא כאן כשסמוכים על שלחנו"
+   },
+   "problem": "The baraita that exempts the father is the one about children who depend on his table. 'Obligated' reverses it and contradicts the topic's own resolution.",
+   "fix": "a father is exempt when the children depend on his table"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "the second Mishnah, which it explained",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     10
+    ],
+    "quote": "ורמינהו החובל בבניו ובבנותיו של"
+   },
+   "problem": "The source raised as a contradiction is the second baraita, as every other field says. The Mishnah of 87a has no such rule.",
+   "fix": "the second baraita, which it explained"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbah bar Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רב חסדא אמר ספר תורה"
+   },
+   "problem": "Rav Chisda says it is a Torah scroll. Rabbah bar Rav Huna says a date palm.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "It brings three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "רב חסדא אמר ספר תורה רבה בר רב הונא אמר דיקלא"
+   },
+   "problem": "Only two opinions are brought.",
+   "fix": "It brings two opinions"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The two baraitot speak of different homes: a father is exempt when the children depend on his table, and pays his grown son when they do not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "כאן כשסמוכים על שלחנו כאן כשאין סמוכין על שלחנו"
+   },
+   "problem": "This is the conclusion of the second topic (l13 to l14). Nothing on l34 to l37 speaks of the two baraitot or of the father's table.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Yochanan's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "ורבי יוחנן אמר אפילו פציעה פציעה ס\"ד"
+   },
+   "problem": "No ruling is given here. The dispute is undecided and the discussion is cut off at the foot of the amud, so the field must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "P21, identified in other fields of the topic",
+   "quote": "Rabbi Elazar asked about the one and not about the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     36
+    ],
+    "quote": "אפילו רבי אלעזר לא קמיבעיא ליה אלא חבלה"
+   },
+   "problem": "'The one' and 'the other' are not identified, and after \"wound\" and \"injury\" in that order they read as wound first, the reverse of the Hebrew. Other fields of the topic state it correctly.",
+   "fix": "Rabbi Elazar asked about an injury and not about a wound.",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, meaning reversed",
+   "quote": "for a person is permitted to injure his daughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "דאין אדם רשאי לחבול בבתו"
+   },
+   "problem": "Rashi says that a person is NOT permitted to injure his daughter.",
+   "fix": "for a person is not permitted to injure his daughter"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "in tractate Gittin, in the second chapter. \"Go around\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "פטור הואיל ומעשה ידיו שלו"
+   },
+   "problem": "This is the English of Rashi line 12. Line 4 says that he is exempt since the slave's work is his.",
+   "fix": "he is exempt, since the work of his hands is his. And here too, since the work of his daughter's hands is his,"
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "he is exempt, since the work of his hands is his. And here too, since the work of his daughter's hands is his,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "במסכת גיטין בפרק שני"
+   },
+   "problem": "This is the English of Rashi line 4. Line 12 gives the place of the dispute and opens the comment on סחר.",
+   "fix": "in tractate Gittin, in the second chapter. \"Go around\" -"
+  },
+  {
+   "id": "F19",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, meaning reversed",
+   "quote": "When he injures them, he is liable from loss of work",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     18
+    ],
+    "quote": "איהו דמפטר משבת"
+   },
+   "problem": "Rashi says the father is exempt from loss of work.",
+   "fix": "When he injures them, he is exempt from loss of work"
+  },
+  {
+   "id": "F20",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[1].links"
+   ],
+   "severity": "S3",
+   "rule": "Rashi placement, continuation from the previous amud",
+   "quote": "bavakamma-087b-l01",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "דאין אדם רשאי לחבול בבתו"
+   },
+   "problem": "This line ends a comment begun on 87a, on its last words about the father's having no right to injure her. It does not explain the words of l01. No line of this amud fits it, and line 2 needs l01 for the comment that opens there.",
+   "fix": "Leave it, or treat it as a boundary entry.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 545,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Hebrew letters against a printed page",
+  "Outside sources named in the shown English, such as Ketubot 43a, beyond Rashi's own reference"
+ ]
+}

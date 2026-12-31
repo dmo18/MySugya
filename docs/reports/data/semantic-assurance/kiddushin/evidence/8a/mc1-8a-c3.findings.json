@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-8a-c3",
+ "daf": "8a",
+ "pageReading": "Lines 1-17: end of Rav Yosef's words from 7b (an item worth money must be set). He proves it from a baraita on the Hebrew slave: money, not grain and vessels. Not that they never work (verse), not that they lack a perutah (then money too), so they are not set. The other side: chalipin is excluded. For Rav Nachman, who says produce does not make chalipin: less than a perutah after all, needed because their benefit is close at hand.\nLines 18-31: Rav Yosef's second proof, calf or cloak for redeeming a son, without or with \"for five sela\". Rejected: not worth five, and the priest accepted it, like Rav Kahana's cloth. Rav Ashi limits this to a great man who needs it; Mar bar Rav Ashi paid thirteen for a cloth worth ten.\nLines 31-47: Rabbi Elazar: a maneh named and a dinar given, betrothed and he completes, like \"on condition\", which is like \"from now\" (Rav Huna, Rav). Objection from a baraita on counting out. Answer: \"this maneh\". The later clause is discussed, a support is brought and rejected as no proof. Rav Ashi: counting is different, her mind is on all of it.\nLines 47-50: the Gemara defines the copper dinar (at night, or among the coins) and the bad dinar (Rav Pappa: passes with difficulty). Line 50: Rava in the name of Rav Nachman, collateral for a maneh, not betrothed. Line 51 is the catchword; the statement is open at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[0].speaker",
+    "sugyot[0].argumentFlow[1].speaker",
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].argumentFlow[3].speaker",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].prerequisiteKnowledge[0]",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אמר רב יוסף מנא"
+   },
+   "problem": "The whole topic gives the set-value view and its proof from the baraita to Rav Nachman. The Hebrew says Rav Yosef, and 7b lines 31 and 33 name Rav Yosef too. The page summary also says Rav Yosef.",
+   "fix": "Rav Yosef in every one of these fields"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].misconceptions[1].correction",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Yosef",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11
+    ],
+    "quote": "ולרב נחמן דאמר פירות לא עבדי חליפין"
+   },
+   "problem": "The view that produce cannot be used for chalipin is Rav Nachman's, not Rav Yosef's.",
+   "fix": "Rav Nachman in every one of these fields"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page",
+   "quote": "This is the source of the general rule that a doubt is always treated stringently.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "אבל כולי עלמא לא"
+   },
+   "problem": "Nothing on these lines speaks of doubt or of a general rule of stringency.",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three statements in the baraita are about the same items.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     21
+    ],
+    "quote": "עגל זה בחמש סלעים לפדיון בני"
+   },
+   "problem": "The baraita has two kinds of statement: without a sum (nothing said) and with \"for five sela\" (redeemed). There is no third.",
+   "fix": "The two statements in the baraita are about the same items."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction of argument",
+   "quote": "and then accepts the support",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אי משום הא לא איריא"
+   },
+   "problem": "The Gemara rejects the support; it does not accept it. The next sentence of the same field says the proof is rejected.",
+   "fix": "and then rejects the support"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows this conclusion",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47
+    ],
+    "quote": "רב אשי אמר מונה והולך שאני"
+   },
+   "problem": "No halachic conclusion is stated on these lines. They give two answers to an objection, and the field restates the takeaway as a ruling.",
+   "fix": "Leave the field empty"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava, in the name of Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "האי דינר רע היכי דמי"
+   },
+   "problem": "The question about the bad dinar is the anonymous Gemara's. Rava in the name of Rav Nachman speaks only from line 50, about collateral.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the question: then why is she betrothed?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "ואמאי מקודשת"
+   },
+   "problem": "These words are Rashi's, not the Gemara's. The Gemara says only that it is the same as a copper dinar.",
+   "fix": "Rashi states the question: then why is she betrothed?"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[2].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "at once she is betrothed, for she accepted",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2
+    ],
+    "quote": "ישיב לרבות שוה כסף הלכך כי כסף בעינן דקייץ"
+   },
+   "problem": "The English belongs to Rashi line 36. This line says that an item worth money is included, so it must be set like money.",
+   "fix": "as we say below, \"he shall give back\" - to include an item worth money. Therefore we require it to be like money, which is set."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "Therefore we require it to be like money, which is set.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "ונתן לה דינר מיד מקודשת דקיבלה"
+   },
+   "problem": "The English belongs to Rashi line 2. This line says that she is betrothed at once, for she accepted it.",
+   "fix": "\"And gave her a dinar\" - at once she is betrothed, for she accepted"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and he does go",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "ולא אזיל"
+   },
+   "problem": "The negative is dropped. Rashi says he does not go bareheaded.",
+   "fix": "and he does not go"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "as long as she has received",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "כל זמן שלא קבלה"
+   },
+   "problem": "The negative is dropped. They can retract as long as she has not received all of it.",
+   "fix": "that they can retract as long as she has not received"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S3",
+   "rule": "P20",
+   "quote": "the mother of Rabbah of Kovei",
+   "hebrew": {
+    "src": "s",
+    "lines": "kiddushin-008a-l27",
+    "quote": "מאימיה דרבא מקובי"
+   },
+   "problem": "The pointed text shown beside this has Rava; the print (line 30) has Rabbah. The write-up follows the print. The page cannot decide, and P20 does not list this line.",
+   "fix": "Check outside witnesses and record the line under P20; keep Rabbah if they support it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 520,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Whether Rava (pointed text) or Rabbah (print) of Kovei is right on line 30: needs outside witnesses.",
+  "Tosefta references in the shown English (Bekhorot 6:4; 2:10): not on the page."
+ ]
+}

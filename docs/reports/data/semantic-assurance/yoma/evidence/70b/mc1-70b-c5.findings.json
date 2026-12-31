@@ -1,0 +1,330 @@
+{
+ "reviewId": "mc1-70b-c5",
+ "daf": "70b",
+ "pageReading": "Lines 1-4: the end of R. Akiva's order from the Tosefta baraita begun on 70a: outer goat (Num 29:11), his ram and the people's ram, sin-offering portions, afternoon tamid. 4-6: R. Eliezer's reason is order of writing, Leviticus then Numbers. 7-9: R. Akiva's reason is 'besides the morning burnt-offering', so musafin go with the morning tamid. 9-12: R. Eliezer uses 'besides the sin-offering of atonement' to compare what the inner and outer goats atone for. 12-16: R. Yehuda in R. Akiva's name: one lamb in the morning, six in the afternoon; R. Elazar son of R. Shimon in his name: six and one. 16-19: the shared reason is two verses. 19-24: R. Yehuda fears weakness; R. Elazar son of R. Shimon fears negligence, and for the day's service the High Priest is diligent. 24-28: all count one ram, like Rabbi; baraita of Rabbi (one ram) and R. Elazar son of R. Shimon (two). 29-32: the Gemara explains 'one' and 'the choice of your vows', obligatory and voluntary. No ruling is given. 32-34: Mishnah lemma, then a baraita: Aaron comes to take out the ladle and fire-pan. 35: catchword; the sentence continues on 71a.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].learning.memoryAnchor",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[0].text",
+    "sugyot[1].argumentFlow[2].label",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].argumentFlow[2].text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].misconceptions[1].correction",
+    "sugyot[1].visualizableElements[0].item",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "R. Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "רבי יהודה אומר משמו אחד קרב עם"
+   },
+   "problem": "The one-and-six version, and the concern that the High Priest will grow weak (line 20: ר' יהודה סבר), belong to R. Yehuda. The topic gives them to R. Eliezer throughout, against the Hebrew, the shown English, and the page summary.",
+   "fix": "R. Yehuda in place of R. Eliezer in every listed field"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name in a Rashi citation (P8)",
+   "quote": "both R. Yehuda and R. Akiva",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "בין לר' אליעזר בין לר' עקיבא"
+   },
+   "problem": "Rashi explains \"everyone\" as both R. Eliezer and R. Akiva. These fields say R. Yehuda and R. Akiva, which also contradicts the page summary.",
+   "fix": "both R. Eliezer and R. Akiva"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "R. Eliezer's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "במאי קא מיפלגי ר' יהודה סבר"
+   },
+   "problem": "No line of this topic states a ruling, and the topic's own resolution says the disputes are left undecided. R. Eliezer is not even a party to the disputes on these lines.",
+   "fix": "Leave finalRuling empty"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, wrong layer",
+   "quote": "Baraita: Rabbi; R. Elazar son of R. Shimon",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "מאי טעמא דרבי דכתיב אחד"
+   },
+   "problem": "The baraita ends on line 28. Asking for Rabbi's reason and answering for each side is the Gemara's own analysis, not words of the baraita.",
+   "fix": "Gemara, explaining Rabbi and R. Elazar son of R. Shimon"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The baraita explains Aaron's coming into the Tent of Meeting in this verse as coming to take out the ladle and the fire-pan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "למה הוא בא להוציא את הכף ואת המחתה"
+   },
+   "problem": "This baraita stands on lines 33 to 34, in the third topic, not on lines 1 to 12. Here \"this verse\" would also wrongly point to \"besides the sin-offering of atonement\".",
+   "fix": "Delete the sentence"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "On 70a a Mishnah gives R. Akiva's order",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "ורבי עקיבא כדקתני טעמא מלבד עולת"
+   },
+   "problem": "The order with the bull and seven lambs in the morning, then the day's service, is introduced on 70a with דתניא (a Tosefta baraita). The Mishnah on 70a words R. Akiva differently. The same item then says \"that baraita\", so it contradicts itself.",
+   "fix": "On 70a a baraita (Tosefta) gives R. Akiva's order"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].glossary[0].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of the three items he comes to take out",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "להוציא את הכף ואת המחתה"
+   },
+   "problem": "The baraita names two items, the ladle and the fire-pan. The next glossary entry calls the fire-pan \"the other item\".",
+   "fix": "The ladle, one of the two items he comes to take out."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Mishnah for baraita)",
+   "quote": "According to the Mishnah",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ת\"ר ובא אהרן אל אהל מועד"
+   },
+   "problem": "The question and answer are from a baraita opened by ת\"ר, not from the Mishnah. The rest of the topic says baraita.",
+   "fix": "According to the baraita"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 Rashi English says the opposite (P7)",
+   "quote": "and he does learn from the Festivals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ומרגלים לא יליף"
+   },
+   "problem": "The Hebrew says R. Eliezer does not learn from the Festivals. The negative was dropped, which reverses the comment.",
+   "fix": "of Atonement, and he does not learn from the Festivals,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another Rashi line (P7)",
+   "quote": "a view inclined to say a voluntary offering should be the choicest",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "דסמיך אסידרא למיעבד הני דתורת"
+   },
+   "problem": "The English translates entry 47, on voluntary offerings. This line says he relies on the order of the text to do those of Torat Kohanim first.",
+   "fix": "since he relies on the order [of the text], to perform those of Torat"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another Rashi line (P7)",
+   "quote": "'Stated here' - in Torat Kohanim: 'and one ram for a burnt-offering.'",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "הכפורים גופיה מאי עביד ליה"
+   },
+   "problem": "The English translates entry 46. This line finishes the question about the verse written about Yom Kippur itself.",
+   "fix": "of Atonement itself - what does he do with it?"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another Rashi line (P7)",
+   "quote": "of Atonement itself - what does he do with it?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "האמור כאן. בתורת כהנים ואיל אחד לעולה"
+   },
+   "problem": "The English translates entry 17. This line explains \"stated here\" as Leviticus and opens the comment on \"both are needed\".",
+   "fix": "'Stated here' - in Torat Kohanim: 'and one ram for a burnt-offering.' 'And both are needed' - since there is"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another Rashi line (P7)",
+   "quote": "since he relies on the order [of the text], to perform those of Torat",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "דעת נוטה לומר נדבה מובחרת"
+   },
+   "problem": "The English translates entry 15. This line says one could reason that a voluntary offering should be choice so that it is accepted with favor.",
+   "fix": "a view inclined to say a voluntary offering should be the choicest, so that it will be accepted with favor; and there is"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S3",
+   "rule": "P18 common terminology",
+   "quote": "of Atonement",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "הכיפורים כתיב ומרגלים"
+   },
+   "problem": "\"Day of Atonement\" (entries 13 to 14 and 16 to 17) is the stiff term; the write-up says Yom Kippur.",
+   "fix": "Yom Kippur"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[39].links",
+    "rashi[40].links",
+    "rashi[41].links"
+   ],
+   "severity": "S3",
+   "rule": "S3 loose extra link",
+   "quote": "yoma-070b-l16",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "וכולהו מוספין לא עביד דתורת כהנים קדים"
+   },
+   "problem": "These lines continue the comment on \"lest he be negligent\" (l22). The extra link to l16 fits only loosely, since they explain why R. Elazar son of R. Shimon does not bring all of them first, though they do touch the need to satisfy both sources.",
+   "fix": "Keep l22 and consider dropping l16",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 81,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 12
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Tosefta and Shevuot passages cited by the Gemara English and Rashi, which are not in the packet; verses were checked from memory"
+ ]
+}
