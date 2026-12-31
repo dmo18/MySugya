@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-59b-c6",
+ "daf": "59b",
+ "pageReading": "L1-5 Reish Lakish's objection (continued) from vessels; L5-9 thought for impurity is like action (Rav Pappa). L9-13 Rav Zevid's case; L13-17 retraction: R. Yochanan yes, Reish Lakish no; L17-21 terumah objection, Rava; L21-30 vessels objection and answer; L30-32 get objection, Reish Lakish refuted. L32-37 halakha like R. Yochanan; Rav Nachman contradiction and answer. L37-45 Rav/Shmuel on second's betrothal; Rav Yosef to Rav Chisda: Rav Yehuda teaches it on the last clause; condition or retraction. L45-50 tannaim on 'from today and after death', tzricha. L50-53 Abaye's case, two men, cut off at catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].misconceptions[1].correction",
+    "sugyot[3].visualizableElements[2].item",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אמר ליה רב יוסף"
+   },
+   "problem": "The one who answers Rav Chisda is Rav Yosef, who says that Rav Yehuda teaches the dispute about the last clause. The write-up swaps the two names.",
+   "fix": "Rav Yosef answers; Rav Yehuda is the one who teaches it about the last clause."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name",
+   "quote": "According to Rav Yosef's version",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "רב יהודה אסיפא מתני"
+   },
+   "problem": "It is Rav Yehuda's version (about the last clause) in which the difficulty does not arise.",
+   "fix": "According to Rav Yehuda's version"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 pure/impure reversed",
+   "quote": "fit to become pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ממילא וניחא ליה הוי הכשר"
+   },
+   "problem": "Hechsher makes produce fit to become impure, not pure.",
+   "fix": "it makes [the produce] fit to become impure"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "the betrothal of the second does take effect",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "קידושי שני לא חיילי"
+   },
+   "problem": "Rashi says the second's betrothal does NOT take effect.",
+   "fix": "the betrothal of the second does not take effect"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "\"But here\" - Where there is betrothal after thirty",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53
+    ],
+    "quote": "אמר כלום דאין גט"
+   },
+   "problem": "This is the English of rashi 65; line 53 says 'said anything, for there is no bill of divorce after death, for since'.",
+   "fix": "said anything, for there is no bill of divorce after death, for since"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "said anything, for there is no bill of divorce after death",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "אבל הכא. דיש קדושין"
+   },
+   "problem": "This is the English of rashi 53; line 65 says 'But here - where there is betrothal after thirty'.",
+   "fix": "\"But here\" - Where there is betrothal after thirty"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "The Gemara says that both statements were needed",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     46,
+     47
+    ],
+    "quote": "ונימא רב הלכה כרבנן"
+   },
+   "problem": "A sentence about Rav and Shmuel's statements (lines 46 to 50) is appended to the agency topic (lines 9 to 32), where it is false in context.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that this is a Mishnah found later",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "משנה היא לקמן"
+   },
+   "problem": "Rashi, not the Gemara, says this is a Mishnah in the last chapter.",
+   "fix": "Rashi states that this is a Mishnah found later, in the last chapter."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3; S1 wrong ruling",
+   "quote": "The halacha follows Rav Zevid.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "והילכתא כוותיה דר\"י"
+   },
+   "problem": "Rav Zevid only transmits a version of the dispute; the page rules like Rabbi Yochanan.",
+   "fix": "The halakha follows Rabbi Yochanan."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "דאיבעיא להו מהו"
+   },
+   "problem": "The question is an anonymous dilemma raised before the Sages; Rav Sheshet only answers it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "say that Shmuel disagrees with Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     50
+    ],
+    "quote": "אימא מודי ליה לרב"
+   },
+   "problem": "The Hebrew says Shmuel would CONCEDE to Rav.",
+   "fix": "say that Shmuel agrees with Rav"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.learnerQuestion",
+    "sugyot[5].misconceptions[0].correction",
+    "sugyot[5].quizSeeds[0].question"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the page; wrong number; P1",
+   "quote": "three men",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     51,
+     52
+    ],
+    "quote": "ובא אחר ואמר לה"
+   },
+   "problem": "Only two men's words are on this amud; after them stands only the catchword ובא. The quiz answer itself lists only two.",
+   "fix": "two men"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 858,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 21
+ },
+ "notChecked": []
+}
