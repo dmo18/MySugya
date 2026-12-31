@@ -179184,7 +179184,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "17d9fc16b3c16feabbd90ec2ef8164250bd8752c",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-22a-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-22a-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-22a-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-22a-c5",
+    "reviewedSemanticFingerprint": "e0cfb8b722c6927ac99f4cf46b54b1bd1690bd1d314238e66ae4b9c684066e7a",
+    "reviewedSourceFingerprint": "a6957deaabc1d04833d42218521f0969e442370cfcffd6090822e9c85ee95251",
+    "reviewerContextId": "a8d85179243b29063",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "e0cfb8b722c6927ac99f4cf46b54b1bd1690bd1d314238e66ae4b9c684066e7a",
+   "sourceFingerprint": "a6957deaabc1d04833d42218521f0969e442370cfcffd6090822e9c85ee95251",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "yoma-022a-s01"
   },
   "yoma-022a-s02": {
@@ -179202,7 +179216,21 @@
     "verdict": "REPAIR_REQUIRED"
    },
    "repairRef": "17d9fc16b3c16feabbd90ec2ef8164250bd8752c",
-   "state": "REPAIRED_PENDING_REVIEW",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-22a-c5",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-22a-c5 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-22a-c6 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-22a-c5",
+    "reviewedSemanticFingerprint": "76985f7e51d74c6631e0ea10fbe91171a25ee79b96368a6f8df87a79578c8825",
+    "reviewedSourceFingerprint": "419f6ed5a14e35823b13c6194e9591a8dbff30f94e37b014266d9effe9668677",
+    "reviewerContextId": "a8d85179243b29063",
+    "sourceFirst": true,
+    "verdict": "CONFIRMED"
+   },
+   "semanticFingerprint": "76985f7e51d74c6631e0ea10fbe91171a25ee79b96368a6f8df87a79578c8825",
+   "sourceFingerprint": "419f6ed5a14e35823b13c6194e9591a8dbff30f94e37b014266d9effe9668677",
+   "state": "PENDING_FINAL_AUDIT",
    "sugyaId": "yoma-022a-s02"
   },
   "yoma-022b-s01": {
