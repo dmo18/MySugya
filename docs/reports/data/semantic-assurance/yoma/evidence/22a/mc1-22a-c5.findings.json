@@ -1,0 +1,285 @@
+{
+ "reviewId": "mc1-22a-c5",
+ "daf": "22a",
+ "pageReading": "Lines 1-12 Mishnah: whoever wished removed the ashes; when many, a race up the ramp to the four cubits; if even, fingers, one or two, no thumb; the broken leg; the court instituted a lottery; four lotteries, this is the first. 12-16 Gemara: why no lottery at first; a night service was thought unimportant. 16-18 limbs and fats: end of a day service. 18-22 this too is the start of a day service, per R. Yochanan; his words are reworded. 22-27 some say: sleep; lying down differs from rising. 27-30 baraita: the winner also has the woodpile and two logs, so the lottery had another reason. 30-36 Rav Ashi: two enactments. 36-40 Rav Pappa: not the ground, not the first four, not the middle, but next to the altar; he asks whether base and surround cubits are included; cut off at the foot (41 catchword).",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[9].label",
+    "sugyot[0].argumentFlow[9].text",
+    "sugyot[0].misconceptions[2].correction",
+    "sugyot[0].visualizableElements[2].item",
+    "sugyot[0].quizSeeds[2].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "R. Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב אשי שתי תקנות הוו"
+   },
+   "problem": "The answer that there were two enactments is said by Rav Ashi, not R. Yochanan.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].argumentFlow[5].label",
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].argumentFlow[6].label",
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "דאמר ר' יוחנן קידש ידיו לתרומת הדשן"
+   },
+   "problem": "The statement on sanctifying the hands for the ash removal, reworded by the Gemara, is R. Yochanan's, not Rav Ashi's.",
+   "fix": "R. Yochanan"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita: at first, whoever wished",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בראשונה כל מי שרוצה לתרום את המזבח תורם"
+   },
+   "problem": "These lines are the Mishnah that opens the chapter, not a baraita.",
+   "fix": "Mishnah: at first, whoever wished; when many, a race"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that then neither of the two wins",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אין אחד מהן זוכה לתרום אבל מעתה כולם באין להטיל גורל"
+   },
+   "problem": "That neither wins and that all take part in the lottery is Rashi, not the Gemara.",
+   "fix": "Rashi: then neither of the two wins"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed",
+   "quote": "permits extending a thumb in the Temple",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ואין מוציאין אגודל במקדש"
+   },
+   "problem": "The Mishnah forbids putting out a thumb in the Temple; the text says it permits it.",
+   "fix": "does not permit extending a thumb in the Temple"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "On this page the lottery for the ash removal came in two stages, according to Rav Ashi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב אשי שתי תקנות הוו"
+   },
+   "problem": "This sentence belongs to the first topic (lines 30 to 36); nothing in this topic's lines 36 to 40 states it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "to pick four cubits within thirty-three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     62
+    ],
+    "quote": "לברור ארבע אמות בתוך שלשים ושתים"
+   },
+   "problem": "Rashi says thirty-two cubits, the length of the ramp.",
+   "fix": "to pick four cubits within thirty-two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "together with those three cubits",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     64
+    ],
+    "quote": "דהיינו בהדי אמה יסוד ואמה סובב"
+   },
+   "problem": "The added cubits are two, one of the base and one of the surround (four become six).",
+   "fix": "together with those two cubits"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Pappa.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "בעי רב פפא ארבע אמות שאמרו"
+   },
+   "problem": "No line states a halacha like Rav Pappa, and his question is cut off unanswered on this amud. The field must be empty.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "and goes around and counts, going around again and again until",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "בראשונה כל מי שרוצה לתרום. כל כהן שהיה מאותו בית"
+   },
+   "problem": "The English is that of line 23, not of this line.",
+   "fix": "Originally, whoever wishes to remove [the ashes] - any priest who was of that father's"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "Originally, whoever wishes to remove [the ashes]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "וסובב והולך ומונה וחוזר חלילה עד"
+   },
+   "problem": "The English is that of line 1, not of this line.",
+   "fix": "and goes around and counts, going around again and again until"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed",
+   "quote": "which is invalid",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "שהוא כשר כל הלילה"
+   },
+   "problem": "Rashi says the burning of the limbs is valid all night.",
+   "fix": "which is valid"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[53].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "he did leave the Temple",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52,
+     53
+    ],
+    "quote": "אם לא יצא מן המקדש"
+   },
+   "problem": "Rashi: only if he did not leave the Temple is a new sanctification unnecessary.",
+   "fix": "he did not leave the Temple"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 330,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 13
+ },
+ "notChecked": []
+}

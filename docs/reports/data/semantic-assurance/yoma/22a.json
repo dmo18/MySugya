@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "22a",
- "candidateFingerprint": "8e18e3c868a279e0651eafd9e08fffe7af441ac3440c4241717d0497a150fd79",
+ "candidateFingerprint": "62946e95ece4c76317ff76ca8ad886a97d38c5fd2526352d29c56877e88cf0b2",
  "layerFingerprints": {
-  "writeup": "e73ddc59ba6854995dbca7845def12e9659e7c4c8308ce80ca82b6c99ec0ad66",
+  "writeup": "68b542be7e38e9f3df1756297a32eb312a750a350d7efb6237ef984e79034bbb",
   "rashiEn": "b3b8b25cf94f902bc591e74140730f305e80996a7c042b144192add3c4438f4e",
   "rashiLink": "1076571f067711b06364c1e30a932b6bcd8b8dd9baa489dde12f43e72b3c2d30",
   "segmentEn": "196eac2202f6fca5376545a46d3f6ebaf31f109a2e526b610ddbfdc66266057b",
@@ -189,16 +189,83 @@
     "handback": "5b61bc5e3e81949890c2ab6700a74555373d3fcecc402134e5b97f5f3db4c612"
    },
    "ledgerEntries": 132,
-   "ledgerClaims": 314,
+   "ledgerClaims": 314
+  },
+  {
+   "reviewId": "mc1-22a-c5",
+   "contextId": "a8d85179243b29063",
+   "role": "confirmation",
+   "candidateFingerprint": "62946e95ece4c76317ff76ca8ad886a97d38c5fd2526352d29c56877e88cf0b2",
+   "reviewerModel": "opus",
+   "agentId": "a8d85179243b29063",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "b142e1d4a7ed9e70189ef0deb09b051165089fb6296582a0a99afd0d4ab7a670",
+    "handback": "7c7b2d6e6f447ae969a0de58e7d00b684a4bc1047ac965b7dad53a38414aeb23",
+    "key": "39a61e95535539f608ac2f8eeb2d95869232906430f38b8b6a570f9e03405ee3"
+   }
+  },
+  {
+   "reviewId": "mc1-22a-c6",
+   "contextId": "a882d04d790544bde",
+   "role": "confirmation",
+   "candidateFingerprint": "62946e95ece4c76317ff76ca8ad886a97d38c5fd2526352d29c56877e88cf0b2",
+   "reviewerModel": "sonnet",
+   "agentId": "a882d04d790544bde",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "f4f1e208fce50a7f09baaae04a69e61cbfafc06156a402846b20d5cd0ccd0653",
+    "handback": "6c89a56de19e299b83dc826fd422e11f43307735b1a57ab44ddb366b5b695dbe",
+    "key": "d594a3b8f712a502280586f4920f727c1e26add4cc2e1e22b21b56b6819f10eb"
+   }
+  },
+  {
+   "reviewId": "mc1-22a-l3",
+   "contextId": "af50330687728a39a",
+   "role": "ledger",
+   "candidateFingerprint": "62946e95ece4c76317ff76ca8ad886a97d38c5fd2526352d29c56877e88cf0b2",
+   "reviewerModel": "sonnet",
+   "agentId": "af50330687728a39a",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "fbcb8094e5c6a20d4dbd650f58a2de909f15eec44963a6e0944718fe72b8d393",
+    "handback": "5d41e82e7ed53b902db07d80d33976ea12649868ee818b7ca8c887e37fc73b0c"
+   },
+   "ledgerEntries": 132,
+   "ledgerClaims": 344,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "769bd2dbda8eaea95615d69c0a2da9ac821579a1ccc7025a502759b44307ee5d",
- "independentRulingsSha256": "026c4f276daad412abebb39c3d7cf4b3748b93e4a7d2573097608625edaa12fa",
+ "adjudicationSha256": "5db6271c37e482775b17d25d5aaf94e582b0176e47b3f0c970ec83fb72715a1e",
+ "independentRulingsSha256": "1d60534d54044f7055eb5fac3bdf422939d41ff50b913db93807ef81e49e7ff6",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 2
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -211,6 +278,7 @@
  "notes": [
   "The Rashi helper English of this page was corrected in a batch pull request for 21a to 30b (223 lines, 9 placements; docs/reports/rashi-step6-batch-measured-21a-30b-report.md); every review of a repaired version read that English.",
   "The shown Sefaria English of 21a to 30b was checked against outside sources on 2026-12-18 and 2026-12-21 (docs/reports/sefaria-english-outside-check-21a-30b-2026-12-21.md).",
-  "Version 3 removed the chapter number that the ledger audit mc1-22a-l1 flagged as not stated on the page (S3) before anything was recorded, and was then measured in full (reviews mc1-22a-c3 opus, mc1-22a-c4 sonnet, ledger mc1-22a-l2, independent mc1-22a-i3). mc1-22a-i4 later ruled the two version-2 ledger defects NONE (21b closes with הדרן עלך שבעת ימים and 22a opens a new Mishnah)."
+  "Version 3 removed the chapter number that the ledger audit mc1-22a-l1 flagged as not stated on the page (S3) before anything was recorded, and was then measured in full (reviews mc1-22a-c3 opus, mc1-22a-c4 sonnet, ledger mc1-22a-l2, independent mc1-22a-i3). mc1-22a-i4 later ruled the two version-2 ledger defects NONE (21b closes with הדרן עלך שבעת ימים and 22a opens a new Mishnah).",
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Added: how the count of the fingers works and why the thumb is not put out, what each objection attacks, that the appointee calls to all the priests, and how the four cubits are measured."
  ]
 }
