@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-75a-c4",
+ "daf": "75a",
+ "pageReading": "L1: answer that Rabbi Yehoshua was not in court (continued from 74b); baraita 'you already admitted' (L1-2). L2-5: proposal of a tannaitic dispute; L6-10: rejected, they differ on in or outside court. L10-12: Rav exempts, Shmuel liable. L12-16: Rava bar Ahilai derives Rav from two verses; L16-18 Shmuel's use. L18-22: Rav objects from baraita, witnesses turned back; L22-27: end of baraita, Shmuel follows Rabbi Elazar son of Rabbi Shimon. L27-33: Rav fits even him. L33-38: Rav Hamnuna's distinction; L38-42: Rava's challenge from Rabban Gamliel; L42-46: Rabbi Yochanan; L46-50: Rav Ashi's proof from the Mishnah, cut off at L51.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehoshua said in the name of Rav that one who admits",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     46,
+     48
+    ],
+    "quote": "והא ר' יהושע אב בית דין הוה"
+   },
+   "problem": "Rav Huna and Rabbi Yehoshua are swapped throughout: Rav Huna cited Rav; Rabban Gamliel told Rabbi Yehoshua; Rabbi Yehoshua answered him; Rav Huna answered Rav Chisda; the Gemara asked that Rabbi Yehoshua was head of the court.",
+   "fix": "Rav Huna said in the name of Rav ... told Rabbi Yehoshua ... Rabbi Yehoshua answered ... Rav Huna replied that Rabban Gamliel did not admit before a court, and the Gemara asked: but Rabbi Yehoshua was the head of the court!"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 beyond the topic's lines",
+   "quote": "The two wordings can be explained as a disagreement about where the admission was made",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שכבר הודית סבר בבית דין הוה"
+   },
+   "problem": "The second sentence belongs to the first topic (lines 1 to 10); nothing in this topic's discussion of Rav and Shmuel's verse says it.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "אלא ש\"מ מודה"
+   },
+   "problem": "The conclusion that he is exempt is Rav's side, part of Rava bar Ahilai's explanation of Rav; Shmuel holds him liable.",
+   "fix": "Rava bar Ahilai, explaining Rav"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "he becomes exempt for the fine",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     19
+    ],
+    "quote": "לאחר שהודה ויתחייב"
+   },
+   "problem": "Rashi says that when the witnesses testify he becomes liable for the fine, not exempt.",
+   "fix": "and he becomes liable for the fine."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "the Mishnah and a Mishnah also point this way",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "מתניתין וברייתא נמי דיקא"
+   },
+   "problem": "Rav Ashi cites a Mishnah and a baraita, not two Mishnayot.",
+   "fix": "the Mishnah and a baraita also point this way"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "There are three sets of witnesses in the second case",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "ובאו עדים שגנב וחזר ואמר טבחתי ומכרתי ובאו עדים שטבח"
+   },
+   "problem": "The second case has two sets of witnesses, to the theft and to the slaughter and sale.",
+   "fix": "There are two sets of witnesses in the second case."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].text",
+    "sugyot[3].argumentFlow[6].label",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three witnesses",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     47
+    ],
+    "quote": "גנב על פי שנים"
+   },
+   "problem": "The Mishnah speaks of theft established by two witnesses, not three.",
+   "fix": "two witnesses; according to two"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rav Hamnuna.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "מסתברא מילתיה דרב"
+   },
+   "problem": "No line states a halachic ruling for Rav Hamnuna; Rava argues against him and the discussion continues past the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Elazar distinguishes between one who saw witnesses approaching",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     9
+    ],
+    "quote": "דדרשינן כלל ופרט מהמצא תמצא"
+   },
+   "problem": "This is the English of Rashi 30; the line says that we expound a general and a detail from himatzei timatzei.",
+   "fix": "for we expound a general statement and a detail from \"himatzei timatzei\","
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "for we expound a general statement and a detail",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "אלעזר בין ראה עדים שממשמשין"
+   },
+   "problem": "This is the English of Rashi 9; the line says that Elazar distinguishes between one who saw witnesses approaching.",
+   "fix": "Elazar distinguishes between one who saw witnesses approaching"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "exempt for the principal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "וחייב עצמו בקרן"
+   },
+   "problem": "Rashi says he made himself liable for the principal.",
+   "fix": "liable for the principal"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[55].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "\"And he did answer him\" - Rav",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     55,
+     55
+    ],
+    "quote": "ולא שני ליה"
+   },
+   "problem": "The Hebrew says he did not answer him.",
+   "fix": "\"And he did not answer him\" - Rav"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiLink",
+   "paths": [
+    "rashi[4].links",
+    "rashi[5].links",
+    "rashi[6].links",
+    "rashi[7].links"
+   ],
+   "severity": "S2",
+   "rule": "S2 Rashi shown under a line it does not explain",
+   "quote": "bavakamma-075a-l12",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     4
+    ],
+    "quote": "והאי קרא למ\"ל מאשר ירשיעון"
+   },
+   "problem": "Rashi 4 to 7 explain the question why the verse is needed and its conclusion, which are segment l14 (למה לי, מאשר ירשיעון); they are linked to l12, and l14 has no Rashi under it.",
+   "fix": "Link rashi 4 to 7 to bavakamma-075a-l14 (keeping l16 on rashi 7)."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The citation (63b) in the English of l16: that page is not in the packet."
+ ]
+}

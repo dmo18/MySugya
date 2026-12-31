@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-15a-c3",
+ "daf": "15a",
+ "pageReading": "Lines 1-2 finish the lemma begun on 14b: free men excludes slaves, members of the covenant excludes non-Jews (Rashi: the witnesses). Lines 2-6: both needed, since a slave lacks lineage but has a connection to mitzvot and a non-Jew the reverse. Lines 6-7: source for women being included. Lines 7-10: Rav Yehuda in the name of Rav and the school of Rabbi Yishmael, punishments. Lines 10-13: school of Rabbi Elazar, monetary laws. Lines 13-15: school of Chizkiyah and Rabbi Yosei HaGelili, deaths. Lines 16-26: each needed (atonement, livelihood, loss of life). Line 26: mishna lemma, both are in the payments. Lines 27-35: half damage, Rav Pappa says money since ordinary oxen are not presumed guarded and the Torah had pity; Rav Huna son of Rav Yehoshua says a fine since they are presumed guarded. Lines 35-39: challenge from the mishna to the fine view. Lines 39-44: it means the carcass's loss in value, which the injured party bears; taught twice, for tam and mu'ad, both needed. Lines 44-46: come and hear, the list of differences between tam and mu'ad omits own admission. Lines 47-48: he taught and left out; what else, half kofer; rejected, the teaching is Rabbi Yosei HaGelili's, who has a tam pay half kofer. Lines 48-49: a new come and hear, cut off; catchword. The dispute is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Pappa son of Rav Yehoshua",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רב פפא אמר ממונא רב הונא בריה דרב יהושע אמר קנסא"
+   },
+   "problem": "The two names are exchanged throughout the topic. The Hebrew has Rav Pappa saying it is money and Rav Huna son of Rav Yehoshua saying it is a fine. The summary, glossary and source notes have it right, so the screen also contradicts itself.",
+   "fix": "Rav Pappa says money that is owed; Rav Huna son of Rav Yehoshua says a fine. Correct the names in every listed field."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 invented ruling, P3, P8",
+   "quote": "The halacha follows Rav Yehoshua.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רב הונא בריה דרב יהושע אמר קנסא"
+   },
+   "problem": "No ruling is given on this amud, the topic's own resolution says the dispute is not decided, and Rav Yehoshua is only the father of the disputant, not a party.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehuda, in the name of Rav; the school of Rabbi Yishmael",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דבי רבי אלעזר תנא"
+   },
+   "problem": "The derivation from \"before them\" is taught by the school of Rabbi Elazar, not by Rav Yehuda in the name of Rav and the school of Rabbi Yishmael.",
+   "fix": "The school of Rabbi Elazar"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "It accepts this: the teaching is Rabbi Yosei HaGelili's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "אי משום חצי כופר לאו שיורא הוא"
+   },
+   "problem": "The Gemara rejects half the kofer as an omission. The correction says that it accepts it, confirming the very misconception it should correct.",
+   "fix": "It rejects this: the teaching is Rabbi Yosei HaGelili's, and he says that a tam pays half the kofer."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Why are three phrases needed to exclude slaves and non-Jews?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בני חורין למעוטי עבדים בני ברית למעוטי עובדי כוכבים"
+   },
+   "problem": "There are two phrases and two exclusions, not three. \"Each of the three\" and \"one of the three\" repeat the wrong number, against \"both phrases\" in the same topic.",
+   "fix": "Why are two phrases needed; Each of the two; If one of the two had been taught alone."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The Torah equates a woman with a man in three areas, punishments, monetary laws and deaths, and the Gemara finds that each needed its own verse.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "השוה הכתוב אשה לאיש"
+   },
+   "problem": "This sentence belongs to the next topic (lines 7 to 26). Nothing on lines 1 to 6 speaks of women or of three verses.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara takes the Mishnahs one after another",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר קרא איש או אשה כי יעשו"
+   },
+   "problem": "The Gemara goes through three verses of the Torah, not Mishnahs.",
+   "fix": "The Gemara takes the verses one after another"
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "who says\" - in the chapter \"An ox that gored",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1,
+     1
+    ],
+    "quote": "שיהו העדים בני חורין ובני ברית"
+   },
+   "problem": "The English is of another Rashi line (entry 44). The Hebrew says that the witnesses must be free men and members of the covenant, and opens the comment that a slave has no lineage.",
+   "fix": "\"Free men\" - that the witnesses should be free men and members of the covenant. \"A slave has no lineage\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "that the witnesses should be free men and members of the covenant",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44,
+     44
+    ],
+    "quote": "היא דאמר בפרק שור שנגח את"
+   },
+   "problem": "The English is of Rashi entry 1. The Hebrew continues \"It is Rabbi Yosei HaGelili\" with \"who says\" and names the chapter \"An ox that gored a cow\".",
+   "fix": "who says\" - in the chapter \"An ox that gored"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 reversed meaning",
+   "quote": "obligated. \"Are not presumed to be guarded\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "דאי מודה מקמי דאתו סהדי לא מיפטר"
+   },
+   "problem": "The Hebrew says that he is not exempt if he admits before witnesses come. Joined with entry 16, the English says \"he is not obligated\", the opposite.",
+   "fix": "exempt. \"Are not presumed to be guarded\" -"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 dropped negative",
+   "quote": "he does take in full",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "שאפילו אותו קנס שזיכתה לו תורה אינו נוטל כולו"
+   },
+   "problem": "The Hebrew says that the injured party does not take all of the fine. The English dropped the \"not\".",
+   "fix": "he does not take in full. \"The first clause taught it\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[8].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, at most S3 because other fields supply it",
+   "quote": "because he pays all of it",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "משום דקא משלם כוליה"
+   },
+   "problem": "\"He\" is the ox's owner, but the only person named earlier in the step is the injured party. The glossary and other fields make the payer clear.",
+   "fix": "because the owner pays all of it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 564,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Whether the outside references in the shown English (Mishnah 16b, Ketubot 41a, Gemara 10b) are exact: only the packet was available, and nothing in it contradicts them.",
+  "writeupFieldsChecked counts every stored value of the write-up, ids and line numbers included."
+ ]
+}

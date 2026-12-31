@@ -1,0 +1,322 @@
+{
+ "reviewId": "mc1-45b-c8",
+ "daf": "45b",
+ "pageReading": "L1-10: continuing 45a, the Gemara tests the baraita against renter views (renter like unpaid or paid watchman); Rav Huna bar Chinnana: Rabbi Eliezer with Rabbi Yehuda on renter; Abaye: Rabbi Meir with Rabbah bar Avuh's reversed version. L11-19: Rabbi Elazar, unpaid watchman liable for damage, exempt for injury; Gemara objects; Rava: accepted and knew it gored, did not think others would injure it. L20-24: Mishnah, Rabbi Meir liable for tam and mu'ad, Rabbi Yehuda liable tam exempt mu'ad, Rabbi Eliezer only a knife. L25-38: Gemara reasons for Meir and Yehuda, baraita of Rabbi Eliezer ben Yaakov. L38-45: Rav Adda bar Ahava, Rav on right and left horn, answer cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer says that he is liable, whether it is a tam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דברי ר\"מ"
+   },
+   "problem": "The Mishnah gives 'liable for tam and mu'ad' to Rabbi Meir and 'no guarding except a knife' to Rabbi Eliezer (line 24); the field swaps the two.",
+   "fix": "Rabbi Meir says he is liable for both; Rabbi Eliezer says it has no guarding except a knife."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer does not distinguish between a tam and a mu'ad. Rabbi Meir says that nothing except a knife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ר\"א אומר אין לו"
+   },
+   "problem": "Rabbi Meir and Rabbi Eliezer are swapped.",
+   "fix": "Rabbi Meir does not distinguish between tam and mu'ad. Rabbi Eliezer says nothing except a knife is guarding."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer says that it is not, Rabbi Yehuda says that it is enough for a mu'ad, and Rabbi Meir says that it has no guarding except a knife",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ר\"א אומר אין לו"
+   },
+   "problem": "Rabbi Meir and Rabbi Eliezer are swapped.",
+   "fix": "Rabbi Meir says it is not enough; Rabbi Eliezer says it has no guarding except a knife."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "דברי ר\"מ"
+   },
+   "problem": "The ruling liable for tam and mu'ad is Rabbi Meir's; the step's own source note says so.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ר\"א אומר אין לו"
+   },
+   "problem": "'No guarding except a knife' is Rabbi Eliezer's.",
+   "fix": "Rabbi Eliezer"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "For Rabbi Eliezer, with reduced guarding he is liable and with superior guarding exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "לר\"מ בשמירה פחותה חייב"
+   },
+   "problem": "Rashi gives this view to Rabbi Meir and 'liable even with superior guarding' to Rabbi Eliezer; the answer swaps them.",
+   "fix": "For Rabbi Meir: reduced liable, superior exempt. For Rabbi Eliezer: liable even with superior guarding."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Meir.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24
+    ],
+    "quote": "ר\"א אומר אין לו שמירה אלא סכין"
+   },
+   "problem": "The Mishnah records three views and states no ruling; the topic's own resolution says it does not decide.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "an ox that has not gored four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "תם ואחד מועד"
+   },
+   "problem": "A tam is an ox that has not gored three times, as the glossary and the other topics say.",
+   "fix": "an ox that has not gored three times"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "if he did not guard it with superior guarding he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "דאם לא שמרו שמירה"
+   },
+   "problem": "Rashi says that if he did not guard it with superior guarding he is liable (ליחייב).",
+   "fix": "if he did not guard it with superior guarding he is liable"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "מאי אריא קרן שמאל"
+   },
+   "problem": "The objection about the left horn is the anonymous Gemara's question about Rav, not Rav's words.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "rests outside the topic's range",
+   "quote": "The baraita can be explained as Rabbi Eliezer's, with Rabbi Yehuda's view of a renter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "ר\"א היא דאמר"
+   },
+   "problem": "A sentence about the first topic's baraita (lines 1 to 10) is appended to the horn topic (lines 38 to 45), which has no baraita about a renter.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer credited",
+   "quote": "The Gemara states that no ox stands up against such an ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אין שור מתיצב לנגדו"
+   },
+   "problem": "This explanation is Rashi's; the Gemara says nothing of it.",
+   "fix": "Rashi explains that no ox stands up against such an ox, out of fear of it."
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "when a person rejects",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "כי מקבל"
+   },
+   "problem": "מקבל means accepts; the English says the opposite.",
+   "fix": "when a person accepts"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[24].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Rather, Rav is certainly teaching us about guarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24
+    ],
+    "quote": "במועד כתיב מיעט הכתוב"
+   },
+   "problem": "The English belongs to Rashi 57; the printed line says 'its owner': it is written about a mu'ad, Scripture limited.",
+   "fix": "\"Its owner\" - it is written about a mu'ad. Scripture limited [the duty]"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "it is written about a mu'ad. Scripture limited [the duty]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "אלא ודאי רב לענין שמירה אשמועינן"
+   },
+   "problem": "The English belongs to Rashi 24; the line says Rav is teaching about guarding and that the reading for Rabbi Meir is not to be read.",
+   "fix": "Rather, Rav is certainly teaching us about guarding; and as for Rabbi Meir, tam and mu'ad are alike in guarding. We do not read: \"If it follows Rabbi Meir, it is obvious\"."
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negation",
+   "quote": "a person does guard his ox at all, but leaves it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "אין אדם משמר שורו כלל"
+   },
+   "problem": "The negation is lost: a person does not guard his ox at all.",
+   "fix": "a person does not guard his ox at all, but leaves it"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Printed letters against a Vilna scan",
+  "Verse citations were checked from memory only"
+ ]
+}

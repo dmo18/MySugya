@@ -1,0 +1,488 @@
+{
+ "reviewId": "mc1-115b-c4",
+ "daf": "115b",
+ "pageReading": "Lines 1-7: end of Mishnah (only his wage; two donkeys, 100 and 200; stipulation). Lines 7-19: Gemara asks why not acquired from ownerless property; baraita of breaking jugs; Rabbi Yirmeya's basket; traveler baraita; can save with difficulty. Lines 19-46: ten barrels of impure tevel; Rabbi Yirmeya's basket; uncovered barrel, strainer per Rabbi Nechemya; stirring; impure for impure, demai. Lines 46-56: oil versus wine, Shmuel in name of Rabbi Chiyya, new wine, mishap, foul vessel, dispute of Tannaim cut off at Beit Shammai; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three donkeys",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "חמורו וחמור חבירו"
+   },
+   "problem": "The Mishnah has two donkeys, his and the other's.",
+   "fix": "two donkeys"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the other worth three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "חבירו מאתים"
+   },
+   "problem": "The other donkey is worth two hundred.",
+   "fix": "the other worth two hundred"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the other's three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "חבירו מאתים"
+   },
+   "problem": "The other donkey is worth two hundred.",
+   "fix": "the other's two hundred"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one worth three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "חבירו מאתים"
+   },
+   "problem": "The other donkey is worth two hundred.",
+   "fix": "one worth two hundred"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number, rests outside range",
+   "quote": "The three baraitot look alike",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "לא אמר כלום והתניא"
+   },
+   "problem": "This topic has two baraitot (jugs and traveler), and only two endings are given; the third is in the next topic.",
+   "fix": "The two baraitot look alike",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Nechemya explains that the basket",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "א\"ר ירמיה כשעקל בית הבד"
+   },
+   "problem": "The basket answer is Rabbi Yirmeya's.",
+   "fix": "Rabbi Yirmeya explains that the basket"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Nechemya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "א\"ר ירמיה כשעקל"
+   },
+   "problem": "The speaker on line 25 is Rabbi Yirmeya.",
+   "fix": "Rabbi Yirmeya"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "following Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "כר' נחמיה"
+   },
+   "problem": "The strainer answer follows Rabbi Nechemya, not Rabbi Yirmeya (step 7 says 'in keeping with Rabbi Yirmeya').",
+   "fix": "following / in keeping with Rabbi Nechemya"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "רבי נחמיה אימתי"
+   },
+   "problem": "The statement about the lower vessel is Rabbi Nechemya's.",
+   "fix": "Rabbi Nechemya"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "as Rabbi Yirmeya holds",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבי נחמיה אימתי"
+   },
+   "problem": "The strainer view is Rabbi Nechemya's in both fields (resolution: 'as Rabbi Yirmeya allows').",
+   "fix": "Rabbi Nechemya"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "in keeping with Rabbi Yirmeya's view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "כר' נחמיה"
+   },
+   "problem": "The strainer view is Rabbi Nechemya's; ahaMoment repeats the wrong name.",
+   "fix": "Rabbi Nechemya's view"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].text",
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "according to Rabbi Yirmeya, do we separate",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "ורבי נחמיה (מטמא אטמא)"
+   },
+   "problem": "The question and the baraita's opinion about impure for impure are Rabbi Nechemya's (also 'Rabbi Yirmeya says that even', and whats 'Rabbi Yirmeya's own view').",
+   "fix": "Rabbi Nechemya"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya appears in two different baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ר' נחמיה אומר"
+   },
+   "problem": "The sage in both baraitot is Rabbi Nechemya.",
+   "fix": "Rabbi Nechemya appears in two different baraitot"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya permits wine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "רבי נחמיה אימתי"
+   },
+   "problem": "The strainer view is Rabbi Nechemya's.",
+   "fix": "Rabbi Nechemya permits wine"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "According to Rabbi Yirmeya, when",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ר' נחמיה אומר"
+   },
+   "problem": "Both questions attribute Rabbi Nechemya's views to Rabbi Yirmeya.",
+   "fix": "According to Rabbi Nechemya"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[12].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "they were stringent with demai",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     59
+    ],
+    "quote": "דמאי. הקילו"
+   },
+   "problem": "Rashi says the Sages were lenient with demai, not stringent.",
+   "fix": "they were lenient with demai"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the loss is then not so great",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "חשיב פסידא כולי האי"
+   },
+   "problem": "The Gemara says only that the basket is wrapped around it; the point about the size of the loss is Rashi's.",
+   "fix": "Rashi explains that the loss is then not so great"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel, in the name of Rabbi Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "מאי שנא שמן דראוי להדליק"
+   },
+   "problem": "The question about oil and wine is the Gemara's own; Shmuel is cited only later, in support.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker label",
+   "quote": "Shmuel, in the name of Rabbi Chiyya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     48,
+     49
+    ],
+    "quote": "וכי תימא זילוף לאו"
+   },
+   "problem": "The step is the Gemara's objection that cites Shmuel.",
+   "fix": "Gemara, citing Shmuel in the name of Rabbi Chiyya",
+   "doubt": true
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The Gemara explains that the uncovered barrel in the baraita is fit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דעבר לה במסננת"
+   },
+   "problem": "This sentence is about lines 31 to 36, which belong to the previous topic (s02, lines 19 to 46), and is unrelated to this topic's oil and wine point.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Chiyya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49,
+     50
+    ],
+    "quote": "והאמר שמואל משום רבי חייא"
+   },
+   "problem": "No ruling is stated on the page; Shmuel only reports a saying in Rabbi Chiyya's name.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F22",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en",
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "he makes the priest lose it, there is a great loss.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "ביין חדש דלא חזי"
+   },
+   "problem": "The helper English of Rashi 21 and Rashi 27 is swapped, so each line shows the other's translation.",
+   "fix": "21: 'as new wine, which is not so fit for sprinkling, since'; 27: 'he makes the priest lose it, there is a great loss.'"
+  },
+  {
+   "id": "F23",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped not",
+   "quote": "\"He should pour it out\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "לא ישפכם"
+   },
+   "problem": "The Hebrew says he should not pour it out.",
+   "fix": "\"He should not pour it out\""
+  },
+  {
+   "id": "F24",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[65].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "and it is pure",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "והרי היא טמאה"
+   },
+   "problem": "Rashi says it is impure.",
+   "fix": "and it is impure"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "External sources; verse checks not applicable"
+ ]
+}

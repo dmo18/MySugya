@@ -1,0 +1,286 @@
+{
+ "reviewId": "mc1-45b-c3",
+ "daf": "45b",
+ "pageReading": "Lines 1-10: the inquiry from 45a goes on. If a renter is like an unpaid watchman, the baraita should have excepted the renter too; if it is Rabbi Yehuda (renter like a paid watchman), it should have exempted all from kofer for a mu'ad, as reduced guarding suffices. Rav Huna bar Chinnana: it is Rabbi Eliezer (only a knife), who agrees with Rabbi Yehuda on a renter. Abaye: it is Rabbi Meir, by Rabbah bar Avuh's reversed version. Lines 11-19: Rabbi Elazar: unpaid watchman liable if the ox did damage, exempt if it was injured; the Gemara objects both ways; Rava: he accepted, knowing it was a gorer, and thought only of harm to others. Lines 20-24 Mishnah: tied or locked in properly and it got out: Rabbi Meir liable for both, Rabbi Yehuda liable for a tam and exempt for a mu'ad from the verse, Rabbi Eliezer only a knife. Lines 25-30: Rabbi Meir's reason: oxen not presumed guarded, tam reduced, mu'ad superior, tam learned from mu'ad by goring. Lines 30-36: Rabbi Yehuda: presumed guarded, tam superior, second amplification limits for the mu'ad, and \"it\" excludes the tam. Lines 36-38: Rabbi Eliezer ben Yaakov: reduced guarding exempts for both. Lines 38-39: Rav Adda bar Ahava: only the mu'ad part is exempted. Lines 39-45: Rav on right and left horns; the Gemara sets him by Rabbi Yehuda without Rav Adda; cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "to slight guarding, as is explained in the Gemara",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "ואפילו שמירה מעולה וכ\"ש האי"
+   },
+   "problem": "The English is not a translation of this line. The Hebrew says that even superior guarding is not enough, and all the more so this one; the English given belongs to Rashi 25.",
+   "fix": "and even superior guarding [is not enough], and all the more so this one,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "and even superior guarding [is not enough], and all the more so this one",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "מיעט הכתוב לשמירה מועטת כדמפרש בגמרא"
+   },
+   "problem": "Rashi says the verse limited the duty for a mu'ad to slight guarding, as the Gemara explains. The English says the opposite, that even superior guarding is not enough, and belongs to Rashi 5.",
+   "fix": "to slight guarding, as is explained in the Gemara."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "for Rabbi Meir, with reduced guarding he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "לר\"מ בשמירה פחותה חייב"
+   },
+   "problem": "Rashi says liable. The English reverses Rabbi Meir's view and destroys the contrast with superior guarding in the next line.",
+   "fix": "in the matter: for Rabbi Meir, with reduced guarding he is liable"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "for reduced guarding is enough for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "דלא סגי ליה בפחותה"
+   },
+   "problem": "The negative was dropped. Rashi says reduced guarding is not enough for the tam part, which is why he pays half.",
+   "fix": "for reduced guarding is not enough for it, and he pays half"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three views of a renter",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ר\"מ אומר כשומר שכר רבי יהודה אומר כשומר חנם"
+   },
+   "problem": "There are two views of a renter, like an unpaid watchman and like a paid watchman, held by Rabbi Meir and Rabbi Yehuda. The field says three, here and again in \"reversed the three views about a renter\".",
+   "fix": "two views of a renter; and \"who reversed the two views about a renter\""
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "The three Sages answer differently whether tying the ox or locking it in properly is enough",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "קשרו בעליו במוסרה ונעל בפניו כראוי"
+   },
+   "problem": "This sentence is the dispute of the Mishnah on lines 20 to 24, which belongs to the third topic. Lines 1 to 10 say nothing of tying or locking in, nor give a three-way dispute.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rabbi Eliezer disagrees with Rabbi Yehuda about one point",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "ולענין שוכר סבר לה כר\"י"
+   },
+   "problem": "The Gemara says that about a renter Rabbi Eliezer holds like Rabbi Yehuda. The correction says he disagrees on exactly that point.",
+   "fix": "Rabbi Eliezer agrees with Rabbi Yehuda about one point, that a renter is like a paid watchman."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "מתני' קשרו בעליו במוסרה"
+   },
+   "problem": "The case opens the Mishnah, not a baraita. The topic's own title says Mishnah.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].visualizableElements[0].item",
+    "sugyot[3].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "מאי טעמא דר\"מ קסבר סתם שוורים לאו בחזקת שימור קיימי"
+   },
+   "problem": "The Gemara explains Rabbi Meir here, not Rabbi Eliezer. The whole topic credits Rabbi Meir's reasoning to Rabbi Eliezer, who holds that no guarding helps at all, and contradicts the summary and its own source note \"What is Rabbi Meir's reason?\".",
+   "fix": "Rabbi Meir in every place"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rabbi Meir ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "תניא ר\"א בן יעקב אומר"
+   },
+   "problem": "The baraita is by Rabbi Eliezer ben Yaakov. No Rabbi Meir ben Yaakov is on the page.",
+   "fix": "Rabbi Eliezer ben Yaakov in every place"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Adda bar Ahava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אמרי אליבא דמאן"
+   },
+   "problem": "The Gemara (they say) asks whose view Rav follows. Rav Adda bar Ahava spoke only the earlier statement on lines 38 to 39.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, S1 ruling the page contradicts",
+   "quote": "The halacha is in accordance with Rav Adda bar Ahava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ולא סבירא ליה דרב אדא בר אהבה"
+   },
+   "problem": "No ruling is stated on these lines. The Gemara says only that Rav does not agree with Rav Adda bar Ahava, and the discussion is cut off at the foot of the amud.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise not stated in the step",
+   "quote": "The baraita does follow Rabbi Meir",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "לר\"מ בשמירה פחותה חייב"
+   },
+   "problem": "The step answers the renter objection but does not say why the watchmen pay kofer by Rabbi Meir: for him reduced guarding is not enough for a mu'ad. In this topic that stands only in the takeaway sentence that belongs to another topic.",
+   "fix": "Add: by Rabbi Meir reduced guarding is not enough for a mu'ad, so the watchmen pay kofer.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 547,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Hebrew letters against a printed Vilna page",
+  "Sources cited by Rashi outside this page (Bava Metzia 95b, Bava Kamma 55b)"
+ ]
+}

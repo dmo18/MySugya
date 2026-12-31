@@ -1,0 +1,260 @@
+{
+ "reviewId": "mc1-105b-c3",
+ "daf": "105b",
+ "pageReading": "Lines 1-4: Rava's question, begun on 105a: a robber swore falsely about chametz after it became forbidden. Since he would pay if it were stolen, is he denying money, or is it mere dust now? Lines 4-11: it is obvious to Rabbah: accused of stealing an ox, one who falsely says he is an unpaid guardian, paid guardian or borrower is liable each time, for he exempted himself from certain losses. Lines 11-15: so even while the ox stands there he denies money, and likewise the dust. Lines 15-20: Rav Amram objects to Rava from a baraita: \"and he denied it\" excludes one who admits the main point, with a list of claims. Line 21: Rava: that is where he says here it is; mine is where it stands in a swamp. Lines 22-26: how sale, gift and finding claims admit the main point; the last is explained by Shmuel's father. Lines 26-32: ben Azzai's three oaths of a witness on a lost item; neither is corrected to both; Rav Ami in the name of Rabbi Chanina exempts, Shmuel makes liable; tied to the Tannaim on a single witness and whether what causes money is like money; undecided. Lines 32-38: Rav Sheshet: one who denies a deposit is a robber and liable for accidents; support from a baraita is turned aside, since both clauses may be with an oath, witnesses versus admission. Lines 38-42: Rami bar Chama objects from the mishnah on one suspected about oaths; answer: it is in a swamp and he is only gaining time. Lines 42-43: support from Rav Idi bar Avin: one who denies a loan is fit to testify; the sentence goes on after the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "he is exempt, for he exempted himself from breakage and death",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "שומר שכר אני עליו חייב"
+   },
+   "problem": "Rabbah rules that the man who falsely claims to be a paid guardian is liable, as in the other two cases. The step says exempt.",
+   "fix": "he is liable, for he exempted himself from breakage and death"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rabbah's four cases of the ox",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     10
+    ],
+    "quote": "שומר חנם אני עליו"
+   },
+   "problem": "Rabbah gives three claims: unpaid guardian (line 7), paid guardian (line 9) and borrower (line 10). There is no fourth; the topic itself lists three elsewhere.",
+   "fix": "Rabbah's three cases of the ox"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "In this baraita, one who admits the main point is left out of \"and he denied it\". Rava says that this is where he tells the owner, \"Here it is for you.\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     21
+    ],
+    "quote": "פרט למודה בעיקר"
+   },
+   "problem": "This topic (lines 1 to 15) quotes no baraita. The baraita and the answer are the next topic, lines 16 to 21, so the learner is told of a baraita that is not here and takes Rabbah's teaching for it.",
+   "fix": "Delete these two sentences from this topic."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Amram, quoting a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "אמר אבוה דשמואל באומר"
+   },
+   "problem": "The explanation that he swears he did not know whose it was is said by Shmuel's father, not by Rav Amram or the baraita.",
+   "fix": "Shmuel's father"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Amram's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21
+    ],
+    "quote": "כי תניא ההיא דקאמר ליה הילך"
+   },
+   "problem": "No line states a halachic ruling here. Rav Amram only raises an objection, and Rava answers it.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.takeaway.text",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[6].text",
+    "sugyot[3].argumentFlow[7].text",
+    "sugyot[3].misconceptions[0].misconception",
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Idi bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אמר רב ששת הכופר בפקדון"
+   },
+   "problem": "The ruling that one who denies a deposit becomes a robber is said by Rav Sheshet. Rashi 63 and 64 also name Rav Sheshet. The page summary has it right, so the screen contradicts itself.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "דאמר רב אידי בר אבין הכופר במלוה"
+   },
+   "problem": "The statement that one who denies a loan is fit to testify is said by Rav Idi bar Avin, not Rav Sheshet.",
+   "fix": "Rav Idi bar Avin"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states it as a punishment for the denial, even though he did not swear.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     57
+    ],
+    "quote": "ה\"ג מאי לאו עונש כפירה"
+   },
+   "problem": "The Gemara says \"a punishment of money\". \"A punishment for the denial\", even though he did not swear, is Rashi's reading and explanation, credited here to the Gemara.",
+   "fix": "Rashi reads and explains it as a punishment for the denial, even though he did not swear."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "I saw it, that it was found in such and such a corner, and I do not",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שלש שבועות הן. בעדות אבידה"
+   },
+   "problem": "The English belongs to Rashi line 46. This line says: \"There are three oaths\" - in testimony about a lost item.",
+   "fix": "\"There are three oaths\" - in testimony about a lost item,"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "\"There are three oaths\" - in testimony about a lost item,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "ראיתיה שנמצא בזוית פלוני ואיני"
+   },
+   "problem": "The English belongs to Rashi line 28. This line is the testimony he would have given: I saw that it was found in such and such a corner, and I do not (know who found it).",
+   "fix": "\"I saw it, that it was found in such and such a corner, and I do not"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[43].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "that perhaps he would swear [and would pay]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     43
+    ],
+    "quote": "דלמא לא משתבע גורם לממון"
+   },
+   "problem": "The Hebrew says that perhaps he would not swear, and so would pay. The English drops the \"not\" and reverses it.",
+   "fix": "that perhaps he would not swear [and would pay]"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[60].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed word",
+   "quote": "one whose fellow was exempt to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     60,
+     61
+    ],
+    "quote": "מי שהיה לו חבירו חייב"
+   },
+   "problem": "The Hebrew says that his fellow was obligated to him in an oath, not exempt.",
+   "fix": "one whose fellow was obligated to him"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 629,
+  "rashiLinesChecked": 67,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Other editions or manuscripts, and the cited Shevuot mishnah itself, which are not in the packet."
+ ]
+}

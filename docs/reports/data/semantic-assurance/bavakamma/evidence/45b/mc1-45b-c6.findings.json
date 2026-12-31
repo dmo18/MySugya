@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-45b-c6",
+ "daf": "45b",
+ "pageReading": "Lines 1-10: end of a question on the baraita of the four watchmen (renter as unpaid or as paid watchman), answered by Rav Huna bar Chinnana (Rabbi Eliezer, with Rabbi Yehuda on the renter) and Abaye (Rabbi Meir, reversed version). 11-19: Rabbi Elazar on an ox handed to an unpaid watchman; Rava: he recognised it as a gorer and did not think others would injure it. 20-24: Mishnah, Rabbi Meir liable for tam and mu'ad, Rabbi Yehuda exempts for mu'ad, Rabbi Eliezer only a knife. 25-38: Gemara explains Rabbi Meir and Rabbi Yehuda, then Rabbi Eliezer ben Yaakov. 38-45: Rav Adda bar Ahava, Rav on right and left horn, the Gemara fits Rav to Rabbi Yehuda without Rav Adda; cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].display.hint",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].quizSeeds[0].answer",
+    "sugyot[3].visualizableElements[0].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Eliezer",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25
+    ],
+    "quote": "מאי טעמא דר\"מ"
+   },
+   "problem": "The Gemara on lines 25 to 30 explains Rabbi Meir's reason (and then Rabbi Yehuda's), not Rabbi Eliezer's. Rabbi Eliezer holds that only a knife guards, so he cannot be the one who derives superior guarding this way.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.ahaMoment",
+    "sugyot[3].argumentFlow[8].speaker",
+    "sugyot[3].quizSeeds[1].question",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Meir ben Yaakov",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "ר\"א בן יעקב אומר"
+   },
+   "problem": "The baraita is in the name of Rabbi Eliezer ben Yaakov, not Rabbi Meir ben Yaakov.",
+   "fix": "Rabbi Eliezer ben Yaakov"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rav Huna bar Chinnana.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אביי אמר לעולם כר' מאיר"
+   },
+   "problem": "The page gives two answers and decides between neither; no line rules like Rav Huna bar Chinnana.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim rests on lines outside the topic's range",
+   "quote": "For Rabbi Yehuda, \"and he does not guard it\" is an amplification after an amplification, so it limits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "ואין ריבוי אחר ריבוי אלא למעט"
+   },
+   "problem": "The amplification argument is the Gemara's on lines 31 to 33, outside this Mishnah topic (lines 20 to 24), and the Mishnah does not say it.",
+   "fix": "Remove the sentence from the Mishnah topic."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "single reversing word (obligated/exempt)",
+   "quote": "for a mu'ad he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "תם חייב ומועד פטור"
+   },
+   "problem": "Rabbi Yehuda exempts the owner of a mu'ad; the correction says he is obligated.",
+   "fix": "for a tam he is liable, and for a mu'ad he is exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer (Rashi credited to Gemara)",
+   "quote": "The Gemara states that reduced guarding is not enough for that part",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "דלא סגי ליה בפחותה ומשלם חצי"
+   },
+   "problem": "The half damage and the insufficiency of reduced guarding are Rashi's explanation; the Gemara says only that the tam part stays in place.",
+   "fix": "Rashi explains that reduced guarding is not enough for that part, and the owner pays half the damage."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "אמרי אליבא דמאן"
+   },
+   "problem": "The question whose view Rav follows is asked by the Gemara (amri), not by Rav.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav's statement about the three horns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "מועד לקרן ימין"
+   },
+   "problem": "Rav speaks of two horns, right and left; there are no three horns.",
+   "fix": "Rav's statement about the two horns"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "superior guarding. \"Ordinary oxen are presumed to be guarded\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "חייבין דעליהן לשומרו שמירה מעולה"
+   },
+   "problem": "The line says they are liable because it is on them to guard it with superior guarding; the English is about ordinary oxen being presumed guarded.",
+   "fix": "liable, for it is on them to guard it with superior guarding."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate the line",
+   "quote": "they are liable, for it is on them to guard it with superior guarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "סתם שוורים בחזקת שימור"
+   },
+   "problem": "The line reads 'superior. Ordinary oxen are presumed to be guarded'; the English says they are liable and omits the lemma.",
+   "fix": "superior guarding. \"Ordinary oxen are presumed to be guarded\""
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 reversed verb",
+   "quote": "he rejects on himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "מוחזק מקבל עליה"
+   },
+   "problem": "The Hebrew says he accepts upon himself, not rejects.",
+   "fix": "he accepts on himself"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negation",
+   "quote": "They are presumed to be guarded",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     32
+    ],
+    "quote": "לאו בחזקת שימור קיימי"
+   },
+   "problem": "Rashi's lemma says they are NOT presumed to be guarded; the English drops the negation.",
+   "fix": "They are not presumed to be guarded"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 230,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Verse references and Rashi cross references to other dapim were not looked up outside the packet."
+ ]
+}

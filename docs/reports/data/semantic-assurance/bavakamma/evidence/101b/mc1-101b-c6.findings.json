@@ -1,0 +1,270 @@
+{
+ "reviewId": "mc1-101b-c6",
+ "daf": "101b",
+ "pageReading": "Lines 1-2: Rava sets the mishna of a garment dyed with orla peels (burned, so appearance counts). Lines 3-5: a quarter-log of blood absorbed in a house, impure, some say pure, no dispute: vessels there first or brought later. Lines 6-8: blood in a garment, impure only if a quarter-log washes out. Lines 8-9: Rav Kahana: a leniency about quarter-logs, tevusah blood, rabbinic. Lines 9-13: second contradiction, dye plants have Sabbatical sanctity, so wood does. Lines 13-16: leaves gathered for wood do not. Lines 16-18: answer from 'for eating'. Lines 18-19: objection from torch wood. Line 19: Rava said; line 20 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rava learns from \"for eating\" that the verse speaks of a thing whose benefit and using up come together, which excludes wood.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "במי שהנאתו וביעורו שוין"
+   },
+   "problem": "The sentence belongs to the second topic (lines 16 to 18) and stands outside this topic's lines 1 to 9.",
+   "fix": "Delete the sentence from this topic."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi's point put in the Gemara)",
+   "quote": "The Gemara states that in the case of \"if not, it is pure\", the blood that cannot be squeezed out is still seen in the garment.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "שהדם שנשאר בבגד שאי אפשר לסוחטו"
+   },
+   "problem": "The Gemara says only that it is pure; that the unsqueezed blood is still visible is Rashi's explanation.",
+   "fix": "Rashi explains that in the case of \"if not, it is pure\", the blood that cannot be squeezed out is still seen in the garment."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Kahana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "אלמא חזותא מילתא היא"
+   },
+   "problem": "The inference that appearance counts is part of Rava's raising of the contradiction. Rav Kahana first speaks on line 8.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (permits for forbids)",
+   "quote": "which the Torah permits",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בקליפי ערלה ידלק"
+   },
+   "problem": "Orla is forbidden, which is why the garment dyed with it is burned.",
+   "fix": "which the Torah forbids"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava sets three more teachings against each other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ורמינהי עלי קנים ועלי"
+   },
+   "problem": "Only two teachings are set against each other here: the mishna about dye plants and the teaching about reed and vine leaves.",
+   "fix": "Rava sets two more teachings against each other"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rav Kahana separates the two teachings: the lenient one about blood in a garment speaks of tevusah blood, which is a rabbinic matter.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "אמר רב כהנא מקולי רביעיות שנו"
+   },
+   "problem": "This belongs to the first topic and has nothing to do with the Sabbatical year topic (lines 9 to 20).",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "used in three ways here",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "במי שהנאתו וביעורו שוין"
+   },
+   "problem": "Only two senses exist and are described: removal of the produce in the mishna, and being used up in Rava's answer.",
+   "fix": "used in two ways here"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 same-screen contradiction, wrong number",
+   "quote": "Rashi explains three rules about the dye plants here",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שאין עושין מהן סחורה"
+   },
+   "problem": "The sentence announces three rules and lists only two (no business, and removal).",
+   "fix": "Rashi explains two rules about the dye plants here",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 a ruling the page does not state",
+   "quote": "The halacha is in accordance with Rava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אמר רבא סתם"
+   },
+   "problem": "No ruling is stated; the discussion is cut off at Rava's reply to the objection.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "the Sabbatical year takes effect on them. \"But there is torch wood\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "שבתחילה נבלעה בו"
+   },
+   "problem": "The English shown is that of Rashi line 40; line 8 says that at first it was absorbed in it.",
+   "fix": "[a quarter-log of blood]\" - that at first there was absorbed in it"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line",
+   "quote": "that at first there was absorbed in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "חיילא עלייהו שביעית"
+   },
+   "problem": "The English shown is that of Rashi line 8; line 40 says the Sabbatical year takes effect on them, then quotes the torch wood objection.",
+   "fix": "the Sabbatical year takes effect on them. \"But there is torch wood\" - which gives light like the light of"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (dropped negative)",
+   "quote": "that one may do business with them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "שאין עושין מהן סחורה"
+   },
+   "problem": "The Hebrew says one may not do business with them.",
+   "fix": "that one may not do business with them,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (forbidden for permitted)",
+   "quote": "but it is forbidden to burn them for heat before the time of removal",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "אבל מותרים הן להסיקן"
+   },
+   "problem": "Rashi says they are permitted to be burned before the time of removal.",
+   "fix": "but they are permitted to be burned for heat before the time of removal"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 70,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "The source of the teaching on line 13 (mishna or baraita) cannot be decided from the page.",
+  "The meaning of the foreign words in Rashi lines 26-27."
+ ]
+}

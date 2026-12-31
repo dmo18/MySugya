@@ -1,0 +1,674 @@
+{
+ "reviewId": "mc1-17a-c4",
+ "daf": "17a",
+ "pageReading": "Lines 1: end of the dispute carried from 16b (seven, some say thirty). 1-4: baraita, Rabbi Yehuda: Hezekiah honored by 36,000 with bared shoulders; 4-6 Rabbi Nechemya objects that this was done before Ahab, rather a Torah scroll on his bier with 'this one fulfilled'. 6-9: Gemara: we do so today too; either we take it out but do not lay it, or we lay it but do not say fulfilled. 9-14: Rabbah bar bar Chana, walking with Rabbi Yochanan: even fulfilled is said, taught is not. 14-16: study leads to action; learning versus teaching. 16-31: Rabbi Yochanan from Rabbi Shimon ben Yochai: Torah and kindness merit the portion of two tribes, sowing is charity, water Torah, canopy like Joseph and portion of Issachar; some say enemies fall like Joseph, understanding like Issachar. 32 closing. 33-41: Mishnah of the foot: walking is mu'ad; kicking and pebbles half; stepped vessel full, the one it fell on half; chickens likewise, tied string or hopping half. 42 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yochanan objects that the same was done before Ahab",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "א\"ל ר' נחמיה והלא לפני"
+   },
+   "problem": "The one who objects that it was done before Ahab is Rabbi Nechemya, not Rabbi Yochanan.",
+   "fix": "Rabbi Nechemya objects that the same was done before Ahab"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yochanan says that bared shoulders were also seen before Ahab",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "א\"ל ר' נחמיה והלא לפני"
+   },
+   "problem": "The one who objects that it was done before Ahab is Rabbi Nechemya, not Rabbi Yochanan.",
+   "fix": "Rabbi Nechemya says that the same was done before Ahab"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yochanan, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "א\"ל ר' נחמיה והלא לפני"
+   },
+   "problem": "The one who objects that it was done before Ahab is Rabbi Nechemya, not Rabbi Yochanan.",
+   "fix": "Rabbi Nechemya, in the baraita"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Yochanan, in the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "א\"ל ר' נחמיה והלא לפני"
+   },
+   "problem": "The one who objects that it was done before Ahab is Rabbi Nechemya, not Rabbi Yochanan.",
+   "fix": "Rabbi Nechemya, in the baraita"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Why does Rabbi Yochanan not accept",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "א\"ל ר' נחמיה והלא לפני"
+   },
+   "problem": "The one who objects that it was done before Ahab is Rabbi Nechemya, not Rabbi Yochanan.",
+   "fix": "Why does Rabbi Nechemya not accept"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "reports from Rabbi Nechemya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אזילנא בהדיה דר' יוחנן"
+   },
+   "problem": "Rabbah bar bar Chana's account and the statement about fulfilled and taught are Rabbi Yochanan's, not Rabbi Nechemya's.",
+   "fix": "reports from Rabbi Yochanan"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "according to Rabbi Nechemya, saying \"taught\"",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אזילנא בהדיה דר' יוחנן"
+   },
+   "problem": "Rabbah bar bar Chana's account and the statement about fulfilled and taught are Rabbi Yochanan's, not Rabbi Nechemya's.",
+   "fix": "according to Rabbi Yochanan, saying \"taught\""
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "On Rabbi Nechemya's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אזילנא בהדיה דר' יוחנן"
+   },
+   "problem": "Rabbah bar bar Chana's account and the statement about fulfilled and taught are Rabbi Yochanan's, not Rabbi Nechemya's.",
+   "fix": "On Rabbi Yochanan's words"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "According to Rabbi Nechemya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אזילנא בהדיה דר' יוחנן"
+   },
+   "problem": "Rabbah bar bar Chana's account and the statement about fulfilled and taught are Rabbi Yochanan's, not Rabbi Nechemya's.",
+   "fix": "According to Rabbi Yochanan"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Nechemya waits before he answers",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אזילנא בהדיה דר' יוחנן"
+   },
+   "problem": "Rabbah bar bar Chana's account and the statement about fulfilled and taught are Rabbi Yochanan's, not Rabbi Nechemya's.",
+   "fix": "Rabbi Yochanan waits before he answers"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "I was going with Rabbi Nechemya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אזילנא בהדיה דר' יוחנן"
+   },
+   "problem": "Rabbah bar bar Chana's account and the statement about fulfilled and taught are Rabbi Yochanan's, not Rabbi Nechemya's.",
+   "fix": "I was going with Rabbi Yochanan"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rabbi Nechemya, reported by Rabbah bar bar Chana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אזילנא בהדיה דר' יוחנן"
+   },
+   "problem": "Rabbah bar bar Chana's account and the statement about fulfilled and taught are Rabbi Yochanan's, not Rabbi Nechemya's.",
+   "fix": "Rabbi Yochanan, reported by Rabbah bar bar Chana"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "According to Rabbi Nechemya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "אזילנא בהדיה דר' יוחנן"
+   },
+   "problem": "Rabbah bar bar Chana's account and the statement about fulfilled and taught are Rabbi Yochanan's, not Rabbi Nechemya's.",
+   "fix": "According to Rabbi Yochanan"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "teaches that whoever engages in Torah and in acts of kindness merits the portion of two tribes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "כל העוסק בתורה ובגמילות"
+   },
+   "problem": "The first topic ends at line 16, but its takeaway states Rabbi Shimon ben Yochai's teaching from lines 17 to 20, which belongs to the next topic.",
+   "fix": "Delete that sentence from this takeaway."
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the portion of three tribes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "זוכה לנחלת שני שבטים"
+   },
+   "problem": "The Gemara says two tribes (Joseph and Issachar), not three.",
+   "fix": "the portion of two tribes"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "merits the portion of three tribes. Sowing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "זוכה לנחלת שני שבטים"
+   },
+   "problem": "The Gemara says two tribes (Joseph and Issachar), not three.",
+   "fix": "merits the portion of two tribes. Sowing"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "He merits the portion of three tribes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "זוכה לנחלת שני שבטים"
+   },
+   "problem": "The Gemara says two tribes (Joseph and Issachar), not three.",
+   "fix": "He merits the portion of two tribes"
+  },
+  {
+   "id": "F18",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "merits the portion of three tribes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "זוכה לנחלת שני שבטים"
+   },
+   "problem": "The Gemara says two tribes (Joseph and Issachar), not three.",
+   "fix": "merits the portion of two tribes"
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The portion of three tribes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "זוכה לנחלת שני שבטים"
+   },
+   "problem": "The Gemara says two tribes (Joseph and Issachar), not three.",
+   "fix": "The portion of two tribes"
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "merits the portion of three tribes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "זוכה לנחלת שני שבטים"
+   },
+   "problem": "The Gemara says two tribes (Joseph and Issachar), not three.",
+   "fix": "merits the portion of two tribes"
+  },
+  {
+   "id": "F21",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three tribes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "זוכה לנחלת שני שבטים"
+   },
+   "problem": "The Gemara says two tribes (Joseph and Issachar), not three.",
+   "fix": "the two tribes"
+  },
+  {
+   "id": "F22",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "speaks of three tribes",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "זוכה לנחלת שני שבטים"
+   },
+   "problem": "The Gemara says two tribes (Joseph and Issachar), not three.",
+   "fix": "speaks of two tribes"
+  },
+  {
+   "id": "F23",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three versions side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אית דאמרי"
+   },
+   "problem": "There are only two versions: the first and the one introduced by 'some say'.",
+   "fix": "The two versions side by side"
+  },
+  {
+   "id": "F24",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in each of the three versions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "אית דאמרי"
+   },
+   "problem": "There are only two versions: the first and the one introduced by 'some say'.",
+   "fix": "in each of the two versions"
+  },
+  {
+   "id": "F25",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].label"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "What does the Mishnah mean?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "מאי דכתיב אשריכם זורעי"
+   },
+   "problem": "The question is about a verse (Isaiah 32:20), not about a Mishnah.",
+   "fix": "What does the verse mean?"
+  },
+  {
+   "id": "F26",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Some say",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "וזוכה לנחלת יששכר"
+   },
+   "problem": "The portion of Issachar is part of the first version; 'some say' (אית דאמרי) begins only after it, on line 27.",
+   "fix": "Rabbi Yochanan, in the name of Rabbi Shimon ben Yochai"
+  },
+  {
+   "id": "F27",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Rabbi Yochanan's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "כל העוסק בתורה ובגמילות"
+   },
+   "problem": "The passage is aggadic and states no halachic ruling.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F28",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "in the public domain the owner is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דברה\"ר פטור"
+   },
+   "problem": "Rashi says that in the public domain the owner is exempt for pebbles.",
+   "fix": "in the public domain the owner is exempt"
+  },
+  {
+   "id": "F29",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[37].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "for in the public domain he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     37
+    ],
+    "quote": "דברה\"ר פטור"
+   },
+   "problem": "Rashi says exempt, not liable.",
+   "fix": "for in the public domain he is exempt, as we established"
+  },
+  {
+   "id": "F30",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "\"taught\" we do say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לימד לא אמרינן"
+   },
+   "problem": "The Hebrew says we do not say 'taught'.",
+   "fix": "\"fulfilled\" we say, \"taught\" we do not say. And \"taught\""
+  },
+  {
+   "id": "F31",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "but its usual way, even so it is half the damage and no more",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "היינו צדקה וחסד כדמפרש"
+   },
+   "problem": "The English belongs to another Rashi line; this line says that sowing means charity and kindness.",
+   "fix": "this is charity and kindness, as is explained further on."
+  },
+  {
+   "id": "F32",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[35].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "this is charity and kindness, as is explained further on",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     35
+    ],
+    "quote": "אלא אורחיה הוא"
+   },
+   "problem": "The English belongs to another Rashi line; this line says it is the animal's usual way and still only half damage.",
+   "fix": "but its usual way, even so it is half the damage and no more,"
+  },
+  {
+   "id": "F33",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-017a-l09].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor",
+   "quote": "to ask</b> him about this <b>statement",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-017a-l09",
+    "quote": "לְמִשְׁאַל שְׁמַעְתָּא"
+   },
+   "problem": "The Hebrew has no 'this'; Rabbah bar bar Chana went to ask about a teaching, not about the statement discussed here.",
+   "fix": "to ask him about a teaching"
+  },
+  {
+   "id": "F34",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-017a-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 minor",
+   "quote": "it is was not a unique show of honor",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-017a-l04",
+    "quote": "עָשׂוּ כֵּן"
+   },
+   "problem": "Garbled English: 'it is was'.",
+   "fix": "it was not a unique show of honor"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 508,
+  "rashiLinesChecked": 49,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Printed Vilna page scan and outside witnesses were not consulted."
+ ]
+}

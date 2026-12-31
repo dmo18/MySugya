@@ -1,0 +1,431 @@
+{
+ "reviewId": "mc1-88b-c4",
+ "daf": "88b",
+ "pageReading": "Lines 1-6: Rav Shmuel bar Abba is confirmed by R. Yirmeya bar Abba; Rav Yehuda cites Shmuel that a husband recovers melog property. 7-13: R. Yirmeya cites the mishna of a gift to a son; 13-18: infers the buyer gets it after the father dies, like Reish Lakish. 18-34: R. Yochanan (not acquired) and Reish Lakish (acquired), with reasons. 34-41: R. Yirmeya's inference. 41-47: Shmuel says it differs; Rav Yosef, rejected by Abaye. 47-49: Usha. 49-51: Rav Idi bar Avin's citation, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, dispute reversed",
+   "quote": "Reish Lakish says that the buyer did not acquire it, and Rabbi Yochanan says that he did.",
+   "problem": "The Hebrew has the reverse: Rabbi Yochanan says the buyer did not acquire, Reish Lakish says he did. The rest of this field swaps the two readings and inferences as well.",
+   "fix": "Swap the two names throughout the field.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רבי יוחנן אמר לא קנה לוקח ר\"ל"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, dispute reversed",
+   "quote": "Reish Lakish said that the buyer did not acquire it. Rabbi Yochanan said that the buyer acquired it.",
+   "problem": "Reversed opinions.",
+   "fix": "Rabbi Yochanan: did not acquire. Reish Lakish: acquired.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רבי יוחנן אמר לא קנה לוקח ר\"ל"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, dispute reversed",
+   "quote": "Gemara, for Reish Lakish",
+   "problem": "The reading that the buyer gets it only if the son did not die first is Rabbi Yochanan's.",
+   "fix": "Gemara, for Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ר\"י אמר לא קנה לוקח אמר לך"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, dispute reversed",
+   "quote": "It follows that Reish Lakish holds that ownership of the produce is like ownership of the property itself",
+   "problem": "It is Rabbi Yochanan who holds this; Reish Lakish holds the opposite.",
+   "fix": "Replace Reish Lakish with Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "ר\"י אמר לא קנה לוקח אמר לך"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, dispute reversed",
+   "quote": "Rabbi Yochanan says that the buyer acquired it.",
+   "problem": "It is Reish Lakish who says the buyer acquired it and reads the mishna as covering both cases.",
+   "fix": "Reish Lakish; speaker: Gemara, for Reish Lakish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ר' שמעון בן לקיש אומר קנה לוקח"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, dispute reversed",
+   "quote": "It follows that Rabbi Yochanan holds that ownership of the produce is not like ownership of the property itself",
+   "problem": "It is Reish Lakish who holds this.",
+   "fix": "Replace Rabbi Yochanan with Reish Lakish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ר' שמעון בן לקיש אומר קנה לוקח"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.memoryAnchor"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, dispute reversed",
+   "quote": "Reish Lakish: he sold what was not his. Rabbi Yochanan: he sold what was his.",
+   "problem": "Reversed.",
+   "fix": "Rabbi Yochanan: he sold what was not his. Reish Lakish: he sold what was his.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רבי יוחנן אמר לא קנה לוקח ר\"ל"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, dispute reversed",
+   "quote": "Reish Lakish agrees that the buyer has it when the father dies",
+   "problem": "The limited view is Rabbi Yochanan's; Reish Lakish gives it to the buyer in both cases.",
+   "fix": "Frame the misconception about Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רבי יוחנן אמר לא קנה לוקח ר\"ל"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, dispute reversed",
+   "quote": "According to Reish Lakish, in which case",
+   "problem": "The answer given is Rabbi Yochanan's reading.",
+   "fix": "According to Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "רבי יוחנן אמר לא קנה לוקח ר\"ל"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].quizSeeds[1].question",
+    "sugyot[1].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, dispute reversed",
+   "quote": "What does the Gemara infer about Rabbi Yochanan's view",
+   "problem": "The inference that produce is not like the property belongs to Reish Lakish.",
+   "fix": "Ask about Reish Lakish.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "ר' שמעון בן לקיש אומר קנה לוקח"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling; P3",
+   "quote": "Rabbi Yochanan's view is the halacha.",
+   "problem": "The topic states no ruling and its resolution says the Gemara does not decide. Rashi on this amud rules like Reish Lakish.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "דפסקינן הלכתא כריש לקיש"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "in four matters",
+   "problem": "Rashi says three matters.",
+   "fix": "in three matters",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לקיש בתלת חדא"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[9].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yehuda, in the name of Shmuel",
+   "problem": "Line 49 opens with Rav Idi bar Avin, who says 'we too learned'.",
+   "fix": "Rav Idi bar Avin",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     49
+    ],
+    "quote": "אמר רב אידי בר אבין"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Abaye accepts it, because a father also inherits from a son",
+   "problem": "Abaye rejects Rav Yosef's reason.",
+   "fix": "Abaye rejects it, because a father also inherits from a son.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     45
+    ],
+    "quote": "אמר ליה אביי אטו ברא ירית אבא"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[10].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "in general it is not like ownership of the property itself, for a husband",
+   "problem": "This line says Reish Lakish in three matters, this is one and 'HaCholetz'. The English belongs to another line.",
+   "fix": "Lakish in three matters: this is one, and 'one who performs chalitzah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "לקיש בתלת חדא הא והחולץ"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "Lakish in three matters: this is one",
+   "problem": "This line says that in general it is not like ownership of the property itself, a husband. The English belongs to another line.",
+   "fix": "in general it is not like ownership of the property itself, a husband",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "דבעלמא לאו כקנין הגוף דמי בעל"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "by the son, is like ownership of the property itself",
+   "problem": "The Hebrew says it is NOT like ownership of the property.",
+   "fix": "by the son, is not like ownership of the property itself. But now,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21
+    ],
+    "quote": "לבן לאו כקנין הגוף דמי"
+   }
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 negation dropped",
+   "quote": "ownership of the produce is like ownership",
+   "problem": "The Hebrew says it is NOT like ownership of the property.",
+   "fix": "ownership of the produce is not like ownership",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "קנין פירות לאו כקנין"
+   }
+  },
+  {
+   "id": "F19",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that until then the father eats the produce.",
+   "problem": "The Gemara on this amud does not say the father eats the produce; Rashi does.",
+   "fix": "Rashi explains that until then the father eats the produce.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "שהאב אוכל הפירות עד יום מותו"
+   }
+  },
+  {
+   "id": "F20",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting outside the topic's range",
+   "quote": "In the mishna, neither the son nor the father can sell: the property is in the father's domain, and it is written to the son.",
+   "problem": "The closing sentences restate the mishna of lines 8 to 13, outside this topic's lines 34 to 51, tacked on after the cut-off citation as if part of this topic.",
+   "fix": "Delete the closing sentences.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "הבן אינו יכול למכור מפני שהן ברשות האב"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F21",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-088b-l45].en"
+   ],
+   "severity": "S3",
+   "rule": "shown English against Rashi",
+   "quote": "the mishna’s choice of case cannot serve as a basis for inference",
+   "problem": "Rashi on this passage concludes that since the buyer acquired, the mishna does show that ownership of produce is not like ownership of the property.",
+   "fix": "Say that writing to a son proves nothing special, so the inference stands.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-088b-l45",
+    "quote": "לְאַבְרוֹחִינְהוּ לְנִכְסֵי מִבְּרֵיהּ"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 150,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "The printed page image and outside witnesses.",
+  "Verse or cross-tractate citations beyond what the page shows."
+ ]
+}

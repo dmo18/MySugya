@@ -1,0 +1,4092 @@
+{
+ "module": "bavakamma",
+ "daf": "101b",
+ "candidateFingerprint": "f50eaa0fb739f1c9a6b98686cb00c2f0ac32aa5b3a2712974cf478e6f39dc85c",
+ "topics": [
+  {
+   "sugyaId": "bavakamma-101b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 9
+   },
+   "dafEndState": "COMPLETE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read steps 1 to 6 against lines 1 to 9: orla garment, house, garment of blood and the answer each say what the Hebrew says."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rava at line 1 and Rav Kahana at line 8 are named as printed."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Speaker labels agree with the overview: Rava raises, an unnamed voice reconciles, Rav Kahana answers."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Core move, takeaway and misconception all keep the rule on appearance and limit the blood teaching."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Rav Kahana does close this contradiction on line 9, so calling it answered is right."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Nothing in this topic relies on 102a; the first five lines of 102a deal with wood."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Garment, house and leniency claims are each quoted; the explanation of the difficulty is credited to Rashi, entries 16 to 20."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "Both quiz items match line 5 and lines 8 to 9."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "The ruling field is empty, which suits an analytical topic."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The first half of the page summary matches lines 1 to 9."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "Tension, blocker, anchor and question were compared with lines 2 to 8 and Rashi 13 to 20."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The correction repeats only what Rav Kahana says on lines 8 and 9."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The link to the Sabbatical year topic describes the contradiction that opens on line 9."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Both pictures, the two garments and the earlier and later vessels, come from lines 1 to 7."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Each line link was matched to its words on lines 1 to 9."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All Gemara links fall on lines 1 to 9; the orla background item is general knowledge and is noted as such."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Appearance. The question here is whether the color of a thing, seen in a garment, counts as something.",
+     "claims": [
+      {
+       "claim": "chazuta is the appearance that the dyed garment shows to count",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלמא חזותא מילתא היא"
+       }
+      },
+      {
+       "claim": "the color meant is what is still seen in the garment",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "נראה לנו בבגד אלמא חזותא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "חֲזוּתָא",
+     "claims": [
+      {
+       "claim": "the pointed term for appearance",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l01",
+        "quote": "חֲזוּתָא מִילְּתָא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "chazuta",
+     "claims": [
+      {
+       "claim": "chazuta follows the pointing",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l01",
+        "quote": "אַלְמָא חֲזוּתָא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "A quarter, here a quarter-log, a measure of volume.",
+     "claims": [
+      {
+       "claim": "a quarter measure, here of blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רביעית דם"
+       }
+      },
+      {
+       "claim": "it is a measured volume",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "יתנו מים במדה ימצאו רביעית יותר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "That the unit is the log is background knowledge; the page says only a quarter of blood."
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "רְבִיעִית",
+     "claims": [
+      {
+       "claim": "the pointed word for a quarter",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l01",
+        "quote": "רְבִיעִית דָּם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "revi'it",
+     "claims": [
+      {
+       "claim": "revi'it follows the pointing",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l06",
+        "quote": "מִמֶּנָּה רְבִיעִית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "Tevusah blood. Rashi: a quarter-log of blood that came out of a person who was killed, during his life and in his death, with a doubt whether all of it came out in his life or all of it in his death.",
+     "claims": [
+      {
+       "claim": "a killed person from whom a quarter-log of blood came during life and in death",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "הרוג שיצא ממנו רביעית דם בחייו ובמותו"
+       }
+      },
+      {
+       "claim": "doubt whether all came out in life or all in death",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ספק כולה בחייו ספק כולה במותו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "דַם תְּבוּסָה",
+     "claims": [
+      {
+       "claim": "the pointed term, with its prefix dropped",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l08",
+        "quote": "בְּדַם תְּבוּסָה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "dam tevusah",
+     "claims": [
+      {
+       "claim": "dam tevusah follows the pointing",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l08",
+        "quote": "בְּדַם תְּבוּסָה דְּרַבָּנַן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "Setis and kotzah, two dye plants, that grew by themselves.",
+     "claims": [
+      {
+       "claim": "setis and kotzah are among the kinds used for dyeing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ממין הצובעין ספיחי סטים וקוצה"
+       }
+      },
+      {
+       "claim": "in the Sabbatical year there are only plants that grew by themselves",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         28,
+         29
+        ],
+        "quote": "דבשביעית ליכא אלא ספיחים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "סְפִיחֵי סְטִיס וְקוֹצָה",
+     "claims": [
+      {
+       "claim": "the pointed names of the dye plants",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l09",
+        "quote": "סְפִיחֵי סְטִיס וְקוֹצָה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "sefichei setis vekotzah",
+     "claims": [
+      {
+       "claim": "sefichei setis vekotzah follows the pointing",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l09",
+        "quote": "הַצּוֹבְעִין – סְפִיחֵי סְטִיס וְקוֹצָה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].en",
+     "class": "SEMANTIC",
+     "value": "Removal of Sabbatical year produce when its time comes. In Rava's answer the same word means that a thing is used up.",
+     "claims": [
+      {
+       "claim": "produce must be removed when the time of removal comes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "כשמגיע זמן הביעור חייב לבערן"
+       }
+      },
+      {
+       "claim": "in the answer the word is paired with benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "במי שהנאתו וביעורו שוין"
+       }
+      },
+      {
+       "claim": "there it means that the thing is finished from the world",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "דבר שבשעת הנאתו כלה מן העולם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].he",
+     "class": "SEMANTIC",
+     "value": "בִּיעוּר",
+     "claims": [
+      {
+       "claim": "the pointed word for removal",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l09",
+        "quote": "לָהֶן בִּיעוּר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[4].translit",
+     "class": "SEMANTIC",
+     "value": "bi'ur",
+     "claims": [
+      {
+       "claim": "bi'ur follows the pointing",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l09",
+        "quote": "וְלִדְמֵיהֶן בִּיעוּר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].en",
+     "class": "SEMANTIC",
+     "value": "Torch wood. Rashi: wood that gives light like a torch to the one who carries it in his hand.",
+     "claims": [
+      {
+       "claim": "the wood called demishchan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "עצים דמשחן"
+       }
+      },
+      {
+       "claim": "it gives light like a torch to its carrier",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "שמאירין כנר אבוקה לנושאן בידו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].he",
+     "class": "SEMANTIC",
+     "value": "עֵצִים דְּמִשְׁחָן",
+     "claims": [
+      {
+       "claim": "the pointed term for torch wood",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l18",
+        "quote": "עֵצִים דְּמִשְׁחָן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[5].translit",
+     "class": "SEMANTIC",
+     "value": "etzim demishchan",
+     "claims": [
+      {
+       "claim": "etzim demishchan follows the pointing",
+       "hebrew": {
+        "src": "s",
+        "lines": "bavakamma-101b-l18",
+        "quote": "אִיכָּא עֵצִים דְּמִשְׁחָן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "Rava raises two contradictions on this amud. In the first, a mishna has a garment dyed with orla peels burned, which shows that appearance counts, while another teaching about blood absorbed in a garment rules \"pure\" if washing does not bring out a quarter-log. Rav Kahana answers that the teaching about blood is a leniency about tevusah blood, which is a rabbinic matter. In the second, a mishna applies the Sabbatical year to dye plants, which suggests that wood has its sanctity, while another teaching says that leaves gathered for wood do not have it. Rava answers from the words \"for eating\" that the verse refers to things whose benefit and using up come together, and that wood is excluded. The Gemara objects from torch wood, and Rava's reply is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "Rava raises a first contradiction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "רבא רמי תנן בגד"
+       }
+      },
+      {
+       "claim": "Rava raises a second contradiction",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא רמי תנן"
+       }
+      },
+      {
+       "claim": "the mishna has the dyed garment burned, so appearance counts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בגד שצבעו בקליפי ערלה ידלק אלמא חזותא מילתא היא"
+       }
+      },
+      {
+       "claim": "blood in a garment is pure when washing brings out no quarter-log",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         8
+        ],
+        "quote": "נבלעה בכסות רואין אם מתכבסת הכסות ויוצא ממנה רביעית דם טמאה ואם לאו טהורה"
+       }
+      },
+      {
+       "claim": "Rav Kahana: a leniency about tevusah blood, rabbinic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אמר רב כהנא מקולי רביעיות שנו כאן בדם תבוסה דרבנן"
+       }
+      },
+      {
+       "claim": "the Sabbatical year applies to dye plants",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ממין הצובעין ספיחי סטים וקוצה יש להן שביעית"
+       }
+      },
+      {
+       "claim": "so wood appears to have its sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אלמא עצים יש בהן משום קדושת שביעית"
+       }
+      },
+      {
+       "claim": "leaves gathered for wood do not have it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לעצים אין בהן משום קדושת שביעית"
+       }
+      },
+      {
+       "claim": "the verse speaks of things whose benefit and using up come together",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לאכלה במי שהנאתו וביעורו שוין"
+       }
+      },
+      {
+       "claim": "wood is excluded",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "יצאו עצים"
+       }
+      },
+      {
+       "claim": "objection from torch wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "והא איכא עצים דמשחן"
+       }
+      },
+      {
+       "claim": "the reply of Rava is cut off at the foot",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אמר רבא סתם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].label",
+     "class": "SEMANTIC",
+     "value": "A garment dyed with orla peels",
+     "claims": [
+      {
+       "claim": "the garment dyed with orla peels",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בגד שצבעו בקליפי ערלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A garment dyed with orla peels",
+     "claims": [
+      {
+       "claim": "line 1 names the dyed garment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "שצבעו בקליפי ערלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "It must be burned",
+     "claims": [
+      {
+       "claim": "line 2 opens with the burning",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ידלק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava, citing a mishna",
+     "claims": [
+      {
+       "claim": "Rava is the one who sets the texts against each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "רבא רמי"
+       }
+      },
+      {
+       "claim": "he cites with the Mishnah formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "רמי תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].text",
+     "class": "SEMANTIC",
+     "value": "Rava raises a contradiction. We learned in a mishna: a garment that was dyed with peels of orla must be burned.",
+     "claims": [
+      {
+       "claim": "Rava raises a contradiction from a mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "רבא רמי תנן"
+       }
+      },
+      {
+       "claim": "a garment dyed with orla peels must be burned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בגד שצבעו בקליפי ערלה ידלק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-01].type",
+     "class": "METADATA",
+     "value": "quotation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 1 and 2 quote a mishna word for word, introduced by the citation formula."
+    },
+    {
+     "path": "argumentFlow[s01-step-02].label",
+     "class": "SEMANTIC",
+     "value": "Appearance counts",
+     "claims": [
+      {
+       "claim": "appearance is something",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חזותא מילתא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Appearance counts",
+     "claims": [
+      {
+       "claim": "line 2 states that appearance counts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חזותא מילתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "the inference stands inside what Rava raises",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "רבא רמי תנן בגד שצבעו בקליפי ערלה ידלק אלמא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].text",
+     "class": "SEMANTIC",
+     "value": "From this it follows that appearance is something that counts.",
+     "claims": [
+      {
+       "claim": "it follows that appearance counts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלמא חזותא מילתא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-02].type",
+     "class": "METADATA",
+     "value": "inference",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The word at the middle of line 2 that means \"it follows\" draws a conclusion from the mishna just quoted."
+    },
+    {
+     "path": "argumentFlow[s01-step-03].label",
+     "class": "SEMANTIC",
+     "value": "Blood absorbed in a house",
+     "claims": [
+      {
+       "claim": "blood absorbed in the house",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "דם שנבלעה בבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "A quarter-log absorbed in the house",
+     "claims": [
+      {
+       "claim": "a quarter-log absorbed in the house, on line 3",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רביעית דם שנבלעה בבית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Some say: pure",
+     "claims": [
+      {
+       "claim": "the other version, pure, on line 4",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ואמרי לה הבית טהור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava, citing another teaching",
+     "claims": [
+      {
+       "claim": "Rava goes on to set another teaching against the first",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ורמינהי רביעית דם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].text",
+     "class": "SEMANTIC",
+     "value": "Against this he sets another teaching: if a quarter-log of blood was absorbed in the house, the house is impure. Some say that the house is pure. Rashi explains that \"the house\" means the vessels in it, since the house itself is ground and does not become impure.",
+     "claims": [
+      {
+       "claim": "another teaching is set against it: absorbed blood makes the house impure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ורמינהי רביעית דם שנבלעה בבית הבית טמא"
+       }
+      },
+      {
+       "claim": "some say the house is pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ואמרי לה הבית טהור"
+       }
+      },
+      {
+       "claim": "the house means its vessels, since a house is ground and does not become impure",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "כלים שבבית דבית לא מקבל טומאה דקרקע היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-03].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 2 ends with the formula that sets one teaching against another, and line 3 begins that opposing teaching."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].label",
+     "class": "SEMANTIC",
+     "value": "The two versions do not disagree",
+     "claims": [
+      {
+       "claim": "the versions do not disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ולא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "They do not disagree",
+     "claims": [
+      {
+       "claim": "line 4 says there is no disagreement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "טהור ולא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "From the start, and at the end",
+     "claims": [
+      {
+       "claim": "line 5 has both the start and the end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "דהוו מעיקרא הא בכלים דאתו לבסוף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "an unnamed remark reconciles the versions",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "ולא פליגי הא בכלים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-04].text",
+     "class": "SEMANTIC",
+     "value": "They do not disagree. One is about vessels that were there from the start, and the other is about vessels that came at the end. Rashi explains: before the blood was absorbed, and after it was absorbed.",
+     "claims": [
+      {
+       "claim": "no disagreement: vessels from the start, and vessels that came at the end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ולא פליגי הא בכלים דהוו מעיקרא הא בכלים דאתו לבסוף"
+       }
+      },
+      {
+       "claim": "from the start means before the blood was absorbed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "דהוו בבית קודם שנבלעה"
+       }
+      },
+      {
+       "claim": "at the end means after it was absorbed",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "לבסוף. לאחר שנבלעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Which version goes with which vessels is given only by order; Rashi entries 4 to 6 say outright that the vessels there from the start became impure."
+    },
+    {
+     "path": "argumentFlow[s01-step-04].type",
+     "class": "METADATA",
+     "value": "clarification",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 4 and 5 explain the two versions as speaking of different vessels, so they clear up an apparent dispute."
+    },
+    {
+     "path": "argumentFlow[s01-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Blood absorbed in a garment",
+     "claims": [
+      {
+       "claim": "blood absorbed in a garment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נבלעה בכסות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "If the garment is washed",
+     "claims": [
+      {
+       "claim": "line 6 has the washing of the garment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "אם מתכבסת הכסות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "A quarter-log comes out",
+     "claims": [
+      {
+       "claim": "line 7 has the quarter-log coming out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "ויוצא ממנה רביעית דם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "If not, it is pure",
+     "claims": [
+      {
+       "claim": "the ruling of pure at the head of line 8",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ואם לאו טהורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava, citing the same teaching",
+     "claims": [
+      {
+       "claim": "the garment case continues the teaching Rava set against the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "דאתו לבסוף נבלעה בכסות"
+       }
+      },
+      {
+       "claim": "that teaching was brought by his opposing citation",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "ורמינהי רביעית דם שנבלעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].text",
+     "class": "SEMANTIC",
+     "value": "If the blood was absorbed in a garment, we look: if the garment is washed and a quarter-log of blood comes out of it, it is impure, and if not, it is pure. Rashi explains the difficulty: it is pure even though the blood that cannot be squeezed out is seen in the garment, so appearance does not count. He adds that the garment was then brought into a house, and that \"pure\" is said of that house: it never covered a full quarter-log, since the blood was already less once it was absorbed in the garment. The garment itself is impure, because at first it touched a full quarter-log.",
+     "claims": [
+      {
+       "claim": "we look whether washing brings out a quarter-log",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "נבלעה בכסות רואין אם מתכבסת הכסות ויוצא ממנה רביעית דם טמאה"
+       }
+      },
+      {
+       "claim": "if not, it is pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ואם לאו טהורה"
+       }
+      },
+      {
+       "claim": "blood that cannot be squeezed out is seen in the garment",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "שהדם שנשאר בבגד שאי אפשר לסוחטו נראה לנו בבגד"
+       }
+      },
+      {
+       "claim": "so appearance does not count",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אלמא חזותא לאו מילתא היא"
+       }
+      },
+      {
+       "claim": "the garment was brought into a house",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "והכניס הכסות לבית"
+       }
+      },
+      {
+       "claim": "pure is said of the house, which did not cover a full quarter-log",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         14
+        ],
+        "quote": "ואם לאו טהור. הבית שלא האהיל על רביעית שכבר חסר בהבלעו בכסות"
+       }
+      },
+      {
+       "claim": "the garment is impure from first touching a quarter-log",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "אבל הכסות טמא שתחלת נגיעה ברביעית מצומצם נטמאה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-05].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rashi shows that the garment case in lines 6 to 8 is what clashes with the dyed garment, so the step raises the difficulty."
+    },
+    {
+     "path": "argumentFlow[s01-step-06].label",
+     "class": "SEMANTIC",
+     "value": "A leniency about rabbinic blood",
+     "claims": [
+      {
+       "claim": "a leniency, about blood that is rabbinic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מקולי רביעיות שנו כאן בדם תבוסה דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Leniencies about quarter-logs",
+     "claims": [
+      {
+       "claim": "leniencies of quarter-logs on line 8",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מקולי רביעיות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Tevusah blood, a rabbinic matter",
+     "claims": [
+      {
+       "claim": "tevusah blood and its rabbinic standing on line 9",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "בדם תבוסה דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana",
+     "claims": [
+      {
+       "claim": "Rav Kahana speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר רב כהנא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].text",
+     "class": "SEMANTIC",
+     "value": "What was taught here is one of the leniencies about quarter-logs, and it is about tevusah blood, which is a rabbinic matter. Rashi explains that tevusah blood is a quarter-log that came out of a person who was killed, during his life and in his death, with a doubt whether all of it came out in his life or all of it in his death.",
+     "claims": [
+      {
+       "claim": "it was taught as one of the leniencies about quarter-logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מקולי רביעיות שנו כאן"
+       }
+      },
+      {
+       "claim": "it is about tevusah blood, a rabbinic matter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "כאן בדם תבוסה דרבנן"
+       }
+      },
+      {
+       "claim": "a killed person who gave a quarter-log during life and in death",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         22,
+         24
+        ],
+        "quote": "דם תבוסה. הרוג שיצא ממנו רביעית דם בחייו ובמותו"
+       }
+      },
+      {
+       "claim": "with a doubt whether all came in life or all in death",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         25
+        ],
+        "quote": "ספק כולה בחייו ספק כולה במותו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s01-step-06].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "In lines 8 and 9 a named amora resolves the clash by limiting the second teaching to one kind of blood."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic needs orla, impurity under a roof and tevusah blood together, plus the premise that Rashi supplies about the visible stain."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "If the color left by orla peels is enough to have a garment burned, why does the color left by absorbed blood not count?",
+     "claims": [
+      {
+       "claim": "orla color is enough to have the garment burned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שצבעו בקליפי ערלה ידלק אלמא חזותא"
+       }
+      },
+      {
+       "claim": "in the blood teaching the visible stain does not count",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ואם לאו טהור אע\"ג דחזותא דרביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Does color count? Orla dye and absorbed blood",
+     "claims": [
+      {
+       "claim": "whether appearance counts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "אלמא חזותא מילתא"
+       }
+      },
+      {
+       "claim": "orla dye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "בקליפי ערלה"
+       }
+      },
+      {
+       "claim": "absorbed blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "רביעית דם שנבלעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rava sets two teachings against each other. A mishna says that a garment dyed with peels of orla must be burned, which shows that appearance counts as something. Another teaching discusses a quarter-log of blood. If it was absorbed in a house, one version says the house is impure and another says it is pure, and the two do not disagree: one speaks of vessels that were there from the start, the other of vessels that came at the end. If the blood was absorbed in a garment, it is impure if washing brings out a quarter-log of blood, and if not, it is pure. Rashi explains the difficulty: the blood that cannot be squeezed out is still seen in the garment, so here appearance does not count. He adds that the garment was then brought into a house: \"pure\" is said of that house, which never covered a full quarter-log, while the garment itself is impure, because at first it touched one. Rav Kahana answers that this teaching is one of the leniencies about quarter-logs, and speaks of tevusah blood, which is a rabbinic matter.",
+     "claims": [
+      {
+       "claim": "Rava sets a second teaching against a mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "רבא רמי תנן בגד שצבעו"
+       }
+      },
+      {
+       "claim": "the garment is burned, so appearance counts",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "ידלק אלמא חזותא מילתא היא"
+       }
+      },
+      {
+       "claim": "one version says the house is impure and another that it is pure",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הבית טמא ואמרי לה הבית טהור"
+       }
+      },
+      {
+       "claim": "they do not disagree: vessels from the start and vessels that came later",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ולא פליגי הא בכלים דהוו מעיקרא הא בכלים דאתו לבסוף"
+       }
+      },
+      {
+       "claim": "the garment is judged by whether washing brings out a quarter-log",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         8
+        ],
+        "quote": "אם מתכבסת הכסות ויוצא ממנה רביעית דם טמאה ואם לאו טהורה"
+       }
+      },
+      {
+       "claim": "unsqueezable blood is still seen, so appearance does not count here",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "שאי אפשר לסוחטו נראה לנו בבגד אלמא חזותא לאו מילתא היא"
+       }
+      },
+      {
+       "claim": "the garment was brought into a house",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "והכניס הכסות לבית"
+       }
+      },
+      {
+       "claim": "pure is said of the house that never covered a quarter-log",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "הבית שלא האהיל על רביעית"
+       }
+      },
+      {
+       "claim": "the garment itself is impure from its first contact",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         16
+        ],
+        "quote": "אבל הכסות טמא שתחלת נגיעה ברביעית מצומצם נטמאה"
+       }
+      },
+      {
+       "claim": "Rav Kahana: a leniency about quarter-logs, for rabbinic tevusah blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "רב כהנא מקולי רביעיות שנו כאן בדם תבוסה דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rashi explains that in the case of \"if not, it is pure\", the blood that cannot be squeezed out is still seen in the garment. That is what makes this teaching clash with the garment dyed with orla peels.",
+     "claims": [
+      {
+       "claim": "if not, it is pure, although the appearance is there",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "ואם לאו טהור אע\"ג דחזותא דרביעית איכא"
+       }
+      },
+      {
+       "claim": "the blood left in cannot be squeezed out and is seen",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "שאי אפשר לסוחטו נראה לנו בבגד"
+       }
+      },
+      {
+       "claim": "the clash is with the garment burned for its orla dye",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בקליפי ערלה ידלק אלמא חזותא מילתא היא ורמינהי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana does not give up the rule that appearance counts. He limits the teaching about blood to a lenient case, tevusah blood, which is rabbinic.",
+     "claims": [
+      {
+       "claim": "he speaks only of where this teaching was said, a leniency",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מקולי רביעיות שנו כאן"
+       }
+      },
+      {
+       "claim": "the case is tevusah blood, rabbinic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "תבוסה דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "That the rule about appearance stays is what his limiting answer entails, worded as the reading of the write-up."
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The garment dyed with orla peels must be burned, so its color counts. In the garment that absorbed blood, what matters is whether a quarter-log comes out in washing. Rashi points out that the stain is visible even when it does not.",
+     "claims": [
+      {
+       "claim": "the orla garment is burned for its color",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ערלה ידלק אלמא חזותא מילתא היא"
+       }
+      },
+      {
+       "claim": "for blood what matters is whether a quarter-log comes out in washing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רואין אם מתכבסת הכסות ויוצא ממנה רביעית דם"
+       }
+      },
+      {
+       "claim": "the stain is visible even so",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         17,
+         19
+        ],
+        "quote": "אע\"ג דחזותא דרביעית איכא שהדם שנשאר בבגד שאי אפשר לסוחטו נראה לנו בבגד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "When only the color of a thing can still be seen in a garment, is the thing treated as still there?",
+     "claims": [
+      {
+       "claim": "the issue is whether appearance is something",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "חזותא מילתא היא"
+       }
+      },
+      {
+       "claim": "the opposite side: visible blood does not count",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "בבגד אלמא חזותא לאו מילתא היא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The two versions about the house, impure and pure, are not the contradiction that Rava raises. They are reconciled at once: one is about vessels that were there from the start, and the other about vessels that came at the end.",
+     "claims": [
+      {
+       "claim": "the contradiction lies in the garment case, not the house",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אלמא חזותא לאו מילתא היא"
+       }
+      },
+      {
+       "claim": "the versions about the house are reconciled at once",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "הבית טהור ולא פליגי"
+       }
+      },
+      {
+       "claim": "vessels there from the start, and vessels that came at the end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "הא בכלים דהוו מעיקרא הא בכלים דאתו לבסוף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Orla dye: burn the garment. Absorbed blood: wash it and see whether a quarter-log comes out.",
+     "claims": [
+      {
+       "claim": "orla dye: burn",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "ערלה ידלק"
+       }
+      },
+      {
+       "claim": "absorbed blood: wash and see if a quarter-log comes out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "רואין אם מתכבסת הכסות ויוצא ממנה רביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana answers the contradiction: the teaching about the garment with blood was taught as one of the leniencies about quarter-logs, for tevusah blood, which is a rabbinic matter.",
+     "claims": [
+      {
+       "claim": "Rav Kahana answers with the leniencies about quarter-logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "אמר רב כהנא מקולי רביעיות שנו"
+       }
+      },
+      {
+       "claim": "for tevusah blood, which is rabbinic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "בדם תבוסה דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana separates the two teachings: the lenient one about blood in a garment speaks of tevusah blood, which is a rabbinic matter.",
+     "claims": [
+      {
+       "claim": "the lenient teaching is limited to its own case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "רב כהנא מקולי רביעיות שנו כאן"
+       }
+      },
+      {
+       "claim": "it is blood whose impurity in a tent is only rabbinic",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "כגון דם תבוסה שאינו מטמא באהל אלא מדרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rav Kahana distinguishes two kinds of blood in lines 8 and 9, a distinction of concept and not a practical ruling."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "He does not say this. He says that the teaching about blood in a garment is a leniency about tevusah blood, which is a rabbinic matter.",
+     "claims": [
+      {
+       "claim": "his words are that this was taught as a leniency about tevusah blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מקולי רביעיות שנו כאן בדם תבוסה"
+       }
+      },
+      {
+       "claim": "and that this is rabbinic",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav Kahana answers that appearance does not count after all.",
+     "claims": [
+      {
+       "claim": "what he does say limits the blood teaching, not the rule on appearance",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "אמר רב כהנא מקולי רביעיות שנו כאן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A learner error, stated so that the correction can refute it."
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Orla is the fruit of a tree's first three years, which the Torah forbids.",
+     "claims": [
+      {
+       "claim": "orla has peels, so it is fruit, and what is dyed with it is forbidden and burned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "שצבעו בקליפי ערלה ידלק"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "Background: this amud does not define orla. The Torah prohibition is stated on 101a lines 37 to 40; the three years are common knowledge (Leviticus 19:23) that neither amud spells out."
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "A log is a measure of volume. Rashi explains that a quarter-log of blood from a dead person passes impurity in a tent, that is, to what is under the same roof.",
+     "claims": [
+      {
+       "claim": "a quarter-log of blood passes impurity in a tent, from a verse on the dead",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "רביעית דם. מטמאה באהל דכתיב על כל נפשות מת"
+       }
+      },
+      {
+       "claim": "the roof covers it and the vessels together",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "והאהיל הבית עליה ועל הכלים"
+       }
+      },
+      {
+       "claim": "it is a measure of volume",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "מים במדה ימצאו רביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "One is about vessels that were there from the start, and the other is about vessels that came at the end.",
+     "claims": [
+      {
+       "claim": "vessels there from the start",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "הא בכלים דהוו מעיקרא"
+       }
+      },
+      {
+       "claim": "vessels that came at the end",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "הא בכלים דאתו לבסוף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Why do the two versions about blood absorbed in a house, impure and pure, not disagree?",
+     "claims": [
+      {
+       "claim": "two versions, impure and pure, that do not disagree",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הבית טמא ואמרי לה הבית טהור ולא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "From the start, and at the end",
+     "claims": [
+      {
+       "claim": "both kinds of vessels stand on line 5",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "מעיקרא הא בכלים דאתו לבסוף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The teaching is about tevusah blood, which is a rabbinic matter, and it is one of the leniencies about quarter-logs.",
+     "claims": [
+      {
+       "claim": "tevusah blood, a rabbinic matter",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "בדם תבוסה דרבנן"
+       }
+      },
+      {
+       "claim": "one of the leniencies about quarter-logs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מקולי רביעיות שנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "How does Rav Kahana explain why the teaching about blood absorbed in a garment is lenient?",
+     "claims": [
+      {
+       "claim": "Rav Kahana accounts for the lenient teaching",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "טהורה אמר רב כהנא מקולי רביעיות"
+       }
+      },
+      {
+       "claim": "the teaching is about blood absorbed in a garment",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "נבלעה בכסות רואין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Leniencies about quarter-logs",
+     "claims": [
+      {
+       "claim": "line 8 names the leniencies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "כהנא מקולי רביעיות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Tevusah blood",
+     "claims": [
+      {
+       "claim": "line 9 names tevusah blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "בדם תבוסה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "There Rava raises another contradiction between two teachings, about the Sabbatical year.",
+     "claims": [
+      {
+       "claim": "another contradiction raised by Rava opens on the shared line 9",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא רמי תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The Sabbatical year subject of that topic stands on lines 11 to 16, outside this range, and was checked there."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "A garment dyed with orla peels, to be burned, beside a garment stained with blood, being washed to see how much blood comes out",
+     "claims": [
+      {
+       "claim": "garment dyed with orla peels, to be burned",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "בגד שצבעו בקליפי ערלה ידלק"
+       }
+      },
+      {
+       "claim": "bloodied garment washed to see how much comes out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "מתכבסת הכסות ויוצא ממנה רביעית דם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The picture sets the dyed garment of line 1 beside the bloodied garment of line 6, the two sides of the clash."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Vessels that were in the house before the blood was absorbed, beside vessels brought in afterwards",
+     "claims": [
+      {
+       "claim": "vessels in the house before the absorbing",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "בכלים. דהוו בבית קודם שנבלעה"
+       }
+      },
+      {
+       "claim": "vessels that came afterwards",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "בכלים דאתו לבסוף"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 4 and 5 themselves oppose earlier vessels to later ones, which suits a side by side picture."
+    }
+   ]
+  },
+  {
+   "sugyaId": "bavakamma-101b-s02",
+   "lineRange": {
+    "startVilnaLine": 9,
+    "endVilnaLine": 20
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": null,
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read steps 1 to 6 against lines 9 to 20: dye plants, leaves, verse, torch wood and the broken reply match."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Rava is named at lines 9 and 19, and the answer on line 16 is his by its verb."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "The objection on line 18 is given to the Gemara everywhere, and the reply to Rava."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Aha moment, takeaway and anchor all carry the same test of timing from line 17."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "The overview, resolution and last step all say the reply is cut off, so nothing is closed early."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "The answer about ordinary wood on 102a is not mentioned anywhere in this topic."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Claims about coals, the boiling pot and the torch are credited to Rashi and found in entries 37 to 41."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "The leaves question matches lines 14 to 16 and the verse question lines 17 to 18."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "No ruling is given, as fits a discussion left open at line 19."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "The second half of the page summary matches lines 9 to 20."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "The double sense of the removal word was checked on lines 11 and 17 with Rashi 32 and 36."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "The correction about dye plants stands on Rashi 38 to 40."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "The link back describes the dyed garment contradiction of lines 1 and 2 correctly."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Coals, torch and dye pot are all drawn from Rashi 37 to 41."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Each line link was matched to its words on lines 10 to 19."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "Every link falls on lines 9 to 19, inside the declared range of 9 to 20."
+    }
+   ],
+   "entries": [
+    {
+     "path": "argumentFlow[s02-step-01].label",
+     "class": "SEMANTIC",
+     "value": "The dye plants",
+     "claims": [
+      {
+       "claim": "the kinds used for dyeing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ממין הצובעין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Setis and kotzah, dye plants",
+     "claims": [
+      {
+       "claim": "line 10 names setis and kotzah among the dyes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "ממין הצובעין ספיחי סטים וקוצה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The Sabbatical year and removal",
+     "claims": [
+      {
+       "claim": "line 11 has the Sabbatical year and removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שביעית ולדמיהן שביעית יש להן ביעור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Removal for the money",
+     "claims": [
+      {
+       "claim": "line 12 opens with removal for the money",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "ולדמיהן ביעור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava, citing a mishna",
+     "claims": [
+      {
+       "claim": "Rava cites with the Mishnah formula",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא רמי תנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].text",
+     "class": "SEMANTIC",
+     "value": "Rava raises a contradiction. We learned in a mishna: among the kinds used for dyeing, setis and kotzah that grew by themselves are subject to the Sabbatical year, and so is the money received for them. They are subject to removal, and so is the money received for them.",
+     "claims": [
+      {
+       "claim": "Rava raises a contradiction from a mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "רבא רמי תנן ממין הצובעין"
+       }
+      },
+      {
+       "claim": "dye plants and their money are subject to the Sabbatical year",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "ספיחי סטים וקוצה יש להן שביעית ולדמיהן שביעית"
+       }
+      },
+      {
+       "claim": "and both are subject to removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "יש להן ביעור ולדמיהן ביעור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-01].type",
+     "class": "METADATA",
+     "value": "quotation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 9 to 12 bring a mishna in its own words after the citation formula."
+    },
+    {
+     "path": "argumentFlow[s02-step-02].label",
+     "class": "SEMANTIC",
+     "value": "Wood has this sanctity",
+     "claims": [
+      {
+       "claim": "wood has this sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "עצים יש בהן משום קדושת שביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Wood has it",
+     "claims": [
+      {
+       "claim": "wood has it, on line 12",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "עצים יש בהן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "The sanctity of the Sabbatical year",
+     "claims": [
+      {
+       "claim": "the sanctity is named on line 13",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "קדושת שביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "the inference is part of what Rava raises, before the opposing text",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אלמא עצים יש בהן משום קדושת שביעית ורמינהי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].text",
+     "class": "SEMANTIC",
+     "value": "From this it follows that wood has the sanctity of the Sabbatical year. Rashi explains that these plants are simply wood.",
+     "claims": [
+      {
+       "claim": "it follows that wood has the sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אלמא עצים יש בהן משום קדושת שביעית"
+       }
+      },
+      {
+       "claim": "these plants are simply wood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "והני ספיחי עץ בעלמא נינהו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-02].type",
+     "class": "METADATA",
+     "value": "inference",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "On line 12 the word meaning \"it follows\" turns the mishna about dye plants into a claim about wood."
+    },
+    {
+     "path": "argumentFlow[s02-step-03].label",
+     "class": "SEMANTIC",
+     "value": "Leaves gathered for wood",
+     "claims": [
+      {
+       "claim": "gathered for wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לעצים"
+       }
+      },
+      {
+       "claim": "the gathered things are leaves",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "עלי קנים ועלי גפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Reed leaves and vine leaves",
+     "claims": [
+      {
+       "claim": "line 13 begins the leaves, and line 14 finishes the phrase",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ורמינהי עלי קנים ועלי גפנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "For eating, or for wood",
+     "claims": [
+      {
+       "claim": "line 15 has both purposes",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לאכילה יש בהן משום קדושת שביעית לעצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "They do not have the sanctity",
+     "claims": [
+      {
+       "claim": "line 16 has the denial",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אין בהן משום קדושת שביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava, citing another teaching",
+     "claims": [
+      {
+       "claim": "Rava sets a further text against the mishna",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "ורמינהי עלי קנים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].text",
+     "class": "SEMANTIC",
+     "value": "Against this he sets another teaching about reed leaves and vine leaves that were piled up as a store on the field. If one gathered them for eating, they have the sanctity of the Sabbatical year. If one gathered them for wood, they do not.",
+     "claims": [
+      {
+       "claim": "leaves of reeds and vines piled as a store on the field",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "עלי קנים ועלי גפנים שגיבבן בחבא על פני השדה"
+       }
+      },
+      {
+       "claim": "the piling is for a store",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "לעשות מהן מחבוא אוצר"
+       }
+      },
+      {
+       "claim": "gathered for eating, they have the sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "לקטן לאכילה יש בהן משום קדושת שביעית"
+       }
+      },
+      {
+       "claim": "gathered for wood, they do not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לעצים אין בהן משום קדושת שביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-03].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The opposing formula on line 13 brings leaves gathered for wood as a case against the mishna."
+    },
+    {
+     "path": "argumentFlow[s02-step-04].label",
+     "class": "SEMANTIC",
+     "value": "\"For eating\"",
+     "claims": [
+      {
+       "claim": "the verse word",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "קרא לאכלה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "He answers",
+     "claims": [
+      {
+       "claim": "the answer opens on line 16",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומשני אמר"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "\"For eating\"",
+     "claims": [
+      {
+       "claim": "the quoted word on line 17",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לאכלה במי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].sourceRefs[2].note",
+     "class": "SEMANTIC",
+     "value": "Wood is excluded",
+     "claims": [
+      {
+       "claim": "the exclusion on line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "יצאו עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "the one who raised the contradiction also answers it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "ומשני אמר"
+       }
+      },
+      {
+       "claim": "that one is Rava",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא רמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].text",
+     "class": "SEMANTIC",
+     "value": "He answers: the verse says \"for eating\", which refers to a thing whose benefit and using up come together. This excludes wood, whose benefit comes after it is used up. Rashi explains that the main benefit of wood comes when it has turned into coals, but a dye plant is used up while the pot boils, so its benefit and its using up come together.",
+     "claims": [
+      {
+       "claim": "he answers from the verse: benefit and using up together",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "ומשני אמר קרא לאכלה במי שהנאתו וביעורו שוין"
+       }
+      },
+      {
+       "claim": "wood is excluded, its benefit coming afterwards",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "יצאו עצים שהנאתן אחר ביעורן"
+       }
+      },
+      {
+       "claim": "the main benefit of wood is when it becomes coals",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "שלאחר ביעורן שנעשים גחלים הוא דהויא עיקר הנאתן"
+       }
+      },
+      {
+       "claim": "dye plants are used up while the pot boils, so the two come together",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         39
+        ],
+        "quote": "אבל מיני צבעים בשעת רתיחת היורה כלה השורש וקולט הצבע נמצאו הנאתן וביעורן שוה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-04].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 16 opens with the word for answering, and what follows resolves the clash from a verse."
+    },
+    {
+     "path": "argumentFlow[s02-step-05].label",
+     "class": "SEMANTIC",
+     "value": "Torch wood",
+     "claims": [
+      {
+       "claim": "torch wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "עצים דמשחן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "But there is",
+     "claims": [
+      {
+       "claim": "the opening of the objection on line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "והא איכא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Torch wood",
+     "claims": [
+      {
+       "claim": "torch wood and its timing on line 19",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "עצים דמשחן דהנאתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "an unnamed objection, before Rava speaks again",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "והא איכא עצים דמשחן דהנאתן וביעורן שוין אמר רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].text",
+     "class": "SEMANTIC",
+     "value": "But there is torch wood, whose benefit and using up come together. Rashi explains that this is wood that gives light, like a torch, to the one who carries it in his hand, so the Sabbatical year should apply to it.",
+     "claims": [
+      {
+       "claim": "torch wood has its benefit and using up together",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "והא איכא עצים דמשחן דהנאתן וביעורן שוין"
+       }
+      },
+      {
+       "claim": "it lights the way like a torch for its carrier",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "שמאירין כנר אבוקה לנושאן בידו"
+       }
+      },
+      {
+       "claim": "so the Sabbatical year should apply",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "תיחול עלייהו שביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-05].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 18 and 19 bring a kind of wood that meets the test of the verse and so challenges the exclusion."
+    },
+    {
+     "path": "argumentFlow[s02-step-06].label",
+     "class": "SEMANTIC",
+     "value": "Rava's reply begins",
+     "claims": [
+      {
+       "claim": "Rava starts to speak",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Rava said",
+     "claims": [
+      {
+       "claim": "the speech formula at the end of line 19",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שוין אמר רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava is named as the speaker",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "אמר רבא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].text",
+     "class": "SEMANTIC",
+     "value": "Rava said. His words are cut off here and continue on the next amud.",
+     "claims": [
+      {
+       "claim": "only the opening and the catchword stand on this amud",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אמר רבא סתם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[s02-step-06].type",
+     "class": "METADATA",
+     "value": "transition",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 19 has only the words that introduce the speaker, so the step passes over to the next amud without content."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The topic turns on a double sense of one Hebrew word and on a verse read as a test of timing."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "Which comes first with firewood, the benefit or the burning up, and why does the order matter for the Sabbatical year?",
+     "claims": [
+      {
+       "claim": "the benefit of wood follows its using up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "עצים שהנאתן אחר ביעורן"
+       }
+      },
+      {
+       "claim": "the order matters because the verse needs both together",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לאכלה במי שהנאתו וביעורו שוין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Does wood have the sanctity of the Sabbatical year?",
+     "claims": [
+      {
+       "claim": "whether wood has the sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "עצים יש בהן משום קדושת שביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rava sets two more teachings against each other. A mishna lists dye plants, setis and kotzah that grew by themselves, and says that the Sabbatical year and the duty of removal apply to them and to the money received for them, so it seems that wood has the sanctity of the Sabbatical year. Another teaching says that reed leaves and vine leaves have that sanctity if they were gathered for eating, but not if they were gathered for wood. Rava answers from the words \"for eating\": they refer to a thing whose benefit comes as it is used up, and this excludes wood, whose benefit comes after it is used up. The Gemara objects that there is torch wood, whose benefit does come as it is used up. Rava begins to reply, and his words are cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "Rava sets two more teachings against each other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא רמי תנן"
+       }
+      },
+      {
+       "claim": "dye plants and their money have the Sabbatical year and removal",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         12
+        ],
+        "quote": "ספיחי סטים וקוצה יש להן שביעית ולדמיהן שביעית יש להן ביעור ולדמיהן ביעור"
+       }
+      },
+      {
+       "claim": "so it seems that wood has the sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אלמא עצים יש בהן משום קדושת שביעית"
+       }
+      },
+      {
+       "claim": "reed and vine leaves have it for eating but not for wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         16
+        ],
+        "quote": "עלי קנים ועלי גפנים שגיבבן בחבא על פני השדה לקטן לאכילה יש בהן משום קדושת שביעית לעצים אין בהן"
+       }
+      },
+      {
+       "claim": "the answer from the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "אמר קרא לאכלה במי שהנאתו וביעורו שוין"
+       }
+      },
+      {
+       "claim": "wood is excluded, its benefit coming after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "יצאו עצים שהנאתן אחר ביעורן"
+       }
+      },
+      {
+       "claim": "objection from torch wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "איכא עצים דמשחן דהנאתן וביעורן שוין"
+       }
+      },
+      {
+       "claim": "Rava begins to reply and is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "אמר רבא סתם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "Rava's test is not whether the thing is food. It is whether the benefit comes at the same time as the using up. Rashi explains that dye plants pass this test, because the root is used up while the pot boils.",
+     "claims": [
+      {
+       "claim": "the test is benefit together with using up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שהנאתו וביעורו שוין"
+       }
+      },
+      {
+       "claim": "dye plants pass, the root being used up as the pot boils",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         40
+        ],
+        "quote": "בשעת רתיחת היורה כלה השורש וקולט הצבע נמצאו הנאתן וביעורן שוה הלכך חיילא עלייהו שביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rava reads \"for eating\" as a test of timing: is the thing used up at the moment one benefits from it, or does the benefit come only afterwards?",
+     "claims": [
+      {
+       "claim": "the verse is read as a matter of timing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "אמר קרא לאכלה במי שהנאתו וביעורו שוין"
+       }
+      },
+      {
+       "claim": "used up at the moment of benefit",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "דבר שבשעת הנאתו כלה מן העולם"
+       }
+      },
+      {
+       "claim": "or benefit only afterwards",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "שהנאתן אחר ביעורן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "The dye plants, which are taken here to be wood, have the sanctity of the Sabbatical year. Leaves gathered for wood do not.",
+     "claims": [
+      {
+       "claim": "dye plants have it and are taken as wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "שביעית ולדמיהן שביעית יש להן ביעור ולדמיהן ביעור אלמא עצים יש בהן משום קדושת שביעית"
+       }
+      },
+      {
+       "claim": "Rashi too calls the plants wood",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         34,
+         34
+        ],
+        "quote": "עץ בעלמא נינהו"
+       }
+      },
+      {
+       "claim": "leaves for wood do not have it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לעצים אין בהן משום קדושת שביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Does the sanctity of the Sabbatical year apply to things that are not eaten, such as dye plants and wood?",
+     "claims": [
+      {
+       "claim": "dye plants are in question",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "הצובעין ספיחי סטים וקוצה יש להן שביעית"
+       }
+      },
+      {
+       "claim": "and so is wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         13
+        ],
+        "quote": "אלמא עצים יש בהן משום קדושת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "The Hebrew word bi'ur is used in two ways here. In the mishna it is the duty to remove the produce when the time comes. In Rava's answer it is the thing being used up.",
+     "claims": [
+      {
+       "claim": "in the mishna the word is a duty that applies to the produce",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "יש להן ביעור"
+       }
+      },
+      {
+       "claim": "that duty comes when its time arrives",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "כשמגיע זמן הביעור חייב לבערן"
+       }
+      },
+      {
+       "claim": "in the answer it stands beside benefit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שהנאתו וביעורו"
+       }
+      },
+      {
+       "claim": "there the thing is finished from the world",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         36,
+         37
+        ],
+        "quote": "הנאתו כלה מן העולם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "\"For eating\": the benefit comes as the thing is used up.",
+     "claims": [
+      {
+       "claim": "for eating: benefit with using up",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "קרא לאכלה במי שהנאתו וביעורו שוין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "Rava answers that wood is excluded because its benefit comes after it is used up. The Gemara objects from torch wood, and Rava's reply is cut off at the end of the amud.",
+     "claims": [
+      {
+       "claim": "wood is excluded because its benefit comes after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "יצאו עצים שהנאתן אחר ביעורן"
+       }
+      },
+      {
+       "claim": "objection from torch wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "והא איכא עצים דמשחן"
+       }
+      },
+      {
+       "claim": "the reply is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "רבא סתם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rava learns from \"for eating\" that the verse speaks of a thing whose benefit and using up come together, which excludes wood.",
+     "claims": [
+      {
+       "claim": "the verse speaks of what is used up as it benefits",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "אמר קרא לאכלה במי שהנאתו וביעורו"
+       }
+      },
+      {
+       "claim": "which excludes wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "שוין יצאו עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "derivation_principle",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 16 to 18 derive the exclusion of wood from a single word of a verse; the later objection stays open in the resolution field."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "He reads \"for eating\" as referring to a thing whose benefit and using up come together. Rashi explains that dye plants are such a thing, so the Sabbatical year applies to them.",
+     "claims": [
+      {
+       "claim": "he reads the verse of benefit and using up together",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לאכלה במי שהנאתו וביעורו שוין"
+       }
+      },
+      {
+       "claim": "dye plants are such a thing, so the Sabbatical year applies",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "נמצאו הנאתן וביעורן שוה הלכך חיילא עלייהו שביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rava's answer is that the sanctity of the Sabbatical year applies to food and to nothing else.",
+     "claims": [
+      {
+       "claim": "the quoted word is for eating, but the reading is about timing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לאכלה במי שהנאתו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "A learner error drawn from the bare word of the verse, which the correction refutes."
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "The Sabbatical year is the seventh year (shevi'it). Rashi explains two rules about the dye plants here: one may not do business with them, and when the time of removal comes, one must remove them.",
+     "claims": [
+      {
+       "claim": "the year is called shevi'it, the seventh",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "שביעית ולדמיהן שביעית"
+       }
+      },
+      {
+       "claim": "one may not do business with the plants",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         29,
+         29
+        ],
+        "quote": "שאין עושין מהן סחורה"
+       }
+      },
+      {
+       "claim": "when the time comes one must remove them",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         32,
+         32
+        ],
+        "quote": "כשמגיע זמן הביעור חייב לבערן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "If they were gathered for eating, they have it. If they were gathered for wood, they do not.",
+     "claims": [
+      {
+       "claim": "for eating, they have it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לאכילה יש בהן משום קדושת שביעית"
+       }
+      },
+      {
+       "claim": "for wood, they do not",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לעצים אין בהן משום"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "Vine leaves were gathered in the Sabbatical year. When do they have its sanctity, and when do they not?",
+     "claims": [
+      {
+       "claim": "vine leaves that were gathered",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "ועלי גפנים שגיבבן בחבא על פני השדה לקטן"
+       }
+      },
+      {
+       "claim": "the question is of Sabbatical sanctity",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "קדושת שביעית"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "For eating, or for wood",
+     "claims": [
+      {
+       "claim": "eating and wood both on line 15",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         15
+        ],
+        "quote": "לאכילה יש בהן משום קדושת שביעית לעצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "They do not have the sanctity",
+     "claims": [
+      {
+       "claim": "no sanctity, on line 16",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "אין בהן משום קדושת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "The verse refers to a thing whose benefit and using up come together, and the benefit of wood comes after it is used up.",
+     "claims": [
+      {
+       "claim": "the verse is about benefit and using up together",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "במי שהנאתו וביעורו שוין"
+       }
+      },
+      {
+       "claim": "the benefit of wood comes after",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "עצים שהנאתן אחר ביעורן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "Why does Rava exclude wood on the basis of the words \"for eating\"?",
+     "claims": [
+      {
+       "claim": "from the verse word he excludes wood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "לאכלה במי שהנאתו וביעורו שוין יצאו עצים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Benefit and using up together",
+     "claims": [
+      {
+       "claim": "the two together, on line 17",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "שהנאתו וביעורו שוין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].sourceRefs[1].note",
+     "class": "SEMANTIC",
+     "value": "Wood is excluded",
+     "claims": [
+      {
+       "claim": "wood excluded, on line 18",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "יצאו עצים שהנאתן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "relatedSugyot[0].reason",
+     "class": "SEMANTIC",
+     "value": "There too Rava raises a contradiction between two teachings, one of them about a dyed garment.",
+     "claims": [
+      {
+       "claim": "here too Rava raises one, which the word \"too\" compares",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "רבא רמי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": "The dyed garment of the other topic stands on line 1, outside this range, and was checked there."
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Firewood that has turned into coals, beside a burning torch carried in the hand",
+     "claims": [
+      {
+       "claim": "wood turned into coals",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "שלאחר ביעורן שנעשים גחלים"
+       }
+      },
+      {
+       "claim": "a torch carried in the hand",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         40,
+         41
+        ],
+        "quote": "שמאירין כנר אבוקה לנושאן בידו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The coals of ordinary wood and the lit torch show the two different times of benefit in lines 18 and 19."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Dye plants boiling in a pot",
+     "claims": [
+      {
+       "claim": "dyes in the boiling pot",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         38,
+         38
+        ],
+        "quote": "מיני צבעים בשעת רתיחת היורה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "object",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "A single thing to draw, the dye pot that Rashi describes in entry 38, with nothing set against it."
+    }
+   ]
+  }
+ ]
+}

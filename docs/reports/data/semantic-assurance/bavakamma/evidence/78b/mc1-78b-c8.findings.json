@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-78b-c8",
+ "daf": "78b",
+ "pageReading": "Lines 1: end of 78a sentence (conceived from a kalut, per Rabbi Shimon). Lines 1-10: Rava asks whether a thief of a bull set aside for a burnt offering vow may repay with a sheep (Rabbis) or a bird (R. Elazar b. Azarya), citing a Mishnah; resolves yes; Rav Acha b. Rav Ika states it directly. Lines 10-12: Mishnah, double payment only. Lines 12-29: Rav and Levi on the one hundredth; baraita of three opinions; second baraita of R. Shimon b. Elazar for Rav; reasons; two tannaim on R. Shimon b. Elazar. Lines 30-35: partners; Rav Nachman, Rava objects, Rav Nachman revises to with or without fellow's knowledge. Lines 35-41: R. Yirmeya on thirty days, work, fetus; teiku. Lines 41-43: Rav Pappa on severed limb; teiku. Lines 43-44: baraita cut off, catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement (P7)",
+   "quote": "he is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "דהקדש מיפטר"
+   },
+   "problem": "Rashi says that for the loss to consecrated property he is exempt; the English says he is obligated.",
+   "fix": "of consecrated property he is exempt"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "For the loss to consecrated property he is liable.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "דהקדש מיפטר"
+   },
+   "problem": "Rashi says he is exempt for the loss to consecrated property.",
+   "fix": "For the loss to consecrated property he is exempt."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "it is not whole, he is liable, for what he stole he sold",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "הארכובה ולמטה"
+   },
+   "problem": "The English of line 40 belongs to another Rashi comment; the line says the knee and below, no, and the reason of all of them.",
+   "fix": "the knee and below, no. And the reason of all of them"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[48].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "the knee and below, no. And the reason of all of them",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48
+    ],
+    "quote": "דליכא כולה חייב"
+   },
+   "problem": "The English does not translate this line, which says that although it is not whole he is liable, for what he stole he sold.",
+   "fix": "it is not whole, he is liable, for what he stole he sold"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "its fleece does count as holding back",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "גיזותיה לא הוי שיור"
+   },
+   "problem": "Rashi says the fleece does not count as holding back.",
+   "fix": "its fleece does not count as holding back,"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer (P19)",
+   "quote": "A baraita is quoted in which these two opinions differ",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "אלעזר בן עזריה דתנן"
+   },
+   "problem": "The Gemara cites a Mishnah (dtnan, Menachot), not a baraita; step 3 of the same topic calls it a Mishnah.",
+   "fix": "A Mishnah is quoted in which these two opinions differ"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[13].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three tannaim",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29
+    ],
+    "quote": "תרי תנאי ואליבא"
+   },
+   "problem": "The Gemara says there are two tannaim who report Rabbi Shimon ben Elazar, not three.",
+   "fix": "two tannaim report his view differently"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33
+    ],
+    "quote": "איתיביה רבא לרב נחמן"
+   },
+   "problem": "The objection from the baraita is raised by Rava against Rav Nachman, not by Rav Nachman.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's line range",
+   "quote": "The page leaves open whether keeping the fetus counts as holding back",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "אליבא דמאן דאמר דעובר"
+   },
+   "problem": "The fetus and cut-off part questions stand on lines 36 to 43, outside this topic (lines 30 to 35).",
+   "fix": "Delete the sentence from this topic."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "בעי רבי ירמיה"
+   },
+   "problem": "The dilemmas about thirty days, work and fetus are asked by Rabbi Yirmeya, not Rav Pappa.",
+   "fix": "Rabbi Yirmeya"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "בעי רב פפא גנבה"
+   },
+   "problem": "The dilemma about cutting off a part before selling is asked by Rav Pappa, not Rabbi Yirmeya.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling (P3)",
+   "quote": "Rabbi Yirmeya's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "כמאן דשייר בגופה דמי תיקו"
+   },
+   "problem": "The page states no ruling; Rabbi Yirmeya only asks, and the questions end in teiku.",
+   "fix": "(empty)"
+  },
+  {
+   "id": "F13",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-078b-l01b].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss that goes beyond the Hebrew",
+   "quote": "he must bring</b> a bull or",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-078b-l01b",
+    "quote": "יָבִיא כֶּבֶשׂ"
+   },
+   "problem": "The Mishnah quoted says only that he brings a sheep; the gloss adds a bull.",
+   "fix": "he must bring a sheep",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 577,
+  "rashiLinesChecked": 63,
+  "segmentsChecked": 27
+ },
+ "notChecked": [
+  "Verse text of Exodus 21:37 and the Mishnah in Menachot were not opened; only the packet was used."
+ ]
+}

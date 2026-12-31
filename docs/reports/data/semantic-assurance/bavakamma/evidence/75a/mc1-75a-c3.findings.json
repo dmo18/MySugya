@@ -1,0 +1,252 @@
+{
+ "reviewId": "mc1-75a-c3",
+ "daf": "75a",
+ "pageReading": "Lines 1 to 10: the answer begun on 74b ends: he stood outside the court. A baraita with another wording, 'you already admitted', is brought. Perhaps the two wordings are a dispute between tannaim about later witnesses? No: all hold he is exempt, and they differ whether it was outside or in the court. Lines 10 to 18: Rav exempts one who admits to a fine and then witnesses came, Shmuel holds him liable. Rava bar Ahilai gives Rav's reason: himatzei timatzei is not needed to exclude self-conviction, since 'whom they convict' does that, so it teaches exemption even with later witnesses. Shmuel needs it for the thief himself. Lines 18 to 33: Rav objects from the thief who saw witnesses approaching. Shmuel: they turned back. The end of the baraita refutes this, and Shmuel answers that he follows Rabbi Elazar son of Rabbi Shimon. Shmuel's view is certainly a tannaitic dispute (Rashi: the first tanna cannot agree with him). Rav can fit even Rabbi Elazar, who spoke of an admission from fear. Lines 33 to 46: Rav Hamnuna limits Rav to an admission that creates liability for the principal. Rava refutes him from Rabban Gamliel, since Rav Huna did not give Rav Chisda this answer. Rabbi Chiya bar Abba in the name of Rabbi Yochanan makes the same distinction. Lines 46 to 51: Rav Ashi brings the Mishnah and asks why it says 'according to two'; line 51 is the catchword, and his argument is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8, P9",
+   "quote": "Rabbi Yehoshua said in the name of Rav that one who admits to a fine",
+   "hebrew": {
+    "src": "p",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר רב הונא אמר רב מודה בקנס"
+   },
+   "problem": "Rabbi Yehoshua and Rav Huna are exchanged through the whole item. On 74b (lines 42 to 48) Rav Huna says the ruling in Rav's name and answers Rav Chisda, and Rabbi Yehoshua is the one Rabban Gamliel spoke to and the head of the court. Line 41 of this page also shows that Rav Chisda objected to Rav Huna.",
+   "fix": "Rav Huna said in the name of Rav that one who admits to a fine and afterward witnesses came is exempt. Rav Chisda objected from Rabban Gamliel, who blinded the eye of his slave Tavi and told Rabbi Yehoshua that Tavi goes free. Rabbi Yehoshua answered that there is nothing in his words, since there are no witnesses. Rav Huna replied that Rabban Gamliel did not admit before a court, and the Gemara asked: but Rabbi Yehoshua was the head of the court!"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rav can say that Rabbi Elazar son of Rabbi Shimon lets the witnesses testify only where the thief admitted out of fear of them, and concedes where he admits on his own.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "מחמת ביעתותא דעדים"
+   },
+   "problem": "This sentence belongs to lines 28 to 33, in the next topic. Nothing in lines 10 to 18 mentions Rabbi Elazar son of Rabbi Shimon, the baraita or fear of witnesses.",
+   "fix": "Delete the last sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, for Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אמר רבא בר אהילאי מאי טעמא דרב"
+   },
+   "problem": "Rava bar Ahilai speaks here, and he gives the reason of Rav, not of Shmuel.",
+   "fix": "Rava bar Ahilai, explaining Rav"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that one verse is for one who admits to a fine without witnesses",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "חד למודה בקנס ולא בעדים"
+   },
+   "problem": "The division of the two verses into two cases is Rashi's. The Gemara says only that one learns from it that he is exempt if witnesses came afterward.",
+   "fix": "Rashi explains that one verse is for one who admits to a fine without witnesses"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav separates three kinds of admission",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "אבל הכא דמודה מעצמו"
+   },
+   "problem": "Rav separates two kinds of admission, from fear and on one's own. The sentence itself lists only two.",
+   "fix": "Rav separates two kinds of admission"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Shmuel gives three replies",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "כגון שחזרו עדים לאחוריהם"
+   },
+   "problem": "Shmuel gives two replies: the witnesses turned back (lines 21 to 22), and he follows Rabbi Elazar son of Rabbi Shimon (lines 24 to 27). The field itself lists only two.",
+   "fix": "Shmuel gives two replies"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "Shmuel cannot say the first tanna disagrees with him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "דהא לא מצי למימר דתנא קמא קאי כוותיה"
+   },
+   "problem": "Rashi says Shmuel cannot say that the first tanna stands with him. The English says the reverse, and the reason that follows no longer makes sense.",
+   "fix": "Shmuel cannot say the first tanna agrees with him"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Hamnuna.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר רבא [קפחתי] לסבי דבי רב"
+   },
+   "problem": "The page states no such ruling. Rava argues against Rav Hamnuna and Rav Ashi's support is cut off at the foot of the amud, so the field must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "the double payment, and since there is no double payment, he is no longer liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "דדרשינן כלל ופרט מהמצא תמצא"
+   },
+   "problem": "The English is that of Rashi line 62. This Hebrew line says that we expound a general statement and a detail from \"himatzei timatzei\".",
+   "fix": "for we expound a general statement and a detail from \"himatzei timatzei\","
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "for we expound a general statement and a detail from \"himatzei timatzei\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "הכפל וכיון דליכא כפל תו לא מחייב"
+   },
+   "problem": "The English is that of Rashi line 9. This Hebrew line says that since there is no double payment he is no longer liable for what follows.",
+   "fix": "the double payment, and since there is no double payment, he is no longer liable"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "that even though he did admit to the slaughter",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "דאטביחה לא הודה"
+   },
+   "problem": "Rashi says he did not admit to the slaughter; the \"not\" is missing. The novelty is that he is exempt although he denied it.",
+   "fix": "further on: that even though he did not admit to the slaughter,"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "therefore he is liable from",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "הלכך נפטר מן"
+   },
+   "problem": "The Hebrew says that he is exempted from the double payment, not liable.",
+   "fix": "by the first admission; therefore he is exempt from"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 460,
+  "rashiLinesChecked": 69,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed page.",
+  "The passages cited from other pages (63b, Sanhedrin 17b), which are not in the packet."
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "reviewId": "mc1-6a-c7",
+ "daf": "6a",
+ "pageReading": "Line 1 finishes the answer begun on 5b: fire comes to include scorching a plowed field and singeing stones. Lines 1-17: what does the Mishnah's common denominator add? Abaye: his stone, knife or load left on his roof that fell in an ordinary wind and did damage. While moving it is fire (4-7). After resting, if ownerless, it is the pit for both Rav and Shmuel (8-12); if not ownerless, it is the pit for Shmuel, who learns all from his pit (12-13). Answer: ownerless, yet unlike the pit since another force is involved; fire proves that is no exemption; fire's way is to go and damage; the pit proves that is not needed (13-17). Lines 17-28, Rava: a pit rolled by feet of people and animals. Same checks; unlike the pit since his act did not cause it; the ox proves, the pit proves, the argument goes around. Lines 28-41, Rav Adda bar Ahava: the baraita on opening gutters and clearing caves, no permission in summer, permission in the rainy season, liable even with permission. While moving it is his own force (Rashi: a person, taught in the Mishnah). At rest, the same pit checks; unlike the pit, which is without permission. Line 42 is the catchword, and the argument is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].display.title",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר אביי לאתויי אבנו סכינו ומשאו"
+   },
+   "problem": "The case of the stone, knife and load on the roof is Abaye's. The topic credits it to Shmuel in the title, the explanation, the step speaker, the resolution and the misconception.",
+   "fix": "Abaye in all of these places"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "for both Rav and Abaye this is the pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "בין לרב בין לשמואל היינו בור"
+   },
+   "problem": "The two sages for whom ownerless objects are the pit are Rav and Shmuel, not Rav and Abaye.",
+   "fix": "for both Rav and Shmuel this is the pit"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text",
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "for Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "לשמואל דאמר כולם מבורו למדנו"
+   },
+   "problem": "The view that all of them are learned from his pit, so that objects not made ownerless are also the pit, is Shmuel's, not Abaye's.",
+   "fix": "for Shmuel, who says that we learned all of them from his pit"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "אלא דלא אפקרינהו לשמואל דאמר"
+   },
+   "problem": "The Gemara raises this objection against Abaye's case, citing Shmuel's view. Abaye does not say it. The parallel step in the next topic is labelled Gemara.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "fire shows that another force does not obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     16
+    ],
+    "quote": "שכח אחר מעורב בהן אש תוכיח"
+   },
+   "problem": "Fire proves that the involvement of another force is no reason to exempt. The text says the reverse (and is ungrammatical).",
+   "fix": "fire shows that another force does not exempt"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of the three answers the objection to the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אש תוכיח מה לאש שכן דרכו לילך ולהזיק בור תוכיח וחזר הדין"
+   },
+   "problem": "Only two categories answer each other here, fire and the pit, not three.",
+   "fix": "each of the two answers the objection to the other"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rava's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "רבא אמר לאתויי בור המתגלגל"
+   },
+   "problem": "No line of the topic rules like Rava. The page lists several cases side by side and decides nothing between them.",
+   "fix": "Leave empty"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "A rolling pit is learned from the pit and the ox: the ox shows that the damage need not be caused by one's own act, and the pit shows that going about is not needed.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "מה לבור שכן שלא ברשות תאמר בהני דברשות"
+   },
+   "problem": "This sentence is the takeaway of Rava's topic (lines 17 to 28). This topic is about waste put out with permission, and its derivation is not completed on this amud.",
+   "fix": "Delete the second sentence"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "which the baraita already taught",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "והיינו אדם ותנא ליה במתניתין"
+   },
+   "problem": "Rashi says that damage by a person was taught in the Mishnah, not in the baraita. That is why the Mishnah's words what they share are not needed for it.",
+   "fix": "which the Mishnah already taught"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "P21 missing premise",
+   "quote": "If he did not make it ownerless, then for Shmuel this is the pit.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לשמואל דאמר כולם מבורו למדנו היינו בור"
+   },
+   "problem": "No field of this topic says why waste that was not made ownerless is the pit for Shmuel. The page states the premise: he learns all of them from his pit. The other two topics give it in their steps.",
+   "fix": "If he did not make it ownerless, then for Shmuel, who says that we learned all of them from his pit, this is the pit.",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, dropped negation",
+   "quote": "that it is notched all the way on both sides",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "שלא נפגמה מב' צדדין לגמרי"
+   },
+   "problem": "Rashi says the knife was NOT notched fully on both sides, only on one. The English says the opposite.",
+   "fix": "that it is not notched all the way on both sides"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong translation of the line",
+   "quote": "said that they have permission to throw their harmful waste",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "נתקל בהן וחזר בהן הדין דאיכא"
+   },
+   "problem": "The English belongs to Rashi 49. This line ends the comment on the ox and donkey tripping and opens the comment on the argument going around.",
+   "fix": "tripped over them: \"And the argument goes around\" - for one can"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong translation of the line",
+   "quote": "tripped over them: \"And the argument goes around\" - for one can",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "חכמים שיש להן רשות להשליך נזקיהן"
+   },
+   "problem": "The English belongs to Rashi 31. This line says that the Sages gave them permission to throw out their harmful waste.",
+   "fix": "said that they have permission to throw their harmful waste"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, wrong ruling",
+   "quote": "if they did damage they are exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "משליכין אם הזיקו חייבין"
+   },
+   "problem": "Rashi, like the baraita, says that they are liable. The English says exempt.",
+   "fix": "if they did damage they are liable"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "not permission to do damage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "אע\"פ שברשות אם הזיקו חייבים לשלם"
+   },
+   "problem": "A reasonable inference about why permission does not exempt, but the page states only the rule, not this explanation.",
+   "fix": "Word it as our own reading, or say only that the permission does not free them from paying",
+   "doubt": true
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, supplied elsewhere in the topic",
+   "quote": "this one is not like that one",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "וחזר הדין לא ראי זה כראי זה"
+   },
+   "problem": "This one and that one are not named in the sentence. The resolution and takeaway of the topic do name the pit and the ox, so it is minor.",
+   "fix": "the pit is not like the ox, and the ox is not like the pit",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 376,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The wording of the pages and verses that Rashi and the shown English cite outside this amud, because only the packet was open"
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "reviewId": "mc1-45b-c7",
+ "daf": "45b",
+ "pageReading": "Lines 1-10: the question begun on 45a, whose view is the baraita of the watchmen. If a renter is like an unpaid watchman, the renter should be excepted too (1-2); if Rabbi Yehuda, with a mu'ad all should be exempt from kofer (2-4). Rav Huna bar Chinnana: Rabbi Eliezer, who agrees with Rabbi Yehuda on a renter (4-7). Abaye: Rabbi Meir, by Rabbah bar Avuh's reversed version (7-10). Lines 11-19: Rabbi Elazar: an unpaid watchman is liable if the ox damaged, exempt if it was injured; the Gemara asks that both should be alike; Rava: he accepted, and knew it was a gorer, so he thought only of harm to others. Lines 20-24 Mishnah: tied or locked in properly and it got out: Rabbi Meir liable for both, Rabbi Yehuda liable for a tam and exempt for a mu'ad from the verse, Rabbi Eliezer only a knife. Lines 25-30: Rabbi Meir's reason, oxen are not presumed guarded, tam gives reduced, mu'ad superior, then goring from goring. Lines 30-36: Rabbi Yehuda, presumed guarded, amplification after amplification limits, for this one and not the other. Lines 36-38: Rabbi Eliezer ben Yaakov exempts both with reduced guarding. Lines 38-39: Rav Adda bar Ahava, the tam part stays. Lines 39-45: Rav on right and left horns; not Rabbi Meir; Rabbi Yehuda without Rav Adda; cut off at the foot with the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].misconceptions[0].correction",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar explains Rava's statement as a case where the watchman accepted",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     15
+    ],
+    "quote": "א\"ר אלעזר מסר שורו לשומר חנם הזיק חייב"
+   },
+   "problem": "The two names are exchanged through the whole topic. Rabbi Elazar states the ruling (line 11) and Rava gives the explanation (line 15, אמר רבא לעולם שקיבל עליו). The page summary has it the right way round, so the screen also contradicts itself.",
+   "fix": "Exchange the names in every listed field: Rabbi Elazar rules; Rava explains Rabbi Elazar's statement. Step 1 speaker: Rabbi Elazar. Steps 4 and 5 speaker: Rava."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "he should be exempt even when it was injured",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "שמירת נזקיו אפילו הוזק נמי ליחייב"
+   },
+   "problem": "The Gemara says that if he accepted the guarding he should be liable also when the ox was injured. The step says exempt, which removes the objection and contradicts the topic's own overview and source note.",
+   "fix": "he should be liable even when it was injured"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that no ox stands up against it, out of fear.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "שהרי אין שור מתיצב לנגדו"
+   },
+   "problem": "This reason is Rashi's. The Gemara says only that it did not enter his mind. Step 5 of the same topic credits Rashi correctly.",
+   "fix": "Rashi explains that no ox stands up against it, out of fear."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רבי יהודה אומר תם חייב ומועד"
+   },
+   "problem": "The proof from the verse is Rabbi Yehuda's reason for exempting a mu'ad. Rabbi Meir holds the owner liable for both.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rav's statement about the three horns",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     40
+    ],
+    "quote": "מועד לקרן ימין אינו מועד לקרן שמאל"
+   },
+   "problem": "Rav speaks of two horns, the right and the left. There is no third horn.",
+   "fix": "Rav's statement about the two horns"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Adda bar Ahava.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "ולא סבירא ליה דרב אדא בר"
+   },
+   "problem": "No line of the page rules like Rav Adda bar Ahava. The Gemara only says that Rav does not agree with him, and the discussion is cut off at the foot of the amud.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "In Rava's explanation, a watchman who recognized that the ox was a gorer took on himself that it should not injure others, but not that others should not injure it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "כגון שהכיר בו שהוא נגחן"
+   },
+   "problem": "This sentence belongs to the topic on lines 11 to 19. Nothing on lines 38 to 45 speaks of a watchman, and it reads as if it explained Rav's statement about the horns.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "it wrote, and so on. \"And if you say\" - let us derive goring",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "מוחזק מקבל עליה דלא לזיק אחריני"
+   },
+   "problem": "The English translates another Rashi line (line 40). This line says that he accepts on himself what the ox is known for, that it should not injure others.",
+   "fix": "known to do that he accepts on himself, that it should not injure others."
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "known to do that he accepts on himself, that it should not injure others.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "וכי תימא. נילף נגיחה"
+   },
+   "problem": "The English translates another Rashi line (line 17). This line ends the comment on Rabbi Yehuda and opens the comment on \"And if you say\".",
+   "fix": "it wrote, and so on. \"And if you say\" - let us derive goring"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed ruling",
+   "quote": "for Rabbi Meir, with reduced guarding he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29
+    ],
+    "quote": "לר\"מ בשמירה פחותה חייב"
+   },
+   "problem": "Rashi says that for Rabbi Meir the owner is liable with reduced guarding. The English says exempt, which also leaves no difference from superior guarding on the next line.",
+   "fix": "in the matter: for Rabbi Meir, with reduced guarding he is liable"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[52].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, negative dropped",
+   "quote": "and for the left, for which it was warned, he pays half",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     52
+    ],
+    "quote": "ולשמאל שלא הועד לה משלם חצי"
+   },
+   "problem": "Rashi says that the ox was not warned for the left horn, which is why only half is paid. The English drops the negative.",
+   "fix": "and for the left, for which it was not warned, he pays half"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 635,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "References to other tractates and pages (Bava Metzia 95b, Bava Kamma 55b) beyond what the page prints, because no outside source may be opened."
+ ]
+}

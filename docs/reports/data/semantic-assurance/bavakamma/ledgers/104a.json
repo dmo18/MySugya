@@ -1,7 +1,7 @@
 {
  "module": "bavakamma",
  "daf": "104a",
- "candidateFingerprint": "30ac42c19f19179d40aad5a3457a956af40a8b7e7c41942f427e8d1c5ee3009f",
+ "candidateFingerprint": "d74f26cbebb7556e767a6a2ced7f437720810ed91bd72a7ffd5dcd1d8e2251bd",
  "topics": [
   {
    "sugyaId": "bavakamma-104a-s01",
@@ -15,88 +15,88 @@
     "previousAmud": "103b",
     "startVilnaLine": 42,
     "endVilnaLine": 47,
-    "justification": "Line 1 opens with the last words of the baraita begun on 103b line 45, which asks why the mishnah mentions an oath if it follows Rabbi Tarfon, as line 42 there says."
+    "justification": "Line 1 finishes the baraita on Rabbi Tarfon that begins at 103b line 45, inside the question that starts from the answer on 103b line 42; the last word of 103b is the first word here."
    },
    "staleContentSweep": [
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Compared the steps, summary and resolution with lines 1 to 8; no misreading of the Hebrew was found."
+     "note": "Read each field against lines 1 to 8 and Rashi 1 to 16; none states a law they contradict."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Speakers checked against the names printed in lines 1 to 8: the baraita continued from 103b, then Rava."
+     "note": "Rava is named on line 1; the opening words are marked as the baraita continued from 103b."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "The step speakers (the baraita continued from 103b, then Rava) agree with the names used in display.whats, resolution and quiz."
+     "note": "Steps 2 to 5 and every learning field give the case to Rava alike."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Takeaway, aha moment and memory anchor say the same as the steps on lines 1 to 8."
+     "note": "Learning and quiz fields repeat the swore and did not swear split of lines 4 to 8."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Resolution read against lines 1 to 8: only Rava's explanation is given, not a ruling."
+     "note": "Resolution and takeaway are worded as the explanation of Rava, not as law."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "No field states what the next amud says; the topic ends on line 8."
+     "note": "The topic ends at line 8 and says nothing about 104b."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Every claim was quoted from lines 1 to 8 or from Rashi shown under them, and from 103b for the background item."
+     "note": "The 103b question stands only in the background item; the rest is on lines 1 to 8 or in Rashi."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Both quiz questions and answers were quoted from lines 1 to 8 and fit each other."
+     "note": "Both quiz answers match lines 5 to 8."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty, which fits lines 1 to 8 because it holds an explanation by Rava, not a stated rule."
+     "note": "The bottom line is not among the entries of this topic; no field states a ruling."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "display.whats and the sentences of the page summary on lines 1 to 8 match the Hebrew order."
+     "note": "The page summary sentences on Rava match lines 2 to 8."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "All eight learning texts were read against lines 1 to 8; none goes past them."
+     "note": "Core tension, blocker and aha moment were read against lines 3 to 6 and Rashi 4 to 15."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "The misconception, that one who swore may wait, is refuted by line 6."
+     "note": "The error (waiting although he swore) is refuted by lines 5 and 6."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "The topic has no related topic entries."
+     "note": "This topic has no related topic entry."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "The contrast of the two robbers matches lines 4 to 8."
+     "note": "The two robbers in the picture match lines 4 to 8."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Each source note was compared with the words on its own Vilna line in lines 1 to 8; all stand there."
+     "note": "Links to lines 1 to 7 land on the words their notes name."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All source links of steps and quiz answers fall within lines 1 to 8."
+     "note": "All links lie in lines 1 to 8."
     }
    ],
    "entries": [
@@ -106,7 +106,18 @@
      "value": "A deposit: something left with a person until its owner comes and takes it.",
      "claims": [
       {
-       "claim": "left with a person until the owner comes and takes it",
+       "claim": "a deposit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         7
+        ],
+        "quote": "פקדון"
+       }
+      },
+      {
+       "claim": "until its owner comes and takes it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -126,14 +137,14 @@
      "value": "פקדון",
      "claims": [
       {
-       "claim": "the term pikadon",
+       "claim": "the term",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         8
+         7
         ],
-        "quote": "הוי גביה פקדון עד דאתי ושקיל ליה"
+        "quote": "פקדון"
        }
       }
      ],
@@ -146,14 +157,14 @@
      "value": "pikadon",
      "claims": [
       {
-       "claim": "transliterates pikadon",
+       "claim": "the term transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
          7,
-         8
+         7
         ],
-        "quote": "הוי גביה פקדון עד דאתי ושקיל ליה"
+        "quote": "פקדון"
        }
       }
      ],
@@ -166,18 +177,7 @@
      "value": "Atonement, which a robber who swore needs.",
      "claims": [
       {
-       "claim": "one who swore needs atonement",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "הלכך נשבע"
-       }
-      },
-      {
-       "claim": "the need is called atonement",
+       "claim": "atonement is needed by one who swore",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -185,6 +185,17 @@
          6
         ],
         "quote": "כיון דבעי כפרה"
+       }
+      },
+      {
+       "claim": "one who swore",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "הלכך נשבע"
        }
       }
      ],
@@ -197,14 +208,14 @@
      "value": "כפרה",
      "claims": [
       {
-       "claim": "the term kapparah",
+       "claim": "the term",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         6,
          6
         ],
-        "quote": "כיון דבעי כפרה"
+        "quote": "כפרה"
        }
       }
      ],
@@ -217,14 +228,14 @@
      "value": "kapparah",
      "claims": [
       {
-       "claim": "transliterates kapparah",
+       "claim": "the term transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         6,
          6
         ],
-        "quote": "כיון דבעי כפרה"
+        "quote": "כפרה"
        }
       }
      ],
@@ -237,14 +248,14 @@
      "value": "An agent who was appointed before witnesses.",
      "claims": [
       {
-       "claim": "an agent appointed before witnesses",
+       "claim": "agent appointed before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          9
         ],
-        "quote": "איתמר שליח שעשאו בעדים"
+        "quote": "שליח שעשאו בעדים"
        }
       }
      ],
@@ -257,14 +268,14 @@
      "value": "שליח שעשאו בעדים",
      "claims": [
       {
-       "claim": "the term for an agent appointed before witnesses",
+       "claim": "the term",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          9
         ],
-        "quote": "איתמר שליח שעשאו בעדים"
+        "quote": "שליח שעשאו בעדים"
        }
       }
      ],
@@ -277,14 +288,14 @@
      "value": "shaliach she'asao be'edim",
      "claims": [
       {
-       "claim": "transliterates the term as printed",
+       "claim": "the term transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          9
         ],
-        "quote": "איתמר שליח שעשאו בעדים"
+        "quote": "שליח שעשאו בעדים"
        }
       }
      ],
@@ -301,14 +312,14 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
+         20,
          20
         ],
-        "quote": "כדאמר רב חסדא בשכירו ולקיטו"
+        "quote": "בשכירו ולקיטו"
        }
       },
       {
-       "claim": "Rashi, first explanation: taken in to live with him for company",
+       "claim": "Rashi: taken in to live with him for company",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -319,7 +330,7 @@
        }
       },
       {
-       "claim": "Rashi, second explanation: gathers his produce",
+       "claim": "Rashi: one who gathers his produce",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -339,14 +350,14 @@
      "value": "בשכירו ולקיטו",
      "claims": [
       {
-       "claim": "the term as printed",
+       "claim": "the term",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
-         21
+         20
         ],
-        "quote": "הכא נמי בשכירו ולקיטו"
+        "quote": "בשכירו ולקיטו"
        }
       }
      ],
@@ -359,14 +370,14 @@
      "value": "bischiro ulekito",
      "claims": [
       {
-       "claim": "transliterates his hired worker and lekito",
+       "claim": "the term transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
-         21
+         20
         ],
-        "quote": "הכא נמי בשכירו ולקיטו"
+        "quote": "בשכירו ולקיטו"
        }
       }
      ],
@@ -379,7 +390,7 @@
      "value": "An agent of the court.",
      "claims": [
       {
-       "claim": "an agent of the court",
+       "claim": "agent of the court",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -399,7 +410,7 @@
      "value": "שליח בית דין",
      "claims": [
       {
-       "claim": "the term agent of the court",
+       "claim": "the term",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -419,7 +430,7 @@
      "value": "sheliach beit din",
      "claims": [
       {
-       "claim": "transliterates agent of the court",
+       "claim": "the term transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -439,18 +450,18 @@
      "value": "It is not clear-cut for him: the Tanna could not state the case without a distinction.",
      "claims": [
       {
-       "claim": "the case is not clear-cut for the Tanna",
+       "claim": "not clear-cut for him",
        "hebrew": {
         "src": "g",
         "lines": [
-         32,
-         32
+         28,
+         28
         ],
-        "quote": "לא פסיקא ליה"
+        "quote": "אמרי לא פסיקא ליה"
        }
       },
       {
-       "claim": "because a distinction by who appoints is needed",
+       "claim": "because the case needs a distinction",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -470,12 +481,12 @@
      "value": "לא פסיקא ליה",
      "claims": [
       {
-       "claim": "the term as printed",
+       "claim": "the term",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
-         28
+         32,
+         32
         ],
         "quote": "לא פסיקא ליה"
        }
@@ -490,12 +501,12 @@
      "value": "lo pesika leih",
      "claims": [
       {
-       "claim": "transliterates the term",
+       "claim": "the term transliterated",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
-         28
+         32,
+         32
         ],
         "quote": "לא פסיקא ליה"
        }
@@ -510,40 +521,29 @@
      "value": "Rava explains the mishnah: a robber who knows whom he robbed and has admitted it to him is treated as if the owner had said \"let it be mine in your hand\". If he swore, he needs atonement, so the money has to reach the owner; if he did not swear, it is a deposit with him until the owner comes and takes it. The Gemara then turns to an agent who was appointed before witnesses: Rav Chisda says that he is an agent, and Rabbah says that he is not. Two mishnas are raised against Rav Chisda, one about a borrowed cow and one about returning what was robbed, and each is explained as speaking of a hired worker or a lekito (Rashi: a person taken in to live with him for company, or one who gathers his produce). The Gemara also explains why the mishnah speaks of an agent of the court, and quotes Rabbi Shimon ben Elazar, whom the mishnah excludes. Rabbi Yochanan and Rabbi Elazar both say that an agent appointed before witnesses is an agent, and the mishnah is explained for them in two ways. At the foot of the amud Rav Yehuda begins a statement in the name of Shmuel.",
      "claims": [
       {
-       "claim": "Rava explains the mishnah",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         1,
-         1
-        ],
-        "quote": "אלא אמר רבא"
-       }
-      },
-      {
-       "claim": "the robber knows whom he robbed and admitted to him",
+       "claim": "Rava: robber knows and admitted",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "דידע למאן גזליה ואודי ליה"
+        "quote": "דכיון דידע למאן גזליה ואודי ליה"
        }
       },
       {
-       "claim": "as if the owner said let it be mine in your hand",
+       "claim": "as if the owner said let it be mine",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "כמאן דאמר ליה יהיו לי בידך"
+        "quote": "הוה ליה כמאן דאמר ליה יהיו לי בידך"
        }
       },
       {
-       "claim": "one who swore needs atonement",
+       "claim": "swore: needs atonement",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -554,7 +554,7 @@
        }
       },
       {
-       "claim": "so the money must reach the owner",
+       "claim": "money must reach the owner",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -565,7 +565,7 @@
        }
       },
       {
-       "claim": "without an oath it is a deposit until the owner takes it",
+       "claim": "did not swear: a deposit",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -576,7 +576,7 @@
        }
       },
       {
-       "claim": "Rav Chisda: an agent before witnesses is an agent",
+       "claim": "agent before witnesses: Rav Chisda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -587,7 +587,7 @@
        }
       },
       {
-       "claim": "Rabbah: he is not",
+       "claim": "Rabbah says not an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -598,18 +598,18 @@
        }
       },
       {
-       "claim": "the borrowed cow mishnah is a difficulty for Rav Chisda",
+       "claim": "the mishnah of the borrowed cow",
        "hebrew": {
         "src": "g",
         "lines": [
-         19,
-         19
+         14,
+         15
         ],
-        "quote": "קשיא לרב חסדא"
+        "quote": "תנן השואל את הפרה"
        }
       },
       {
-       "claim": "the mishnah about returning is raised too",
+       "claim": "the mishnah of returning what was robbed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -620,7 +620,7 @@
        }
       },
       {
-       "claim": "the first is explained of a hired worker or lekito",
+       "claim": "cow case explained as hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -631,7 +631,7 @@
        }
       },
       {
-       "claim": "the second is explained the same way",
+       "claim": "robbery case explained the same way",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -642,7 +642,7 @@
        }
       },
       {
-       "claim": "Rashi: taken in for company",
+       "claim": "Rashi: for company",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -653,7 +653,7 @@
        }
       },
       {
-       "claim": "Rashi: or gathers his produce",
+       "claim": "Rashi: gathers his produce",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -664,18 +664,18 @@
        }
       },
       {
-       "claim": "why the mishnah speaks of an agent of the court",
+       "claim": "why an agent of the court",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          30
         ],
-        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח פסיקא ליה"
+        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח"
        }
       },
       {
-       "claim": "Rabbi Shimon ben Elazar is quoted",
+       "claim": "Rabbi Shimon ben Elazar quoted",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -697,7 +697,7 @@
        }
       },
       {
-       "claim": "Rabbi Yochanan and Rabbi Elazar both say",
+       "claim": "Rabbi Yochanan and Rabbi Elazar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -708,7 +708,7 @@
        }
       },
       {
-       "claim": "an agent before witnesses is an agent",
+       "claim": "they say he is an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -719,7 +719,7 @@
        }
       },
       {
-       "claim": "first way: he makes an agent available",
+       "claim": "first way for the mishnah",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -730,7 +730,7 @@
        }
       },
       {
-       "claim": "second way: as Rav Chisda",
+       "claim": "second way",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -741,7 +741,7 @@
        }
       },
       {
-       "claim": "Rav Yehuda begins a statement in Shmuel's name",
+       "claim": "Rav Yehuda begins in the name of Shmuel",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -781,7 +781,7 @@
      "value": "He has already admitted on his own",
      "claims": [
       {
-       "claim": "has already admitted on his own",
+       "claim": "he has already admitted on his own",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -801,7 +801,7 @@
      "value": "Baraita (continued from 103b)",
      "claims": [
       {
-       "claim": "the words complete a baraita begun on 103b",
+       "claim": "the baraita of the previous amud",
        "hebrew": {
         "src": "p",
         "lines": [
@@ -813,7 +813,7 @@
        "previousAmudContext": true
       },
       {
-       "claim": "they are the end of its sentence",
+       "claim": "its words continue here",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -833,7 +833,7 @@
      "value": "\"Since he has already admitted on his own.\" Rashi explains that he comes to meet his duty to Heaven: the court cannot oblige him, but he is not free of punishment until he pays both of them.",
      "claims": [
       {
-       "claim": "quotation of the amud's opening words",
+       "claim": "already admitted on his own",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -844,7 +844,7 @@
        }
       },
       {
-       "claim": "he comes to meet his duty to Heaven",
+       "claim": "Rashi: to meet his duty to Heaven",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -886,7 +886,7 @@
      "value": "reason",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Reason: the line opens with \"since he has already admitted\", giving the ground for what the baraita said before it."
+     "note": "The words give the ground, introduced by \"since\", for the law of the sentence that began earlier."
     },
     {
      "path": "argumentFlow[s01-step-02].label",
@@ -914,14 +914,14 @@
      "value": "Rather, Rava said",
      "claims": [
       {
-       "claim": "rather, Rava said",
+       "claim": "Rather, Rava said",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "אלא אמר רבא"
+        "quote": "אלא אמר רבא שאני"
        }
       }
      ],
@@ -934,14 +934,14 @@
      "value": "He knows whom he robbed and admitted",
      "claims": [
       {
-       "claim": "he knows whom he robbed and admitted",
+       "claim": "knows whom he robbed and admitted",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "דידע למאן גזליה ואודי ליה"
+        "quote": "דכיון דידע למאן גזליה ואודי ליה"
        }
       }
      ],
@@ -954,14 +954,14 @@
      "value": "The money can be returned to its owner",
      "claims": [
       {
-       "claim": "the money can be returned to its owner",
+       "claim": "money can be returned to its owner",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
+         3,
          3
         ],
-        "quote": "כיון דאפשר לאהדורי ממונא למריה"
+        "quote": "דאפשר לאהדורי ממונא למריה"
        }
       }
      ],
@@ -974,14 +974,14 @@
      "value": "Rava",
      "claims": [
       {
-       "claim": "the speaker is Rava",
+       "claim": "Rava speaks",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "אלא אמר רבא"
+        "quote": "אלא אמר רבא שאני"
        }
       }
      ],
@@ -1005,29 +1005,29 @@
        }
       },
       {
-       "claim": "he knows whom he robbed and admitted to him",
+       "claim": "knows and has admitted",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "דידע למאן גזליה ואודי ליה"
+        "quote": "דכיון דידע למאן גזליה ואודי ליה"
        }
       },
       {
-       "claim": "the money can be returned",
+       "claim": "money can be returned",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
+         3,
          3
         ],
-        "quote": "כיון דאפשר לאהדורי ממונא למריה"
+        "quote": "דאפשר לאהדורי ממונא למריה"
        }
       },
       {
-       "claim": "Rashi: the mishnah is the view of everyone",
+       "claim": "Rashi: view of everyone",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1047,7 +1047,7 @@
      "value": "distinction",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Distinction: Rava says \"our mishnah is different\" and names what sets its robber apart."
+     "note": "Rava uses the word \"different\" to set the mishnah apart from the case just discussed."
     },
     {
      "path": "argumentFlow[s01-step-03].label",
@@ -1062,7 +1062,7 @@
          4,
          4
         ],
-        "quote": "כמאן דאמר ליה יהיו לי בידך"
+        "quote": "יהיו לי בידך"
        }
       }
      ],
@@ -1075,14 +1075,14 @@
      "value": "\"Let it be mine in your hand\"",
      "claims": [
       {
-       "claim": "the quoted words",
+       "claim": "let it be mine in your hand",
        "hebrew": {
         "src": "g",
         "lines": [
          4,
          4
         ],
-        "quote": "כמאן דאמר ליה יהיו לי בידך"
+        "quote": "יהיו לי בידך"
        }
       }
      ],
@@ -1095,14 +1095,25 @@
      "value": "Rava",
      "claims": [
       {
-       "claim": "Rava's explanation continues",
+       "claim": "still within the statement of Rava",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "אלא אמר רבא"
+        "quote": "אלא אמר רבא שאני"
+       }
+      },
+      {
+       "claim": "his words",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הוה ליה כמאן דאמר ליה יהיו לי בידך"
        }
       }
      ],
@@ -1115,18 +1126,18 @@
      "value": "The owner is like one who said to him, \"let it be mine in your hand\". Rashi explains that from the time of the admission, as the robber is ready to give the money back, it is with him like a deposit.",
      "claims": [
       {
-       "claim": "the owner is like one who said this",
+       "claim": "owner is like one who said so",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "כמאן דאמר ליה יהיו לי בידך"
+        "quote": "הוה ליה כמאן דאמר ליה יהיו לי בידך"
        }
       },
       {
-       "claim": "Rashi: from the admission it is with him like a deposit",
+       "claim": "Rashi: from the admission, ready to return, like a deposit",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1146,7 +1157,7 @@
      "value": "explanation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Explanation: line 4 explains the robber's standing by a comparison, as if the owner had told him to hold the money."
+     "note": "The lines explain the legal picture behind the distinction: the owner is as one who leaves the money there."
     },
     {
      "path": "argumentFlow[s01-step-04].label",
@@ -1214,18 +1225,18 @@
      "value": "Atonement; until it reaches his hand",
      "claims": [
       {
-       "claim": "he needs atonement",
+       "claim": "atonement",
        "hebrew": {
         "src": "g",
         "lines": [
-         5,
+         6,
          6
         ],
-        "quote": "כיון דבעי כפרה"
+        "quote": "כפרה"
        }
       },
       {
-       "claim": "not enough until it reaches his hand",
+       "claim": "until it reaches his hand",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1245,14 +1256,25 @@
      "value": "Rava",
      "claims": [
       {
-       "claim": "Rava's explanation continues",
+       "claim": "still within the statement of Rava",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "אלא אמר רבא"
+        "quote": "אלא אמר רבא שאני"
+       }
+      },
+      {
+       "claim": "therefore, if he swore",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "הלכך נשבע"
        }
       }
      ],
@@ -1276,7 +1298,7 @@
        }
       },
       {
-       "claim": "even though treated as saying let it be mine",
+       "claim": "even though treated as saying so",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1298,7 +1320,7 @@
        }
       },
       {
-       "claim": "not enough until it reaches the owner's hand",
+       "claim": "not enough until it reaches him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1309,7 +1331,7 @@
        }
       },
       {
-       "claim": "Rashi: he swore first, before the admission",
+       "claim": "Rashi: swore first, before the admission",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1329,7 +1351,7 @@
      "value": "application",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Application: \"therefore, if he swore\" applies the comparison of line 4 to the robber who swore."
+     "note": "\"Therefore\" applies the explanation of Rava to the robber who swore."
     },
     {
      "path": "argumentFlow[s01-step-05].label",
@@ -1337,7 +1359,7 @@
      "value": "If he did not swear",
      "claims": [
       {
-       "claim": "the case without an oath",
+       "claim": "if he did not swear",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1377,14 +1399,25 @@
      "value": "Rava",
      "claims": [
       {
-       "claim": "Rava's explanation continues",
+       "claim": "still within the statement of Rava",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "אלא אמר רבא"
+        "quote": "אלא אמר רבא שאני"
+       }
+      },
+      {
+       "claim": "the case without an oath",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "הא לא אישתבע"
        }
       }
      ],
@@ -1397,7 +1430,7 @@
      "value": "If he did not swear, it is a deposit with him until the owner comes and takes it.",
      "claims": [
       {
-       "claim": "the case without an oath",
+       "claim": "did not swear",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1408,7 +1441,7 @@
        }
       },
       {
-       "claim": "a deposit until the owner takes it",
+       "claim": "deposit until the owner comes and takes it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1428,7 +1461,7 @@
      "value": "application",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Application: \"but if he did not swear\" applies the same comparison to the robber without an oath."
+     "note": "The same explanation is applied to the second case, the robber who did not swear."
     },
     {
      "path": "difficulty",
@@ -1436,7 +1469,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Intermediate: one speaker and one distinction, but the learner must hold two cases and the oath together."
+     "note": "One statement of Rava with two cases, but it needs the discussion that preceded it and the notion of a deposit."
     },
     {
      "path": "display.hint",
@@ -1444,18 +1477,18 @@
      "value": "If the owner is treated as leaving the money with the robber, why must a robber who swore still bring it to him?",
      "claims": [
       {
-       "claim": "the owner is treated as leaving the money with him",
+       "claim": "owner treated as leaving the money",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "כמאן דאמר ליה יהיו לי בידך"
+        "quote": "הוה ליה כמאן דאמר ליה יהיו לי בידך"
        }
       },
       {
-       "claim": "yet one who swore must bring it to him",
+       "claim": "one who swore must still bring it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1475,18 +1508,18 @@
      "value": "Rava: the robber holds the money like a deposit",
      "claims": [
       {
-       "claim": "Rava is the speaker",
+       "claim": "Rava",
        "hebrew": {
         "src": "g",
         "lines": [
          1,
          1
         ],
-        "quote": "אלא אמר רבא"
+        "quote": "אלא אמר רבא שאני"
        }
       },
       {
-       "claim": "held like a deposit",
+       "claim": "like a deposit",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1506,7 +1539,7 @@
      "value": "The amud opens with the end of a sentence: \"since he has already admitted on his own\". Rashi explains that this person wants to meet his duty to Heaven. The court cannot oblige him, and he may leave the money before the two people, but he is not free of punishment until he pays both of them. Rava then says that our mishnah is different. There the robber knows whom he robbed and has admitted it to him, so the money can be returned to its owner, and it is as if the owner had said to him, \"let it be mine in your hand\". If the robber swore, he needs atonement, and nothing is enough until the money reaches the owner's hand. If he did not swear, the money is a deposit with him until the owner comes and takes it.",
      "claims": [
       {
-       "claim": "the amud opens with the end of a sentence",
+       "claim": "opens with the end of a sentence",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1517,7 +1550,7 @@
        }
       },
       {
-       "claim": "he wants to meet his duty to Heaven",
+       "claim": "Rashi: duty to Heaven",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1528,7 +1561,7 @@
        }
       },
       {
-       "claim": "the court cannot oblige him",
+       "claim": "court cannot oblige him",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1539,7 +1572,7 @@
        }
       },
       {
-       "claim": "he may leave the money before the two",
+       "claim": "may leave the money before them",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1561,7 +1594,7 @@
        }
       },
       {
-       "claim": "Rava says our mishnah is different",
+       "claim": "Rava: mishnah is different",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1572,51 +1605,40 @@
        }
       },
       {
-       "claim": "the robber knows and has admitted",
+       "claim": "knows and has admitted",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "דידע למאן גזליה ואודי ליה"
+        "quote": "דכיון דידע למאן גזליה ואודי ליה"
        }
       },
       {
-       "claim": "the money can be returned to its owner",
+       "claim": "money can be returned",
        "hebrew": {
         "src": "g",
         "lines": [
-         2,
+         3,
          3
         ],
-        "quote": "כיון דאפשר לאהדורי ממונא למריה"
+        "quote": "דאפשר לאהדורי ממונא למריה"
        }
       },
       {
-       "claim": "as if the owner said let it be mine in your hand",
+       "claim": "as if the owner had said so",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "כמאן דאמר ליה יהיו לי בידך"
+        "quote": "הוה ליה כמאן דאמר ליה יהיו לי בידך"
        }
       },
       {
-       "claim": "if he swore",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "הלכך נשבע"
-       }
-      },
-      {
-       "claim": "he needs atonement",
+       "claim": "swore: needs atonement",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1627,7 +1649,7 @@
        }
       },
       {
-       "claim": "nothing is enough until it reaches the owner",
+       "claim": "until it reaches his hand",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1638,7 +1660,7 @@
        }
       },
       {
-       "claim": "without an oath it is a deposit",
+       "claim": "did not swear: deposit",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1658,18 +1680,7 @@
      "value": "The owner is treated as having said \"let it be mine in your hand\" in both cases. What changes the law is that the one who swore needs atonement.",
      "claims": [
       {
-       "claim": "the owner is treated as having said this in general",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "כמאן דאמר ליה יהיו לי בידך"
-       }
-      },
-      {
-       "claim": "also where the robber swore",
+       "claim": "said also where he swore",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1680,7 +1691,18 @@
        }
       },
       {
-       "claim": "the need for atonement changes the law",
+       "claim": "the basic statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "הוה ליה כמאן דאמר ליה יהיו לי בידך"
+       }
+      },
+      {
+       "claim": "atonement changes the law",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1700,18 +1722,18 @@
      "value": "Rava treats the money as a deposit once the robber knows whom he robbed and has admitted to him, and then separates the one who swore, who needs atonement, from the one who did not swear.",
      "claims": [
       {
-       "claim": "the condition: he knows and has admitted",
+       "claim": "once he knows and admitted",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "דידע למאן גזליה ואודי ליה"
+        "quote": "דכיון דידע למאן גזליה ואודי ליה"
        }
       },
       {
-       "claim": "the money is a deposit",
+       "claim": "a deposit",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1722,7 +1744,7 @@
        }
       },
       {
-       "claim": "the one who swore needs atonement",
+       "claim": "one who swore needs atonement",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1733,7 +1755,7 @@
        }
       },
       {
-       "claim": "the one who did not swear is separate",
+       "claim": "one who did not swear",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1753,18 +1775,18 @@
      "value": "Once the robber has admitted, it is as if the owner had said \"let it be mine in your hand\". Yet a robber who swore has not done enough until the money reaches the owner.",
      "claims": [
       {
-       "claim": "as if the owner said let it be mine",
+       "claim": "as if the owner had said so",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "כמאן דאמר ליה יהיו לי בידך"
+        "quote": "הוה ליה כמאן דאמר ליה יהיו לי בידך"
        }
       },
       {
-       "claim": "one who swore has not done enough until it reaches the owner",
+       "claim": "not enough until it reaches him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1784,7 +1806,7 @@
      "value": "When may a robber who has admitted wait for the owner to come, and when must the money reach the owner's hand?",
      "claims": [
       {
-       "claim": "he may wait for the owner when he did not swear",
+       "claim": "waiting for the owner to come",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1795,7 +1817,7 @@
        }
       },
       {
-       "claim": "it must reach the owner's hand when he swore",
+       "claim": "must reach his hand",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1815,7 +1837,7 @@
      "value": "Two situations are easy to mix up. Rashi separates the robber who does not know whom he robbed, about whom Rabbi Tarfon and Rabbi Akiva disagree, from the robber of our mishnah, who does know.",
      "claims": [
       {
-       "claim": "Rashi separates the one who does not know, on whom the two Tannaim disagree",
+       "claim": "Rashi: not like one who does not know, where they disagree",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1826,7 +1848,7 @@
        }
       },
       {
-       "claim": "the robber of our mishnah knows",
+       "claim": "Rashi: in our mishnah he knows",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -1853,11 +1875,11 @@
          4,
          4
         ],
-        "quote": "כמאן דאמר ליה יהיו לי בידך"
+        "quote": "יהיו לי בידך"
        }
       },
       {
-       "claim": "a deposit until the owner takes it",
+       "claim": "until he comes and takes it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1877,29 +1899,7 @@
      "value": "Rava's explanation: if he swore, the money has to reach the owner's hand, because he needs atonement. If he did not swear, it is a deposit with him until the owner comes and takes it.",
      "claims": [
       {
-       "claim": "if he swore",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "הלכך נשבע"
-       }
-      },
-      {
-       "claim": "it has to reach the owner's hand",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "לא סגי עד דמטי לידיה"
-       }
-      },
-      {
-       "claim": "because he needs atonement",
+       "claim": "swore: needs atonement",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1910,7 +1910,18 @@
        }
       },
       {
-       "claim": "without an oath it is a deposit",
+       "claim": "must reach the owner",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "לא סגי עד דמטי לידיה"
+       }
+      },
+      {
+       "claim": "did not swear: deposit",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1930,29 +1941,29 @@
      "value": "In Rava's explanation, a robber who knows whom he robbed and has admitted it holds the money like a deposit, and it is the need for atonement that requires a robber who swore to bring it to the owner's hand.",
      "claims": [
       {
-       "claim": "he knows whom he robbed and has admitted",
+       "claim": "knows and admitted",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "דידע למאן גזליה ואודי ליה"
+        "quote": "דכיון דידע למאן גזליה ואודי ליה"
        }
       },
       {
-       "claim": "Rashi's words: like a deposit",
+       "claim": "holds like a deposit",
        "hebrew": {
-        "src": "r",
+        "src": "g",
         "lines": [
-         14,
-         15
+         3,
+         4
         ],
-        "quote": "משעת הודאה דמזומן הוא להשיב הוי גביה כפקדון"
+        "quote": "הוה ליה כמאן דאמר ליה יהיו לי בידך"
        }
       },
       {
-       "claim": "atonement is what requires bringing it",
+       "claim": "atonement requires bringing it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1963,7 +1974,7 @@
        }
       },
       {
-       "claim": "to the owner's hand",
+       "claim": "to the hand of the owner",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -1983,7 +1994,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Conceptual: the takeaway states the idea behind Rava's two cases, deposit and atonement, and gives no ruling."
+     "note": "The closing point is an idea, the money seen as left with the robber and atonement as what overrides that, not a ruling."
     },
     {
      "path": "misconceptions[0].correction",
@@ -2002,7 +2013,7 @@
        }
       },
       {
-       "claim": "he needs atonement",
+       "claim": "needs atonement",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2013,7 +2024,7 @@
        }
       },
       {
-       "claim": "not enough until it reaches his hand",
+       "claim": "not enough until it reaches him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2033,25 +2044,25 @@
      "value": "Because it is as if the owner had said \"let it be mine in your hand\", a robber who swore can also wait for the owner to come.",
      "claims": [
       {
-       "claim": "the premise: as if the owner said this",
+       "claim": "the statement the error builds on",
        "hebrew": {
         "src": "g",
         "lines": [
-         4,
+         3,
          4
         ],
-        "quote": "כמאן דאמר ליה יהיו לי בידך"
+        "quote": "הוה ליה כמאן דאמר ליה יהיו לי בידך"
        }
       },
       {
-       "claim": "waiting for the owner belongs to the one who did not swear",
+       "claim": "what refutes it",
        "hebrew": {
         "src": "g",
         "lines": [
-         7,
-         8
+         6,
+         6
         ],
-        "quote": "הוי גביה פקדון עד דאתי ושקיל ליה"
+        "quote": "לא סגי עד דמטי לידיה"
        }
       }
      ],
@@ -2064,19 +2075,19 @@
      "value": "Background from the previous amud (103b): the Gemara said that the mishnah follows Rabbi Tarfon, who concedes where the robber swore. It then asked why the mishnah mentions an oath at all, since a baraita teaches that Rabbi Tarfon concedes about one who says to two people, \"I robbed one of you of a maneh (a sum of money) and I do not know which of you\": he gives a maneh to each.",
      "claims": [
       {
-       "claim": "the mishnah is Rabbi Tarfon, who concedes where he swore",
+       "claim": "mishnah follows Rabbi Tarfon, who concedes on an oath",
        "hebrew": {
         "src": "p",
         "lines": [
          42,
          42
         ],
-        "quote": "לעולם ר' טרפון היא ומודה ר' טרפון היכא דאישתבע"
+        "quote": "אלא לעולם ר' טרפון היא ומודה ר' טרפון היכא דאישתבע"
        },
        "previousAmudContext": true
       },
       {
-       "claim": "why mention an oath",
+       "claim": "why mention an oath at all",
        "hebrew": {
         "src": "p",
         "lines": [
@@ -2088,26 +2099,14 @@
        "previousAmudContext": true
       },
       {
-       "claim": "a baraita: he concedes about one who says this to two people",
+       "claim": "the baraita: one who says to two",
        "hebrew": {
         "src": "p",
         "lines": [
          45,
          46
         ],
-        "quote": "דתניא מודה רבי טרפון באומר לשנים גזלתי אחד מכם מנה"
-       },
-       "previousAmudContext": true
-      },
-      {
-       "claim": "I do not know which of you",
-       "hebrew": {
-        "src": "p",
-        "lines": [
-         46,
-         46
-        ],
-        "quote": "ואיני יודע איזה מכם"
+        "quote": "דתניא מודה רבי טרפון באומר לשנים גזלתי אחד מכם מנה ואיני יודע איזה מכם"
        },
        "previousAmudContext": true
       },
@@ -2133,69 +2132,7 @@
      "value": "He needs atonement, and that is not reached until the money comes to the owner's hand.",
      "claims": [
       {
-       "claim": "he needs atonement",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         5,
-         6
-        ],
-        "quote": "כיון דבעי כפרה"
-       }
-      },
-      {
-       "claim": "not reached until the money comes to him",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "לא סגי עד דמטי לידיה"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "quizSeeds[0].question",
-     "class": "SEMANTIC",
-     "value": "According to Rava, why is it not enough for a robber who swore to keep the money until the owner comes?",
-     "claims": [
-      {
-       "claim": "one who swore",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         4,
-         4
-        ],
-        "quote": "הלכך נשבע"
-       }
-      },
-      {
-       "claim": "keeping it is not enough",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         6,
-         6
-        ],
-        "quote": "לא סגי עד דמטי לידיה"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "quizSeeds[0].sourceRefs[0].note",
-     "class": "SEMANTIC",
-     "value": "Atonement; until it reaches his hand",
-     "claims": [
-      {
-       "claim": "atonement",
+       "claim": "needs atonement",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2221,12 +2158,74 @@
      "note": ""
     },
     {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "According to Rava, why is it not enough for a robber who swore to keep the money until the owner comes?",
+     "claims": [
+      {
+       "claim": "the robber who swore",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         4
+        ],
+        "quote": "הלכך נשבע"
+       }
+      },
+      {
+       "claim": "not enough",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "לא סגי עד דמטי לידיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].sourceRefs[0].note",
+     "class": "SEMANTIC",
+     "value": "Atonement; until it reaches his hand",
+     "claims": [
+      {
+       "claim": "atonement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "כפרה"
+       }
+      },
+      {
+       "claim": "until it reaches his hand",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "לא סגי עד דמטי לידיה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
      "path": "quizSeeds[1].answer",
      "class": "SEMANTIC",
      "value": "It is a deposit with him until the owner comes and takes it.",
      "claims": [
       {
-       "claim": "a deposit until the owner takes it",
+       "claim": "deposit until the owner comes",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2246,18 +2245,18 @@
      "value": "According to Rava, what is the status of the money if the robber admitted and did not swear?",
      "claims": [
       {
-       "claim": "the robber admitted",
+       "claim": "admitted",
        "hebrew": {
         "src": "g",
         "lines": [
          2,
          2
         ],
-        "quote": "דידע למאן גזליה ואודי ליה"
+        "quote": "דכיון דידע למאן גזליה ואודי ליה"
        }
       },
       {
-       "claim": "and did not swear",
+       "claim": "did not swear",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2297,7 +2296,7 @@
      "value": "A robber who swore, bringing the money to the owner's hand, beside a robber who did not swear, with whom the money waits until the owner comes and takes it",
      "claims": [
       {
-       "claim": "the one who swore brings it to the owner's hand",
+       "claim": "swore, brings it to his hand",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2308,7 +2307,18 @@
        }
       },
       {
-       "claim": "for the one who did not, it waits until the owner comes",
+       "claim": "did not swear",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "הא לא אישתבע"
+       }
+      },
+      {
+       "claim": "waits until the owner comes",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2328,7 +2338,7 @@
      "value": "contrast",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Contrast: the item sets the robber who swore beside the robber who did not, as lines 4 to 8 do."
+     "note": "The picture sets the robber who swore beside the one who did not, the two cases Rava separates."
     }
    ]
   },
@@ -2344,82 +2354,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Compared the steps, summary and resolution with lines 8 to 21; no misreading of the Hebrew was found."
+     "note": "Read each field against lines 8 to 21 and Rashi 16 to 29; none is contradicted."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Speakers checked against the names printed in lines 8 to 21: Rav Chisda, Rabbah, the quoted mishnah and the Gemara."
+     "note": "Rav Chisda and Rabbah stand as on lines 9 to 12."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "The step speakers (Rav Chisda, Rabbah, the quoted mishnah and the Gemara) agree with the names used in display.whats, resolution and quiz."
+     "note": "The answer on line 19 is given to the Gemara using words of Rav Chisda in the step, and to the Gemara in the overview."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Takeaway, aha moment and memory anchor say the same as the steps on lines 8 to 21."
+     "note": "Learning fields keep the reasons of lines 11 to 14 with the right side."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Resolution read against lines 8 to 21: it says that the dispute is not decided here."
+     "note": "Resolution says the dispute is left undecided, as these lines leave it."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "No field states what the next amud says; the topic ends on line 21."
+     "note": "Nothing from 104b is mentioned."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Every claim was quoted from lines 8 to 21 or from Rashi shown under them."
+     "note": "The difficulty spelled out in step 6 follows from line 12, line 19 and Rashi 21 to 22."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Both quiz questions and answers were quoted from lines 8 to 21 and fit each other."
+     "note": "Quiz answers match lines 11 to 12 and 20 to 21."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty, which fits lines 8 to 21 because the dispute of Rav Chisda and Rabbah is left open."
+     "note": "No field turns either side into a ruling."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "display.whats and the sentences of the page summary on lines 8 to 21 match the Hebrew order."
+     "note": "The page summary on the dispute and the cow matches lines 9 to 21."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "All eight learning texts were read against lines 8 to 21; none goes past them."
+     "note": "The blocker on accidents rests on Rashi 20 to 21."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "The misconception about dishonesty is refuted by \"a trustworthy person\" on line 13."
+     "note": "The error about honesty is reversed by line 13."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "The two reasons name topics 3 and 4 of this amud and match lines 21 and 36 to 37."
+     "note": "Reasons for topics 3 and 4 match lines 21 and 37."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "Reuven and Shimon are Rashi's case, and the cow is that of lines 14 to 17."
+     "note": "Reuven and Shimon are from Rashi 17 to 19, the cow from lines 14 to 17."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Each source note was compared with the words on its own Vilna line in lines 8 to 21; all stand there."
+     "note": "Links to lines 8 to 20 land on the words their notes name."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All source links of steps and quiz answers fall within lines 8 to 21."
+     "note": "All links lie in lines 8 to 21."
     }
    ],
    "entries": [
@@ -2449,7 +2459,7 @@
      "value": "Not to his son and not to his agent",
      "claims": [
       {
-       "claim": "the quoted words",
+       "claim": "not to his son and not to his agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2469,7 +2479,18 @@
      "value": "Mishnah, quoted by the Gemara",
      "claims": [
       {
-       "claim": "the Gemara quotes the mishnah's words before its own discussion",
+       "claim": "words of the mishnah quoted, as the page itself says in \"we learned\"",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "תנן לא יתן לא לבנו ולא לשלוחו"
+       }
+      },
+      {
+       "claim": "the quotation at the head",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2489,7 +2510,7 @@
      "value": "\"He may not give it, not to his son and not to his agent.\"",
      "claims": [
       {
-       "claim": "he may not give it to his son or his agent",
+       "claim": "he may not give it to son or agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2509,7 +2530,7 @@
      "value": "quotation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Quotation: line 8 only repeats the mishnah's words \"he may not give it\" before the Gemara opens its own subject."
+     "note": "The line only quotes the words of the mishnah as a heading for the discussion."
     },
     {
      "path": "argumentFlow[s02-step-02].label",
@@ -2521,10 +2542,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          9
         ],
-        "quote": "איתמר שליח שעשאו בעדים"
+        "quote": "שליח שעשאו בעדים"
        }
       }
      ],
@@ -2537,14 +2558,14 @@
      "value": "An agent appointed before witnesses",
      "claims": [
       {
-       "claim": "an agent appointed before witnesses",
+       "claim": "agent appointed before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          9
         ],
-        "quote": "איתמר שליח שעשאו בעדים"
+        "quote": "שליח שעשאו בעדים"
        }
       }
      ],
@@ -2557,7 +2578,7 @@
      "value": "Rabbah: he is not an agent",
      "claims": [
       {
-       "claim": "Rabbah: he is not an agent",
+       "claim": "Rabbah: not an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2577,7 +2598,7 @@
      "value": "Rav Chisda; Rabbah",
      "claims": [
       {
-       "claim": "Rav Chisda speaks",
+       "claim": "Rav Chisda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2588,7 +2609,7 @@
        }
       },
       {
-       "claim": "Rabbah speaks",
+       "claim": "Rabbah",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2608,18 +2629,18 @@
      "value": "About an agent who was appointed before witnesses, Rav Chisda said that he is an agent, and Rabbah said that he is not an agent. Rashi gives the case: Reuven has money in the hands of Shimon, and appointed an agent before witnesses to receive it from him.",
      "claims": [
       {
-       "claim": "the case is an agent appointed before witnesses",
+       "claim": "agent appointed before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          9
         ],
-        "quote": "איתמר שליח שעשאו בעדים"
+        "quote": "שליח שעשאו בעדים"
        }
       },
       {
-       "claim": "Rav Chisda: he is an agent",
+       "claim": "Rav Chisda: an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2630,7 +2651,7 @@
        }
       },
       {
-       "claim": "Rabbah: he is not",
+       "claim": "Rabbah: not an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2641,25 +2662,14 @@
        }
       },
       {
-       "claim": "Rashi: Reuven has money with Shimon",
+       "claim": "Rashi: Reuven, Shimon and the agent",
        "hebrew": {
         "src": "r",
         "lines": [
          17,
-         18
-        ],
-        "quote": "ראובן שיש לו מעות ביד שמעון"
-       }
-      },
-      {
-       "claim": "he appointed an agent before witnesses to receive it",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         18,
          19
         ],
-        "quote": "ומינה שליח בעדים לקבלם הימנו"
+        "quote": "ראובן שיש לו מעות ביד שמעון ומינה שליח בעדים לקבלם הימנו"
        }
       }
      ],
@@ -2672,7 +2682,7 @@
      "value": "dispute",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Dispute: Rav Chisda says he is an agent and Rabbah says he is not, about one and the same case."
+     "note": "Two named amoraim give opposite answers about the same agent."
     },
     {
      "path": "argumentFlow[s02-step-03].label",
@@ -2680,14 +2690,25 @@
      "value": "Why Rav Chisda says he is an agent",
      "claims": [
       {
-       "claim": "the reason of Rav Chisda",
+       "claim": "Rav Chisda says he is an agent",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "רב חסדא אמר הוי שליח להכי"
+        "quote": "רב חסדא אמר הוי שליח"
+       }
+      },
+      {
+       "claim": "the reason",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         11
+        ],
+        "quote": "להכי טרחי ואוקמיה בעדים"
        }
       }
      ],
@@ -2700,7 +2721,7 @@
      "value": "He took the trouble to appoint him",
      "claims": [
       {
-       "claim": "he took the trouble to appoint him",
+       "claim": "took the trouble to appoint him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2720,7 +2741,7 @@
      "value": "So that it should stand in his domain",
      "claims": [
       {
-       "claim": "so that it stand in his domain",
+       "claim": "so that it should stand in his domain",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2740,14 +2761,14 @@
      "value": "Gemara, explaining Rav Chisda",
      "claims": [
       {
-       "claim": "the Gemara restates Rav Chisda's view and explains it",
+       "claim": "the view of Rav Chisda taken up again to explain it",
        "hebrew": {
         "src": "g",
         "lines": [
          10,
          11
         ],
-        "quote": "רב חסדא אמר הוי שליח להכי"
+        "quote": "רב חסדא אמר הוי שליח"
        }
       }
      ],
@@ -2757,10 +2778,10 @@
     {
      "path": "argumentFlow[s02-step-03].text",
      "class": "SEMANTIC",
-     "value": "It was for this purpose that he took the trouble and appointed him before witnesses: so that it should stand in his domain.",
+     "value": "It was for this purpose that the owner of the money took the trouble and appointed the agent before witnesses: so that the money should stand in the agent's domain.",
      "claims": [
       {
-       "claim": "for this he took the trouble to appoint him before witnesses",
+       "claim": "for this he took the trouble before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2771,7 +2792,7 @@
        }
       },
       {
-       "claim": "so that it stand in his domain",
+       "claim": "to stand in the domain of the agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2791,7 +2812,7 @@
      "value": "reason",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Reason: \"it was for this that he took the trouble\" gives the ground of Rav Chisda's view."
+     "note": "\"It was for this\" gives the ground of the view of Rav Chisda."
     },
     {
      "path": "argumentFlow[s02-step-04].label",
@@ -2799,14 +2820,14 @@
      "value": "Why Rabbah says he is not",
      "claims": [
       {
-       "claim": "the reason of Rabbah",
+       "claim": "Rabbah says he is not",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
-         13
+         12
         ],
-        "quote": "רבה אמר לא הוי שליח ה\"ק איניש מהימנא הוא"
+        "quote": "רבה אמר לא הוי שליח ה\"ק"
        }
       }
      ],
@@ -2826,7 +2847,7 @@
          12,
          12
         ],
-        "quote": "לא הוי שליח ה\"ק"
+        "quote": "רבה אמר לא הוי שליח ה\"ק"
        }
       }
      ],
@@ -2866,7 +2887,7 @@
          14,
          14
         ],
-        "quote": "לשדוריה בידיה שדר בידיה"
+        "quote": "שדר בידיה"
        }
       }
      ],
@@ -2879,14 +2900,14 @@
      "value": "Gemara, explaining Rabbah",
      "claims": [
       {
-       "claim": "the Gemara restates Rabbah's view and explains it",
+       "claim": "the view of Rabbah taken up again to explain it",
        "hebrew": {
         "src": "g",
         "lines": [
          12,
-         13
+         12
         ],
-        "quote": "רבה אמר לא הוי שליח ה\"ק איניש מהימנא הוא"
+        "quote": "רבה אמר לא הוי שליח ה\"ק"
        }
       }
      ],
@@ -2906,11 +2927,11 @@
          12,
          12
         ],
-        "quote": "לא הוי שליח ה\"ק"
+        "quote": "רבה אמר לא הוי שליח ה\"ק"
        }
       },
       {
-       "claim": "he is trustworthy",
+       "claim": "a trustworthy person",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2921,7 +2942,7 @@
        }
       },
       {
-       "claim": "if you rely on him, rely",
+       "claim": "if you rely, rely",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2932,7 +2953,7 @@
        }
       },
       {
-       "claim": "if you wish to send it with him, send",
+       "claim": "if you wish to send, send",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -2952,7 +2973,7 @@
      "value": "reason",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Reason: \"this is what he is saying\" gives the ground of Rabbah's view from the appointer's message."
+     "note": "The lines give the ground of the view of Rabbah: what the owner is taken to be saying."
     },
     {
      "path": "argumentFlow[s02-step-05].label",
@@ -2967,7 +2988,7 @@
          14,
          15
         ],
-        "quote": "השואל את הפרה ושילחה"
+        "quote": "תנן השואל את הפרה"
        }
       }
      ],
@@ -2987,7 +3008,7 @@
          15,
          15
         ],
-        "quote": "ביד בנו ביד עבדו"
+        "quote": "ושילחה ביד בנו ביד עבדו"
        }
       }
      ],
@@ -3020,14 +3041,14 @@
      "value": "It died: he is exempt",
      "claims": [
       {
-       "claim": "it died, he is exempt",
+       "claim": "it died, exempt",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "שואל ומתה פטור"
+        "quote": "ומתה פטור"
        }
       }
      ],
@@ -3040,14 +3061,14 @@
      "value": "Mishnah, quoted by the Gemara",
      "claims": [
       {
-       "claim": "the Gemara quotes with the opener we learned",
+       "claim": "\"we learned\" opens a quoted mishnah",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
-         14
+         15
         ],
-        "quote": "תנן השואל"
+        "quote": "תנן השואל את הפרה"
        }
       }
      ],
@@ -3060,25 +3081,25 @@
      "value": "If one borrows a cow, and it was sent with the owner's son, slave or agent, or with the son, slave or agent of the borrower, and it died, he is exempt. Rashi explains that it does not come into the borrower's domain, to make him liable for accidents, until he says with his own mouth to send it.",
      "claims": [
       {
-       "claim": "one borrows a cow and it was sent",
+       "claim": "one borrows a cow",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          15
         ],
-        "quote": "השואל את הפרה ושילחה"
+        "quote": "תנן השואל את הפרה"
        }
       },
       {
-       "claim": "with the owner's son, slave or agent",
+       "claim": "sent with son, slave or agent of the owner",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          16
         ],
-        "quote": "ביד בנו ביד עבדו ביד שלוחו"
+        "quote": "ושילחה ביד בנו ביד עבדו ביד שלוחו"
        }
       },
       {
@@ -3093,18 +3114,18 @@
        }
       },
       {
-       "claim": "it died, he is exempt",
+       "claim": "it died, exempt",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "שואל ומתה פטור"
+        "quote": "ומתה פטור"
        }
       },
       {
-       "claim": "Rashi: it does not come into the borrower's domain for accidents",
+       "claim": "Rashi: not in the domain of the borrower",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3115,7 +3136,7 @@
        }
       },
       {
-       "claim": "until he says with his own mouth to send it",
+       "claim": "Rashi: until he says so with his own mouth",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3135,7 +3156,7 @@
      "value": "quotation",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Quotation: the lines open with \"we learned\" and cite the mishnah of the borrowed cow in full."
+     "note": "\"We learned\" brings the text of another mishnah before anything is argued from it."
     },
     {
      "path": "argumentFlow[s02-step-06].label",
@@ -3223,27 +3244,7 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara asks about the mishnah",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         17
-        ],
-        "quote": "האי שלוחו היכי דמי"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
-     "path": "argumentFlow[s02-step-06].text",
-     "class": "SEMANTIC",
-     "value": "What is the case of this agent? If he was not appointed before witnesses, how would we know? Rather, he was appointed before witnesses, and yet it teaches that he is exempt. This is a difficulty for Rav Chisda.",
-     "claims": [
-      {
-       "claim": "what is the case",
+       "claim": "the Gemara analyses the mishnah itself",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3254,40 +3255,7 @@
        }
       },
       {
-       "claim": "if not before witnesses, how would we know",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         17,
-         18
-        ],
-        "quote": "אי דלא עשה בעדים מנא ידעינן"
-       }
-      },
-      {
-       "claim": "rather, before witnesses",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         18,
-         19
-        ],
-        "quote": "אלא דעשה בעדים"
-       }
-      },
-      {
-       "claim": "yet it teaches exempt",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         19,
-         19
-        ],
-        "quote": "וקתני דפטור"
-       }
-      },
-      {
-       "claim": "a difficulty for Rav Chisda",
+       "claim": "and states the difficulty",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3302,12 +3270,98 @@
      "note": ""
     },
     {
+     "path": "argumentFlow[s02-step-06].text",
+     "class": "SEMANTIC",
+     "value": "What is the case of this agent of the borrower? If he was not appointed before witnesses, how would we know? Rather, he was appointed before witnesses, and yet it teaches that he is exempt. This is a difficulty for Rav Chisda: if the man is an agent, the cow should count as being in the borrower's domain once he receives it, and the borrower should be liable for accidents.",
+     "claims": [
+      {
+       "claim": "case of this agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "האי שלוחו היכי דמי"
+       }
+      },
+      {
+       "claim": "of the borrower",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "או ביד בנו ביד עבדו ביד שלוחו של שואל"
+       }
+      },
+      {
+       "claim": "without witnesses, how would we know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אי דלא עשה בעדים מנא ידעינן"
+       }
+      },
+      {
+       "claim": "before witnesses, yet exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "אלא דעשה בעדים וקתני דפטור"
+       }
+      },
+      {
+       "claim": "difficulty for Rav Chisda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "קשיא לרב חסדא"
+       }
+      },
+      {
+       "claim": "premise: an agent puts it in his domain",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דליקו ברשותיה"
+       }
+      },
+      {
+       "claim": "liability for accidents follows the domain of the borrower",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         21,
+         22
+        ],
+        "quote": "דלא קמה ברשות שואל להתחייב באונסים"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
      "path": "argumentFlow[s02-step-06].type",
      "class": "METADATA",
      "value": "objection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Objection: the step ends in so many words with \"it is a difficulty for Rav Chisda\"."
+     "note": "The step ends with the words \"a difficulty for Rav Chisda\", raised from a mishnah."
     },
     {
      "path": "argumentFlow[s02-step-07].label",
@@ -3315,14 +3369,14 @@
      "value": "A hired worker or a lekito",
      "claims": [
       {
-       "claim": "a hired worker or a lekito",
+       "claim": "hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
          20,
-         21
+         20
         ],
-        "quote": "הכא נמי בשכירו ולקיטו"
+        "quote": "בשכירו ולקיטו"
        }
       }
      ],
@@ -3340,9 +3394,9 @@
         "src": "g",
         "lines": [
          20,
-         21
+         20
         ],
-        "quote": "הכא נמי בשכירו ולקיטו"
+        "quote": "בשכירו ולקיטו"
        }
       }
      ],
@@ -3355,7 +3409,7 @@
      "value": "Gemara, using Rav Chisda's words",
      "claims": [
       {
-       "claim": "the answer borrows what Rav Chisda said",
+       "claim": "as Rav Chisda said",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3363,6 +3417,17 @@
          20
         ],
         "quote": "כדאמר רב חסדא בשכירו ולקיטו"
+       }
+      },
+      {
+       "claim": "here too, applied by the Gemara",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "הכא נמי בשכירו ולקיטו"
        }
       }
      ],
@@ -3397,7 +3462,7 @@
        }
       },
       {
-       "claim": "Rashi: taken in to live with him for company",
+       "claim": "Rashi: for company",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3408,7 +3473,7 @@
        }
       },
       {
-       "claim": "Rashi: or gathers his produce",
+       "claim": "Rashi: gathers his produce",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3428,7 +3493,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Answer: \"as Rav Chisda said, here too\" replies to the difficulty from the cow by giving the agent another identity."
+     "note": "\"Here too\" removes the difficulty by giving the mishnah another case."
     },
     {
      "path": "difficulty",
@@ -3436,7 +3501,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Intermediate: a two sided dispute with reasons, then one objection by elimination and its answer."
+     "note": "A dispute with reasons, one objection from a mishnah and its answer, in a familiar order."
     },
     {
      "path": "display.hint",
@@ -3444,18 +3509,18 @@
      "value": "When a person appoints an agent before witnesses, is he making him an agent, or just saying that the man can be trusted?",
      "claims": [
       {
-       "claim": "he is making him an agent",
+       "claim": "making him an agent",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         10
+         10,
+         11
         ],
         "quote": "רב חסדא אמר הוי שליח"
        }
       },
       {
-       "claim": "or only saying he can be trusted",
+       "claim": "or saying he can be trusted",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3475,14 +3540,14 @@
      "value": "An agent appointed before witnesses: Rav Chisda and Rabbah",
      "claims": [
       {
-       "claim": "the agent before witnesses",
+       "claim": "agent before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          9
         ],
-        "quote": "איתמר שליח שעשאו בעדים"
+        "quote": "שליח שעשאו בעדים"
        }
       },
       {
@@ -3517,7 +3582,7 @@
      "value": "The Gemara quotes the mishnah's words, \"he may not give it, not to his son and not to his agent\", and brings a dispute about an agent who was appointed before witnesses. Rav Chisda says that he is an agent, and Rabbah says that he is not. Rav Chisda's reason is that he took the trouble to appoint him before witnesses for this purpose, so that it should stand in his domain. For Rabbah, he is only saying that this is a trustworthy person: rely on him if you wish, and send it with him if you wish. A mishnah about a borrowed cow is raised against Rav Chisda. It was sent with an agent and died, and the borrower is exempt. The Gemara answers that the mishnah speaks of his hired worker or his lekito (Rashi: a person taken in to live with him for company, or one who gathers his produce).",
      "claims": [
       {
-       "claim": "the mishnah's words are quoted",
+       "claim": "the words of the mishnah",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3528,18 +3593,18 @@
        }
       },
       {
-       "claim": "the dispute is about an agent before witnesses",
+       "claim": "agent before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          9
         ],
-        "quote": "איתמר שליח שעשאו בעדים"
+        "quote": "שליח שעשאו בעדים"
        }
       },
       {
-       "claim": "Rav Chisda: he is an agent",
+       "claim": "Rav Chisda: an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3550,7 +3615,7 @@
        }
       },
       {
-       "claim": "Rabbah: he is not",
+       "claim": "Rabbah: not",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3561,7 +3626,7 @@
        }
       },
       {
-       "claim": "he took the trouble for this purpose",
+       "claim": "he took the trouble for this",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3572,7 +3637,7 @@
        }
       },
       {
-       "claim": "so that it stand in his domain",
+       "claim": "to stand in his domain",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3583,7 +3648,7 @@
        }
       },
       {
-       "claim": "for Rabbah: a trustworthy person",
+       "claim": "Rabbah: trustworthy person",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3605,7 +3670,7 @@
        }
       },
       {
-       "claim": "send with him if you wish",
+       "claim": "send it if you wish",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3616,18 +3681,7 @@
        }
       },
       {
-       "claim": "a mishnah about a borrowed cow",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         14,
-         15
-        ],
-        "quote": "השואל את הפרה ושילחה"
-       }
-      },
-      {
-       "claim": "raised against Rav Chisda",
+       "claim": "the cow raised against Rav Chisda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3638,18 +3692,29 @@
        }
       },
       {
-       "claim": "it died and the borrower is exempt",
+       "claim": "sent with an agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "ושילחה ביד בנו ביד עבדו ביד שלוחו"
+       }
+      },
+      {
+       "claim": "died and exempt",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "שואל ומתה פטור"
+        "quote": "ומתה פטור"
        }
       },
       {
-       "claim": "the answer: a hired worker or lekito",
+       "claim": "answer: hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3660,7 +3725,7 @@
        }
       },
       {
-       "claim": "Rashi: taken in for company",
+       "claim": "Rashi: for company",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3671,7 +3736,7 @@
        }
       },
       {
-       "claim": "Rashi: or gathers his produce",
+       "claim": "Rashi: gathers his produce",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3691,18 +3756,18 @@
      "value": "Rabbah does not deny that the man was presented before witnesses. He hears a different message in it: he is trustworthy, so rely on him if you wish.",
      "claims": [
       {
-       "claim": "the case includes witnesses",
+       "claim": "the case is one before witnesses, and Rabbah answers on it",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          9
         ],
-        "quote": "איתמר שליח שעשאו בעדים"
+        "quote": "שליח שעשאו בעדים"
        }
       },
       {
-       "claim": "Rabbah hears that he is trustworthy",
+       "claim": "Rabbah hears: trustworthy",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3713,7 +3778,7 @@
        }
       },
       {
-       "claim": "rely on him if you wish",
+       "claim": "rely if you wish",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3748,25 +3813,36 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
+         13,
          13
         ],
-        "quote": "רבה אמר לא הוי שליח ה\"ק איניש מהימנא הוא"
+        "quote": "איניש מהימנא הוא"
        }
       },
       {
-       "claim": "the test from the cow, where the borrower is exempt",
+       "claim": "the borrowed cow sent with an agent",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "או ביד בנו ביד עבדו ביד שלוחו של שואל"
+       }
+      },
+      {
+       "claim": "the borrower is exempt",
        "hebrew": {
         "src": "g",
         "lines": [
          17,
          17
         ],
-        "quote": "שואל ומתה פטור"
+        "quote": "ומתה פטור"
        }
       },
       {
-       "claim": "it is a difficulty for Rav Chisda",
+       "claim": "it tests Rav Chisda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3786,7 +3862,7 @@
      "value": "The trouble of bringing witnesses suggests that he meant to make a real agent. But his words can also mean no more than that this is a trustworthy person.",
      "claims": [
       {
-       "claim": "the trouble of witnesses suggests a real agent",
+       "claim": "the trouble of witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3797,7 +3873,7 @@
        }
       },
       {
-       "claim": "or it says no more than that he is trustworthy",
+       "claim": "no more than trustworthy",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3817,25 +3893,25 @@
      "value": "What does it mean when someone appoints an agent before witnesses to receive his money?",
      "claims": [
       {
-       "claim": "appointing an agent before witnesses",
+       "claim": "appointed before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
-         8,
+         9,
          9
         ],
-        "quote": "איתמר שליח שעשאו בעדים"
+        "quote": "שליח שעשאו בעדים"
        }
       },
       {
-       "claim": "Rashi: to receive money from the one who holds it",
+       "claim": "Rashi: to receive his money",
        "hebrew": {
         "src": "r",
         "lines": [
-         18,
+         17,
          19
         ],
-        "quote": "ומינה שליח בעדים לקבלם הימנו"
+        "quote": "ראובן שיש לו מעות ביד שמעון ומינה שליח בעדים לקבלם הימנו"
        }
       }
      ],
@@ -3848,7 +3924,7 @@
      "value": "The practical question can be missed. Rashi explains it: if the money was lost on the way by an accident that could not be prevented, and the man is an agent, the one who gave it to him is exempt.",
      "claims": [
       {
-       "claim": "Rashi: lost on the way, the one who gave it is exempt",
+       "claim": "Rashi: accident on the way, the giver is exempt",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -3856,17 +3932,6 @@
          21
         ],
         "quote": "ואם נאנסו בדרך פטור בעל הבית שנתנם לו"
-       }
-      },
-      {
-       "claim": "that is said if he is an agent",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         9,
-         10
-        ],
-        "quote": "רב חסדא אמר הוי שליח"
        }
       }
      ],
@@ -3879,7 +3944,7 @@
      "value": "\"He is a trustworthy person: if you rely on him, rely.\"",
      "claims": [
       {
-       "claim": "he is a trustworthy person",
+       "claim": "trustworthy person",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3890,7 +3955,7 @@
        }
       },
       {
-       "claim": "if you rely on him, rely",
+       "claim": "if you rely, rely",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3910,7 +3975,7 @@
      "value": "The mishnah about the cow is explained for Rav Chisda as speaking of his hired worker or his lekito. These lines do not decide between Rav Chisda and Rabbah.",
      "claims": [
       {
-       "claim": "explained of his hired worker or lekito",
+       "claim": "the cow explained as hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3921,7 +3986,18 @@
        }
       },
       {
-       "claim": "the two views stand side by side, one side",
+       "claim": "for Rav Chisda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "כדאמר רב חסדא בשכירו ולקיטו"
+       }
+      },
+      {
+       "claim": "two views left standing: Rav Chisda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3932,7 +4008,7 @@
        }
       },
       {
-       "claim": "and the other",
+       "claim": "and Rabbah",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -3952,25 +4028,25 @@
      "value": "Rav Chisda and Rabbah differ over what an appointment before witnesses says: for one it makes the man an agent, and for the other it says that he is trustworthy.",
      "claims": [
       {
-       "claim": "for Rav Chisda he is an agent",
+       "claim": "for one it makes him an agent",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         10
+         10,
+         11
         ],
         "quote": "רב חסדא אמר הוי שליח"
        }
       },
       {
-       "claim": "for Rabbah he is trustworthy",
+       "claim": "for the other it says he is trustworthy",
        "hebrew": {
         "src": "g",
         "lines": [
-         12,
+         13,
          13
         ],
-        "quote": "רבה אמר לא הוי שליח ה\"ק איניש מהימנא הוא"
+        "quote": "איניש מהימנא הוא"
        }
       }
      ],
@@ -3983,7 +4059,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Conceptual: the takeaway says what each side hears in an appointment before witnesses and decides nothing."
+     "note": "The point is how an appointment is understood by each side, and no ruling is drawn."
     },
     {
      "path": "misconceptions[0].correction",
@@ -3991,7 +4067,7 @@
      "value": "Rabbah's reason is the opposite: the one who appointed him is saying that this is a trustworthy person. He is telling the one who holds the money to rely on this person if he wishes, and is not making him an agent.",
      "claims": [
       {
-       "claim": "he says the man is trustworthy",
+       "claim": "saying he is trustworthy",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4002,7 +4078,7 @@
        }
       },
       {
-       "claim": "he leaves it to the holder to rely on him",
+       "claim": "rely on him if you wish",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4013,14 +4089,14 @@
        }
       },
       {
-       "claim": "he is not making him an agent",
+       "claim": "not making him an agent",
        "hebrew": {
         "src": "g",
         "lines": [
-         10,
-         10
+         12,
+         12
         ],
-        "quote": "רבה אמר לא הוי שליח"
+        "quote": "רבה אמר לא הוי שליח ה\"ק"
        }
       }
      ],
@@ -4037,14 +4113,14 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         10,
-         10
+         12,
+         12
         ],
-        "quote": "רבה אמר לא הוי שליח"
+        "quote": "רבה אמר לא הוי שליח ה\"ק"
        }
       },
       {
-       "claim": "the reason on the page is the reverse of dishonesty",
+       "claim": "the error reverses this",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4064,7 +4140,7 @@
      "value": "That the person took this trouble for a purpose: so that it should stand in his domain. He is therefore an agent.",
      "claims": [
       {
-       "claim": "he took the trouble for a purpose",
+       "claim": "took the trouble for this purpose",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4075,7 +4151,7 @@
        }
       },
       {
-       "claim": "so that it stand in his domain",
+       "claim": "to stand in his domain",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4086,12 +4162,12 @@
        }
       },
       {
-       "claim": "therefore an agent",
+       "claim": "he is an agent",
        "hebrew": {
         "src": "g",
         "lines": [
-         9,
-         10
+         10,
+         11
         ],
         "quote": "רב חסדא אמר הוי שליח"
        }
@@ -4106,7 +4182,18 @@
      "value": "What does Rav Chisda see in the fact that the agent was appointed before witnesses?",
      "claims": [
       {
-       "claim": "what Rav Chisda sees in the appointment before witnesses",
+       "claim": "Rav Chisda",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "רב חסדא אמר הוי שליח"
+       }
+      },
+      {
+       "claim": "appointed before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4126,7 +4213,7 @@
      "value": "He took the trouble to appoint him",
      "claims": [
       {
-       "claim": "he took the trouble to appoint him",
+       "claim": "took the trouble to appoint him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4146,7 +4233,7 @@
      "value": "So that it should stand in his domain",
      "claims": [
       {
-       "claim": "so that it stand in his domain",
+       "claim": "so that it should stand in his domain",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4166,7 +4253,7 @@
      "value": "It speaks of his hired worker or his lekito, and not of an agent who was appointed before witnesses.",
      "claims": [
       {
-       "claim": "it speaks of his hired worker or lekito",
+       "claim": "hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4177,14 +4264,14 @@
        }
       },
       {
-       "claim": "how we know him without witnesses was the question",
+       "claim": "not one before witnesses, which was the objection",
        "hebrew": {
         "src": "g",
         "lines": [
-         17,
-         18
+         18,
+         19
         ],
-        "quote": "אי דלא עשה בעדים מנא ידעינן"
+        "quote": "אלא דעשה בעדים וקתני דפטור"
        }
       }
      ],
@@ -4197,14 +4284,14 @@
      "value": "How is the mishnah about the borrowed cow explained so that it is not a difficulty for Rav Chisda?",
      "claims": [
       {
-       "claim": "the mishnah about the cow",
+       "claim": "the borrowed cow",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          15
         ],
-        "quote": "השואל את הפרה ושילחה"
+        "quote": "תנן השואל את הפרה"
        }
       },
       {
@@ -4233,9 +4320,9 @@
         "src": "g",
         "lines": [
          20,
-         21
+         20
         ],
-        "quote": "הכא נמי בשכירו ולקיטו"
+        "quote": "בשכירו ולקיטו"
        }
       }
      ],
@@ -4268,19 +4355,19 @@
      "value": "Rabbi Yochanan and Rabbi Elazar also say that an agent appointed before witnesses is an agent.",
      "claims": [
       {
-       "claim": "the view that such an agent is an agent, which they also state",
+       "claim": "the point on which they agree with Rav Chisda",
        "hebrew": {
         "src": "g",
         "lines": [
          9,
          10
         ],
-        "quote": "רב חסדא אמר הוי שליח"
+        "quote": "שליח שעשאו בעדים רב חסדא אמר הוי שליח"
        }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": ""
+     "note": "That Rabbi Yochanan and Rabbi Elazar both say this stands on lines 36 to 37, in the topic linked to, and was read there; the quote here shows the view they share."
     },
     {
      "path": "visualizableElements[0].item",
@@ -4288,25 +4375,14 @@
      "value": "Rashi's case: Reuven appoints an agent before witnesses to receive money from Shimon",
      "claims": [
       {
-       "claim": "Rashi: Reuven has money with Shimon",
+       "claim": "Rashi: Reuven, Shimon and an agent before witnesses",
        "hebrew": {
         "src": "r",
         "lines": [
          17,
-         18
-        ],
-        "quote": "ראובן שיש לו מעות ביד שמעון"
-       }
-      },
-      {
-       "claim": "he appoints an agent before witnesses to receive it",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         18,
          19
         ],
-        "quote": "ומינה שליח בעדים לקבלם הימנו"
+        "quote": "ראובן שיש לו מעות ביד שמעון ומינה שליח בעדים לקבלם הימנו"
        }
       }
      ],
@@ -4319,7 +4395,7 @@
      "value": "scene",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Scene: the item pictures Rashi's Reuven, Shimon and the agent, who are people in one event."
+     "note": "A single event with three people, which can be drawn as one scene."
     },
     {
      "path": "visualizableElements[1].item",
@@ -4327,25 +4403,25 @@
      "value": "A cow being sent to a borrower with a son, a slave or an agent",
      "claims": [
       {
-       "claim": "a cow sent to a borrower",
+       "claim": "a cow borrowed",
        "hebrew": {
         "src": "g",
         "lines": [
          14,
          15
         ],
-        "quote": "השואל את הפרה ושילחה"
+        "quote": "תנן השואל את הפרה"
        }
       },
       {
-       "claim": "with a son, a slave or an agent",
+       "claim": "sent with son, slave or agent",
        "hebrew": {
         "src": "g",
         "lines": [
          15,
          16
         ],
-        "quote": "ביד בנו ביד עבדו ביד שלוחו"
+        "quote": "ושילחה ביד בנו ביד עבדו ביד שלוחו"
        }
       }
      ],
@@ -4358,7 +4434,7 @@
      "value": "scene",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Scene: the item pictures the cow on its way to the borrower in someone's hands, as lines 14 to 17 tell."
+     "note": "The sending of the cow with a messenger is an event that can be drawn."
     }
    ]
   },
@@ -4374,82 +4450,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Compared the steps, summary and resolution with lines 21 to 36; no misreading of the Hebrew was found."
+     "note": "Read each field against lines 21 to 36 and Rashi 29 to 38; none is contradicted."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Speakers checked against the names printed in lines 21 to 36: the Gemara, Rav Chisda and Rabbi Shimon ben Elazar."
+     "note": "Rav Chisda is named on line 24 and Rabbi Shimon ben Elazar on line 33."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "The step speakers (the Gemara, Rav Chisda and Rabbi Shimon ben Elazar) agree with the names used in display.whats, resolution and quiz."
+     "note": "Unnamed question and reply are given to the Gemara in every field."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Takeaway, aha moment and memory anchor say the same as the steps on lines 21 to 36."
+     "note": "Learning fields keep the rule of lines 29 to 32 on who appointed the agent."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Resolution read against lines 21 to 36: it reports an explanation of the mishnah for Rav Chisda and no decision."
+     "note": "Resolution is limited to the explanation for Rav Chisda and the excluded view."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "No field states what the next amud says; the topic ends on line 36."
+     "note": "Nothing from 104b is mentioned."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Every claim was quoted from lines 21 to 36 or from Rashi shown under them. The gloss of lekito is on this amud too, but Rashi gives it under line 19; logged as S3 on argumentFlow[s03-step-02].text. (Added after the wording was replaced: the entry was audited again and no defect remains.)"
+     "note": "The extra detail on the mishnah and on accidents is credited to Rashi 30 to 38."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Both quiz questions and answers were quoted from lines 21 to 36 and fit each other."
+     "note": "Quiz answers match lines 28 to 32 and 35."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty, which fits lines 21 to 36 because the lines explain the choice of an example and quote an excluded view."
+     "note": "No field states a ruling of its own."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "display.whats and the sentences of the page summary on lines 21 to 36 match the Hebrew order."
+     "note": "The page summary on the agent of the court matches lines 26 to 33."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "All eight learning texts were read against lines 21 to 36; none goes past them."
+     "note": "The blocker on the two exempt cases rests on lines 33 to 36 and Rashi 37 to 38."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "Both misconceptions are refuted by lines 31 and 34 to 36."
+     "note": "Both errors are refuted, by line 31 and by line 35."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "The one reason names the dispute of topic 2 and matches lines 8 to 10."
+     "note": "The reason for topic 2 matches lines 9 and 10."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "The table of agents and appointers matches lines 28 to 32."
+     "note": "The table of four results matches lines 28 to 32."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Each source note was compared with the words on its own Vilna line in lines 21 to 36; all stand there."
+     "note": "Links to lines 21 to 36 land on the words their notes name."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All source links of steps and quiz answers fall within lines 21 to 36."
+     "note": "All links lie in lines 21 to 36."
     }
    ],
    "entries": [
@@ -4539,7 +4615,18 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara raises it with we learned and asks",
+       "claim": "the Gemara cites \"we learned\" and questions it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "תנן לא יתן לא לבנו ולא לשלוחו"
+       }
+      },
+      {
+       "claim": "its question",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4556,10 +4643,10 @@
     {
      "path": "argumentFlow[s03-step-01].text",
      "class": "SEMANTIC",
-     "value": "We learned: \"he may not give it, not to his son and not to his agent\". What is the case of this agent? If he was not appointed before witnesses, how would we know? Is it not that he was appointed before witnesses?",
+     "value": "We learned: \"he may not give it, not to his son and not to his agent\", meaning that the robber may not give the money to the son or the agent of the one who was robbed. What is the case of this agent? If he was not appointed before witnesses, how would we know? Is it not that he was appointed before witnesses? Yet the robber may not give it to him, and this is a difficulty for Rav Chisda, who holds that such a man is an agent.",
      "claims": [
       {
-       "claim": "we learned: not to his son or agent",
+       "claim": "quotation",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4581,14 +4668,25 @@
        }
       },
       {
-       "claim": "if not before witnesses, how would we know",
+       "claim": "if not before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
          22,
+         22
+        ],
+        "quote": "אי דלא עשאו בעדים"
+       }
+      },
+      {
+       "claim": "how would we know",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
          23
         ],
-        "quote": "אי דלא עשאו בעדים מנא ידעינן"
+        "quote": "מנא ידעינן"
        }
       },
       {
@@ -4601,6 +4699,17 @@
         ],
         "quote": "אלא לאו דעשאו בעדים"
        }
+      },
+      {
+       "claim": "difficulty for Rav Chisda, who has to explain it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "תרגמא רב חסדא בשכירו ולקיטו"
+       }
       }
      ],
      "importsNextDafConclusion": false,
@@ -4612,7 +4721,7 @@
      "value": "objection",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Objection: \"we learned\" brings the mishnah and \"is it not that he was appointed before witnesses?\" presses it against Rav Chisda."
+     "note": "The mishnah is quoted and analysed so that it stands against the view of Rav Chisda."
     },
     {
      "path": "argumentFlow[s03-step-02].label",
@@ -4620,14 +4729,14 @@
      "value": "A hired worker or a lekito",
      "claims": [
       {
-       "claim": "a hired worker or a lekito",
+       "claim": "hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
          24,
          24
         ],
-        "quote": "רב חסדא בשכירו ולקיטו"
+        "quote": "בשכירו ולקיטו"
        }
       }
      ],
@@ -4647,7 +4756,7 @@
          24,
          24
         ],
-        "quote": "רב חסדא בשכירו ולקיטו"
+        "quote": "בשכירו ולקיטו"
        }
       }
      ],
@@ -4660,7 +4769,7 @@
      "value": "Rav Chisda",
      "claims": [
       {
-       "claim": "Rav Chisda explains it",
+       "claim": "Rav Chisda explained it",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4677,28 +4786,28 @@
     {
      "path": "argumentFlow[s03-step-02].text",
      "class": "SEMANTIC",
-     "value": "Rav Chisda explained the mishnah as speaking of his hired worker or his lekito.",
+     "value": "Rav Chisda explained the mishnah as speaking of his hired worker or his lekito, and not of an agent who was appointed before witnesses.",
      "claims": [
       {
-       "claim": "Rav Chisda explained the mishnah",
+       "claim": "Rav Chisda explained: hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
          23,
          24
         ],
-        "quote": "תרגמא רב חסדא"
+        "quote": "תרגמא רב חסדא בשכירו ולקיטו"
        }
       },
       {
-       "claim": "as his hired worker or his lekito",
+       "claim": "not one before witnesses, as the question assumed",
        "hebrew": {
         "src": "g",
         "lines": [
-         24,
-         24
+         23,
+         23
         ],
-        "quote": "רב חסדא בשכירו ולקיטו"
+        "quote": "אלא לאו דעשאו בעדים"
        }
       }
      ],
@@ -4711,7 +4820,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Answer: \"Rav Chisda explained it\" replies to the pressed reading by identifying the agent as a hired worker or lekito."
+     "note": "\"Rav Chisda explained it\" replies to the objection by giving the mishnah a different case."
     },
     {
      "path": "argumentFlow[s03-step-03].label",
@@ -4719,7 +4828,7 @@
      "value": "Why turn to an agent of the court?",
      "claims": [
       {
-       "claim": "the mishnah turns to an agent of the court",
+       "claim": "turning to an agent of the court",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4783,10 +4892,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         26,
+         27,
          27
         ],
-        "quote": "לפלוג וליתני בדידיה"
+        "quote": "בדידיה"
        }
       }
      ],
@@ -4799,7 +4908,7 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara asks on the answer just given",
+       "claim": "the unnamed question of the Gemara",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4819,7 +4928,7 @@
      "value": "And one who was appointed before witnesses, is he indeed an agent? Then instead of teaching at the end \"but he may give it to an agent of the court\", let it make the distinction within that case itself, and teach that an agent appointed before witnesses is indeed an agent.",
      "claims": [
       {
-       "claim": "one appointed before witnesses, is he indeed an agent",
+       "claim": "one before witnesses, is he an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4830,7 +4939,7 @@
        }
       },
       {
-       "claim": "instead of teaching at the end the agent of the court",
+       "claim": "instead of teaching the end",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4841,7 +4950,7 @@
        }
       },
       {
-       "claim": "let it distinguish within that case",
+       "claim": "let it distinguish within the case",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4852,7 +4961,7 @@
        }
       },
       {
-       "claim": "and teach that he is an agent",
+       "claim": "teach that one before witnesses is an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -4872,7 +4981,7 @@
      "value": "challenge",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Challenge: \"let it make the distinction within that case itself\" faults the wording that Rav Chisda's answer leaves."
+     "note": "The Gemara presses the answer: if so, the mishnah should have been worded differently."
     },
     {
      "path": "argumentFlow[s03-step-04].label",
@@ -4884,10 +4993,10 @@
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         30,
          30
         ],
-        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח פסיקא ליה"
+        "quote": "שליח פסיקא ליה"
        }
       }
      ],
@@ -4960,14 +5069,14 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara answers",
+       "claim": "unnamed reply, \"they say\"",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "לא פסיקא ליה"
+        "quote": "אמרי לא פסיקא ליה"
        }
       }
      ],
@@ -4980,29 +5089,40 @@
      "value": "That case is not clear-cut. An agent of the court is an agent whether the one who was robbed appointed him or the robber appointed him, so it is clear-cut. One appointed before witnesses is an agent if the one who was robbed appointed him, and is not an agent if the robber appointed him, so it is not clear-cut.",
      "claims": [
       {
-       "claim": "that case is not clear-cut",
+       "claim": "not clear-cut",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          28
         ],
-        "quote": "לא פסיקא ליה"
+        "quote": "אמרי לא פסיקא ליה"
        }
       },
       {
-       "claim": "the court's agent is an agent whoever appointed him, so clear-cut",
+       "claim": "agent of the court either way",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          30
         ],
-        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח פסיקא ליה"
+        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח"
        }
       },
       {
-       "claim": "before witnesses, an agent if the one robbed appointed him",
+       "claim": "so clear-cut",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "שליח פסיקא ליה"
+       }
+      },
+      {
+       "claim": "before witnesses: if the one robbed appointed him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5044,7 +5164,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Answer: \"they say: it is not clear-cut for him\" replies to the question about the choice of the court's agent."
+     "note": "\"They say\" introduces the reply that explains the choice of example in the mishnah."
     },
     {
      "path": "argumentFlow[s03-step-05].label",
@@ -5092,7 +5212,7 @@
      "value": "Gemara",
      "claims": [
       {
-       "claim": "the Gemara adds this before quoting the baraita",
+       "claim": "the Gemara remarks on the mishnah",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5112,7 +5232,7 @@
      "value": "The mishnah also comes to exclude the following Tanna. Rashi explains that in our mishnah, as explained here, an agent of the court is an agent even if the robber appointed him and the one who was robbed did not.",
      "claims": [
       {
-       "claim": "it comes to exclude the following Tanna",
+       "claim": "comes to exclude this Tanna",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5123,14 +5243,14 @@
        }
       },
       {
-       "claim": "Rashi: the court's agent is an agent even if only the robber appointed him",
+       "claim": "Rashi: an agent even if only the robber appointed him",
        "hebrew": {
         "src": "r",
         "lines": [
          30,
          32
         ],
-        "quote": "דאוקימנא שליח ב\"ד אפילו עשאו גזלן ולא נגזל הוה שליח"
+        "quote": "הא מתניתין דאוקימנא שליח ב\"ד אפילו עשאו גזלן ולא נגזל הוה שליח"
        }
       }
      ],
@@ -5143,7 +5263,7 @@
      "value": "clarification",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Clarification: \"and to exclude this Tanna\" adds whom the mishnah, read this way, stands against."
+     "note": "\"And to exclude\" adds whom the mishnah, so explained, does not follow."
     },
     {
      "path": "argumentFlow[s03-step-06].label",
@@ -5151,7 +5271,7 @@
      "value": "When the agent of the court exempts",
      "claims": [
       {
-       "claim": "the court's agent and exemption, first case",
+       "claim": "when the agent of the court exempts",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5162,14 +5282,14 @@
        }
       },
       {
-       "claim": "second case",
+       "claim": "exempt",
        "hebrew": {
         "src": "g",
         "lines": [
-         34,
-         35
+         36,
+         36
         ],
-        "quote": "או עשאו גזלן ושלח הלה ונטל את שלו מידו"
+        "quote": "פטור"
        }
       }
      ],
@@ -5189,7 +5309,7 @@
          34,
          34
         ],
-        "quote": "בית דין שעשאו נגזל ולא עשאו גזלן"
+        "quote": "שעשאו נגזל ולא עשאו גזלן"
        }
       }
      ],
@@ -5209,7 +5329,7 @@
          35,
          35
         ],
-        "quote": "ושלח הלה ונטל את שלו מידו"
+        "quote": "ושלח הלה ונטל את שלו"
        }
       }
      ],
@@ -5262,7 +5382,7 @@
      "value": "If the one who was robbed appointed the agent of the court and the robber did not, or if the robber appointed him and the other sent and took what is his from his hand, he is exempt. Rashi explains: exempt from an accident on the way.",
      "claims": [
       {
-       "claim": "the one robbed appointed him and the robber did not",
+       "claim": "the one robbed appointed and the robber did not",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5273,7 +5393,7 @@
        }
       },
       {
-       "claim": "or the robber appointed him and the other sent and took his",
+       "claim": "robber appointed and the other sent and took",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5315,7 +5435,7 @@
      "value": "position",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Position: the baraita states Rabbi Shimon ben Elazar's own view of when there is exemption."
+     "note": "A named Tanna states his own law about the agent of the court."
     },
     {
      "path": "difficulty",
@@ -5323,7 +5443,7 @@
      "value": "advanced",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Advanced: an objection, a second question on its answer, a four way distinction and an opposing baraita follow each other."
+     "note": "There is an objection, a further challenge with a reply about wording, and an opposing baraita with two cases."
     },
     {
      "path": "display.hint",
@@ -5331,7 +5451,7 @@
      "value": "If an agent appointed before witnesses is good enough, why does the mishnah give an agent of the court as its example?",
      "claims": [
       {
-       "claim": "an agent before witnesses is good enough",
+       "claim": "if one before witnesses is an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5342,7 +5462,27 @@
        }
       },
       {
-       "claim": "the mishnah gives the court's agent",
+       "claim": "why an agent of the court",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         25,
+         26
+        ],
+        "quote": "אדתני סיפא אבל נותן הוא לשליח בית דין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Why the mishnah speaks of an agent of the court",
+     "claims": [
+      {
+       "claim": "the mishnah speaks of an agent of the court",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5357,32 +5497,12 @@
      "note": ""
     },
     {
-     "path": "display.title",
-     "class": "SEMANTIC",
-     "value": "Why the mishnah speaks of an agent of the court",
-     "claims": [
-      {
-       "claim": "why the mishnah speaks of the court's agent",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         28,
-         30
-        ],
-        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח פסיקא ליה"
-       }
-      }
-     ],
-     "importsNextDafConclusion": false,
-     "note": ""
-    },
-    {
      "path": "display.whats",
      "class": "SEMANTIC",
      "value": "The mishnah \"he may not give it, not to his son and not to his agent\" is itself raised against Rav Chisda, with the same question about which agent it means. Rav Chisda explains that it speaks of his hired worker or his lekito. The Gemara then asks: if one who was appointed before witnesses is an agent, why does the end of the mishnah turn to an agent of the court, and not make the distinction within the case of the man's own agent? The answer is that an agent of the court is a clear-cut case, whether the one who was robbed appointed him or the robber did. An agent before witnesses is not clear-cut: he is an agent if the one who was robbed appointed him, and not if the robber did. The mishnah also excludes the view of Rabbi Shimon ben Elazar in a baraita. He exempts when the one who was robbed appointed the agent of the court, or when the robber appointed him and the other sent and took what is his from him.",
      "claims": [
       {
-       "claim": "the mishnah is itself raised",
+       "claim": "the mishnah raised",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5393,7 +5513,7 @@
        }
       },
       {
-       "claim": "with the same question which agent",
+       "claim": "which agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5404,7 +5524,7 @@
        }
       },
       {
-       "claim": "Rav Chisda: a hired worker or lekito",
+       "claim": "Rav Chisda: hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5426,7 +5546,7 @@
        }
       },
       {
-       "claim": "why does the end turn to the court's agent",
+       "claim": "why turn to the court at the end",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5437,7 +5557,7 @@
        }
       },
       {
-       "claim": "and not distinguish within the case itself",
+       "claim": "and not distinguish within",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5448,18 +5568,29 @@
        }
       },
       {
-       "claim": "the court's agent is clear-cut whoever appointed him",
+       "claim": "agent of the court either way",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          30
         ],
-        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח פסיקא ליה"
+        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח"
        }
       },
       {
-       "claim": "before witnesses, an agent if the one robbed appointed him",
+       "claim": "clear-cut",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         30,
+         30
+        ],
+        "quote": "שליח פסיקא ליה"
+       }
+      },
+      {
+       "claim": "before witnesses: if the one robbed appointed him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5481,18 +5612,7 @@
        }
       },
       {
-       "claim": "not clear-cut",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         32,
-         32
-        ],
-        "quote": "לא פסיקא ליה"
-       }
-      },
-      {
-       "claim": "the mishnah excludes this Tanna",
+       "claim": "excludes that Tanna",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5514,7 +5634,7 @@
        }
       },
       {
-       "claim": "he exempts when the one robbed appointed the court's agent",
+       "claim": "exempts where the one robbed appointed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5525,7 +5645,7 @@
        }
       },
       {
-       "claim": "or when the robber did and the other took his from him",
+       "claim": "or where the other sent and took",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5545,7 +5665,7 @@
      "value": "The mishnah left out the agent before witnesses although, in this explanation, he can be an agent. The case is missing because it needs a distinction.",
      "claims": [
       {
-       "claim": "in this explanation he can be an agent",
+       "claim": "he can be an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5556,7 +5676,7 @@
        }
       },
       {
-       "claim": "the case is missing because it needs a distinction",
+       "claim": "missing because not clear-cut",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5576,18 +5696,18 @@
      "value": "The Gemara explains the choice of example. The mishnah gives the case that holds no matter who appointed the agent, and leaves out the case that depends on who did.",
      "claims": [
       {
-       "claim": "the mishnah gives the case that holds for either appointer",
+       "claim": "the case that holds either way",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          30
         ],
-        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח פסיקא ליה"
+        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח"
        }
       },
       {
-       "claim": "it leaves out the case that depends on who did",
+       "claim": "the case that depends",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5598,7 +5718,7 @@
        }
       },
       {
-       "claim": "because that is not clear-cut",
+       "claim": "left out as not clear-cut",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5618,7 +5738,7 @@
      "value": "If an agent appointed before witnesses is an agent, the mishnah could have said so directly. Instead it goes on to an agent of the court.",
      "claims": [
       {
-       "claim": "if one before witnesses is an agent, it could have said so",
+       "claim": "could have said so directly",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5629,7 +5749,7 @@
        }
       },
       {
-       "claim": "instead it goes on to the court's agent",
+       "claim": "goes on to an agent of the court",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5649,7 +5769,7 @@
      "value": "Does the mishnah's mention of an agent of the court show that an agent appointed before witnesses is not an agent?",
      "claims": [
       {
-       "claim": "the mention of the court's agent",
+       "claim": "mention of an agent of the court",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5660,7 +5780,7 @@
        }
       },
       {
-       "claim": "whether one before witnesses is an agent",
+       "claim": "is one before witnesses an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5680,7 +5800,7 @@
      "value": "Rabbi Shimon ben Elazar's \"exempt\" covers two cases. Rashi explains that in the second, the robber is exempt because the one who was robbed took the money from the agent; if it was lost by an accident while with the first agent, the robber is liable.",
      "claims": [
       {
-       "claim": "the first case",
+       "claim": "first case",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5691,7 +5811,7 @@
        }
       },
       {
-       "claim": "the second case",
+       "claim": "second case",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5702,7 +5822,18 @@
        }
       },
       {
-       "claim": "Rashi: exempt because the one robbed took it",
+       "claim": "exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "פטור"
+       }
+      },
+      {
+       "claim": "Rashi: because the one robbed took it",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -5713,14 +5844,14 @@
        }
       },
       {
-       "claim": "Rashi: lost while with the first agent, liable",
+       "claim": "Rashi: with the first agent, liable",
        "hebrew": {
         "src": "r",
         "lines": [
-         37,
+         38,
          38
         ],
-        "quote": "הא נאנסו מן השליח הראשון חייב"
+        "quote": "נאנסו מן השליח הראשון חייב"
        }
       }
      ],
@@ -5733,18 +5864,18 @@
      "value": "Agent of the court: clear-cut. Agent before witnesses: it depends on who appointed him.",
      "claims": [
       {
-       "claim": "the court's agent is clear-cut",
+       "claim": "agent of the court clear-cut",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         30,
          30
         ],
-        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח פסיקא ליה"
+        "quote": "שליח פסיקא ליה"
        }
       },
       {
-       "claim": "before witnesses it depends who appointed him, one side",
+       "claim": "before witnesses depends: the one robbed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5755,7 +5886,7 @@
        }
       },
       {
-       "claim": "the other side",
+       "claim": "the robber",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5775,7 +5906,7 @@
      "value": "The mishnah is explained for Rav Chisda: it speaks of his hired worker or his lekito, and it chose an agent of the court because that case is clear-cut. It excludes the view of Rabbi Shimon ben Elazar.",
      "claims": [
       {
-       "claim": "explained for Rav Chisda of a hired worker or lekito",
+       "claim": "hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5786,18 +5917,18 @@
        }
       },
       {
-       "claim": "the court's agent is clear-cut",
+       "claim": "agent of the court is clear-cut",
        "hebrew": {
         "src": "g",
         "lines": [
-         28,
+         30,
          30
         ],
-        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח פסיקא ליה"
+        "quote": "שליח פסיקא ליה"
        }
       },
       {
-       "claim": "it excludes this Tanna",
+       "claim": "excludes that Tanna",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5808,7 +5939,7 @@
        }
       },
       {
-       "claim": "who is Rabbi Shimon ben Elazar",
+       "claim": "he is Rabbi Shimon ben Elazar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5828,18 +5959,18 @@
      "value": "The mishnah speaks of an agent of the court because he is an agent whether the one who was robbed or the robber appointed him, while an agent before witnesses is an agent when the one who was robbed appointed him.",
      "claims": [
       {
-       "claim": "the court's agent is an agent whoever appointed him",
+       "claim": "agent of the court either way",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          30
         ],
-        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח פסיקא ליה"
+        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח"
        }
       },
       {
-       "claim": "before witnesses, when the one robbed appointed him",
+       "claim": "before witnesses when the one robbed appointed him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5859,7 +5990,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Conceptual: the takeaway explains why the mishnah chose its example and does not state a ruling to follow."
+     "note": "The closing point explains the choice of example in the mishnah and does not state a ruling."
     },
     {
      "path": "misconceptions[0].correction",
@@ -5867,7 +5998,7 @@
      "value": "In the Gemara's answer here, one whom the person who was robbed appointed before witnesses is an agent. The mishnah did not mention him because his case is not clear-cut: if the robber appointed him, he is not an agent.",
      "claims": [
       {
-       "claim": "one whom the person robbed appointed before witnesses is an agent",
+       "claim": "one the robbed person appointed is an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5878,7 +6009,7 @@
        }
       },
       {
-       "claim": "not mentioned because not clear-cut",
+       "claim": "not mentioned as not clear-cut",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5889,7 +6020,7 @@
        }
       },
       {
-       "claim": "if the robber appointed him he is not",
+       "claim": "if the robber appointed him, not",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5909,7 +6040,7 @@
      "value": "According to Rav Chisda, the mishnah mentions an agent of the court because an agent appointed before witnesses is never an agent.",
      "claims": [
       {
-       "claim": "the mishnah mentions the court's agent",
+       "claim": "the mishnah mentions an agent of the court",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5920,7 +6051,7 @@
        }
       },
       {
-       "claim": "the page says he is an agent when the one robbed appointed him, so never is wrong",
+       "claim": "what refutes \"never\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5940,7 +6071,7 @@
      "value": "He exempts if the one who was robbed appointed the agent. If the robber appointed him, he exempts when the other sent and took what is his from the agent's hand.",
      "claims": [
       {
-       "claim": "exempts if the one robbed appointed the agent",
+       "claim": "exempts if the one robbed appointed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5951,7 +6082,7 @@
        }
       },
       {
-       "claim": "if the robber did, when the other sent and took his",
+       "claim": "if the robber did, when the other sent and took",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5959,6 +6090,17 @@
          35
         ],
         "quote": "או עשאו גזלן ושלח הלה ונטל את שלו מידו"
+       }
+      },
+      {
+       "claim": "exempt",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "פטור"
        }
       }
      ],
@@ -5971,7 +6113,18 @@
      "value": "Rabbi Shimon ben Elazar agrees that once the robber hands the money to any agent of the court he is exempt.",
      "claims": [
       {
-       "claim": "he limits exemption after the robber's appointment to a case where the other took it",
+       "claim": "Rabbi Shimon ben Elazar",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         33,
+         33
+        ],
+        "quote": "דתניא רבי שמעון בן אלעזר אומר"
+       }
+      },
+      {
+       "claim": "what refutes \"any agent\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -5979,17 +6132,6 @@
          35
         ],
         "quote": "או עשאו גזלן ושלח הלה ונטל את שלו מידו"
-       }
-      },
-      {
-       "claim": "Rashi: otherwise liable",
-       "hebrew": {
-        "src": "r",
-        "lines": [
-         37,
-         38
-        ],
-        "quote": "הא נאנסו מן השליח הראשון חייב"
        }
       }
      ],
@@ -6002,18 +6144,18 @@
      "value": "An agent of the court is an agent whether the one who was robbed or the robber appointed him. One appointed before witnesses is an agent if the one who was robbed appointed him, but not if the robber did.",
      "claims": [
       {
-       "claim": "the court's agent is an agent whoever appointed him",
+       "claim": "agent of the court either way",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          30
         ],
-        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח פסיקא ליה"
+        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח"
        }
       },
       {
-       "claim": "before witnesses, if the one robbed appointed him",
+       "claim": "before witnesses: the one robbed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6024,7 +6166,7 @@
        }
       },
       {
-       "claim": "not if the robber did",
+       "claim": "not the robber",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6044,7 +6186,7 @@
      "value": "Why is an agent of the court a clear-cut case, and an agent before witnesses not?",
      "claims": [
       {
-       "claim": "the court's agent is clear-cut",
+       "claim": "clear-cut",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6055,7 +6197,7 @@
        }
       },
       {
-       "claim": "the agent before witnesses is not",
+       "claim": "not clear-cut",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6115,14 +6257,14 @@
      "value": "When the one who was robbed sent and took what is his from the agent's hand.",
      "claims": [
       {
-       "claim": "when the one robbed sent and took what is his",
+       "claim": "the other sent and took what is his",
        "hebrew": {
         "src": "g",
         "lines": [
          35,
          35
         ],
-        "quote": "ושלח הלה ונטל את שלו מידו"
+        "quote": "ושלח הלה ונטל את שלו"
        }
       }
      ],
@@ -6135,7 +6277,7 @@
      "value": "According to Rabbi Shimon ben Elazar, if the robber appointed the agent of the court, when is the robber exempt?",
      "claims": [
       {
-       "claim": "the baraita is Rabbi Shimon ben Elazar's",
+       "claim": "Rabbi Shimon ben Elazar",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6146,7 +6288,7 @@
        }
       },
       {
-       "claim": "the robber appointed the agent",
+       "claim": "robber appointed; when exempt",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6154,17 +6296,6 @@
          35
         ],
         "quote": "או עשאו גזלן ושלח הלה ונטל את שלו מידו"
-       }
-      },
-      {
-       "claim": "exempt",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
-         36
-        ],
-        "quote": "פטור"
        }
       }
      ],
@@ -6184,7 +6315,7 @@
          35,
          35
         ],
-        "quote": "ושלח הלה ונטל את שלו מידו"
+        "quote": "ושלח הלה ונטל את שלו"
        }
       }
      ],
@@ -6197,7 +6328,7 @@
      "value": "It presents the dispute of Rav Chisda and Rabbah about an agent appointed before witnesses.",
      "claims": [
       {
-       "claim": "the view that he is an agent is tested here for Rav Chisda",
+       "claim": "the shared subject: the agent appointed before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6206,21 +6337,10 @@
         ],
         "quote": "אבל שליח שעשאו בעדים מאי הכי נמי דהוי שליח"
        }
-      },
-      {
-       "claim": "the question is one appointed before witnesses",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         23,
-         23
-        ],
-        "quote": "אלא לאו דעשאו בעדים"
-       }
       }
      ],
      "importsNextDafConclusion": false,
-     "note": ""
+     "note": "The dispute itself stands on lines 9 to 10, in the topic linked to, and was read there; the quote here shows the subject the two topics share."
     },
     {
      "path": "visualizableElements[0].item",
@@ -6228,18 +6348,18 @@
      "value": "Two kinds of agent, the agent of the court and the agent before witnesses, each appointed by the one who was robbed or by the robber, with the result in the Gemara's answer",
      "claims": [
       {
-       "claim": "the court's agent with either appointer",
+       "claim": "agent of the court with either appointer",
        "hebrew": {
         "src": "g",
         "lines": [
          28,
          30
         ],
-        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח פסיקא ליה"
+        "quote": "שליח ב\"ד לא שנא עשאו נגזל ולא שנא עשאו גזלן הוי שליח"
        }
       },
       {
-       "claim": "before witnesses, the one robbed appoints",
+       "claim": "before witnesses by the one robbed",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6250,7 +6370,7 @@
        }
       },
       {
-       "claim": "before witnesses, the robber appoints",
+       "claim": "before witnesses by the robber",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6270,7 +6390,7 @@
      "value": "table",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Table: two kinds of agent crossed with two appointers gives four cells, each answered in lines 28 to 32."
+     "note": "Two agents by two appointers make four results, which fit a table."
     }
    ]
   },
@@ -6286,82 +6406,82 @@
     {
      "category": "stale_original_error",
      "found": false,
-     "note": "Compared the steps, summary and resolution with lines 36 to 40; no misreading of the Hebrew was found."
+     "note": "Read each field against lines 36 to 40 and Rashi 39 to 45; none is contradicted."
     },
     {
      "category": "stale_speaker_or_attribution",
      "found": false,
-     "note": "Speakers checked against the names printed in lines 36 to 40: Rabbi Yochanan and Rabbi Elazar, the Gemara, Rav Yehuda for Shmuel."
+     "note": "Both amoraim are named on line 36; Rav Yehuda and Shmuel on line 39."
     },
     {
      "category": "contradictory_speaker_attribution",
      "found": false,
-     "note": "The step speakers (Rabbi Yochanan and Rabbi Elazar, the Gemara, Rav Yehuda for Shmuel) agree with the names used in display.whats, resolution and quiz."
+     "note": "The two replies are given to the Gemara for the two amoraim in every field."
     },
     {
      "category": "old_conclusion_in_secondary_field",
      "found": false,
-     "note": "Takeaway, aha moment and memory anchor say the same as the steps on lines 36 to 40."
+     "note": "Learning fields keep both explanations of lines 37 and 39."
     },
     {
      "category": "false_closure",
      "found": false,
-     "note": "Resolution read against lines 36 to 40: it says that neither explanation is chosen and that the last statement is cut off."
+     "note": "Resolution says no choice is made between the two explanations."
     },
     {
      "category": "next_daf_content_leaked_backward",
      "found": false,
-     "note": "No field states what the next amud says; the last step only says that the statement of Shmuel is cut off and continues."
+     "note": "The statement of Shmuel is said to be cut off; its content on 104b is not told."
     },
     {
      "category": "claim_unsupported_by_physical_daf",
      "found": false,
-     "note": "Every claim was quoted from lines 36 to 40 or from Rashi shown under them. The gloss of lekito is on this amud too, but Rashi gives it under line 19; logged as S3 on argumentFlow[s04-step-04].text. (Added after the wording was replaced: the entry was audited again and no defect remains.)"
+     "note": "The offer made to the robber is credited to Rashi 42 to 44."
     },
     {
      "category": "stale_quiz_question_or_answer",
      "found": false,
-     "note": "Both quiz questions and answers were quoted from lines 36 to 40 and fit each other."
+     "note": "Quiz answers match lines 37 to 39."
     },
     {
      "category": "stale_final_ruling",
      "found": false,
-     "note": "finalRuling is empty, which fits lines 36 to 40 because a view and two explanations of the mishnah are given, and the last statement is only begun."
+     "note": "No field states a ruling."
     },
     {
      "category": "stale_summary",
      "found": false,
-     "note": "display.whats and the sentences of the page summary on lines 36 to 40 match the Hebrew order."
+     "note": "The last two summary sentences match lines 36 to 39."
     },
     {
      "category": "stale_learning_field",
      "found": false,
-     "note": "All eight learning texts were read against lines 36 to 40; none goes past them."
+     "note": "The blocker on who is addressed rests on Rashi 42 to 44."
     },
     {
      "category": "stale_misconception",
      "found": false,
-     "note": "The misconception, that the message equals an appointment before witnesses, is refuted by line 37."
+     "note": "The error is answered by line 37 with Rashi 41 and 42."
     },
     {
      "category": "stale_related_sugya_description",
      "found": false,
-     "note": "The two reasons match lines 9 to 10 and 23 to 24 of this amud."
+     "note": "Reasons for topics 2 and 3 match lines 9 to 10 and 23 to 24."
     },
     {
      "category": "stale_visualizable_element_prose",
      "found": false,
-     "note": "The scene follows Rashi's words about the go-between."
+     "note": "The person offering himself is from Rashi 43 and 44."
     },
     {
      "category": "source_refs_no_longer_supporting_claim",
      "found": false,
-     "note": "Each source note was compared with the words on its own Vilna line in lines 36 to 40; all stand there."
+     "note": "Links to lines 36 to 39 land on the words their notes name."
     },
     {
      "category": "reference_outside_declared_line_range",
      "found": false,
-     "note": "All source links of steps and quiz answers fall within lines 36 to 40."
+     "note": "All links lie in lines 36 to 40."
     }
    ],
    "entries": [
@@ -6391,7 +6511,7 @@
      "value": "Rabbi Yochanan and Rabbi Elazar both say",
      "claims": [
       {
-       "claim": "Rabbi Yochanan and Rabbi Elazar both say",
+       "claim": "both say",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6411,7 +6531,7 @@
      "value": "An agent before witnesses is an agent",
      "claims": [
       {
-       "claim": "an agent before witnesses is an agent",
+       "claim": "agent before witnesses is an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6451,7 +6571,7 @@
      "value": "Both of them say that an agent who was appointed before witnesses is an agent.",
      "claims": [
       {
-       "claim": "both of them say",
+       "claim": "both say",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6462,7 +6582,7 @@
        }
       },
       {
-       "claim": "an agent before witnesses is an agent",
+       "claim": "one before witnesses is an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6482,7 +6602,7 @@
      "value": "position",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Position: \"both of them say\" introduces the two amoraim's own view on the agent before witnesses."
+     "note": "Two named amoraim state their own view of the agent before witnesses."
     },
     {
      "path": "argumentFlow[s04-step-02].label",
@@ -6530,7 +6650,7 @@
      "value": "Gemara, for Rabbi Yochanan and Rabbi Elazar",
      "claims": [
       {
-       "claim": "the question follows on what the two said",
+       "claim": "on the view just stated by both",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6541,7 +6661,7 @@
        }
       },
       {
-       "claim": "and is put on their view",
+       "claim": "the unnamed \"and if you say\"",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6572,7 +6692,7 @@
        }
       },
       {
-       "claim": "Rashi: it teaches he may not give it to his agent",
+       "claim": "Rashi: it teaches not to his agent",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6583,7 +6703,7 @@
        }
       },
       {
-       "claim": "Rashi: if not before witnesses, how would we know",
+       "claim": "Rashi: without witnesses how would we know",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -6603,7 +6723,7 @@
      "value": "question",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Question: \"and if you say: our mishnah\" puts the possible contradiction that the next words answer."
+     "note": "\"And if you say\" raises the mishnah as something the view has to account for."
     },
     {
      "path": "argumentFlow[s04-step-03].label",
@@ -6631,7 +6751,7 @@
      "value": "He makes an agent available to him",
      "claims": [
       {
-       "claim": "he makes an agent available to him",
+       "claim": "makes an agent available to him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6671,7 +6791,7 @@
      "value": "He cannot find a person to send it with",
      "claims": [
       {
-       "claim": "he cannot find a person to send it with",
+       "claim": "cannot find a person to send it with",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6691,7 +6811,7 @@
      "value": "Gemara, for Rabbi Yochanan and Rabbi Elazar",
      "claims": [
       {
-       "claim": "the answer to the question on their view",
+       "claim": "the reply to \"and if you say\", for the view just stated",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6702,7 +6822,7 @@
        }
       },
       {
-       "claim": "gives this case",
+       "claim": "the reply",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6722,7 +6842,7 @@
      "value": "It speaks of one who makes an agent available to him. He said to a person: \"I have money with so-and-so and he is not sending it. Show yourself to him; perhaps he is someone who cannot find a person to send it with\".",
      "claims": [
       {
-       "claim": "he makes an agent available to him",
+       "claim": "one who makes an agent available",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6733,14 +6853,14 @@
        }
       },
       {
-       "claim": "I have money with so-and-so and he is not sending it",
+       "claim": "I have money with so-and-so",
        "hebrew": {
         "src": "g",
         "lines": [
-         38,
+         37,
          38
         ],
-        "quote": "אית לי זוזי גבי פלניא ולא קא משדר להו"
+        "quote": "דאמר ליה אית לי זוזי גבי פלניא ולא קא משדר להו"
        }
       },
       {
@@ -6755,7 +6875,7 @@
        }
       },
       {
-       "claim": "perhaps he cannot find a person to send with",
+       "claim": "perhaps he cannot find a person",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6775,7 +6895,7 @@
      "value": "answer",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Answer: \"it speaks of one who makes an agent available\" replies to the question about our mishnah."
+     "note": "The words give the mishnah a case that is no difficulty for the view."
     },
     {
      "path": "argumentFlow[s04-step-04].label",
@@ -6823,25 +6943,14 @@
      "value": "Gemara, for Rabbi Yochanan and Rabbi Elazar",
      "claims": [
       {
-       "claim": "a second answer on the same question",
+       "claim": "second reply to the same question",
        "hebrew": {
         "src": "g",
         "lines": [
          39,
          39
         ],
-        "quote": "א\"נ כדרב חסדא"
-       }
-      },
-      {
-       "claim": "on the view of the two",
-       "hebrew": {
-        "src": "g",
-        "lines": [
-         36,
-         36
-        ],
-        "quote": "רבי יוחנן ורבי אלעזר דאמרי תרוייהו"
+        "quote": "א\"נ כדרב חסדא בשכירו ולקיטו"
        }
       }
      ],
@@ -6854,7 +6963,7 @@
      "value": "Or else, it is as Rav Chisda said: it speaks of his hired worker or his lekito.",
      "claims": [
       {
-       "claim": "or else, it is as Rav Chisda said",
+       "claim": "or else as Rav Chisda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6865,7 +6974,7 @@
        }
       },
       {
-       "claim": "his hired worker or his lekito",
+       "claim": "hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6885,7 +6994,7 @@
      "value": "alternative",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Alternative: \"or else\" offers a second explanation of the mishnah beside the first."
+     "note": "\"Or else\" offers a second way of explaining the same mishnah."
     },
     {
      "path": "argumentFlow[s04-step-05].label",
@@ -6953,7 +7062,7 @@
      "value": "Rav Yehuda said that Shmuel said: the statement is cut off here and continues on the next amud.",
      "claims": [
       {
-       "claim": "only the opening is on this amud",
+       "claim": "Rav Yehuda said that Shmuel said, with nothing after it but the catchword",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -6973,7 +7082,7 @@
      "value": "transition",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Transition: the last words leave the mishnah and only open a statement by Rav Yehuda in Shmuel's name."
+     "note": "Only the opening formula of a new statement is on the amud, so the step just leads out of the topic."
     },
     {
      "path": "difficulty",
@@ -6981,7 +7090,7 @@
      "value": "intermediate",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Intermediate: one short view and two explanations, but the first depends on reading a spoken message closely."
+     "note": "One view, one question and two short replies, though the case of the go-between needs Rashi to follow."
     },
     {
      "path": "display.hint",
@@ -7000,7 +7109,7 @@
        }
       },
       {
-       "claim": "perhaps he has no one to send it with",
+       "claim": "perhaps he has no one to send with",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7011,14 +7120,14 @@
        }
       },
       {
-       "claim": "whether this makes an agent",
+       "claim": "is that an agent",
        "hebrew": {
         "src": "g",
         "lines": [
          37,
          37
         ],
-        "quote": "בממציא לו שליח"
+        "quote": "שליח שעשאו בעדים הוי שליח"
        }
       }
      ],
@@ -7042,7 +7151,7 @@
        }
       },
       {
-       "claim": "on the agent before witnesses",
+       "claim": "agent before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7073,7 +7182,7 @@
        }
       },
       {
-       "claim": "an agent before witnesses is an agent",
+       "claim": "an agent",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7084,7 +7193,7 @@
        }
       },
       {
-       "claim": "our mishnah is raised",
+       "claim": "our mishnah raised",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7095,25 +7204,36 @@
        }
       },
       {
-       "claim": "first way: he makes an agent available",
+       "claim": "makes an agent available",
        "hebrew": {
         "src": "g",
         "lines": [
          37,
          37
         ],
-        "quote": "בממציא לו שליח דאמר ליה"
+        "quote": "בממציא לו שליח"
        }
       },
       {
-       "claim": "I have money with so-and-so and he is not sending it",
+       "claim": "to the robber, by Rashi",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         43
+        ],
+        "quote": "ביקש מחבירו שימציא לו לגזלן את עצמו"
+       }
+      },
+      {
+       "claim": "I have money with so-and-so",
        "hebrew": {
         "src": "g",
         "lines": [
-         38,
+         37,
          38
         ],
-        "quote": "אית לי זוזי גבי פלניא ולא קא משדר להו"
+        "quote": "דאמר ליה אית לי זוזי גבי פלניא ולא קא משדר להו"
        }
       },
       {
@@ -7128,7 +7248,7 @@
        }
       },
       {
-       "claim": "perhaps he cannot find a person to send with",
+       "claim": "perhaps he cannot find a person",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7139,7 +7259,7 @@
        }
       },
       {
-       "claim": "second way: as Rav Chisda, a hired worker or lekito",
+       "claim": "second: as Rav Chisda",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7150,7 +7270,7 @@
        }
       },
       {
-       "claim": "Rav Yehuda begins a statement of Shmuel",
+       "claim": "Rav Yehuda begins in the name of Shmuel",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7170,18 +7290,18 @@
      "value": "In the first explanation the money's owner does speak to the go-between, but what he says is \"show yourself to him\", in case the other has no one to send the money with.",
      "claims": [
       {
-       "claim": "the money's owner speaks to the go-between",
+       "claim": "the owner speaks to the go-between",
        "hebrew": {
         "src": "g",
         "lines": [
          37,
-         37
+         38
         ],
-        "quote": "בממציא לו שליח דאמר ליה"
+        "quote": "דאמר ליה אית לי זוזי גבי פלניא ולא קא משדר להו"
        }
       },
       {
-       "claim": "he says show yourself to him",
+       "claim": "show yourself to him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7192,7 +7312,7 @@
        }
       },
       {
-       "claim": "in case the other has no one to send with",
+       "claim": "in case he has no one to send with",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7223,14 +7343,25 @@
        }
       },
       {
-       "claim": "or a hired worker or lekito",
+       "claim": "hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
          39,
          39
         ],
-        "quote": "א\"נ כדרב חסדא בשכירו ולקיטו"
+        "quote": "בשכירו ולקיטו"
+       }
+      },
+      {
+       "claim": "not one before witnesses",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         42
+        ],
+        "quote": "[לא] תוקמא בשעשאו בעדים אלא בממציא לו שליח"
        }
       }
      ],
@@ -7254,7 +7385,7 @@
        }
       },
       {
-       "claim": "Rashi: our mishnah teaches not to give it to his agent",
+       "claim": "Rashi: may not give it to his agent",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -7274,18 +7405,29 @@
      "value": "How do Rabbi Yochanan and Rabbi Elazar fit their view with the mishnah that says not to give the money to an agent?",
      "claims": [
       {
-       "claim": "their view",
+       "claim": "the two amoraim",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         36,
+         36
+        ],
+        "quote": "רבי יוחנן ורבי אלעזר דאמרי תרוייהו"
+       }
+      },
+      {
+       "claim": "our mishnah",
        "hebrew": {
         "src": "g",
         "lines": [
          37,
          37
         ],
-        "quote": "שליח שעשאו בעדים הוי שליח"
+        "quote": "וא\"ת משנתנו"
        }
       },
       {
-       "claim": "the mishnah says not to give it to an agent",
+       "claim": "Rashi: not to give it to his agent",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -7305,18 +7447,18 @@
      "value": "In the first explanation the words \"I have money with so-and-so\" are not said to the robber. Rashi explains that he asked his fellow to make himself available to the robber and tell him: if you want to send anything to so-and-so, send it with me.",
      "claims": [
       {
-       "claim": "the words quoted",
+       "claim": "the words are said about so-and-so, who holds the money",
        "hebrew": {
         "src": "g",
         "lines": [
          38,
          38
         ],
-        "quote": "אית לי זוזי גבי פלניא ולא קא משדר להו"
+        "quote": "אית לי זוזי גבי פלניא"
        }
       },
       {
-       "claim": "Rashi: he asked his fellow to make himself available to the robber",
+       "claim": "Rashi: asked his fellow to make himself available",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -7327,14 +7469,14 @@
        }
       },
       {
-       "claim": "Rashi: send it with me",
+       "claim": "Rashi: if you want to send, send with me",
        "hebrew": {
         "src": "r",
         "lines": [
          43,
          44
         ],
-        "quote": "אם תרצה לשלח כלום לפלוני שלח בידי"
+        "quote": "לומר לו אם תרצה לשלח כלום לפלוני שלח בידי"
        }
       }
      ],
@@ -7358,7 +7500,7 @@
        }
       },
       {
-       "claim": "perhaps he cannot find a person to send with",
+       "claim": "perhaps he cannot find a person",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7378,7 +7520,7 @@
      "value": "Two explanations of the mishnah are given for Rabbi Yochanan and Rabbi Elazar, and the Gemara does not choose between them here. The statement of Rav Yehuda in the name of Shmuel is cut off at the foot of the amud.",
      "claims": [
       {
-       "claim": "the first explanation",
+       "claim": "first explanation",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7389,7 +7531,7 @@
        }
       },
       {
-       "claim": "the second, joined by or else",
+       "claim": "second explanation, with no choice made",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7400,7 +7542,7 @@
        }
       },
       {
-       "claim": "the statement of Rav Yehuda is only begun",
+       "claim": "statement cut off",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7420,7 +7562,7 @@
      "value": "The mishnah is explained as speaking of one who was told \"show yourself to him\", or of a hired worker or lekito, so it does not contradict the view that one appointed before witnesses is an agent.",
      "claims": [
       {
-       "claim": "one told show yourself to him",
+       "claim": "one told to show himself",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7431,18 +7573,18 @@
        }
       },
       {
-       "claim": "or a hired worker or lekito",
+       "claim": "hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
          39,
          39
         ],
-        "quote": "א\"נ כדרב חסדא בשכירו ולקיטו"
+        "quote": "בשכירו ולקיטו"
        }
       },
       {
-       "claim": "the view that one before witnesses is an agent",
+       "claim": "no contradiction to the view",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7462,7 +7604,7 @@
      "value": "conceptual",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Conceptual: the takeaway shows how the mishnah and the view about witnesses fit together, without a ruling."
+     "note": "The point is which people the mishnah means, so that the view can stand, and it is not a ruling."
     },
     {
      "path": "misconceptions[0].correction",
@@ -7481,7 +7623,7 @@
        }
       },
       {
-       "claim": "Rashi: the mishnah says not to give it to his agent",
+       "claim": "Rashi: not to his agent",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -7492,7 +7634,18 @@
        }
       },
       {
-       "claim": "explained of one told to show himself",
+       "claim": "explained as one told to show himself",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         37
+        ],
+        "quote": "בממציא לו שליח"
+       }
+      },
+      {
+       "claim": "his words",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7512,7 +7665,7 @@
      "value": "Telling a person \"show yourself to him\" is the same as appointing him before witnesses.",
      "claims": [
       {
-       "claim": "the words show yourself to him",
+       "claim": "show yourself to him",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7523,14 +7676,14 @@
        }
       },
       {
-       "claim": "the page sets this apart from appointment before witnesses",
+       "claim": "Rashi: not the case of appointment before witnesses",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         37,
-         37
+         41,
+         42
         ],
-        "quote": "בממציא לו שליח"
+        "quote": "[לא] תוקמא בשעשאו בעדים אלא בממציא לו שליח"
        }
       }
      ],
@@ -7543,14 +7696,14 @@
      "value": "\"I have money with so-and-so and he is not sending it. Show yourself to him; perhaps he is someone who cannot find a person to send it with\".",
      "claims": [
       {
-       "claim": "I have money with so-and-so and he is not sending it",
+       "claim": "I have money with so-and-so",
        "hebrew": {
         "src": "g",
         "lines": [
-         38,
+         37,
          38
         ],
-        "quote": "אית לי זוזי גבי פלניא ולא קא משדר להו"
+        "quote": "דאמר ליה אית לי זוזי גבי פלניא ולא קא משדר להו"
        }
       },
       {
@@ -7565,7 +7718,7 @@
        }
       },
       {
-       "claim": "perhaps he cannot find a person to send with",
+       "claim": "perhaps he cannot find a person",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7585,14 +7738,25 @@
      "value": "In the first explanation of the mishnah, what did the man say to the person who went to the robber?",
      "claims": [
       {
-       "claim": "the first explanation: he said to a person",
+       "claim": "first explanation",
        "hebrew": {
         "src": "g",
         "lines": [
          37,
          37
         ],
-        "quote": "בממציא לו שליח דאמר ליה"
+        "quote": "בממציא לו שליח"
+       }
+      },
+      {
+       "claim": "what he said to that person",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         37,
+         38
+        ],
+        "quote": "דאמר ליה אית לי זוזי גבי פלניא ולא קא משדר להו"
        }
       },
       {
@@ -7636,7 +7800,7 @@
      "value": "He cannot find a person to send it with",
      "claims": [
       {
-       "claim": "he cannot find a person to send it with",
+       "claim": "cannot find a person to send it with",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7656,7 +7820,7 @@
      "value": "As Rav Chisda said: it speaks of his hired worker or his lekito, and not of an agent appointed before witnesses.",
      "claims": [
       {
-       "claim": "as Rav Chisda, a hired worker or lekito",
+       "claim": "as Rav Chisda said, hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7667,14 +7831,14 @@
        }
       },
       {
-       "claim": "the view it protects: one before witnesses is an agent",
+       "claim": "Rashi: not a case of witnesses",
        "hebrew": {
-        "src": "g",
+        "src": "r",
         "lines": [
-         37,
-         37
+         41,
+         42
         ],
-        "quote": "שליח שעשאו בעדים הוי שליח"
+        "quote": "[לא] תוקמא בשעשאו בעדים אלא בממציא לו שליח"
        }
       }
      ],
@@ -7687,7 +7851,7 @@
      "value": "What is the second way of explaining the mishnah for Rabbi Yochanan and Rabbi Elazar?",
      "claims": [
       {
-       "claim": "the second explanation",
+       "claim": "the second way",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7698,7 +7862,7 @@
        }
       },
       {
-       "claim": "for Rabbi Yochanan and Rabbi Elazar",
+       "claim": "for the two amoraim",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7738,7 +7902,7 @@
      "value": "Rav Chisda says there that one appointed before witnesses is an agent, and Rabbah says that he is not.",
      "claims": [
       {
-       "claim": "the same view as Rav Chisda's: one before witnesses is an agent",
+       "claim": "the shared subject: the agent appointed before witnesses",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7750,7 +7914,7 @@
       }
      ],
      "importsNextDafConclusion": false,
-     "note": ""
+     "note": "The words of Rav Chisda and Rabbah stand on lines 9 to 10, in the topic linked to, and were read there; the quote here shows the subject the two topics share."
     },
     {
      "path": "relatedSugyot[1].reason",
@@ -7758,7 +7922,7 @@
      "value": "Rav Chisda explains the mishnah there as speaking of a hired worker or a lekito.",
      "claims": [
       {
-       "claim": "Rav Chisda's explanation of a hired worker or lekito is referred to",
+       "claim": "Rav Chisda explains it as hired worker or lekito",
        "hebrew": {
         "src": "g",
         "lines": [
@@ -7770,7 +7934,7 @@
       }
      ],
      "importsNextDafConclusion": false,
-     "note": ""
+     "note": "The explanation itself stands on lines 23 to 24, in the topic linked to, and this line refers back to it."
     },
     {
      "path": "visualizableElements[0].item",
@@ -7778,7 +7942,7 @@
      "value": "A person offering himself to the robber: if you want to send anything to so-and-so, send it with me, as Rashi describes",
      "claims": [
       {
-       "claim": "Rashi: he makes himself available to the robber",
+       "claim": "Rashi: offers himself to the robber",
        "hebrew": {
         "src": "r",
         "lines": [
@@ -7789,14 +7953,14 @@
        }
       },
       {
-       "claim": "if you want to send anything, send it with me",
+       "claim": "Rashi: if you want to send, send with me",
        "hebrew": {
         "src": "r",
         "lines": [
          43,
          44
         ],
-        "quote": "אם תרצה לשלח כלום לפלוני שלח בידי"
+        "quote": "לומר לו אם תרצה לשלח כלום לפלוני שלח בידי"
        }
       }
      ],
@@ -7809,7 +7973,7 @@
      "value": "scene",
      "claims": [],
      "importsNextDafConclusion": false,
-     "note": "Scene: the item pictures one person speaking to the robber, the words Rashi puts in the go-between's mouth."
+     "note": "A person standing before the robber and making an offer is an event that can be drawn."
     }
    ]
   }

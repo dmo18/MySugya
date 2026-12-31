@@ -1,0 +1,281 @@
+{
+ "reviewId": "mc1-90a-c3",
+ "daf": "90a",
+ "pageReading": "Lines 1-2: end of Rava's statement from 89b: consecration, chametz and freeing remove a lien. 2-4: is Rava a dispute of tannaim? No, all accept him; the Sages strengthened the husband's lien. 4-6: or none of these tannaim holds the ordinance of Usha and they dispute whether ownership of produce is like ownership of the body. 7-9: that is the dispute in a baraita on one who sells a slave who will serve thirty days. 9-11 Rabbi Meir: the first is in the law of a day or two, as he is under him. 11-13 Rabbi Yehuda: the second, as he is his money. 13-17 Rabbi Yosei: both, from doubt, and doubt in capital matters is lenient. 17-20 Rabbi Eliezer: neither. 20-21 Rava: from 'his money', unique to him. 21-24: Ameimar on a man and woman who sold melog property follows Rabbi Eliezer. 24-30: the baraita on a half slave and a slave of two partners is, in the name of Rava via Rav Mordekhai to Rav Ashi, Rabbi Eliezer: 'his slave', unique to him. 30-36 Mishnah: a blow, a sela; Rabbi Yehuda in the name of Rabbi Yosei HaGelili, a maneh; a slap 200; back of the hand 400; ear, hair, spit, cloak, woman's head 400. 37: catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of an argument",
+   "quote": "The Gemara accepts the suggestion that Rava's statement is disputed by the tannaim.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "לא דכולי עלמא אית להו דרבא"
+   },
+   "problem": "The Gemara rejects the suggestion: \"No, everyone accepts Rava\". The field also contradicts whats and step 3.",
+   "fix": "The Gemara rejects the suggestion that Rava's statement is disputed by the tannaim. It gives two explanations and does not choose between them."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rava says that consecration, chametz and the freeing of a slave remove a lien, and the Gemara says that the Sages strengthened the lien of a husband.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "אלמוה רבנן לשיעבודא דבעל"
+   },
+   "problem": "This belongs to the first topic (lines 1 to 4), not to lines 7 to 21. Here it reads as if it were part of the explanation of Rabbi Yosei and Rabbi Eliezer.",
+   "fix": "Delete this sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "רבי יוסי אומר שניהם ישנן בדין יום או יומים"
+   },
+   "problem": "No line rules for Rabbi Yehuda. The baraita lists four opinions, and the topic's own resolution says the Gemara does not decide between them.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreTension",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].argumentFlow[2].text",
+    "sugyot[2].misconceptions[1].misconception",
+    "sugyot[2].visualizableElements[0].item",
+    "sugyot[2].visualizableElements[1].item",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three partners",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "וכן עבד של שני שותפין"
+   },
+   "problem": "The baraita speaks of a slave of two partners, as the summary, a source note and the topic tag say. \"Three partners who each take half\" is also impossible.",
+   "fix": "two partners"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited (Rashi given as Gemara)",
+   "quote": "The Gemara states: even if both of them sold it together.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40,
+     41
+    ],
+    "quote": "אפי' מכרו שניהם כאחד"
+   },
+   "problem": "The words \"even if both sold together\" are Rashi's, not the Gemara's. The Gemara only says that a man and a woman who sold did nothing.",
+   "fix": "Rashi explains: even if both of them sold it together."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "in the name of Rabbi Yehuda HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי יהודה אומר משום ר' יוסי הגלילי"
+   },
+   "problem": "The names are reversed. Rabbi Yehuda speaks in the name of Rabbi Yosei HaGelili.",
+   "fix": "Rabbi Yehuda, in the name of Rabbi Yosei HaGelili"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yosei's maneh is the payment for a slap.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי יהודה אומר משום ר' יוסי הגלילי"
+   },
+   "problem": "Same reversal of names: the one who says a maneh is Rabbi Yehuda, in the name of Rabbi Yosei HaGelili.",
+   "fix": "Rabbi Yehuda's maneh is the payment for a slap."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "a maneh according to Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31,
+     32
+    ],
+    "quote": "רבי יהודה אומר משום ר' יוסי הגלילי"
+   },
+   "problem": "Same reversal of names in the quiz answer.",
+   "fix": "a maneh according to Rabbi Yehuda, in the name of Rabbi Yosei HaGelili."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda, in the name of Rabbi Yosei HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "סטרו נותן לו מאתים זוז"
+   },
+   "problem": "The slap clause is the Mishnah's own list. Rabbi Yehuda's statement is only the maneh for the first act. The topic's misconception and takeaway also give the two hundred to the Mishnah.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "of produce in general they disagree. \"One who sells his slave\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17
+    ],
+    "quote": "נכרי שהלוה לישראל"
+   },
+   "problem": "The English belongs to Rashi line 27. This line cites Pesachim 30b about a non-Jew who lent a Jew money.",
+   "fix": "in Pesachim (30b): if a non-Jew lent a Jew money"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7",
+   "quote": "in Pesachim (30b): if a non-Jew lent a Jew money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "פירות דעלמא פליגי: המוכר עבדו"
+   },
+   "problem": "The English belongs to Rashi line 17. This line ends the comment on ownership of produce and opens the one on the sale of a slave.",
+   "fix": "of produce in general they disagree. \"One who sells his slave\" -"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[18].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "benefit from it is forbidden after Pesach",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18
+    ],
+    "quote": "מותר בהנאה לאחר הפסח"
+   },
+   "problem": "Rashi says it is permitted for benefit after Pesach. That is why Rava must explain it as chametz handed over as a pledge.",
+   "fix": "on his chametz, benefit from it is permitted after Pesach,"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[33].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he is put to death, as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33
+    ],
+    "quote": "יומים חי אינו נהרג דכתיב"
+   },
+   "problem": "The Hebrew says he is NOT put to death. The negative was lost, which reverses the law of a day or two days.",
+   "fix": "two days, he is not put to death, as it is written (Exodus"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 499,
+  "rashiLinesChecked": 53,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "What the background item in the first topic says about Rashi on 89b: the packet has only the Gemara lines of 89b.",
+  "Rashi's page references to other tractates were not looked up in the source; no other text was available."
+ ]
+}

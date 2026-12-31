@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-104a-c3",
+ "daf": "104a",
+ "pageReading": "Line 1 ends the baraita begun on 103b. Lines 1-8: Rava says our mishnah is different: the robber knows whom he robbed and admitted, so it is as if the owner left the money with him; if he swore he needs atonement and it must reach the owner, if not it is a deposit until the owner comes. Lines 8-14: agent appointed before witnesses, Rav Chisda says agent, Rabbah says not, with a reason for each. Lines 14-21: the mishnah of the borrowed cow, where the borrower is exempt, is a difficulty for Rav Chisda; answer, hired worker or lekito. Lines 21-24: our mishnah is raised against him, same answer. Lines 24-32: why then mention an agent of the court; because that case is clear-cut whoever appointed him. Lines 32-36: this excludes Rabbi Shimon ben Elazar, who exempts in two cases. Lines 36-39: Rabbi Yochanan and Rabbi Elazar say he is an agent; the mishnah is one who makes an agent available, or as Rav Chisda said. Line 39: Rav Yehuda in the name of Shmuel begins, cut off. Line 40 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "even though he did swear",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "אע\"ג דלא אשתבע"
+   },
+   "problem": "The Hebrew says he did NOT swear; the negative is dropped, which reverses the objection.",
+   "fix": "[he obliges him] even though he did not swear\", is not a refutation,"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "the robber is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "נפטר גזלן כשעשאו"
+   },
+   "problem": "The Hebrew says that once he gave it to the court's agent the robber is exempt, not liable.",
+   "fix": "our mishnah, that once he gave it to him the robber is exempt, he says about a case where"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[41].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "you want to send anything to so-and-so, send it with me:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     41
+    ],
+    "quote": "תוקמא בשעשאו בעדים אלא"
+   },
+   "problem": "The English of lines 41 and 44 is exchanged. Line 41 says not to explain it as a case where he appointed him before witnesses.",
+   "fix": "Do not explain it as a case where he appointed him before witnesses, but rather"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "Do not explain it as a case where he appointed him before witnesses, but rather",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "תרצה לשלח כלום לפלוני"
+   },
+   "problem": "The other half of the exchange: line 44 is the go-between's offer to carry something to so-and-so.",
+   "fix": "you want to send anything to so-and-so, send it with me:"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "It was sent with an agent and died, and the borrower is obligated.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17
+    ],
+    "quote": "שואל ומתה פטור"
+   },
+   "problem": "The mishnah says the borrower is exempt, and that exemption is the whole difficulty for Rav Chisda. It also contradicts step 5 and coreMove.",
+   "fix": "It was sent with an agent and died, and the borrower is exempt."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "baraita, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "תנן השואל"
+   },
+   "problem": "The passage is introduced with תנן and is a mishnah, as the summary, whats, coreMove and the shown English all say.",
+   "fix": "Mishnah, quoted by the Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rav Chisda and Rabbah differ over what an appointment before witnesses says: for one it makes the man an agent, and for the other it says that he is trustworthy.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "איניש מהימנא הוא"
+   },
+   "problem": "This is the takeaway of the previous topic. Rabbah and the trustworthy person stand on lines 9 to 14 and nowhere on lines 21 to 36, so the sentence does not belong to this topic's insight.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "covers three cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "שעשאו נגזל ולא עשאו גזלן או"
+   },
+   "problem": "The baraita has two cases: the one robbed appointed the agent, or the robber appointed him and the other sent and took his. The topic's other fields give two.",
+   "fix": "covers two cases"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Chisda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32
+    ],
+    "quote": "ולאפוקי מהאי תנא"
+   },
+   "problem": "The remark is the anonymous Gemara's, continuing its own answer (אמרי). Rav Chisda is not named as saying it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.title",
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learnerQuestion",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[1].speaker",
+    "sugyot[3].argumentFlow[2].speaker",
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Chisda and Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "רבי יוחנן ורבי אלעזר דאמרי תרוייהו"
+   },
+   "problem": "The pair who say this are Rabbi Yochanan and Rabbi Elazar, as the summary and the step's own source note say. The names Rav Chisda and Rabbi Yochanan are exchanged throughout the topic.",
+   "fix": "Rabbi Yochanan and Rabbi Elazar"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].argumentFlow[3].text",
+    "sugyot[3].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yochanan",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39
+    ],
+    "quote": "כדרב חסדא בשכירו ולקיטו"
+   },
+   "problem": "The second explanation is credited on the page to Rav Chisda. This is the other half of the exchanged names.",
+   "fix": "Rav Chisda"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rabbi Elazar's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "שליח שעשאו בעדים הוי שליח"
+   },
+   "problem": "The page states only that Rabbi Yochanan and Rabbi Elazar hold this view. No line rules that the halacha follows it.",
+   "fix": "Leave the field empty."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 485,
+  "rashiLinesChecked": 45,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "The Tosefta reference (10:11) and the Bava Metzia 98b reference in the shown English were not looked up in a source; the packet cannot show them."
+ ]
+}

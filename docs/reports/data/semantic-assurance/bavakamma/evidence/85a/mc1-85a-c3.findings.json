@@ -1,0 +1,329 @@
+{
+ "reviewId": "mc1-85a-c3",
+ "daf": "85a",
+ "pageReading": "Lines 1-4: the amud continues 84b. Rabbi and ben Azzai disagree about a generalization and detail that are distant from each other; Rabbi does not expound them so, ben Azzai does. For Rabbi 'bruise' is for extra money (Rashi: he pays both).\nLines 4-20: how to assess pain where there is damage. Shmuel's father: what one would take to cut off his hand; rejected, all five payments and fools. A severed hand; rejected, humiliation. A condemned hand, drug to sword; rejected, he would not take. Settled: what he would give to go from sword to drug. Rav Huna son of Rav Yehoshua explains 'to take'.\nLines 20-41: baraita on growths. First opinion: because of the wound, liable for healing and loss of work; otherwise neither. Rabbi Yehuda: healing only. Sages: the two go together, Rashi: exempt from both. Rabbah reports the study hall's bandage explanation, rejects it, and says all allow a bandage but not an excessive one; the dispute is repetition, comparison and 'only'. Later Sages use the repetition for the doctor's permission.\nLines 41-50: second baraita derives this from the verse; Rabbi Yosei bar Yehuda exempts even because of the wound, in two versions. 'Not because of the wound' is one who ate honey against the doctor. Abaye on garguteni; remedy.\nLines 51-54: three offers by the injurer, two by the injured, each with an answer.\nLines 54-56: all are paid in a place of damage; the Gemara asks the source; Rav Zevid in Rava's name: a wound for a wound. An objection begins and is cut off; line 56 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Yehoshua's father",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר אבוה דשמואל"
+   },
+   "problem": "The first assessment is proposed by Shmuel's father. Rav Yehoshua is only the father of the Rav Huna who speaks on line 19.",
+   "fix": "Shmuel's father"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learningBlocker",
+    "sugyot[1].argumentFlow[10].speaker",
+    "sugyot[1].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna son of Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19
+    ],
+    "quote": "הונא בריה דרב יהושע"
+   },
+   "problem": "The speaker is Rav Huna son of Rav Yehoshua, not son of Shmuel.",
+   "fix": "Rav Huna son of Rav Yehoshua"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "the three payments go together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "שבתו ורפואתו כל שחייב בשבת חייב בריפוי"
+   },
+   "problem": "The Sages link two payments, loss of work and healing. There is no third.",
+   "fix": "the two payments go together"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three go together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "שבתו ורפואתו כל שחייב בשבת חייב בריפוי"
+   },
+   "problem": "The label counts three; the Sages link only loss of work and healing.",
+   "fix": "The two go together"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].visualizableElements[1].item"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three payments, loss of work and healing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "שבתו ורפואתו כל שחייב בשבת חייב בריפוי"
+   },
+   "problem": "Only two payments are discussed and named here.",
+   "fix": "The two payments, loss of work and healing"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views according to this",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "רבנן סברי מכה ניתנה לאגד ורבי יהודה סבר מכה לא ניתנה לאגד"
+   },
+   "problem": "The study hall's explanation covers two views, the Sages (first opinion) and Rabbi Yehuda. The step itself lists only two.",
+   "fix": "The two views according to this"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Rabbi Yosei bar Yehuda says that he is obligated even when they are because of the wound",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44
+    ],
+    "quote": "אף מחמת המכה פטור שנאמר רק"
+   },
+   "problem": "Rabbi Yosei bar Yehuda says he is exempt, not obligated. The next sentence also speaks of exemption.",
+   "fix": "Rabbi Yosei bar Yehuda says that he is exempt even when they are because of the wound"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, P3",
+   "quote": "The halacha is in accordance with Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     46
+    ],
+    "quote": "איכא דאמרי אף מחמת המכה פטור לגמרי כרבנן בתראי ואיכא דאמרי אף מחמת המכה פטור משבת וחייב בריפוי כמאן כאבוה"
+   },
+   "problem": "No line rules like Rabbi Yehuda. The page only says that one version of Rabbi Yosei bar Yehuda matches his father, and the topic's own resolution says the Gemara does not choose.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim that rests on lines outside the topic's range",
+   "quote": "The word for healing is repeated in the verse, and the opinions use this differently",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     41
+    ],
+    "quote": "ריפוי דתנא ביה קרא למה לי מיבעי ליה"
+   },
+   "problem": "This sentence belongs to the growths topic (lines 32 to 41). Nothing on lines 51 to 54 deals with the repeated word, growths or a doctor's permission.",
+   "fix": "Delete the sentence from this topic."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "the Mishnah that Rav Zevid brings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "אמר קרא פצע תחת פצע"
+   },
+   "problem": "Rav Zevid brings a verse, not a Mishnah.",
+   "fix": "the verse that Rav Zevid brings"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "A Sage, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     55
+    ],
+    "quote": "מנהני מילי אמר רב זביד"
+   },
+   "problem": "The question about the source is the Gemara's, asked about the teaching. It is not part of the teaching.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "by having it cut off; and here the deed has already been done.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "סבר אין דנין"
+   },
+   "problem": "The English is that of Rashi line 27. This line opens Rashi's comment on Rabbi's view of a distant generalization and detail.",
+   "fix": "\"Rabbi holds that we do not expound it\" - here too, \"a burn\" was stated first, a generalization, for \"a burn\""
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "\"Rabbi holds that we do not expound it\" - here too, \"a burn\" was stated first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "לקוצצה וכאן כבר נעשה מעשה"
+   },
+   "problem": "The English is that of Rashi line 1. This line ends the comment on the drug and the sword.",
+   "fix": "by having it cut off; and here the deed has already been done."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "for a burn alone, and we do say",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "ולא נאמר סופו מוכיח"
+   },
+   "problem": "Rashi says we do NOT say that the end of the verse limits its beginning. The English says the opposite.",
+   "fix": "that he is liable for a burn alone, and we do not say"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "to make him exempt even for",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "שינה הכתוב בריפוי לחייבו"
+   },
+   "problem": "The repetition is to make him liable even for the growths, not exempt.",
+   "fix": "the verse repeated healing, to make him liable even for"
+  },
+  {
+   "id": "F16",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-085a-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 wording",
+   "quote": "in the study hall of Rav when they were sitting",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-085a-l28",
+    "quote": "לְרַבָּנַן בְּבֵי\nרַב דְּיָתְבִי"
+   },
+   "problem": "The phrase commonly means simply the study hall, as the write-up has it. The English can be read as naming the amora Rav.",
+   "fix": "in the study hall when they were sitting",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 830,
+  "rashiLinesChecked": 62,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "The botanical identity of ahala (line 50) and Rashi's foreign words for it: the page alone does not settle them.",
+  "The Tosefta reference in the shown English of line 20: no outside source was opened."
+ ]
+}

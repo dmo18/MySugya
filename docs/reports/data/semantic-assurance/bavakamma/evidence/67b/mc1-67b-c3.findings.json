@@ -1,0 +1,277 @@
+{
+ "reviewId": "mc1-67b-c3",
+ "daf": "67b",
+ "pageReading": "Lines 1-2: end of Ulla's statement from 67a: a stolen animal has no remedy, before or after ye'ush. Lines 2-5: Rava derives it from 'his offering, not a stolen one'; before ye'ush is obvious, so it means after, and ye'ush does not acquire; accepted. Lines 5-8: but Rava himself read it of one who stole another's offering; two answers: he retracted, or Rav Pappa said one of the two. Lines 8-13: Mishnah's fourfold or fivefold payment; why not learn ox-ox from Shabbat to include wild animals and birds; Rava: ox and sheep are said twice, only these. Lines 13-19: the pair at the end is not extra, since we might require nine for each; the second 'in place of it' is needed for the baraita against weak animals. Lines 19-24: the pair at the beginning is not extra; three readings needing two animals are rejected from the wording, the fourth (steals both, slaughters or sells one, leaves one) stands. Lines 24-27: ox at the end and sheep at the beginning are extra. Lines 28-30: Mishnah on stealing from a thief; Rav limits it to before ye'ush, after it the second pays kefel to the first. Lines 30-33: Rav Sheshet objects from Rabbi Akiva's baraita, 'rooted in sin'; when? if before ye'ush - cut off. Line 33 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "The Gemara disagrees: learn from it.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "וש\"מ יאוש לא קני ש\"מ"
+   },
+   "problem": "The closing shema minah accepts the proof that ye'ush does not acquire; it does not disagree.",
+   "fix": "The Gemara agrees: learn from it."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.learningBlocker",
+    "sugyot[0].argumentFlow[6].text",
+    "sugyot[0].quizSeeds[1].question",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     8
+    ],
+    "quote": "איבעית אימא הדר ביה ואיבעית אימא חד מינייהו רב פפא אמרה"
+   },
+   "problem": "The Gemara gives two answers (he retracted, or Rav Pappa said one of them) about two statements in Rava's name. The text says three answers, three ways and three statements.",
+   "fix": "two answers; two ways; one of the two statements"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "איבעית אימא הדר ביה"
+   },
+   "problem": "The Gemara gives this answer about Rava; Rava does not say it.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[8].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states why one might think of two animals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "כדכתיב בסיפא תחת השור תחת השה"
+   },
+   "problem": "The reason from \"in place of the ox\", \"in place of the sheep\" is Rashi's, not the Gemara's. The Gemara gives no reason on these lines.",
+   "fix": "Rashi explains why one might think of two animals"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "A verse is not needed for what is obvious, so \"his offering, and not a stolen one\" is read as speaking of the time after ye'ush.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     4
+    ],
+    "quote": "קרבנו ולא הגזול אימת אילימא לפני יאוש פשיטא למה לי קרא"
+   },
+   "problem": "This is the point of the first topic (lines 2 to 5). Nothing on lines 28 to 33 speaks of \"his offering\".",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and layer",
+   "quote": "Mishnah, quoted by the Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     31
+    ],
+    "quote": "דתניא אמר ר' עקיבא"
+   },
+   "problem": "This is Rabbi Akiva in a baraita (detanya), quoted by Rav Sheshet, not the Mishnah.",
+   "fix": "Rabbi Akiva, in a baraita quoted by Rav Sheshet"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rav Sheshet's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "אמר רב ששת אמינא כי ניים ושכיב רב אמר להא שמעתא"
+   },
+   "problem": "No ruling is stated. Rav Sheshet's objection is cut off at the foot of the amud, and the topic's own resolution says the matter is open.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "two\" - as it is written at the end, \"in place of the ox\",",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "גויעים כדמתרגמינן ויגוע ואיתנגיד"
+   },
+   "problem": "The English belongs to Rashi line 15. This line explains negidim as dying ones, from the Aramaic translation of \"and he died\".",
+   "fix": "dying ones, as we translate [into Aramaic] \"and he died\": \"ve'itnegid\""
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "dying ones, as we translate [into Aramaic]",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "תרתי כדכתיב בסיפא תחת השור"
+   },
+   "problem": "The English belongs to Rashi line 7. This line gives the source for thinking of two animals.",
+   "fix": "two\" - as it is written at the end, \"in place of the ox\","
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "had an effect. \"If we say before ye'ush\" - [that is when] he sold it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "כתיב או לחלק: ואימא עד דגנב"
+   },
+   "problem": "The English belongs to Rashi line 19. This line says that \"or\" is written to separate, and opens the next comment.",
+   "fix": "\"or\" is written, to separate them. \"And say: not until he steals"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7",
+   "quote": "\"or\" is written, to separate them. \"And say: not until he steals",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "אילימא לפני יאוש. מכרו:"
+   },
+   "problem": "The English belongs to Rashi line 14. This line ends \"his actions\" and explains \"before ye'ush\" as the time he sold it.",
+   "fix": "had an effect. \"If we say before ye'ush\" - [that is when] he sold it."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, reversed word",
+   "quote": "that he stole, he is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "דאע\"ג דחד הוא דגנב מחייב"
+   },
+   "problem": "Mechayev means he is liable: even for stealing one animal he pays. The English says the opposite.",
+   "fix": "that he stole, he is liable."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[6].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, premise present in another field",
+   "quote": "That one is needed for another teaching.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואכתי תשעה משתמעי בין אשור בין אשה"
+   },
+   "problem": "The step does not say what follows from the answer: with one \"in place of it\" used for the baraita, nine could still be meant for each animal, so the words at the end are needed. The topic's overview gives the main point, so this is minor.",
+   "fix": "Add: So we could still have thought that he pays nine for each one, and the words at the end are not extra.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 471,
+  "rashiLinesChecked": 20,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "Verse numbers in the shown English were checked from memory only: Deuteronomy 5:13 for the Shabbat verse is 5:14 in some editions.",
+  "The Hebrew was not compared with a printed Vilna page.",
+  "The content of Rava's other statement beyond the words quoted on this amud."
+ ]
+}

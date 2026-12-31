@@ -1,0 +1,307 @@
+{
+ "reviewId": "mc1-8b-c6",
+ "daf": "8b",
+ "pageReading": "Lines 1-3: the Gemara (continuing from 8a) asks that the buyer make the same threat against the injured party, and answers that the case is orphans of the debtor, so the lien rests on the buyer and the threat fails. Lines 4-7: rather, the buyer says the rule against collecting from sold land while free land exists is for his benefit and he refuses it. Lines 7-9: as Rava said, one who refuses such a rabbinic ordinance is listened to. Lines 9-11: such as this means Rav Huna's woman who refuses support and keeps her earnings. Lines 11-16: obviously, if the buyer sold middle and poor land and kept the best, all collect from the best. Lines 16-18: if he sold the best, what then; Abaye thought all collect from it. Lines 18-27: Rava answers that the first sold every right to the second, so the second may also refuse the rule. Lines 27-31: Rava on Reuven, Shimon, Levi and the creditor. Lines 31-38: limits, Levi with best and poor, or leaving middle land with Shimon. Lines 38-45: Abaye, a seller with guarantee may litigate, some say even without. Lines 45-47: another Abaye case cut off; line 47 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.takeaway.text",
+    "sugyot[0].finalRuling",
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "כדרבא דאמר רבא כל"
+   },
+   "problem": "The principle that one who refuses such an ordinance is listened to is Rava's, not Rav Huna's.",
+   "fix": "Attribute the principle to Rava."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text",
+    "sugyot[0].argumentFlow[4].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].misconceptions[0].correction",
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "כדרב הונא דאמר"
+   },
+   "problem": "The woman who may refuse support is Rav Huna's statement, which the Gemara uses to explain Rava's words. These fields give it to Rava.",
+   "fix": "Attribute the case of the woman to Rav Huna."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "Rava says that a second buyer gets every right that the first buyer had in the field, so he can use the first buyer's argument.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "לוקח שני נמי מצי"
+   },
+   "problem": "The second buyer is discussed on lines 18 to 27, outside this topic's lines 1 to 11.",
+   "fix": "Remove the sentence from this topic."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's lines",
+   "quote": "Rava says that a person who says, \"I do not want a rule of the Sages such as this one\", is listened to.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     9
+    ],
+    "quote": "כל האומר אי אפשי"
+   },
+   "problem": "This statement is on lines 7 to 9, outside this topic's lines 11 to 27, and does not explain why the first buyer is stuck.",
+   "fix": "Replace it with Rava's point that the second buyer gets every right of the first."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "בינונית וזיבורית מאי סבר אביי למימר"
+   },
+   "problem": "The question what the law is belongs to the anonymous Gemara; Abaye only thought to answer it.",
+   "fix": "Gemara",
+   "doubt": true
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "לוקח שני נמי מצי"
+   },
+   "problem": "This is the end of Rava's answer to Abaye, not Abaye speaking; Abaye held the opposite.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, P3",
+   "quote": "The halacha follows Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "סבר אביי למימר"
+   },
+   "problem": "The amud states no ruling for Abaye; Abaye only thought to say this and Rava answers him.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Levi's field was middle land, so the creditor can say to him, \"You took what was pledged to me.\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     48,
+     52
+    ],
+    "quote": "וההיא שדה בינונית הואי"
+   },
+   "problem": "That the field was middle land at this point, and the creditor's claims against Levi and Shimon, are Rashi's explanation, not words of the Gemara.",
+   "fix": "Say: Rashi explains that Levi's field was middle land, and give the two claims as Rashi's.",
+   "doubt": true
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "work, for it is because of a rule for my benefit, since perhaps",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "לשון קושיא הוא"
+   },
+   "problem": "The English belongs to another Rashi line; this line says one cannot say this and that it is the wording of an objection.",
+   "fix": "\"One cannot say this\": this is the wording of an objection."
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "he cannot say this\" - this is the wording of an objection",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     25
+    ],
+    "quote": "מלאכה דמשום תקנתא דידי"
+   },
+   "problem": "The English belongs to another Rashi line; this line is about work and a rule for her benefit.",
+   "fix": "work, for it is because of a rule for my benefit, since perhaps"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "this is why he does collect from the best land",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "להכי לא גבי מעידית"
+   },
+   "problem": "Rashi says this is why he does not collect from the best land.",
+   "fix": "this is why he does not collect from the best land"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[45].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "I do want a rule of the Sages",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     45
+    ],
+    "quote": "אי אפשי בתקנת חכמים"
+   },
+   "problem": "The Hebrew says I do not want the rule.",
+   "fix": "I do not want a rule of the Sages"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.memoryAnchor",
+    "sugyot[2].quizSeeds[0].question"
+   ],
+   "severity": "S3",
+   "rule": "S3 case simplified",
+   "quote": "Buy the best or the poor",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     32,
+     33
+    ],
+    "quote": "עידית וזיבורית ארעא"
+   },
+   "problem": "The Gemara's case is a buyer of both superior and inferior land; these fields reduce it.",
+   "fix": "Say best and poor land.",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "sourceRef",
+   "paths": [
+    "sugyot[0].argumentFlow[1].sourceRefs[2].vilnaLine"
+   ],
+   "severity": "S3",
+   "rule": "P2 line inside segment",
+   "quote": "4",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3,
+     3
+    ],
+    "quote": "הלכך ליכא למימר"
+   },
+   "problem": "The words that he cannot say this stand mainly on line 3; only the last word is on line 4.",
+   "fix": "vilnaLine 3",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 472,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi's citation of Shevuot 41a was not looked up; only the packet was used."
+ ]
+}

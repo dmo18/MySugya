@@ -1,0 +1,360 @@
+{
+ "reviewId": "mc1-47b-c4",
+ "daf": "47b",
+ "pageReading": "Lines 1-7 Mishnah: without permission, homeowner's ox or dog harming the ox is exempt; the ox is liable for goring, fouling the pit, kofer for father or son; with permission the courtyard owner is liable; Rabbi: not until he accepts to guard. 7-20 Gemara: potter; clauses follow Rabbi and Rabbis; R. Zeira: tavra; Rava: all Rabbis. 20-28 Rav: only if slipped; Rav Sheshet objects from poison baraita; two answers. 28-33 woman grinding wheat baraita, slipping. 33-36 ox ate wheat; Rava answers. 36-42 dilemma on scope of guarding; Rav Yehuda bar Simon; rejected; cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "he rejects upon himself",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     6
+    ],
+    "quote": "קביל עליה"
+   },
+   "problem": "The Hebrew says he accepts upon himself; the English says rejects.",
+   "fix": "for damage to the pots, since when nothing is specified he accepts upon himself"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "one master holds that they do disagree",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     15
+    ],
+    "quote": "ומר סבר לא פליגי"
+   },
+   "problem": "The second master holds that they do not disagree.",
+   "fix": "of Rabbi, and one master holds that they do not disagree."
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en",
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English does not translate its own line",
+   "quote": "for an animal. \"And had diarrhea\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     17
+    ],
+    "quote": "אבל בעל קדירות לא קביל עליה"
+   },
+   "problem": "The English of Rashi 17 and Rashi 22 is swapped: 17 shows the text of 22 and 22 shows the text of 17.",
+   "fix": "17: but the owner of the pots did not accept upon himself. 22: for an animal. \"And had diarrhea\" - [the word is] anforda, in Old French."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "wrong number",
+   "quote": "three opinions side by side",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     7
+    ],
+    "quote": "רבי אומר בכולן אינו חייב"
+   },
+   "problem": "There are two opinions (the first tanna and Rabbi), and the sentence itself lists only two.",
+   "fix": "The Mishnah leaves two opinions side by side"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "wrong ruling",
+   "quote": "the owner of the ox that gored is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "נגח הוא שורו של בעל הבית חייב"
+   },
+   "problem": "The Mishnah says he is liable.",
+   "fix": "If it gored the homeowner's ox, the owner of the ox that gored is liable."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואם הכניס ברשות בעל"
+   },
+   "problem": "This clause is part of the Mishnah, not a baraita.",
+   "fix": "Mishnah"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3; ruling not on the page, wrong name",
+   "quote": "The halacha is in accordance with Rabbi Yehuda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "רבי אומר בכולן אינו חייב עד שיקבל עליו"
+   },
+   "problem": "No line of the topic rules on the dispute, and the disputant here is Rabbi (Yehuda HaNasi), not Rabbi Yehuda.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     11
+    ],
+    "quote": "מני רבי היא"
+   },
+   "problem": "The question and identification are the anonymous Gemara; Rava speaks only on line 18.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "claim rests on lines outside the topic's range",
+   "quote": "The Mishnah's first opinion makes the owner of the courtyard liable when the ox was brought in with permission.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ואם הכניס ברשות בעל החצר חייב"
+   },
+   "problem": "The closing two sentences are about the ox clause of the first topic (lines 5 to 7), tacked on after Rava's answer about pots; nothing in this unit discusses the ox.",
+   "fix": "Delete the last two sentences.",
+   "doubt": true
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava, citing a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמר רב ששת אמינא כי ניים"
+   },
+   "problem": "Rav Sheshet, not Rava, says that Rav spoke while dozing and raises the baraita about poison.",
+   "fix": "Rav Sheshet, citing a baraita"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמר רב ששת אמינא כי ניים"
+   },
+   "problem": "Rav Sheshet, not Rava, says that Rav spoke while dozing and raises the baraita about poison.",
+   "fix": "Rav Sheshet"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava says that Rav said this while dozing.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמר רב ששת אמינא כי ניים"
+   },
+   "problem": "Rav Sheshet says this, not Rava.",
+   "fix": "Rav Sheshet says that Rav said this while dozing."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].misconceptions[1].correction"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "אמר רב ששת אמינא כי ניים"
+   },
+   "problem": "The inference from the poison baraita is Rav Sheshet's, not Rava's.",
+   "fix": "Rav Sheshet's inference / Rav Sheshet infers this"
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].speaker"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אמר רבא ברשות אשלא ברשות קרמית"
+   },
+   "problem": "Rava gives this answer, not Rav Sheshet.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Sheshet answers that with permission he accepted to guard the ox",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אמר רבא ברשות אשלא ברשות קרמית"
+   },
+   "problem": "The answer to the ox baraita is Rava's.",
+   "fix": "Rava answers that with permission..."
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.resolution",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "wrong speaker",
+   "quote": "Rav Sheshet",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אמר רבא ברשות אשלא ברשות קרמית"
+   },
+   "problem": "The distinction between with and without permission is Rava's.",
+   "fix": "Rava"
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[11].text"
+   ],
+   "severity": "S3",
+   "rule": "P5 inference put in the speaker's mouth",
+   "quote": "Rav spoke of produce that was brought in without permission.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     35
+    ],
+    "quote": "אמר רבא ברשות אשלא ברשות קרמית"
+   },
+   "problem": "Rava does not say this sentence; it is the write-up's explanation, given inside his words.",
+   "fix": "Mark it as explanation or drop it.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 200,
+  "rashiLinesChecked": 27,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Outside sources and editions were not consulted."
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "reviewId": "mc1-15a-c4",
+ "daf": "15a",
+ "pageReading": "Lines 1-6 (continuing 14b's 'the seifa was needed'): 'free men' excludes slaves, 'members of the covenant' excludes gentiles; both needed (slave lacks lineage, gentile lacks mitzvot). Lines 6-26: source that women are included in damages: Rav Yehuda in Rav's name and Rabbi Yishmael's school (punishments), Rabbi Elazar's school (civil laws), Chizkiyah's school and Rabbi Yosei HaGelili (deaths); why all three. Lines 26-44: Rav Pappa (half damage is money) vs Rav Huna son of Rav Yehoshua (fine); challenge from the mishna's 'in the payments', answered by carcass depreciation, taught twice for tam and muad. Lines 44-48: proof from tam/muad differences; 'taught and omitted', half kofer rejected via Rabbi Yosei HaGelili. Line 48-49: another 'come and hear', catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.learnerQuestion",
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Why are three phrases needed to exclude slaves and non-Jews?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בני חורין ובני ברית"
+   },
+   "problem": "There are only two phrases (free men, members of the covenant) and two excluded groups, but the text says three.",
+   "fix": "Say two: 'Why are two phrases needed...', 'Each of the two lacks something that the other has', 'If one of the two had been taught alone'."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "The Torah equates a woman with a man in three areas, punishments, monetary laws and deaths, and the Gemara finds that each needed its own verse.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "בני ברית למעוטי עובדי כוכבים"
+   },
+   "problem": "The second sentence is the conclusion of the next topic (women, lines 6 to 26) and has nothing to do with excluding slaves and non-Jews.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The school of Chizkiyah and Rabbi Yosei HaGelili",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "דבי רבי אלעזר תנא"
+   },
+   "problem": "The verse 'and these are the laws' is taught by the school of Rabbi Elazar, not the school of Chizkiyah and Rabbi Yosei HaGelili.",
+   "fix": "The school of Rabbi Elazar"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].misconceptions[0].correction"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that the owner of the ox pays it to the heirs of the one who was killed.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "כופר ליורשים"
+   },
+   "problem": "The Gemara says nothing about heirs; only Rashi says the owner pays kofer to the heirs.",
+   "fix": "Rashi explains that the owner of the ox pays it to the heirs of the one who was killed."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[1].text",
+    "sugyot[2].argumentFlow[2].label",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].label",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Huna son of Rav Pappa says that it is a fine",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "רב פפא אמר ממונא רב הונא בריה דרב יהושע אמר קנסא"
+   },
+   "problem": "The disputants are misnamed throughout the topic: the Hebrew has Rav Pappa (money) and Rav Huna son of Rav Yehoshua (fine), not 'Rav Yehoshua' and 'Rav Huna son of Rav Pappa'. The glossary, summary and source notes name them correctly, so the screen contradicts itself.",
+   "fix": "Replace 'Rav Yehoshua' (as disputant) with 'Rav Pappa' and 'Rav Huna son of Rav Pappa' with 'Rav Huna son of Rav Yehoshua' in every listed field (the correction of misconception 1 refers to the same 'He')."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction (accepts / rejects)",
+   "quote": "It accepts this: the teaching is Rabbi Yosei HaGelili's",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "לאו שיורא הוא"
+   },
+   "problem": "The Gemara rejects that half the kofer was an omission; the correction says it accepts it, which repeats the misconception.",
+   "fix": "It rejects this: the teaching is Rabbi Yosei HaGelili's, and he says that a tam pays half the kofer."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     47,
+     48
+    ],
+    "quote": "הא מני רבי יוסי הגלילי היא"
+   },
+   "problem": "The page gives no halachic ruling; it only says whose opinion the teaching follows, and the topic is left open.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[17].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "obligated. \"Are not presumed to be guarded\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "לא מיפטר"
+   },
+   "problem": "מיפטר means exempt: 'he is not exempt'. With line 16 the English reads 'he is not obligated', the opposite.",
+   "fix": "exempt. \"Are not presumed to be guarded\" -"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en",
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 translates what the printed line says",
+   "quote": "half the damage, the injured party loses, as it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "שאפילו אותו קנס שזיכתה לו תורה"
+   },
+   "problem": "The English of Rashi lines 28 and 34 is swapped: line 28 says 'that even that fine which the Torah granted him' and line 34 says 'half the damage, the injured party loses, as it is written'.",
+   "fix": "rashi[28]: that even that fine which the Torah granted him; rashi[34]: half the damage, the injured party loses, as it is written"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning, P7",
+   "quote": "of a tam is a fine, and he does pay on his own admission,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "ואינו משלם"
+   },
+   "problem": "The Hebrew says he does not pay on his own admission; the English says he does.",
+   "fix": "of a tam is a fine, and he does not pay on his own admission,"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 256,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 26
+ },
+ "notChecked": [
+  "Vilna printed page image; verses and cross references checked from memory only"
+ ]
+}

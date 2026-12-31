@@ -1,0 +1,382 @@
+{
+ "reviewId": "mc1-45b-c4",
+ "daf": "45b",
+ "pageReading": "1-4: objections to the baraita from a renter as unpaid (let it list the renter) or as paid watchman per R. Yehuda (mu'ad exempt from kofer). 4-7: R. Huna b. Chinnana: R. Eliezer, with R. Yehuda on a renter. 7-10: Abaye: R. Meir, per Rabba b. Avuh's reversal. 11-19: R. Elazar on the unpaid watchman; challenge; Rava: recognized a gorer. 20-24: Mishnah: R. Meir liable for both, R. Yehuda exempts mu'ad, R. Eliezer only a knife. 25-38: reasons of R. Meir, R. Yehuda, R. Eliezer b. Yaakov. 38-39: R. Adda b. Ahava. 39-44: Rav on horns, fitted to R. Yehuda without R. Adda; cut off. 45 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that he is liable, whether it is a tam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     23
+    ],
+    "quote": "אחד תם ואחד מועד חייב דברי ר\"מ רבי יהודה אומר תם חייב ומועד פטור"
+   },
+   "problem": "Rabbi Meir and Rabbi Yehuda are swapped: Meir makes him liable for both; Yehuda exempts for a mu'ad.",
+   "fix": "Rabbi Meir says he is liable for both; Rabbi Yehuda says liable for a tam and exempt for a mu'ad."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir reads the verse about a mu'ad",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רבי יהודה אומר תם חייב ומועד"
+   },
+   "problem": "Rabbi Yehuda reads the verse; it is Rabbi Meir who does not distinguish.",
+   "fix": "Rabbi Yehuda reads the verse; Rabbi Meir does not distinguish between a tam and a mu'ad."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that it is not, Rabbi Meir says that it is enough for a mu'ad",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רבי יהודה אומר תם חייב ומועד"
+   },
+   "problem": "The two names are reversed.",
+   "fix": "Rabbi Meir says that it is not, Rabbi Yehuda says that it is enough for a mu'ad."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "For Rabbi Meir, the owner of the ox that has been warned about is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רבי יהודה אומר תם חייב ומועד"
+   },
+   "problem": "The exemption for a mu'ad with liability for a tam is Rabbi Yehuda's, not Rabbi Meir's, in both fields.",
+   "fix": "Rabbi Yehuda in both places."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "ואחד מועד חייב דברי ר\"מ"
+   },
+   "problem": "The ruling that he is liable for both is Rabbi Meir's.",
+   "fix": "Rabbi Meir"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רבי יהודה אומר תם חייב ומועד"
+   },
+   "problem": "The ruling tam liable, mu'ad exempt, and its proof verse are Rabbi Yehuda's.",
+   "fix": "Rabbi Yehuda"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     24
+    ],
+    "quote": "ר\"א אומר אין לו שמירה אלא סכין"
+   },
+   "problem": "'No guarding except a knife' is said by Rabbi Eliezer.",
+   "fix": "Rabbi Eliezer"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Meir exempts the owner of a tam who locked it in properly",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רבי יהודה אומר תם חייב ומועד"
+   },
+   "problem": "The correction assigns to Rabbi Meir the ruling tam liable, mu'ad exempt, which is Rabbi Yehuda's.",
+   "fix": "Name Rabbi Yehuda."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "For a mu'ad. For a tam, Rabbi Meir says that he is liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     23
+    ],
+    "quote": "רבי יהודה אומר תם חייב ומועד"
+   },
+   "problem": "Rabbi Meir exempts for neither; the quiz describes Rabbi Yehuda.",
+   "fix": "Ask about and answer with Rabbi Yehuda."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "For Rabbi Yehuda, with reduced guarding he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     29,
+     31
+    ],
+    "quote": "לר\"מ בשמירה פחותה חייב"
+   },
+   "problem": "Rashi gives this view to Rabbi Meir, and the exemption even with reduced guarding to Rabbi Yehuda.",
+   "fix": "For Rabbi Meir, liable with reduced guarding and exempt with superior; for Rabbi Yehuda, exempt with reduced guarding too."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Abaye.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "אביי אמר לעולם כר' מאיר"
+   },
+   "problem": "Nothing on the page rules like Abaye, who only explains the baraita; the topic's own resolution says these lines do not choose.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states the point: they guarded the ox with reduced guarding",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     2,
+     4
+    ],
+    "quote": "היכא דשמרו שמירה פחותה אמאי משלמים כופר"
+   },
+   "problem": "This explanation is Rashi's; the Gemara's lines do not say it.",
+   "fix": "Rashi explains: they guarded the ox with reduced guarding..."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The three Sages answer differently whether tying the ox or locking it in properly is enough",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20,
+     21
+    ],
+    "quote": "קשרו בעליו במוסרה ונעל בפניו"
+   },
+   "problem": "This topic covers lines 11 to 19, about the watchman; the sentence summarizes the Mishnah on lines 20 to 24, and these three Sages were never introduced here.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradiction (wrong number)",
+   "quote": "can be heard in three directions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     14
+    ],
+    "quote": "אי דקביל עליה שמירת נזקיו"
+   },
+   "problem": "It says three directions but names only two, the damage the ox does and the injury it suffers.",
+   "fix": "in two directions",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "making the owner of a tam (an ox that has not gored three times) exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ואמר רחמנא תם ניחייב"
+   },
+   "problem": "The Torah makes the owner of a tam liable, not exempt.",
+   "fix": "making the owner of a tam liable"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "since superior guarding is enough for it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     12
+    ],
+    "quote": "דלא סגי ליה בשמירה מעולה"
+   },
+   "problem": "The negative is dropped.",
+   "fix": "since superior guarding is not enough for it"
+  },
+  {
+   "id": "F17",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[23].en",
+    "rashi[32].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong translation",
+   "quote": "They are not presumed to be guarded",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     23
+    ],
+    "quote": "בהכונס (דף נה:): ולא ישמרנו"
+   },
+   "problem": "The helper English of lines 23 and 32 is swapped: each shows the other line's words.",
+   "fix": "rashi[23]: in the chapter \"One who brings in\" (55b). \"And does not guard it,\" rashi[32]: Gemara. \"They are not presumed to be guarded\"."
+  },
+  {
+   "id": "F18",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 opposite of the Hebrew",
+   "quote": "for half of it he is obligated and for half of it liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61,
+     61
+    ],
+    "quote": "לחציו פטור ולחציו חייב"
+   },
+   "problem": "פטור means exempt, not obligated.",
+   "fix": "for half of it he is exempt and for half of it liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 542,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Verse citation Exodus 21:36 taken as known; no outside lookup",
+  "Bava Metzia 95b and Bava Kamma 55b references in Rashi not looked up"
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "reviewId": "mc1-48b-c6",
+ "daf": "48b",
+ "pageReading": "Lines 1-5: Rava or Rav Pappa's statement continued: both with or both without permission, injured each other liable, injured by one another exempt; the Gemara infers that if only one had permission he is exempt and the other liable. Lines 5-15: ox fouls pit water; Rava limits to time of fall (pit and utensils), objection that this suits Shmuel not Rav; restated as body versus smell (gerama). Lines 15-26: father or son in pit, kofer though tam; Rav mu'ad, objection, Rav Yosef grass; Shmuel R. Yosei HaGelili half kofer; Ulla full kofer like R. Tarfon; usual case. Lines 26-52: Rav and Shmuel on halakha; baraita guard it / I will guard it; contradiction; R. Elazar, Rava, Rav Pappa. Lines 52-56: Mishnah on ox and person striking a woman, assessment, R. Shimon ben Gamliel cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.coreMove",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "אמר רבא לא שנו"
+   },
+   "problem": "The limitation (only when fouled at the time of the fall, later restated as body versus smell) is Rava's, not Shmuel's. The summary and source notes name Rava.",
+   "fix": "Name Rava as the author of the limitation in all these fields."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rava, who says",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "הניחא לשמואל דאמר כל"
+   },
+   "problem": "The view that any hazard is a pit is Shmuel's, not Rava's.",
+   "fix": "Shmuel, who says that any hazard is a pit."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "they are exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "זה את זה חייבין"
+   },
+   "problem": "When the two injured each other they are liable, not exempt.",
+   "fix": "they are liable"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "and the carcass is an indirect cause, for it causes the stench",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "שנים שהיו מהלכין"
+   },
+   "problem": "This line cites the Mishnah on page 32a about two people walking in the public domain; the English belongs to another line (swapped with entry 20).",
+   "fix": "32a), \"Two who were walking in the public domain"
+  },
+  {
+   "id": "F5",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation (P7)",
+   "quote": "Two who were walking in the public domain",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "ונבילה גרמא הוא"
+   },
+   "problem": "This line says the carcass is an indirect cause of the stench; the English is that of entry 5.",
+   "fix": "and the carcass is an indirect cause, for it causes the stench"
+  },
+  {
+   "id": "F6",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction",
+   "quote": "are obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6
+    ],
+    "quote": "זה את זה פטורין"
+   },
+   "problem": "The Hebrew says they are exempt, not obligated.",
+   "fix": "and injured each other are exempt"
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "when he did know of him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "ובדלא ידע ליה"
+   },
+   "problem": "Rashi says this applies when he did not know of him.",
+   "fix": "and when he did not know of him"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rabbi Yosei.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "ר' יוסי הגלילי"
+   },
+   "problem": "The page states no such ruling; the Gemara brings three answers without deciding, as the resolution field says.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer",
+   "quote": "The Mishnah is broken in two",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "תנו רבנן כנוס שורך"
+   },
+   "problem": "Rabbi Elazar's remark is about the baraita, not a Mishnah.",
+   "fix": "The baraita is broken in two: the one who taught this did not teach that."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "claim outside the topic's line range",
+   "quote": "In the Mishnah's two cases the owner of an ox is exempt from the payment for offspring",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     53
+    ],
+    "quote": "פטור מדמי ולדות"
+   },
+   "problem": "This sentence is about the new Mishnah at line 52 onward, which is outside this kofer topic (lines 15 to 26) and unrelated to it.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S3",
+   "rule": "P15 continued speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "הוזקו זה בזה פטורין"
+   },
+   "problem": "The exemption is part of the same statement of Rava, or Rav Pappa, continued from 48a, but this step credits the Gemara.",
+   "fix": "Rava, and some say Rav Pappa (continued from 48a)",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 720,
+  "rashiLinesChecked": 70,
+  "segmentsChecked": 24
+ },
+ "notChecked": [
+  "Verse citations not looked up outside the packet",
+  "Rashi entry 12 parenthetical text reads oddly and was not compared with another edition"
+ ]
+}

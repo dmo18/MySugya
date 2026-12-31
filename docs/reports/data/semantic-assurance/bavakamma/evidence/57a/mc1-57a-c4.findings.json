@@ -1,0 +1,334 @@
+{
+ "reviewId": "mc1-57a-c4",
+ "daf": "57a",
+ "pageReading": "Lines 1-11: the baraita (returned where the owner sees it; stolen or lost he is liable); Rav Yosef reads theft from the finder's house, Rabbah from the place of return; 'but he need not deal with it'; Rabbah: midday versus morning. Lines 11-15: Rav Yosef from 'always liable until returned to his property'; Rabbah concedes for animals. Lines 16-28: Rabbah objects from hashev teshivem, garden and ruin; Rav Yosef: guarded, teaching no owner's knowledge needed, as Rabbi Elazar. Lines 28-36: Abaye asks Rav Yosef from Rabbi Yochanan's double payment; Rav Yosef: armed bandit; Abaye: he is a robber; Rav Yosef: hides, so thief. Lines 36-37: an objection begins.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef asks Abaye whether he does not agree",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "א\"ל אביי לרב יוסף"
+   },
+   "problem": "The Hebrew makes Abaye the challenger (line 28) and Rav Yosef, who holds paid guardian, the one who answers; the two are swapped.",
+   "fix": "Abaye asks Rav Yosef, and cites Rabbi Chiyya bar Abba; Rav Yosef answers about an armed bandit; Abaye objects that he is a robber; Rav Yosef replies that he is a thief."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef's challenge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "א\"ל אביי לרב יוסף"
+   },
+   "problem": "The Hebrew makes Abaye the challenger (line 28) and Rav Yosef, who holds paid guardian, the one who answers; the two are swapped.",
+   "fix": "Abaye's challenge: double payment and the armed bandit"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[5].speaker",
+    "sugyot[2].argumentFlow[6].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef, to Abaye",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "א\"ל אביי לרב יוסף"
+   },
+   "problem": "Every step speaker in this topic is swapped. The Hebrew makes Abaye the challenger (line 28) and Rav Yosef, who holds paid guardian, the one who answers; the two are swapped.",
+   "fix": "Abaye to Rav Yosef; cited by Abaye; Abaye; Rav Yosef; Abaye; Rav Yosef; Abaye."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Yosef finds this hard to fit with Abaye's view",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "ואת לא תסברא"
+   },
+   "problem": "The Hebrew makes Abaye the challenger (line 28) and Rav Yosef, who holds paid guardian, the one who answers; the two are swapped.",
+   "fix": "Abaye finds this hard to fit with Rav Yosef's view"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.resolution",
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye explains Rabbi Yochanan's case as a claim about an armed bandit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "א\"ל שאני אומר לסטים מזויין"
+   },
+   "problem": "The explanation and the reply that he is a thief are Rav Yosef's, not Abaye's; the further objection is to Rav Yosef.",
+   "fix": "Rav Yosef explains; Rav Yosef has said he is a thief, and a further objection to him begins; Rav Yosef's answer."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Is an armed bandit a robber, as Rav Yosef says, or a thief, since he hides from people, as Abaye says?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "גזלן הוא"
+   },
+   "problem": "Abaye says robber and Rav Yosef says thief; the objection begins against Rav Yosef.",
+   "fix": "A robber, as Abaye says, or a thief, as Rav Yosef says? The amud ends as an objection to Rav Yosef begins."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Abaye answers Rav Yosef by agreeing",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34
+    ],
+    "quote": "א\"ל הכא במאי עסקינן"
+   },
+   "problem": "Misconception and both quiz questions credit Abaye with Rav Yosef's answer.",
+   "fix": "Rav Yosef answers Abaye; How does Rav Yosef explain; What reason does Rav Yosef give."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "איתיביה רבה לרב יוסף"
+   },
+   "problem": "The teaching on hashev is cited by Rabbah as an objection; Rabbi Elazar does not speak it.",
+   "fix": "Baraita, cited by Rabbah"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Is an armed bandit a robber, as Abaye says, or a thief, since he hides from people, as Rav Yosef says? The amud ends as an objection to Rav Yosef begins.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "גזלן הוא"
+   },
+   "problem": "The armed bandit dispute belongs to the third topic (lines 34 to 36), outside this topic's lines 16 to 28.",
+   "fix": "Delete the last two sentences."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreTension"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Mishnah says both",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4
+    ],
+    "quote": "והא קתני"
+   },
+   "problem": "The quoted teaching is a baraita cited on 56b, not a Mishnah; the rest of the screen calls it a baraita.",
+   "fix": "The baraita says both"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "someone guarding lost movable goods is obligated from theft and loss",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12,
+     13
+    ],
+    "quote": "דמטלטלי פטור מגניבה ואבידה"
+   },
+   "problem": "Rashi says the guardian of lost movable goods is exempt.",
+   "fix": "is exempt from theft and loss"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "Rav Yosef's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14
+    ],
+    "quote": "מודינא לך בבעלי חיים"
+   },
+   "problem": "No line of the page rules for Rav Yosef; the dispute is left standing.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "one of the five guardians",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "או אחד מארבעה"
+   },
+   "problem": "Rashi says four guardians.",
+   "fix": "one of the four guardians"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "it teaches that he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "וקתני חייב"
+   },
+   "problem": "The Hebrew says he is liable.",
+   "fix": "it teaches that he is liable. \"I agree"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "(as it is written) \"and it is stolen from the man's house\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "הן לצאת בעי נטירותא"
+   },
+   "problem": "This is the English of entry 39; it has nothing to do with this line.",
+   "fix": "to going out, they need extra guarding, and even if"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[39].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 wrong English",
+   "quote": "to going out, they need extra guarding, and even if",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     39
+    ],
+    "quote": "וגונב מבית האיש"
+   },
+   "problem": "This is the English of entry 11; the line quotes the verse.",
+   "fix": "(as it is written) \"and it is stolen from the man's house\" (Exodus"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 437,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 18
+ },
+ "notChecked": [
+  "Verses other than Deuteronomy 22:1 and Exodus 22 were checked from memory only; no outside texts opened."
+ ]
+}

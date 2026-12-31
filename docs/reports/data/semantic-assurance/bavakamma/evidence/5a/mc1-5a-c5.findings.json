@@ -1,0 +1,325 @@
+{
+ "reviewId": "mc1-5a-c5",
+ "daf": "5a",
+ "pageReading": "Lines 1-9: the Gemara asks why Rabbi Oshaya omits scheming witnesses. He follows Rabbi Akiva, for whom they do not pay by their own admission, so it is a fine. Then let him list two kinds of ox (3-4), since for Rabbi Akiva a tam that injured a person pays in full for the difference (Mishnah, 4-6). Gemara: he broke his fist, for a baraita has him say payment is only from the ox's body (6-9). 9-17: rapist, seducer, defamer, then one who makes impure, mixes or pours: either already taught or a fine, so Rabbi Oshaya omits them. 17-20: does Rabbi Chiya, who lists them, hold unseen damage is not damage? No, he taught both kinds. 21-32: Rabbi Chiya's number excludes informer and mefagel; the informer is speech; the defamer has an action, scheming witnesses are called an action by the Torah. 32-37: Rabbi Abbahu: all are like primary categories to pay from the best, by four words. 37-43: Rav Zevid for Rava explains 'the ox is not like the mav'eh' as one is not learned from one; Rav Mesharshiya for Rava begins on the next phrase and the amud ends at the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreTension",
+    "sugyot[0].argumentFlow[2].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three kinds of ox",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "ליתני תרי גווני שור"
+   },
+   "problem": "The Gemara says two kinds of ox, and the text itself lists only two. The step label 'Then three kinds of ox' has the same error.",
+   "fix": "two kinds of ox"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Then three kinds of ox",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     3
+    ],
+    "quote": "תרי גווני שור"
+   },
+   "problem": "Same wrong number in the step label: the Gemara says two.",
+   "fix": "Then two kinds of ox"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "one who admits to a fine is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ומודה בקנס פטור"
+   },
+   "problem": "Rashi says that one who admits to a fine is exempt. That is what shows the witnesses' payment is a fine.",
+   "fix": "one who admits to a fine is exempt"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "הא תבריה ר\"ע לגזיזיה"
+   },
+   "problem": "This line speaks about Rabbi Akiva in the third person. It is the Gemara's answer, not Rabbi Akiva's own words; his words begin in the baraita of the next step.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].text",
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "P21 missing premise",
+   "quote": "an ox that harmed an ox",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14,
+     15
+    ],
+    "quote": "דלא משלם אלא חצי נזק"
+   },
+   "problem": "The challenge works only because an ox that harmed an ox pays just half the damage, while one that harmed a person pays in full. No field of the topic says that a tam normally pays half, so a learner cannot see why there should be two kinds of ox. Rashi states it.",
+   "fix": "Add: Rashi explains that for Rabbi Akiva the payments differ, since a tam that harmed an ox pays only half the damage."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rabbi Chiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לימא קסבר ר' חייא היזק שאינו ניכר"
+   },
+   "problem": "The two sages are swapped throughout the topic. These cases are on Rabbi Chiya's list, and the Gemara asks why Rabbi Oshaya did not teach them. The summary and the shown English say so.",
+   "fix": "Rabbi Oshaya (and in the same sentences Rabbi Chiya where Rabbi Oshaya now stands)"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong person",
+   "quote": "Rabbi Oshaya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לימא קסבר ר' חייא"
+   },
+   "problem": "The Gemara proposes that Rabbi Chiya, who lists these cases, holds that damage that is not visible is not called damage. The topic puts this on Rabbi Oshaya.",
+   "fix": "Rabbi Chiya"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim that rests on lines outside the topic's range",
+   "quote": "For Rabbi Chiya's list, speech counts when it has an action in it, or when the Torah calls it an action.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "דיבורא דאית ביה מעשה"
+   },
+   "problem": "The rule about speech belongs to lines 24 to 32, the next topic. Nothing on lines 9 to 20 speaks of it.",
+   "fix": "Delete this sentence."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that an informer hands over another person's money.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     45,
+     46
+    ],
+    "quote": "מלשין שמוסר ממון חבירו"
+   },
+   "problem": "The Gemara only names the informer. The explanation is Rashi's.",
+   "fix": "Rashi explains that an informer hands over another person's money."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "P21 missing premise",
+   "quote": "speech that has an action in it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50,
+     51
+    ],
+    "quote": "דאית ביה מעשה. בעילה"
+   },
+   "problem": "The answer depends on which action is meant. No field of the topic says it, though Rashi names it: having relations. Without it a learner cannot see how one who gives a bad name differs from an informer.",
+   "fix": "Add: Rashi explains that the action is having relations.",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 and S2 beyond the page",
+   "quote": "Rav Mesharshiya's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42,
+     43
+    ],
+    "quote": "אמר רב משרשיא משמיה דרבא הכי קאמר"
+   },
+   "problem": "The page rules nothing here. Rav Mesharshiya only begins to explain the Mishnah's wording in Rava's name and is cut off.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[8].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "did have time to bring them to judgment",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "ולא הספיק בעל דין להעמידן בדין"
+   },
+   "problem": "The Hebrew says that he did not have time.",
+   "fix": "and the one they testified against did not have time to bring them to judgment"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "about a paid guardian it is written, \"if it is stolen from him he shall pay\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     40
+    ],
+    "quote": "בתוך הפירות דלא חסר להו: לימא"
+   },
+   "problem": "This is the English of Rashi line 61. Line 40 says that the damage cannot be seen in the produce, for nothing is missing from it.",
+   "fix": "in the produce, for nothing is missing from it: \"Shall we say"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 English of another line, P7",
+   "quote": "in the produce, for nothing is missing from it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "בנושא שכר כתיב אם גנוב יגנב מעמו ישלם"
+   },
+   "problem": "This is the English of Rashi line 40. Line 61 speaks of the paid guardian, the renter and one who injures.",
+   "fix": "pay\"; about a paid guardian it is written, \"if it is stolen from him he shall pay\". A renter is not written in the Torah, but his law is like that of a paid guardian. About the damage of one who injures"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement, P7",
+   "quote": "it does damage and he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70
+    ],
+    "quote": "שהוא מזיק וחייב"
+   },
+   "problem": "Rashi says the owner of the ox is liable. That is the basis for learning that the mav'eh is liable too.",
+   "fix": "it does damage and he is liable"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 474,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Rashi's references to other tractates and pages, which are not in the packet",
+  "Whether the print's word in Rashi line 63 (loss of work) should be shame, as the bracket says"
+ ]
+}

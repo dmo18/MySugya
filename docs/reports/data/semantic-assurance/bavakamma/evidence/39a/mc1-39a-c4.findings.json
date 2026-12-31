@@ -1,0 +1,262 @@
+{
+ "reviewId": "mc1-39a-c4",
+ "daf": "39a",
+ "pageReading": "Lines 1-2: end of an answer (not rewarding a sinner); why not give to the poor; Rav Mari: money without claimants. Lines 3-11: Mishnah: competent ox goring a deaf-mute, imbecile or minor's ox is liable, reverse exempt; steward appointed and warned; on recovery Rabbi Meir: reverts to tam, Rabbi Yosei: keeps status; stadium ox not put to death. Lines 12-22: contradiction on steward for tam; Rava: oxen known as gorers, made muad, pay from best property. Lines 22-35: whose property: Rabbi Yochanan orphans, Rabbi Yosei bar Chanina steward; objection from Rav Asi and Rabbi Yochanan (interest document, ketubah); reverse; Rava rejects, a damager differs; reason cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[3].speaker",
+    "sugyot[1].argumentFlow[4].speaker",
+    "sugyot[1].argumentFlow[3].text",
+    "sugyot[1].learning.ahaMoment",
+    "sugyot[1].quizSeeds[0].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yosei says that the ox goes back to the status of a tam",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "חזר לתמותו דברי ר\"מ רבי יוסי אומר"
+   },
+   "problem": "The two tannaim are exchanged: Rabbi Meir says it reverts to tam and Rabbi Yosei says it keeps its status. The exchange runs through the overview, both step speakers, the Rashi view (change of domain) and the quiz.",
+   "fix": "Rabbi Meir: it goes back to being a tam (Rashi: a change of domain changes the law). Rabbi Yosei: it keeps its status."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "he is liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "של חרש שנגח לשור של פקח פטור"
+   },
+   "problem": "The Hebrew says exempt (patur).",
+   "fix": "he is exempt"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed negative, P7",
+   "quote": "we do appoint",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "מטלטלין אין מעמידין"
+   },
+   "problem": "The Hebrew says we do not appoint.",
+   "fix": "we do not appoint"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en",
+    "rashi[40].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "from the best property. \"We do not deal\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "מן היתומים מהאי טעמא"
+   },
+   "problem": "The English of Rashi lines 19 and 40 is exchanged: line 19 reads 'from the orphans for this reason. And if the reason', line 40 reads 'from the best property. We do not deal...'.",
+   "fix": "Swap the two English lines."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreTension",
+    "sugyot[3].argumentFlow[3].label",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three debts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "או לשטר שיש בו רבית או לכתובת אשה"
+   },
+   "problem": "Rabbi Yochanan names two debts, not three.",
+   "fix": "two debts"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three opinions",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22,
+     24
+    ],
+    "quote": "מעליית אפוטרופוס"
+   },
+   "problem": "There are two opinions (Rabbi Yochanan and Rabbi Yosei bar Chanina).",
+   "fix": "the two opinions"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three statements",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ורבי יוחנן אמר"
+   },
+   "problem": "Only two statements of Rabbi Yochanan are reconciled: here and in the objection.",
+   "fix": "two statements"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26
+    ],
+    "quote": "ורבי יוחנן אמר"
+   },
+   "problem": "The line quotes Rabbi Yochanan inside the Gemara's objection; Rava speaks only from line 30.",
+   "fix": "Gemara, citing Rabbi Yochanan"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha follows Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ומזיק שאני רבי יוחנן אמר"
+   },
+   "problem": "No line on the amud rules like Rabbi Yochanan; the dispute is left undecided, as the topic's own resolution says.",
+   "fix": ""
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "he is liable",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "שור של פקח פטור"
+   },
+   "problem": "The first clause says exempt, and the inference depends on that.",
+   "fix": "he is exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's range",
+   "quote": "Rabbi Yochanan's two statements about orphans' property are reconciled by saying that one who causes damage is different.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "ומזיק שאני רבי יוחנן"
+   },
+   "problem": "This topic (lines 12 to 22) never reaches Rabbi Yochanan; the claim belongs to lines 22 onward.",
+   "fix": "Delete the sentence from this takeaway."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The baraita's later part",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12,
+     15
+    ],
+    "quote": "אימא סיפא שור של חרש"
+   },
+   "problem": "The text under discussion is the Mishnah, not a baraita.",
+   "fix": "The Mishnah's later part"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 493,
+  "rashiLinesChecked": 51,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Verse citations were not checked against an outside Tanakh text."
+ ]
+}

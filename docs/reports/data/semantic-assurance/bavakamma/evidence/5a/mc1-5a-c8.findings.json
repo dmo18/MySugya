@@ -1,0 +1,315 @@
+{
+ "reviewId": "mc1-5a-c8",
+ "daf": "5a",
+ "pageReading": "Lines 1-2: why does R. Oshaya omit scheming witnesses; he holds like R. Akiva that they do not pay on own admission. 2-9: then list two oxen (Mishnah, R. Akiva on tam injuring a person); answered by a baraita where R. Akiva limits payment to the ox's body. 9-13: rapist, seducer, defamer: covered or fines. 13-17: impurity, mixing, libation: either way. 17-20: does R. Hiyya hold unseen damage is not damage; no, lists both. 21-27: what R. Hiyya's number excludes: informer and piggul; informer is speech. 27-32: defamer has an action; witnesses called action. 32-37: subcategories; R. Abbahu: pay from best, derived from four words. 37-40: Rav Zevid in name of Rava on ox and maveh. 41-43: Rav Mesharshiya in name of Rava begins, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 direction reversed",
+   "quote": "He disagrees with Rabbi Akiva",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1,
+     2
+    ],
+    "quote": "סבר לה כר\"ע"
+   },
+   "problem": "The Gemara says Rabbi Oshaya holds like Rabbi Akiva, the opposite of disagreeing.",
+   "fix": "He agrees with Rabbi Akiva"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer and speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7
+    ],
+    "quote": "דתניא ר\"ע אומר"
+   },
+   "problem": "The step is Rabbi Akiva's statement in a baraita, but it is labelled as the Gemara.",
+   "fix": "Rabbi Akiva (in a baraita)",
+   "doubt": true
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line not stated on the page",
+   "quote": "The halacha is in accordance with Rabbi Chiya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "היזקא דמינכרא ותנא היזקא דלא מינכרא"
+   },
+   "problem": "No line of the topic states any ruling; the discussion is analytical.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three others on the list also did harm by speaking",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     29
+    ],
+    "quote": "עדים זוממין דיבורא דלית ביה מעשה"
+   },
+   "problem": "Only two cases are raised, one who gives a bad name and scheming witnesses.",
+   "fix": "two others on the list also did harm by speaking"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong name",
+   "quote": "Rav Zevid explains in the name of Rav Mesharshiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "Rav Zevid speaks in the name of Rava.",
+   "fix": "Rav Zevid explains in the name of Rava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong speaker",
+   "quote": "Rav Zevid, in the name of Rav Mesharshiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The source named is Rava, not Rav Mesharshiya.",
+   "fix": "Rav Zevid, in the name of Rava"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.coreMove",
+    "sugyot[4].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "P8 wrong speaker",
+   "quote": "Rav Mesharshiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אמר רב זביד משמיה דרבא"
+   },
+   "problem": "The explanation of the ox and mav'eh is Rav Zevid's in the name of Rava; Rav Mesharshiya only speaks on the next phrase.",
+   "fix": "Rav Zevid, in the name of Rava"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats",
+    "sugyot[4].argumentFlow[3].speaker",
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "P8 names reversed",
+   "quote": "in the name of Rav Mesharshiya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     42
+    ],
+    "quote": "אמר רב משרשיא משמיה דרבא"
+   },
+   "problem": "The speaker and source are reversed: Rav Mesharshiya speaks in the name of Rava, not Rava in his name.",
+   "fix": "Rav Mesharshiya, in the name of Rava"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.learnerQuestion"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "What is the baraita telling us",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37,
+     38
+    ],
+    "quote": "המבעה: מאי קאמר"
+   },
+   "problem": "The words being explained are the Mishnah's, not a baraita's.",
+   "fix": "What is the Mishnah telling us"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim from outside the topic's range",
+   "quote": "Rabbi Abbahu says that all the cases listed by Rabbi Chiya and Rabbi Oshaya are like primary categories",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "כולן כאבות לשלם ממיטב"
+   },
+   "problem": "This statement belongs to lines 35 and 36 in the previous topic and has nothing to do with this one.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 exempt rendered as liable",
+   "quote": "they are liable",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "פלוני פטורין אלמא"
+   },
+   "problem": "פטורין means they are exempt.",
+   "fix": "they are exempt"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "that he does count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "דלא מחשיב"
+   },
+   "problem": "The Hebrew says he does not count them.",
+   "fix": "that he does not count"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English is not of this line",
+   "quote": "about a paid guardian it is written",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "בעליו וצריך אחר"
+   },
+   "problem": "The English is that of the line about guardians (entry 61); this Hebrew line says the owner needs another offering and opens 'And let him teach it'.",
+   "fix": "obligation, and he needs another: \"And let him teach it\" - Rabbi"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[61].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English is not of this line",
+   "quote": "obligation, and he needs another",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     61
+    ],
+    "quote": "ישלם בנושא שכר כתיב"
+   },
+   "problem": "The English is that of entry 49; this line is about a paid guardian, a renter and one who injures.",
+   "fix": "pay\"; about a paid guardian it is written, \"if it is stolen from him he shall pay\". A renter is not written in the Torah, but his law is like a paid guardian's. About the damage of one who injures"
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S3",
+   "rule": "P21 possible missing premise",
+   "quote": "a tam that injured a person still pays only from its body",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "כאבות לשלם ממיטב"
+   },
+   "problem": "No field says why paying only from the body keeps this ox off the list: the listed primary categories pay from the best.",
+   "fix": "Add that primary categories pay from the best, so this case is not a separate one.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 190,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Printed Hebrew letters against the Vilna page",
+  "Verse numbers checked from memory, not an external text"
+ ]
+}

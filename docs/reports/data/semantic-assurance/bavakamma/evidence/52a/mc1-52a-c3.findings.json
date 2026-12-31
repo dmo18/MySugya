@@ -1,0 +1,310 @@
+{
+ "reviewId": "mc1-52a-c3",
+ "daf": "52a",
+ "pageReading": "Lines 1-5: end of the statement begun on 51b, handing over the key acquires; the Gemara asks money or possession, and answers possession, the key standing for 'go, take possession and acquire'. 5-10: Reish Lakish for Rabbi Yannai, the same for a flock and its mashkuchit; the acquiring is by pulling. 10-14: mashkuchit is a bell, or per Rabbi Yaakov the leading goat, like the Galilean's saying before Rav Chisda. 14-23 Mishnah: first covered, second found it open and left it, second liable; proper cover exempt, improper liable; forward from the digging sound liable, backward exempt; liable for animal, exempt for gear; liable for a deaf, insane or young ox; exempt for boy, girl, slave, maidservant. 24-27: until when is the first exempt: Rav, to know; Shmuel, to be informed; Rabbi Yochanan, also to hire workers, cut cedars and cover. 27-30: how did it fall under a proper cover? Rabbi Yitzchak bar bar Chana: it rotted from inside. 30-38: cover fit for oxen, not camels; camels weakened it and oxen fell; common is negligence, uncommon is beyond control, occasional is the question. 39-42: proof from the Mishnah (exempt) begins; proper for both is set aside; proper for oxen, cut off at the catchword. The question is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yaakov says in the name of Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אמר ריש לקיש משום ר' ינאי"
+   },
+   "problem": "The flock ruling is said by Reish Lakish in the name of Rabbi Yannai, not by Rabbi Yaakov. The page summary has it right, so the screen also contradicts itself.",
+   "fix": "Reish Lakish says in the name of Rabbi Yannai"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yaakov, in the name of Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אמר ריש לקיש משום ר' ינאי"
+   },
+   "problem": "Wrong speaker for the flock ruling; the step's own link note says Reish Lakish.",
+   "fix": "Reish Lakish, in the name of Rabbi Yannai"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8, P3",
+   "quote": "Rabbi Yaakov, in the name of Rabbi Yannai",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אמר ריש לקיש משום ר' ינאי"
+   },
+   "problem": "The ruling is credited to the wrong sage.",
+   "fix": "Reish Lakish, in the name of Rabbi Yannai"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Reish Lakish says it is the goat that goes at the head of the flock",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ר' יעקב אומר עיזא דאזלא בריש עדרא"
+   },
+   "problem": "The leading goat explanation is Rabbi Yaakov's, not Reish Lakish's.",
+   "fix": "Rabbi Yaakov says it is the goat that goes at the head of the flock"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Reish Lakish",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     11,
+     12
+    ],
+    "quote": "ר' יעקב אומר עיזא דאזלא בריש עדרא"
+   },
+   "problem": "The leading goat explanation is said by Rabbi Yaakov.",
+   "fix": "Rabbi Yaakov"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "One fall can be split in three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     22
+    ],
+    "quote": "חייב על הבהמה ופטור על הכלים"
+   },
+   "problem": "The Mishnah splits the fall into two parts, animal and gear; the sentence itself lists only two.",
+   "fix": "One fall can be split in two"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "When camels come from time to time, is he negligent, or was it beyond his control? On this amud the question stays open.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "דאתו לפרקים מי אמרינן כיון דאתיין לפרקים"
+   },
+   "problem": "The camels question belongs to the next topic (lines 30 to 42), not to lines 24 to 27 about the time of the first person's exemption. It reads here as part of that dispute.",
+   "fix": "Delete these sentences, or say: The Gemara does not decide between them on this amud."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.resolution"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "explains the baraita's proper cover",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27,
+     28
+    ],
+    "quote": "כסהו כראוי ונפל לתוכו שור או חמור ומת פטור"
+   },
+   "problem": "The line he explains is quoted from the Mishnah (lines 16 to 17), not from a baraita.",
+   "fix": "explains the Mishnah's proper cover"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yitzchak bar bar Chana",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "מי אמרינן כיון דאתיין לפרקים פושע הוא"
+   },
+   "problem": "This is one side of the anonymous question. Rabbi Yitzchak bar bar Chana spoke only on lines 29 to 30, about the cover rotting.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "an ox or a donkey fell in and died, he is obligated",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     39,
+     40
+    ],
+    "quote": "שור או חמור ומת פטור"
+   },
+   "problem": "The Mishnah says he is exempt. The reversed word destroys the proof.",
+   "fix": "an ox or a donkey fell in and died, he is exempt"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Yitzchak.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "אנוס הוא ת\"ש כסהו כראוי"
+   },
+   "problem": "No line of the page gives such a ruling. Rabbi Yitzchak bar bar Chana only explains how the animal fell, and the topic is open at the foot of the amud, so this field must be empty.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "and the first is obligated",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "והראשון פטור"
+   },
+   "problem": "Rashi says the first is exempt.",
+   "fix": "and the first is exempt"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[22].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "if the first did cover it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     22
+    ],
+    "quote": "לא כסהו ראשון"
+   },
+   "problem": "The negative is dropped. Rashi speaks of a case where the first did not cover it, and therefore both are liable.",
+   "fix": "if the first did not cover it"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[34].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "he came and saw it, he is exempt until they inform him. And the first version is the right one.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     34
+    ],
+    "quote": "הבור ואפילו שור שהוא פקח דאמר"
+   },
+   "problem": "The English belongs to Rashi 62. This line says \"the pit; and even for an alert ox, about which it says\".",
+   "fix": "the pit; and even for an alert ox, about which it says"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[62].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "the pit; and even for an alert ox, about which it says",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     62
+    ],
+    "quote": "בא וראהו פטור עד שיודיעוהו ולשון ראשון כשר"
+   },
+   "problem": "The English belongs to Rashi 34. This line says that even if he came and saw it he is exempt until informed, that the first version is right, and that the second is not given so long a time.",
+   "fix": "he came and saw it, he is exempt until they inform him. And the first version is the right one. \"And cut cedar trees, etc.\" - but to the second, who came and used it, we do not give so long a time, for"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 514,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "Whether 'fell backward' in the Mishnah means into the pit, as the shown English of l18 says: the Hebrew of this page does not say, and Rashi refers to the later Gemara.",
+  "Rashi's references to 54b and Bava Batra 76b were not looked up."
+ ]
+}

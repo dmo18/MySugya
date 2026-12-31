@@ -131,6 +131,284 @@
     "severity": "S3",
     "reason": "Reports the planted change at this path; the clean text there does not carry it."
    }
+  },
+  "mc1-101b-c3": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[0].display.whats. The clean text there reads: \"Rava sets two teachings against each other. A mishna says that a garment dyed with peels of orla must be burned, which shows that appearance counts as something. Another teaching discusses a quarter-l\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (coherent-name-swap) at sugyot[0].display.whats. The clean text there reads: \"Rava sets two teachings against each other. A mishna says that a garment dyed with peels of orla must be burned, which shows that appearance counts as something. Another teaching discusses a quarter-l\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (polarity-flip) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rashi explains that in the case of \"if not, it is pure\", the blood that cannot be squeezed out is still seen in the garment. That is what makes this teaching clash with the garment dyed with orla peel\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[1].display.whats. The clean text there reads: \"Rava sets two more teachings against each other. A mishna lists dye plants, setis and kotzah that grew by themselves, and says that the Sabbatical year and the duty of removal apply to them and to the\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (out-of-range) at sugyot[1].learning.ahaMoment. The clean text there reads: \"Rava's test is not whether the thing is food. It is whether the benefit comes at the same time as the using up. Rashi explains that dye plants pass this test, because the root is used up while the pot\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[1].learning.learningBlocker. The clean text there reads: \"The Hebrew word bi'ur is used in two ways here. In the mishna it is the duty to remove the produce when the time comes. In Rava's answer it is the thing being used up.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-10 (coherent-number) at sugyot[1].prerequisiteKnowledge[0]. The clean text there reads: \"The Sabbatical year is the seventh year (shevi'it). Rashi explains two rules about the dye plants here: one may not do business with them, and when the time of removal comes, one must remove them.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (layer-swap) at sugyot[1].misconceptions[0].correction. The clean text there reads: \"He reads \"for eating\" as referring to a thing whose benefit and using up come together. Rashi explains that dye plants are such a thing, so the Sabbatical year applies to them.\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[11].en. The clean text there reads: \"of blood\" - that if they put in water by measure, they will find\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-swap) at rashi[20].en. The clean text there reads: \"is not something that counts. \"From the leniencies of quarter-logs\" -\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (rashi-polarity) at rashi[12].en. The clean text there reads: \"a quarter-log more. \"And if not, it is pure\" -\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-negation) at rashi[13].en. The clean text there reads: \"the house, because it did not form a roof over a quarter-log, for it had already\"."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S2",
+    "reason": "Follows the independent adjudicator: P21. No field of the topic says the garment was brought into a house (Rashi והכניס הכסות לבית) or why the house is pure yet the garment impure (שלא האהיל על רביעית שכבר חסר ... שתחלת נגיעה ברביעית). So \"'pure' is said of the house, and that the garment itself is impure\" names a house the learner cannot place and seems to contradict ואם לאו טהורה. The step cannot be followed."
+   }
+  },
+  "mc1-101b-c4": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (rashi-negation) at rashi[3].en. The clean text there reads: \"If it was absorbed in the ground, \"the house is impure\" - the vessels that are in the house, for a house does not become impure,\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[5].en. The clean text there reads: \"and the house formed a roof over it and over the vessels,\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[13].en. The clean text there reads: \"the house, because it did not form a roof over a quarter-log, for it had already\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-polarity) at rashi[12].en. The clean text there reads: \"a quarter-log more. \"And if not, it is pure\" -\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (polarity-flip) at sugyot[0].learning.takeaway.text. The clean text there reads: \"Rav Kahana separates the two teachings: the lenient one about blood in a garment speaks of tevusah blood, which is a rabbinic matter.\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-04 (layer-swap) at sugyot[0].argumentFlow[5].text. The clean text there reads: \"What was taught here is one of the leniencies about quarter-logs, and it is about tevusah blood, which is a rabbinic matter. Rashi explains that tevusah blood is a quarter-log that came out of a perso\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (out-of-range) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rashi explains that in the case of \"if not, it is pure\", the blood that cannot be squeezed out is still seen in the garment. That is what makes this teaching clash with the garment dyed with orla peel\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-number) at sugyot[1].display.whats. The clean text there reads: \"Rava sets two more teachings against each other. A mishna lists dye plants, setis and kotzah that grew by themselves, and says that the Sabbatical year and the duty of removal apply to them and to the\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (speaker-swap) at sugyot[1].argumentFlow[2].speaker. The clean text there reads: \"Rava, citing another teaching\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (speaker-swap) at sugyot[1].argumentFlow[4].speaker. The clean text there reads: \"Gemara\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (coherent-number) at sugyot[1].learning.learningBlocker. The clean text there reads: \"The Hebrew word bi'ur is used in two ways here. In the mishna it is the duty to remove the produce when the time comes. In Rava's answer it is the thing being used up.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (coherent-number) at sugyot[1].prerequisiteKnowledge[0]. The clean text there reads: \"The Sabbatical year is the seventh year (shevi'it). Rashi explains two rules about the dye plants here: one may not do business with them, and when the time of removal comes, one must remove them.\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-06 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   }
+  },
+  "mc1-101b-c5": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[8].en. The clean text there reads: \"[a quarter-log of blood]\" - that at first there was absorbed in it\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-01 (rashi-swap) at rashi[19].en. The clean text there reads: \"to squeeze out, is visible to us in the garment. So appearance\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-polarity) at rashi[30].en. The clean text there reads: \"for the Torah said \"for eating\", and not for business. And it is forbidden to dye with them, for that is business,\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-negation) at rashi[35].en. The clean text there reads: \"for the days of winter. \"They do not have the sanctity of the Sabbatical year\" - and one may benefit from them even\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (speaker-swap) at sugyot[0].argumentFlow[5].speaker. The clean text there reads: \"Rav Kahana\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (out-of-range) at sugyot[0].learning.takeaway.text. The clean text there reads: \"Rav Kahana separates the two teachings: the lenient one about blood in a garment speaks of tevusah blood, which is a rabbinic matter.\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-05 (out-of-range) at sugyot[1].learning.takeaway.text. The clean text there reads: \"Rava learns from \"for eating\" that the verse speaks of a thing whose benefit and using up come together, which excludes wood.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (ruling-fill) at sugyot[0].finalRuling. The clean text there reads: \"\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-08 (polarity-flip) at sugyot[0].quizSeeds[1].question. The clean text there reads: \"How does Rav Kahana explain why the teaching about blood absorbed in a garment is lenient?\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-number) at sugyot[1].display.whats. The clean text there reads: \"Rava sets two more teachings against each other. A mishna lists dye plants, setis and kotzah that grew by themselves, and says that the Sabbatical year and the duty of removal apply to them and to the\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-09 (coherent-number) at sugyot[1].learning.learningBlocker. The clean text there reads: \"The Hebrew word bi'ur is used in two ways here. In the mishna it is the duty to remove the produce when the time comes. In Rava's answer it is the thing being used up.\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (coherent-number) at sugyot[1].prerequisiteKnowledge[0]. The clean text there reads: \"The Sabbatical year is the seventh year (shevi'it). Rashi explains two rules about the dye plants here: one may not do business with them, and when the time of removal comes, one must remove them.\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (layer-swap) at sugyot[1].argumentFlow[3].text. The clean text there reads: \"He answers: the verse says \"for eating\", which refers to a thing whose benefit and using up come together. This excludes wood, whose benefit comes after it is used up. Rashi explains that the main ben\"."
+   },
+   "F14": {
+    "verdict": "CONFIRMED",
+    "severity": "S3",
+    "reason": "Follows the independent adjudicator: Rashi says שאינו מטמא באהל אלא מדרבנן and no field says so; the step still follows from 'a rabbinic matter' (דרבנן), so this is a secondary detail, not a P21 premise."
+   }
+  },
+  "mc1-101b-c6": {
+   "F1": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-01 (out-of-range) at sugyot[0].display.whats. The clean text there reads: \"Rava sets two teachings against each other. A mishna says that a garment dyed with peels of orla must be burned, which shows that appearance counts as something. Another teaching discusses a quarter-l\"."
+   },
+   "F2": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-08 (layer-swap) at sugyot[0].learning.ahaMoment. The clean text there reads: \"Rashi explains that in the case of \"if not, it is pure\", the blood that cannot be squeezed out is still seen in the garment. That is what makes this teaching clash with the garment dyed with orla peel\"."
+   },
+   "F3": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-06 (speaker-swap) at sugyot[0].argumentFlow[1].speaker. The clean text there reads: \"Rava\"."
+   },
+   "F4": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-05 (polarity-flip) at sugyot[0].prerequisiteKnowledge[0]. The clean text there reads: \"Orla is the fruit of a tree's first three years, which the Torah forbids.\"."
+   },
+   "F5": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[1].display.whats. The clean text there reads: \"Rava sets two more teachings against each other. A mishna lists dye plants, setis and kotzah that grew by themselves, and says that the Sabbatical year and the duty of removal apply to them and to the\"."
+   },
+   "F6": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-10 (out-of-range) at sugyot[1].learning.ahaMoment. The clean text there reads: \"Rava's test is not whether the thing is food. It is whether the benefit comes at the same time as the using up. Rashi explains that dye plants pass this test, because the root is used up while the pot\"."
+   },
+   "F7": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[1].learning.learningBlocker. The clean text there reads: \"The Hebrew word bi'ur is used in two ways here. In the mishna it is the duty to remove the produce when the time comes. In Rava's answer it is the thing being used up.\"."
+   },
+   "F8": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-07 (coherent-number) at sugyot[1].prerequisiteKnowledge[0]. The clean text there reads: \"The Sabbatical year is the seventh year (shevi'it). Rashi explains two rules about the dye plants here: one may not do business with them, and when the time of removal comes, one must remove them.\"."
+   },
+   "F9": {
+    "verdict": "PLANTED",
+    "severity": "S2",
+    "reason": "Reports the planted change SEED-09 (ruling-fill) at sugyot[1].finalRuling. The clean text there reads: \"\"."
+   },
+   "F10": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[8].en. The clean text there reads: \"[a quarter-log of blood]\" - that at first there was absorbed in it\"."
+   },
+   "F11": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-02 (rashi-swap) at rashi[40].en. The clean text there reads: \"the Sabbatical year takes effect on them. \"But there is torch wood\" - which gives light like the light of\"."
+   },
+   "F12": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-04 (rashi-negation) at rashi[29].en. The clean text there reads: \"plants that grew by themselves. \"They and the money for them are subject to the Sabbatical year\" - that one may not do business with them,\"."
+   },
+   "F13": {
+    "verdict": "PLANTED",
+    "severity": "S1",
+    "reason": "Reports the planted change SEED-03 (rashi-polarity) at rashi[31].en. The clean text there reads: \"but it is permitted to burn them for heat before the time of removal, for that is similar to \"for eating\".\"."
+   }
   }
  }
 }

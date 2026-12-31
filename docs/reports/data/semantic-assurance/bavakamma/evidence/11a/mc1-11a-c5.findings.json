@@ -1,0 +1,315 @@
+{
+ "reviewId": "mc1-11a-c5",
+ "daf": "11a",
+ "pageReading": "Lines 1-2: end of the baraita begun on 10b: he brings witnesses that it was torn through no fault and is free; Abba Shaul says he brings the torn animal to court. Lines 2-4: the Gemara proposes that they dispute whether loss in the carcass's value falls on the injured or the damager (Rashi: Abba Shaul holds the injured, the first Tanna the damager). Lines 4-5: no, all put it on the injured, and they dispute the work of bringing the carcass. Lines 5-7: supporting baraita of Others: the pit owner must raise the ox. Lines 8-13: Abaye asks when this is needed; if worth one in the pit and four at the edge he works for himself; Rava: when it is one in both; proof from the saying about a beam. Lines 14-16: Shmuel: no valuing for thief or robber, only for damages, and I say also a borrower, and Abba (Rav) agrees. Lines 16-19: two opposite readings. Lines 19-21: Rav made a borrower pay a good axe, so no valuing. Lines 21-23: rather, Rav Kahana and Rav Asi objected and he was silent, so one values. Lines 23-27: Ulla for Rabbi Elazar values for thief and robber, Rav Pappi does not; law: not for thief or robber, but for a borrower, like Rav Kahana and Rav Asi. Lines 27-29: Ulla for Rabbi Elazar: afterbirth over two days, count from the first. Lines 29-32: Rava: that strictness leads to leniency; she is concerned from the first but counts from the second. Lines 32-35: what is new, a Mishnah already teaches that no part of an afterbirth is without a child. Lines 35-36: from the Mishnah I would have said, cut off; 36 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "that she counts fourteen days of a girl together with the first day, and blood",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "יביאהו עד יביא העדודה"
+   },
+   "problem": "The English belongs to a later Rashi (entry 50, on counting impurity). This line explains the verse \"he shall bring it ad\" with Genesis 49.",
+   "fix": "\"he shall bring it ad\", he shall bring the torn animal, as it is written (Genesis 49), \"In the morning he shall eat ad\","
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[50].en"
+   ],
+   "severity": "S1",
+   "rule": "S1, P7 wrong translation",
+   "quote": "he shall bring the torn animal, as it is written (Genesis 49)",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     50
+    ],
+    "quote": "שתהא סופרת י\"ד של נקבה עם יום הראשון"
+   },
+   "problem": "The English belongs to Rashi entry 4 (the torn animal). This line explains that she counts fourteen days of a girl including the first day.",
+   "fix": "pure from the first\" - that she counts fourteen days of a girl together with the first day, and blood"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word, P7",
+   "quote": "he should be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9
+    ],
+    "quote": "יהא חייב"
+   },
+   "problem": "The Hebrew says he should be liable. Read whole: Abba Shaul surely does not disagree to say that even without fault he is liable.",
+   "fix": "he should be liable, for a paid guard is not liable"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[57].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative, P7",
+   "quote": "surely she does count from the first",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     57
+    ],
+    "quote": "ודאי לא מניא מראשון"
+   },
+   "problem": "The Hebrew says she surely does not count from the first, since most of it may have come out only on the second day.",
+   "fix": "And as for counting, surely she does not count from the first, for perhaps most of it did not come out until the second,"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source layer",
+   "quote": "who does not learn this from the Mishnah",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     17,
+     19
+    ],
+    "quote": "לאוקמי לקרא להך דרשה"
+   },
+   "problem": "Rashi says the first Tanna does not learn this lesson from the verse. No Mishnah is involved.",
+   "fix": "The other is the first Tanna, who does not learn this from the verse."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Others, in a baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "והכא בטורח נבילה קמיפלגי"
+   },
+   "problem": "The rejection \"No, everyone agrees\" is spoken by the Gemara. \"Others\" speak only in the baraita cited next.",
+   "fix": "Gemara"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a zuz in the pit and five at its edge",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ואגודא שויא ארבע"
+   },
+   "problem": "The Gemara says it is worth four at the edge.",
+   "fix": "a zuz in the pit and four at its edge"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "at its edge it is worth five",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "ואגודא שויא ארבע"
+   },
+   "problem": "The Gemara says it is worth four at the edge.",
+   "fix": "at its edge it is worth four"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "P3, invented ruling",
+   "quote": "Abaye's view is the halacha.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "לא צריכא דבבירא שויא זוזא"
+   },
+   "problem": "These lines state no halacha. Abaye only asks, and Rava answers him.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[3].text",
+    "sugyot[2].argumentFlow[5].text",
+    "sugyot[2].misconceptions[0].correction"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong name, P8",
+   "quote": "Rav Kahana and Rav Pappi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     22
+    ],
+    "quote": "רב כהנא ורב אסי"
+   },
+   "problem": "The sages who objected to Rav, and whom the law follows, are Rav Kahana and Rav Asi.",
+   "fix": "Rav Kahana and Rav Asi"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[4].speaker",
+    "sugyot[2].argumentFlow[4].text",
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rav Asi",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רב פפי אמר אין שמין"
+   },
+   "problem": "The one who disagrees with Ulla and says that one does not value for a thief and a robber is Rav Pappi.",
+   "fix": "Rav Pappi"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "too stringent about its end",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30
+    ],
+    "quote": "חומרא דאתי לידי קולא"
+   },
+   "problem": "Rava objects that the strictness leads to a leniency, so the end becomes too lenient, not too stringent.",
+   "fix": "Can being strict about the start of a count make you too lenient about its end?"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic range",
+   "quote": "The rule about the work of the carcass is needed for a case where bringing it up does not raise its price.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "צריכא דבבירא שויא זוזא"
+   },
+   "problem": "This sentence belongs to the earlier topic of the carcass in the pit (lines 8 to 13). Nothing in lines 27 to 36 speaks of it.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, name given in another field",
+   "quote": "What does he teach us?",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     53,
+     54
+    ],
+    "quote": "מאי קמ\"ל. עולא דאמר חוששת"
+   },
+   "problem": "\"He\" follows directly on Rava's words, but Rashi says it is Ulla. Only the ahaMoment field says that the question is about Ulla's law.",
+   "fix": "What does Ulla teach us?",
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-011a-l14].en"
+   ],
+   "severity": "S3",
+   "rule": "S3 gloss settles a reading the Gemara leaves open",
+   "quote": "that they appraise the item or animal",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-011a-l14",
+    "quote": "וַאֲנִי אוֹמֵר: אַף לְשׁוֹאֵל"
+   },
+   "problem": "The gloss already reads Shmuel as saying that one values for a borrower, while the next segment asks whether he meant that or the opposite.",
+   "fix": "And I say: even for a borrower, and Abba concedes to me.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 440,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Outside references in the shown English and in Rashi (Nidda, Hullin, Bava Metzia folios) were not looked up, since only the packet may be used."
+ ]
+}

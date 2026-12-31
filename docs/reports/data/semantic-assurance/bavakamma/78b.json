@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "78b",
- "candidateFingerprint": "8d99c52717a5b7e2d83e3910125161ebe3b4abf77625934eaeaf2e1c2e9e78a6",
+ "candidateFingerprint": "3faf1c5c11a869ad06d0a287b3e1d2d8e1afd2e98e31bd3a0448654fb7f2bfe0",
  "layerFingerprints": {
-  "writeup": "c3ac448c19fcd2c85bd2d0e990ed0f81ce424fa7781b8134934acdacd5a60050",
+  "writeup": "0bbc7a495b69fe833034bee88931c578041613407de62b7fb2ca34ea243b15ea",
   "rashiEn": "eb91b7952b95c9455d7269730e87d6411675b74fc669bbedd663ee8698a2dbfa",
   "rashiLink": "04c8b32f5a5fbf3512968c8198ad2631d46da5266b5b0980e3eac0cba6ab80dc",
-  "segmentEn": "470c468033a9cc3dc5049ef2c1b687862c0730847754917294f563d8b1d42150",
+  "segmentEn": "d02e47cee768d75c498ab486c004678d3a78e1312c0c3496cc1c2c13ad435642",
   "layout": "b26bb92ccbcdc186eafe0c337d14bb3ef7abd735078dcd9f9680ecc23d1b47c8",
   "rashiHe": "888d63fc12579ecfab2bab36cd34b4977fb004903937680373b9c45c32535385"
  },
@@ -197,16 +197,83 @@
     "handback": "13cac2efefdc3f39b203d878c1ff5b60ea2e093c458c83d13ae5fc1655fe2d68"
    },
    "ledgerEntries": 306,
-   "ledgerClaims": 469,
+   "ledgerClaims": 469
+  },
+  {
+   "reviewId": "mc1-78b-c7",
+   "contextId": "a1413f898922bfda5",
+   "role": "confirmation",
+   "candidateFingerprint": "3faf1c5c11a869ad06d0a287b3e1d2d8e1afd2e98e31bd3a0448654fb7f2bfe0",
+   "reviewerModel": "opus",
+   "agentId": "a1413f898922bfda5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "9dc2283238e5c01f31e2de10a445f0c9c6208d955928860518b6ecd80d565aaf",
+    "handback": "89a985d5a1adc355d6fd7e2f5be7a6f623a454f35baa22c3d5dbcb9c0c51c87c",
+    "key": "cbbb126041ffe8a807a2855e7e042512a7efe5ec9c78f5f2004e9437849c507e"
+   }
+  },
+  {
+   "reviewId": "mc1-78b-c8",
+   "contextId": "a24deea509399d54c",
+   "role": "confirmation",
+   "candidateFingerprint": "3faf1c5c11a869ad06d0a287b3e1d2d8e1afd2e98e31bd3a0448654fb7f2bfe0",
+   "reviewerModel": "sonnet",
+   "agentId": "a24deea509399d54c",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "42c0a8b230c26b047dd49c6ca051da759ca7df7556165c9b2ea7e29ec724fdb0",
+    "handback": "c54147a6ecb421cd0ac897fafd17afb8fcd0419846be2f1ff39a179b3f838dfe",
+    "key": "42d84dca5479ac3c1152edb22010d4d025da1f3c543eef7509114ca5b2d813f7"
+   }
+  },
+  {
+   "reviewId": "mc1-78b-l4",
+   "contextId": "a3c228a490a0c0dc3",
+   "role": "ledger",
+   "candidateFingerprint": "3faf1c5c11a869ad06d0a287b3e1d2d8e1afd2e98e31bd3a0448654fb7f2bfe0",
+   "reviewerModel": "opus",
+   "agentId": "a3c228a490a0c0dc3",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "2f3f12608ab129af140477e0baff7eb737f65d659be436b86db700805a8b012d",
+    "handback": "ba8a6b0585f5aa2ef8209c9c92fd39e8a54d4ed1120cc18fff7ad36ea4e518dc"
+   },
+   "ledgerEntries": 306,
+   "ledgerClaims": 452,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "3021f3430be65979e9f4a59a0d7ee8a721778b423d3129a61d52653e1e78f06a",
- "independentRulingsSha256": "28e71ab2be9bf849dd851529642df8e8214e58bc6968292b5af5342836cc8552",
+ "adjudicationSha256": "5081847164cfe5cf185b126537742545c5161c1bb50d10c3a33d7c2bcf9c7409",
+ "independentRulingsSha256": "22f6f2e574d6fa7a84cc91384a3ba5f2b0c4e28f30d3be2134300ce547ea0fbe",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 0
+  "S3": 1
  },
  "ownerFlaggedFindings": [
   "mc1-78b-c1 F13",
@@ -225,10 +292,7 @@
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
   "The final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
-  "Version 2 corrects the shown Sefaria English of l34 after an outside check. Version 3 rewords one sentence of topic 1 that could be read as giving the two sides of Rava's question to the Sages of the Mishnah."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Version 2 corrects the shown Sefaria English of l34 after an outside check. Version 3 rewords one sentence of topic 1 that could be read as giving the two sides of Rava's question to the Sages of the Mishnah.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text."
+ ]
 }

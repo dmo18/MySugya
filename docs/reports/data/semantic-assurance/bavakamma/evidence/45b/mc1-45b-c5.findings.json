@@ -1,0 +1,232 @@
+{
+ "reviewId": "mc1-45b-c5",
+ "daf": "45b",
+ "pageReading": "Lines 1-4: the Gemara, continuing from 45a, objects that the baraita on four watchmen fits neither view of a renter: if like an unpaid watchman, list the renter as an exception; if Rabbi Yehuda, say all are exempt from kofer for a mu'ad. 4-7: Rav Huna bar Chinnana: it is Rabbi Eliezer, who agrees with Rabbi Yehuda on a renter. 7-10: Abaye: Rabbi Meir, by Rabbah bar Avuh's reversed version. 11-19: Rabbi Elazar on an unpaid watchman, liable if the ox damaged and exempt if it was injured; the Gemara's dilemma; Rava: he accepted, and knew it was a gorer. 20-24 Mishnah: tied or locked in properly: Rabbi Meir liable for both; Rabbi Yehuda liable for a tam, exempt for a mu'ad, from the verse; Rabbi Eliezer only a knife. 25-30: reason of Rabbi Meir: oxen not presumed guarded, tam reduced, mu'ad superior, tam from mu'ad by goring. 30-36: Rabbi Yehuda: presumed guarded, amplification after amplification limits for the mu'ad only, from the extra 'it'. 36-38: Rabbi Eliezer ben Yaakov: reduced guarding exempts for both. 38-39: Rav Adda bar Ahava: the tam part stays. 39-45: Rav on right and left horn; it follows Rabbi Yehuda without Rav Adda; cut off at the foot.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats",
+    "sugyot[2].learning.coreMove",
+    "sugyot[2].learning.takeaway.text",
+    "sugyot[2].learning.ahaMoment",
+    "sugyot[2].learning.learningBlocker",
+    "sugyot[2].argumentFlow[1].speaker",
+    "sugyot[2].argumentFlow[2].speaker",
+    "sugyot[2].argumentFlow[3].speaker",
+    "sugyot[2].misconceptions[0].misconception",
+    "sugyot[2].quizSeeds[0].question",
+    "sugyot[2].quizSeeds[0].answer",
+    "sugyot[2].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Yehuda says that he is liable, whether it is a tam (an ox that has not gored three times) or a mu'ad (an ox whose owner has been warned). Rabbi Meir says that he is liable for a tam and exempt for a mu'ad",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     21,
+     23
+    ],
+    "quote": "אחד תם ואחד מועד חייב דברי ר\"מ רבי יהודה אומר תם חייב ומועד פטור"
+   },
+   "problem": "The two Sages are swapped through the whole topic. The Mishnah says Rabbi Meir holds him liable for both, and Rabbi Yehuda exempts for a mu'ad and brings the verse. Rashi 29 to 31 and the next topic agree with the Mishnah.",
+   "fix": "Exchange the names in every listed field: Rabbi Meir liable for both; Rabbi Yehuda liable for a tam, exempt for a mu'ad, with the verse as his proof."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "in his mind, for no ox stands up against it,",
+   "hebrew": {
+    "src": "r",
+    "lines": 13,
+    "quote": "לענין דמי שור לבעלים פטורין דהא"
+   },
+   "problem": "This English belongs to Rashi 19. The Hebrew here says that as regards the value of the ox to its owner they are exempt.",
+   "fix": "as regards the value of the ox to its owner they are exempt, for"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation, P7",
+   "quote": "as regards the value of the ox to its owner they are exempt, for",
+   "hebrew": {
+    "src": "r",
+    "lines": 19,
+    "quote": "אדעתיה שהרי אין שור מתיצב לנגדו"
+   },
+   "problem": "This English belongs to Rashi 13. The Hebrew here says it does not come to his mind, since no ox stands up against it.",
+   "fix": "in his mind, for no ox stands up against it,"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[29].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "for Rabbi Meir, with reduced guarding he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": 29,
+    "quote": "לר\"מ בשמירה פחותה חייב"
+   },
+   "problem": "Rashi says liable, not exempt.",
+   "fix": "in the matter: for Rabbi Meir, with reduced guarding he is liable"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Rav Adda bar Ahava and Rav find the tam part in different places: Rav Adda bar Ahava in the mu'ad itself, and Rav in an ox that is a mu'ad for its right horn and not for its left.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     40
+    ],
+    "quote": "אמר רב אדא בר אהבה לא פטר ר\"י אלא צד העדאה שבו"
+   },
+   "problem": "This sentence is about lines 38 to 44, the last topic. Nothing in lines 1 to 10 speaks of Rav Adda bar Ahava, Rav or the horns.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradiction, wrong number",
+   "quote": "an ox that has not gored four times",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "ואמר רחמנא תם ניחייב"
+   },
+   "problem": "A tam is defined here by four gorings, while the summary, the glossary and the other topics say three. Nothing on the page supports four.",
+   "fix": "an ox that has not gored three times"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states that a person does not guard his ox at all, but lets it go out.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "אין אדם משמר שורו כלל אלא מניחו ויוצא"
+   },
+   "problem": "This is Rashi's explanation, not a statement of the Gemara, which says only that ordinary oxen are not presumed guarded.",
+   "fix": "Rashi explains that a person does not guard his ox at all, but lets it go out."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Eliezer ben Yaakov (baraita)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     29
+    ],
+    "quote": "מאי טעמא דר\"מ קסבר סתם שוורים לאו בחזקת שימור קיימי ואמר רחמנא תם ניחייב"
+   },
+   "problem": "Lines 26 to 29 are the Gemara's explanation of Rabbi Meir. Rabbi Eliezer ben Yaakov first speaks on line 36, and holds that reduced guarding is enough.",
+   "fix": "Gemara, explaining Rabbi Meir"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].quizSeeds[1].answer"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "Nothing: he is completely liable.",
+   "hebrew": {
+    "src": "r",
+    "lines": 63,
+    "quote": "והזיק בקרן ימין פטור לגמרי"
+   },
+   "problem": "Rashi says that for the right horn he is completely exempt. The answer also contradicts itself.",
+   "fix": "Nothing: he is completely exempt."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling, P3",
+   "quote": "The halacha follows Rabbi Meir.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     43,
+     44
+    ],
+    "quote": "לעולם כרבי יהודה ולא סבירא ליה דרב אדא בר אהבה"
+   },
+   "problem": "The page rules for no one, and this topic explains Rav by Rabbi Yehuda, not Rabbi Meir. The discussion is also cut off, so the field must be empty.",
+   "fix": "Leave the field empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].text"
+   ],
+   "severity": "S3",
+   "rule": "P5, entailed inference; source outside the topic's lines",
+   "quote": "The watchmen still pay kofer, because for Rabbi Meir reduced guarding is not enough for a mu'ad (Rashi).",
+   "hebrew": {
+    "src": "r",
+    "lines": 29,
+    "quote": "לר\"מ בשמירה פחותה חייב"
+   },
+   "problem": "True and it follows, but Abaye does not say it and Rashi says it only on the Mishnah (line 24), not on Abaye's answer. The wording reads as if Rashi explains Abaye this way.",
+   "fix": "Say that this follows from Rabbi Meir's view in the Mishnah below, as Rashi sets it out there.",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 636,
+  "rashiLinesChecked": 64,
+  "segmentsChecked": 21
+ },
+ "notChecked": [
+  "Rashi's reference to Bava Metzia 95b and Bava Kamma 55b, and the content of 46a beyond the context lines"
+ ]
+}

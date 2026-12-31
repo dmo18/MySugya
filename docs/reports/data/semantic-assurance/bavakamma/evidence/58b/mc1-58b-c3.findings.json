@@ -1,0 +1,349 @@
+{
+ "reviewId": "mc1-58b-c3",
+ "daf": "58b",
+ "pageReading": "Line 1: last words of the 58a question (Rabbi Yirmeya), teiku. Lines 1-11: source for the Mishnah's assessment; Rav Mattana from 'and it feeds in another field'; objection that it excludes the public domain; answer from the wording; suggestion that it is all for assessment; answer from its place, learn two things. Lines 11-14: how to assess, R. Yosei bar Chanina se'ah in sixty, R. Yannai tarkav in sixty, Chizkiyah stalk in sixty. Lines 14-18: baraita, a kav or two, small garden bed, by itself? No, in sixty. Lines 18-27: second baraita, not a kav and not a beit kor; Rav Pappa: kav in sixty kav benefits and kor in sixty kor harms the damager; Rav Huna bar Manoach objects to 'beit kor' and explains in the name of Rav Acha son of Rav Ika: kav by itself benefits and kav in a beit kor harms the injured party, but in sixty. Lines 28-33: the cut palm, Exilarch 33 and a third, Rav Nachman in sixty. Lines 33-34: Rava objects, property against body. Lines 34-45: Abaye to Rava, the vineyard baraita does not mention sixty, but neither does the baraita on an animal (sapling, two and four silver; chaziz, R. Yosei HaGelili and the Sages). Line 46: catchword; the discussion is open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats",
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rabbi Yirmeya",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמר רב מתנה"
+   },
+   "problem": "The derivation from \"and it feeds in another field\" is said by Rav Mattana, not Rabbi Yirmeya. The page summary names him correctly, so the screen also contradicts itself.",
+   "fix": "Rav Mattana"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rav Mattana (continued from 58a)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "אמר רב מתנה"
+   },
+   "problem": "The question that ends in teiku belongs to Rabbi Yirmeya (58a line 21 in the context: בעי רבי ירמיה). Rav Mattana first speaks on line 2, on a different subject.",
+   "fix": "Rabbi Yirmeya (continued from 58a)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P9",
+   "quote": "Rav Mattana asked about an animal",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "ולאסטמורי בגוה תיקו"
+   },
+   "problem": "The background credits the 58a question, whose last words stand here, to Rav Mattana. The context lines of 58a (line 21) say בעי רבי ירמיה.",
+   "fix": "Rabbi Yirmeya asked about an animal"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.hint"
+   ],
+   "severity": "S2",
+   "rule": "S2 misleading, reversed word",
+   "quote": "where the owner is not exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "לאפוקי רה\"ר"
+   },
+   "problem": "The first lesson of the words is an exclusion: damage in the public domain is excluded, so they teach where the owner is exempt. The hint says the reverse, and does not fit the topic's own account of excluding the public domain.",
+   "fix": "where the owner is exempt",
+   "doubt": true
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].text",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "a kav or three",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     15
+    ],
+    "quote": "קב או קביים"
+   },
+   "problem": "The baraita says a kav or two kav, not three. The source note on the same step says two.",
+   "fix": "a kav or two"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "reads three baraitot",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "ת\"ר אין שמין קב"
+   },
+   "problem": "Only two baraitot are read in this topic: \"if it ate a kav or two kav\" (line 14) and \"we do not assess a kav\" (line 18).",
+   "fix": "reads two baraitot"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The second is explained in three ways",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "רב הונא בר מנוח משמיה דרב אחא בריה דרב איקא הכי קתני"
+   },
+   "problem": "The second baraita gets two explanations, Rav Pappa's and that of Rav Huna bar Manoach in the name of Rav Acha son of Rav Ika. The summary says two ways.",
+   "fix": "The second is explained in two ways"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "between three assessments that are rejected",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "אין שמין קב בפני עצמו מפני שמשביח ניזק ולא קב בבית כור"
+   },
+   "problem": "Rav Huna bar Manoach's explanation rejects two assessments, a kav by itself and a kav in a beit kor. The sentence itself lists only two.",
+   "fix": "between two assessments that are rejected"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[3].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer credited",
+   "quote": "The Gemara states: what the animal ate, in sixty measures of the same size.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "מה שאכלה בס' שיעורין כמותו"
+   },
+   "problem": "This explanation is Rashi's. The Gemara says only \"a stalk in sixty stalks\".",
+   "fix": "Rashi explains: what the animal ate, in sixty measures of the same size."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Ika.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     24,
+     25
+    ],
+    "quote": "משמיה דרב אחא בריה דרב איקא"
+   },
+   "problem": "No line of the topic states a halachic ruling, and the topic's resolution says the Gemara does not choose between the opinions. Also, the explanation is by Rav Acha son of Rav Ika, not Rav Ika.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 rests on lines outside the topic's range",
+   "quote": "In Rav Huna bar Manoach's explanation, assessing in sixty stands between two assessments that are rejected",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     25,
+     27
+    ],
+    "quote": "אין שמין קב בפני עצמו מפני שמשביח ניזק ולא קב בבית כור"
+   },
+   "problem": "This sentence belongs to the previous topic (lines 25 to 27). It is outside lines 28 to 46 and has no part in the exchange of Rava and Abaye.",
+   "fix": "Delete the sentence, or replace it with one on this topic: the second baraita is about an animal and also does not mention sixty."
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[5].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "אמר ליה אביי לרבא"
+   },
+   "problem": "The question about the vineyard baraita is asked by Abaye to Rava, not by Rav Nachman.",
+   "fix": "Abaye, to Rava"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[15].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "he would pay",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15,
+     16
+    ],
+    "quote": "לא היה משלם כלום"
+   },
+   "problem": "The negation is dropped. Rashi says he would not pay anything, because a small bare patch is not noticeable in sixty se'ah. Read with the next line the English says he would pay anything.",
+   "fix": "they were worth and how much they are worth [now], he would not pay"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[36].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong text, P7",
+   "quote": "in the last chapter of Ketubot. \"Young green grain\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     36
+    ],
+    "quote": "מפני שפוגם מזיק. לפי שאדם"
+   },
+   "problem": "The English belongs to Rashi line 56. This line says \"Because this harms the one who did the damage\", because a person.",
+   "fix": "\"Because this harms the one who did the damage\" - because a person"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[56].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong text, P7",
+   "quote": "\"Because this harms the one who did the damage\" - because a person",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56
+    ],
+    "quote": "בפרק בתרא דכתובות: חזיז"
+   },
+   "problem": "The English belongs to Rashi line 36. This line ends the reference for Admon and Chanan and opens the comment on chaziz.",
+   "fix": "in the last chapter of Ketubot. \"Young green grain\" -"
+  },
+  {
+   "id": "F16",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[49].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 opposite of the Hebrew, P7",
+   "quote": "to be stringent with the one who did the damage",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     49
+    ],
+    "quote": "להקל על המזיק"
+   },
+   "problem": "Rashi says that assessing in sixty is a leniency for the one who did the damage. The English says the opposite, and contradicts the write-up of Rava's step.",
+   "fix": "to be lenient with the one who did the damage"
+  },
+  {
+   "id": "F17",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-058b-l28].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss, minor",
+   "quote": "growing out of a single root",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-058b-l28",
+    "quote": "תָּאלָתָא בְּקִינָּא"
+   },
+   "problem": "The gloss makes the three palms grow from one root. The Hebrew says only that they stood in a cluster, and Rashi 46 to 47 explains three palms one beside the other.",
+   "fix": "standing together in a cluster, one beside the other",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 284,
+  "rashiLinesChecked": 60,
+  "segmentsChecked": 19
+ },
+ "notChecked": [
+  "The Hebrew letters against a printed Vilna page",
+  "Whether 'Persian law' and the Jerusalem decrees are described the same way in outside sources"
+ ]
+}

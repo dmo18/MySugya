@@ -1,0 +1,338 @@
+{
+ "reviewId": "mc1-115a-c3",
+ "daf": "115a",
+ "pageReading": "Lines 1-3: end of a ruling begun on 114b (by Rava, 114b line 55): no need to search so much. Objection: perhaps he needed money and sold. Rav Ashi: a report of theft went out in the city.\nLines 3-9: stole and sold and the thief was then identified. Rav for Rabbi Chiyya: claim with the first (thief). Rabbi Yochanan for Rabbi Yannai: with the second (buyer). Rav Yosef: no dispute, before despair the second, after despair the first, and both hold Rav Chisda.\nLines 9-16: Abaye objects from the priestly gifts, which are like before despair; Mishnah on innards; Rav: if the butcher weighed, the claim is with the butcher. Answer: also with the butcher, since gifts can be stolen.\nLines 16-19: for Abaye the dispute is Rav Chisda's rule (Rashi: Rav rejects it). Rav Zevid: despair came in the buyer's hand; dispute whether change of possession and then despair acquires.\nLines 19-28: Rav Pappa: the cloak returns to its owner by all; the dispute is the market provision. Objection from Rav Huna and Chanan the Wicked; answer, cannot be paid by him, so as if not identified. Rava: no provision for a well-known thief; Chanan was known for wickedness, not theft.\nLines 28-34: debt and credit, no provision; pledge 200 for 100, yes; equal pledge, Ameimar no, Mar Zutra yes, halakha yes; sale at equal value yes; worth 100 for 200, Rav Sheshet no, Rava yes; halakha in all yes except debt and credit.\nLines 34-41: Avimi bar Nazi, four zuz and then four more; Ravina rules, Rav Kohen objects, Rabbi Abbahu: halakha like Rav Kohen.\nLines 41-47: scroll sold for 80 and then 120. Abaye: owner pays 80, last buyer takes 40 from the Pappunya man. Rava objects: owner pays 120 and collects 40 and 80.\nLines 47-49: new Mishnah, wine poured out to save honey, cut off; line 49 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker",
+    "sugyot[0].display.whats",
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution",
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].misconceptions[0].misconception",
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר רב אשי הרי יצא לו שם גניבה בעיר"
+   },
+   "problem": "The answer about the report of theft is Rav Ashi's, not Rava's. The page summary, the shown English and the step's own source note say Rav Ashi.",
+   "fix": "Rav Ashi"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P15",
+   "quote": "Rav Ashi (continued from 114b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "לא צריך לאהדורי עליה כולי האי"
+   },
+   "problem": "The opening ruling continues the statement on 114b line 55, אמר רבא לא שנו אלא בעל הבית העשוי למכור כליו. The speaker is Rava; Rav Ashi answers the objection to it.",
+   "fix": "Rava (continued from 114b)"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P9, P15",
+   "quote": "Rav Ashi says that this was taught about a householder who usually sells his utensils",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "לא צריך לאהדורי עליה כולי האי"
+   },
+   "problem": "The previous amud (114b line 55) names Rava as the one who limits the Mishnah to a householder who usually sells his utensils. The background item contradicts it.",
+   "fix": "Rava says that this was taught about a householder who usually sells his utensils"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Chisda.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "במאי פליגי בדרב חסדא"
+   },
+   "problem": "No line of this topic rules like Rav Chisda. For Abaye his rule is the very thing in dispute, and the topic's resolution says that the lines do not decide.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[7].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that Rav does not hold like Rav Chisda.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     26
+    ],
+    "quote": "דרב לית ליה דרב חסדא"
+   },
+   "problem": "The Gemara says only that the dispute is about Rav Chisda's rule. That Rav is the one who does not hold it is Rashi's explanation.",
+   "fix": "Rashi explains that Rav does not hold like Rav Chisda."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].learning.learningBlocker",
+    "sugyot[3].argumentFlow[1].text",
+    "sugyot[3].argumentFlow[4].text",
+    "sugyot[3].misconceptions[1].misconception"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three hundred",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     32
+    ],
+    "quote": "משכנתא שוי מאתן במאה"
+   },
+   "problem": "The Gemara's figure is two hundred in both cases: a pledge worth two hundred for one hundred, and an item worth one hundred sold for two hundred (שוה מאה במאתן). Rashi also says two hundred for Rava.",
+   "fix": "two hundred"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "are three different cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     32
+    ],
+    "quote": "שוה מאה במאתן"
+   },
+   "problem": "Only two cases are named, the pledge worth more than the loan and the sale above the value, and the next sentence itself explains only a first and a second.",
+   "fix": "are two different cases"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[6].label"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Avimi bar Nazi's three loans",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אוזפיה ארבעה זוזי אחריני"
+   },
+   "problem": "Avimi made two loans: the first four zuz and another four after the cloak came.",
+   "fix": "Avimi bar Nazi's two loans"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker, P8",
+   "quote": "Ameimar; Mar Zutra",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "אתא לקמיה דרבינא אמר קמאי גנב ופרע בחובו"
+   },
+   "problem": "This ruling is Ravina's, as the step's own label says. Ameimar and Mar Zutra speak only about the pledge of equal value.",
+   "fix": "Ravina"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "Rava accepts Abaye's ruling and gives his own",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     44,
+     45
+    ],
+    "quote": "מתקיף לה רבא"
+   },
+   "problem": "Rava objects to Abaye's ruling and replaces it (אלא אמר רבא). He does not accept it.",
+   "fix": "Rava rejects Abaye's ruling and gives his own"
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[5].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "The halakha is that the market provision was made in all these cases, apart from a thief who paid his debt or his store credit with what he stole.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     33,
+     34
+    ],
+    "quote": "והלכתא בכולהו עשו בו תקנת השוק"
+   },
+   "problem": "This ruling belongs to the topic on stolen goods (lines 33 to 34). The Mishnah of wine and honey has no thief and no market provision, and its sentence is cut off undecided.",
+   "fix": "Delete the second sentence."
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[1].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "the buyer is his opponent in the case",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     1
+    ],
+    "quote": "ואין הלוקח בעל דינו"
+   },
+   "problem": "Rashi says that the buyer is not the owner's opponent in the case. The negative is lost.",
+   "fix": "the buyer is not his opponent in the case"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[19].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "\"Rav Zevid said\" - where the owner did not despair,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     19
+    ],
+    "quote": "ולוקח הוי שני וקאמר הדין עם הטבח"
+   },
+   "problem": "This is the English of Rashi line 27. Line 19 says that the buyer is the second and that Rav says the claim is with the butcher.",
+   "fix": "and the buyer is the second, and he says that the claim is with the butcher."
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[27].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, English of another line",
+   "quote": "and the buyer is the second, and he says that the claim is with the butcher.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     27
+    ],
+    "quote": "רב זביד אמר היכא דלא אייאוש"
+   },
+   "problem": "This is the English of Rashi line 19. Line 27 opens Rashi's comment on Rav Zevid: where the owner did not despair.",
+   "fix": "\"Rav Zevid said\" - where the owner did not despair,"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[58].en"
+   ],
+   "severity": "S1",
+   "rule": "P7, S1 opposite of the Hebrew",
+   "quote": "it is usual to do so,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     58
+    ],
+    "quote": "אין דרך לעשות כן"
+   },
+   "problem": "Rashi says that it is not usual to lend the full value on a pledge, which is why the lender is taken to have trusted the borrower. The negative is lost.",
+   "fix": "it is not usual to do so,"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S3",
+   "rule": "P21, lower level",
+   "quote": "he gives them to a kohen and does not deduct from the price",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     10
+    ],
+    "quote": "נותן הלוקח"
+   },
+   "problem": "The step does not say who \"he\" is. Rashi says that it is the buyer. Later steps make it recoverable.",
+   "fix": "the buyer gives them to a kohen and does not deduct them from the price",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 144,
+  "rashiLinesChecked": 65,
+  "segmentsChecked": 29
+ },
+ "notChecked": [
+  "Manuscript or outside witnesses for names and readings: not available in the packet."
+ ]
+}

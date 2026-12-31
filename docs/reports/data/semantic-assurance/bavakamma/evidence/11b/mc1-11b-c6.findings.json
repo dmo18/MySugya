@@ -1,0 +1,303 @@
+{
+ "reviewId": "mc1-11b-c6",
+ "daf": "11b",
+ "pageReading": "Lines 1-2 close the answer about the afterbirth. Lines 2-6: Ulla in Rabbi Elazar's name, a firstborn mauled within thirty days is not redeemed; Rami bar Chama derives it from akh. Lines 6-9: a large animal is acquired by pulling; objection from mesirah; he follows the tanna of the baraita (Sages pulling, Rabbi Shimon lifting). Lines 9-14: brothers dividing, their clothes appraised but not their children's; Rav Pappa excepts the eldest at times. Lines 14-25: bailee who gave to bailee, exempt per Rabbi Elazar, liable per Rava because of the oath. Lines 25-32: one collects from slaves; Rav Nachman asks about orphans; case is a slave made apotiki, as Rava; slave has publicity, ox not. Line 33 is the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[4].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning",
+   "quote": "it would be forbidden by the slaughter of the mother",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4
+    ],
+    "quote": "תשתרי בשחיטת האם"
+   },
+   "problem": "תשתרי means it would be permitted, the opposite of forbidden.",
+   "fix": "and if it went back inside it would be permitted by the slaughter of the mother"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[38].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "And Rabbi Elazar teaches us that if he sold him, a creditor collects from him:",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     38
+    ],
+    "quote": "דעלויי עלייה לשמירתו"
+   },
+   "problem": "The English belongs to another line (entry 51) and does not translate this Hebrew.",
+   "fix": "for he was not careless: \"For he made its guarding better\" -"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[51].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "for he was not careless: \"For he made its guarding better\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     51
+    ],
+    "quote": "ואשמעינן רבי אלעזר"
+   },
+   "problem": "The English belongs to entry 38 and does not translate this Hebrew.",
+   "fix": "And Rabbi Elazar teaches us that if he sold him, a creditor collects from him:"
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "that he was careless",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "שלא פשע"
+   },
+   "problem": "The Hebrew says that he was not careless.",
+   "fix": "that he was not careless"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "another law of Rabbi Elazar in the name of Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ואמר עולא אמר רבי אלעזר"
+   },
+   "problem": "The chain is reversed: Ulla says it in the name of Rabbi Elazar.",
+   "fix": "another law of Ulla in the name of Rabbi Elazar"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar, in the name of Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ואמר עולא אמר רבי אלעזר"
+   },
+   "problem": "The chain is reversed.",
+   "fix": "Ulla, in the name of Rabbi Elazar"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Elazar says in the name of Ulla",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "ואמר עולא אמר רבי אלעזר"
+   },
+   "problem": "The chain is reversed.",
+   "fix": "Ulla says in the name of Rabbi Elazar"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's lines",
+   "quote": "What the brothers wear is counted in the division. What their children wear is not.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10,
+     11
+    ],
+    "quote": "האחין שחלקו מה"
+   },
+   "problem": "These two sentences belong to the next topic (lines 9 to 14), not to how an animal is acquired.",
+   "fix": "Delete the two sentences."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "finds a Tanna who disagrees with him",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8
+    ],
+    "quote": "דאמר כי האי תנא"
+   },
+   "problem": "The Gemara finds a Tanna who agrees with Rabbi Elazar, and whose view he follows.",
+   "fix": "The Gemara finds a Tanna who agrees with him"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Elazar.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "בהמה גסה נקנית במשיכה"
+   },
+   "problem": "No line of this topic states that the halacha follows Rabbi Elazar.",
+   "fix": "Ulla says in the name of Rabbi Elazar that a large animal is acquired by pulling, or leave empty."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that sons and daughters do not come to court",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "לא אתו לבי דינא"
+   },
+   "problem": "This reason is Rashi's, not the Gemara's.",
+   "fix": "Rashi explains that sons and daughters do not come to court"
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Ulla, in the name of Rabbi Elazar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     12
+    ],
+    "quote": "אמר רב פפא"
+   },
+   "problem": "The qualification about the oldest brother is Rav Pappa's.",
+   "fix": "Rav Pappa"
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "The three views look at different things",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     20
+    ],
+    "quote": "רבא אמר שומר שמסר"
+   },
+   "problem": "There are two views on the page, Rabbi Elazar's and Rava's.",
+   "fix": "The two views look at different things"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S3",
+   "rule": "wording",
+   "quote": "from the property of the seller",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20
+    ],
+    "quote": "משכה מרשות מוכר"
+   },
+   "problem": "רשות here is the seller's domain, not property.",
+   "fix": "from the seller's domain"
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-011b-l04].en"
+   ],
+   "severity": "S3",
+   "rule": "added word in a quoted verse",
+   "quote": "Since it is stated:</b> “Yet <b>you shall redeem”",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-011b-l04",
+    "quote": "שֶׁנֶּאֱמַר: ״פָּדֹה"
+   },
+   "problem": "The first citation has no אך, which is what the baraita brings only afterwards.",
+   "fix": "Since it is stated: \"You shall redeem\"",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 222,
+  "rashiLinesChecked": 52,
+  "segmentsChecked": 15
+ },
+ "notChecked": [
+  "relatedSugyot target 9a is on a page not in the packet",
+  "Kiddushin Mishnah citation not looked up"
+ ]
+}

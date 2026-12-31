@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "42b",
- "candidateFingerprint": "50b34b76293d436cd7a65a85ac5367449402c04c7284f8dbfcc917fbf05018fa",
+ "candidateFingerprint": "059215b490b4894ddb6c4f50e079251bc769965c65bfc59c7b9f7ea6f54bfbf5",
  "layerFingerprints": {
-  "writeup": "ea02e618aa94a114eb57650c1ec395b5f53dee0eab608d34410d0ea9c217e86d",
+  "writeup": "4b3cfc27de7c2be3c8d731a4a8fe5d6c8dc21e0cefbd1536d471e17f202f3f0c",
   "rashiEn": "e7f23286e2bd21535ce024143b87cb23023f27784e7fcdbc40ac269d7617bfff",
   "rashiLink": "d59dea287ba2120518768ac7a2d5499f27e43ef27c0fba562e2ff15864c6f00b",
-  "segmentEn": "3b82fa5ce5ee2eae98a85198ee6b6d2a8d9cdce6e1ffc58af3e01c54306cdcaf",
+  "segmentEn": "8941ef144e8d670bdb40521968b9e83c36715e233fbc06ed4e1ff3d1860e915c",
   "layout": "d70f4c621a98b5d2d23f784b2d066424d346ddb5516801baf79a393aec931231",
   "rashiHe": "08e93974377594b754ecb6cc338152d8f4f680854d3a99951e0605d6646d4007"
  },
@@ -78,12 +78,79 @@
     "handback": "ba8843dac0dec2d24953f208f54bc0261dca8f51100af02990f53288b010efa3"
    },
    "ledgerEntries": 242,
-   "ledgerClaims": 429,
+   "ledgerClaims": 429
+  },
+  {
+   "reviewId": "mc1-42b-c3",
+   "contextId": "a6a3bfe045fd6bbc3",
+   "role": "confirmation",
+   "candidateFingerprint": "059215b490b4894ddb6c4f50e079251bc769965c65bfc59c7b9f7ea6f54bfbf5",
+   "reviewerModel": "opus",
+   "agentId": "a6a3bfe045fd6bbc3",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "aa049bba4e869d438fb088d8ee5c54fb4cedee4235ae85322dc385166bdf81ab",
+    "handback": "042bd0bb3cd720720ae8347aa0c48630db9ce9e24f79238141cb8b1105f4d87b",
+    "key": "3b950c6cfeb9065552bbd32950c0696b672446a5c692dccb9e42ff98c25d8e18"
+   }
+  },
+  {
+   "reviewId": "mc1-42b-c4",
+   "contextId": "a3d45cd2ddf582197",
+   "role": "confirmation",
+   "candidateFingerprint": "059215b490b4894ddb6c4f50e079251bc769965c65bfc59c7b9f7ea6f54bfbf5",
+   "reviewerModel": "sonnet",
+   "agentId": "a3d45cd2ddf582197",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "81aaff747a573b1fe2f3a543d31026263111a01d53b6a4254df115f77aa27729",
+    "handback": "d33b52bb892f23af855c0013e89c6bd97a4b421c6c367ce174d00cfa6cf5f313",
+    "key": "7d715fb38c15090c08da15feca103fbe783aa50806d891fae5116ff30213b165"
+   }
+  },
+  {
+   "reviewId": "mc1-42b-l2",
+   "contextId": "a3f0abc4e5ac0fb0d",
+   "role": "ledger",
+   "candidateFingerprint": "059215b490b4894ddb6c4f50e079251bc769965c65bfc59c7b9f7ea6f54bfbf5",
+   "reviewerModel": "opus",
+   "agentId": "a3f0abc4e5ac0fb0d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "7b5c6493be1e611596e4bd31fecf6a87acf763f41657e4d831cb550c631cf656",
+    "handback": "11cf896b4d3bae419609aa46d49e00aed56391c23d6a761f78a821f0a1bf48a8"
+   },
+   "ledgerEntries": 242,
+   "ledgerClaims": 370,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "09b40795892f94daf9d9eb25278bdd6ab23dd058d6c8d53587c9c76b641b772b",
- "independentRulingsSha256": "6d74c8e738c73a30980da3464fa898861be0a4ae38dfac536541467fb39491f9",
+ "adjudicationSha256": "53b55a7b9450e52abf6abe0435f63dfa735814abfd6754efca17757f650050df",
+ "independentRulingsSha256": "a012a468e6d817f91486b5f07da9afdb6409a3a1733479ab2121adb8176eb7e7",
  "openFindings": {
   "S1": 0,
   "S2": 0,
@@ -98,10 +165,7 @@
  ],
  "notes": [
   "New page: written from the Hebrew, then read in full a second time by another reader before any blind review.",
-  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text."
+ ]
 }

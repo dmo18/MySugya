@@ -1,0 +1,255 @@
+{
+ "reviewId": "mc1-9a-c6",
+ "daf": "9a",
+ "pageReading": "Lines 1-7: continued case (no guarantee): before possession the buyer may retract, after it not (tied sack); possession is walking the borders; only without guarantee, some say even with guarantee (show me the deed of seizure). Lines 7-12: Rav Huna: money or best; Rav Nachman objects from 'yashiv', even bran; answer: he has nothing else, need not sell it. Lines 12-35: Rav Asi: money is like land; two brothers proposals rejected (obvious or opposite; already said: Rav, Shmuel, Rav Asi dispute, with reasons); conclusion: about best land, 'and so said Rav Asi'. Lines 35-37: Rabbi Zeira in Rav Huna's name: for a mitzvah up to a third; what third is left open.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[0].speaker",
+    "sugyot[1].argumentFlow[1].speaker",
+    "sugyot[1].argumentFlow[2].speaker",
+    "sugyot[1].display.whats",
+    "sugyot[1].learning.coreTension",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Rav Nachman",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     7,
+     8
+    ],
+    "quote": "איתיביה רב נחמן לרב הונא"
+   },
+   "problem": "Rav Huna states the ruling and Rav Nachman raises the objection from the baraita to Rav Huna. The topic has the two swapped (including step 3, 'Gemara, for Rav Nachman'), contradicting the summary and the shown English.",
+   "fix": "Rav Huna says money or the best; Rav Nachman objects from the baraita; the answer is given for Rav Huna. Change every field accordingly."
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 content outside the topic's range",
+   "quote": "Brothers who divided an inheritance: Rav sees them as heirs, Shmuel sees them as buyers without a guarantee, and Rav Asi is not sure.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "האחים שחלקו כיורשים"
+   },
+   "problem": "This topic is lines 1 to 7 (backing out of a purchase). The brothers dispute is on lines 24 to 33, in the third topic.",
+   "fix": "Delete the sentence."
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "there are three views about whether he can still back out afterwards",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5
+    ],
+    "quote": "אבל באחריות לא ואיכא"
+   },
+   "problem": "The page gives two views on a sale with a guarantee: he can back out, or (some say) he cannot.",
+   "fix": "With a guarantee, there are two views about whether he can still back out afterwards."
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that one could have said",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "הואיל וסופו לחזור עליו"
+   },
+   "problem": "This reasoning is Rashi's, not the Gemara's. The Gemara says only that even with a guarantee he cannot, and gives the seller's reply.",
+   "fix": "Rashi explains that one could have said: ..."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreMove"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong direction of the argument",
+   "quote": "in the end rejects that Rav Asi said the same thing as Rav Huna",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אימא וכן אמר רב אסי"
+   },
+   "problem": "The Gemara concludes that Rav Asi did say the same as Rav Huna: 'And so said Rav Asi.'",
+   "fix": "in the end concludes that Rav Asi said the same thing as Rav Huna."
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "רב הונא במצוה עד שליש"
+   },
+   "problem": "The statement is Rabbi Zeira's in the name of Rav Huna, not the anonymous Gemara's.",
+   "fix": "Rabbi Zeira in the name of Rav Huna"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha is in accordance with Rabbi Zeira.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "במצוה עד שליש"
+   },
+   "problem": "The page states no such ruling; Rabbi Zeira only transmits Rav Huna's statement, and the question of what the third is stays open.",
+   "fix": "Leave finalRuling empty, or state: Rav Huna (as reported by Rabbi Zeira): for a mitzvah, up to a third."
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[9].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negation",
+   "quote": "And that it did speak of Rav",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "והא דלא איירי רב"
+   },
+   "problem": "The Hebrew says Rav Huna was NOT discussed until here; the English says it did speak.",
+   "fix": "or the best of his fields. And that it did not deal with Rav"
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "Therefore a quarter of the share that comes to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "ואת אמרת כסף"
+   },
+   "problem": "This English belongs to Rashi line 47. Line 14 reads: ... what is worth money, and you say money.",
+   "fix": "going on: \"What is worth money\" - and you say money:"
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[47].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "What is worth money",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     47
+    ],
+    "quote": "הלכך רביע מאותו חלק המגיעו"
+   },
+   "problem": "This English belongs to Rashi line 14. Line 47 reads: therefore a quarter of the share that comes to him.",
+   "fix": "Therefore a quarter of that share that comes to him"
+  },
+  {
+   "id": "F11",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed: liable / exempt",
+   "quote": "should not be exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "לא ליחייב"
+   },
+   "problem": "The Hebrew says the one with the money should not be liable; 'not be exempt' says the opposite.",
+   "fix": "should not be liable"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S3",
+   "rule": "P7 wrong subject, minor",
+   "quote": "since in the end it will come back to him",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "הואיל וסופו לחזור עליו"
+   },
+   "problem": "The sense is that the buyer will in the end come back against the seller for payment; 'it will come back to him' suggests something returns.",
+   "fix": "since in the end he will come back against him",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 402,
+  "rashiLinesChecked": 55,
+  "segmentsChecked": 22
+ },
+ "notChecked": [
+  "Printed Hebrew letters against a Vilna scan",
+  "Verse text in Exodus 21:34 checked from memory only"
+ ]
+}

@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "57a",
- "candidateFingerprint": "519d72169559791c47d7c0d1ac25da93536a5c78b833b274713c06aab66b98b8",
+ "candidateFingerprint": "37285b451b46bbdf9aa56076717ae2348586b1fb6c35aca1b51a8fb921c29b2d",
  "layerFingerprints": {
-  "writeup": "2fc2030291a3370af3b12bdf7b0c62d8d917720568c57a2fd31c048e119105a7",
+  "writeup": "39b0858b551216919444165aff28469bddaa6d22166c4f99bcfb0db4a32acf69",
   "rashiEn": "bdd148b50a1329e112ff1f1e2b2c1aeac6d164feb09a381b000c6a8d3a57e6b0",
   "rashiLink": "204903307c40b7a2177a4f66c31dd526045f5cb18f97ad65f6802d9a0caf196c",
-  "segmentEn": "3b00b53fbd13fc5b27d7f0574a52410a0edce8c8ae01f8d84593ba1145e60518",
+  "segmentEn": "ffb5d7690ab94499852204d5a4262c72d2c7cc3412ac4efdd83a355d7563d0ab",
   "layout": "6b50aab89c610db96595bd1d23cb2eb622fba254c800f4c7c3ee379188223c29",
   "rashiHe": "8004dda2460640f5b7399a1a4f862f1a452f024f7715e680badabc402e43ac5f"
  },
@@ -78,16 +78,83 @@
     "handback": "1fbe017d2d9358d011ea180a951bab07e30f9db43c8c4aa61c28004f0a3bf5c3"
    },
    "ledgerEntries": 228,
-   "ledgerClaims": 387,
+   "ledgerClaims": 387
+  },
+  {
+   "reviewId": "mc1-57a-c3",
+   "contextId": "a3abe05fcd213272f",
+   "role": "confirmation",
+   "candidateFingerprint": "37285b451b46bbdf9aa56076717ae2348586b1fb6c35aca1b51a8fb921c29b2d",
+   "reviewerModel": "opus",
+   "agentId": "a3abe05fcd213272f",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+   },
+   "evidence": {
+    "findings": "c46bd364bf6903e2d8c8b87b538ad29f2f0373767fa0705ab42853b55b8a9068",
+    "handback": "9c39c6c867318d148031db887c4d8f89e9f9e21ddcfe03ef5a7cbeff9491e54d",
+    "key": "e9bd3ed45b96b40c8338615acc8ef65720958790ea37ff8eb5d499cc540ddc66"
+   }
+  },
+  {
+   "reviewId": "mc1-57a-c4",
+   "contextId": "a8b6b3e106753d4e4",
+   "role": "confirmation",
+   "candidateFingerprint": "37285b451b46bbdf9aa56076717ae2348586b1fb6c35aca1b51a8fb921c29b2d",
+   "reviewerModel": "sonnet",
+   "agentId": "a8b6b3e106753d4e4",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "2066c5446b225c1801d9ac6310ac512016702c4abec48e05cadb416d55c11463",
+    "handback": "9e1ac6c56d15b75c533e3a3feebe36921d127b3aad550fa5bae7fce901f3b93b",
+    "key": "501a205733f6a123c8e7937320e671164d8cd233d7fb49e2ba0532418822fe72"
+   }
+  },
+  {
+   "reviewId": "mc1-57a-l2",
+   "contextId": "a5c4324a2dc2cc621",
+   "role": "ledger",
+   "candidateFingerprint": "37285b451b46bbdf9aa56076717ae2348586b1fb6c35aca1b51a8fb921c29b2d",
+   "reviewerModel": "opus",
+   "agentId": "a5c4324a2dc2cc621",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "ledger": "319822d285c1c712f5bc025e21dd9876fb8470bc7f760c48e35c29005a3248fe",
+    "handback": "b708ea668a390bae8bfba5811cf44c737ecbd10aa316d2f4ddc9ea1d9dd82b39"
+   },
+   "ledgerEntries": 228,
+   "ledgerClaims": 359,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "555bcd288163156fcc3511384730aebbf1f0cb484354bb341d4828705870ed23",
- "independentRulingsSha256": "d221cd7aca66cb26cadf344800f1aaafc6dfe611b47f0704a23773fc4bac0169",
+ "adjudicationSha256": "312a9db159a4ea0a11b4dc25dccaf678dbde1819c85e8468d85db86a01557553",
+ "independentRulingsSha256": "1796d5c09f8a5df587b8a1018139995714fdbe76be60f3b0f3e01933409fd63f",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 3
  },
  "ownerLayerFlags": [
   "mc1-57a-c1 F13 (S3), segments[bavakamma-057a-l14].en: The added gloss sets the extra guarding at a paid guardian's level. Rashi 7-12 says the liability is not because of reward but because theft or loss of animals is negligence, so even an unpaid guardian is liable.",
@@ -104,10 +171,7 @@
   "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "Before measuring, the printed Hebrew was compared with one scan of the Vilna page (National Library copy): no word difference that needs a fix.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text."
+ ]
 }

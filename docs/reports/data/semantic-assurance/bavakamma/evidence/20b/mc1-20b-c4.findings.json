@@ -1,0 +1,390 @@
+{
+ "reviewId": "mc1-20b-c4",
+ "daf": "20b",
+ "pageReading": "Lines 1-8: the claim 'you benefited' (continued from 20a, Rav Chisda); Rami bar Chama says it is in the mishna, is served, and quotes it; Rava objects that there is a loss there and none here; for Rami bar Chama, produce in the public domain is made ownerless. Lines 8-18: mishna of the surrounded field, two inferences (liable, exempt), each rejected. Lines 18-28: house and upper story, inference of exemption and Rabbi Yehuda's ruling, each rejected. Lines 28-48: sent to Rabbi Ami; Rabbi Chiyya bar Abba has no answer; Rav Kahana against Rabbi Abbahu for Rabbi Yochanan; Rav Pappa: Abbahu inferred from silence after citing Shmuel on the consecrated beam; Shmuel's skylight condition; Yochanan paid no heed, as Rabbah, cut off at the end.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[7].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"Extra fencing\" - for were it not for the field of",
+   "problem": "The English belongs to another Rashi line (entry 25). This line says the owner lost nothing since the produce was going to be lost, then opens 'On three'.",
+   "fix": "make him lose anything, since it was going to be lost in the end. \"On three",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     7
+    ],
+    "quote": "חיסר מידי דהא סופן לאיבוד"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[25].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "make him lose anything, since it was going to be lost in the end.",
+   "problem": "The English belongs to entry 7. This line is the comment on extra fencing: were it not for the field of.",
+   "fix": "\"Extra fencing\" - for were it not for the field of",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25
+    ],
+    "quote": "הקיפא יתירא. דאי לאו שדה של"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "and that one does lose",
+   "problem": "Rashi says that one does not lose.",
+   "fix": "since he would have had to rent another, and that one does not lose,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "וזה לא חסר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[46].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong ruling",
+   "quote": "the one who benefits is obligated",
+   "problem": "Rashi says the one who benefits is exempt.",
+   "fix": "the one who benefits is exempt.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     46
+    ],
+    "quote": "פטור הנהנה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "as the three people in this exchange",
+   "problem": "Only two people are named (Rami bar Chama and Rav Chisda).",
+   "fix": "as the two people in this exchange",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     4,
+     5
+    ],
+    "quote": "רמי בר חמא"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.coreMove",
+    "sugyot[0].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava separates three cases",
+   "problem": "Rava contrasts two cases, not three; the resolution also says 'the three cases'.",
+   "fix": "Rava separates two cases; compare the two cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "האי זה נהנה וזה חסר והאי זה נהנה"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed statement",
+   "quote": "the surrounded person is obligated, so one who benefits without causing a loss is exempt",
+   "problem": "If the surrounding owner built the fourth side, the surrounded one is exempt, not obligated.",
+   "fix": "the surrounded person is exempt",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16
+    ],
+    "quote": "הא מקיף פטור"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "The Gemara states that without Shimon's field in between",
+   "problem": "This explanation is Rashi's, not stated by the Gemara.",
+   "fix": "Rashi explains that without Shimon's field in between, outer fences would have been enough",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     25,
+     26
+    ],
+    "quote": "דאי לאו שדה של"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim outside the topic's range",
+   "quote": "Rav Pappa explains that Rabbi Abbahu took Rabbi Yochanan's silence as agreement",
+   "problem": "The house and upper story topic ends at line 28; Rav Pappa and the silence are on lines 36 to 46, in the next topic.",
+   "fix": "Delete the second sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר רב פפא הא דרבי אבהו"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats",
+    "sugyot[3].argumentFlow[0].speaker",
+    "sugyot[3].argumentFlow[0].label",
+    "sugyot[3].argumentFlow[0].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "The question is sent to Rav Pappa",
+   "problem": "The question is sent to Rabbi Ami's study hall, and Rabbi Ami answers; Rav Pappa is not there.",
+   "fix": "The question is sent to Rabbi Ami (speaker: Rabbi Ami)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28
+    ],
+    "quote": "שלחוה בי רבי אמי"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ami says that Rabbi Abbahu's report was not stated outright",
+   "problem": "Rav Pappa says this, and the later 'not so' and Rabbah citation belong to the same explanation, not to Rabbi Ami.",
+   "fix": "Rav Pappa says that Rabbi Abbahu's report was not stated outright; Rav Pappa again in the last two sentences",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר רב פפא הא דרבי אבהו"
+   }
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].learning.coreMove",
+    "sugyot[3].learning.resolution",
+    "sugyot[3].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ami traces Rabbi Abbahu's report back to a moment of silence",
+   "problem": "It is Rav Pappa who traces the report to the silence, not Rabbi Ami.",
+   "fix": "Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר רב פפא הא דרבי אבהו"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[3].speaker",
+    "sugyot[3].argumentFlow[4].speaker",
+    "sugyot[3].argumentFlow[7].speaker",
+    "sugyot[3].argumentFlow[8].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Mishna, quoted by Rabbi Ami",
+   "problem": "These steps are Rav Pappa's explanation, not Rabbi Ami's.",
+   "fix": "Rav Pappa; Mishna, quoted by Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר רב פפא הא דרבי אבהו"
+   }
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].misconceptions[0].correction",
+    "sugyot[3].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "According to Rabbi Ami, why was Rabbi Yochanan silent?",
+   "problem": "The explanation of the silence is Rav Pappa's.",
+   "fix": "According to Rav Pappa",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36
+    ],
+    "quote": "אמר רב פפא הא דרבי אבהו"
+   }
+  },
+  {
+   "id": "F15",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[5].speaker",
+    "sugyot[3].argumentFlow[5].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Rabbi Ami",
+   "problem": "The skylight qualification is Shmuel's, and the text does not name him.",
+   "fix": "Speaker: Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     41
+    ],
+    "quote": "ואמר שמואל והוא שהניחה"
+   }
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "The halacha follows Rav Pappa.",
+   "problem": "No ruling is stated on the page; Rav Pappa only explains how a report arose.",
+   "fix": "Leave finalRuling empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     36,
+     37
+    ],
+    "quote": "לאו בפירוש אתמר אלא מכללא אתמר"
+   }
+  },
+  {
+   "id": "F17",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[8].text"
+   ],
+   "severity": "S3",
+   "rule": "P5",
+   "quote": "which is not the case of one who lives in a courtyard without the owner's knowledge",
+   "problem": "Rashi's comment does not say this; it is the write-up's inference, placed inside a sentence reporting Rashi.",
+   "fix": "Mark it as an inference or delete it.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     65
+    ],
+    "quote": "הלכך כהדיוט מדעת דמי"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F18",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-020b-l24].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss",
+   "quote": "A proof that the owner of the upper story must pay rent is from the",
+   "problem": "'Even this one' is the upper-story owner himself; Rabbi Yehuda offers no proof from a separate halakha about squatters.",
+   "fix": "Even this one is like one who resides in another's courtyard without his knowledge and must pay rent.",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-020b-l24",
+    "quote": "אף זה הדר בחצר חבירו"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F19",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-020b-l47].en"
+   ],
+   "severity": "S3",
+   "rule": "added gloss contradicting Rashi",
+   "quote": "without</b> the Temple treasury’s <b>knowledge",
+   "problem": "Rashi says the knowledge at issue is that of the Divine Presence, which is always there, not the treasury's.",
+   "fix": "without knowledge",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-020b-l47",
+    "quote": "הקדש שלא מדעת"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 565,
+  "rashiLinesChecked": 66,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Outside sources; only the packet was used."
+ ]
+}

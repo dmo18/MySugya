@@ -3,12 +3,12 @@
  "standardVersion": "1.2",
  "module": "bavakamma",
  "daf": "85a",
- "candidateFingerprint": "3adb6bf12913140ef3a68c95c34bfd8cde314491174bbde1650db09150e2d385",
+ "candidateFingerprint": "5d0e0b4c7a044c26fe4176dd0779145bcc2c49535fb24eb6376621d3b432d115",
  "layerFingerprints": {
-  "writeup": "e35cd42d4189478719f78d9eed6e41b2d1bb389333884d0e87c92d396c1eb4da",
+  "writeup": "44ed0b2722bf728dd92ca62e6ec06fffe68f3b592746a103466a9afcc80861de",
   "rashiEn": "9be8f26bcf96c40191df4102e02890fefeac24eb54f94eb61f31291bbc56aa62",
   "rashiLink": "0608658b39065bd3a822da22463f68c8bd81ed2a15099fa9a375964512acd5eb",
-  "segmentEn": "c1e366f4a9a63a123f7b49c8908902147d059b0ed7edb4a9aa4956a45af03873",
+  "segmentEn": "17d91f18990f93bfd44d25e147d79754816730ae682db6f7c39cdc1b0abf0d6c",
   "layout": "8b002e7f03f2ec901b696f4fb8b1a090677f7529f273e5f679375ab5fb3fc350",
   "rashiHe": "265c1bafa37b92d7339f7e2f7c006856e3679fc23563d67fce4b0c919d045af5"
  },
@@ -78,16 +78,83 @@
     "handback": "ce89d9947c962b7bac4fb1b02cdbfe7d8e419fd94c9d373a395e9664bb77253c"
    },
    "ledgerEntries": 448,
-   "ledgerClaims": 676,
+   "ledgerClaims": 676
+  },
+  {
+   "reviewId": "mc1-85a-c3",
+   "contextId": "a5374cc4917bb5301",
+   "role": "confirmation",
+   "candidateFingerprint": "5d0e0b4c7a044c26fe4176dd0779145bcc2c49535fb24eb6376621d3b432d115",
+   "reviewerModel": "opus",
+   "agentId": "a5374cc4917bb5301",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "6eab408a5e1d8dab9f64e90d52cdc910b1afd6b7f81adafe7929b7de55200207",
+    "handback": "189688dea54684ac7d34671325eea3ecfc847a0a829b827f6ef2ec8303dbd99a",
+    "key": "497d99e091a1ad28c8c238f4cb8d8f1688b902ab93de3691d1017d979ad29d04"
+   }
+  },
+  {
+   "reviewId": "mc1-85a-c4",
+   "contextId": "a2e8e57566e791950",
+   "role": "confirmation",
+   "candidateFingerprint": "5d0e0b4c7a044c26fe4176dd0779145bcc2c49535fb24eb6376621d3b432d115",
+   "reviewerModel": "sonnet",
+   "agentId": "a2e8e57566e791950",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "68a65edf90e88418c0a982256e68719a054b2cf89f35d445fd6c90786e28a287",
+    "handback": "cb15d9b584b969cc181821d61f6241162fa0f9eec2d19462b9091d73d05d0ab1",
+    "key": "a3c492078f1c23c99705460c42e12bc37b47634e9ab16665eab305d3f30ca46d"
+   }
+  },
+  {
+   "reviewId": "mc1-85a-l2",
+   "contextId": "a998fd8ddd1a5be61",
+   "role": "ledger",
+   "candidateFingerprint": "5d0e0b4c7a044c26fe4176dd0779145bcc2c49535fb24eb6376621d3b432d115",
+   "reviewerModel": "opus",
+   "agentId": "a998fd8ddd1a5be61",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "0edbca00643e5ace16ed0d587b413ec172e50af6aea013cc476e0083bbd44d13",
+    "handback": "d6c4e0fdf289833784d9696632f3b2797a4b48702511d809084684201201d05b"
+   },
+   "ledgerEntries": 448,
+   "ledgerClaims": 638,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "6d6f1785c3b669d9aebdbb58b455aee67f981d23d83aef13ebc5d336f60e0956",
- "independentRulingsSha256": "8a9e254af4d1049819db5a498712e72d62ea07b3ca08301d538c16d158d2dbeb",
+ "adjudicationSha256": "a92c7cfbe0f47038d73fb8bdb31c1a04ba1862be232318027946e377385521c2",
+ "independentRulingsSha256": "056147109a78108acc33ed4e231c1dfa9321ff68d7a267170e9510d680a58eca",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 2
+  "S3": 1
  },
  "ownerLayerFlags": [],
  "limitations": [
@@ -100,10 +167,7 @@
   "New page: written from the Hebrew, then read in full a second time by another author before any blind review.",
   "The two final reviews ran on opus and sonnet; the lead ran on opus and the independent adjudicator on sonnet.",
   "The printed Hebrew was compared with scans of the Vilna page before measuring; no difference was found that needs a correction. One scan copy was used.",
-  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings."
- ],
- "withdrawn": {
-  "date": "2026-12-30",
-  "reason": "The explanation by explanation check of every page (2026-12-30) found Gemara English on this page whose added explanation is wrong, confirmed by blind outside checkers. The shown English changes, so the record is withdrawn until the page is measured again on the changed text."
- }
+  "Minor (S3) findings that stay on the page are logged in the lead's and the independent adjudicator's rulings.",
+  "2026-12-30, explanation by explanation check of every page (docs/reports/note-check-2026-12-30.md): the Gemara English shown on this page was corrected after two blind outside checks on two models. The write-up was repaired as well, in part after a sweep for premises our own text left out (precedent P21). The page was measured again in full on the corrected text."
+ ]
 }

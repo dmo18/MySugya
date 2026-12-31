@@ -1,0 +1,223 @@
+{
+ "reviewId": "mc1-79a-c4",
+ "daf": "79a",
+ "pageReading": "Lines 1-4 end a baraita: further ways of parting with a stolen animal, he pays fourfold or fivefold. Lines 4-12 Gemara: the first clause teaches agency for transgression (slaughter compared to sale, 8-10), the later clause that consecration is a sale to Heaven. Lines 12-23 Mishnah: liable unless theft and slaughter or sale were all in the owner's domain; death while pulling inside is exempt, lifted or removed is liable, also where given to creditor, bailees, renter. Lines 23-33 Gemara: Ameimar asks about pulling for bailees; Rav Yeimar proves, Ameimar deflects (thief), Rav Ashi restores; Rabbi Elazar and a baraita agree; rental of what is cut off; line 34 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[6].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning (negation dropped)",
+   "quote": "since he did become over it",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     6,
+     7
+    ],
+    "quote": "דלא נעשה עליו"
+   },
+   "problem": "Rashi says he did not become a thief over it.",
+   "fix": "since he did not become over it"
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate the line",
+   "quote": "to steal it from there; \"he was pulling it and going out\" and so on.",
+   "hebrew": {
+    "src": "r",
+    "lines": 12,
+    "quote": "פדיון הבן ל\"א נתנו גנב לבכורות"
+   },
+   "problem": "The English belongs to Rashi 30; this line says redemption of the son, then another version: the thief gave it for his firstborn.",
+   "fix": "the redemption of the son. Another version: the thief gave it for his firstborn"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 / P7 English does not translate the line",
+   "quote": "the redemption of the son. Another version: the thief gave it for his firstborn",
+   "hebrew": {
+    "src": "r",
+    "lines": 30,
+    "quote": "לגונבו משם היה מושכו ויוצא"
+   },
+   "problem": "The English belongs to Rashi 12; this line says to steal it from there, he was pulling it and going out.",
+   "fix": "to steal it from there; \"he was pulling it and going out\" and so on."
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[21].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed obligated/exempt",
+   "quote": "are they exempt when it died in its usual way?",
+   "hebrew": {
+    "src": "r",
+    "lines": 21,
+    "quote": "מי חייבי במתה כדרכה"
+   },
+   "problem": "Rashi asks whether the other guardians are liable when it died naturally, not exempt.",
+   "fix": "are they liable when it died in its usual way?"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.resolution"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed ruling",
+   "quote": "He is obligated if the animal died while he was pulling it in the owner's domain",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "ומת ברשות הבעלים פטור"
+   },
+   "problem": "The Mishnah says he is exempt in this case.",
+   "fix": "He is exempt if the animal died while he was pulling it in the owner's domain"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic range",
+   "quote": "The thief pays the fourfold or fivefold payment when another person slaughtered the animal for him, and also when he consecrated the animal.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "גנב ונתן לאחר וטבח"
+   },
+   "problem": "This is the first topic's conclusion (lines 1 to 12), not anything in the Mishnah topic.",
+   "fix": "Delete this sentence."
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "no difference between those three thefts",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "מה לי גנב שגנב מבית שומר מה לי גנב שגנב מבית בעלים"
+   },
+   "problem": "Two thefts are compared, from a guardian's house and from the owner's house.",
+   "fix": "no difference between those two thefts"
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[7].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker (P8)",
+   "quote": "Ameimar",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     30,
+     31
+    ],
+    "quote": "איתמר נמי אמר ר' אלעזר"
+   },
+   "problem": "The statement is Rabbi Elazar's, not Ameimar's.",
+   "fix": "Rabbi Elazar"
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling the lines do not state",
+   "quote": "The halacha follows Rav Ashi.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     29,
+     30
+    ],
+    "quote": "שומר וש\"מ תיקנו משיכה בשומרין ש\"מ"
+   },
+   "problem": "The page states no halachic ruling in Rav Ashi's name; it concludes that pulling was instituted for guardians.",
+   "fix": "Leave empty, or state the Gemara's conclusion that pulling was instituted for guardians."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[0].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states the sale on credit: he sold it on trust and did not receive money.",
+   "hebrew": {
+    "src": "r",
+    "lines": 1,
+    "quote": "מכר באמנה ואשראי ולא קיבל דמים"
+   },
+   "problem": "This explanation is Rashi's; the Gemara on this page does not say it.",
+   "fix": "Rashi explains the sale on credit: he sold it on trust and did not receive money."
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that the owner gave the animal for his firstborn son and so on, and then a thief came to steal it from there",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28,
+     30
+    ],
+    "quote": "נתן בעל הבית לבכורות בנו כו' ובא גנב"
+   },
+   "problem": "The Gemara says only 'No, a thief'; this retelling is Rashi's.",
+   "fix": "Rashi explains that the owner gave the animal..."
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 120,
+  "rashiLinesChecked": 31,
+  "segmentsChecked": 16
+ },
+ "notChecked": [
+  "Printed page scans and outside editions were not checked."
+ ]
+}

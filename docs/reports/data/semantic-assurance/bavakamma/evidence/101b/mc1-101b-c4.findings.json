@@ -1,0 +1,269 @@
+{
+ "reviewId": "mc1-101b-c4",
+ "daf": "101b",
+ "pageReading": "Lines 1-5: Rava contrasts the mishna that a garment dyed with orla peels is burned (appearance counts) with a teaching about a quarter-log of blood absorbed in a house (impure, or pure; vessels there first versus brought later). Lines 6-8: blood in a garment is impure only if washing yields a quarter-log. Lines 8-9: Rav Kahana: a leniency about quarter-logs, tevusah blood, rabbinic. Lines 9-13: Rava contrasts the mishna giving dye plants Sabbatical sanctity (so wood has it). Lines 13-16: reed and vine leaves gathered for wood lack it. Lines 16-18: answer from for eating: benefit and consumption coincide, wood excluded. Lines 18-19: objection from torch wood; lines 19-20: Rava begins to reply, cut off.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 dropped negative",
+   "quote": "for a house does become impure",
+   "problem": "Rashi says a house does not receive impurity; the English says it does.",
+   "fix": "for a house does not become impure,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "דבית לא מקבל טומאה"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[5].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong English for the line",
+   "quote": "because it did not form a roof over a quarter-log, for it had already",
+   "problem": "This line says the house did form a roof over it and the vessels. The English shown is that of entry 13.",
+   "fix": "and the house formed a roof over it and over the vessels,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     5
+    ],
+    "quote": "והאהיל הבית עליה ועל הכלים"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[13].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong English for the line",
+   "quote": "and the house formed a roof over it and over the vessels",
+   "problem": "This line says the house did not form a roof over a quarter-log. The English is that of entry 5 and says the opposite.",
+   "fix": "the house, because it did not form a roof over a quarter-log, for it had already",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     13
+    ],
+    "quote": "שלא האהיל על רביעית שכבר"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[12].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed pure/impure",
+   "quote": "\"And if not, it is impure\"",
+   "problem": "The lemma says it is pure.",
+   "fix": "\"And if not, it is pure\" -",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     12
+    ],
+    "quote": "ואם לאו טהור"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.takeaway.text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed direction",
+   "quote": "the stringent one about blood in a garment speaks of tevusah blood",
+   "problem": "The teaching about blood in a garment is the lenient one, a leniency about quarter-logs.",
+   "fix": "the lenient one about blood in a garment speaks of tevusah blood",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     8,
+     9
+    ],
+    "quote": "מקולי רביעיות שנו כאן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[5].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that tevusah blood is a quarter-log that came out of a person who was killed",
+   "problem": "The Gemara only says tevusah blood is rabbinic. The definition is Rashi's.",
+   "fix": "Rashi explains that tevusah blood is ...",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     23
+    ],
+    "quote": "הרוג שיצא ממנו רביעית דם בחייו"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Rava learns from \"for eating\" that the verse speaks of a thing whose benefit and using up come together",
+   "problem": "This belongs to the second topic (lines 16 to 18); the first topic ends on line 9.",
+   "fix": "Delete the sentence.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אמר קרא לאכלה"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "Rava sets three more teachings against each other",
+   "problem": "Only two teachings are set against each other: the mishna about dye plants and the teaching about reed and vine leaves.",
+   "fix": "Rava sets two more teachings against each other.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13
+    ],
+    "quote": "ורמינהי עלי קנים ועלי"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[2].speaker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong speaker; same screen contradiction",
+   "quote": "Gemara",
+   "problem": "The contrary teaching is raised by Rava as part of his contradiction; the step's own text says \"he sets\", yet the speaker is given as the Gemara.",
+   "fix": "Rava, citing another teaching",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     9,
+     10
+    ],
+    "quote": "רבא רמי תנן"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].argumentFlow[4].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker and wrong layer",
+   "quote": "Rava, citing a mishna",
+   "problem": "The torch wood objection is the Gemara's unnamed question, not a mishna and not Rava; Rava only begins to answer it afterwards.",
+   "fix": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18,
+     19
+    ],
+    "quote": "והא איכא עצים דמשחן"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learningBlocker"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong number; same screen contradiction",
+   "quote": "The Hebrew word bi'ur is used in three ways here",
+   "problem": "Only two senses appear, and the field itself names only two (removal in the mishna, being used up in the answer).",
+   "fix": "The Hebrew word bi'ur is used in two ways here.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     18
+    ],
+    "quote": "שהנאתן אחר ביעורן"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].prerequisiteKnowledge[0]"
+   ],
+   "severity": "S2",
+   "rule": "S2 same screen contradiction",
+   "quote": "Rashi explains three rules about the dye plants here",
+   "problem": "It announces three rules but gives only two; Rashi's third point, that they may be burned for heat before the time of removal, is missing.",
+   "fix": "Add: they may be burned for heat before the time of removal.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31
+    ],
+    "quote": "אבל מותרים הן להסיקן קודם זמן הביעור"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3",
+   "quote": "Rava's view is the halacha.",
+   "problem": "No ruling is stated on this page, and Rava's reply is cut off at the foot of the amud.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "אמר רבא סתם"
+   }
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 288,
+  "rashiLinesChecked": 42,
+  "segmentsChecked": 9
+ },
+ "notChecked": [
+  "Outside editions and the Mishnah text of Ohalot, Orla and Shevi'it were not consulted."
+ ]
+}

@@ -1,0 +1,336 @@
+{
+ "reviewId": "mc1-6a-c8",
+ "daf": "6a",
+ "pageReading": "Lines 1: end of answer on fire (field, stones). 1-4: what does the common denominator add; Abaye: objects on a roof blown down by ordinary wind. 4-17: while moving it is fire; at rest and ownerless it is pit; not ownerless is pit for Shmuel; answer: ownerless, unlike pit since another force; fire, then pit, the argument returns. 17-28: Rava: pit rolled by feet; same checks; unlike pit since his act did not cause it; ox and pit. 28-42: Rav Adda bar Ahava: baraita on gutters and caves, liable despite permission; moving is his force; at rest pit; distinction of permission, cut off before the catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[2].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara (continued from 5b)",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2,
+     3
+    ],
+    "quote": "אמר אביי לאתויי"
+   },
+   "problem": "The roof case is Abaye's answer, named on this amud.",
+   "fix": "Abaye"
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.title"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel: waste cleared out with permission",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "רב אדא בר אהבה אמר לאתויי"
+   },
+   "problem": "The answer is Rav Adda bar Ahava's, not Shmuel's.",
+   "fix": "Rav Adda bar Ahava: waste cleared out with permission"
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel says that \"what they share\" includes what a baraita teaches",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     29
+    ],
+    "quote": "רב אדא בר אהבה אמר לאתויי"
+   },
+   "problem": "The speaker is Rav Adda bar Ahava.",
+   "fix": "Rav Adda bar Ahava says that \"what they share\" includes what a baraita teaches"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "for Rav Adda bar Ahava this is again the pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     38,
+     39
+    ],
+    "quote": "לשמואל דאמר כולם מבורו למדנו"
+   },
+   "problem": "The view that all are learned from the pit is Shmuel's.",
+   "fix": "for Shmuel this is again the pit"
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[0].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Shmuel",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     28,
+     28
+    ],
+    "quote": "רב אדא בר אהבה אמר"
+   },
+   "problem": "The step is Rav Adda bar Ahava's.",
+   "fix": "Rav Adda bar Ahava"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[3].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "for both Rav and Rav Adda bar Ahava this is the pit. If he did not make it ownerless, then for Rav Adda bar Ahava this is the pit",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     34,
+     35
+    ],
+    "quote": "דאפקרינהו בין לרב בין לשמואל"
+   },
+   "problem": "Both places should name Shmuel.",
+   "fix": "for both Rav and Shmuel this is the pit. If he did not make it ownerless, then for Shmuel this is the pit"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].argumentFlow[2].text"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer: Rashi credited to the Gemara",
+   "quote": "The Gemara states that this is the category of damage done by a person, which the Mishnah already taught.",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     56,
+     56
+    ],
+    "quote": "והיינו אדם ותנא ליה במתניתין"
+   },
+   "problem": "The Gemara says only כחו הוא. The identification with damage by a person, taught in the Mishnah, is Rashi's.",
+   "fix": "Rashi explains that this is damage done by a person, which the Mishnah already taught."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "The ox shows that this is no reason to liable.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     26,
+     27
+    ],
+    "quote": "שור יוכיח מה לשור"
+   },
+   "problem": "The ox shows that this is no reason to exempt; the text says liable.",
+   "fix": "The ox shows that this is no reason to exempt."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated on the page",
+   "quote": "The halacha follows Shmuel.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     23,
+     24
+    ],
+    "quote": "לשמואל דאמר כולם מבורו למדנו היינו בור"
+   },
+   "problem": "No line of the topic rules like Shmuel; he is only cited within an objection.",
+   "fix": "Leave empty."
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.takeaway.text"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting on lines outside the topic's range",
+   "quote": "Objects that fell from a roof are learned from the pit and fire together",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אש תוכיח מה לאש שכן דרכו"
+   },
+   "problem": "The second sentence repeats Abaye's derivation from the first topic (lines 1-17), which is not Rava's topic.",
+   "fix": "Delete the second sentence.",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.learningBlocker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "each of the three answers the objection to the other",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     16,
+     17
+    ],
+    "quote": "אש תוכיח מה לאש שכן דרכו לילך ולהזיק בור תוכיח"
+   },
+   "problem": "Only two sources, fire and the pit, answer each other's objection.",
+   "fix": "each of the two answers the objection to the other"
+  },
+  {
+   "id": "F12",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[20].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "we learn from the pit that he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     20,
+     20
+    ],
+    "quote": "נפקא לן מבור דחייב"
+   },
+   "problem": "The Hebrew says he is liable.",
+   "fix": "we learn from the pit that he is liable, for just as"
+  },
+  {
+   "id": "F13",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[30].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 negation dropped",
+   "quote": "did do damage as they went",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     30,
+     30
+    ],
+    "quote": "לא הזיקו בהליכתן"
+   },
+   "problem": "The Hebrew says they did not damage as they went.",
+   "fix": "did not damage as they went, but the ox and the donkey"
+  },
+  {
+   "id": "F14",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[31].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "\"In the summer they have no permission\" - because the street is pleasant and he spoils it. But in the rainy",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     31,
+     31
+    ],
+    "quote": "נתקל בהן וחזר בהן הדין"
+   },
+   "problem": "This line carries the English of Rashi line 54.",
+   "fix": "tripped over them: \"And the argument goes around\" - for one can"
+  },
+  {
+   "id": "F15",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[54].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation",
+   "quote": "tripped over them: \"And the argument goes around\" - for one can",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     54,
+     54
+    ],
+    "quote": "בימות החמה אין להם רשות"
+   },
+   "problem": "This line carries the English of Rashi line 31.",
+   "fix": "\"In the summer they have no permission\" - because the street is pleasant and he spoils it. But in the rainy"
+  },
+  {
+   "id": "F16",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S3",
+   "rule": "S3 condition left out",
+   "quote": "after it rests it is something that needs both the pit and fire",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     14,
+     14
+    ],
+    "quote": "דאפקרינהו ולא דמו לבור"
+   },
+   "problem": "This holds only when he made the object ownerless.",
+   "fix": "after it rests, if he made it ownerless, it needs both the pit and fire"
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 100,
+  "rashiLinesChecked": 57,
+  "segmentsChecked": 25
+ },
+ "notChecked": [
+  "Chullin 17b and the other cited folios were not available."
+ ]
+}

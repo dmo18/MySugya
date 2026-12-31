@@ -1,0 +1,257 @@
+{
+ "reviewId": "mc1-5a-c6",
+ "daf": "5a",
+ "pageReading": "Lines 1-9: Gemara asks why Rabbi Oshaya omits scheming witnesses (answer: Rabbi Akiva, no payment on own admission), then asks for two kinds of ox; answered by Rabbi Akiva's baraita that a tam injuring a person pays only from its body. 9-13: why not rapist, seducer, defamer; either way. 13-20: impurifier, mixer, libation pourer; either way; does Rabbi Chiya hold unseen damage is not damage; no, he taught both kinds. 21-32: what Chiya's number excludes (informer, piggul), speech with and without action. 32-37: what are the subcategories; Rabbi Abbahu: payment from the best, derived from four words. 37-43: Rav Zevid for Rava on ox and maveh; Rav Mesharshiya begins on the next phrase; catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[3].en",
+    "rashi[64].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 mistranslation; P7",
+   "quote": "and one who seduces, for it is written, \"instead of his having forced her\"",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     3
+    ],
+    "quote": "כל דבר קצוב האמור בתורה"
+   },
+   "problem": "The English of Rashi lines 3 and 64 is interchanged: line 3 speaks of any fixed amount in the Torah, and line 64 of one who seduces and 'instead of his having forced her'.",
+   "fix": "Swap the two English lines back."
+  },
+  {
+   "id": "F2",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[44].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning; P7",
+   "quote": "that he does count",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     44
+    ],
+    "quote": "דלא מחשיב"
+   },
+   "problem": "Rashi says that he does not count them; the English says the opposite.",
+   "fix": "of Rabbi Chiya, what does it leave out - that he does not count"
+  },
+  {
+   "id": "F3",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[70].en"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed meaning; P7",
+   "quote": "that it does damage and he is exempt",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     70
+    ],
+    "quote": "שהוא מזיק וחייב"
+   },
+   "problem": "Rashi says the ox does damage and he is liable, not exempt.",
+   "fix": "we find with an ox, that it does damage and he is liable"
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.title",
+    "sugyot[1].display.whats",
+    "sugyot[1].argumentFlow[4].label",
+    "sugyot[1].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: the two compilers are reversed",
+   "quote": "Rabbi Oshaya holds that damage that is not visible is not called damage",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "קסבר ר' חייא"
+   },
+   "problem": "The Gemara asks whether Rabbi Chiya, who lists these cases, holds that unseen damage is not damage. They are missing from Rabbi Oshaya's list, not Rabbi Chiya's. The title, summary of the unit and step 5 reverse the two.",
+   "fix": "Title: 'More cases left off Rabbi Oshaya's list'. Step 5 and whats: 'Does this mean that Rabbi Chiya, who lists these, holds ...'."
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.learnerQuestion",
+    "sugyot[1].learning.resolution",
+    "sugyot[1].learning.takeaway.text",
+    "sugyot[1].misconceptions[0].misconception",
+    "sugyot[1].quizSeeds[0].question",
+    "sugyot[1].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker: the two compilers are reversed",
+   "quote": "Why does Rabbi Chiya not list these cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "לימא קסבר ר' חייא"
+   },
+   "problem": "Rabbi Chiya lists these cases; Rabbi Oshaya is the one who omits them (line 18 names Rabbi Chiya as the one who listed them separately). These fields swap the names.",
+   "fix": "Exchange Rabbi Chiya and Rabbi Oshaya in these fields, for example 'Why does Rabbi Oshaya not list these cases, and what does it say about Rabbi Chiya that he does?'"
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].display.hint"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word",
+   "quote": "makes food permitted without changing how it looks",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     13,
+     14
+    ],
+    "quote": "המטמא והמדמע והמנסך"
+   },
+   "problem": "The cases make food or wine impure or forbidden, not permitted.",
+   "fix": "If someone makes food forbidden or impure without changing how it looks, has he damaged it?"
+  },
+  {
+   "id": "F7",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S2 claim resting outside the topic's range",
+   "quote": "Rabbi Abbahu says that all the cases listed by Rabbi Chiya and Rabbi Oshaya are like primary categories",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35,
+     36
+    ],
+    "quote": "אמר רבי אבהו כולן"
+   },
+   "problem": "Rabbi Abbahu's statement stands on lines 35-36, outside this topic (lines 9-20), and has nothing to do with unseen damage.",
+   "fix": "Delete the Rabbi Abbahu sentences from this field."
+  },
+  {
+   "id": "F8",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[1].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 ruling not stated by the lines",
+   "quote": "The halacha is in accordance with Rabbi Chiya.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     19,
+     20
+    ],
+    "quote": "תנא היזקא דמינכרא ותנא היזקא דלא מינכרא"
+   },
+   "problem": "No line of this topic states any halachic ruling; the Gemara only explains the lists.",
+   "fix": "Leave finalRuling empty."
+  },
+  {
+   "id": "F9",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[2].learning.coreTension"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "three others on the list also did harm by speaking",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     27
+    ],
+    "quote": "והא מוציא שם רע דדיבורא הוא"
+   },
+   "problem": "The Gemara raises only two such cases: one who gives a bad name and scheming witnesses.",
+   "fix": "yet two others on the list also did harm by speaking"
+  },
+  {
+   "id": "F10",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[3].argumentFlow[1].speaker"
+   ],
+   "severity": "S2",
+   "rule": "Wrong speaker; same-screen contradiction",
+   "quote": "Gemara",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     35
+    ],
+    "quote": "אמר רבי אבהו כולן"
+   },
+   "problem": "This step is Rabbi Abbahu's statement, but it is credited to the anonymous Gemara.",
+   "fix": "Rabbi Abbahu",
+   "doubt": true
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[4].display.whats"
+   ],
+   "severity": "S2",
+   "rule": "S2 wrong layer",
+   "quote": "returns to the baraita's words",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     37
+    ],
+    "quote": "לא הרי השור כהרי"
+   },
+   "problem": "The words 'The ox is not like the mav'eh' are from the Mishnah, not a baraita; the same field later calls it the Mishnah.",
+   "fix": "returns to the Mishnah's words"
+  },
+  {
+   "id": "F12",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[bavakamma-005a-l37].en"
+   ],
+   "severity": "S3",
+   "rule": "Mistranslation of a minor kind",
+   "quote": "and derive the other</b> categories <b>from it",
+   "hebrew": {
+    "src": "s",
+    "lines": "bavakamma-005a-l37",
+    "quote": "וְתֵיתֵי אִידַּךְ מִינֵּיהּ"
+   },
+   "problem": "The Hebrew says that the other one (singular, the mav'eh or ox) would be derived from it, not the other categories.",
+   "fix": "and derive the other one from it",
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 560,
+  "rashiLinesChecked": 71,
+  "segmentsChecked": 20
+ },
+ "notChecked": [
+  "Verse wording and Talmud cross references outside this page were checked from memory only."
+ ]
+}
