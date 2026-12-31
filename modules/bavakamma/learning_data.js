@@ -407724,7 +407724,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "\"A thief is like a robber\": which robber did Rabbi mean?",
-          whats: "Rabbi says that a thief is like a robber. The Gemara asks which robber he meant: the robber of the Rabbis, who does not acquire what he took, or the robber of Rabbi Shimon, who does acquire it. Two proofs are offered, from the case of customs collectors who took a donkey and from the teaching that what a thief, a robber or one who takes by force consecrates is consecrated. Each would fit Rabbi if he meant Rabbi Shimon's robber. The Gemara answers each time that the text may be about an armed bandit and follow Rabbi Shimon, with two kinds of robbers. Rav Ashi then brings what Rabbi taught his son Rabbi Shimon: children must return even a cow or a donkey because of the honor of their father. Without that reason they would not have to, and the Gemara concludes that Rabbi meant the robber of Rabbi Shimon.",
+          whats: "Rabbi says that a thief is like a robber. The Gemara asks which robber he meant: the robber of the Rabbis, who does not acquire what he took, or the robber of Rabbi Shimon, who does acquire it. Two proofs are offered, from the case of customs collectors who took a donkey and from the teaching that what a thief, a robber or one who takes by force consecrates is consecrated. Each would fit Rabbi if he meant Rabbi Shimon's robber. The Gemara answers each time that the text may be about an armed bandit and follow Rabbi Shimon, with two kinds of robbers. Rav Ashi then brings what Rabbi taught his son Rabbi Shimon: children must return even a cow or a donkey that their father robbed, because of the honor of their father. Without that reason they would not have to, and the Gemara concludes that Rabbi meant the robber of Rabbi Shimon.",
           hint: "When Rabbi compares a thief to a robber, does he mean a robber who acquires what he took or one who does not?"
         },
         learning: {
@@ -407787,7 +407787,7 @@ const DAF_CONTENT = {
             type: "clarification",
             label: "Like Rabbi Shimon's robber",
             speaker: "Gemara",
-            text: "We hold that he meant: like a robber according to Rabbi Shimon. Rashi explains that this is shown below: the thief acquires, and Rabbi did not mean the robber of the Rabbis, who does not acquire.",
+            text: "We hold that Rabbi, whose words follow, meant: like a robber according to Rabbi Shimon. Rashi explains that this is shown below: the thief acquires, and Rabbi did not mean the robber of the Rabbis, who does not acquire.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -407844,7 +407844,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "First proof: the customs collectors",
             speaker: "Gemara",
-            text: "Come and hear: \"Customs collectors took his donkey\", and so on. Whose view is it? If it is the Rabbis, the robber is a difficulty. If it is Rabbi Shimon, the thief is a difficulty.",
+            text: "Come and hear: \"Customs collectors took his donkey\", and so on. Whose view is it? If it is the Rabbis, the robber is a difficulty. If it is Rabbi Shimon, the thief is a difficulty. This text holds that the one who took the property acquires it, whether he is a robber or a thief. But for the Rabbis a robber does not acquire, and for Rabbi Shimon a thief does not.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -407892,7 +407892,7 @@ const DAF_CONTENT = {
             type: "rejection",
             label: "An armed bandit",
             speaker: "Gemara",
-            text: "Here we are dealing with an armed bandit, and it is Rabbi Shimon's view. If so, that is the same as a robber? They are two kinds of robbers.",
+            text: "Here we are dealing with an armed bandit, and it is Rabbi Shimon's view. If so, that is the same as a robber? They are two kinds of robbers. So this text need not follow Rabbi, and it does not prove what he meant.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -407913,7 +407913,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Second proof: what they consecrate",
             speaker: "Gemara",
-            text: "Come and hear: a thief, a robber and one who takes by force: what they consecrate is consecrated, their terumah (the priest's portion of produce) is terumah, and their tithes are tithes. Whose view is it? If it is the Rabbis, the robber is a difficulty. If it is Rabbi Shimon, the thief is a difficulty.",
+            text: "Come and hear: a thief, a robber and one who takes by force: what they consecrate is consecrated, their terumah (the priest's portion of produce) is terumah, and their tithes are tithes. Whose view is it? If it is the Rabbis, the robber is a difficulty. If it is Rabbi Shimon, the thief is a difficulty. The difficulty is the same as in the first proof.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -407940,7 +407940,7 @@ const DAF_CONTENT = {
             type: "inference",
             label: "Again it would fit Rabbi",
             speaker: "Gemara",
-            text: "If he meant that a thief is like the robber of Rabbi Shimon, that is why he acquires. But if you say that a thief is like the robber of the Rabbis, whose view is this?",
+            text: "If Rabbi meant that a thief is like the robber of Rabbi Shimon, that is why he acquires. But if you say that a thief is like the robber of the Rabbis, whose view is this?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -407982,7 +407982,7 @@ const DAF_CONTENT = {
             type: "proof",
             label: "Third proof: what Rabbi taught his son",
             speaker: "Rav Ashi, to Rabbah",
-            text: "Come and hear what Rabbi taught Rabbi Shimon, his son: it is not only actual property that serves as a guarantee. Even a cow that one plows with, or a donkey that one drives from behind, they must return because of the honor of their father.",
+            text: "Come and hear what Rabbi taught Rabbi Shimon, his son: it is not only actual property that serves as a guarantee. Even a cow that one plows with, or a donkey that one drives from behind, the children must return because of the honor of their father. The case is an animal that their father robbed and that is now in the children's hands.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408009,7 +408009,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "Rabbi meant Rabbi Shimon's robber",
             speaker: "Gemara",
-            text: "The reason is the honor of their father. If not for the honor of their father, they would not have to. Conclude from this that Rabbi meant the robber of Rabbi Shimon. Conclude it from this. Rashi explains: so for Rabbi a robber acquires, and he says that a thief is like a robber, so both acquire.",
+            text: "The reason is the honor of their father. If not for the honor of their father, the children would not have to return it, since their father acquired it by robbing it. Conclude from this that Rabbi meant the robber of Rabbi Shimon. Conclude it from this. Rashi explains: so for Rabbi a robber acquires, and he says that a thief is like a robber, so both acquire.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408069,7 +408069,7 @@ const DAF_CONTENT = {
           },
           {
             question: "How does the Gemara learn from the honor of their father what Rabbi meant?",
-            answer: "The children must return the animal because of the honor of their father. Without that reason they would not have to, so Rabbi meant the robber of Rabbi Shimon, who acquires.",
+            answer: "The children must return the animal that their father robbed because of the honor of their father. Without that reason they would not have to, so Rabbi meant the robber of Rabbi Shimon, who acquires.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408138,7 +408138,7 @@ const DAF_CONTENT = {
             type: "question",
             label: "What is \"and so\"?",
             speaker: "Gemara",
-            text: "\"And so a swarm of bees\": what does \"and so\" mean? Rashi explains: it is obvious that he acquires it when the owners give up hope, for how is a swarm different from a garment?",
+            text: "\"And so a swarm of bees\": what does \"and so\" mean? Rashi explains: it is obvious that a person who gets the swarm acquires it when the owners give up hope, for how is a swarm different from a garment?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408201,7 +408201,7 @@ const DAF_CONTENT = {
             type: "resolution",
             label: "What the Mishnah teaches",
             speaker: "Gemara",
-            text: "It teaches us: if the owners gave up hope, yes. If not, no.",
+            text: "It teaches us: if the owners gave up hope, yes, the one who got the swarm acquires it. If not, no.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408353,7 +408353,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "A woman and a minor are believed",
             speaker: "Rabbi Yochanan ben Beroka",
-            text: "A woman and a minor are believed, and so on.",
+            text: "A woman and a minor are believed, and so on. This is about saying where a swarm of bees came from.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408410,7 +408410,7 @@ const DAF_CONTENT = {
             type: "qualification",
             label: "Only testimony for a woman",
             speaker: "Rav Ashi",
-            text: "Speaking in passing is valid only for testimony for a woman. Rashi gives an example: one heard children saying, \"We are going to eulogize and bury so-and-so\".",
+            text: "Speaking in passing is valid only for testimony for a woman, that is, testimony that her husband died, so that she may remarry. Rashi gives an example: one heard children saying, \"We are going to eulogize and bury so-and-so\".",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408467,7 +408467,7 @@ const DAF_CONTENT = {
             type: "objection",
             label: "The man who remembered his childhood",
             speaker: "Gemara, citing Rav Yehuda in the name of Shmuel",
-            text: "And in a matter of Torah law, not? There was a man who was speaking in passing and said, \"I remember when I was a child and was carried on Father's shoulder, and they took me out of school, took off my tunic and immersed me to eat terumah in the evening\".",
+            text: "And in a matter of Torah law, not? There was a man who was speaking in passing and said, \"I remember when I was a child and was carried on Father's shoulder, and they took me out of school, took off my tunic and immersed me to eat terumah (the priest's portion of produce) in the evening\". Rashi explains that he was immersed because it is the way of a child to touch creeping creatures and impure things.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408494,7 +408494,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "\"Yochanan eats challot\"",
             speaker: "Rabbi Chanina",
-            text: "He ended the story this way: \"And my friends kept apart from me, and they called me: Yochanan eats challot\" (portions of dough given to a priest). And Rabbi raised him to the priesthood on his word. Rashi explains that the friends kept apart because of his terumah.",
+            text: "He ended the story this way: \"And my friends kept apart from me, and they called me: Yochanan eats challot\" (portions of dough given to a priest). And Rabbi raised him to the priesthood on his word. Rashi explains that the friends kept apart because of his terumah. This is raised against Rav Ashi: here words spoken in passing were relied on for something other than testimony for a woman.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408515,7 +408515,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Rabbinic terumah",
             speaker: "Gemara",
-            text: "That was with Rabbinic terumah. Rashi explains that Rabbi lived after the destruction, and there is one who says that the land was not made holy for the future.",
+            text: "That was with Rabbinic terumah. Rashi explains that Rabbi lived after the destruction, and there is one who says that the land was not made holy for the future. On that opinion the land was no longer holy in Rabbi's time, so its terumah was only Rabbinic.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408557,7 +408557,7 @@ const DAF_CONTENT = {
             type: "narrative",
             label: "Rabbi let her marry a priest",
             speaker: "Gemara, citing Rav Dimi",
-            text: "And Rabbi had her married to a priest on the child's word. Rashi explains the difficulty: this is a prohibition of Torah law.",
+            text: "And Rabbi had the mother married to a priest on the child's word. Rashi explains the difficulty: this is a prohibition of Torah law, that of a zonah (a woman who had forbidden relations, whom a priest may not marry). The concern is that a captive woman may have been violated, and the child's words were relied on that she was not.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408572,7 +408572,7 @@ const DAF_CONTENT = {
             type: "answer",
             label: "Lenient with a captive",
             speaker: "Gemara",
-            text: "With a captive woman they were lenient. Rashi explains that it is only a doubt.",
+            text: "With a captive woman they were lenient. Rashi explains that it is only a doubt, for it is not known that she was violated.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408712,7 +408712,7 @@ const DAF_CONTENT = {
             type: "quotation",
             label: "The Mishnah's words",
             speaker: "Mishnah, quoted by the Gemara",
-            text: "\"But he may not cut his branch\", and so on.",
+            text: "\"But he may not cut his branch\", and so on. That is, a person who comes to save his swarm may not cut the other person's branch.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408727,7 +408727,7 @@ const DAF_CONTENT = {
             type: "dispute",
             label: "He may cut the branch",
             speaker: "Rabbi Yishmael, son of Rabbi Yochanan ben Beroka (baraita)",
-            text: "It is a condition of the court that he goes down into his fellow's field and cuts his fellow's branch to save his swarm. The owner of the branch takes the value of his branch from his fellow's swarm.",
+            text: "It is a condition of the court that a person goes down into his fellow's field and cuts his fellow's branch to save his own swarm. This disagrees with the words just quoted. The owner of the branch takes the value of his branch from the swarm that was saved.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408888,7 +408888,7 @@ const DAF_CONTENT = {
         },
         display: {
           title: "Recognizing one's vessels and books in another's hands",
-          whats: "The Mishnah rules on a person who recognizes his vessels and books in another's hands. If a report of theft went out about him in the city, the buyer swears how much he paid and takes that amount. If not, his claim is not accepted, for he may have sold them. The Gemara asks why the report helps, since he may have sold them and spread the report himself. Rav Yehuda's version of Rav's answer, that he shouted at night, is rejected, and Rav Kahana gives a fuller case in Rav's name: a tunnel, people who slept in the house leaving with bundles, and everyone saying that he was robbed. More doubts, about books, small books and old books, are each answered. The Gemara then asks from Rav's own ruling about one who comes through a tunnel, and separates that case from this one. Rava begins to limit the teaching to a person who tends to sell his vessels, and his statement is cut off at the foot of the amud.",
+          whats: "The Mishnah rules on a person who recognizes his vessels and books in another's hands. If a report of theft went out about him in the city, the buyer swears how much he paid and takes that amount. If not, his claim is not accepted, for he may have sold them. The Gemara asks why the report helps, since he may have sold them and spread the report himself. Rav Yehuda's version of Rav's answer, that he shouted at night, is rejected, and Rav Kahana gives a fuller case in Rav's name: a tunnel, people who slept in the house leaving with bundles, and everyone saying that he was robbed. More doubts are each answered: perhaps there were no books, perhaps they were small, perhaps they were old. The Gemara then asks from Rav's own ruling about one who comes through a tunnel, and separates that case from this one. Rava begins to limit the teaching to a person who tends to sell his vessels, and his statement is cut off at the foot of the amud.",
           hint: "If you see your stolen book in a stranger's hands, what would show that you did not simply sell it?"
         },
         learning: {
@@ -408945,7 +408945,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "When a report of theft went out",
             speaker: "Mishnah",
-            text: "If one recognizes his vessels and books in another's hands, and a report of theft went out about him in the city, the buyer swears to him how much he paid, and takes it. Rashi explains that the buyer returns the vessels to him, and that the Mishnah speaks of before the owner gave up hope.",
+            text: "If one recognizes his vessels and books in another's hands, and a report of theft went out about him in the city, the buyer swears to him how much he paid, and takes that amount. Rashi explains that the buyer returns the vessels to him, and that the Mishnah speaks of before the owner gave up hope.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408966,7 +408966,7 @@ const DAF_CONTENT = {
             type: "ruling",
             label: "When there was no report",
             speaker: "Mishnah",
-            text: "If not, his claim is not accepted, for I say: he sold them to another, and this one bought them from him.",
+            text: "If not, his claim is not accepted, for I say: the owner sold them to another, and the present holder bought them from that other person.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -408987,7 +408987,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "He may have spread the report",
             speaker: "Gemara",
-            text: "If a report of theft went out about him in the city, what of it? Let us suspect that perhaps he sold them, and he himself is putting out the report.",
+            text: "If a report of theft went out about him in the city, what of it? Let us suspect that perhaps the owner sold them, and he himself is putting out the report.",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -409116,7 +409116,7 @@ const DAF_CONTENT = {
             type: "challenge",
             label: "Rav's ruling about a tunnel",
             speaker: "Gemara",
-            text: "Did Rav say this? But Rav said that one who came through a tunnel, took vessels and left is exempt. What is the reason? He acquired them with his blood. Rashi explains the question: the thief would be exempt if they were in his hands, so when he sold them to another, why does the buyer return them?",
+            text: "Did Rav say this? But Rav said that one who came through a tunnel, took vessels and left is exempt. What is the reason? He acquired them with his blood. Rashi explains that one who comes through a tunnel is liable to be killed, as it is written, \"If the thief is found in the tunnel\". Rashi then explains the question: the thief would be exempt if they were in his hands, so when he sold them to another, why does the buyer return them?",
             sourceRefs: [
               {
                 sourceType: "gemara",
@@ -409137,7 +409137,7 @@ const DAF_CONTENT = {
             type: "distinction",
             label: "These did not risk their lives",
             speaker: "Gemara",
-            text: "That he acquires them applies to one who came through a tunnel, who from the start gave himself over to be killed. But these, since they did not give themselves over to be killed, no.",
+            text: "That he acquires them applies to one who came through a tunnel, who from the start gave himself over to be killed. But these people, who slept in the house and left with bundles, did not give themselves over to be killed, so they did not acquire the vessels.",
             sourceRefs: [
               {
                 sourceType: "gemara",
