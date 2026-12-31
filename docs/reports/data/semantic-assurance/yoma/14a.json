@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "14a",
- "candidateFingerprint": "7159416d1fadc998412403ac19f32a6cb7c36a04d1bbce00b41e23ae78f5dd53",
+ "candidateFingerprint": "0dd113c7e34eadbc5f84f18dca27d8e567e5803ed88162409fa0033909fe4e32",
  "layerFingerprints": {
-  "writeup": "40c4525a6b0e4f0aa7b616ef487e7ad5815436374b7cbd91ad6493702d799d0a",
+  "writeup": "95d7a56eeb4cdbe32022142511ddb9cf2e4a38354e03501f1d07d69412623821",
   "rashiEn": "19933b2b6e6b722ab79b1a813a6d834606f08d018632bf08ff735a159b32dd83",
   "rashiLink": "a16022d2657e19c8588d815edb4ec2299ad3d92ce29199fdb151afe58c2a0740",
   "segmentEn": "5d10eb91317d8c434c44a66457e9f5537f742e93de8fa7f341adfe179f985f5d",
@@ -120,20 +120,100 @@
     "handback": "15a9f42054b099988e6df86ee0078fc57d142a9e5e1ab21566ccac83b936b99b"
    },
    "ledgerEntries": 176,
-   "ledgerClaims": 353,
+   "ledgerClaims": 353
+  },
+  {
+   "reviewId": "mc1-14a-c3",
+   "contextId": "a6f1d2afa7a94a9a7",
+   "role": "confirmation",
+   "candidateFingerprint": "0dd113c7e34eadbc5f84f18dca27d8e567e5803ed88162409fa0033909fe4e32",
+   "reviewerModel": "opus",
+   "agentId": "a6f1d2afa7a94a9a7",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0,
+    "ownerFlagged": 1,
+    "ownerFlaggedIds": [
+     "F12"
+    ]
+   },
+   "evidence": {
+    "findings": "be53fc3e63c89024ec6d4a392bbdfb942bbf061c4aed620c368a3e2ddb111a93",
+    "handback": "ca3c301e3881657692bb7f04986a75526b4da532ce1a598ce5365f7ff28d6bdc",
+    "key": "87e611614e134643ae3238aa3e7e1003584b71620733d3fee7731ae98e0d469c"
+   }
+  },
+  {
+   "reviewId": "mc1-14a-c4",
+   "contextId": "aeab4c2606a627fe6",
+   "role": "confirmation",
+   "candidateFingerprint": "0dd113c7e34eadbc5f84f18dca27d8e567e5803ed88162409fa0033909fe4e32",
+   "reviewerModel": "sonnet",
+   "agentId": "aeab4c2606a627fe6",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "a3dc0f5c42cf8998c8c99df63bb01c811d92635d5e727412c41cbf1410eab4f6",
+    "handback": "abd6a6100790907b6fd61936e98fa5b2cc76b64e27678acc8cc2cfc1b6e2ab23",
+    "key": "1964f6ac848dc22553b36438b0f31648765c6e70315d528111006d29460c801a"
+   }
+  },
+  {
+   "reviewId": "mc1-14a-l2",
+   "contextId": "af7d61fd338760f1d",
+   "role": "ledger",
+   "candidateFingerprint": "0dd113c7e34eadbc5f84f18dca27d8e567e5803ed88162409fa0033909fe4e32",
+   "reviewerModel": "sonnet",
+   "agentId": "af7d61fd338760f1d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "5c1d0e5da881b5b873c380fec58176df8d32ec9ac7a94b10ffceccb02d8a8cdf",
+    "handback": "a7a88cc12335df6be3d0cecbd8f9904cb915169b5ca05b000b6ce5fc1e64b8b5"
+   },
+   "ledgerEntries": 176,
+   "ledgerClaims": 361,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "b6c53ab41a2aefc960f235e940df7348ab6421a1c53aeda655dd26051b73a965",
- "independentRulingsSha256": "283c454985500789be4c2f75f973f8f2650a59b4dbc3d3be9085408ebbd8a950",
+ "adjudicationSha256": "ebd62ba31ba6dde6c8b49f5a1a57a7d8201399c165aa57a1a825d55197a355d5",
+ "independentRulingsSha256": "123c6f7c6b384cf9ac2f073657d724d3a06ae671bb40c07396a2f726b9d12c77",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 3
+  "S3": 1
  },
+ "ownerFlaggedFindings": [
+  "mc1-14a-c3 F12"
+ ],
+ "ownerLayerFlags": [
+  "mc1-14a-c3 F12 (S2), segments[yoma-014a-l10].en: Hebrew: אטרודי מי לא מיטריד. The unbolded ending of the Sefaria English draws a bar on the service from it, while Rashi explains the trouble by the eating of sacred food (בעינן שמחה וגדולה). Owner layer; flagged, and the line carries the \"Translation in doubt\" label."
+ ],
  "limitations": [
   "The Hebrew letters were not compared with a photographed Vilna page.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
   "Discovery reviews of the page as found (d1, d2) ran before harness agent ids and hand-backs were kept."
+ ],
+ "notes": [
+  "Opened again on 2026-12-31: the critic with Rashi's way of reading went through every page (docs/reports/critic-findings-all-pages.md, precedent P21). Repaired: the note that only one who touches the water becomes impure now also names one who carries the measure for sprinkling. Added: what the question about the divorced wife attacks and what his trouble does, by Rashi. Rashi's reason of practice is now given for the blood only."
  ]
 }

@@ -1248959,12 +1248959,12 @@
    "sugyaId": "yoma-13b-s03"
   },
   "yoma-14a-s01": {
-   "certifiedAtCommit": "0c33dee187608169f14e7e6709436fb3c46a15ef",
+   "certifiedAtCommit": "4b359e6d26d1382f037c70f5828052a19ebab692",
    "daf": "14a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "bc622c5045b4ee35dff43a2ba611cda85367a1e4e41d662262c7f434f8edf86d",
+    "auditedSemanticFingerprint": "56a5e733afa2807eb424774bb949b5b0a98a4d77c9a965b1cd8602e97cf2f03a",
     "auditedSourceFingerprint": "aa0587300c9339620b9db040a6e1f9be1d0fca8e2a3ca31926b06f1e5021541b",
-    "auditorContextId": "aaba5f69ae23b0194",
+    "auditorContextId": "af7d61fd338760f1d",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -1249053,7 +1249053,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Line 1 gives Rava's own reading of what R. Yehuda's words all day come to say, which is an interpretation of a received phrase, not a challenge or a proof.",
+      "note": "Lines 1 give Rava's reading of R. Yehuda's words 'all day', so it is an interpretation.",
       "path": "argumentFlow[step-01].type"
      },
      {
@@ -1249078,7 +1249078,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Rav Adda sets a statement of R. Yehuda's against Rava's reading to show a contradiction, which is what an objection does.",
+      "note": "Rav Adda bar Ahava brings R. Yehuda's other ruling against Rava on lines 2-6, which is an objection.",
       "path": "argumentFlow[step-02].type"
      },
      {
@@ -1249103,7 +1249103,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Rava replies to Rav Adda's challenge by distinguishing the two cases, so the step answers the objection.",
+      "note": "Lines 6-10 resolve Rav Adda's objection by distinguishing Yom Kippur, so it is an answer.",
       "path": "argumentFlow[step-03].type"
      },
      {
@@ -1249133,7 +1249133,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The step is a question about whether aninut applies at all, followed by the Gemara's own answer, so question is the label for the move that drives it.",
+      "note": "Lines 10-12 open with a question whether mourning takes effect when she is divorced.",
       "path": "argumentFlow[step-04].type"
      },
      {
@@ -1249148,7 +1249148,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Intermediate fits a two-voice exchange over a decree and a distinction between Yom Kippur and other days, with a short follow-up question, without an extended chain of proof.",
+      "note": "The topic needs one objection, one distinction and a follow-up about conditional divorce, which is middling.",
       "path": "difficulty"
      },
      {
@@ -1249208,7 +1249208,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The takeaway is an explanation of why a decree applies on one day and not another, a concept, rather than a ruling or a procedure.",
+      "note": "The point is a reason and a distinction between two days, not a practical ruling.",
       "path": "learning.takeaway.type"
      },
      {
@@ -1249278,7 +1249278,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The item sets two days side by side with opposite results, which is a contrast.",
+      "note": "The element sets the ordinary day against Yom Kippur, which is a contrast.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -1249288,19 +1249288,19 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The item shows one person facing a status question and a state of distress, a single scene, so action fits loosely.",
+      "note": "The element depicts an event and its effect on the High Priest, a loose but fitting action label.",
       "path": "visualizableElements[1].type"
      }
     ],
     "continuity": {
      "continuesFromPreviousAmud": true,
      "endVilnaLine": 29,
-     "justification": "The amud opens mid-sentence in Rava's explanation of R. Yehuda's words all day, which begins at the foot of 13b (line 29 ends with the word lomar); the background items and the speaker rest on that amud.",
+     "justification": "Line 1 of 14a finishes Rava's sentence begun at the foot of 13b; the two background items rest on 13b.",
      "previousAmud": "13b",
-     "startVilnaLine": 1
+     "startVilnaLine": 2
     },
     "dafBoundary": {
-     "dafEndState": "COMPLETE",
+     "dafEndState": "MID_SENTENCE",
      "finalRawLine": "ראשי",
      "rawLineCount": 47
     },
@@ -1249324,13 +1249324,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מי חיילא עליה אנינות | כל היום אסור באכילת קדשים מן התורה | אבל באנינות הלילה משנקבר המת ביום אינה מדברי תורה אלא מדברי סופרים",
+      "note": "Verified Hebrew: אנינות והא מיגרשא | כל היום אסור באכילת | קדשים מן התורה | מדברי תורה אלא מדברי סופרים",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 11,
-        "startVilnaLine": 10
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        },
        {
         "daf": "14a",
@@ -1249348,7 +1249353,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אנינות והא מיגרשא",
+      "note": "Verified Hebrew: אנינות",
       "path": "dafLevel.glossary[0].he",
       "supportingLines": [
        {
@@ -1249362,13 +1249367,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: חיילא עליה",
+      "note": "Verified Hebrew: דאנינות לא חייל",
       "path": "dafLevel.glossary[0].translit",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 10,
-        "startVilnaLine": 10
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -1249376,7 +1249381,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אם יש באזוב ישנה | על הטמא טהור ועל הטהור טמא | אין הדברים הללו אמורין אלא בדברים המקבלים טומאה | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: אם יש באזוב ישנה | על הטמא טהור | ועל הטהור טמא דברי ר' עקיבא | בדברים המקבלים טומאה | קל וחומר הוא אם על הטמא טהור על",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
        {
@@ -1249386,17 +1249391,22 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 21,
         "startVilnaLine": 21
        },
        {
         "daf": "14a",
-        "endVilnaLine": 24,
-        "startVilnaLine": 23
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
        },
        {
         "daf": "14a",
-        "endVilnaLine": 33,
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 32,
         "startVilnaLine": 32
        }
       ],
@@ -1249433,9 +1249443,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: קל וחומר הוא | אם על הטמא טהור על הטהור לא כל שכן",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
+       {
+        "daf": "14a",
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
+       },
        {
         "daf": "14a",
         "endVilnaLine": 33,
@@ -1249447,7 +1249462,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר הוא",
+      "note": "Verified Hebrew: קל וחומר",
       "path": "dafLevel.glossary[2].he",
       "supportingLines": [
        {
@@ -1249461,7 +1249476,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר",
+      "note": "Verified Hebrew: קל וחומר הוא",
       "path": "dafLevel.glossary[2].translit",
       "supportingLines": [
        {
@@ -1249475,7 +1249490,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גזירה שמא יאכל | רב אדא בר אהבה לרבא ומי גזר רבי יהודה שמא יאכל | כיון דיום הכפורים הוא דכולי עלמא לא קא אכלי",
+      "note": "Verified Hebrew: גזירה שמא יאכל | התם כיון דיום הכפורים הוא | עלמא לא קא אכלי הוא נמי לא אתי",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
@@ -1249485,13 +1249500,13 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 2
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
        },
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "startVilnaLine": 8
        }
       ],
       "verdict": "SUPPORTED"
@@ -1249499,13 +1249514,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גזר רבי יהודה שמא יאכל",
+      "note": "Verified Hebrew: גזירה שמא יאכל",
       "path": "dafLevel.glossary[3].he",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 6,
-        "startVilnaLine": 6
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        }
       ],
       "verdict": "SUPPORTED"
@@ -1249518,8 +1249533,8 @@
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        }
       ],
       "verdict": "SUPPORTED"
@@ -1249527,7 +1249542,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לומר שאינו עובד כל היום | גזירה שמא יאכל | אף אשה אחרת מתקינין לו שמא תמות אשתו ואי מייתא אשתו עביד עבודה | התם כיון דיום הכפורים הוא דכולי עלמא לא קא אכלי | מי חיילא עליה אנינות והא מיגרשא | נהי דאנינות לא חייל עליה אטרודי מי לא מיטריד | שבעת הימים הוא זורק את הדם ומקטיר את הקטורת | ומיטיב את הנרות ומקריב את הראש ואת הרגל | ושאר כל הימים אם רצה להקריב מקריב שכהן גדול מקריב חלק בראש ונוטל חלק בראש | אמר רב חסדא דלא כרבי עקיבא | טהור שנפלה עליו הזאה טמאתו | על הטמא טהור ועל הטהור טמא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | היינו דקאמר שלמה אמרתי אחכמה | אלא מאי מזה נושא | דתנן כמה יהא בהן ויהא כדי הזאה כדי שיטבול ראשי",
+      "note": "Verified Hebrew: שאינו עובד כל היום גזירה שמא יאכל | ואי מייתא אשתו עביד עבודה | עלמא לא קא אכלי הוא נמי לא אתי | אנינות והא מיגרשא | אטרודי מי לא מיטריד | שבעת הימים הוא זורק את הדם ומקטיר | ומיטיב את הנרות ומקריב את | רצה להקריב מקריב שכהן גדול מקריב | אמר רב חסדא דלא כרבי עקיבא | טהור שנפלה עליו | והזה הטהור על הטמא | ור' עקיבא היינו דקאמר | ומזה טהור והכתיב ומזה | דתנן כמה",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
@@ -1249537,32 +1249552,27 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
-       },
-       {
-        "daf": "14a",
         "endVilnaLine": 5,
-        "startVilnaLine": 4
+        "startVilnaLine": 5
        },
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "startVilnaLine": 8
        },
        {
         "daf": "14a",
         "endVilnaLine": 11,
-        "startVilnaLine": 10
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 12,
         "startVilnaLine": 11
        },
        {
         "daf": "14a",
-        "endVilnaLine": 14,
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        },
        {
@@ -1249573,7 +1249583,7 @@
        {
         "daf": "14a",
         "endVilnaLine": 17,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        },
        {
         "daf": "14a",
@@ -1249587,13 +1249597,8 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 21,
         "startVilnaLine": 21
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 33,
-        "startVilnaLine": 32
        },
        {
         "daf": "14a",
@@ -1249602,12 +1249607,12 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 40,
-        "startVilnaLine": 39
+        "endVilnaLine": 36,
+        "startVilnaLine": 36
        },
        {
         "daf": "14a",
-        "endVilnaLine": 47,
+        "endVilnaLine": 46,
         "startVilnaLine": 45
        }
       ],
@@ -1249624,18 +1249629,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאינו עובד כל היום גזירה שמא יאכל | רב אדא בר אהבה לרבא ומי גזר רבי יהודה",
+      "note": "Verified Hebrew: לומר שאינו עובד כל היום גזירה שמא יאכל",
       "path": "argumentFlow[step-01].label",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 1,
         "startVilnaLine": 1
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 2
        }
       ],
       "verdict": "SUPPORTED"
@@ -1249651,7 +1249651,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: עובד כל היום גזירה שמא יאכל",
+      "note": "Verified Hebrew: שאינו עובד כל היום",
       "path": "argumentFlow[step-01].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -1249680,15 +1249680,14 @@
      },
      {
       "boundarySafe": true,
-      "crossReference": true,
-      "note": "Verified Hebrew: אלא אמר רבא מאי כל היום לומר | רב אדא בר אהבה לרבא",
+      "crossReference": false,
+      "note": "Verified Hebrew: א\"ל רב אדא בר אהבה לרבא",
       "path": "argumentFlow[step-01].speaker",
-      "supportRole": "speaker",
       "supportingLines": [
        {
-        "daf": "13b",
-        "endVilnaLine": 29,
-        "startVilnaLine": 28
+        "daf": "14a",
+        "endVilnaLine": 2,
+        "startVilnaLine": 2
        }
       ],
       "verdict": "SUPPORTED"
@@ -1249696,7 +1249695,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לומר שאינו עובד כל היום | גזירה שמא יאכל | עד הלילה אבל בלילה אם בא להקטיר חלבים ואימורים יקטיר",
+      "note": "Verified Hebrew: שאינו עובד כל היום גזירה שמא יאכל | עד הלילה אבל בלילה אם בא להקטיר | חלבים ואימורים יקטיר",
       "path": "argumentFlow[step-01].text",
       "supportingLines": [
        {
@@ -1249720,7 +1249719,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Line 1 gives Rava's own reading of what R. Yehuda's words all day come to say, which is an interpretation of a received phrase, not a challenge or a proof.",
+      "note": "Lines 1 give Rava's reading of R. Yehuda's words 'all day', so it is an interpretation.",
       "path": "argumentFlow[step-01].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1249736,18 +1249735,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רב אדא בר אהבה לרבא | ולא גזר רבי יהודה שמא יאכל",
+      "note": "Verified Hebrew: גזר רבי יהודה שמא יאכל",
       "path": "argumentFlow[step-02].label",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 2,
-        "startVilnaLine": 2
-       },
-       {
-        "daf": "14a",
         "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "startVilnaLine": 6
        }
       ],
       "verdict": "SUPPORTED"
@@ -1249763,12 +1249757,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומי גזר רבי יהודה שמא יאכל",
+      "note": "Verified Hebrew: א\"ל רב אדא בר אהבה לרבא",
       "path": "argumentFlow[step-02].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 3,
+        "endVilnaLine": 2,
         "startVilnaLine": 2
        }
       ],
@@ -1249793,7 +1249787,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רב אדא בר אהבה",
+      "note": "Verified Hebrew: א\"ל רב אדא בר אהבה לרבא",
       "path": "argumentFlow[step-02].speaker",
       "supportingLines": [
        {
@@ -1249807,14 +1249801,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומי גזר רבי יהודה שמא יאכל | אף אשה אחרת מתקינין לו שמא תמות | ואי מייתא אשתו עביד עבודה | ולא גזר רבי יהודה שמא יאכל",
+      "note": "Verified Hebrew: אף אשה אחרת מתקינין לו | ואי מייתא אשתו עביד עבודה | גזר רבי יהודה שמא יאכל",
       "path": "argumentFlow[step-02].text",
       "supportingLines": [
-       {
-        "daf": "14a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 2
-       },
        {
         "daf": "14a",
         "endVilnaLine": 4,
@@ -1249828,7 +1249817,7 @@
        {
         "daf": "14a",
         "endVilnaLine": 6,
-        "startVilnaLine": 5
+        "startVilnaLine": 6
        }
       ],
       "verdict": "SUPPORTED"
@@ -1249836,7 +1249825,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Rav Adda sets a statement of R. Yehuda's against Rava's reading to show a contradiction, which is what an objection does.",
+      "note": "Rav Adda bar Ahava brings R. Yehuda's other ruling against Rava on lines 2-6, which is an objection.",
       "path": "argumentFlow[step-02].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1249852,13 +1249841,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: כיון דיום הכפורים הוא דכולי עלמא לא קא אכלי",
+      "note": "Verified Hebrew: עלמא לא קא אכלי הוא נמי לא אתי",
       "path": "argumentFlow[step-03].label",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "startVilnaLine": 8
        }
       ],
       "verdict": "SUPPORTED"
@@ -1249874,7 +1249863,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: התם כיון דיום הכפורים",
+      "note": "Verified Hebrew: התם כיון דיום הכפורים הוא",
       "path": "argumentFlow[step-03].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -1249904,17 +1249893,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: רב אדא בר אהבה לרבא | אמר ליה הכי השתא",
+      "note": "Verified Hebrew: אמר ליה הכי",
       "path": "argumentFlow[step-03].speaker",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 2,
-        "startVilnaLine": 2
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 7,
+        "endVilnaLine": 6,
         "startVilnaLine": 6
        }
       ],
@@ -1249923,7 +1249907,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הכי השתא התם | דכולי עלמא לא קא אכלי הוא נמי לא אתי | הכא דכולי עלמא אכלי הוא נמי אתי למיכל",
+      "note": "Verified Hebrew: הכי השתא | עלמא לא קא אכלי הוא נמי לא אתי | הכא דכולי עלמא אכלי הוא נמי",
       "path": "argumentFlow[step-03].text",
       "supportingLines": [
        {
@@ -1249934,11 +1249918,11 @@
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "startVilnaLine": 8
        },
        {
         "daf": "14a",
-        "endVilnaLine": 10,
+        "endVilnaLine": 9,
         "startVilnaLine": 9
        }
       ],
@@ -1249947,7 +1249931,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Rava replies to Rav Adda's challenge by distinguishing the two cases, so the step answers the objection.",
+      "note": "Lines 6-10 resolve Rav Adda's objection by distinguishing Yom Kippur, so it is an answer.",
       "path": "argumentFlow[step-03].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1249963,13 +1249947,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מי חיילא עליה אנינות והא מיגרשא",
+      "note": "Verified Hebrew: אנינות והא מיגרשא",
       "path": "argumentFlow[step-04].label",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 11,
-        "startVilnaLine": 10
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -1249985,13 +1249969,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וכי האי גוונא מי חיילא עליה אנינות",
+      "note": "Verified Hebrew: אנינות והא מיגרשא",
       "path": "argumentFlow[step-04].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 11,
-        "startVilnaLine": 10
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -1250023,7 +1250007,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נהי דאנינות לא חייל עליה אטרודי מי לא מיטריד",
+      "note": "Verified Hebrew: נהי דאנינות לא חייל עליה אטרודי",
       "path": "argumentFlow[step-04].sourceRefs[1].note",
       "supportingLines": [
        {
@@ -1250053,13 +1250037,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נהי דאנינות לא חייל",
+      "note": "Verified Hebrew: וכי האי גוונא מי חיילא עליה",
       "path": "argumentFlow[step-04].speaker",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 12,
-        "startVilnaLine": 11
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        }
       ],
       "verdict": "SUPPORTED"
@@ -1250067,18 +1250051,33 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וכי האי גוונא מי חיילא עליה אנינות והא מיגרשא | נהי דאנינות לא חייל עליה אטרודי מי לא מיטריד | ומשוי ליה לגיטא דההיא דמתה גיטא למפרע | דאי חזי לה דמתה קדים | ובקדשים בעינן שמחה",
+      "note": "Verified Hebrew: וכי האי גוונא מי חיילא עליה | אנינות והא מיגרשא | אטרודי מי לא מיטריד | דאי חזי לה דמתה קדים | ועייל לבית הכנסת ומשוי ליה לגיטא | דההיא דמתה גיטא למפרע | ובקדשים בעינן שמחה | כדרך שהמלכים אוכלים",
       "path": "argumentFlow[step-04].text",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 11,
+        "endVilnaLine": 10,
         "startVilnaLine": 10
        },
        {
         "daf": "14a",
-        "endVilnaLine": 12,
+        "endVilnaLine": 11,
         "startVilnaLine": 11
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        },
        {
         "daf": "14a",
@@ -1250101,7 +1250100,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The step is a question about whether aninut applies at all, followed by the Gemara's own answer, so question is the label for the move that drives it.",
+      "note": "Lines 10-12 open with a question whether mourning takes effect when she is divorced.",
       "path": "argumentFlow[step-04].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1250109,7 +1250108,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לוֹמַר שֶׁאֵינוֹ עוֹבֵד כׇּל הַיּוֹם,",
+      "note": "Verified Hebrew: גזירה שמא יאכל",
       "path": "conceptRefs[0]",
       "supportingLines": [
        {
@@ -1250123,7 +1250122,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וְכִי הַאי גַּוְונָא מִי",
+      "note": "Verified Hebrew: וכי האי גוונא מי חיילא עליה",
       "path": "conceptRefs[1]",
       "supportingLines": [
        {
@@ -1250137,7 +1250136,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Intermediate fits a two-voice exchange over a decree and a distinction between Yom Kippur and other days, with a short follow-up question, without an extended chain of proof.",
+      "note": "The topic needs one objection, one distinction and a follow-up about conditional divorce, which is middling.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1250145,14 +1250144,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הכא דכולי עלמא אכלי הוא נמי אתי למיכל | כיון דיום הכפורים הוא דכולי עלמא לא קא אכלי",
+      "note": "Verified Hebrew: דיום הכפורים הוא דכולי",
       "path": "display.hint",
       "supportingLines": [
-       {
-        "daf": "14a",
-        "endVilnaLine": 10,
-        "startVilnaLine": 9
-       },
        {
         "daf": "14a",
         "endVilnaLine": 8,
@@ -1250164,7 +1250158,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גזירה שמא יאכל | שמא תמות אשתו ואי מייתא אשתו עביד עבודה ולא גזר רבי יהודה | דיום הכפורים הוא דכולי עלמא לא קא אכלי",
+      "note": "Verified Hebrew: גזירה שמא יאכל | ואי מייתא אשתו עביד עבודה | עלמא לא קא אכלי הוא נמי לא אתי",
       "path": "display.oneLine",
       "supportingLines": [
        {
@@ -1250174,27 +1250168,8 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 6,
-        "startVilnaLine": 4
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 8,
-        "startVilnaLine": 7
-       }
-      ],
-      "verdict": "SUPPORTED"
-     },
-     {
-      "boundarySafe": true,
-      "crossReference": false,
-      "note": "Verified Hebrew: שאינו עובד כל היום | לא קא אכלי הוא נמי לא אתי",
-      "path": "display.title",
-      "supportingLines": [
-       {
-        "daf": "14a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
+        "endVilnaLine": 5,
+        "startVilnaLine": 5
        },
        {
         "daf": "14a",
@@ -1250207,7 +1250182,26 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לומר שאינו עובד כל היום | עד הלילה אבל בלילה אם בא להקטיר חלבים ואימורים יקטיר | ומי גזר רבי יהודה שמא יאכל | אף אשה אחרת מתקינין לו שמא תמות | אשתו עביד עבודה ולא גזר רבי יהודה שמא יאכל | דכולי עלמא לא קא אכלי הוא נמי לא אתי | הכא דכולי עלמא אכלי הוא נמי אתי למיכל | מי חיילא עליה אנינות והא מיגרשא | אטרודי מי לא מיטריד | דאי חזי לה דמתה קדים ועייל לבית הכנסת ומשוי ליה לגיטא | ובקדשים בעינן שמחה",
+      "note": "Verified Hebrew: גזירה שמא יאכל | התם כיון דיום הכפורים הוא",
+      "path": "display.title",
+      "supportingLines": [
+       {
+        "daf": "14a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
+       }
+      ],
+      "verdict": "SUPPORTED"
+     },
+     {
+      "boundarySafe": true,
+      "crossReference": false,
+      "note": "Verified Hebrew: שאינו עובד כל היום גזירה שמא יאכל | עד הלילה אבל בלילה אם בא להקטיר | חלבים ואימורים יקטיר | א\"ל רב אדא בר אהבה לרבא | אף אשה אחרת מתקינין לו | ואי מייתא אשתו עביד עבודה | גזר רבי יהודה שמא יאכל | עלמא לא קא אכלי הוא נמי לא אתי | הכא דכולי עלמא אכלי הוא נמי | אנינות והא מיגרשא | אטרודי מי לא מיטריד | ועייל לבית הכנסת ומשוי ליה לגיטא | דההיא דמתה גיטא למפרע | ובקדשים בעינן שמחה | כדרך שהמלכים אוכלים",
       "path": "display.whats",
       "supportingLines": [
        {
@@ -1250222,7 +1250216,12 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 3,
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 2,
         "startVilnaLine": 2
        },
        {
@@ -1250232,28 +1250231,43 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 6,
+        "endVilnaLine": 5,
         "startVilnaLine": 5
        },
        {
         "daf": "14a",
-        "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
        },
        {
         "daf": "14a",
-        "endVilnaLine": 10,
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 9,
         "startVilnaLine": 9
        },
        {
         "daf": "14a",
         "endVilnaLine": 11,
-        "startVilnaLine": 10
+        "startVilnaLine": 11
        },
        {
         "daf": "14a",
         "endVilnaLine": 12,
-        "startVilnaLine": 11
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 10,
+        "startVilnaLine": 10
        },
        {
         "daf": "14a",
@@ -1250271,7 +1250285,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאינו עובד כל היום | אשתו עביד עבודה | לא קא אכלי הוא נמי לא אתי",
+      "note": "Verified Hebrew: גזירה שמא יאכל | ואי מייתא אשתו עביד עבודה | עלמא לא קא אכלי הוא נמי לא אתי",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
@@ -1250295,17 +1250309,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דכולי עלמא לא קא אכלי הוא נמי לא אתי | הכא דכולי עלמא אכלי הוא נמי אתי למיכל",
+      "note": "Verified Hebrew: עלמא לא קא אכלי הוא נמי לא אתי | הכא דכולי עלמא אכלי הוא נמי",
       "path": "learning.coreMove",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "startVilnaLine": 8
        },
        {
         "daf": "14a",
-        "endVilnaLine": 10,
+        "endVilnaLine": 9,
         "startVilnaLine": 9
        }
       ],
@@ -1250314,7 +1250328,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גזירה שמא יאכל | עביד עבודה ולא גזר רבי יהודה שמא יאכל",
+      "note": "Verified Hebrew: גזירה שמא יאכל | ואי מייתא אשתו עביד עבודה | גזר רבי יהודה שמא יאכל",
       "path": "learning.coreTension",
       "supportingLines": [
        {
@@ -1250324,8 +1250338,13 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 6,
+        "endVilnaLine": 5,
         "startVilnaLine": 5
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 6,
+        "startVilnaLine": 6
        }
       ],
       "verdict": "SUPPORTED"
@@ -1250333,14 +1250352,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומי גזר רבי יהודה שמא יאכל | אשתו עביד עבודה",
+      "note": "Verified Hebrew: ואי מייתא אשתו עביד עבודה",
       "path": "learning.learnerQuestion",
       "supportingLines": [
-       {
-        "daf": "14a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 2
-       },
        {
         "daf": "14a",
         "endVilnaLine": 5,
@@ -1250352,7 +1250366,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גזירה שמא יאכל | כיון דיום הכפורים הוא דכולי עלמא לא קא אכלי | דכולי עלמא אכלי הוא נמי אתי",
+      "note": "Verified Hebrew: גזירה שמא יאכל | עלמא לא קא אכלי הוא נמי לא אתי",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
@@ -1250363,12 +1250377,7 @@
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 10,
-        "startVilnaLine": 9
+        "startVilnaLine": 8
        }
       ],
       "verdict": "SUPPORTED"
@@ -1250376,7 +1250385,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לא קא אכלי הוא נמי לא אתי | דכולי עלמא אכלי הוא נמי אתי למיכל",
+      "note": "Verified Hebrew: עלמא לא קא אכלי הוא נמי לא אתי | הכא דכולי עלמא אכלי הוא נמי",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
@@ -1250386,7 +1250395,7 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 10,
+        "endVilnaLine": 9,
         "startVilnaLine": 9
        }
       ],
@@ -1250395,7 +1250404,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לומר שאינו עובד כל היום גזירה שמא יאכל | כיון דיום הכפורים הוא דכולי עלמא לא קא אכלי",
+      "note": "Verified Hebrew: גזירה שמא יאכל | עלמא לא קא אכלי הוא נמי לא אתי",
       "path": "learning.takeaway.text",
       "supportingLines": [
        {
@@ -1250406,7 +1250415,7 @@
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "startVilnaLine": 8
        }
       ],
       "verdict": "SUPPORTED"
@@ -1250414,7 +1250423,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The takeaway is an explanation of why a decree applies on one day and not another, a concept, rather than a ruling or a procedure.",
+      "note": "The point is a reason and a distinction between two days, not a practical ruling.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1250430,7 +1250439,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאינו עובד כל היום",
+      "note": "Verified Hebrew: שאינו עובד כל היום גזירה שמא יאכל",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
@@ -1250444,7 +1250453,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גזירה שמא יאכל",
+      "note": "Verified Hebrew: לומר שאינו עובד כל היום",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
@@ -1250466,18 +1250475,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מי חיילא עליה אנינות והא מיגרשא | נהי דאנינות לא חייל עליה אטרודי מי לא מיטריד",
+      "note": "Verified Hebrew: וכי האי גוונא מי חיילא עליה | אנינות והא מיגרשא | אטרודי מי לא מיטריד",
       "path": "misconceptions[1].correction",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 11,
+        "endVilnaLine": 10,
         "startVilnaLine": 10
        },
        {
         "daf": "14a",
-        "endVilnaLine": 12,
+        "endVilnaLine": 11,
         "startVilnaLine": 11
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
        }
       ],
       "verdict": "SUPPORTED"
@@ -1250485,12 +1250499,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מי חיילא עליה אנינות",
+      "note": "Verified Hebrew: וכי האי גוונא מי חיילא עליה",
       "path": "misconceptions[1].misconception",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 11,
+        "endVilnaLine": 10,
         "startVilnaLine": 10
        }
       ],
@@ -1250500,7 +1250514,7 @@
       "backgroundOnly": true,
       "boundarySafe": true,
       "crossReference": true,
-      "note": "Verified Hebrew: כהן גדול מקריב אונן ואינו אוכל | רבי יהודה אומר כל היום | מאי כל היום אמר רבא לא נצרכה אלא להביאו מתוך ביתו | אמר ליה אביי השתא לרבי יהודה אפוקי מפקינן ליה | אלא אמר רבא מאי כל היום לומר",
+      "note": "Verified Hebrew: כהן גדול מקריב אונן ואינו אוכל רבי יהודה אומר כל היום | אמר ליה אביי | אלא אמר רבא מאי כל היום",
       "path": "prerequisiteKnowledge[0]",
       "supportRole": "background",
       "supportingLines": [
@@ -1250511,17 +1250525,7 @@
        },
        {
         "daf": "13b",
-        "endVilnaLine": 24,
-        "startVilnaLine": 24
-       },
-       {
-        "daf": "13b",
         "endVilnaLine": 25,
-        "startVilnaLine": 25
-       },
-       {
-        "daf": "13b",
-        "endVilnaLine": 26,
         "startVilnaLine": 25
        },
        {
@@ -1250536,19 +1250540,24 @@
       "backgroundOnly": true,
       "boundarySafe": true,
       "crossReference": true,
-      "note": "Verified Hebrew: על מנת שתמות חברתיך | אי חזי לה דקא בעיא למימת קדים איהו ועייל לבית הכנסת ומשוי לגיטא דהא גיטא למפרע | ומשוי ליה לגיטא דההיא דמתה גיטא למפרע",
+      "note": "Verified Hebrew: אי חזי לה דקא בעיא למימת קדים | ועייל לבית הכנסת ומשוי לגיטא | ליה עבודה בשני בתים אלא דאמר לה הרי | ועייל לבית הכנסת ומשוי ליה לגיטא",
       "path": "prerequisiteKnowledge[1]",
       "supportRole": "background",
       "supportingLines": [
        {
         "daf": "13b",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
        },
        {
         "daf": "13b",
         "endVilnaLine": 20,
-        "startVilnaLine": 18
+        "startVilnaLine": 19
+       },
+       {
+        "daf": "13b",
+        "endVilnaLine": 3,
+        "startVilnaLine": 2
        }
       ],
       "verdict": "SUPPORTED"
@@ -1250556,18 +1250565,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאינו עובד כל היום | גזירה שמא יאכל",
+      "note": "Verified Hebrew: שאינו עובד כל היום גזירה שמא יאכל",
       "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 1,
         "startVilnaLine": 1
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
        }
       ],
       "verdict": "SUPPORTED"
@@ -1250575,7 +1250579,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: עובד כל היום",
+      "note": "Verified Hebrew: לומר שאינו עובד כל היום",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
@@ -1250597,7 +1250601,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לומר שאינו עובד כל היום",
+      "note": "Verified Hebrew: גזירה שמא יאכל",
       "path": "quizSeeds[0].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -1250627,17 +1250631,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דכולי עלמא לא קא אכלי הוא נמי לא אתי | הכא דכולי עלמא אכלי הוא נמי אתי למיכל",
+      "note": "Verified Hebrew: עלמא לא קא אכלי הוא נמי לא אתי | הכא דכולי עלמא אכלי הוא נמי",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "startVilnaLine": 8
        },
        {
         "daf": "14a",
-        "endVilnaLine": 10,
+        "endVilnaLine": 9,
         "startVilnaLine": 9
        }
       ],
@@ -1250646,17 +1250650,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: עביד עבודה ולא גזר רבי יהודה שמא יאכל | כיון דיום הכפורים הוא",
+      "note": "Verified Hebrew: ואי מייתא אשתו עביד עבודה | התם כיון דיום הכפורים הוא",
       "path": "quizSeeds[1].question",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 6,
+        "endVilnaLine": 5,
         "startVilnaLine": 5
        },
        {
         "daf": "14a",
-        "endVilnaLine": 8,
+        "endVilnaLine": 7,
         "startVilnaLine": 7
        }
       ],
@@ -1250673,7 +1250677,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: התם כיון דיום הכפורים",
+      "note": "Verified Hebrew: התם כיון דיום הכפורים הוא",
       "path": "quizSeeds[1].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -1250759,23 +1250763,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הכא דכולי עלמא אכלי הוא נמי אתי למיכל | שאינו עובד כל היום | דכולי עלמא לא קא אכלי הוא נמי לא אתי",
+      "note": "Verified Hebrew: הכא דכולי עלמא אכלי הוא נמי | עלמא לא קא אכלי הוא נמי לא אתי | גזירה שמא יאכל",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 10,
+        "endVilnaLine": 9,
         "startVilnaLine": 9
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 8,
+        "startVilnaLine": 8
        },
        {
         "daf": "14a",
         "endVilnaLine": 1,
         "startVilnaLine": 1
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 8,
-        "startVilnaLine": 7
        }
       ],
       "verdict": "SUPPORTED"
@@ -1250783,7 +1250787,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The item sets two days side by side with opposite results, which is a contrast.",
+      "note": "The element sets the ordinary day against Yom Kippur, which is a contrast.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1250791,19 +1250795,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וכי האי גוונא מי חיילא עליה אנינות והא מיגרשא | נהי דאנינות לא חייל עליה אטרודי מי לא מיטריד | אי מייתא אשתו עביד עבודה | התם כיון דיום הכפורים הוא",
+      "note": "Verified Hebrew: ואי מייתא אשתו עביד עבודה | אנינות והא מיגרשא | אטרודי מי לא מיטריד",
       "path": "visualizableElements[1].item",
       "supportingLines": [
-       {
-        "daf": "14a",
-        "endVilnaLine": 11,
-        "startVilnaLine": 10
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 12,
-        "startVilnaLine": 11
-       },
        {
         "daf": "14a",
         "endVilnaLine": 5,
@@ -1250811,8 +1250805,13 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 7,
-        "startVilnaLine": 7
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
        }
       ],
       "verdict": "SUPPORTED"
@@ -1250820,135 +1250819,135 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The item shows one person facing a status question and a state of distress, a single scene, so action fits loosely.",
+      "note": "The element depicts an event and its effect on the High Priest, a loose but fitting action label.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-14a-l1",
+    "reviewId": "mc1-14a-l2",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Read lines 1-12 and Rashi 1-13 against every field; no earlier wrong reading found."
+       "note": "Compared lines 1-12 with every field's wording."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Checked Rava, Rav Adda bar Ahava and R. Yehuda against lines 2-8; each is named as the Hebrew names them."
+       "note": "Speakers Rava, Rav Adda and anonymous question checked on lines 2, 6, 10."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared the step speakers with the label and text of steps 1 to 4; they agree."
+       "note": "No field gives the same words to two speakers."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Compared quiz answers, misconceptions and takeaway with lines 7-12; all say Rava's Yom Kippur distinction and the troubled answer."
+       "note": "Takeaway, aha and anchor compared with line 7-10."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "The topic ends on a question answered by is he not troubled, with a colon at line 12; nothing is closed beyond it."
+       "note": "The closing 'troubled' answer is not presented as a ruling."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "No field states anything from 14b; the mishna starts only at line 12."
+       "note": "Nothing from 14b appears in these fields."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Every claim was quoted from lines 1-12, Rashi 1-13 or 13b background."
+       "note": "13b matter only in the two background items; Rashi lines 1-13 support the rest."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Both quiz questions and answers match lines 1 and 7-10."
+       "note": "Both quiz pairs checked against lines 1 and 7-9."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "finalRuling is empty for this topic; none is needed."
+       "note": "FinalRuling is empty."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "The page summary matches lines 1-47 as read; its opening and closing statements are on the page."
+       "note": "The summary's first four sentences against lines 1-12."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Checked the learning fields against lines 1-12; none refers to a view the page does not give."
+       "note": "Question, tension, move and blocker against lines 1-10."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Both misconceptions are contradicted by lines 1 and 10-11."
+       "note": "Both corrections against lines 1 and 10-12."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "The related topic 13b-s03 is not described in the topic fields beyond background items."
+       "note": "The 13b-s03 link carries no prose."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Both items match lines 5-12."
+       "note": "Both picture items against lines 7-12."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Source links on lines 1, 2, 7, 10 and 11 sit on the words their notes name; line 10 note names divorce which stands on line 11."
+       "note": "Each note checked against its cited line."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All Gemara quotes lie inside lines 1-12; the other uses are Rashi entries 1-13 and previous-amud background."
+       "note": "All cited lines fall within 1-12."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-14a-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewers mc1-14a-d1 and mc1-14a-d2 read the Hebrew first from seeded packets of the page as found (their session ids were not kept; reviews made before standard 1.2). The page needs repair: see the lead's rulings and the independent adjudicators' rulings in the assurance record evidence for this page. Fields of every topic and the shared page fields are repaired, so every topic is re-reviewed."
-    },
-    "reviewId": "mc1-14a-d1",
-    "reviewedSemanticFingerprint": "698af3d1b57889e6cadc1d4e69452d042b0d5735bbec542ac4798d8b353f2cbf",
-    "reviewedSourceFingerprint": "aa0587300c9339620b9db040a6e1f9be1d0fca8e2a3ca31926b06f1e5021541b",
-    "reviewerContextId": "not-recorded-mc1-14a-d1",
-    "sourceFirst": true,
-    "verdict": "REPAIR_REQUIRED"
-   },
-   "repairRef": "e38ce6219c1d9e6bee20b12c16116dce29b185d0",
-   "secondPass": {
-    "evidence": {
      "reviewId": "mc1-14a-c1",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-14a-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; blind reviewer mc1-14a-c2 (sonnet) did the same. Planted-error scores are in the assurance record."
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-14a-c1 (opus) and mc1-14a-c2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
     "reviewId": "mc1-14a-c1",
     "reviewedSemanticFingerprint": "bc622c5045b4ee35dff43a2ba611cda85367a1e4e41d662262c7f434f8edf86d",
     "reviewedSourceFingerprint": "aa0587300c9339620b9db040a6e1f9be1d0fca8e2a3ca31926b06f1e5021541b",
     "reviewerContextId": "aba7afce3eb7ebe2b",
     "sourceFirst": true,
+    "verdict": "REPAIR_REQUIRED"
+   },
+   "repairRef": "d6cb39c439e7ad0528dd3861ac0b33867a11d0db",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-14a-c3",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-14a-c3 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-14a-c4 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-14a-c3",
+    "reviewedSemanticFingerprint": "56a5e733afa2807eb424774bb949b5b0a98a4d77c9a965b1cd8602e97cf2f03a",
+    "reviewedSourceFingerprint": "aa0587300c9339620b9db040a6e1f9be1d0fca8e2a3ca31926b06f1e5021541b",
+    "reviewerContextId": "a6f1d2afa7a94a9a7",
+    "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "bc622c5045b4ee35dff43a2ba611cda85367a1e4e41d662262c7f434f8edf86d",
+   "semanticFingerprint": "56a5e733afa2807eb424774bb949b5b0a98a4d77c9a965b1cd8602e97cf2f03a",
    "sourceFingerprint": "aa0587300c9339620b9db040a6e1f9be1d0fca8e2a3ca31926b06f1e5021541b",
    "state": "CERTIFIED",
    "sugyaId": "yoma-14a-s01"
   },
   "yoma-14a-s02": {
-   "certifiedAtCommit": "0c33dee187608169f14e7e6709436fb3c46a15ef",
+   "certifiedAtCommit": "4b359e6d26d1382f037c70f5828052a19ebab692",
    "daf": "14a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "df235c556ee6a3d9d4ce976c754d5cad28bb198dc37306359f9b4794327ec5a0",
+    "auditedSemanticFingerprint": "7293c005d80c33e2d017198fb17da753728d1cdd88981395572b5b616d4976ad",
     "auditedSourceFingerprint": "7e7937e4016aab3aae202a9d301fd570a5385234a1b68348eb6eb9dcdac8aeb0",
-    "auditorContextId": "aaba5f69ae23b0194",
+    "auditorContextId": "af7d61fd338760f1d",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -1251042,7 +1251041,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The step is the mishna's own text, labelled by the line that opens it with the word for mishna.",
+      "note": "Lines 12-17 are the mishna itself, opened by its marker.",
       "path": "argumentFlow[step-01].type"
      },
      {
@@ -1251052,7 +1251051,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Intro fits a single mishna stated plainly, with a list of services and a rule for other days and no argument.",
+      "note": "A short mishna listing four services and one privilege is introductory.",
       "path": "difficulty"
      },
      {
@@ -1251117,7 +1251116,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The takeaway explains a status and a right of the High Priest, a concept, and does not give a procedure to follow or a ruling in dispute.",
+      "note": "It states what the High Priest does and why as an idea rather than a dispute.",
       "path": "learning.takeaway.type"
      },
      {
@@ -1251182,7 +1251181,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The item runs through the services across the seven days in order, which suits a timeline.",
+      "note": "The element spans the seven days, so a timeline fits.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -1251192,12 +1251191,12 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The item shows the High Priest choosing and taking a portion, a single act, so action fits.",
+      "note": "It shows the High Priest choosing and taking portions, which is an action.",
       "path": "visualizableElements[1].type"
      }
     ],
     "dafBoundary": {
-     "dafEndState": "COMPLETE",
+     "dafEndState": "MID_SENTENCE",
      "finalRawLine": "ראשי",
      "rawLineCount": 47
     },
@@ -1251221,13 +1251220,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מי חיילא עליה אנינות | כל היום אסור באכילת קדשים מן התורה | אבל באנינות הלילה משנקבר המת ביום אינה מדברי תורה אלא מדברי סופרים",
+      "note": "Verified Hebrew: אנינות והא מיגרשא | כל היום אסור באכילת | קדשים מן התורה | מדברי תורה אלא מדברי סופרים",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 11,
-        "startVilnaLine": 10
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        },
        {
         "daf": "14a",
@@ -1251245,7 +1251249,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אנינות והא מיגרשא",
+      "note": "Verified Hebrew: אנינות",
       "path": "dafLevel.glossary[0].he",
       "supportingLines": [
        {
@@ -1251259,13 +1251263,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: חיילא עליה",
+      "note": "Verified Hebrew: דאנינות לא חייל",
       "path": "dafLevel.glossary[0].translit",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 10,
-        "startVilnaLine": 10
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -1251273,7 +1251277,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אם יש באזוב ישנה | על הטמא טהור ועל הטהור טמא | אין הדברים הללו אמורין אלא בדברים המקבלים טומאה | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: אם יש באזוב ישנה | על הטמא טהור | ועל הטהור טמא דברי ר' עקיבא | בדברים המקבלים טומאה | קל וחומר הוא אם על הטמא טהור על",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
        {
@@ -1251283,17 +1251287,22 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 21,
         "startVilnaLine": 21
        },
        {
         "daf": "14a",
-        "endVilnaLine": 24,
-        "startVilnaLine": 23
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
        },
        {
         "daf": "14a",
-        "endVilnaLine": 33,
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 32,
         "startVilnaLine": 32
        }
       ],
@@ -1251330,9 +1251339,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: קל וחומר הוא | אם על הטמא טהור על הטהור לא כל שכן",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
+       {
+        "daf": "14a",
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
+       },
        {
         "daf": "14a",
         "endVilnaLine": 33,
@@ -1251344,7 +1251358,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר הוא",
+      "note": "Verified Hebrew: קל וחומר",
       "path": "dafLevel.glossary[2].he",
       "supportingLines": [
        {
@@ -1251358,7 +1251372,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר",
+      "note": "Verified Hebrew: קל וחומר הוא",
       "path": "dafLevel.glossary[2].translit",
       "supportingLines": [
        {
@@ -1251372,7 +1251386,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גזירה שמא יאכל | רב אדא בר אהבה לרבא ומי גזר רבי יהודה שמא יאכל | כיון דיום הכפורים הוא דכולי עלמא לא קא אכלי",
+      "note": "Verified Hebrew: גזירה שמא יאכל | התם כיון דיום הכפורים הוא | עלמא לא קא אכלי הוא נמי לא אתי",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
@@ -1251382,13 +1251396,13 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 2
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
        },
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "startVilnaLine": 8
        }
       ],
       "verdict": "SUPPORTED"
@@ -1251396,13 +1251410,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גזר רבי יהודה שמא יאכל",
+      "note": "Verified Hebrew: גזירה שמא יאכל",
       "path": "dafLevel.glossary[3].he",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 6,
-        "startVilnaLine": 6
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        }
       ],
       "verdict": "SUPPORTED"
@@ -1251415,8 +1251429,8 @@
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        }
       ],
       "verdict": "SUPPORTED"
@@ -1251424,7 +1251438,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לומר שאינו עובד כל היום | גזירה שמא יאכל | אף אשה אחרת מתקינין לו שמא תמות אשתו ואי מייתא אשתו עביד עבודה | התם כיון דיום הכפורים הוא דכולי עלמא לא קא אכלי | מי חיילא עליה אנינות והא מיגרשא | נהי דאנינות לא חייל עליה אטרודי מי לא מיטריד | שבעת הימים הוא זורק את הדם ומקטיר את הקטורת | ומיטיב את הנרות ומקריב את הראש ואת הרגל | ושאר כל הימים אם רצה להקריב מקריב שכהן גדול מקריב חלק בראש ונוטל חלק בראש | אמר רב חסדא דלא כרבי עקיבא | טהור שנפלה עליו הזאה טמאתו | על הטמא טהור ועל הטהור טמא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | היינו דקאמר שלמה אמרתי אחכמה | אלא מאי מזה נושא | דתנן כמה יהא בהן ויהא כדי הזאה כדי שיטבול ראשי",
+      "note": "Verified Hebrew: שאינו עובד כל היום גזירה שמא יאכל | ואי מייתא אשתו עביד עבודה | עלמא לא קא אכלי הוא נמי לא אתי | אנינות והא מיגרשא | אטרודי מי לא מיטריד | שבעת הימים הוא זורק את הדם ומקטיר | ומיטיב את הנרות ומקריב את | רצה להקריב מקריב שכהן גדול מקריב | אמר רב חסדא דלא כרבי עקיבא | טהור שנפלה עליו | והזה הטהור על הטמא | ור' עקיבא היינו דקאמר | ומזה טהור והכתיב ומזה | דתנן כמה",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
@@ -1251434,32 +1251448,27 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
-       },
-       {
-        "daf": "14a",
         "endVilnaLine": 5,
-        "startVilnaLine": 4
+        "startVilnaLine": 5
        },
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "startVilnaLine": 8
        },
        {
         "daf": "14a",
         "endVilnaLine": 11,
-        "startVilnaLine": 10
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 12,
         "startVilnaLine": 11
        },
        {
         "daf": "14a",
-        "endVilnaLine": 14,
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        },
        {
@@ -1251470,7 +1251479,7 @@
        {
         "daf": "14a",
         "endVilnaLine": 17,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        },
        {
         "daf": "14a",
@@ -1251484,13 +1251493,8 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 21,
         "startVilnaLine": 21
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 33,
-        "startVilnaLine": 32
        },
        {
         "daf": "14a",
@@ -1251499,12 +1251503,12 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 40,
-        "startVilnaLine": 39
+        "endVilnaLine": 36,
+        "startVilnaLine": 36
        },
        {
         "daf": "14a",
-        "endVilnaLine": 47,
+        "endVilnaLine": 46,
         "startVilnaLine": 45
        }
       ],
@@ -1251521,7 +1251525,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שבעת הימים הוא זורק | ושאר כל הימים",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר | ושאר כל הימים אם",
       "path": "argumentFlow[step-01].label",
       "supportingLines": [
        {
@@ -1251548,7 +1251552,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות ומקריב את הראש ואת הרגל",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות ומקריב את הראש ואת הרגל",
       "path": "argumentFlow[step-01].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -1251630,18 +1251634,33 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות ומקריב את הראש ואת הרגל | ושאר כל הימים אם רצה להקריב מקריב | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
+      "note": "Verified Hebrew: הוא זורק את הדם | ומקטיר את הקטורת | ומיטיב את הנרות | ומקריב את הראש ואת הרגל | רצה להקריב מקריב | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
       "path": "argumentFlow[step-01].text",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 15,
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        },
        {
         "daf": "14a",
+        "endVilnaLine": 14,
+        "startVilnaLine": 13
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 14,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 15,
+        "startVilnaLine": 14
+       },
+       {
+        "daf": "14a",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        },
        {
         "daf": "14a",
@@ -1251654,7 +1251673,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The step is the mishna's own text, labelled by the line that opens it with the word for mishna.",
+      "note": "Lines 12-17 are the mishna itself, opened by its marker.",
       "path": "argumentFlow[step-01].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1251662,13 +1251681,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מַתְנִי׳ כׇּל שִׁבְעַת הַיָּמִים הוּא זוֹרֵק",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר",
       "path": "conceptRefs[0]",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 12,
-        "startVilnaLine": 12
+        "endVilnaLine": 13,
+        "startVilnaLine": 13
        }
       ],
       "verdict": "SUPPORTED"
@@ -1251676,7 +1251695,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Intro fits a single mishna stated plainly, with a list of services and a rule for other days and no argument.",
+      "note": "A short mishna listing four services and one privilege is introductory.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1251684,14 +1251703,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות ומקריב את הראש ואת הרגל | כדי שיהא רגיל ומזומן בעבודת | אם רצה להקריב מקריב",
+      "note": "Verified Hebrew: של תמידין כדי שיהא רגיל | רצה להקריב מקריב",
       "path": "display.hint",
       "supportingLines": [
-       {
-        "daf": "14a",
-        "endVilnaLine": 15,
-        "startVilnaLine": 13
-       },
        {
         "daf": "14a",
         "endVilnaLine": 12,
@@ -1251700,7 +1251714,7 @@
        {
         "daf": "14a",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -1251708,7 +1251722,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר את הקטורת | ומיטיב את הנרות ומקריב את הראש ואת הרגל | ושאר כל הימים אם רצה להקריב מקריב שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
+      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת | ומיטיב את הנרות ומקריב את הראש | רצה להקריב מקריב | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
       "path": "display.oneLine",
       "supportingLines": [
        {
@@ -1251723,8 +1251737,13 @@
        },
        {
         "daf": "14a",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "14a",
         "endVilnaLine": 17,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -1251732,7 +1251751,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר",
       "path": "display.title",
       "supportingLines": [
        {
@@ -1251746,13 +1251765,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות ומקריב את הראש ואת הרגל | של תמידין כדי שיהא רגיל | כדי שיהא רגיל ומזומן בעבודת | מדשן מן אפר הפתילות שכבו | וכן כל יום ויום מטיבן בבקר | ושאר כל הימים אם רצה להקריב מקריב | שכהן גדול מקריב חלק בראש ונוטל חלק בראש | ואין המשמר יכול לעכב | ראש הוא להקטיר ולהקריב כל חלק | בחלוקת אכילת קדשים | מנה יפה שיבחר לו",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר | ומיטיב את הנרות ומקריב את הראש ואת הרגל | של תמידין כדי שיהא רגיל | ומזומן בעבודת יוה\"כ | מדשן מן אפר הפתילות | שכבו וכן כל יום ויום מטיבן בבקר | רצה להקריב מקריב | שכהן גדול מקריב חלק בראש ונוטל חלק בראש | להיטיב ולהקריב את כל קרבן שירצה | מקריב ואין המשמר יכול לעכב | הוא להקטיר ולהקריב כל חלק | ונוטל חלק. בחלוקת | מנה יפה",
       "path": "display.whats",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 15,
+        "endVilnaLine": 13,
         "startVilnaLine": 13
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 15,
+        "startVilnaLine": 14
        },
        {
         "daf": "14a",
@@ -1251777,7 +1251801,7 @@
        {
         "daf": "14a",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        },
        {
         "daf": "14a",
@@ -1251801,7 +1251825,12 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 17,
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 12,
         "startVilnaLine": 12
        }
       ],
@@ -1251810,7 +1251839,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות ומקריב את הראש ואת הרגל | ושאר כל הימים אם רצה להקריב מקריב שכהן גדול מקריב חלק בראש",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות ומקריב את הראש ואת הרגל | ושאר כל הימים אם רצה להקריב מקריב | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
       "path": "finalRuling",
       "supportingLines": [
        {
@@ -1251820,8 +1251849,13 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 17,
+        "endVilnaLine": 16,
         "startVilnaLine": 15
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 17,
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -1251829,7 +1251863,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: כדי שיהא רגיל ומזומן בעבודת | הוא זורק את הדם של תמידין",
+      "note": "Verified Hebrew: של תמידין כדי שיהא רגיל | ומזומן בעבודת יוה\"כ",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
@@ -1251848,12 +1251882,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות ומקריב את הראש ואת הרגל | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
+      "note": "Verified Hebrew: זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
       "path": "learning.coreMove",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 15,
+        "endVilnaLine": 14,
         "startVilnaLine": 13
        },
        {
@@ -1251867,12 +1251901,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר | ושאר כל הימים אם רצה להקריב מקריב",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר | כל הימים אם רצה להקריב",
       "path": "learning.coreTension",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 14,
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        },
        {
@@ -1251886,18 +1251920,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת | אם רצה להקריב מקריב",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 14,
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        },
        {
         "daf": "14a",
-        "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "endVilnaLine": 17,
+        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -1251905,13 +1251939,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אם רצה להקריב מקריב | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
+      "note": "Verified Hebrew: רצה להקריב מקריב | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        },
        {
         "daf": "14a",
@@ -1251924,12 +1251958,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות | ומקריב את הראש ואת הרגל | מקריב חלק בראש ונוטל חלק בראש",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר | ומיטיב את הנרות ומקריב את הראש ואת הרגל | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 15,
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        },
        {
@@ -1251948,12 +1251982,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות ומקריב את הראש ואת הרגל | כדי שיהא רגיל ומזומן בעבודת | אם רצה להקריב מקריב שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
+      "note": "Verified Hebrew: הוא זורק את הדם | ומזומן בעבודת יוה\"כ | רצה להקריב מקריב | ונוטל חלק בראש",
       "path": "learning.takeaway.text",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 15,
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        },
        {
@@ -1251963,8 +1251997,13 @@
        },
        {
         "daf": "14a",
+        "endVilnaLine": 16,
+        "startVilnaLine": 16
+       },
+       {
+        "daf": "14a",
         "endVilnaLine": 17,
-        "startVilnaLine": 15
+        "startVilnaLine": 17
        }
       ],
       "verdict": "SUPPORTED"
@@ -1251972,7 +1252011,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The takeaway explains a status and a right of the High Priest, a concept, and does not give a procedure to follow or a ruling in dispute.",
+      "note": "It states what the High Priest does and why as an idea rather than a dispute.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1251988,17 +1252027,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת | ומיטיב את הנרות ומקריב את הראש ואת הרגל | כדי שיהא רגיל ומזומן בעבודת",
+      "note": "Verified Hebrew: זורק את הדם ומקטיר | ומיטיב את הנרות ומקריב | של תמידין כדי שיהא רגיל",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 14,
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        },
        {
         "daf": "14a",
-        "endVilnaLine": 15,
+        "endVilnaLine": 14,
         "startVilnaLine": 14
        },
        {
@@ -1252012,12 +1252051,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 14,
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        }
       ],
@@ -1252034,13 +1252073,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אם רצה להקריב מקריב | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
+      "note": "Verified Hebrew: רצה להקריב | שכהן גדול מקריב חלק בראש",
       "path": "misconceptions[1].correction",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 16,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        },
        {
         "daf": "14a",
@@ -1252053,7 +1252092,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שאר כל הימים אם רצה להקריב",
+      "note": "Verified Hebrew: ושאר כל הימים אם רצה",
       "path": "misconceptions[1].misconception",
       "supportingLines": [
        {
@@ -1252067,27 +1252106,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: של תמידין | ומקטיר את הקטורת | מדשן מן אפר הפתילות שכבו | ומקריב את הראש ואת הרגל",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר | את הקטורת ומיטיב את הנרות ומקריב את",
       "path": "prerequisiteKnowledge[0]",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 12,
-        "startVilnaLine": 12
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 14,
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        },
        {
         "daf": "14a",
-        "endVilnaLine": 12,
-        "startVilnaLine": 12
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 15,
+        "endVilnaLine": 14,
         "startVilnaLine": 14
        }
       ],
@@ -1252096,18 +1252125,28 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת | ומיטיב את הנרות ומקריב את הראש ואת הרגל",
+      "note": "Verified Hebrew: זורק את הדם | ומקטיר את הקטורת | ומיטיב את הנרות | הראש ואת הרגל",
       "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
         "daf": "14a",
+        "endVilnaLine": 13,
+        "startVilnaLine": 13
+       },
+       {
+        "daf": "14a",
         "endVilnaLine": 14,
         "startVilnaLine": 13
        },
        {
         "daf": "14a",
-        "endVilnaLine": 15,
+        "endVilnaLine": 14,
         "startVilnaLine": 14
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 15,
+        "startVilnaLine": 15
        }
       ],
       "verdict": "SUPPORTED"
@@ -1252115,12 +1252154,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 14,
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        }
       ],
@@ -1252137,13 +1252176,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומיטיב את הנרות ומקריב את הראש ואת הרגל",
+      "note": "Verified Hebrew: הימים הוא זורק",
       "path": "quizSeeds[0].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 15,
-        "startVilnaLine": 14
+        "endVilnaLine": 13,
+        "startVilnaLine": 13
        }
       ],
       "verdict": "SUPPORTED"
@@ -1252167,7 +1252206,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אם רצה להקריב מקריב | שכהן גדול מקריב חלק בראש ונוטל חלק בראש",
+      "note": "Verified Hebrew: אם רצה להקריב | חלק בראש ונוטל חלק בראש",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
        {
@@ -1252178,7 +1252217,7 @@
        {
         "daf": "14a",
         "endVilnaLine": 17,
-        "startVilnaLine": 16
+        "startVilnaLine": 17
        }
       ],
       "verdict": "SUPPORTED"
@@ -1252186,12 +1252225,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ושאר כל הימים אם רצה",
+      "note": "Verified Hebrew: ושאר כל הימים אם",
       "path": "quizSeeds[1].question",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 16,
+        "endVilnaLine": 15,
         "startVilnaLine": 15
        }
       ],
@@ -1252208,12 +1252247,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ושאר כל הימים אם",
+      "note": "Verified Hebrew: ושאר כל הימים אם רצה להקריב מקריב",
       "path": "quizSeeds[1].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 15,
+        "endVilnaLine": 16,
         "startVilnaLine": 15
        }
       ],
@@ -1252270,7 +1252309,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: הוא זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות ומקריב את הראש ואת הרגל | כדי שיהא רגיל ומזומן בעבודת",
+      "note": "Verified Hebrew: שבעת הימים הוא זורק את הדם ומקטיר את הקטורת ומיטיב את הנרות ומקריב את הראש ואת הרגל | כדי שיהא רגיל",
       "path": "visualizableElements[0].item",
       "supportingLines": [
        {
@@ -1252289,7 +1252328,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The item runs through the services across the seven days in order, which suits a timeline.",
+      "note": "The element spans the seven days, so a timeline fits.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1252297,7 +1252336,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ראש הוא להקטיר ולהקריב כל חלק | מנה יפה שיבחר לו | מקריב חלק בראש ונוטל חלק בראש",
+      "note": "Verified Hebrew: הוא להקטיר ולהקריב כל חלק | מנה יפה",
       "path": "visualizableElements[1].item",
       "supportingLines": [
        {
@@ -1252307,13 +1252346,8 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 17,
+        "endVilnaLine": 12,
         "startVilnaLine": 12
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 17,
-        "startVilnaLine": 16
        }
       ],
       "verdict": "SUPPORTED"
@@ -1252321,135 +1252355,135 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The item shows the High Priest choosing and taking a portion, a single act, so action fits.",
+      "note": "It shows the High Priest choosing and taking portions, which is an action.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-14a-l1",
+    "reviewId": "mc1-14a-l2",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Read lines 12-17 and Rashi 14-29; no earlier wrong reading found."
+       "note": "Compared lines 12-17 with each field."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "The speaker is the mishna; the lines open with the word for mishna on line 12."
+       "note": "Only the mishna speaks."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "The step speaker and label both give the mishna."
+       "note": "No second attribution exists."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Quiz answers and takeaway repeat the mishna's two rules; nothing older."
+       "note": "Takeaway and aha checked against Rashi 15-16."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "The topic ends at the colon on line 17 after the full rule; nothing is cut."
+       "note": "No dispute is closed here."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "No field states anything from 14b; Rashi sprinkling content stays in the next topic."
+       "note": "No Gemara analysis from later amud is used."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Every claim quoted from lines 13-17 or Rashi 15-29; Rashi's purpose clause on the blood is spread to all four services in three fields, logged S3."
+       "note": "Rashi 15-28 support the added details."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Both quiz entries match lines 13-17."
+       "note": "Both quiz pairs against lines 13-17."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "The bottom line is the mishna's own two rules named as the mishna's, as allowed."
+       "note": "FinalRuling restates the mishna's own lines."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "The summary sentence on the mishna matches lines 13-17."
+       "note": "Summary's mishna sentence against lines 13-17."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Learning fields read against lines 13-17 and Rashi 15-18; the Rashi attachment is the one issue logged."
+       "note": "Learning fields against lines 13-17."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Both misconceptions are contradicted by lines 13-16."
+       "note": "Both corrections against lines 13-16."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "No related topic is listed for this topic."
+       "note": "No related topics listed."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "Both items match lines 13-17 and Rashi 25-29."
+       "note": "Both picture items against lines 13-17 and Rashi 26-28."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Links on lines 13 and 15 name words that stand on those lines."
+       "note": "Notes checked against lines 13 and 15."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All Gemara quotes lie inside lines 12-17; Rashi entries used are shown under line 12 of this topic."
+       "note": "Citations fall within 12-17."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-14a-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewers mc1-14a-d1 and mc1-14a-d2 read the Hebrew first from seeded packets of the page as found (their session ids were not kept; reviews made before standard 1.2). The page needs repair: see the lead's rulings and the independent adjudicators' rulings in the assurance record evidence for this page. Fields of every topic and the shared page fields are repaired, so every topic is re-reviewed."
-    },
-    "reviewId": "mc1-14a-d1",
-    "reviewedSemanticFingerprint": "72146595b8d5d2c6b39509bf9a61eccaaa9c084e82ebb29be26fd61e87993417",
-    "reviewedSourceFingerprint": "89a4ff26b8e649a377ad2a685710fd67d01d91675a83eee605acf9bc7320ff63",
-    "reviewerContextId": "not-recorded-mc1-14a-d1",
-    "sourceFirst": true,
-    "verdict": "REPAIR_REQUIRED"
-   },
-   "repairRef": "e38ce6219c1d9e6bee20b12c16116dce29b185d0",
-   "secondPass": {
-    "evidence": {
      "reviewId": "mc1-14a-c1",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-14a-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; blind reviewer mc1-14a-c2 (sonnet) did the same. Planted-error scores are in the assurance record."
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-14a-c1 (opus) and mc1-14a-c2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
     "reviewId": "mc1-14a-c1",
     "reviewedSemanticFingerprint": "df235c556ee6a3d9d4ce976c754d5cad28bb198dc37306359f9b4794327ec5a0",
     "reviewedSourceFingerprint": "7e7937e4016aab3aae202a9d301fd570a5385234a1b68348eb6eb9dcdac8aeb0",
     "reviewerContextId": "aba7afce3eb7ebe2b",
     "sourceFirst": true,
+    "verdict": "REPAIR_REQUIRED"
+   },
+   "repairRef": "d6cb39c439e7ad0528dd3861ac0b33867a11d0db",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-14a-c3",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-14a-c3 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-14a-c4 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-14a-c3",
+    "reviewedSemanticFingerprint": "7293c005d80c33e2d017198fb17da753728d1cdd88981395572b5b616d4976ad",
+    "reviewedSourceFingerprint": "7e7937e4016aab3aae202a9d301fd570a5385234a1b68348eb6eb9dcdac8aeb0",
+    "reviewerContextId": "a6f1d2afa7a94a9a7",
+    "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "df235c556ee6a3d9d4ce976c754d5cad28bb198dc37306359f9b4794327ec5a0",
+   "semanticFingerprint": "7293c005d80c33e2d017198fb17da753728d1cdd88981395572b5b616d4976ad",
    "sourceFingerprint": "7e7937e4016aab3aae202a9d301fd570a5385234a1b68348eb6eb9dcdac8aeb0",
    "state": "CERTIFIED",
    "sugyaId": "yoma-14a-s02"
   },
   "yoma-14a-s03": {
-   "certifiedAtCommit": "0c33dee187608169f14e7e6709436fb3c46a15ef",
+   "certifiedAtCommit": "4b359e6d26d1382f037c70f5828052a19ebab692",
    "daf": "14a",
    "finalAudit": {
-    "auditedSemanticFingerprint": "3aaa14b956deb5e5682330a8616b74ad480442dbb93f59aa9d45a1d64d2d762e",
+    "auditedSemanticFingerprint": "4e517d9bc515055eb563db1ea57b6670d00526b0bdefb52701b060056e5f1894",
     "auditedSourceFingerprint": "32404afec8e0a550f77fcff307c57f8705ac28e289bdff4702268deea19d495c",
-    "auditorContextId": "aaba5f69ae23b0194",
+    "auditorContextId": "af7d61fd338760f1d",
     "boundaryLeakageSweep": [
      {
       "importsNextDafConclusion": false,
@@ -1252553,7 +1252587,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Rav Chisda reasons from R. Akiva's known position to exclude him as the author, an inference from a premise to a conclusion, so deduction fits.",
+      "note": "Rav Chisda infers from R. Akiva's rule that the mishna cannot be his, a deduction.",
       "path": "argumentFlow[step-01].type"
      },
      {
@@ -1252578,7 +1252612,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The baraita states R. Akiva's view and sets it against the Sages' view, a stated position and not yet an argument.",
+      "note": "Lines 21-22 state R. Akiva's side of the baraita.",
       "path": "argumentFlow[step-02].type"
      },
      {
@@ -1252603,7 +1252637,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The Sages state their own reading of the same words, so position, the same label as R. Akiva's step.",
+      "note": "Lines 22-24 state the Sages' opposing side.",
       "path": "argumentFlow[step-03].type"
      },
      {
@@ -1252633,7 +1252667,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The step explains the earlier statement by citing a mishna that shows it at work, so explanation.",
+      "note": "Lines 24-27 cite a mishna to explain what the Sages' rule means in practice.",
       "path": "argumentFlow[step-04].type"
      },
      {
@@ -1252678,7 +1252712,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "R. Akiva and the Sages each give an opposed reading of the same words and reply to each other, which is a dispute.",
+      "note": "Lines 28-36 set the two readings and their replies against each other.",
       "path": "argumentFlow[step-03b].type"
      },
      {
@@ -1252723,7 +1252757,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The step takes apart a word of the verse and works out what it must mean and teach, an analysis.",
+      "note": "Lines 36-46 examine the word 'sprinkles' by a chain of questions and answers.",
       "path": "argumentFlow[step-05].type"
      },
      {
@@ -1252738,7 +1252772,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "Advanced fits a long chain of dispute, a kal vachomer, a verse of Solomon and a word-by-word reading of a verse, with several shifts of speaker.",
+      "note": "It joins verse readings, a kal vachomer and the measure for sprinkling, which is advanced.",
       "path": "difficulty"
      },
      {
@@ -1252798,7 +1252832,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The takeaway explains why one authority is excluded and how two views differ, a concept, not a procedure or a decided ruling.",
+      "note": "The point is why the authorship turns on a principle of purity.",
       "path": "learning.takeaway.type"
      },
      {
@@ -1252868,7 +1252902,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The item sets two opposing results of the same sprinkling next to each other, a contrast.",
+      "note": "The element sets R. Akiva against the Sages.",
       "path": "visualizableElements[0].type"
      },
      {
@@ -1252878,7 +1252912,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The item pictures who ends up pure and who impure as a result of one rite, a scene of acts, so action fits.",
+      "note": "It shows people sprinkling and touching the water, an action.",
       "path": "visualizableElements[1].type"
      },
      {
@@ -1252888,7 +1252922,7 @@
      },
      {
       "importsNextDafConclusion": false,
-      "note": "The item is a quoted line of Scripture with R. Akiva's reading, so text.",
+      "note": "The element displays the words of Numbers 19:19, a text item.",
       "path": "visualizableElements[2].type"
      }
     ],
@@ -1252917,13 +1252951,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מי חיילא עליה אנינות | כל היום אסור באכילת קדשים מן התורה | אבל באנינות הלילה משנקבר המת ביום אינה מדברי תורה אלא מדברי סופרים",
+      "note": "Verified Hebrew: אנינות והא מיגרשא | כל היום אסור באכילת | קדשים מן התורה | מדברי תורה אלא מדברי סופרים",
       "path": "dafLevel.glossary[0].en",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 11,
-        "startVilnaLine": 10
+        "startVilnaLine": 11
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        },
        {
         "daf": "14a",
@@ -1252941,7 +1252980,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אנינות והא מיגרשא",
+      "note": "Verified Hebrew: אנינות",
       "path": "dafLevel.glossary[0].he",
       "supportingLines": [
        {
@@ -1252955,13 +1252994,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: חיילא עליה",
+      "note": "Verified Hebrew: דאנינות לא חייל",
       "path": "dafLevel.glossary[0].translit",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 10,
-        "startVilnaLine": 10
+        "endVilnaLine": 11,
+        "startVilnaLine": 11
        }
       ],
       "verdict": "SUPPORTED"
@@ -1252969,7 +1253008,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אם יש באזוב ישנה | על הטמא טהור ועל הטהור טמא | אין הדברים הללו אמורין אלא בדברים המקבלים טומאה | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: אם יש באזוב ישנה | על הטמא טהור | ועל הטהור טמא דברי ר' עקיבא | בדברים המקבלים טומאה | קל וחומר הוא אם על הטמא טהור על",
       "path": "dafLevel.glossary[1].en",
       "supportingLines": [
        {
@@ -1252979,17 +1253018,22 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 21,
         "startVilnaLine": 21
        },
        {
         "daf": "14a",
-        "endVilnaLine": 24,
-        "startVilnaLine": 23
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
        },
        {
         "daf": "14a",
-        "endVilnaLine": 33,
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 32,
         "startVilnaLine": 32
        }
       ],
@@ -1253026,9 +1253070,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: קל וחומר הוא | אם על הטמא טהור על הטהור לא כל שכן",
       "path": "dafLevel.glossary[2].en",
       "supportingLines": [
+       {
+        "daf": "14a",
+        "endVilnaLine": 32,
+        "startVilnaLine": 32
+       },
        {
         "daf": "14a",
         "endVilnaLine": 33,
@@ -1253040,7 +1253089,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר הוא",
+      "note": "Verified Hebrew: קל וחומר",
       "path": "dafLevel.glossary[2].he",
       "supportingLines": [
        {
@@ -1253054,7 +1253103,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר",
+      "note": "Verified Hebrew: קל וחומר הוא",
       "path": "dafLevel.glossary[2].translit",
       "supportingLines": [
        {
@@ -1253068,7 +1253117,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גזירה שמא יאכל | רב אדא בר אהבה לרבא ומי גזר רבי יהודה שמא יאכל | כיון דיום הכפורים הוא דכולי עלמא לא קא אכלי",
+      "note": "Verified Hebrew: גזירה שמא יאכל | התם כיון דיום הכפורים הוא | עלמא לא קא אכלי הוא נמי לא אתי",
       "path": "dafLevel.glossary[3].en",
       "supportingLines": [
        {
@@ -1253078,13 +1253127,13 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 2
+        "endVilnaLine": 7,
+        "startVilnaLine": 7
        },
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "startVilnaLine": 8
        }
       ],
       "verdict": "SUPPORTED"
@@ -1253092,13 +1253141,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גזר רבי יהודה שמא יאכל",
+      "note": "Verified Hebrew: גזירה שמא יאכל",
       "path": "dafLevel.glossary[3].he",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 6,
-        "startVilnaLine": 6
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        }
       ],
       "verdict": "SUPPORTED"
@@ -1253111,8 +1253160,8 @@
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 3,
-        "startVilnaLine": 3
+        "endVilnaLine": 1,
+        "startVilnaLine": 1
        }
       ],
       "verdict": "SUPPORTED"
@@ -1253120,7 +1253169,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: לומר שאינו עובד כל היום | גזירה שמא יאכל | אף אשה אחרת מתקינין לו שמא תמות אשתו ואי מייתא אשתו עביד עבודה | התם כיון דיום הכפורים הוא דכולי עלמא לא קא אכלי | מי חיילא עליה אנינות והא מיגרשא | נהי דאנינות לא חייל עליה אטרודי מי לא מיטריד | שבעת הימים הוא זורק את הדם ומקטיר את הקטורת | ומיטיב את הנרות ומקריב את הראש ואת הרגל | ושאר כל הימים אם רצה להקריב מקריב שכהן גדול מקריב חלק בראש ונוטל חלק בראש | אמר רב חסדא דלא כרבי עקיבא | טהור שנפלה עליו הזאה טמאתו | על הטמא טהור ועל הטהור טמא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | היינו דקאמר שלמה אמרתי אחכמה | אלא מאי מזה נושא | דתנן כמה יהא בהן ויהא כדי הזאה כדי שיטבול ראשי",
+      "note": "Verified Hebrew: שאינו עובד כל היום גזירה שמא יאכל | ואי מייתא אשתו עביד עבודה | עלמא לא קא אכלי הוא נמי לא אתי | אנינות והא מיגרשא | אטרודי מי לא מיטריד | שבעת הימים הוא זורק את הדם ומקטיר | ומיטיב את הנרות ומקריב את | רצה להקריב מקריב שכהן גדול מקריב | אמר רב חסדא דלא כרבי עקיבא | טהור שנפלה עליו | והזה הטהור על הטמא | ור' עקיבא היינו דקאמר | ומזה טהור והכתיב ומזה | דתנן כמה",
       "path": "dafLevel.summary",
       "supportingLines": [
        {
@@ -1253130,32 +1253179,27 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 1,
-        "startVilnaLine": 1
-       },
-       {
-        "daf": "14a",
         "endVilnaLine": 5,
-        "startVilnaLine": 4
+        "startVilnaLine": 5
        },
        {
         "daf": "14a",
         "endVilnaLine": 8,
-        "startVilnaLine": 7
+        "startVilnaLine": 8
        },
        {
         "daf": "14a",
         "endVilnaLine": 11,
-        "startVilnaLine": 10
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 12,
         "startVilnaLine": 11
        },
        {
         "daf": "14a",
-        "endVilnaLine": 14,
+        "endVilnaLine": 12,
+        "startVilnaLine": 12
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 13,
         "startVilnaLine": 13
        },
        {
@@ -1253166,7 +1253210,7 @@
        {
         "daf": "14a",
         "endVilnaLine": 17,
-        "startVilnaLine": 15
+        "startVilnaLine": 16
        },
        {
         "daf": "14a",
@@ -1253180,13 +1253224,8 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 21,
         "startVilnaLine": 21
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 33,
-        "startVilnaLine": 32
        },
        {
         "daf": "14a",
@@ -1253195,12 +1253234,12 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 40,
-        "startVilnaLine": 39
+        "endVilnaLine": 36,
+        "startVilnaLine": 36
        },
        {
         "daf": "14a",
-        "endVilnaLine": 47,
+        "endVilnaLine": 46,
         "startVilnaLine": 45
        }
       ],
@@ -1253209,7 +1253248,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: היינו דקאמר שלמה אמרתי אחכמה | ורבנן ההוא למזה ולמזין עליו טהור",
+      "note": "Verified Hebrew: ור' עקיבא היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | ורבנן ההוא למזה ולמזין עליו טהור ונוגע בהן טמא",
       "path": "alternateAngles[0].angle",
       "supportingLines": [
        {
@@ -1253228,7 +1253267,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | על הטמא טהור ועל הטהור טמא | ההוא למזה ולמזין עליו טהור ונוגע בהן טמא",
+      "note": "Verified Hebrew: ור' עקיבא היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | ועל הטהור טמא | ורבנן ההוא למזה ולמזין עליו טהור ונוגע בהן טמא",
       "path": "alternateAngles[0].desc",
       "supportingLines": [
        {
@@ -1253239,7 +1253278,7 @@
        {
         "daf": "14a",
         "endVilnaLine": 22,
-        "startVilnaLine": 21
+        "startVilnaLine": 22
        },
        {
         "daf": "14a",
@@ -1253282,7 +1253321,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דלא כרבי עקיבא",
+      "note": "Verified Hebrew: אמר רב חסדא דלא כרבי עקיבא",
       "path": "argumentFlow[step-01].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -1253350,7 +1253389,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אמר רב חסדא",
+      "note": "Verified Hebrew: אמר רב חסדא דלא כרבי עקיבא",
       "path": "argumentFlow[step-01].speaker",
       "supportingLines": [
        {
@@ -1253364,7 +1253403,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן תנא | דלא כרבי עקיבא | טהור שנפלה עליו הזאה טמאתו | היכי עביד עבודה | כל שבעה הרי מזין עליו",
+      "note": "Verified Hebrew: גמ' מאן | אמר רב חסדא דלא כרבי עקיבא | טהור שנפלה עליו | הזאה טמאתו היכי עביד עבודה | כל שבעה הרי מזין עליו",
       "path": "argumentFlow[step-01].text",
       "supportingLines": [
        {
@@ -1253379,7 +1253418,7 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 20,
+        "endVilnaLine": 19,
         "startVilnaLine": 19
        },
        {
@@ -1253398,7 +1253437,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Rav Chisda reasons from R. Akiva's known position to exclude him as the author, an inference from a premise to a conclusion, so deduction fits.",
+      "note": "Rav Chisda infers from R. Akiva's rule that the mishna cannot be his, a deduction.",
       "path": "argumentFlow[step-01].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1253414,18 +1253453,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דתניא והזה הטהור על הטמא | על הטמא טהור ועל הטהור טמא",
+      "note": "Verified Hebrew: דתניא",
       "path": "argumentFlow[step-02].label",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 21,
+        "endVilnaLine": 20,
         "startVilnaLine": 20
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 22,
-        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -1253441,12 +1253475,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: על הטמא טהור",
+      "note": "Verified Hebrew: על הטמא טהור ועל הטהור טמא",
       "path": "argumentFlow[step-02].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 21,
+        "endVilnaLine": 22,
         "startVilnaLine": 21
        }
       ],
@@ -1253471,7 +1253505,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: עקיבא",
+      "note": "Verified Hebrew: דברי ר' עקיבא",
       "path": "argumentFlow[step-02].speaker",
       "supportingLines": [
        {
@@ -1253485,7 +1253519,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והזה הטהור על הטמא | על הטמא טהור ועל הטהור טמא",
+      "note": "Verified Hebrew: והזה הטהור על הטמא | על הטמא טהור | ועל הטהור טמא",
       "path": "argumentFlow[step-02].text",
       "supportingLines": [
        {
@@ -1253495,8 +1253529,13 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 21,
         "startVilnaLine": 21
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
        }
       ],
       "verdict": "SUPPORTED"
@@ -1253504,7 +1253543,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The baraita states R. Akiva's view and sets it against the Sages' view, a stated position and not yet an argument.",
+      "note": "Lines 21-22 state R. Akiva's side of the baraita.",
       "path": "argumentFlow[step-02].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1253520,13 +1253559,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: וחכמים אומרים אין הדברים הללו אמורין אלא בדברים המקבלים טומאה",
+      "note": "Verified Hebrew: בדברים המקבלים טומאה",
       "path": "argumentFlow[step-03].label",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 24,
-        "startVilnaLine": 22
+        "startVilnaLine": 24
        }
       ],
       "verdict": "SUPPORTED"
@@ -1253542,13 +1253581,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אין הדברים הללו אמורין אלא בדברים המקבלים טומאה",
+      "note": "Verified Hebrew: וחכמים אומרים אין הדברים הללו אמורין אלא",
       "path": "argumentFlow[step-03].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 24,
-        "startVilnaLine": 23
+        "endVilnaLine": 23,
+        "startVilnaLine": 22
        }
       ],
       "verdict": "SUPPORTED"
@@ -1253586,18 +1253625,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אין הדברים הללו אמורין אלא בדברים המקבלים טומאה | על הטמא לדרשא אתא לומר שאין דברי הזאה אמורים | בדברים שאין מקבלים טומאה אין הזאה הניתזת עליהן קרויה הזיה | שהשיריים שיש באזוב שירי פסולי הן",
+      "note": "Verified Hebrew: וחכמים אומרים אין הדברים הללו אמורין אלא | בדברים המקבלים טומאה | בדברים שאין מקבלים טומאה אין הזאה הניתזת עליהן קרויה הזיה | ונפקא מינה שהשיריים שיש באזוב שירי פסולי הן",
       "path": "argumentFlow[step-03].text",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 24,
-        "startVilnaLine": 23
+        "endVilnaLine": 23,
+        "startVilnaLine": 22
        },
        {
         "daf": "14a",
-        "endVilnaLine": 20,
-        "startVilnaLine": 20
+        "endVilnaLine": 24,
+        "startVilnaLine": 24
        },
        {
         "daf": "14a",
@@ -1253615,7 +1253654,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The Sages state their own reading of the same words, so position, the same label as R. Akiva's step.",
+      "note": "Lines 22-24 state the Sages' opposing side.",
       "path": "argumentFlow[step-03].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1253653,12 +1253692,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נתכוון להזות על הבהמה והזה על האדם",
+      "note": "Verified Hebrew: נתכוון להזות על הבהמה והזה על האדם אם יש באזוב ישנה",
       "path": "argumentFlow[step-04].sourceRefs[0].note",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 25,
+        "endVilnaLine": 26,
         "startVilnaLine": 25
        }
       ],
@@ -1253691,13 +1253730,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והזה על הבהמה אם יש באזוב לא ישנה",
+      "note": "Verified Hebrew: נתכוון להזות על האדם והזה על הבהמה אם יש באזוב לא ישנה",
       "path": "argumentFlow[step-04].sourceRefs[1].note",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 27,
-        "startVilnaLine": 27
+        "startVilnaLine": 26
        }
       ],
       "verdict": "SUPPORTED"
@@ -1253735,7 +1253774,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאי היא כדתנן | נתכוון להזות על הבהמה והזה על האדם אם יש באזוב ישנה | נתכוון להזות על האדם והזה על הבהמה אם יש באזוב לא ישנה | דנפסלו במלאכה דהזאה של בהמה | הזאה עליה והוו להו כמים שנעשית בהן מלאכה",
+      "note": "Verified Hebrew: מאי היא כדתנן | נתכוון להזות על הבהמה והזה על האדם | אם יש באזוב ישנה | והזה על הבהמה אם יש באזוב לא ישנה | במלאכה דהזאה של בהמה אין | והוו להו כמים",
       "path": "argumentFlow[step-04].text",
       "supportingLines": [
        {
@@ -1253745,13 +1253784,18 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 26,
+        "endVilnaLine": 25,
         "startVilnaLine": 25
        },
        {
         "daf": "14a",
-        "endVilnaLine": 27,
+        "endVilnaLine": 26,
         "startVilnaLine": 26
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 27,
+        "startVilnaLine": 27
        },
        {
         "daf": "14a",
@@ -1253769,7 +1253813,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The step explains the earlier statement by citing a mishna that shows it at work, so explanation.",
+      "note": "Lines 24-27 cite a mishna to explain what the Sages' rule means in practice.",
       "path": "argumentFlow[step-04].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1253785,12 +1253829,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נכתוב רחמנא והזה הטהור עליו מאי על הטמא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | היינו דקאמר שלמה אמרתי אחכמה",
+      "note": "Verified Hebrew: מ\"ט דר' עקיבא נכתוב רחמנא והזה הטהור | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | ור' עקיבא היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני",
       "path": "argumentFlow[step-03b].label",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 29,
+        "endVilnaLine": 28,
         "startVilnaLine": 28
        },
        {
@@ -1253893,12 +1253937,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר הוא אם על הטמא",
+      "note": "Verified Hebrew: קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
       "path": "argumentFlow[step-03b].sourceRefs[2].note",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 32,
+        "endVilnaLine": 33,
         "startVilnaLine": 32
        }
       ],
@@ -1253931,7 +1253975,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שלמה אמרתי אחכמה והיא רחוקה ממני",
+      "note": "Verified Hebrew: ור' עקיבא היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני",
       "path": "argumentFlow[step-03b].sourceRefs[3].note",
       "supportingLines": [
        {
@@ -1253969,7 +1254013,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ההוא למזה ולמזין עליו טהור ונוגע בהן טמא",
+      "note": "Verified Hebrew: ורבנן ההוא למזה ולמזין עליו טהור ונוגע בהן טמא",
       "path": "argumentFlow[step-03b].sourceRefs[4].note",
       "supportingLines": [
        {
@@ -1253999,7 +1254043,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נכתוב רחמנא",
+      "note": "Verified Hebrew: מ\"ט דר' עקיבא נכתוב רחמנא והזה הטהור",
       "path": "argumentFlow[step-03b].speaker",
       "supportingLines": [
        {
@@ -1254013,18 +1254057,23 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נכתוב רחמנא והזה הטהור עליו מאי על הטמא | שמע מינה על הטמא טהור ועל הטהור טמא | ורבנן האי לדברים המקבלין טומאה הוא דאתא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | ההוא למזה ולמזין עליו טהור ונוגע בהן טמא | והזה הטהור אף לאחר שהזה קראו טהור",
+      "note": "Verified Hebrew: מ\"ט דר' עקיבא נכתוב רחמנא והזה הטהור | עליו מאי על הטמא שמע מינה על הטמא | טהור ועל הטהור טמא | ורבנן האי לדברים המקבלין טומאה הוא דאתא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | ור' עקיבא היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | ורבנן ההוא למזה ולמזין עליו טהור ונוגע בהן טמא | שהזה קראו טהור | דדריש הכי והזה הטהור אף לאחר",
       "path": "argumentFlow[step-03b].text",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 29,
+        "endVilnaLine": 28,
         "startVilnaLine": 28
        },
        {
         "daf": "14a",
-        "endVilnaLine": 30,
+        "endVilnaLine": 29,
         "startVilnaLine": 29
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 30,
+        "startVilnaLine": 30
        },
        {
         "daf": "14a",
@@ -1254050,6 +1254099,11 @@
         "daf": "14a",
         "endVilnaLine": 41,
         "startVilnaLine": 33
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 33,
+        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -1254057,7 +1254111,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "R. Akiva and the Sages each give an opposed reading of the same words and reply to each other, which is a dispute.",
+      "note": "Lines 28-36 set the two readings and their replies against each other.",
       "path": "argumentFlow[step-03b].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1254073,18 +1254127,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אלא מאי מזה נושא | מאי מזה נוגע | דבעינן שיעור הזאה",
+      "note": "Verified Hebrew: מאי מזה נוגע והכתיב מזה והא כתיב נוגע | אלא מאי מזה נושא | הא קמ\"ל דבעינן שיעור הזאה",
       "path": "argumentFlow[step-05].label",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 40,
-        "startVilnaLine": 39
+        "endVilnaLine": 38,
+        "startVilnaLine": 37
        },
        {
         "daf": "14a",
-        "endVilnaLine": 37,
-        "startVilnaLine": 37
+        "endVilnaLine": 40,
+        "startVilnaLine": 39
        },
        {
         "daf": "14a",
@@ -1254105,7 +1254159,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומזה טהור והכתיב",
+      "note": "Verified Hebrew: ומזה טהור",
       "path": "argumentFlow[step-05].sourceRefs[0].note",
       "supportingLines": [
        {
@@ -1254181,13 +1254235,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מזה נושא ונכתוב רחמנא נושא",
+      "note": "Verified Hebrew: מזה נושא | הא קמ\"ל דבעינן שיעור הזאה",
       "path": "argumentFlow[step-05].sourceRefs[2].note",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 40,
         "startVilnaLine": 40
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 41,
+        "startVilnaLine": 41
        }
       ],
       "verdict": "SUPPORTED"
@@ -1254287,12 +1254346,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והכתיב ומזה מי הנדה",
+      "note": "Verified Hebrew: ומזה טהור והכתיב",
       "path": "argumentFlow[step-05].speaker",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 37,
+        "endVilnaLine": 36,
         "startVilnaLine": 36
        }
       ],
@@ -1254301,7 +1254360,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: והכתיב ומזה מי הנדה יכבס בגדיו | ומזה טהור והכתיב | מאי מזה נוגע והכתיב מזה | והא כתיב נוגע | ועוד מזה בעי כיבוס בגדים נוגע לא בעי כבוס בגדים | אלא מאי מזה נושא | ונכתוב רחמנא נושא | דבעינן שיעור הזאה | הזאה צריכה שיעור | אין צריכה שיעור מאי איכא למימר | הני מילי אגבא דגברא | אבל במנא צריכה שיעור | דתנן כמה יהא בהן ויהא כדי הזאה | כדי שיטבול | כדי שיטבול ראשי",
+      "note": "Verified Hebrew: ומזה טהור והכתיב ומזה מי הנדה יכבס בגדיו | מאי מזה נוגע והכתיב מזה והא כתיב נוגע | ועוד מזה בעי כיבוס בגדים נוגע לא בעי כבוס בגדים | אלא מאי מזה נושא | ונכתוב רחמנא נושא מ\"ט כתיב מזה | הא קמ\"ל דבעינן שיעור הזאה | הניחא למ\"ד הזאה צריכה שיעור אלא למ\"ד הזאה אין צריכה שיעור | הזאה אין צריכא שיעור הני מילי אגבא דגברא | אבל במנא צריכה שיעור | דתנן כמה יהא בהן ויהא כדי הזאה כדי שיטבול | כדי שיטבול ראשי",
       "path": "argumentFlow[step-05].text",
       "supportingLines": [
        {
@@ -1254311,18 +1254370,8 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 36,
-        "startVilnaLine": 35
-       },
-       {
-        "daf": "14a",
         "endVilnaLine": 38,
         "startVilnaLine": 37
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 38,
-        "startVilnaLine": 38
        },
        {
         "daf": "14a",
@@ -1254336,7 +1254385,7 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 40,
+        "endVilnaLine": 41,
         "startVilnaLine": 40
        },
        {
@@ -1254346,13 +1254395,8 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 42,
-        "startVilnaLine": 42
-       },
-       {
-        "daf": "14a",
         "endVilnaLine": 43,
-        "startVilnaLine": 43
+        "startVilnaLine": 41
        },
        {
         "daf": "14a",
@@ -1254371,11 +1254415,6 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 46,
-        "startVilnaLine": 46
-       },
-       {
-        "daf": "14a",
         "endVilnaLine": 47,
         "startVilnaLine": 46
        }
@@ -1254385,7 +1254424,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The step takes apart a word of the verse and works out what it must mean and teach, an analysis.",
+      "note": "Lines 36-46 examine the word 'sprinkles' by a chain of questions and answers.",
       "path": "argumentFlow[step-05].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1254393,13 +1254432,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: גְּמָ׳ מַאן תַּנָּא? אָמַר רַב",
+      "note": "Verified Hebrew: אמר רב חסדא דלא כרבי עקיבא",
       "path": "conceptRefs[0]",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 17,
-        "startVilnaLine": 17
+        "endVilnaLine": 18,
+        "startVilnaLine": 18
        }
       ],
       "verdict": "SUPPORTED"
@@ -1254407,7 +1254446,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מַאי טַעְמָא דְּרַבִּי עֲקִיבָא? נִכְתּוֹב רַחֲמָנָא:",
+      "note": "Verified Hebrew: מ\"ט דר' עקיבא נכתוב רחמנא והזה הטהור",
       "path": "conceptRefs[1]",
       "supportingLines": [
        {
@@ -1254421,7 +1254460,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Advanced fits a long chain of dispute, a kal vachomer, a verse of Solomon and a word-by-word reading of a verse, with several shifts of speaker.",
+      "note": "It joins verse readings, a kal vachomer and the measure for sprinkling, which is advanced.",
       "path": "difficulty",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1254429,14 +1254468,9 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דלא כרבי עקיבא | טהור שנפלה עליו הזאה טמאתו",
+      "note": "Verified Hebrew: טהור שנפלה עליו הזאה טמאתו",
       "path": "display.hint",
       "supportingLines": [
-       {
-        "daf": "14a",
-        "endVilnaLine": 18,
-        "startVilnaLine": 18
-       },
        {
         "daf": "14a",
         "endVilnaLine": 20,
@@ -1254448,7 +1254482,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אמר רב חסדא דלא כרבי עקיבא | טהור שנפלה עליו הזאה טמאתו | היינו דקאמר שלמה אמרתי אחכמה | אלא מאי מזה נושא",
+      "note": "Verified Hebrew: אמר רב חסדא דלא כרבי עקיבא | הזאה טמאתו היכי עביד עבודה | והזה הטהור על הטמא | ור' עקיבא היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | ומזה טהור והכתיב ומזה מי הנדה יכבס בגדיו",
       "path": "display.oneLine",
       "supportingLines": [
        {
@@ -1254459,7 +1254493,12 @@
        {
         "daf": "14a",
         "endVilnaLine": 20,
-        "startVilnaLine": 19
+        "startVilnaLine": 20
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
        },
        {
         "daf": "14a",
@@ -1254468,8 +1254507,8 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 40,
-        "startVilnaLine": 39
+        "endVilnaLine": 37,
+        "startVilnaLine": 36
        }
       ],
       "verdict": "SUPPORTED"
@@ -1254477,7 +1254516,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דלא כרבי עקיבא | ההוא למזה ולמזין עליו טהור",
+      "note": "Verified Hebrew: אמר רב חסדא דלא כרבי עקיבא | ועל הטהור טמא | וחכמים אומרים אין הדברים הללו אמורין אלא",
       "path": "display.title",
       "supportingLines": [
        {
@@ -1254487,8 +1254526,13 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 36,
-        "startVilnaLine": 35
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 23,
+        "startVilnaLine": 22
        }
       ],
       "verdict": "SUPPORTED"
@@ -1254496,7 +1254540,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: מאן תנא | אמר רב חסדא דלא כרבי עקיבא | טהור שנפלה עליו הזאה טמאתו היכי עביד עבודה | כל שבעה הרי מזין עליו | דתניא והזה הטהור על הטמא על הטמא טהור ועל הטהור טמא | אין הדברים הללו אמורין אלא בדברים המקבלים טומאה | נתכוון להזות על הבהמה והזה על האדם אם יש באזוב ישנה | נתכוון להזות על האדם והזה על הבהמה אם יש באזוב לא ישנה | נכתוב רחמנא והזה הטהור עליו מאי על הטמא | ורבנן האי לדברים המקבלין טומאה הוא דאתא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | ההוא למזה ולמזין עליו טהור ונוגע בהן טמא | והכתיב ומזה מי הנדה יכבס בגדיו | ועוד מזה בעי כיבוס בגדים נוגע לא בעי כבוס בגדים | אלא מאי מזה נושא | הא קמ | הני מילי אגבא דגברא | אבל במנא צריכה שיעור דתנן כמה יהא בהן | כדי שיטבול ראשי",
+      "note": "Verified Hebrew: גמ' מאן | אמר רב חסדא דלא כרבי עקיבא | טהור שנפלה עליו | הזאה טמאתו היכי עביד עבודה | כל שבעה הרי מזין עליו | והזה הטהור על הטמא | ועל הטהור טמא | בדברים המקבלים טומאה | נתכוון להזות על הבהמה והזה על האדם | והזה על הבהמה אם יש באזוב לא ישנה | מ\"ט דר' עקיבא נכתוב רחמנא והזה הטהור | עליו מאי על הטמא שמע מינה על הטמא | ורבנן האי לדברים המקבלין טומאה הוא דאתא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | ור' עקיבא היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | ורבנן ההוא למזה ולמזין עליו טהור ונוגע בהן טמא | ומזה טהור והכתיב ומזה מי הנדה יכבס בגדיו | מאי מזה נוגע והכתיב מזה והא כתיב נוגע | ועוד מזה בעי כיבוס בגדים נוגע לא בעי כבוס בגדים | אלא מאי מזה נושא | הא קמ\"ל דבעינן שיעור הזאה | הזאה אין צריכא שיעור הני מילי אגבא דגברא | אבל במנא צריכה שיעור | דתנן כמה יהא בהן ויהא כדי הזאה כדי שיטבול | כדי שיטבול ראשי",
       "path": "display.whats",
       "supportingLines": [
        {
@@ -1254511,8 +1254555,13 @@
        },
        {
         "daf": "14a",
-        "endVilnaLine": 20,
+        "endVilnaLine": 19,
         "startVilnaLine": 19
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 20,
+        "startVilnaLine": 20
        },
        {
         "daf": "14a",
@@ -1254521,28 +1254570,38 @@
        },
        {
         "daf": "14a",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
+       {
+        "daf": "14a",
         "endVilnaLine": 22,
-        "startVilnaLine": 20
+        "startVilnaLine": 22
        },
        {
         "daf": "14a",
         "endVilnaLine": 24,
-        "startVilnaLine": 23
+        "startVilnaLine": 24
        },
        {
         "daf": "14a",
-        "endVilnaLine": 26,
+        "endVilnaLine": 25,
         "startVilnaLine": 25
        },
        {
         "daf": "14a",
         "endVilnaLine": 27,
-        "startVilnaLine": 26
+        "startVilnaLine": 27
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 28,
+        "startVilnaLine": 28
        },
        {
         "daf": "14a",
         "endVilnaLine": 29,
-        "startVilnaLine": 28
+        "startVilnaLine": 29
        },
        {
         "daf": "14a",
@@ -1254571,6 +1254630,11 @@
        },
        {
         "daf": "14a",
+        "endVilnaLine": 38,
+        "startVilnaLine": 37
+       },
+       {
+        "daf": "14a",
         "endVilnaLine": 39,
         "startVilnaLine": 38
        },
@@ -1254591,6 +1254655,11 @@
        },
        {
         "daf": "14a",
+        "endVilnaLine": 45,
+        "startVilnaLine": 45
+       },
+       {
+        "daf": "14a",
         "endVilnaLine": 46,
         "startVilnaLine": 45
        },
@@ -1254605,18 +1254674,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | ההוא למזה ולמזין עליו טהור ונוגע בהן טמא",
+      "note": "Verified Hebrew: ור' עקיבא היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | ורבנן ההוא למזה ולמזין עליו טהור ונוגע בהן טמא",
       "path": "learning.ahaMoment",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 34,
         "startVilnaLine": 33
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 33,
-        "startVilnaLine": 32
        },
        {
         "daf": "14a",
@@ -1254629,17 +1254693,17 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: נכתוב רחמנא והזה הטהור עליו מאי על הטמא | שמע מינה על הטמא טהור ועל הטהור טמא | ורבנן האי לדברים המקבלין טומאה הוא דאתא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: מ\"ט דר' עקיבא נכתוב רחמנא והזה הטהור | עליו מאי על הטמא שמע מינה על הטמא | ורבנן האי לדברים המקבלין טומאה הוא דאתא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
       "path": "learning.coreMove",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 29,
+        "endVilnaLine": 28,
         "startVilnaLine": 28
        },
        {
         "daf": "14a",
-        "endVilnaLine": 30,
+        "endVilnaLine": 29,
         "startVilnaLine": 29
        },
        {
@@ -1254658,13 +1254722,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: היכי עביד עבודה | כל שבעה הרי מזין עליו | טהור שנפלה עליו הזאה טמאתו",
+      "note": "Verified Hebrew: גמ' מאן | כל שבעה הרי מזין עליו | הזאה טמאתו היכי עביד עבודה",
       "path": "learning.coreTension",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 20,
-        "startVilnaLine": 20
+        "endVilnaLine": 18,
+        "startVilnaLine": 17
        },
        {
         "daf": "14a",
@@ -1254674,7 +1254738,7 @@
        {
         "daf": "14a",
         "endVilnaLine": 20,
-        "startVilnaLine": 19
+        "startVilnaLine": 20
        }
       ],
       "verdict": "SUPPORTED"
@@ -1254682,23 +1254746,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: על הטמא טהור ועל הטהור טמא | ורבנן האי לדברים המקבלין טומאה הוא דאתא | אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: והזה הטהור על הטמא | ועל הטהור טמא",
       "path": "learning.learnerQuestion",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 22,
+        "endVilnaLine": 21,
         "startVilnaLine": 21
        },
        {
         "daf": "14a",
-        "endVilnaLine": 31,
-        "startVilnaLine": 30
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 33,
-        "startVilnaLine": 32
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
        }
       ],
       "verdict": "SUPPORTED"
@@ -1254706,13 +1254765,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: טהור שנפלה עליו הזאה טמאתו | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | ונוגע בהן טמא",
+      "note": "Verified Hebrew: ועל הטהור טמא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | ורבנן ההוא למזה ולמזין עליו טהור ונוגע בהן טמא | הא קמ\"ל דבעינן שיעור הזאה",
       "path": "learning.learningBlocker",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 20,
-        "startVilnaLine": 19
+        "endVilnaLine": 22,
+        "startVilnaLine": 22
        },
        {
         "daf": "14a",
@@ -1254723,6 +1254782,11 @@
         "daf": "14a",
         "endVilnaLine": 36,
         "startVilnaLine": 35
+       },
+       {
+        "daf": "14a",
+        "endVilnaLine": 41,
+        "startVilnaLine": 41
        }
       ],
       "verdict": "SUPPORTED"
@@ -1254730,7 +1254794,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: על הטמא טהור ועל הטהור טמא | אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: על הטמא טהור ועל הטהור טמא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
       "path": "learning.memoryAnchor",
       "supportingLines": [
        {
@@ -1254749,18 +1254813,18 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: אמר רב חסדא דלא כרבי עקיבא דאי | טהור שנפלה עליו הזאה טמאתו | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: אמר רב חסדא דלא כרבי עקיבא | הזאה טמאתו היכי עביד עבודה | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
       "path": "learning.takeaway.text",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 19,
+        "endVilnaLine": 18,
         "startVilnaLine": 18
        },
        {
         "daf": "14a",
         "endVilnaLine": 20,
-        "startVilnaLine": 19
+        "startVilnaLine": 20
        },
        {
         "daf": "14a",
@@ -1254773,7 +1254837,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The takeaway explains why one authority is excluded and how two views differ, a concept, not a procedure or a decided ruling.",
+      "note": "The point is why the authorship turns on a principle of purity.",
       "path": "learning.takeaway.type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1254789,13 +1254853,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: על הטמא טהור ועל הטהור טמא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: ועל הטהור טמא | קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
       "path": "misconceptions[0].correction",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 22,
-        "startVilnaLine": 21
+        "startVilnaLine": 22
        },
        {
         "daf": "14a",
@@ -1254808,13 +1254872,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: האי לדברים המקבלין טומאה הוא דאתא אבל הכא קל וחומר הוא",
+      "note": "Verified Hebrew: וחכמים אומרים אין הדברים הללו אמורין אלא",
       "path": "misconceptions[0].misconception",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 33,
-        "startVilnaLine": 30
+        "endVilnaLine": 23,
+        "startVilnaLine": 22
        }
       ],
       "verdict": "SUPPORTED"
@@ -1254830,7 +1254894,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | ההוא למזה ולמזין עליו טהור ונוגע בהן טמא",
+      "note": "Verified Hebrew: ור' עקיבא היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני | ורבנן ההוא למזה ולמזין עליו טהור ונוגע בהן טמא",
       "path": "misconceptions[1].correction",
       "supportingLines": [
        {
@@ -1254849,7 +1254913,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ור' עקיבא היינו דקאמר שלמה",
+      "note": "Verified Hebrew: ור' עקיבא היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני",
       "path": "misconceptions[1].misconception",
       "supportingLines": [
        {
@@ -1254863,9 +1254927,14 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ומזה מי הנדה יכבס בגדיו | אם יש באזוב ישנה | והזה הטהור על הטמא",
+      "note": "Verified Hebrew: והזה הטהור על הטמא | ומזה מי הנדה | אם יש באזוב ישנה",
       "path": "prerequisiteKnowledge[0]",
       "supportingLines": [
+       {
+        "daf": "14a",
+        "endVilnaLine": 21,
+        "startVilnaLine": 21
+       },
        {
         "daf": "14a",
         "endVilnaLine": 37,
@@ -1254875,11 +1254944,6 @@
         "daf": "14a",
         "endVilnaLine": 26,
         "startVilnaLine": 26
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 21,
-        "startVilnaLine": 21
        }
       ],
       "verdict": "SUPPORTED"
@@ -1254887,12 +1254951,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
+      "note": "Verified Hebrew: קל וחומר הוא",
       "path": "prerequisiteKnowledge[1]",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 33,
+        "endVilnaLine": 32,
         "startVilnaLine": 32
        }
       ],
@@ -1254901,12 +1254965,12 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: טהור שנפלה עליו הזאה טמאתו | כל שבעה הרי מזין עליו | היכי עביד עבודה",
+      "note": "Verified Hebrew: טהור שנפלה עליו | כל שבעה הרי מזין עליו | הזאה טמאתו היכי עביד עבודה",
       "path": "quizSeeds[0].answer",
       "supportingLines": [
        {
         "daf": "14a",
-        "endVilnaLine": 20,
+        "endVilnaLine": 19,
         "startVilnaLine": 19
        },
        {
@@ -1254925,18 +1254989,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: דלא כרבי עקיבא | טהור שנפלה עליו הזאה",
+      "note": "Verified Hebrew: אמר רב חסדא דלא כרבי עקיבא",
       "path": "quizSeeds[0].question",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 18,
         "startVilnaLine": 18
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 20,
-        "startVilnaLine": 19
        }
       ],
       "verdict": "SUPPORTED"
@@ -1254982,7 +1255041,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: שלמה אמרתי אחכמה והיא רחוקה ממני",
+      "note": "Verified Hebrew: ור' עקיבא היינו דקאמר שלמה אמרתי אחכמה והיא רחוקה ממני",
       "path": "quizSeeds[1].answer",
       "supportingLines": [
        {
@@ -1254996,18 +1255055,13 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן | היינו דקאמר שלמה",
+      "note": "Verified Hebrew: קל וחומר הוא אם על הטמא טהור על הטהור לא כל שכן",
       "path": "quizSeeds[1].question",
       "supportingLines": [
        {
         "daf": "14a",
         "endVilnaLine": 33,
         "startVilnaLine": 32
-       },
-       {
-        "daf": "14a",
-        "endVilnaLine": 34,
-        "startVilnaLine": 33
        }
       ],
       "verdict": "SUPPORTED"
@@ -1255136,7 +1255190,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The item sets two opposing results of the same sprinkling next to each other, a contrast.",
+      "note": "The element sets R. Akiva against the Sages.",
       "path": "visualizableElements[0].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1255144,7 +1255198,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "Verified Hebrew: ההוא למזה ולמזין עליו טהור ונוגע בהן טמא",
+      "note": "Verified Hebrew: ורבנן ההוא למזה ולמזין עליו טהור ונוגע בהן טמא",
       "path": "visualizableElements[1].item",
       "supportingLines": [
        {
@@ -1255158,7 +1255212,7 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The item pictures who ends up pure and who impure as a result of one rite, a scene of acts, so action fits.",
+      "note": "It shows people sprinkling and touching the water, an action.",
       "path": "visualizableElements[1].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
@@ -1255185,124 +1255239,124 @@
      {
       "boundarySafe": true,
       "crossReference": false,
-      "note": "The item is a quoted line of Scripture with R. Akiva's reading, so text.",
+      "note": "The element displays the words of Numbers 19:19, a text item.",
       "path": "visualizableElements[2].type",
       "supportingLines": [],
       "verdict": "REVIEWED"
      }
     ],
-    "reviewId": "mc1-14a-l1",
+    "reviewId": "mc1-14a-l2",
     "staleContentSweep": {
      "entries": [
       {
        "category": "stale_original_error",
        "found": false,
-       "note": "Read lines 17-47 and Rashi 29-58; no earlier wrong reading found."
+       "note": "Compared lines 17-47 with each field."
       },
       {
        "category": "stale_speaker_or_attribution",
        "found": false,
-       "note": "Rav Chisda, R. Akiva, the Sages and Solomon are each named as the Hebrew names them."
+       "note": "Rav Chisda, R. Akiva, Sages and anonymous voice checked."
       },
       {
        "category": "contradictory_speaker_attribution",
        "found": false,
-       "note": "Compared the five speakers with their labels and texts; they agree, though step 2's baraita is credited to R. Akiva by its attributed words."
+       "note": "No field swaps R. Akiva and the Sages."
       },
       {
        "category": "old_conclusion_in_secondary_field",
        "found": false,
-       "note": "Takeaway, learning and quiz fields all say R. Akiva against the Sages on line 21-36; no old conclusion."
+       "note": "Takeaway and aha against lines 18-36."
       },
       {
        "category": "false_closure",
        "found": false,
-       "note": "The topic ends with the mishna's words cut off at lines 46-47 and the fields say so without naming the continuation."
+       "note": "The vessel mishna is stated as cut off."
       },
       {
        "category": "next_daf_content_leaked_backward",
        "found": false,
-       "note": "Fields say enough to dip is cut off and name nothing from 14b; the 14b opening is not used."
+       "note": "The dipping answer is not completed from 14b."
       },
       {
        "category": "claim_unsupported_by_physical_daf",
        "found": false,
-       "note": "Every claim was quoted from lines 17-47 or Rashi 31-52; the verse number Numbers 19:19 is not on the Hebrew but is in the English shown."
+       "note": "Rashi 31, 39-52 support the added reasons."
       },
       {
        "category": "stale_quiz_question_or_answer",
        "found": false,
-       "note": "Both quiz entries match lines 19-20 and 33-34."
+       "note": "Both quiz pairs against lines 19 and 34."
       },
       {
        "category": "stale_final_ruling",
        "found": false,
-       "note": "finalRuling is empty here, as the dispute is not decided on the page."
+       "note": "FinalRuling is empty."
       },
       {
        "category": "stale_summary",
        "found": false,
-       "note": "Summary sentences about this topic match lines 18-47."
+       "note": "Summary's last two sentences against lines 18-46."
       },
       {
        "category": "stale_learning_field",
        "found": false,
-       "note": "Learning fields read against lines 18-36; the Rashi note on seven-day sprinkling is on line 31."
+       "note": "Question, tension, move, blocker against lines 19-46."
       },
       {
        "category": "stale_misconception",
        "found": false,
-       "note": "Both misconceptions are contradicted by lines 30-34."
+       "note": "Both corrections against lines 32-36."
       },
       {
        "category": "stale_related_sugya_description",
        "found": false,
-       "note": "The related topic 14b-s01 is not described in the topic text."
+       "note": "The 14b-s01 link carries no prose."
       },
       {
        "category": "stale_visualizable_element_prose",
        "found": false,
-       "note": "All three items match lines 21-36."
+       "note": "Three picture items against lines 21-36."
       },
       {
        "category": "source_refs_no_longer_supporting_claim",
        "found": false,
-       "note": "Links on lines 18-45 sit on the words named; the step-3 link on line 22 stands at the Sages' opening, with their words on lines 23-24 of the same segment."
+       "note": "Each note compared with its line."
       },
       {
        "category": "reference_outside_declared_line_range",
        "found": false,
-       "note": "All Gemara quotes lie inside lines 17-47; Rashi entries used are 31-52."
+       "note": "Citations fall within 17-47."
       }
      ]
     }
    },
    "firstPass": {
     "evidence": {
-     "reviewId": "mc1-14a-d1",
-     "summary": "First source-first pass under the measured process. Blind reviewers mc1-14a-d1 and mc1-14a-d2 read the Hebrew first from seeded packets of the page as found (their session ids were not kept; reviews made before standard 1.2). The page needs repair: see the lead's rulings and the independent adjudicators' rulings in the assurance record evidence for this page. Fields of every topic and the shared page fields are repaired, so every topic is re-reviewed."
-    },
-    "reviewId": "mc1-14a-d1",
-    "reviewedSemanticFingerprint": "f9803377fa85a6ce173e3f2560687ef27d80e8a0a49fed859394da85c21dcfc1",
-    "reviewedSourceFingerprint": "32404afec8e0a550f77fcff307c57f8705ac28e289bdff4702268deea19d495c",
-    "reviewerContextId": "not-recorded-mc1-14a-d1",
-    "sourceFirst": true,
-    "verdict": "REPAIR_REQUIRED"
-   },
-   "repairRef": "e38ce6219c1d9e6bee20b12c16116dce29b185d0",
-   "secondPass": {
-    "evidence": {
      "reviewId": "mc1-14a-c1",
-     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-14a-c1 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; blind reviewer mc1-14a-c2 (sonnet) did the same. Planted-error scores are in the assurance record."
+     "summary": "First source-first pass under the measured process. Blind reviewer mc1-14a-c1 (opus) and mc1-14a-c2 (sonnet) read the Hebrew first from seeded packets of the page as found; agent ids, findings and verbatim hand-backs are kept in the assurance record evidence. The page needs repair: see the lead's and the independent adjudicators' rulings in that evidence. Every topic is re-reviewed."
     },
     "reviewId": "mc1-14a-c1",
     "reviewedSemanticFingerprint": "3aaa14b956deb5e5682330a8616b74ad480442dbb93f59aa9d45a1d64d2d762e",
     "reviewedSourceFingerprint": "32404afec8e0a550f77fcff307c57f8705ac28e289bdff4702268deea19d495c",
     "reviewerContextId": "aba7afce3eb7ebe2b",
     "sourceFirst": true,
+    "verdict": "REPAIR_REQUIRED"
+   },
+   "repairRef": "d6cb39c439e7ad0528dd3861ac0b33867a11d0db",
+   "secondPass": {
+    "evidence": {
+     "reviewId": "mc1-14a-c3",
+     "summary": "Second source-first pass on the final page under the measured process. Blind reviewer mc1-14a-c3 (opus) read the Hebrew first from a seeded packet of this exact page and reported no S1 or S2 against the page as it stands; mc1-14a-c4 (sonnet) did the same. Planted-error scores and the independent rulings are in the assurance record."
+    },
+    "reviewId": "mc1-14a-c3",
+    "reviewedSemanticFingerprint": "4e517d9bc515055eb563db1ea57b6670d00526b0bdefb52701b060056e5f1894",
+    "reviewedSourceFingerprint": "32404afec8e0a550f77fcff307c57f8705ac28e289bdff4702268deea19d495c",
+    "reviewerContextId": "a6f1d2afa7a94a9a7",
+    "sourceFirst": true,
     "verdict": "CONFIRMED"
    },
-   "semanticFingerprint": "3aaa14b956deb5e5682330a8616b74ad480442dbb93f59aa9d45a1d64d2d762e",
+   "semanticFingerprint": "4e517d9bc515055eb563db1ea57b6670d00526b0bdefb52701b060056e5f1894",
    "sourceFingerprint": "32404afec8e0a550f77fcff307c57f8705ac28e289bdff4702268deea19d495c",
    "state": "CERTIFIED",
    "sugyaId": "yoma-14a-s03"
