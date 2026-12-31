@@ -1,6 +1,6 @@
 # Pages read by the two critics: running tally
 
-The critics are Claude working as Rashi and as Tosafot (`docs/critics/`). They are not outside readers. A page is listed once both have read it. "Confirmed" means that the lead checked the point against the Hebrew under precedent P21 of the standard; these rulings are the lead's alone, and a page gets blind reviewers when it is opened.
+The critics are Claude working as Rashi and as Tosafot (`docs/critics/`). They are not outside readers. A page is in the first two tables once both have read it. "Confirmed" means that the lead checked the point against the Hebrew under precedent P21 of the standard; these rulings are the lead's alone, and a page gets blind reviewers when it is opened.
 
 ## Totals (2026-12-31)
 
@@ -11,7 +11,26 @@ The critics are Claude working as Rashi and as Tosafot (`docs/critics/`). They a
 | Random, second round (2026-12-31) | 12 | 0 | 4, and 1 doubtful |
 | All random pages | 32 | 0 | 12 (38%) |
 
-571 pages in the three tractates, 38 read, 533 not read. The missing explanations of the first 26 pages have been written in. Those of the second round have not. The first round is described in `docs/reports/two-critics-2026-12-30.md`.
+571 pages in the three tractates. These two critics read 38; Rashi alone then read the other 533 (next section). The missing explanations of the first 26 pages have been written in. Those of the second round have not. The first round is described in `docs/reports/two-critics-2026-12-30.md`.
+
+## All remaining pages, read by Rashi alone (2026-12-31)
+
+The owner chose "Rashi reads every page". The other 533 pages were read in random order, four to a reader, as they stood at commit `3b3e85d7`. Every finding is listed in `docs/reports/critic-findings-all-pages.md`. Nothing has been repaired yet.
+
+| | Yoma | Kiddushin | Bava Kamma | All |
+|---|---|---|---|---|
+| Pages read | 161 | 150 | 222 | 533 |
+| No gap of weight | 78 | 48 | 102 | 228 |
+| A missing explanation, by his reading | 82 | 101 | 120 | 303 |
+| A false statement of ours, confirmed | 1 | 1 | 0 | 2 |
+
+- **The two false statements.** Kiddushin 67b, topic 2 (in three fields): the Gemara learns from a wife's sister that one may not betroth at the outset (lines 27 to 28, Rashi 60 to 62), and our notes say that betrothal does not take hold, which is the other half of the question. Yoma 14a, topic 2, `learningBlocker`: "only one who touches the water becomes impure", while the Sages' answer there is about one who carries enough of it for a sprinkling (lines 39 to 41).
+- **How a gap was counted.** After each report the critic read all our notes on the same topic again and wrote down whether any of them says the missing thing. Said elsewhere in the topic, or not supplied by this page: minor (precedent P21). Said nowhere: a gap. On most pages the lead sorted by that answer and did not open the page himself.
+- **How far to trust that.** The lead then checked 20 gaps, drawn at random, against our notes and the Hebrew. 14 held and 6 were minor. So 303 is too high. At that rate about 240 of the 533 pages have a gap that would be confirmed, a little under half, against 38% of the random pages before.
+- **Mistakes planted in the copies:** 799. He reported 770 (96%). Of the 29 he missed, 13 were a wrong speaker on a step.
+- **Sefaria's English:** 11 doubts about explanations added by its translators. They are in the list for the check of that English and have not been ruled on.
+- On two pages (Yoma 67b and 69a) the reader opened the page and our notes together, not the page first.
+- Price: about 37,000 tokens a page.
 
 ## Second round, page by page
 
