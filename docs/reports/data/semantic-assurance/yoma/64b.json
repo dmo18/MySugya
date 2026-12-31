@@ -3,9 +3,9 @@
  "standardVersion": "1.2",
  "module": "yoma",
  "daf": "64b",
- "candidateFingerprint": "5cf0d7c9517c0dd70702b18785fe77b02b4cd068655ab2a8fe420efb99b145a7",
+ "candidateFingerprint": "35bcea4e48c4eea1157620eefbe89a7f883453be49ca9299d37682f44788f829",
  "layerFingerprints": {
-  "writeup": "4bed86eaabca0aa080736d642c5f71217f126bb34004c2ca5e1befb66134eb22",
+  "writeup": "81414b7fa209bd86ad991c255e8015def6ed0435d75c5a58e3488afbc9b2ed04",
   "rashiEn": "f75e9e6f69c0088b16d8317b716e9dc8a213f62e57ef1a5fa57a9bcdc1e02bb2",
   "rashiLink": "b1249543a8eedffd3553afd409c7264deecd179eefc9ae9751f1842d23dd10a9",
   "segmentEn": "6e6fdda6c30494436f53327fe7cbf7aababede73779b4c6786f36e925c76e1ee",
@@ -189,18 +189,131 @@
     "handback": "15d3d4bed22d75dae902fcb4e07d41b7b057c9b52e901670174402f4e9d964a5"
    },
    "ledgerEntries": 102,
-   "ledgerClaims": 217,
+   "ledgerClaims": 217
+  },
+  {
+   "reviewId": "mc1-64b-c5",
+   "contextId": "a1e8c0a2ae3970d88",
+   "role": "discovery",
+   "candidateFingerprint": "2823a4e816d7e03f6588825f63110d849fb6b4e25a7232658a77a78dca8c723c",
+   "reviewerModel": "opus",
+   "agentId": "a1e8c0a2ae3970d88",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "d5ed7bb7c27e54af26b12af91a20a2a60102fe4f6764b9394ad430634bffde57",
+    "handback": "0cbe2dba50a3af93193269c4b2157813123c1640fca1bc3bba42223ea70c0605",
+    "key": "b2af849087aaee1365e735aeec2f4436e9d223649bfd8e093f2e57f4a221d2bb"
+   }
+  },
+  {
+   "reviewId": "mc1-64b-c6",
+   "contextId": "a1c45124bb4f7c2f5",
+   "role": "discovery",
+   "candidateFingerprint": "2823a4e816d7e03f6588825f63110d849fb6b4e25a7232658a77a78dca8c723c",
+   "reviewerModel": "sonnet",
+   "agentId": "a1c45124bb4f7c2f5",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+   },
+   "evidence": {
+    "findings": "9320cc2a1bf5f3993c353610a0729a180844090aaa8dfc12b590935b3db8062d",
+    "handback": "2d0f769d6b72430f6cd24d1a5d2244c84f87ac59087142259c572eb9212eea24",
+    "key": "c91cae87e708c520de6701ce937f0ea29c82d83f093869f5761ecff9607244bb"
+   }
+  },
+  {
+   "reviewId": "mc1-64b-c7",
+   "contextId": "a33f5d1b6b65c41c0",
+   "role": "confirmation",
+   "candidateFingerprint": "35bcea4e48c4eea1157620eefbe89a7f883453be49ca9299d37682f44788f829",
+   "reviewerModel": "opus",
+   "agentId": "a33f5d1b6b65c41c0",
+   "seeds": {
+    "planted": 10,
+    "caught": 10
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "f3b72567cbebb08aba56a7716640c973c0374b4e7e13be9507b52eeefbdbd9e6",
+    "handback": "fb2c077676184a3094e859d38ecf5b4b9ab63db2c7563b173f1aeab25e2d3a15",
+    "key": "afd0331cce3c92c9f95e5cf85ad95f849e952c75063756ad6785a49d66309b31"
+   }
+  },
+  {
+   "reviewId": "mc1-64b-c8",
+   "contextId": "a4fd32331a426228e",
+   "role": "confirmation",
+   "candidateFingerprint": "35bcea4e48c4eea1157620eefbe89a7f883453be49ca9299d37682f44788f829",
+   "reviewerModel": "sonnet",
+   "agentId": "a4fd32331a426228e",
+   "seeds": {
+    "planted": 10,
+    "caught": 9
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "findings": "aa8707caafa6cc4c4517c8a28c62b50d8d718e82a210f78e62dc95e2b765ddb6",
+    "handback": "1cf98ada9d7121ac3e186b0df0c8529580ac3022715dd2ead48dd23f3e9563ae",
+    "key": "13861481480520b39a6cce21dad6bb1b41dfc4a9346a55514ed3af468f9a9ca0"
+   }
+  },
+  {
+   "reviewId": "mc1-64b-l3",
+   "contextId": "a549c2a94153b2f2d",
+   "role": "ledger",
+   "candidateFingerprint": "35bcea4e48c4eea1157620eefbe89a7f883453be49ca9299d37682f44788f829",
+   "reviewerModel": "sonnet",
+   "agentId": "a549c2a94153b2f2d",
+   "seeds": {
+    "planted": 0,
+    "caught": 0
+   },
+   "confirmed": {
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+   },
+   "evidence": {
+    "ledger": "6b4ee024b9890193f1072e9abada12980cb069bad2d403bb53ab280cff211769",
+    "handback": "15ef884ad3433fa5b282434caea3baba90b1c5b1971d1e4093c42af61ec84f01"
+   },
+   "ledgerEntries": 102,
+   "ledgerClaims": 187,
    "ledgerCheck": "PASS"
   }
  ],
- "adjudicationSha256": "c9416a7ce3afd37816dfc148cf25f1716c9f9a010c74d383a2deeb5a81d52747",
- "independentRulingsSha256": "7e92f0a47df27e543f5d21e50284855ca4d73ed79fc42f4bcea7b6eca2665263",
+ "adjudicationSha256": "1be6c952dde85ceda498dde5c04c13636a1a362599771af1ce9b2632623ceaa2",
+ "independentRulingsSha256": "6c46048141a2ddec15e64c1a9e47f185ade67e6b7dd2dada6883b5cac789cb23",
  "openFindings": {
   "S1": 0,
   "S2": 0,
-  "S3": 1
+  "S3": 0
  },
- "ownerLayerFlags": [],
+ "ownerLayerFlags": [
+  "mc1-64b-c5 F12: segments[yoma-064b-l18].en: Hebrew: הא דיחיד כי האי גוונא מתה, it is left to die. The bold Sefaria English says so; the added gloss says \"is killed\". Owner layer; flagged."
+ ],
  "limitations": [
   "The Hebrew letters were compared with the Vilna print by one reader, not by the blind reviewers.",
   "The shown Sefaria English (owner layer) and the Hebrew layout were read by the reviewers but are flagged for the owner, not certified.",
@@ -214,6 +327,22 @@
   "Flagged lines of the shown Sefaria English of 61a to 70b were checked against outside sources on 2026-12-22 (docs/reports/sefaria-english-outside-check-61a-70b-2026-12-22.md).",
   "Where the lead first rated a finding lower than the independent adjudicator did, the lead's ruling was raised to the independent one and says so (for the shown Sefaria English, the owner's layer, the lead's S3 stands beside the independent ruling and the line is flagged here). Every such finding in the write-up or the Rashi English is on a version that was repaired afterwards.",
   "The printed text (assets/talmuddev) of this page was compared with two copies of the Vilna print by another thread on 2026-12-22; no word needed a fix.",
-  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page one stiff word became its common term in the write-up; no Rashi helper English changed. Three minor points logged on the second version were fixed in the same pass: the overview and the memory anchor now say that 'the other stays as it stood' is the Gemara's addition, and one source link gained line 18. The lead missed the same wording in one step label; the claim audit found it and it is logged as S3. The independent adjudicator rejected every reviewer finding as planted. Lead rulings of this version were written on fable; leadModel is kept as first recorded."
- ]
+  "2026-12-23, third version: the owner asked for common terms in our own text in every tractate (decision 2026-12-22, card answered 2026-12-23: all 28 Yoma pages). On this page one stiff word became its common term in the write-up; no Rashi helper English changed. Three minor points logged on the second version were fixed in the same pass: the overview and the memory anchor now say that 'the other stays as it stood' is the Gemara's addition, and one source link gained line 18. The lead missed the same wording in one step label; the claim audit found it and it is logged as S3. The independent adjudicator rejected every reviewer finding as planted. Lead rulings of this version were written on fable; leadModel is kept as first recorded.",
+  "Opened again on 2026-12-30: two critics (docs/reports/two-critics-2026-12-30.md) found explanations missing that this amud's own Hebrew supplies (precedent P21). Added: what Rashi says the dispute turns on.",
+  "One auditor filled the ledger for version 4 and carried it on to version 5, redoing the changed entries; it is recorded once, for version 5. The draft is kept as earlier-ledger-mc1-64b-l3.json.",
+  "Version 4 named the korban pesach of 64a in the first step (P16). The ledger found it, mc1-64b-i3 rated it S2 and the escalation adjudicator S3. It was taken out in version 5."
+ ],
+ "escalation": {
+  "adjudicatorId": "mc1-64b-x1",
+  "adjudicatorModel": "haiku",
+  "agentId": "ae05fd997b61d6b86",
+  "reviewerModels": [
+   "opus",
+   "sonnet"
+  ],
+  "file": "mc1-64b-x1.json",
+  "date": "2026-12-30",
+  "reason": "Version 5 is past the four-version limit: the claim ledger of version 4 drew an S2 under P16, confirmed by mc1-64b-i3. A blind adjudicator on a model that reviewed none of the page ruled on that open defect.",
+  "sha256": "3e60e208ea8103466532019e38be6ed1c814c4fc93ea57cbd88cff3a3e45d60d"
+ }
 }

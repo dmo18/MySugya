@@ -1,0 +1,299 @@
+{
+ "reviewId": "mc1-64b-c8",
+ "reviewerId": "mc1-64b-c8",
+ "daf": "64b",
+ "pageReading": "Line 1: end of Rabbi Yosei's ruling (if the second is superior he brings it). Lines 1-3 Rava: Mishnah is precise like Rav, baraita like Rabbi Yochanan. Lines 3-5 Mishnah: goat with the lot for God stands in place of the dead one, the other stays as it stood. Lines 5-9 baraita: which 'second' grazes; 'it shall be stood alive', not one whose partner died, not one that already stood. Lines 9-14 objection to Rav from Rabbi Yehuda (blood spilled, scapegoat dies). Lines 14-16 Rav: I spoke according to the Rabbis. Lines 16-17 what do R. Yehuda and Rabbis dispute for R. Yochanan; lines 17-18 Rava: we said the Mishnah is like Rav. Lines 18-21 a communal sin-offering does not die, so an individual's does; fits R. Yochanan via R. Abba in the name of Rav, cut off; line 22 catchword.",
+ "findings": [
+  {
+   "id": "F1",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].display.whats"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong source",
+   "quote": "Rava says the baraita reads precisely like Rav",
+   "problem": "Rava says the Mishnah reads precisely like Rav; the baraita is the one that agrees with Rabbi Yochanan.",
+   "fix": "Rava says the Mishnah reads precisely like Rav and a baraita like Rabbi Yochanan.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "דיקא מתניתין כוותיה דרב"
+   }
+  },
+  {
+   "id": "F2",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[1].speaker"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong speaker",
+   "quote": "Gemara, citing the Mishnah",
+   "problem": "This step is Rava's own statement, introduced on line 1; it is not the Gemara citing the Mishnah, and it also speaks of the baraita.",
+   "fix": "Rava",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     1
+    ],
+    "quote": "אמר רבא"
+   }
+  },
+  {
+   "id": "F3",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment",
+    "sugyot[0].argumentFlow[4].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong number",
+   "quote": "not three",
+   "problem": "Rashi says one standing and not two standings, not three.",
+   "fix": "one standing, not two standings",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     8
+    ],
+    "quote": "עמידה אחת ולא שתי עמידות"
+   }
+  },
+  {
+   "id": "F4",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[6].text"
+   ],
+   "severity": "S1",
+   "rule": "S1 reversed word (individual / communal)",
+   "quote": "since a individual sin-offering does not die",
+   "problem": "Rashi says the second of the second pair grazes because a communal sin-offering does not die; an individual's would die.",
+   "fix": "since a communal sin-offering does not die",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     15
+    ],
+    "quote": "שאין חטאת צבור מתה"
+   }
+  },
+  {
+   "id": "F5",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].finalRuling"
+   ],
+   "severity": "S2",
+   "rule": "P3 bottom line",
+   "quote": "The halacha is in accordance with Rabbi Yochanan.",
+   "problem": "No line of this amud rules for Rabbi Yochanan; the discussion is left undecided, as the topic's own resolution says.",
+   "fix": "Leave empty.",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     17,
+     18
+    ],
+    "quote": "אמר רבא הא אמרינן"
+   }
+  },
+  {
+   "id": "F6",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].quizSeeds[1].question"
+   ],
+   "severity": "S1",
+   "rule": "S1 wrong layer",
+   "quote": "What does the Mishnah learn from",
+   "problem": "The reading of 'it shall be stood alive' is in the baraita, not the Mishnah, and it is the baraita that supports Rabbi Yochanan.",
+   "fix": "What does the baraita learn from 'it shall be stood alive', and whom does that support?",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     6
+    ],
+    "quote": "יוחנן דקתני שני איני יודע"
+   }
+  },
+  {
+   "id": "F7",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[11].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "since living animals are not rejected, and the second of the",
+   "problem": "This line's English is that of another line (rashi 14); the Hebrew says 'since Rabbi Yehuda says and furthermore, to teach us'.",
+   "fix": "for since Rabbi Yehuda says 'and furthermore,' to teach us",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     11
+    ],
+    "quote": "מדקאמר ר' יהודה ועוד לאשמועינן"
+   }
+  },
+  {
+   "id": "F8",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[14].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 English of another line",
+   "quote": "for since Rabbi Yehuda says 'and furthermore,' to teach us",
+   "problem": "This line's English is that of another line (rashi 11); the Hebrew says 'since living animals are not rejected, and the second of the'.",
+   "fix": "since living animals are not rejected, and the second of the",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     14
+    ],
+    "quote": "דבעלי חיים אין נדחין ושני שבזוג"
+   }
+  },
+  {
+   "id": "F9",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[28].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 individual / communal reversed",
+   "quote": "you find that in the corresponding communal case",
+   "problem": "The Hebrew speaks of an individual's sin-offering, not a communal one.",
+   "fix": "you find that in the corresponding case of an individual's,",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     28
+    ],
+    "quote": "דאילו דיחיד כי"
+   }
+  },
+  {
+   "id": "F10",
+   "layer": "rashiEn",
+   "paths": [
+    "rashi[42].en"
+   ],
+   "severity": "S1",
+   "rule": "P7 dropped negative",
+   "quote": "the reason that a communal sin-offering does die",
+   "problem": "The Hebrew says a communal sin-offering does not die.",
+   "fix": "the reason: because a communal sin-offering does not die, but an individual's would die, since it would be",
+   "hebrew": {
+    "src": "r",
+    "lines": [
+     42
+    ],
+    "quote": "משום דאין חטאת צבור מתה"
+   }
+  },
+  {
+   "id": "F11",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].learning.ahaMoment"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "The three sources turn on small wordings",
+   "problem": "There are two sources here, the Mishnah and the baraita, and the field itself names only those two.",
+   "fix": "The two sources turn on small wordings",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     2
+    ],
+    "quote": "מתניתין כוותיה דרב וברייתא"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F12",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[2].item"
+   ],
+   "severity": "S2",
+   "rule": "S1 wrong number",
+   "quote": "Rabbi Yehuda's three cases",
+   "problem": "Rabbi Yehuda's ruling has two cases (the blood spilled; the scapegoat died), and only two are listed.",
+   "fix": "Rabbi Yehuda's two cases",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     10
+    ],
+    "quote": "נשפך הדם ימות המשתלח"
+   }
+  },
+  {
+   "id": "F13",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].visualizableElements[1].item"
+   ],
+   "severity": "S3",
+   "rule": "wrong number",
+   "quote": "as Rashi explains the three views",
+   "problem": "Only two views about which goat grazes are given (Rav and Rabbi Yochanan).",
+   "fix": "as Rashi explains the two views",
+   "doubt": true
+  },
+  {
+   "id": "F14",
+   "layer": "writeup",
+   "paths": [
+    "sugyot[0].argumentFlow[3].speaker"
+   ],
+   "severity": "S3",
+   "rule": "speaker fit",
+   "quote": "Gemara",
+   "problem": "The baraita proof is the second half of Rava's statement, while the matching Mishnah step is labelled Rava.",
+   "fix": "Rava, citing the baraita",
+   "hebrew": {
+    "src": "g",
+    "lines": [
+     5,
+     6
+    ],
+    "quote": "ברייתא כוותיה דר' יוחנן דקתני"
+   },
+   "doubt": true
+  },
+  {
+   "id": "F15",
+   "layer": "segmentEn",
+   "paths": [
+    "segments[yoma-064b-l01b].en"
+   ],
+   "severity": "S3",
+   "rule": "wrong layer in shown English",
+   "quote": "<b>stands as it stood</b> before, i.e., its status does not change",
+   "problem": "The English puts 'the other stands as it stood' inside 'as it teaches', as if the Mishnah said it; these are the Gemara's words of inference.",
+   "fix": "Close the Mishnah quotation at 'in its stead' and mark the rest as the Gemara's inference.",
+   "hebrew": {
+    "src": "s",
+    "lines": "yoma-064b-l01b",
+    "quote": "וְאִידַּךְ כִּדְקָאֵי קָאֵי"
+   },
+   "doubt": true
+  }
+ ],
+ "counts": {
+  "writeupFieldsChecked": 199,
+  "rashiLinesChecked": 44,
+  "segmentsChecked": 7
+ },
+ "notChecked": [
+  "Leviticus 16:10 wording checked from memory only, no outside text opened."
+ ]
+}

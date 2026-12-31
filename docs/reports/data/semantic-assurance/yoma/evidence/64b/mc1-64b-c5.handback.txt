@@ -1,0 +1,24 @@
+Review mc1-64b-c5, Yoma 64b, is complete. The findings are in /tmp/rv/64b-c5/findings.json, and reviewer_selfcheck.py reports OK.
+
+**Covered:** the 22 printed Vilna lines, all 7 Gemara segments with their shown English, all 44 Rashi lines (English and placement), and the whole write-up: summary, glossary, the one topic with its 11 argument steps, quiz, misconceptions, prerequisites, source links and line range. I worked only from the packet, the brief and the standard. I found no placement, source-link or line-range error.
+
+**S1 (9):**
+- F1, Rashi 3: "and we do say it becomes rejected" drops the negative in ולא אמרינן ידחה.
+- F2 and F3, Rashi 25 and 36: each line carries the other's English.
+- F4, Rashi 28: says "communal case" where the Hebrew has an individual's (דיחיד).
+- F5, coreMove: says a communal sin-offering dies. The Gemara infers this about an individual's.
+- F6, argumentFlow[2].label: credits the baraita for Rava's proof from the Mishnah.
+- F7, argumentFlow[5].speaker: gives "Rava, citing a baraita" for the Gemara's objection from the Mishnah (תנן).
+- F8, argumentFlow[6].text: says an individual sin-offering does not die. Rashi 15 says a communal one.
+- F9, argumentFlow[8].speaker: gives "Gemara, citing Rabbi Abba in the name of Rav". The speaker is Rava.
+
+**S2 (2):**
+- F10, finalRuling: "Rava's view is the halacha." No line says this, and the topic's own resolution says the amud decides nothing (P3).
+- F11, visualizableElements[1]: credits the Gemara for what only Rashi sets out on this amud, namely which goat grazes for Rav and for Rabbi Yochanan.
+
+**S3 (1):**
+- F12, shown English of segment l18: the gloss says the individual's sin-offering "is killed", where the Hebrew means it is left to die.
+
+**Not checked:** Rashi's citation of Temurah 23a and the full Mishnah wording, because neither is in the packet.
+
+Review id mc1-64b-c5. S1: 9, S2: 2, S3: 1.

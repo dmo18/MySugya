@@ -1,0 +1,3071 @@
+{
+ "module": "yoma",
+ "daf": "64b",
+ "candidateFingerprint": "35bcea4e48c4eea1157620eefbe89a7f883453be49ca9299d37682f44788f829",
+ "topics": [
+  {
+   "sugyaId": "yoma-064b-s01",
+   "lineRange": {
+    "startVilnaLine": 1,
+    "endVilnaLine": 21
+   },
+   "dafEndState": "MID_SENTENCE",
+   "continuity": {
+    "continuesFromPreviousAmud": true,
+    "previousAmud": "64a",
+    "startVilnaLine": 6,
+    "endVilnaLine": 40,
+    "justification": "Line 1 finishes Rabbi Yosei's ruling begun at the foot of 64a, and the two background items restate the dispute and Rava's statement from 64a lines 6 to 39."
+   },
+   "staleContentSweep": [
+    {
+     "category": "stale_original_error",
+     "found": false,
+     "note": "Read every field against lines 1 to 21 and Rashi 1 to 43; found no leftover wrong reading of the goats or the two views."
+    },
+    {
+     "category": "stale_speaker_or_attribution",
+     "found": false,
+     "note": "Checked speakers Rabbi Yosei, Rava, Rav, Rabbi Yehuda and Rabbi Abba against their formulas and 64a."
+    },
+    {
+     "category": "contradictory_speaker_attribution",
+     "found": false,
+     "note": "Compared step speakers with summary, coreMove and quiz; Rava and Rav are credited the same way throughout."
+    },
+    {
+     "category": "old_conclusion_in_secondary_field",
+     "found": false,
+     "note": "Takeaway, memory anchor, aha moment and glossary all leave the dispute undecided, matching the resolution."
+    },
+    {
+     "category": "false_closure",
+     "found": false,
+     "note": "Resolution, takeaway and empty finalRuling claim no decision; the last test is stated as cut off."
+    },
+    {
+     "category": "next_daf_content_leaked_backward",
+     "found": false,
+     "note": "Rabbi Abba's statement is left cut off; the case in the steps comes from Rashi 30 to 43 on this amud and is credited to Rashi."
+    },
+    {
+     "category": "claim_unsupported_by_physical_daf",
+     "found": false,
+     "note": "Checked every field against lines 1 to 21 and the Rashi; step l01a now states only what line 1 says, and off-amud background is confined to the two background items and the continued speaker."
+    },
+    {
+     "category": "stale_quiz_question_or_answer",
+     "found": false,
+     "note": "All three quiz pairs checked against lines 2 to 16; answers match."
+    },
+    {
+     "category": "stale_final_ruling",
+     "found": false,
+     "note": "finalRuling is empty, which fits an undecided dispute."
+    },
+    {
+     "category": "stale_summary",
+     "found": false,
+     "note": "Page summary checked move by move against lines 1 to 21."
+    },
+    {
+     "category": "stale_learning_field",
+     "found": false,
+     "note": "coreTension, coreMove, learningBlocker and learnerQuestion checked against Gemara and Rashi."
+    },
+    {
+     "category": "stale_misconception",
+     "found": false,
+     "note": "Three misconceptions and corrections checked against lines 2 to 20, including the cited line numbers."
+    },
+    {
+     "category": "stale_related_sugya_description",
+     "found": false,
+     "note": "relatedSugyot and requiresUnderstanding are empty, so there is no description to check."
+    },
+    {
+     "category": "stale_visualizable_element_prose",
+     "found": false,
+     "note": "Three visual items checked against lines 4 to 11 and Rashi 13 to 27."
+    },
+    {
+     "category": "source_refs_no_longer_supporting_claim",
+     "found": false,
+     "note": "Step and quiz line links checked; the l08 link to line 8 lands in the right segment whose words continue onto shared line 9."
+    },
+    {
+     "category": "reference_outside_declared_line_range",
+     "found": false,
+     "note": "All step and quiz source links lie on lines 1 to 21."
+    }
+   ],
+   "entries": [
+    {
+     "path": "dafLevel.glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Living animals are rejected: Rabbi Yochanan's view on this amud. Rav says they are not rejected. In Rashi's explanation of the baraita, the goat was rejected through its partner's death and cannot come back to stand a second time.",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan holds living animals are rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "בשלמא לרבי יוחנן דאמר בעלי חיים נדחין"
+       }
+      },
+      {
+       "claim": "Rav says living animals are not rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לרב דאמר בעלי חיים אינן נדחין"
+       }
+      },
+      {
+       "claim": "Rashi: the goat was rejected through its partner's death",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ונדחה על ידי מיתת חבירו"
+       }
+      },
+      {
+       "claim": "Rashi: it cannot come back to stand a second time",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ועכשיו הוא בא לחזור ולעמוד יעמד חי עמידה אחת ולא שתי עמידות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "בַּעֲלֵי חַיִּים נִדְחִין",
+     "claims": [
+      {
+       "claim": "Term: living animals are rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בעלי חיים נדחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "ba'alei chayim nidchin",
+     "claims": [
+      {
+       "claim": "Transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בעלי חיים נדחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The second goat of the first pair, the one whose partner died; distinguished from the second goat of the second pair.",
+     "claims": [
+      {
+       "claim": "The second goat of the first pair, distinct from that of the second pair",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שני שבזוג ראשון אם שני שבזוג שני"
+       }
+      },
+      {
+       "claim": "It is the one whose partner died",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ולא זה שמת חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "שֵׁנִי שֶׁבְּזוּג רִאשׁוֹן",
+     "claims": [
+      {
+       "claim": "Term: second of the first pair",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שני שבזוג ראשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "sheni shebezug rishon",
+     "claims": [
+      {
+       "claim": "Transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שני שבזוג ראשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The goat that is sent away, the scapegoat. Rabbi Yehuda: if the blood spilled, it dies.",
+     "claims": [
+      {
+       "claim": "The goat that is sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "מת המשתלח ישפך הדם"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: if the blood spilled, it dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "רבי יהודה נשפך הדם ימות המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "הַמִּשְׁתַּלֵּחַ",
+     "claims": [
+      {
+       "claim": "Term: the one sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "hamishtale'ach",
+     "claims": [
+      {
+       "claim": "Transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "A communal sin-offering. The Mishnah says it does not die; the Gemara infers that an individual's in such a case does.",
+     "claims": [
+      {
+       "claim": "The Mishnah says a communal sin-offering does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תנן שאין חטאת צבור מתה"
+       }
+      },
+      {
+       "claim": "The Gemara infers that an individual's in such a case does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "הא דיחיד כי האי גוונא מתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "חַטַּאת צִבּוּר",
+     "claims": [
+      {
+       "claim": "Term: communal sin-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "חטאת צבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "chatat tzibbur",
+     "claims": [
+      {
+       "claim": "Transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "חטאת צבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "dafLevel.summary",
+     "class": "SEMANTIC",
+     "value": "The amud opens with the end of a statement: if the second was superior to it, he brings the second. Rava then says that the Mishnah reads precisely like Rav and a baraita like Rabbi Yochanan. In the Mishnah, the goat with the lot for God stands in place of the one that died, so the other goat stays as it stood. In the baraita, 'it shall be stood alive' excludes the goat whose partner died. The Gemara asks on Rav from Rabbi Yehuda, who says that if the blood spilled the scapegoat dies: if living animals are not rejected, why should it die? Rav answers that he spoke only according to the Rabbis. It then asks what Rabbi Yehuda and the Rabbis dispute according to Rabbi Yochanan, and Rava repeats that the Mishnah reads like Rav. Last, from the Mishnah's words 'a communal sin-offering does not die' the Gemara infers that an individual's in such a case does die. This fits Rabbi Yochanan, through a statement of Rabbi Abba in the name of Rav that is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "Opens with the end of a statement: a superior second is brought",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ואם היה השני מובחר ממנו יביאנו"
+       }
+      },
+      {
+       "claim": "Rava: Mishnah like Rav, baraita like Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דיקא מתניתין כוותיה דרב וברייתא כוותיה דר' יוחנן"
+       }
+      },
+      {
+       "claim": "Mishnah: the goat with the lot for God stands in place of the dead one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שם מת זה שעלה עליו הגורל לשם יתקיים תחתיו"
+       }
+      },
+      {
+       "claim": "The other stays as it stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ואידך כדקאי קאי"
+       }
+      },
+      {
+       "claim": "Baraita excludes the goat whose partner died",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "יעמד חי ולא שחבירו מת"
+       }
+      },
+      {
+       "claim": "Objection to Rav from Rabbi Yehuda's spilled blood case",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         11
+        ],
+        "quote": "ועוד אמר רבי יהודה נשפך הדם ימות המשתלח"
+       }
+      },
+      {
+       "claim": "If living animals are not rejected why should it die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לרב דאמר בעלי חיים אינן נדחין אמאי ימות המשתלח"
+       }
+      },
+      {
+       "claim": "Rav: I spoke only according to the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אליבא דרבי יהודה לא קא אמינא כי אמינא אליבא דרבנן"
+       }
+      },
+      {
+       "claim": "Asks what they dispute according to Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא לר' יוחנן במאי פליגי"
+       }
+      },
+      {
+       "claim": "Rava repeats that the Mishnah reads like Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אמר רבא הא אמרינן דייקא מתני' כוותיה דרב"
+       }
+      },
+      {
+       "claim": "Mishnah's words and inference about an individual",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         20
+        ],
+        "quote": "תנן שאין חטאת צבור מתה הא דיחיד כי האי גוונא מתה"
+       }
+      },
+      {
+       "claim": "Fits Rabbi Yochanan via Rabbi Abba in Rav's name, cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לרבי יוחנן כדרבי אבא אמר רב דאמר רבי אבא אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l01a].label",
+     "class": "SEMANTIC",
+     "value": "If the second is superior",
+     "claims": [
+      {
+       "claim": "A superior second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "היה השני מובחר ממנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l01a].speaker",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yosei (continued from 64a)",
+     "claims": [
+      {
+       "claim": "Rabbi Yosei's statement continues from 64a",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         39,
+         40
+        ],
+        "quote": "רבי יוסי אומר מצוה בראשון ואם"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "The amud opens inside that statement",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ואם היה השני מובחר ממנו יביאנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l01a].text",
+     "class": "SEMANTIC",
+     "value": "If the second was superior to it, he brings the second.",
+     "claims": [
+      {
+       "claim": "If the second was superior to the first he brings the second",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ואם היה השני מובחר ממנו יביאנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l01a].type",
+     "class": "METADATA",
+     "value": "ruling",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Line 1 states what is done when the second is superior (he brings it), so it is a rule."
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l01b].label",
+     "class": "SEMANTIC",
+     "value": "The Mishnah like Rav, the baraita like Rabbi Yochanan",
+     "claims": [
+      {
+       "claim": "Mishnah like Rav, baraita like Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מתניתין כוותיה דרב וברייתא כוותיה דר' יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l01b].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava speaks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אמר רבא דיקא מתניתין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l01b].text",
+     "class": "SEMANTIC",
+     "value": "The Mishnah reads precisely in accordance with Rav, and the baraita in accordance with Rabbi Yochanan.",
+     "claims": [
+      {
+       "claim": "The Mishnah is precise like Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דיקא מתניתין כוותיה דרב"
+       }
+      },
+      {
+       "claim": "The baraita is like Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "וברייתא כוותיה דר' יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l01b].type",
+     "class": "METADATA",
+     "value": "claim",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Rava opens on lines 2 and 3 with a thesis about which source follows which amora, proved only afterwards."
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l03].label",
+     "class": "SEMANTIC",
+     "value": "The Mishnah: the other goat stays as it stood",
+     "claims": [
+      {
+       "claim": "The other goat stays as it stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ואידך כדקאי קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l03].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava, citing the Mishnah",
+     "claims": [
+      {
+       "claim": "Rava cites the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "מתניתין כוותיה דרב דקתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l03].text",
+     "class": "SEMANTIC",
+     "value": "The Mishnah teaches: if the one for God died, the goat on which the lot for God came up shall stand in its place. The other, then, stays as it stood. Rashi: a replacement is given only for the one that died, not for the living one; it remains in its sanctity, and we do not say it is rejected.",
+     "claims": [
+      {
+       "claim": "If the one for God died, the one with the lot stands in its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         3,
+         5
+        ],
+        "quote": "אם של שם מת זה שעלה עליו הגורל לשם יתקיים תחתיו"
+       }
+      },
+      {
+       "claim": "The other stays as it stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ואידך כדקאי קאי"
+       }
+      },
+      {
+       "claim": "Rashi: replacement only for the dead one, not the living one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         2
+        ],
+        "quote": "אינו נותן תמורה אלא לזה שמת אבל לחי אינו נותן תמורה"
+       }
+      },
+      {
+       "claim": "Rashi: it remains in its sanctity",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "כדקאי קאי. בקדושתיה"
+       }
+      },
+      {
+       "claim": "Rashi: we do not say it is rejected",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         3
+        ],
+        "quote": "ולא אמרינן ידחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l03].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The Mishnah's wording on lines 3 to 5 is brought as evidence for Rava's claim that it follows Rav."
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l05].label",
+     "class": "SEMANTIC",
+     "value": "The baraita: not the one whose partner died",
+     "claims": [
+      {
+       "claim": "Not the one whose partner died",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "ולא שחבירו מת"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l05].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava, citing a baraita",
+     "claims": [
+      {
+       "claim": "Rava cites a baraita",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ברייתא כוותיה דר' יוחנן דקתני"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l05].text",
+     "class": "SEMANTIC",
+     "value": "The baraita teaches: 'second', I do not know whether it is the second of the first pair or the second of the second pair. When it says 'it shall be stood alive', that means not the one whose partner died. Rashi: the question is about the 'second' of which the Mishnah taught 'it shall graze'.",
+     "claims": [
+      {
+       "claim": "Unknown which second is meant, first pair or second pair",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שני איני יודע אם שני שבזוג ראשון אם שני שבזוג שני"
+       }
+      },
+      {
+       "claim": "The verse excludes the one whose partner died",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "כשהוא אומר יעמד חי ולא שחבירו מת"
+       }
+      },
+      {
+       "claim": "Rashi: the question is about the Mishnah's second that grazes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אמתני' קאי שני ששנינו עליו ירעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l05].type",
+     "class": "METADATA",
+     "value": "proof",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The baraita on lines 5 to 8 is brought as evidence for Rava's claim that it follows Rabbi Yochanan."
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l08].label",
+     "class": "SEMANTIC",
+     "value": "How 'it shall be stood alive' shows this",
+     "claims": [
+      {
+       "claim": "How the verse implies it",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מאי משמע יעמד חי ולא שכבר עמד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l08].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The anonymous Gemara asks and answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "מאי משמע"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l08].text",
+     "class": "SEMANTIC",
+     "value": "How is this implied? 'It shall be stood alive', and not one that already stood. Rashi: that goat stood, was rejected through its partner's death, and now comes to stand again; the verse means one standing, not two. So the goat whose partner died is not offered, and the 'second' that grazes is the second of the first pair, as Rabbi Yochanan says.",
+     "claims": [
+      {
+       "claim": "How is it implied: stood alive, not one that already stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "מאי משמע יעמד חי ולא שכבר עמד"
+       }
+      },
+      {
+       "claim": "Rashi: it stood and was rejected through its partner's death",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         5,
+         6
+        ],
+        "quote": "ולא שכבר עמד. ונדחה על ידי מיתת חבירו"
+       }
+      },
+      {
+       "claim": "Rashi: now comes to stand again; one standing, not two",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ועכשיו הוא בא לחזור ולעמוד יעמד חי עמידה אחת ולא שתי עמידות"
+       }
+      },
+      {
+       "claim": "The grazing second is that of the first pair, as Rabbi Yochanan says",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "דאמר רבנן נמי בשני שבזוג ראשון אמרו ירעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l08].type",
+     "class": "METADATA",
+     "value": "explanation",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 8 and 9 ask from where the exclusion follows and unpack the verse's wording."
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l09].label",
+     "class": "SEMANTIC",
+     "value": "An objection to Rav from Rabbi Yehuda",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda's ruling is raised against Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אלא לרב דאמר בעלי חיים אינן נדחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l09].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing Rabbi Yehuda in the Mishnah",
+     "claims": [
+      {
+       "claim": "The Gemara cites Rabbi Yehuda in the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         10
+        ],
+        "quote": "תנן ועוד אמר רבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l09].text",
+     "class": "SEMANTIC",
+     "value": "We learned: Rabbi Yehuda further said that if the blood spilled, the scapegoat dies, and if the scapegoat died, the blood is spilled out. This is fine for Rabbi Yochanan, who says living animals are rejected; for that reason the scapegoat dies, since it is rejected once its partner's blood spilled. But for Rav, who says living animals are not rejected, why does the scapegoat die?",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda: spilled blood, scapegoat dies; dead scapegoat, blood spilled",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "נשפך הדם ימות המשתלח מת המשתלח ישפך הדם"
+       }
+      },
+      {
+       "claim": "Fine for Rabbi Yochanan: for that reason it dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "בשלמא לרבי יוחנן דאמר בעלי חיים נדחין משום הכי ימות המשתלח"
+       }
+      },
+      {
+       "claim": "For Rav why should it die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אלא לרב דאמר בעלי חיים אינן נדחין אמאי ימות המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l09].type",
+     "class": "METADATA",
+     "value": "objection",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 9 to 14 bring a Mishnah ruling as a difficulty against Rav with the question why the scapegoat dies."
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l14].label",
+     "class": "SEMANTIC",
+     "value": "Rav: I spoke according to the Rabbis",
+     "claims": [
+      {
+       "claim": "Rav spoke according to the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כי אמינא אליבא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l14].speaker",
+     "class": "SEMANTIC",
+     "value": "Rav",
+     "claims": [
+      {
+       "claim": "Rav answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "אמר לך רב אליבא דרבי יהודה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l14].text",
+     "class": "SEMANTIC",
+     "value": "Rav could say to you: I did not speak according to Rabbi Yehuda; I spoke according to the Rabbis. Rashi: since Rabbi Yehuda adds 'and furthermore' to teach that living animals are rejected, he must have heard the Rabbis say that the second of the first pair is offered, since living animals are not rejected, and that the second of the second pair grazes, since a communal sin-offering does not die. Rabbi Yehuda differs with them on both points: a communal sin-offering does die, and the one that dies is the second of the first pair, while the second of the second pair is offered.",
+     "claims": [
+      {
+       "claim": "Not according to Rabbi Yehuda but according to the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אליבא דרבי יהודה לא קא אמינא כי אמינא אליבא דרבנן"
+       }
+      },
+      {
+       "claim": "Rashi: since he adds 'and furthermore' to teach rejection",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "מדקאמר ר' יהודה ועוד לאשמועינן דבעלי חיים נדחין"
+       }
+      },
+      {
+       "claim": "Rashi: he heard the Rabbis offer the second of the first pair, not rejected",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         12,
+         14
+        ],
+        "quote": "מכלל דשמעינהו לרבנן דאמרי שני שבזוג ראשון קרב דבעלי חיים אין נדחין"
+       }
+      },
+      {
+       "claim": "Rashi: second of the second pair grazes, communal sin-offering does not die",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ושני שבזוג שני ירעה שאין חטאת צבור מתה"
+       }
+      },
+      {
+       "claim": "Rashi: he disagrees on two points; it does die",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         16,
+         18
+        ],
+        "quote": "ואתא לאיפלוגי עלייהו בתרתי דקא אמריתו אין חטאת צבור מתה אני אומר תמות"
+       }
+      },
+      {
+       "claim": "Rashi: the second of the second pair is offered and that of the first dies",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "ימות אלא הוא יקרב ושני שבזוג ראשון ימות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l14].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 14 to 16 meet the objection by restricting Rav's statement to the Rabbis' view."
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l16].label",
+     "class": "SEMANTIC",
+     "value": "What do they dispute according to Rabbi Yochanan?",
+     "claims": [
+      {
+       "claim": "Asks the point of dispute for Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא לר' יוחנן במאי פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l16].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara",
+     "claims": [
+      {
+       "claim": "The anonymous Gemara asks",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         16
+        ],
+        "quote": "בשלמא לרב בהא פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l16].text",
+     "class": "SEMANTIC",
+     "value": "This is fine for Rav: this is what Rabbi Yehuda and the Rabbis dispute, whether the goat whose partner is gone is rejected. But according to Rabbi Yochanan, what do they dispute? Rashi: he says that the Rabbis too have the second of the first pair graze, so on what does Rabbi Yehuda differ from them in the later clause, 'and furthermore'?",
+     "claims": [
+      {
+       "claim": "Fine for Rav: this is their dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בשלמא לרב בהא פליגי רבי יהודה ורבנן"
+       }
+      },
+      {
+       "claim": "For Rabbi Yochanan, what do they dispute",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא לר' יוחנן במאי פליגי"
+       }
+      },
+      {
+       "claim": "The dispute concerns rejection once the partner is gone",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "ועוד לאשמועינן דבעלי חיים נדחין"
+       }
+      },
+      {
+       "claim": "Rashi: he says the Rabbis too have the second of the first pair graze",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         23,
+         24
+        ],
+        "quote": "דאמר רבנן נמי בשני שבזוג ראשון אמרו ירעה"
+       }
+      },
+      {
+       "claim": "Rashi: on what does Rabbi Yehuda differ in the later clause",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         24,
+         26
+        ],
+        "quote": "במאי פליג ר' יהודה עלייהו בהך סיפא דקתני ועוד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l16].type",
+     "class": "METADATA",
+     "value": "question",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 16 and 17 ask what the two sides disagree about on Rabbi Yochanan's view."
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l17].label",
+     "class": "SEMANTIC",
+     "value": "Rava: the Mishnah reads like Rav",
+     "claims": [
+      {
+       "claim": "Rava: the Mishnah reads like Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "רבא הא אמרינן דייקא מתני' כוותיה דרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l17].speaker",
+     "class": "SEMANTIC",
+     "value": "Rava",
+     "claims": [
+      {
+       "claim": "Rava answers",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "אמר רבא הא אמרינן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l17].text",
+     "class": "SEMANTIC",
+     "value": "Rava: but we say that the Mishnah reads precisely in accordance with Rav. He gives no other point of dispute for Rabbi Yochanan.",
+     "claims": [
+      {
+       "claim": "We say the Mishnah reads precisely like Rav, with no other point of dispute given",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "הא אמרינן דייקא מתני' כוותיה דרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l17].type",
+     "class": "METADATA",
+     "value": "answer",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 17 and 18 are Rava's reply to the question just asked."
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l18].label",
+     "class": "SEMANTIC",
+     "value": "From the communal sin-offering to the individual's",
+     "claims": [
+      {
+       "claim": "From communal to individual sin-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שאין חטאת צבור מתה הא דיחיד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l18].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing the Mishnah",
+     "claims": [
+      {
+       "claim": "The Gemara cites the Mishnah",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תנן שאין חטאת צבור מתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l18].text",
+     "class": "SEMANTIC",
+     "value": "We learned: 'for a communal sin-offering does not die'. This implies that an individual's sin-offering in such a case does die.",
+     "claims": [
+      {
+       "claim": "The Mishnah: a communal sin-offering does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תנן שאין חטאת צבור מתה"
+       }
+      },
+      {
+       "claim": "So an individual's in such a case dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "הא דיחיד כי האי גוונא מתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l18].type",
+     "class": "METADATA",
+     "value": "inference",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 19 and 20 derive the individual's case from the wording about the communal one."
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l20].label",
+     "class": "SEMANTIC",
+     "value": "The inference fits Rabbi Yochanan",
+     "claims": [
+      {
+       "claim": "The inference suits Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         20
+        ],
+        "quote": "בשלמא לרבי יוחנן כדרבי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l20].speaker",
+     "class": "SEMANTIC",
+     "value": "Gemara, citing Rabbi Abba in the name of Rav",
+     "claims": [
+      {
+       "claim": "Rabbi Abba in the name of Rav is cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דאמר רבי אבא אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l20].text",
+     "class": "SEMANTIC",
+     "value": "This is fine for Rabbi Yochanan, in accordance with what Rabbi Abba said in the name of Rav; the quotation is cut off at the foot of the amud. Rashi gives the rule: one set aside a sin-offering, it was lost, and he set aside another; if he then achieved atonement with that other one, all agree that the first dies. Rabbi Yochanan takes the Mishnah's 'it shall graze' as the second of the first pair. That goat is like the first animal: it was rejected, and atonement came through the second pair while it is still alive. So an individual's in such a case would die, and the Mishnah gives the reason that a communal one does not.",
+     "claims": [
+      {
+       "claim": "Fine for Rabbi Yochanan per Rabbi Abba in Rav's name, then cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         20,
+         21
+        ],
+        "quote": "בשלמא לרבי יוחנן כדרבי אבא אמר רב דאמר רבי אבא אמר רב"
+       }
+      },
+      {
+       "claim": "Rashi: atonement through the replacement, all agree the lost one dies",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         35,
+         37
+        ],
+        "quote": "הכל מודים שאם נתכפר בשאינה אבודה דהיינו שניה שהופרש אחרון אבודה מתה"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan takes 'it shall graze' as the second of the first pair",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         41,
+         41
+        ],
+        "quote": "לר' יוחנן דאמר שני שבזוג ראשון קתני מתניתין ירעה"
+       }
+      },
+      {
+       "claim": "So an individual's would die; the Mishnah gives the communal reason",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         42,
+         42
+        ],
+        "quote": "טעמא משום דאין חטאת צבור מתה הא דיחיד תמות"
+       }
+      },
+      {
+       "claim": "Atonement through the unlost one while the rejected one survives",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "נתכפר בשאינה אבודה והדחויה קיימת והכל מודים שמתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "argumentFlow[yoma-064b-l20].type",
+     "class": "METADATA",
+     "value": "support",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 20 and 21 bring Rabbi Abba's statement as backing for the inference on Rabbi Yochanan's view."
+    },
+    {
+     "path": "difficulty",
+     "class": "METADATA",
+     "value": "advanced",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The amud tests two amoraic views through several clauses, two pairs of goats and a rule given mostly by Rashi, so advanced fits."
+    },
+    {
+     "path": "display.hint",
+     "class": "SEMANTIC",
+     "value": "When one goat of the first pair died and a second pair was brought, do the Mishnah and the baraita treat the surviving goat as still fit or as rejected?",
+     "claims": [
+      {
+       "claim": "One goat for God died; whether the survivor stays fit",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "שם מת זה שעלה עליו הגורל לשם יתקיים תחתיו ואידך כדקאי קאי"
+       }
+      },
+      {
+       "claim": "Two pairs are in view",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שני שבזוג ראשון אם שני שבזוג שני"
+       }
+      },
+      {
+       "claim": "Mishnah and baraita on the two views",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מתניתין כוותיה דרב וברייתא"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.title",
+     "class": "SEMANTIC",
+     "value": "Rav and Rabbi Yochanan tested: is the goat whose partner died rejected?",
+     "claims": [
+      {
+       "claim": "Rav and Rabbi Yochanan tested from the sources",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מתניתין כוותיה דרב וברייתא כוותיה דר' יוחנן"
+       }
+      },
+      {
+       "claim": "At issue: rejection through the partner's death",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ונדחה על ידי מיתת חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "display.whats",
+     "class": "SEMANTIC",
+     "value": "Rava says the Mishnah reads precisely like Rav and a baraita like Rabbi Yochanan. The Mishnah: the goat with the lot for God stands in place of the one that died; the Gemara adds: and the other stays as it stood. The baraita: 'it shall be stood alive', and not the one whose partner died. The Gemara then tests each view. If living animals are not rejected, as Rav says, why does Rabbi Yehuda have the scapegoat die when the blood spilled? Rav: I spoke according to the Rabbis. And according to Rabbi Yochanan, what do Rabbi Yehuda and the Rabbis dispute? Rava: we said that the Mishnah reads like Rav. A last test begins from 'a communal sin-offering does not die'; Rabbi Yochanan's side is given, and the statement cited for it is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "Rava: Mishnah like Rav, baraita like Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מתניתין כוותיה דרב וברייתא כוותיה דר' יוחנן"
+       }
+      },
+      {
+       "claim": "The goat with the lot stands in place of the dead one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "זה שעלה עליו הגורל לשם יתקיים תחתיו"
+       }
+      },
+      {
+       "claim": "The other stays as it stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ואידך כדקאי קאי"
+       }
+      },
+      {
+       "claim": "Baraita: stood alive, not the one whose partner died",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "יעמד חי ולא שחבירו מת"
+       }
+      },
+      {
+       "claim": "Why the scapegoat dies if not rejected, per Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אינן נדחין אמאי ימות המשתלח"
+       }
+      },
+      {
+       "claim": "Rav: according to the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כי אמינא אליבא דרבנן"
+       }
+      },
+      {
+       "claim": "What do they dispute for Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "לר' יוחנן במאי פליגי"
+       }
+      },
+      {
+       "claim": "Rava: the Mishnah reads like Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "רבא הא אמרינן דייקא מתני' כוותיה דרב"
+       }
+      },
+      {
+       "claim": "Test from the communal sin-offering clause, Rabbi Yochanan's side",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "שאין חטאת צבור מתה הא דיחיד כי האי גוונא מתה בשלמא לרבי יוחנן"
+       }
+      },
+      {
+       "claim": "The cited statement is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דאמר רבי אבא אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].en",
+     "class": "SEMANTIC",
+     "value": "Living animals are rejected: Rabbi Yochanan's view on this amud. Rav says they are not rejected. In Rashi's explanation of the baraita, the goat was rejected through its partner's death and cannot come back to stand a second time.",
+     "claims": [
+      {
+       "claim": "Rabbi Yochanan holds living animals are rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         12
+        ],
+        "quote": "בשלמא לרבי יוחנן דאמר בעלי חיים נדחין"
+       }
+      },
+      {
+       "claim": "Rav says living animals are not rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לרב דאמר בעלי חיים אינן נדחין"
+       }
+      },
+      {
+       "claim": "Rashi: the goat was rejected through its partner's death",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         6,
+         6
+        ],
+        "quote": "ונדחה על ידי מיתת חבירו"
+       }
+      },
+      {
+       "claim": "Rashi: it cannot come back to stand a second time",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "ועכשיו הוא בא לחזור ולעמוד יעמד חי עמידה אחת ולא שתי עמידות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].he",
+     "class": "SEMANTIC",
+     "value": "בַּעֲלֵי חַיִּים נִדְחִין",
+     "claims": [
+      {
+       "claim": "Term: living animals are rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בעלי חיים נדחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[0].translit",
+     "class": "SEMANTIC",
+     "value": "ba'alei chayim nidchin",
+     "claims": [
+      {
+       "claim": "Transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בעלי חיים נדחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].en",
+     "class": "SEMANTIC",
+     "value": "The second goat of the first pair, the one whose partner died; distinguished from the second goat of the second pair.",
+     "claims": [
+      {
+       "claim": "The second goat of the first pair, distinct from that of the second pair",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שני שבזוג ראשון אם שני שבזוג שני"
+       }
+      },
+      {
+       "claim": "It is the one whose partner died",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ולא זה שמת חבירו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].he",
+     "class": "SEMANTIC",
+     "value": "שֵׁנִי שֶׁבְּזוּג רִאשׁוֹן",
+     "claims": [
+      {
+       "claim": "Term: second of the first pair",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שני שבזוג ראשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[1].translit",
+     "class": "SEMANTIC",
+     "value": "sheni shebezug rishon",
+     "claims": [
+      {
+       "claim": "Transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שני שבזוג ראשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].en",
+     "class": "SEMANTIC",
+     "value": "The goat that is sent away, the scapegoat. Rabbi Yehuda: if the blood spilled, it dies.",
+     "claims": [
+      {
+       "claim": "The goat that is sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "מת המשתלח ישפך הדם"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda: if the blood spilled, it dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "רבי יהודה נשפך הדם ימות המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].he",
+     "class": "SEMANTIC",
+     "value": "הַמִּשְׁתַּלֵּחַ",
+     "claims": [
+      {
+       "claim": "Term: the one sent away",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[2].translit",
+     "class": "SEMANTIC",
+     "value": "hamishtale'ach",
+     "claims": [
+      {
+       "claim": "Transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].en",
+     "class": "SEMANTIC",
+     "value": "A communal sin-offering. The Mishnah says it does not die; the Gemara infers that an individual's in such a case does.",
+     "claims": [
+      {
+       "claim": "The Mishnah says a communal sin-offering does not die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         19
+        ],
+        "quote": "תנן שאין חטאת צבור מתה"
+       }
+      },
+      {
+       "claim": "The Gemara infers that an individual's in such a case does",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "הא דיחיד כי האי גוונא מתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].he",
+     "class": "SEMANTIC",
+     "value": "חַטַּאת צִבּוּר",
+     "claims": [
+      {
+       "claim": "Term: communal sin-offering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "חטאת צבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "glossary[3].translit",
+     "class": "SEMANTIC",
+     "value": "chatat tzibbur",
+     "claims": [
+      {
+       "claim": "Transliteration of the term",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "חטאת צבור"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.ahaMoment",
+     "class": "SEMANTIC",
+     "value": "The two sources turn on small wordings. The Mishnah says the new goat stands 'in its place', in place of the dead one only; the baraita hears in 'it shall be stood alive' that a goat that already stood is not meant. Rashi: one standing, and not two standings.",
+     "claims": [
+      {
+       "claim": "Mishnah: stands in its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "לשם יתקיים תחתיו"
+       }
+      },
+      {
+       "claim": "Baraita: not one that already stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "יעמד חי ולא שכבר עמד"
+       }
+      },
+      {
+       "claim": "Rashi: replacement only for the dead one",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "אינו נותן תמורה אלא לזה שמת"
+       }
+      },
+      {
+       "claim": "Rashi: one standing, not two",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         8,
+         8
+        ],
+        "quote": "עמידה אחת ולא שתי עמידות"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreMove",
+     "class": "SEMANTIC",
+     "value": "Rava reads each source closely. The Mishnah gives the new goat only the place of the one that died, so the other stays as it stood (Rashi: in its sanctity, and we do not say it is rejected); that is like Rav. The baraita reads 'it shall be stood alive' as excluding the goat whose partner died, because that goat already stood; that is like Rabbi Yochanan. The Gemara then tests each view against the Mishnah's other clauses. Rabbi Yehuda's ruling that the scapegoat dies if the blood spilled fits Rabbi Yochanan, and Rav answers that he spoke only according to the Rabbis. The dispute of Rabbi Yehuda and the Rabbis fits Rav, and for Rabbi Yochanan Rava only repeats that the Mishnah reads like Rav. The inference that an individual's sin-offering in such a case dies fits Rabbi Yochanan: for him the goat of the first pair was rejected and atonement came through the second pair, and all agree that such an animal dies.",
+     "claims": [
+      {
+       "claim": "Rava reads each source precisely",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דיקא מתניתין כוותיה דרב"
+       }
+      },
+      {
+       "claim": "The other stays in its sanctity and is not rejected, like Rav",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "בקדושתיה ולא אמרינן ידחה"
+       }
+      },
+      {
+       "claim": "Baraita excludes one that already stood, like Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "ולא שכבר עמד"
+       }
+      },
+      {
+       "claim": "Rabbi Yehuda's ruling suits Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         11,
+         13
+        ],
+        "quote": "בשלמא לרבי יוחנן דאמר בעלי חיים נדחין משום הכי ימות המשתלח"
+       }
+      },
+      {
+       "claim": "Rav: according to the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אליבא דרבי יהודה לא קא אמינא כי אמינא אליבא דרבנן"
+       }
+      },
+      {
+       "claim": "The dispute suits Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         16,
+         17
+        ],
+        "quote": "בשלמא לרב בהא פליגי רבי יהודה ורבנן"
+       }
+      },
+      {
+       "claim": "For Rabbi Yochanan Rava only repeats the Mishnah point",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         18,
+         18
+        ],
+        "quote": "הא אמרינן דייקא מתני' כוותיה דרב"
+       }
+      },
+      {
+       "claim": "The individual's inference suits Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "הא דיחיד כי האי גוונא מתה בשלמא לרבי יוחנן"
+       }
+      },
+      {
+       "claim": "Atonement through the second pair while the rejected one survives; all agree it dies",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         43,
+         43
+        ],
+        "quote": "נתכפר בשאינה אבודה והדחויה קיימת והכל מודים שמתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.coreTension",
+     "class": "SEMANTIC",
+     "value": "Rav says living animals are not rejected and Rabbi Yochanan says they are. As Rashi explains it, for Rav the Rabbis have the second goat of the first pair offered and the second of the second pair graze, while Rabbi Yochanan reads the Mishnah's 'it shall graze' as the second goat of the first pair. Rava finds the Mishnah on one side and the baraita on the other.",
+     "claims": [
+      {
+       "claim": "Rav: not rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לרב דאמר בעלי חיים אינן נדחין"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan: rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "דאמר בעלי חיים נדחין"
+       }
+      },
+      {
+       "claim": "Rashi: for Rav the Rabbis offer the second of the first pair",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         13,
+         13
+        ],
+        "quote": "לרבנן דאמרי שני שבזוג ראשון קרב"
+       }
+      },
+      {
+       "claim": "Rashi: and the second of the second pair grazes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ושני שבזוג שני ירעה"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan reads 'it shall graze' as the first pair's second",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ירעה דמתניתין אשני שבזוג ראשון"
+       }
+      },
+      {
+       "claim": "Rava finds Mishnah on one side and baraita on the other",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מתניתין כוותיה דרב וברייתא כוותיה דר' יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learnerQuestion",
+     "class": "SEMANTIC",
+     "value": "Which source supports Rav, who says living animals are not rejected, and which supports Rabbi Yochanan, who says they are?",
+     "claims": [
+      {
+       "claim": "Which source supports which amora",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "מתניתין כוותיה דרב וברייתא כוותיה דר' יוחנן"
+       }
+      },
+      {
+       "claim": "Rav holds living animals are not rejected",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "בעלי חיים אינן נדחין"
+       }
+      },
+      {
+       "claim": "Rabbi Yochanan holds they are",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         12,
+         12
+        ],
+        "quote": "בעלי חיים נדחין"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.learningBlocker",
+     "class": "SEMANTIC",
+     "value": "It is easy to lose track of which goat is 'the second'. The baraita itself asks: the second of the first pair, whose partner died, or the second of the second pair? According to Rashi, the baraita is asking about the 'second' of which the Mishnah taught 'it shall graze'.",
+     "claims": [
+      {
+       "claim": "The baraita asks which second is meant",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שני איני יודע אם שני שבזוג ראשון אם שני שבזוג שני"
+       }
+      },
+      {
+       "claim": "The first pair's second is the one whose partner died",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "ולא זה שמת חבירו"
+       }
+      },
+      {
+       "claim": "Rashi: it asks about the Mishnah's second that grazes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         3,
+         4
+        ],
+        "quote": "אמתני' קאי שני ששנינו עליו ירעה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.memoryAnchor",
+     "class": "SEMANTIC",
+     "value": "Mishnah like Rav: the new goat stands in its place, and, the Gemara adds, 'the other stays as it stood'. Baraita like Rabbi Yochanan: 'it shall be stood alive', and not one that already stood.",
+     "claims": [
+      {
+       "claim": "Mishnah like Rav: stands in its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "יתקיים תחתיו"
+       }
+      },
+      {
+       "claim": "The Gemara adds the other stays as it stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ואידך כדקאי קאי"
+       }
+      },
+      {
+       "claim": "Baraita like Rabbi Yochanan: not one that already stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         9,
+         9
+        ],
+        "quote": "יעמד חי ולא שכבר עמד"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.resolution",
+     "class": "SEMANTIC",
+     "value": "The amud does not decide between Rav and Rabbi Yochanan. Rav's answer is that he spoke according to the Rabbis, and Rava repeats that the Mishnah reads like Rav. The last test is unfinished: the statement of Rabbi Abba in the name of Rav is cut off at the foot of the amud.",
+     "claims": [
+      {
+       "claim": "Rav's answer is that he spoke according to the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "כי אמינא אליבא דרבנן"
+       }
+      },
+      {
+       "claim": "Rava repeats the Mishnah reads like Rav, leaving both views standing",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         18
+        ],
+        "quote": "הא אמרינן דייקא מתני' כוותיה דרב"
+       }
+      },
+      {
+       "claim": "Rabbi Abba's statement is cut off",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         21,
+         21
+        ],
+        "quote": "דאמר רבי אבא אמר רב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.text",
+     "class": "SEMANTIC",
+     "value": "Rava divides the sources: the Mishnah reads precisely like Rav and the baraita like Rabbi Yochanan. On this amud the Gemara tests both views from the Mishnah without deciding between them.",
+     "claims": [
+      {
+       "claim": "Rava divides the sources",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "דיקא מתניתין כוותיה דרב וברייתא כוותיה דר' יוחנן"
+       }
+      },
+      {
+       "claim": "Both views are tested from the Mishnah, first Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "אלא לרב דאמר בעלי חיים אינן נדחין"
+       }
+      },
+      {
+       "claim": "Then Rabbi Yochanan, without a decision",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         17,
+         17
+        ],
+        "quote": "אלא לר' יוחנן במאי פליגי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "learning.takeaway.type",
+     "class": "METADATA",
+     "value": "conceptual",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 2 to 21 weigh which principle each source reflects and reach no ruling, so conceptual fits."
+    },
+    {
+     "path": "misconceptions[0].correction",
+     "class": "SEMANTIC",
+     "value": "He divides them: the Mishnah reads precisely like Rav, and the baraita like Rabbi Yochanan (lines 2 and 3).",
+     "claims": [
+      {
+       "claim": "Mishnah like Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "מתניתין כוותיה דרב"
+       }
+      },
+      {
+       "claim": "Baraita like Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "וברייתא כוותיה דר' יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[0].misconception",
+     "class": "SEMANTIC",
+     "value": "Rava says that the Mishnah and the baraita both support Rav.",
+     "claims": [
+      {
+       "claim": "The error: both support Rav, against the split",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "וברייתא כוותיה דר' יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].correction",
+     "class": "SEMANTIC",
+     "value": "He gives no such reason. He says that he did not speak according to Rabbi Yehuda, whose ruling was cited, but according to the Rabbis (lines 14 to 16).",
+     "claims": [
+      {
+       "claim": "He did not speak according to Rabbi Yehuda but the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "אליבא דרבי יהודה לא קא אמינא כי אמינא אליבא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[1].misconception",
+     "class": "SEMANTIC",
+     "value": "Rav answers the objection by explaining why the scapegoat dies even though living animals are not rejected.",
+     "claims": [
+      {
+       "claim": "The objection Rav is answering",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "בעלי חיים אינן נדחין אמאי ימות המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].correction",
+     "class": "SEMANTIC",
+     "value": "The Gemara infers the opposite about an individual: an individual's sin-offering in such a case does die (lines 19 and 20).",
+     "claims": [
+      {
+       "claim": "An individual's sin-offering in such a case dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         20
+        ],
+        "quote": "הא דיחיד כי האי גוונא מתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "misconceptions[2].misconception",
+     "class": "SEMANTIC",
+     "value": "The Mishnah's words 'a communal sin-offering does not die' are cited here to show that no sin-offering is left to die.",
+     "claims": [
+      {
+       "claim": "The Mishnah words being cited",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         19,
+         19
+        ],
+        "quote": "שאין חטאת צבור מתה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[0]",
+     "class": "SEMANTIC",
+     "value": "Background from 64a: Rav said that the second goat of the first pair is offered and the second of the second pair grazes; Rabbi Yochanan said that the second of the first pair grazes and the second of the second pair is offered. The Gemara there explained that Rav holds living animals are not rejected and Rabbi Yochanan holds they are.",
+     "claims": [
+      {
+       "claim": "Rav: second of first pair offered, second of second grazes",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         6,
+         8
+        ],
+        "quote": "אמר רב שני שבזוג ראשון יקרב שני שבזוג שני ירעה"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rabbi Yochanan: the reverse",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "רבי יוחנן אמר שני שבזוג ראשון ירעה שני שבזוג שני יקרב"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rav holds not rejected, Rabbi Yochanan holds rejected",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "רב סבר בעלי חיים אינן נידחין ורבי יוחנן סבר בעלי חיים נידחין"
+       },
+       "previousAmudContext": true
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "prerequisiteKnowledge[1]",
+     "class": "SEMANTIC",
+     "value": "Background from 64a: Rava said that Rav holds like Rabbi Yosei, who says the mitzvah is with the first. The Gemara there cited Rabbi Yosei's ruling about one who set aside a korban pesach, lost it, set aside another and then found the first. Line 1 of this amud is the end of that ruling.",
+     "claims": [
+      {
+       "claim": "Rava: Rav holds like Rabbi Yosei, mitzvah with the first",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         31,
+         32
+        ],
+        "quote": "אמר רבא רב סבר לה כרבי יוסי דאמר מצוה בראשון"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Rabbi Yosei's ruling on a korban pesach set aside, lost, replaced and found",
+       "hebrew": {
+        "src": "p",
+        "lines": [
+         37,
+         39
+        ],
+        "quote": "המפריש פסחו ואבד והפריש אחר תחתיו ואחר כך נמצא הראשון"
+       },
+       "previousAmudContext": true
+      },
+      {
+       "claim": "Line 1 ends that ruling",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         1,
+         1
+        ],
+        "quote": "ואם היה השני מובחר ממנו יביאנו"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].answer",
+     "class": "SEMANTIC",
+     "value": "The Mishnah says that the goat with the lot for God shall stand in place of the one that died, so the other goat stays as it stood. Rashi: it remains in its sanctity, and we do not say it is rejected.",
+     "claims": [
+      {
+       "claim": "The one with the lot stands in place of the dead one",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "זה שעלה עליו הגורל לשם יתקיים תחתיו"
+       }
+      },
+      {
+       "claim": "The other stays as it stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ואידך כדקאי קאי"
+       }
+      },
+      {
+       "claim": "Rashi: in its sanctity, not rejected",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "בקדושתיה ולא אמרינן ידחה"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[0].question",
+     "class": "SEMANTIC",
+     "value": "How does Rava read the Mishnah as precise in accordance with Rav?",
+     "claims": [
+      {
+       "claim": "Rava's reading of the Mishnah as like Rav",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         2
+        ],
+        "quote": "דיקא מתניתין כוותיה דרב"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].answer",
+     "class": "SEMANTIC",
+     "value": "That the goat whose partner died is not meant, because it already stood. Rava says this is in accordance with Rabbi Yochanan.",
+     "claims": [
+      {
+       "claim": "Excludes one whose partner died, because it already stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         8,
+         9
+        ],
+        "quote": "יעמד חי ולא שחבירו מת מאי משמע יעמד חי ולא שכבר עמד"
+       }
+      },
+      {
+       "claim": "In accordance with Rabbi Yochanan",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         2,
+         3
+        ],
+        "quote": "וברייתא כוותיה דר' יוחנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[1].question",
+     "class": "SEMANTIC",
+     "value": "What does the baraita learn from 'it shall be stood alive', and whom does that support?",
+     "claims": [
+      {
+       "claim": "The baraita's derivation from the verse",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         7,
+         8
+        ],
+        "quote": "כשהוא אומר יעמד חי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].answer",
+     "class": "SEMANTIC",
+     "value": "Rav says living animals are not rejected, so why should the scapegoat die? He answers that he spoke according to the Rabbis, not according to Rabbi Yehuda.",
+     "claims": [
+      {
+       "claim": "Rav: not rejected, so why die",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         13,
+         14
+        ],
+        "quote": "לרב דאמר בעלי חיים אינן נדחין אמאי ימות המשתלח"
+       }
+      },
+      {
+       "claim": "He spoke according to the Rabbis",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         15,
+         16
+        ],
+        "quote": "לא קא אמינא כי אמינא אליבא דרבנן"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "quizSeeds[2].question",
+     "class": "SEMANTIC",
+     "value": "Why is Rabbi Yehuda's ruling that the scapegoat dies if the blood spilled a difficulty for Rav, and how does Rav answer?",
+     "claims": [
+      {
+       "claim": "Rabbi Yehuda's ruling on spilled blood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "רבי יהודה נשפך הדם ימות המשתלח"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].item",
+     "class": "SEMANTIC",
+     "value": "Two pairs of goats: in the first, one goat has died and its partner is alive; in the second, one goat with the lot for God takes the dead goat's place and the other is left over",
+     "claims": [
+      {
+       "claim": "Two pairs",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         6,
+         7
+        ],
+        "quote": "שני שבזוג ראשון אם שני שבזוג שני"
+       }
+      },
+      {
+       "claim": "One dies; the one with the lot takes its place",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         4,
+         5
+        ],
+        "quote": "מת זה שעלה עליו הגורל לשם יתקיים תחתיו"
+       }
+      },
+      {
+       "claim": "The other is left as it stood",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         5,
+         5
+        ],
+        "quote": "ואידך כדקאי קאי"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[0].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 4 to 7 set the two pairs of goats and their members against each other."
+    },
+    {
+     "path": "visualizableElements[1].item",
+     "class": "SEMANTIC",
+     "value": "Which goat is meant by 'it shall graze', as Rashi explains the two views: for Rav the second of the second pair, for Rabbi Yochanan the second of the first pair",
+     "claims": [
+      {
+       "claim": "For Rav the second of the second pair grazes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         14,
+         15
+        ],
+        "quote": "ושני שבזוג שני ירעה"
+       }
+      },
+      {
+       "claim": "For Rabbi Yochanan the second of the first pair grazes",
+       "hebrew": {
+        "src": "r",
+        "lines": [
+         27,
+         27
+        ],
+        "quote": "ירעה דמתניתין אשני שבזוג ראשון"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[1].type",
+     "class": "METADATA",
+     "value": "contrast",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "The item sets Rav's and Rabbi Yochanan's identification of the grazing goat side by side."
+    },
+    {
+     "path": "visualizableElements[2].item",
+     "class": "SEMANTIC",
+     "value": "Rabbi Yehuda's two cases: the blood spilled and the scapegoat dies; the scapegoat died and the blood is spilled out",
+     "claims": [
+      {
+       "claim": "Blood spilled, scapegoat dies",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         10
+        ],
+        "quote": "נשפך הדם ימות המשתלח"
+       }
+      },
+      {
+       "claim": "Scapegoat died, blood is spilled out",
+       "hebrew": {
+        "src": "g",
+        "lines": [
+         10,
+         11
+        ],
+        "quote": "מת המשתלח ישפך הדם"
+       }
+      }
+     ],
+     "importsNextDafConclusion": false,
+     "note": ""
+    },
+    {
+     "path": "visualizableElements[2].type",
+     "class": "METADATA",
+     "value": "sequence",
+     "claims": [],
+     "importsNextDafConclusion": false,
+     "note": "Lines 10 and 11 give two cases in which a loss in one goat is followed by disposal of the other."
+    }
+   ]
+  }
+ ]
+}
